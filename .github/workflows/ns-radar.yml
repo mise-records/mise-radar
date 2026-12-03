@@ -1,0 +1,54 @@
+name: ns-radar
+on:
+  schedule:
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: poll
+        run: |
+          set -e
+          python3 - <<'PY'
+          import re, json, subprocess, datetime, zoneinfo, html, os, sys
+          UA = 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)'
+          B = 'https://ici.radio-canada.ca'
+          def get(u):
+              return subprocess.run(['curl', '-sf', '-A', UA, u], capture_output=True, text=True, check=True).stdout
+          MOIS = {'janvier':1,'fevrier':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'aout':8,'septembre':9,'octobre':10,'novembre':11,'decembre':12}
+          show = get(B + '/ohdio/musique/emissions/8569/nouveaux-sons')
+          seen = []
+          for m in re.finditer(r'/ohdio/musique/emissions/nouveaux-sons/episodes/(\d+)/([a-z0-9-]+)', show):
+              if m.group(1) not in [s[0] for s in seen]:
+                  seen.append((m.group(1), m.group(2)))
+          out = []
+          for eid, slug in seen[:3]:
+              try:
+                  p = slug.split('-')
+                  d = int(re.sub(r'\D', '', p[1])); mo = MOIS[p[2]]; y = int(p[3])
+              except Exception:
+                  continue
+              page = get(B + '/ohdio/musique/emissions/nouveaux-sons/episodes/' + eid + '/' + slug + '/musiques-diffusees')
+              for n, li in enumerate(re.findall(r'<li[^>]*>(.*?)</li>', page, re.S)):
+                  t = re.search(r'aria-hidden=true[^>]*>(\d+) h (\d+)<', li)
+                  f = dict(re.findall(r'>(Titre|Interpr\u00e8te\(s\)) : ([^<]*)<', li))
+                  if not t or 'Titre' not in f:
+                      continue
+                  ts = datetime.datetime(y, mo, d, int(t.group(1)), int(t.group(2)), tzinfo=zoneinfo.ZoneInfo('America/Montreal')).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+                  out.append({'id': 'ns-' + eid + '-' + str(n), 'ts': ts, 'ch': 'nouveauxsons', 'artists': html.unescape(f.get('Interpr\u00e8te(s)', '')), 'title': html.unescape(f['Titre'])})
+          if not out:
+              print('aucune piece extraite'); sys.exit(1)
+          old = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
+          m = {x['id']: x for x in old + out}
+          res = sorted(m.values(), key=lambda x: x['ts'], reverse=True)[:2000]
+          json.dump(res, open('nouveaux-sons.json', 'w'), ensure_ascii=False)
+          print(len(out), 'pieces,', len(res), 'total')
+          PY
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          git add nouveaux-sons.json
+          git diff --cached --quiet || (git commit -m ns && git push)
