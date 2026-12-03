@@ -1,1 +1,268 @@
-[{"id":"de3c0de1-76cf-8593-e2c9-f5f1683b0b24","ts":"2026-12-03T04:27:37.832Z","ch":"lestubesfranco","artists":"Diane Tell","title":"On a Beau (1982)"},{"id":"b81950e2-fb85-804d-3136-d73308149e8d","ts":"2026-12-03T04:26:49.520Z","ch":"attitudefranco","artists":"Ombre!","title":"La belle et la bête"},{"id":"ab744eb4-440b-6544-ea3c-14af0461caa4","ts":"2026-12-03T04:25:06.321Z","ch":"influencefranco","artists":"Sensei H, Jenny Selgado","title":"Critère palace"},{"id":"a8d093c7-d4e1-99e8-9922-2d9753b3b3a2","ts":"2026-12-03T04:23:47.500Z","ch":"lestubesfranco","artists":"Niagara","title":"J'ai vu (1990)"},{"id":"7c0a5b20-238e-d720-055b-7bf186665d19","ts":"2026-12-03T04:22:54.349Z","ch":"attitudefranco","artists":"Bleu Nuit","title":"Echos"},{"id":"5f344264-29ab-b849-7816-484c68bfac5d","ts":"2026-12-03T04:22:27.205Z","ch":"influencefranco","artists":"St-Prince","title":"TOUT OU RIEN"},{"id":"e0b40aaa-d7dc-7a00-da0c-dccd8c3f9a4d","ts":"2026-12-03T04:19:48.639Z","ch":"lestubesfranco","artists":"Les Colocs","title":"Mauvais caractere (1993)"},{"id":"b8f0d8db-5444-28b7-c1eb-71f8f4321251","ts":"2026-12-03T04:19:48.094Z","ch":"attitudefranco","artists":"Alice Bro","title":"Six-pack"},{"id":"fc31fee1-cbe1-3d06-4db7-e2025b05b794","ts":"2026-12-03T04:18:51.395Z","ch":"influencefranco","artists":"Jodo Kast, L'Gros, DJ.Horg","title":"Hard"},{"id":"1a8fcda3-f237-042e-3b64-5edf733644da","ts":"2026-12-03T04:16:36.029Z","ch":"attitudefranco","artists":"Jimmy Hunt","title":"Les gens qui m'aiment"},{"id":"8362b27a-1b23-de4c-1e54-ef1414a59e55","ts":"2026-12-03T04:16:20.396Z","ch":"lestubesfranco","artists":"Indochine","title":"J'ai demande a la lune (2002)"},{"id":"66b3245b-e521-85f9-0d37-073dfa12d5b8","ts":"2026-12-03T04:15:07.157Z","ch":"influencefranco","artists":"Webster , Joseph Sarenhes","title":"Fossiles"},{"id":"9a3865cb-7043-a75d-ea1b-53d5d9a3f925","ts":"2026-12-03T04:13:30.621Z","ch":"lestubesfranco","artists":"Chantal Renaud","title":"Comme un garcon (1968)"},{"id":"fb582765-94fe-2708-8f0d-b9056a8e54ce","ts":"2026-12-03T04:13:15.155Z","ch":"attitudefranco","artists":"Adrien Gallo & billie","title":"sarah sahara"},{"id":"1acd34c2-7910-7343-2144-59e86d95182f","ts":"2026-12-03T04:12:20.973Z","ch":"influencefranco","artists":"Parazar","title":"Mama (feat. Mok Saib)"},{"id":"cd046a48-8e09-2605-5239-fc16d937b07d","ts":"2026-12-03T04:09:37.846Z","ch":"influencefranco","artists":"Beast & Sans Pression","title":"Saute"},{"id":"9363f0f6-66b1-475d-6531-feacc3f27b54","ts":"2026-12-03T04:09:30.626Z","ch":"attitudefranco","artists":"Bonne nuit, cherie & Van Carton","title":"Je serai la"},{"id":"084a879f-971f-d502-f011-6ec17bfab78f","ts":"2026-12-03T04:08:52.783Z","ch":"lestubesfranco","artists":"Zachary Richard","title":"La ballade de Jean batailleur (1996)"},{"artists":"FouKi","ch":"influencefranco","id":"71e3f448-61b2-56cc-ab46-df3f9fd950ff","title":"Ciel (avec Alicia Moffet)","ts":"2026-12-03T03:41:21.284Z"}]
+[
+  {
+    "id": "9c8c369a-af3a-6f16-03be-87d98c9979c2",
+    "ts": "2026-12-03T06:01:19.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "9a50ac53-12cb-6f34-ec6c-492d1ca4ddb4",
+    "ts": "2026-12-03T06:00:45.045Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Juste pour toi (Live chez Moune)"
+  },
+  {
+    "id": "74618f9c-dd4b-b7b3-86bb-87c66c904701",
+    "ts": "2026-12-03T05:59:51.335Z",
+    "ch": "influencefranco",
+    "artists": "Bel and Quinn",
+    "title": "Hommage"
+  },
+  {
+    "id": "5f043444-82a2-e23e-62dd-be32f99a9c14",
+    "ts": "2026-12-03T05:58:05.658Z",
+    "ch": "attitudefranco",
+    "artists": "Palais",
+    "title": "Compte complet"
+  },
+  {
+    "id": "22cea38b-85b6-ee63-a317-0d37cc4073a8",
+    "ts": "2026-12-03T05:57:23.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "616e2ac0-fab7-ad89-39c2-f43da32a6ac1",
+    "ts": "2026-12-03T05:56:38.441Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna",
+    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
+  },
+  {
+    "id": "5e5802e5-a9e4-cdb5-d57c-8d209799796a",
+    "ts": "2026-12-03T05:54:54.924Z",
+    "ch": "attitudefranco",
+    "artists": "Trop Belle",
+    "title": "Lolita Gangnam style"
+  },
+  {
+    "id": "545ceb51-282e-2ffb-4f1a-49c07cbe1b77",
+    "ts": "2026-12-03T05:53:33.964Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Presque rien (2000)"
+  },
+  {
+    "id": "9828d0ef-d5d5-d1a4-24e6-0eb29b4915ea",
+    "ts": "2026-12-03T05:52:50.870Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Defonce"
+  },
+  {
+    "id": "acb4c1ac-10d3-e56c-ec8c-699b8e4a916d",
+    "ts": "2026-12-03T05:52:07.936Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Calme le jeu"
+  },
+  {
+    "id": "f493e9ac-261e-d3f2-05bb-1d62de3d4b62",
+    "ts": "2026-12-03T05:49:57.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "ca9a2b4a-6184-6a1e-dde1-515203f8050a",
+    "ts": "2026-12-03T05:49:45.701Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "04d77d48-4f77-1f31-ed7f-f7e25c8083ea",
+    "ts": "2026-12-03T05:48:56.503Z",
+    "ch": "attitudefranco",
+    "artists": "Canular",
+    "title": "Mafalda"
+  },
+  {
+    "id": "695e85d8-1aca-ca2f-3b11-93706462ec9c",
+    "ts": "2026-12-03T05:47:43.977Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
+  },
+  {
+    "id": "f66fd6f5-1bb3-ab00-6fea-6299ccc0180f",
+    "ts": "2026-12-03T05:47:00.562Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
+    "id": "a7c7dd7b-3b8c-f8b8-b6bf-280c62fce368",
+    "ts": "2026-12-03T05:46:17.184Z",
+    "ch": "attitudefranco",
+    "artists": "pataugeoire",
+    "title": "CQTND"
+  },
+  {
+    "id": "5e677231-77bc-7086-6212-7bff22c2e52d",
+    "ts": "2026-12-03T05:45:11.106Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Comme Avant"
+  },
+  {
+    "id": "600f7672-ed33-c368-e8eb-7261db62cfc0",
+    "ts": "2026-12-03T05:43:45.672Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Barracuda"
+  },
+  {
+    "id": "f8cf4ec0-fc59-ff28-1663-a8e9b71df025",
+    "ts": "2026-12-03T05:43:18.265Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "de3c0de1-76cf-8593-e2c9-f5f1683b0b24",
+    "ts": "2026-12-03T04:27:37.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "On a Beau (1982)"
+  },
+  {
+    "id": "b81950e2-fb85-804d-3136-d73308149e8d",
+    "ts": "2026-12-03T04:26:49.520Z",
+    "ch": "attitudefranco",
+    "artists": "Ombre!",
+    "title": "La belle et la bête"
+  },
+  {
+    "id": "ab744eb4-440b-6544-ea3c-14af0461caa4",
+    "ts": "2026-12-03T04:25:06.321Z",
+    "ch": "influencefranco",
+    "artists": "Sensei H, Jenny Selgado",
+    "title": "Critère palace"
+  },
+  {
+    "id": "a8d093c7-d4e1-99e8-9922-2d9753b3b3a2",
+    "ts": "2026-12-03T04:23:47.500Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "7c0a5b20-238e-d720-055b-7bf186665d19",
+    "ts": "2026-12-03T04:22:54.349Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Nuit",
+    "title": "Echos"
+  },
+  {
+    "id": "5f344264-29ab-b849-7816-484c68bfac5d",
+    "ts": "2026-12-03T04:22:27.205Z",
+    "ch": "influencefranco",
+    "artists": "St-Prince",
+    "title": "TOUT OU RIEN"
+  },
+  {
+    "id": "e0b40aaa-d7dc-7a00-da0c-dccd8c3f9a4d",
+    "ts": "2026-12-03T04:19:48.639Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "b8f0d8db-5444-28b7-c1eb-71f8f4321251",
+    "ts": "2026-12-03T04:19:48.094Z",
+    "ch": "attitudefranco",
+    "artists": "Alice Bro",
+    "title": "Six-pack"
+  },
+  {
+    "id": "fc31fee1-cbe1-3d06-4db7-e2025b05b794",
+    "ts": "2026-12-03T04:18:51.395Z",
+    "ch": "influencefranco",
+    "artists": "Jodo Kast, L'Gros, DJ.Horg",
+    "title": "Hard"
+  },
+  {
+    "id": "1a8fcda3-f237-042e-3b64-5edf733644da",
+    "ts": "2026-12-03T04:16:36.029Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Les gens qui m'aiment"
+  },
+  {
+    "id": "8362b27a-1b23-de4c-1e54-ef1414a59e55",
+    "ts": "2026-12-03T04:16:20.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "66b3245b-e521-85f9-0d37-073dfa12d5b8",
+    "ts": "2026-12-03T04:15:07.157Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "9a3865cb-7043-a75d-ea1b-53d5d9a3f925",
+    "ts": "2026-12-03T04:13:30.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "fb582765-94fe-2708-8f0d-b9056a8e54ce",
+    "ts": "2026-12-03T04:13:15.155Z",
+    "ch": "attitudefranco",
+    "artists": "Adrien Gallo & billie",
+    "title": "sarah sahara"
+  },
+  {
+    "id": "1acd34c2-7910-7343-2144-59e86d95182f",
+    "ts": "2026-12-03T04:12:20.973Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "cd046a48-8e09-2605-5239-fc16d937b07d",
+    "ts": "2026-12-03T04:09:37.846Z",
+    "ch": "influencefranco",
+    "artists": "Beast & Sans Pression",
+    "title": "Saute"
+  },
+  {
+    "id": "9363f0f6-66b1-475d-6531-feacc3f27b54",
+    "ts": "2026-12-03T04:09:30.626Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "084a879f-971f-d502-f011-6ec17bfab78f",
+    "ts": "2026-12-03T04:08:52.783Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "artists": "FouKi",
+    "ch": "influencefranco",
+    "id": "71e3f448-61b2-56cc-ab46-df3f9fd950ff",
+    "title": "Ciel (avec Alicia Moffet)",
+    "ts": "2026-12-03T03:41:21.284Z"
+  }
+]
