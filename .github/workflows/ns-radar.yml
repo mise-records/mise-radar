@@ -18,7 +18,7 @@ jobs:
           UA = 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)'
           TZ = zoneinfo.ZoneInfo('America/Montreal')
           ICI = [('nouveauxsons', '8569', 'nouveaux-sons'), ('samedirnb', '11973', 'samedi-rnb'), ('recreation', '12989', 'la-recreation-avec'), ('cosmopolite', '12805', 'cosmopolite'), ('pogonat', '5123', 'leffetpogonat')]
-          CISM = ['okeb']
+          CISM = ['okeb', 'mix-franco', 'mix-collation', 'palmares-de-cism', 'le-radar-2']
           MOIS = {'janvier':1,'fevrier':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'aout':8,'septembre':9,'octobre':10,'novembre':11,'decembre':12}
           def get(u):
               return subprocess.run(['curl', '-sf', '-A', UA, u], capture_output=True, text=True, check=True).stdout
@@ -52,8 +52,8 @@ jobs:
               res = []
               raw = get('https://cism893.ca/emissions/' + slug)
               for c in raw.split('class="head-title">')[1:]:
-                  m = re.search(r'(\d{1,2}) ([^\W\d_]+) (20\d\d)', c[:200])
-                  if not m:
+                  m = (list(re.finditer(r'(\d{1,2}) ([^\W\d_]+) (20\d\d)', c.split('</span>')[0])) or [None])[-1]
+                  if not m or norm(m.group(2)) not in MOIS:
                       continue
                   d = int(m.group(1)); mo = MOIS[norm(m.group(2))]; y = int(m.group(3))
                   for n, it in enumerate(re.findall(r'<div class="roadmap-item">(.*?)</div>', c, re.S)):
