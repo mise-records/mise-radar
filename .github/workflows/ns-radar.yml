@@ -1,7 +1,7 @@
 name: ns-radar
 on:
   schedule:
-    - cron: '15 */3 * * *'
+    - cron: '20 3,15 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,37 +14,72 @@ jobs:
         run: |
           set -e
           python3 - <<'PY'
-          import re, json, subprocess, datetime, zoneinfo, html, os, sys
+          import re, json, subprocess, datetime, zoneinfo, html, os, sys, unicodedata
           UA = 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)'
-          B = 'https://ici.radio-canada.ca'
+          TZ = zoneinfo.ZoneInfo('America/Montreal')
+          ICI = [('nouveauxsons', '8569', 'nouveaux-sons'), ('samedirnb', '11973', 'samedi-rnb'), ('recreation', '12989', 'la-recreation-avec')]
+          CISM = ['okeb']
+          MOIS = {'janvier':1,'fevrier':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'aout':8,'septembre':9,'octobre':10,'novembre':11,'decembre':12}
           def get(u):
               return subprocess.run(['curl', '-sf', '-A', UA, u], capture_output=True, text=True, check=True).stdout
-          MOIS = {'janvier':1,'fevrier':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'aout':8,'septembre':9,'octobre':10,'novembre':11,'decembre':12}
-          show = get(B + '/ohdio/musique/emissions/8569/nouveaux-sons')
-          seen = []
-          for m in re.finditer(r'/ohdio/musique/emissions/nouveaux-sons/episodes/(\d+)/([a-z0-9-]+)', show):
-              if m.group(1) not in [s[0] for s in seen]:
-                  seen.append((m.group(1), m.group(2)))
-          out = []
-          for eid, slug in seen[:3]:
-              try:
-                  p = slug.split('-')
-                  d = int(re.sub(r'\D', '', p[1])); mo = MOIS[p[2]]; y = int(p[3])
-              except Exception:
-                  continue
-              page = get(B + '/ohdio/musique/emissions/nouveaux-sons/episodes/' + eid + '/' + slug + '/musiques-diffusees')
-              for n, li in enumerate(re.findall(r'<li[^>]*>(.*?)</li>', page, re.S)):
-                  t = re.search(r'aria-hidden=true[^>]*>(\d+) h (\d+)<', li)
-                  f = dict(re.findall(r'>(Titre|Interpr\u00e8te\(s\)) : ([^<]*)<', li))
-                  if not t or 'Titre' not in f:
+          def norm(s):
+              return unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode()
+          def iso(y, mo, d, h, mi):
+              return datetime.datetime(y, mo, d, h, mi, tzinfo=TZ).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+          B = 'https://ici.radio-canada.ca'
+          def ici(ch, sid, show):
+              res = []
+              page = get(B + '/ohdio/musique/emissions/' + sid + '/' + show)
+              seen = []
+              for m in re.finditer(r'/ohdio/musique/emissions/' + show + r'/episodes/(\d+)/([a-z0-9-]+)', page):
+                  if m.group(1) not in [s[0] for s in seen]:
+                      seen.append((m.group(1), m.group(2)))
+              for eid, slug in seen[:3]:
+                  try:
+                      p = slug.split('-')
+                      d = int(re.sub(r'\D', '', p[1])); mo = MOIS[p[2]]; y = int(p[3])
+                  except Exception:
                       continue
-                  ts = datetime.datetime(y, mo, d, int(t.group(1)), int(t.group(2)), tzinfo=zoneinfo.ZoneInfo('America/Montreal')).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
-                  out.append({'id': 'ns-' + eid + '-' + str(n), 'ts': ts, 'ch': 'nouveauxsons', 'artists': html.unescape(f.get('Interpr\u00e8te(s)', '')), 'title': html.unescape(f['Titre'])})
+                  ep = get(B + '/ohdio/musique/emissions/' + show + '/episodes/' + eid + '/' + slug + '/musiques-diffusees')
+                  for n, li in enumerate(re.findall(r'<li[^>]*>(.*?)</li>', ep, re.S)):
+                      t = re.search(r'aria-hidden=true[^>]*>(\d+) h (\d+)<', li)
+                      f = dict(re.findall(r'>(Titre|Interpr\u00e8te\(s\)) : ([^<]*)<', li))
+                      if not t or 'Titre' not in f:
+                          continue
+                      res.append({'id': 'ns-' + eid + '-' + str(n), 'ts': iso(y, mo, d, int(t.group(1)), int(t.group(2))), 'ch': ch, 'artists': html.unescape(f.get('Interpr\u00e8te(s)', '')), 'title': html.unescape(f['Titre'])})
+              return res
+          def cism(slug):
+              res = []
+              raw = get('https://cism893.ca/emissions/' + slug)
+              for c in raw.split('class="head-title">')[1:]:
+                  m = re.search(r'(\d{1,2}) ([^\W\d_]+) (20\d\d)', c[:200])
+                  if not m:
+                      continue
+                  d = int(m.group(1)); mo = MOIS[norm(m.group(2))]; y = int(m.group(3))
+                  for n, it in enumerate(re.findall(r'<div class="roadmap-item">(.*?)</div>', c, re.S)):
+                      t = re.search(r'class="time">(\d+)h(\d+)<', it)
+                      p = re.search(r'Pi\u00e8ce:</span>\s*([^<]*)<', it)
+                      a = re.search(r'Artiste:</span>\s*([^<]*)<', it)
+                      if not (t and p and a):
+                          continue
+                      res.append({'id': 'cism-' + slug + '-' + '%04d%02d%02d' % (y, mo, d) + '-' + str(n), 'ts': iso(y, mo, d, int(t.group(1)), int(t.group(2))), 'ch': 'cism-' + slug, 'artists': html.unescape(a.group(1)).strip(), 'title': html.unescape(p.group(1)).strip()})
+              return res
+          out = []
+          for ch, sid, show in ICI:
+              try:
+                  r = ici(ch, sid, show); out += r; print(ch, len(r))
+              except Exception as e:
+                  print(ch, 'ECHEC', e)
+          for slug in CISM:
+              try:
+                  r = cism(slug); out += r; print('cism-' + slug, len(r))
+              except Exception as e:
+                  print('cism-' + slug, 'ECHEC', e)
           if not out:
               print('aucune piece extraite'); sys.exit(1)
           old = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
           m = {x['id']: x for x in old + out}
-          res = sorted(m.values(), key=lambda x: x['ts'], reverse=True)[:2000]
+          res = sorted(m.values(), key=lambda x: x['ts'], reverse=True)[:3000]
           json.dump(res, open('nouveaux-sons.json', 'w'), ensure_ascii=False)
           print(len(out), 'pieces,', len(res), 'total')
           PY
