@@ -94,6 +94,9 @@ jobs:
               r = cibl(); out += r; print('cibl-palmares', len(r))
           except Exception as e:
               print('cibl-palmares', 'ECHEC', e)
+          import hashlib
+          for e in out:
+              e["id"] = re.sub(r"-\d+$", "", e["id"]) + "-" + hashlib.md5(norm(e["artists"] + "|" + e["title"]).encode()).hexdigest()[:8]
           if not out:
               print('aucune piece extraite'); sys.exit(1)
           old = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
