@@ -1,1 +1,0 @@
-{"name":"xmplaylist-test","on":"workflow_dispatch","jobs":{"test":{"runs-on":"ubuntu-latest","steps":[{"name":"feed","run":"curl -s -o /tmp/f.json -w 'HTTP %{http_code}' -A 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)' https://xmplaylist.com/api/feed; echo; head -c 150 /tmp/f.json"}]}}}
