@@ -64,6 +64,21 @@ jobs:
                           continue
                       res.append({'id': 'cism-' + slug + '-' + '%04d%02d%02d' % (y, mo, d) + '-' + str(n), 'ts': iso(y, mo, d, int(t.group(1)), int(t.group(2))), 'ch': 'cism-' + slug, 'artists': html.unescape(a.group(1)).strip(), 'title': html.unescape(p.group(1)).strip()})
               return res
+          def cibl():
+              raw = get('https://www.cibl1015.ca/palmares-de-cibl')
+              m = re.search(r'PALMAR\u00c8S DE CIBL \| (\d{1,2}) ([^\W\d_]+) (20\d\d)', raw)
+              if not m or norm(m.group(2)) not in MOIS:
+                  return []
+              d = int(m.group(1)); mo = MOIS[norm(m.group(2))]; y = int(m.group(3))
+              res = []
+              for r in raw.split('<div class="r ')[1:]:
+                  k = re.search(r'class="c0[^"]*">(\d+)<', r)
+                  a = re.search(r'<div class="ar[^"]*">(?:<a[^>]*>)?([^<]*)', r)
+                  t = re.search(r'<div class="ti">([^<]*)<', r)
+                  if not (k and a and t):
+                      continue
+                  res.append({'id': 'cibl-' + '%04d%02d%02d' % (y, mo, d) + '-' + k.group(1), 'ts': iso(y, mo, d, 17, 0), 'ch': 'cibl-palmares', 'artists': html.unescape(a.group(1)).strip(), 'title': html.unescape(t.group(1)).strip()})
+              return res
           out = []
           for ch, sid, show in ICI:
               try:
@@ -75,6 +90,10 @@ jobs:
                   r = cism(slug); out += r; print('cism-' + slug, len(r))
               except Exception as e:
                   print('cism-' + slug, 'ECHEC', e)
+          try:
+              r = cibl(); out += r; print('cibl-palmares', len(r))
+          except Exception as e:
+              print('cibl-palmares', 'ECHEC', e)
           if not out:
               print('aucune piece extraite'); sys.exit(1)
           old = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
