@@ -1,0 +1,25 @@
+name: xm-radar
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: poll
+        run: |
+          set -e
+          curl -sf -A 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)' https://xmplaylist.com/api/feed -o f.json
+          [ -f spins.json ] || echo '[]' > spins.json
+          jq -c --arg re '^(influencefranco|attitudefranco|lestubesfranco)$' --arg sep ', ' '[.results[] | select(.channelId | test($re)) | {id: .id, ts: .timestamp, ch: .channelId, artists: (.track.artists | join($sep)), title: .track.title}]' f.json > n.json
+          jq -s '(.[0] + .[1]) | unique_by(.id) | sort_by(.ts) | reverse | .[0:1000]' n.json spins.json > m.json
+          mv m.json spins.json
+          rm -f n.json f.json
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          git add spins.json
+          git diff --cached --quiet || (git commit -m spins && git push)
