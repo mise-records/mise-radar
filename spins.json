@@ -1,5 +1,26 @@
 [
   {
+    "id": "bfc39001-2def-0c71-c275-28539fbbbd25",
+    "ts": "2026-12-04T08:07:56.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "f966298f-b09f-c95c-e279-d354e83b8acc",
+    "ts": "2026-12-04T08:07:52.226Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Chamaille"
+  },
+  {
+    "id": "980d9f40-043d-794e-9869-b59ae6904452",
+    "ts": "2026-12-04T08:06:33.996Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
     "id": "18816788-5214-8d49-8cec-4a0004c1efa7",
     "ts": "2026-12-04T08:04:50.088Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Marie tu pleures (2010)"
-  },
-  {
-    "id": "1be7cff2-fbbd-53f7-e3cc-f3bf52d96d9e",
-    "ts": "2026-12-03T13:16:28.376Z",
-    "ch": "attitudefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "f1b13c86-c861-3545-71f6-c9a097b63036",
-    "ts": "2026-12-03T13:15:26.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Brault, Frechette",
-    "title": "Les p'tits coeurs (1978)"
-  },
-  {
-    "id": "2963b7b3-e091-b93e-78bc-b9b96ca9b166",
-    "ts": "2026-12-03T13:15:25.622Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
   }
 ]
