@@ -1,5 +1,33 @@
 [
   {
+    "id": "f6c9cce9-7ab8-b6bb-6467-eb3fa01c19e8",
+    "ts": "2026-12-04T06:28:10.953Z",
+    "ch": "attitudefranco",
+    "artists": "Ultramarine",
+    "title": "Abyssal"
+  },
+  {
+    "id": "02fa12ba-2855-f2cc-b294-f27fdc5b2255",
+    "ts": "2026-12-04T06:27:51.730Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "ceca4cd2-66f5-ed52-531d-2cccb1bde9a5",
+    "ts": "2026-12-04T06:26:23.193Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "5d153d67-0836-8265-c0d1-7c0819786038",
+    "ts": "2026-12-04T06:25:28.256Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "Ecofeministe"
+  },
+  {
     "id": "0e6afb8f-c0de-64eb-eb21-d85aa816967f",
     "ts": "2026-12-04T06:24:23.477Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lisa Leblanc",
     "title": "Gossip"
-  },
-  {
-    "id": "e1122456-e84f-af5a-18fa-468bcff31770",
-    "ts": "2026-12-03T11:38:49.739Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "b73387db-632f-2556-3375-b945400c0429",
-    "ts": "2026-12-03T11:37:33.754Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "601b9b89-d387-3554-9c10-62ceb031b5dc",
-    "ts": "2026-12-03T11:36:45.969Z",
-    "ch": "influencefranco",
-    "artists": "Sens Uniq",
-    "title": "Demain"
-  },
-  {
-    "id": "140683ce-ad27-1c09-3ee0-2fa7843dba03",
-    "ts": "2026-12-03T11:35:57.356Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Baby Carni Bird"
   }
 ]
