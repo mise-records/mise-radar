@@ -1,5 +1,26 @@
 [
   {
+    "id": "499bf7c9-5d1b-9ac6-0703-efdef363c55d",
+    "ts": "2026-12-04T11:52:34.626Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "c9de0fbb-dbfa-deb2-3c5b-016e6ee7fab4",
+    "ts": "2026-12-04T11:51:50.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
+    "id": "f06fdaa7-c91d-1484-cc94-bc913571d895",
+    "ts": "2026-12-04T11:51:38.556Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Kaleidoscope"
+  },
+  {
     "id": "1bce8494-e6d0-cea0-76d9-a8e7f8baa647",
     "ts": "2026-12-04T11:50:01.330Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Régis Niquay",
     "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "9b089f7a-9dc7-c669-10fa-aed8b6edf9e3",
-    "ts": "2026-12-03T17:04:02.391Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "19af33e7-802f-f981-5b64-e72da052ce50",
-    "ts": "2026-12-03T17:03:20.398Z",
-    "ch": "attitudefranco",
-    "artists": "Florence K",
-    "title": "Mon joyeux Noel"
-  },
-  {
-    "id": "c07a0e99-1728-2c91-8062-1d7418862472",
-    "ts": "2026-12-03T17:02:26.447Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "Tu trouveras la paix dans ton coeur"
   }
 ]
