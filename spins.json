@@ -1,5 +1,26 @@
 [
   {
+    "id": "f2c9335f-6223-39d7-7ce6-8e2652a7db7a",
+    "ts": "2026-12-04T05:32:19.485Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "7eeacc96-d684-d63a-7a9d-ebe6d26e1bcd",
+    "ts": "2026-12-04T05:31:59.835Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Introspection"
+  },
+  {
+    "id": "0657937b-75bc-ac28-0c02-30ecd429a569",
+    "ts": "2026-12-04T05:31:49.505Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
     "id": "b45aff55-1421-2b8e-b3a3-0f84704232c6",
     "ts": "2026-12-04T05:29:51.429Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Léonie Gray",
     "title": "Superwoman (Deluxe)"
-  },
-  {
-    "id": "8bf6d1ee-5332-a960-b395-1d08476196ed",
-    "ts": "2026-12-03T10:42:47.422Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
-  },
-  {
-    "id": "210cb68f-e67b-59c1-a7ac-72fe4f5fd59f",
-    "ts": "2026-12-03T10:42:34.221Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "43f60151-2f63-6467-0a31-112dc11f64f2",
-    "ts": "2026-12-03T10:41:26.247Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
   }
 ]
