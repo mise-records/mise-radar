@@ -1,5 +1,33 @@
 [
   {
+    "id": "96796b3c-5963-2662-2fab-2b8b703596e9",
+    "ts": "2026-12-04T03:03:10.205Z",
+    "ch": "attitudefranco",
+    "artists": "Ti-Beat",
+    "title": "Parlez-moi de lui (feat. Marcie)"
+  },
+  {
+    "id": "0f0e0729-68fe-f5c5-9b06-7705bcd2299f",
+    "ts": "2026-12-04T03:01:56.104Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "Ca que c'tait"
+  },
+  {
+    "id": "508d3ea3-08bc-f1ab-a15c-7d625f892d6e",
+    "ts": "2026-12-04T03:01:39.582Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "d38cbef9-9985-f0d1-d725-c76e1a62ba95",
+    "ts": "2026-12-04T03:00:19.718Z",
+    "ch": "attitudefranco",
+    "artists": "Jérôme 50",
+    "title": "Lit Double"
+  },
+  {
     "id": "06f7e34b-8216-5176-3f4b-8340a23cf5d4",
     "ts": "2026-12-04T02:58:51.870Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Trans-X",
     "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "eabff057-f12e-9f1a-6914-fdc1a2ae6e66",
-    "ts": "2026-12-03T08:17:15.824Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "0e846a4c-9dca-b659-cef7-6bdc49359f0f",
-    "ts": "2026-12-03T08:17:13.743Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Seguin",
-    "title": "A ce moment-la (1974)"
-  },
-  {
-    "id": "985538a4-07e0-12e2-58a3-4adbb19fdb0a",
-    "ts": "2026-12-03T08:15:17.568Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "L'amour enterre vivant"
-  },
-  {
-    "id": "fd5b59bc-e75e-6770-71d8-1b292a64ab39",
-    "ts": "2026-12-03T08:14:07.018Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
