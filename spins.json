@@ -1,5 +1,33 @@
 [
   {
+    "id": "88e01a95-aeea-eedf-fd66-50d7a306a9b0",
+    "ts": "2026-12-04T05:13:22.741Z",
+    "ch": "influencefranco",
+    "artists": "Orange Lessard",
+    "title": "Un jour sur deux"
+  },
+  {
+    "id": "5ebd448d-4c5e-d18d-e4ea-4eda19aa972c",
+    "ts": "2026-12-04T05:11:34.514Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "bf6706b0-c0f6-1f19-047c-846b62bba7a0",
+    "ts": "2026-12-04T05:11:19.574Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
+    "id": "a3fb8e35-fbef-5b71-1cd6-5b26a18cd7d9",
+    "ts": "2026-12-04T05:10:43.090Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
     "id": "50594e19-3eff-3815-56bd-ce0f7d6e7c8d",
     "ts": "2026-12-04T05:08:15.399Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "a008087f-3bc0-3fc4-7607-096882309cb4",
-    "ts": "2026-12-03T10:23:53.150Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "fa76aaa5-b689-f588-b5da-41252a05b32e",
-    "ts": "2026-12-03T10:21:19.914Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "ce259eb8-0b12-d074-e3aa-f9feadb1ae70",
-    "ts": "2026-12-03T10:20:57.616Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "cfded3d5-5c49-b296-0273-3f2a387df9cc",
-    "ts": "2026-12-03T10:19:01.459Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
   }
 ]
