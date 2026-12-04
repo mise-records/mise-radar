@@ -1,5 +1,40 @@
 [
   {
+    "id": "19fd5d17-dfea-1527-b0f2-d8b1758c1c0f",
+    "ts": "2026-12-04T17:58:48.791Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "1ed949d7-a2f7-603f-fd76-fd1ff2c627fc",
+    "ts": "2026-12-04T17:58:29.202Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
+    "id": "8ab62106-7dc1-33db-8ba3-1abf0ddf31e7",
+    "ts": "2026-12-04T17:57:01.566Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "5d15d242-9fad-4bde-44b3-2d00ac7e8c02",
+    "ts": "2026-12-04T17:55:13.039Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "f9279a25-bdfc-141d-15c6-d9c616276006",
+    "ts": "2026-12-04T17:54:45.315Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
     "id": "2783de47-f8fe-665c-5701-72d3bda54bde",
     "ts": "2026-12-04T17:52:55.298Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Genevieve Lapointe",
     "title": "La rue Rachel"
-  },
-  {
-    "id": "2f58ac8f-3789-4157-c03e-70aa4cfcc2d0",
-    "ts": "2026-12-03T23:14:15.656Z",
-    "ch": "influencefranco",
-    "artists": "JORDANN",
-    "title": "Dehors"
-  },
-  {
-    "id": "35bff431-360c-44d1-10c3-5de712bc7505",
-    "ts": "2026-12-03T23:13:16.328Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "1ccb1a31-abdd-ec42-8b45-bb002ab9f0fe",
-    "ts": "2026-12-03T23:11:00.807Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "0a8a51b4-a09f-ce4c-8022-1bf68effea27",
-    "ts": "2026-12-03T23:10:21.971Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Élégante solitude"
-  },
-  {
-    "id": "9702d422-e42f-fd48-cc0b-8d8423f9635d",
-    "ts": "2026-12-03T23:10:00.433Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
   }
 ]
