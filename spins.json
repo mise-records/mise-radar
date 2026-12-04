@@ -1,5 +1,40 @@
 [
   {
+    "id": "5242c526-dd47-b5f6-fa37-9d4a851ce440",
+    "ts": "2026-12-04T15:54:32.997Z",
+    "ch": "influencefranco",
+    "artists": "HAWA B",
+    "title": "Je veux rester"
+  },
+  {
+    "id": "54efa237-4f82-5e88-345e-abd9f580e296",
+    "ts": "2026-12-04T15:54:28.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "cfb888e3-c859-cbdc-f6f4-e27e12018991",
+    "ts": "2026-12-04T15:53:00.809Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Tu ne mourras pas"
+  },
+  {
+    "id": "cd210997-7e6a-4903-ff64-71f7d4b8f22c",
+    "ts": "2026-12-04T15:51:53.701Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
+    "id": "409398be-e512-621d-f00f-636eb98bc831",
+    "ts": "2026-12-04T15:51:46.465Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
     "id": "74a6e115-c718-ad66-7703-34d2c16984ec",
     "ts": "2026-12-04T15:50:24.561Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonquille",
     "title": "Tu prendras des detours"
-  },
-  {
-    "id": "72b94c20-0509-cd7e-162d-9e45dd43f3e0",
-    "ts": "2026-12-03T21:11:54.373Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "b18715a0-c8c1-40c2-64ac-24ede1f68aeb",
-    "ts": "2026-12-03T21:10:05.429Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "18c2feb9-7f96-d1ef-7f2f-0b3d55f47e19",
-    "ts": "2026-12-03T21:08:35.800Z",
-    "ch": "attitudefranco",
-    "artists": "Sebastien Lacombe",
-    "title": "Nous serons des milliers"
-  },
-  {
-    "id": "eb947b52-bcbe-29ba-be48-63ecfb36c756",
-    "ts": "2026-12-03T21:07:26.503Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "3715d943-e212-daed-06ae-942ea0052bb4",
-    "ts": "2026-12-03T21:07:20.000Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
   }
 ]
