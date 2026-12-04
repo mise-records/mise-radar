@@ -1,5 +1,33 @@
 [
   {
+    "id": "56087d00-9fa2-971d-e9e8-1f76bb07bbf4",
+    "ts": "2026-12-04T02:18:30.411Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Casanova (2000)"
+  },
+  {
+    "id": "f19e4744-2d70-8963-154e-d35e8816e85a",
+    "ts": "2026-12-04T02:17:13.729Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "f4e9b9b1-dae3-5fd6-0d84-b1d19f9c2f63",
+    "ts": "2026-12-04T02:16:44.499Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "96531b4c-bc88-cb20-6b27-632860d092b3",
+    "ts": "2026-12-04T02:15:55.864Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
     "id": "2757da8b-4b37-b675-00da-5d2addeeca3d",
     "ts": "2026-12-04T02:13:59.476Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "HarpeDiem",
     "title": "Comme ça"
-  },
-  {
-    "id": "533183fa-a5ab-2034-df8a-51b20be13664",
-    "ts": "2026-12-03T07:30:08.122Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "017d03ca-b2fe-7109-eb28-493aec3c2030",
-    "ts": "2026-12-03T07:29:26.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "2fd00fbc-a12a-805b-50ac-42b0b5376d6c",
-    "ts": "2026-12-03T07:29:23.438Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "c06b24b6-da0c-737b-992b-1dd3f4e58a51",
-    "ts": "2026-12-03T07:27:11.230Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
   }
 ]
