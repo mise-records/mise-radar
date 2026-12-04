@@ -1,5 +1,47 @@
 [
   {
+    "id": "5e306f7d-8026-6bcc-a39e-87a483c13cf8",
+    "ts": "2026-12-04T12:29:28.004Z",
+    "ch": "attitudefranco",
+    "artists": "Benjamin Biolay",
+    "title": "Comment est ta peine ?"
+  },
+  {
+    "id": "dc89960f-47f7-acac-74c1-6a44ad9096c0",
+    "ts": "2026-12-04T12:28:38.442Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "5f61eec3-1732-50ce-94c4-1e2a7a5183b2",
+    "ts": "2026-12-04T12:28:11.700Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "478ecb03-096b-bf7a-e695-fd31f5f36ee9",
+    "ts": "2026-12-04T12:26:25.238Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
+    "id": "d666b61f-5978-8da3-3fff-11383d260a19",
+    "ts": "2026-12-04T12:25:37.787Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le spaghetti de papa (1999)"
+  },
+  {
+    "id": "05707e1a-cb99-04b2-e1ee-0a2305b1da71",
+    "ts": "2026-12-04T12:24:19.243Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
     "id": "12835f98-2d21-2b2b-a691-01d61d8de9a5",
     "ts": "2026-12-04T12:23:49.521Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "1c4cc51f-85ba-29cf-2ecb-a5d764231993",
-    "ts": "2026-12-03T17:37:39.052Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "0301d599-ce90-0c52-3a48-9c6f885ab9c2",
-    "ts": "2026-12-03T17:37:38.825Z",
-    "ch": "influencefranco",
-    "artists": "Phil Rxcket",
-    "title": "Jealous (VF) [feat. William Cloutier]"
-  },
-  {
-    "id": "71226d78-b751-d323-18d7-098742cc7ba0",
-    "ts": "2026-12-03T17:35:25.175Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "435aed3e-f272-1ad2-8065-60f9fe90b3df",
-    "ts": "2026-12-03T17:35:20.918Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "e514cf16-fef6-a5ec-7f0d-fb2902f07dd5",
-    "ts": "2026-12-03T17:33:48.450Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "ffce6bc5-36af-43a9-9e51-2a6c81a7d81e",
-    "ts": "2026-12-03T17:33:16.801Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Te v'la (1969)"
   }
 ]
