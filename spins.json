@@ -1,5 +1,26 @@
 [
   {
+    "id": "fdf46981-28b0-a802-32d3-7c93415b0dde",
+    "ts": "2026-12-04T14:58:00.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "dc5cbd94-a372-3d44-3249-15b8c74b5f38",
+    "ts": "2026-12-04T14:57:18.469Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "5dd10a28-22b2-c23e-363a-2e351ee90fb8",
+    "ts": "2026-12-04T14:57:07.013Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "8cf36403-86a2-105d-20bf-d77b4cb0808a",
     "ts": "2026-12-04T14:54:21.662Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "a09f8d6b-f0ed-db20-6e5c-44aedd7cf922",
-    "ts": "2026-12-03T20:09:07.499Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "a0d06efc-92bd-8c90-7062-f622949913a0",
-    "ts": "2026-12-03T20:06:46.616Z",
-    "ch": "lestubesfranco",
-    "artists": "Donald Lautrec",
-    "title": "Alleluia - Les fleurs du soleil (1969)"
-  },
-  {
-    "id": "cdb12d5f-4ea0-4489-c95a-6e2a1fe5514a",
-    "ts": "2026-12-03T20:06:34.241Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
