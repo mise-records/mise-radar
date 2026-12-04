@@ -1,5 +1,40 @@
 [
   {
+    "id": "cf0f3475-a730-2a15-0ae9-5d01fdf413c4",
+    "ts": "2026-12-04T10:22:59.015Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "095b1e95-281f-d00c-4fc0-2069398c77f7",
+    "ts": "2026-12-04T10:22:46.248Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "0dcb3c97-f9e2-9975-73eb-ff6cd2466219",
+    "ts": "2026-12-04T10:21:06.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
+    "id": "365f79c8-3747-62d7-7233-4ec8ece1d350",
+    "ts": "2026-12-04T10:20:29.699Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "412c48dc-65dd-c163-fcc8-82c0c713aba2",
+    "ts": "2026-12-04T10:19:43.634Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
     "id": "cb388dcc-0cec-b43e-7bcd-eb0c9753fbcd",
     "ts": "2026-12-04T10:18:19.387Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emmanuel Dubelman & Catherine Laurin",
     "title": "J'pense Sahel"
-  },
-  {
-    "id": "870a2627-a675-2f02-3602-3f6a1ede9f20",
-    "ts": "2026-12-03T15:35:42.278Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Desmarets",
-    "title": "Les petites croix"
-  },
-  {
-    "id": "6a33abcc-a471-112d-a0f4-a7640aca5d90",
-    "ts": "2026-12-03T15:34:31.732Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
-  },
-  {
-    "id": "138b94ee-4245-b4d1-29bb-63f4ca77a418",
-    "ts": "2026-12-03T15:33:38.891Z",
-    "ch": "attitudefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good (Version Acoustique)"
-  },
-  {
-    "id": "8692c97d-9332-a979-e31a-f95be10265a3",
-    "ts": "2026-12-03T15:32:13.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "fb61dd97-ef6c-fb1e-fba4-4df0ada4bbc2",
-    "ts": "2026-12-03T15:31:46.875Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
   }
 ]
