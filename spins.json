@@ -1,5 +1,40 @@
 [
   {
+    "id": "ffafa51b-82fe-d813-7aa4-3fb60e5a3d84",
+    "ts": "2026-12-04T06:34:30.232Z",
+    "ch": "lestubesfranco",
+    "artists": "Samuele",
+    "title": "La sortie (2017)"
+  },
+  {
+    "id": "fd9a340c-3db3-f806-1c67-f928e083148c",
+    "ts": "2026-12-04T06:32:03.723Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "9b15911a-3b23-a29f-05fa-6382e6e861b3",
+    "ts": "2026-12-04T06:31:20.957Z",
+    "ch": "attitudefranco",
+    "artists": "Trust",
+    "title": "Antisocial"
+  },
+  {
+    "id": "60d8dc95-7a0c-a28d-6c8d-156c8e1ebbfb",
+    "ts": "2026-12-04T06:31:08.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "8d4addf9-9c58-a62c-80e0-c7add043a708",
+    "ts": "2026-12-04T06:29:09.833Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
     "id": "f6c9cce9-7ab8-b6bb-6467-eb3fa01c19e8",
     "ts": "2026-12-04T06:28:10.953Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Jean Cormier",
     "title": "Si tu reviens"
-  },
-  {
-    "id": "4304d24a-b9ce-b0a4-40c8-61ab42a01e5a",
-    "ts": "2026-12-03T11:43:15.229Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "fe1ce9b2-975c-b2de-a27b-eb6297d64cea",
-    "ts": "2026-12-03T11:42:30.190Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "f45bc2c5-de95-bc47-46aa-640f019fd6a1",
-    "ts": "2026-12-03T11:41:14.277Z",
-    "ch": "attitudefranco",
-    "artists": "Maxim Doucet",
-    "title": "C'est l'hiver"
-  },
-  {
-    "id": "dce72b08-05bc-b7bb-3719-a231d14c00aa",
-    "ts": "2026-12-03T11:39:53.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "26aeee23-90ea-e93f-7393-07b8ac731091",
-    "ts": "2026-12-03T11:39:21.905Z",
-    "ch": "influencefranco",
-    "artists": "Lisa Leblanc",
-    "title": "Gossip"
   }
 ]
