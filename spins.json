@@ -1,5 +1,40 @@
 [
   {
+    "id": "0472e296-91da-ec85-3477-17ac524340bf",
+    "ts": "2026-12-04T21:53:27.725Z",
+    "ch": "attitudefranco",
+    "artists": "Rick Pagano",
+    "title": "Libre"
+  },
+  {
+    "id": "da211dec-a9bd-3d79-9012-dc068675a2e7",
+    "ts": "2026-12-04T21:53:09.115Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "9ea9a14f-2ae9-20af-75b5-23db1e831b26",
+    "ts": "2026-12-04T21:50:37.362Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "37e01085-c55c-4e6b-e057-baec166859f6",
+    "ts": "2026-12-04T21:50:13.479Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "45b45f10-8cd4-a7d0-25f5-7b66deef4a87",
+    "ts": "2026-12-04T21:49:58.930Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
     "id": "d3eeb03a-1a67-e250-4cae-ad92c7fcb399",
     "ts": "2026-12-04T21:47:43.983Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "62517c46-b930-6e84-ea70-a527946a8991",
-    "ts": "2026-12-04T03:09:52.135Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "2bf6012b-5e58-4d89-24b7-799d8eb34027",
-    "ts": "2026-12-04T03:08:11.352Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "ba3a8aa7-7ec9-8a4c-7fad-26f6c05ad8b8",
-    "ts": "2026-12-04T03:06:15.909Z",
-    "ch": "attitudefranco",
-    "artists": "Ponteix",
-    "title": "the way it is"
-  },
-  {
-    "id": "771bb216-b7b4-0443-6620-5b183872840a",
-    "ts": "2026-12-04T03:05:47.245Z",
-    "ch": "influencefranco",
-    "artists": "Hurch",
-    "title": "Balloon"
-  },
-  {
-    "id": "db8f3dd0-626a-d786-2ae2-45de654374e6",
-    "ts": "2026-12-04T03:05:08.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Tous les juke-box (1988)"
   }
 ]
