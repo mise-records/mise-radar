@@ -1,5 +1,47 @@
 [
   {
+    "id": "555c41a7-94f6-bbdd-9e56-01b649db4d6d",
+    "ts": "2026-12-04T07:23:51.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Chocolat",
+    "title": "Ah ouin (2016)"
+  },
+  {
+    "id": "349a0fa7-cee8-75a3-5eee-f09431a51034",
+    "ts": "2026-12-04T07:22:42.652Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "6e019454-7eac-c0e3-cd72-596e07128f64",
+    "ts": "2026-12-04T07:22:09.191Z",
+    "ch": "attitudefranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "d20dc7cb-f91a-6651-379c-3c0358c4e130",
+    "ts": "2026-12-04T07:19:59.437Z",
+    "ch": "influencefranco",
+    "artists": "Domeno, Eli Rose",
+    "title": "Gratte-Ciel"
+  },
+  {
+    "id": "d6648187-6422-5264-ad56-7ec4a7e90c60",
+    "ts": "2026-12-04T07:19:03.956Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Hana"
+  },
+  {
+    "id": "f67ce7b7-8e47-ead6-aaea-5032b5138414",
+    "ts": "2026-12-04T07:18:47.587Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Donne-toi (1991)"
+  },
+  {
     "id": "d91519c9-1283-f1d1-cdf2-4616c3c2a75b",
     "ts": "2026-12-04T07:17:54.238Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Metivier",
     "title": "Feux de joie"
-  },
-  {
-    "id": "03e79128-75c5-3201-a662-6d242e4643df",
-    "ts": "2026-12-03T12:32:21.668Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
-  },
-  {
-    "id": "ae2109f3-efd8-0700-f79f-e67e30fe85e1",
-    "ts": "2026-12-03T12:31:52.521Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "Je ne t'aime plus (1998)"
-  },
-  {
-    "id": "a8c9c6eb-7cab-a90d-2598-eb5506b62fa8",
-    "ts": "2026-12-03T12:31:18.926Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
-  },
-  {
-    "id": "ab06ac57-07ff-058b-f4bf-dac7bd97b0a2",
-    "ts": "2026-12-03T12:29:06.416Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "9c72dac3-559f-fccb-cbe8-7fb74b688800",
-    "ts": "2026-12-03T12:28:56.885Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "5d95af57-8bfb-50d8-85f4-1f355f2fce25",
-    "ts": "2026-12-03T12:26:33.014Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
   }
 ]
