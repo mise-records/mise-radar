@@ -1,5 +1,26 @@
 [
   {
+    "id": "367b3c81-2d31-c8cf-1b77-b6a7e0ae9f93",
+    "ts": "2026-12-04T17:07:50.816Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "edcd5cef-f0b0-b15c-0ae8-7c0a250d405f",
+    "ts": "2026-12-04T17:06:19.641Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Respire encore"
+  },
+  {
+    "id": "8a1a0d52-b553-b873-e65d-2bad3c05e770",
+    "ts": "2026-12-04T17:04:56.601Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
     "id": "e6d2f8e8-7995-bb70-90e1-44507ee8621b",
     "ts": "2026-12-04T17:03:17.388Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "TIBZ",
     "title": "Nation"
-  },
-  {
-    "id": "73c65cf2-2ffc-8c98-ce16-b48f1cf32acb",
-    "ts": "2026-12-03T22:25:56.947Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Tout pres de l'etang"
-  },
-  {
-    "id": "0fcff7dc-6b6b-490e-d5b7-56f9b026b915",
-    "ts": "2026-12-03T22:24:32.811Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "9836bd3a-a05c-82c3-daae-63e913c23b32",
-    "ts": "2026-12-03T22:23:51.360Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
   }
 ]
