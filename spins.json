@@ -1,5 +1,47 @@
 [
   {
+    "id": "d65b7366-2afa-ca0a-5ab2-70e433794a07",
+    "ts": "2026-12-04T20:04:28.992Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "46593407-bd3b-d25e-b1f9-0ea7319f2083",
+    "ts": "2026-12-04T20:04:02.491Z",
+    "ch": "influencefranco",
+    "artists": "Greezy, Jgamalielz Official",
+    "title": "MOOD"
+  },
+  {
+    "id": "9fe8017d-60e0-a71d-d2d4-5bdc6efa8e57",
+    "ts": "2026-12-04T20:03:51.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "810b63da-9859-c6c6-d633-409d2533d04a",
+    "ts": "2026-12-04T20:01:09.088Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "8391d2cd-c03a-8896-5223-26fea8b66b6c",
+    "ts": "2026-12-04T20:00:57.006Z",
+    "ch": "influencefranco",
+    "artists": "Audrey Gagnon",
+    "title": "Medley Noel"
+  },
+  {
+    "id": "31dd0c4d-62ca-8bea-010e-26697863d5a6",
+    "ts": "2026-12-04T20:00:01.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
     "id": "e2287f79-be1e-9b57-2526-4f65b7e092c8",
     "ts": "2026-12-04T19:57:32.916Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gawbe",
     "title": "Deserteur"
-  },
-  {
-    "id": "cb0d884a-d325-5bf8-4e11-284bef8033f3",
-    "ts": "2026-12-04T01:23:07.435Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "382c4220-b6b5-816b-e74a-2b8258ad6308",
-    "ts": "2026-12-04T01:21:42.400Z",
-    "ch": "influencefranco",
-    "artists": "Sympa Cesar",
-    "title": "Au bout de ta langue"
-  },
-  {
-    "id": "3c2de49c-433a-acfa-31e1-561087ed8705",
-    "ts": "2026-12-04T01:21:17.648Z",
-    "ch": "attitudefranco",
-    "artists": "LUMIERE",
-    "title": "Simone"
-  },
-  {
-    "id": "db193f44-c040-7c26-a8c4-40256426fe89",
-    "ts": "2026-12-04T01:18:51.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "8f839940-7f1e-685b-f033-36201b94c602",
-    "ts": "2026-12-04T01:18:27.742Z",
-    "ch": "attitudefranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "fe97c782-a9d7-7b8c-ad0f-67d7db7703c0",
-    "ts": "2026-12-04T01:17:43.900Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Parce qu'on vient de loin (2002)"
   }
 ]
