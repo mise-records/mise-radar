@@ -1,5 +1,47 @@
 [
   {
+    "id": "db00ca11-7b34-d09d-578d-1af75b081c07",
+    "ts": "2026-12-04T13:44:09.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "7cb941f1-43f3-8179-e59b-d57c3a7a3f8c",
+    "ts": "2026-12-04T13:43:25.699Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "Joyeux Noël à toi mon cœur"
+  },
+  {
+    "id": "5fa90fc5-f1b4-4f16-e165-962cfa02176c",
+    "ts": "2026-12-04T13:42:37.120Z",
+    "ch": "attitudefranco",
+    "artists": "Roch Voisine",
+    "title": "Darlin' (1990)"
+  },
+  {
+    "id": "0e5c541e-8200-3e8a-03cb-cbd907aa061c",
+    "ts": "2026-12-04T13:39:46.834Z",
+    "ch": "attitudefranco",
+    "artists": "FEMMES DE TÊTES ET DE CŒURS",
+    "title": "METSHETIEK"
+  },
+  {
+    "id": "7612a64e-708f-76b0-4c37-14ca98f5f977",
+    "ts": "2026-12-04T13:39:39.879Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
+    "id": "46017595-a87d-be20-f27f-caf8eb384538",
+    "ts": "2026-12-04T13:39:18.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
     "id": "723124e4-d052-cf3f-fd5d-7c7014501495",
     "ts": "2026-12-04T13:36:51.977Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Scott",
     "title": "Woodstock"
-  },
-  {
-    "id": "fc822e07-4a94-24ae-8bb4-810b65c6ca8d",
-    "ts": "2026-12-03T18:55:02.329Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Jaloux"
-  },
-  {
-    "id": "d77ad522-cdf8-900e-20fc-6c0a885aa096",
-    "ts": "2026-12-03T18:54:46.311Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "168be17e-6514-72e9-5be2-df5c74d59a4f",
-    "ts": "2026-12-03T18:53:41.994Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Des Cellules qui Brulent (feat. Roach Squad)"
-  },
-  {
-    "id": "33ba0ad1-0d7e-4dc5-b22a-30fa0596cc3b",
-    "ts": "2026-12-03T18:52:15.475Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "ad4d0c75-cbf2-16a0-5b5f-4a7c7a7cebdc",
-    "ts": "2026-12-03T18:52:06.667Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "669adaf8-510c-8265-c353-961ad2174ebb",
-    "ts": "2026-12-03T18:51:13.356Z",
-    "ch": "attitudefranco",
-    "artists": "Eileen",
-    "title": "Ces bottes sont faites pour marcher (1966)"
   }
 ]
