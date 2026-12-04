@@ -1,5 +1,47 @@
 [
   {
+    "id": "284222ac-68e2-1bd3-ce3b-522da18ca2e6",
+    "ts": "2026-12-04T16:04:55.759Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "fe8b6851-a99d-8d3f-e987-540e4173d389",
+    "ts": "2026-12-04T16:03:19.131Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
+    "id": "53172b08-3a99-8609-1d4f-5d04836349b6",
+    "ts": "2026-12-04T16:02:58.100Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "d0824e4c-c49d-219c-be97-195d10aa9b43",
+    "ts": "2026-12-04T16:00:50.235Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Fluorescents"
+  },
+  {
+    "id": "1d999a19-f3b0-024f-fea3-7215c8b364cc",
+    "ts": "2026-12-04T15:59:41.916Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "6ee9c6a6-9a76-7475-df44-e6b297767810",
+    "ts": "2026-12-04T15:59:30.987Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
     "id": "64b6ca35-683a-5b50-1708-44d1d4cf5da2",
     "ts": "2026-12-04T15:57:40.371Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Corridor",
     "title": "Domino"
-  },
-  {
-    "id": "908e61b0-e5d3-b3a9-bbd9-12e8fb9d2199",
-    "ts": "2026-12-03T21:21:03.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le teint de Linda (1999)"
-  },
-  {
-    "id": "12d0e68b-6d71-89fd-b671-b3ca90eef98d",
-    "ts": "2026-12-03T21:19:13.561Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
-  },
-  {
-    "id": "9ab5a7f1-4ca6-12b9-7e7e-e6e379145b6a",
-    "ts": "2026-12-03T21:18:38.342Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "669a9be2-ce76-227a-65aa-72f3f9efb29b",
-    "ts": "2026-12-03T21:16:35.105Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "8e4adae0-1b4f-2e6b-0f2d-a72af7f39673",
-    "ts": "2026-12-03T21:16:00.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Un chateau de sable (1989)"
-  },
-  {
-    "id": "47337d40-d65a-208e-36c5-c9b54d4e38fd",
-    "ts": "2026-12-03T21:15:33.026Z",
-    "ch": "attitudefranco",
-    "artists": "Claudia Bouvette, Sophia Bel",
-    "title": "First Date (Version francaise)"
   }
 ]
