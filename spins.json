@@ -1,5 +1,33 @@
 [
   {
+    "id": "92a9e22e-452e-6de9-60cb-943a5eafa161",
+    "ts": "2026-12-04T16:13:19.380Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Remora"
+  },
+  {
+    "id": "d2409442-fb4e-6d54-6dc6-686651e58e09",
+    "ts": "2026-12-04T16:12:16.204Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "cd89144f-2f12-2e7f-a885-32c6a0f1703e",
+    "ts": "2026-12-04T16:11:24.187Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Marine marchande (2015)"
+  },
+  {
+    "id": "6a0d726f-5a84-3b79-39f8-cf47b5014e1f",
+    "ts": "2026-12-04T16:09:33.958Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "47e45f4c-978a-c39b-362f-92886de003ce",
     "ts": "2026-12-04T16:08:46.582Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "3c631cc6-62ae-ff40-f33a-c101147e440e",
-    "ts": "2026-12-03T21:30:48.379Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "7514fa6b-a34f-8731-3eb7-e1768eecd269",
-    "ts": "2026-12-03T21:30:36.554Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "b6dc04ef-0c66-6b47-0636-a02d417bd355",
-    "ts": "2026-12-03T21:27:35.677Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "a6098b88-f053-1732-c154-95d8a9cd0343",
-    "ts": "2026-12-03T21:26:44.934Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
   }
 ]
