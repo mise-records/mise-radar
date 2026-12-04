@@ -1,5 +1,26 @@
 [
   {
+    "id": "5d962d30-80df-c806-bd51-49f35972252b",
+    "ts": "2026-12-04T23:42:10.628Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Le mépris"
+  },
+  {
+    "id": "7fefcb03-686d-6d25-576a-fd100ec23e77",
+    "ts": "2026-12-04T23:42:00.167Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "b272dd98-8dc5-1ae4-aac2-815c638bd396",
+    "ts": "2026-12-04T23:41:35.708Z",
+    "ch": "influencefranco",
+    "artists": "Plame OKT",
+    "title": "RAISONS"
+  },
+  {
     "id": "9fff1a07-2c88-dd20-f461-ac5ca28b6353",
     "ts": "2026-12-04T23:39:28.165Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Martine St-Clair",
     "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "2c3792a1-1019-28ac-ab66-e548a74f264c",
-    "ts": "2026-12-04T05:00:03.110Z",
-    "ch": "attitudefranco",
-    "artists": "Rosegaze",
-    "title": "Rosegaze"
-  },
-  {
-    "id": "1a53e18c-657d-1169-7c2d-daf5fa274653",
-    "ts": "2026-12-04T04:59:57.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "27594d4a-d2b7-74dd-f797-afa2f8643700",
-    "ts": "2026-12-04T04:57:34.227Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
   }
 ]
