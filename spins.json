@@ -1,5 +1,47 @@
 [
   {
+    "id": "0abd089b-36a4-28fc-5ef0-b6785c5b874d",
+    "ts": "2026-12-04T01:14:24.850Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "eb301c19-bdcc-bbd1-7bd9-68a38be192bb",
+    "ts": "2026-12-04T01:13:57.861Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "f68a56e7-b8c1-89ae-8323-6508b7ccfb2f",
+    "ts": "2026-12-04T01:12:40.297Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
+    "id": "58fd9afb-63e3-3dd3-44f1-ecb6e1ce19ce",
+    "ts": "2026-12-04T01:11:26.965Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "053b9a13-96ac-3f94-189b-e66793945668",
+    "ts": "2026-12-04T01:10:39.138Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "2e8f1736-45f6-e3fb-884c-3d66e836dbb2",
+    "ts": "2026-12-04T01:09:34.232Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Nuit Magique"
+  },
+  {
     "id": "bbad6fdc-a14f-6ecf-8e86-b6ccb0065002",
     "ts": "2026-12-04T01:08:41.329Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "4f9923f6-45b0-6ca7-4d09-167789c68036",
-    "ts": "2026-12-03T06:27:25.916Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Le scarabée (1996)"
-  },
-  {
-    "id": "4aaa2f02-6955-1cbd-e6fa-f75c6d9c4a36",
-    "ts": "2026-12-03T06:26:33.405Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "072132cd-c2e8-09cc-ccb7-84946d0130b5",
-    "ts": "2026-12-03T06:25:23.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
-  },
-  {
-    "id": "5e6077a4-1d37-f307-3d45-42217ade5e52",
-    "ts": "2026-12-03T06:24:03.622Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "La bataille"
-  },
-  {
-    "id": "463a9550-43cb-6c2f-5fe9-88d0b55f0a79",
-    "ts": "2026-12-03T06:22:48.494Z",
-    "ch": "influencefranco",
-    "artists": "Bibi Club",
-    "title": "La Nuit"
-  },
-  {
-    "id": "cfa4214b-12a0-b046-8c46-8888443ad757",
-    "ts": "2026-12-03T06:21:21.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
   }
 ]
