@@ -1,0 +1,44 @@
+name: cibl-test
+on:
+  push:
+    paths: ['.github/workflows/cibl-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: probe
+        run: |
+          cat > p.py <<'PY'
+          import urllib.request, time, re
+          U = 'https://stream2.statsradio.com/8106/stream'
+          out = []
+          def meta(n):
+              r = urllib.request.urlopen(urllib.request.Request(U, headers={'Icy-MetaData': '1', 'User-Agent': 'VLC/3.0'}), timeout=20)
+              h = {k.lower(): v for k, v in r.headers.items()}
+              out.append('HEADERS ' + repr({k: v for k, v in h.items() if k.startswith('icy') or k in ('content-type', 'server')}))
+              mi = int(h.get('icy-metaint', 0))
+              if not mi:
+                  out.append('NO icy-metaint'); return
+              for i in range(n):
+                  r.read(mi); l = r.read(1)[0] * 16
+                  if l: out.append(time.strftime('%H:%M:%S') + ' META ' + r.read(l).rstrip(b'\0').decode('utf-8', 'replace'))
+          try: meta(40)
+          except Exception as e: out.append('STREAM ERR ' + repr(e))
+          for p in ['/8106/currentsong', '/8106/7.html', '/8106/stats', '/8106/status-json.xsl', '/status-json.xsl', '/8106/played.html']:
+              try:
+                  b = urllib.request.urlopen(urllib.request.Request('https://stream2.statsradio.com' + p, headers={'User-Agent': 'Mozilla/5.0'}), timeout=10).read(1500)
+                  out.append('URL ' + p + ' OK ' + re.sub(r'\s+', ' ', b.decode('utf-8', 'replace'))[:600])
+              except Exception as e: out.append('URL ' + p + ' ERR ' + repr(e)[:150])
+          open('cibl-test.txt', 'w').write('\n'.join(out) + '\n')
+          PY
+          python3 p.py
+          cat cibl-test.txt
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          git add cibl-test.txt
+          git commit -m cibl-test
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
