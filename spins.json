@@ -1,5 +1,33 @@
 [
   {
+    "id": "bbad6fdc-a14f-6ecf-8e86-b6ccb0065002",
+    "ts": "2026-12-04T01:08:41.329Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "5878286a-e03e-46f7-3d06-7a0d720c4b7a",
+    "ts": "2026-12-04T01:06:57.256Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
+    "id": "6244b579-a299-93c9-cc5a-f94badd23819",
+    "ts": "2026-12-04T01:06:05.841Z",
+    "ch": "influencefranco",
+    "artists": "Marie-France Lantin",
+    "title": "Enfin"
+  },
+  {
+    "id": "8edb123e-085d-5d08-6ffc-c5babf258367",
+    "ts": "2026-12-04T01:04:43.678Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
     "id": "12a7dad1-3d45-dcf3-3499-a7f2293c930e",
     "ts": "2026-12-04T01:02:46.227Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "6e0cb5bd-72e4-5666-21d2-3dbb8ef4ada4",
-    "ts": "2026-12-03T06:20:23.936Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "9c8c369a-af3a-6f16-03be-87d98c9979c2",
-    "ts": "2026-12-03T06:01:19.716Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "9a50ac53-12cb-6f34-ec6c-492d1ca4ddb4",
-    "ts": "2026-12-03T06:00:45.045Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Juste pour toi (Live chez Moune)"
-  },
-  {
-    "id": "74618f9c-dd4b-b7b3-86bb-87c66c904701",
-    "ts": "2026-12-03T05:59:51.335Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
   }
 ]
