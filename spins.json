@@ -1,5 +1,40 @@
 [
   {
+    "id": "e0c572f6-6705-1777-dd83-87fd8cdb082e",
+    "ts": "2026-12-04T11:59:37.555Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "6a37ebd1-3e5e-d5b0-0509-868f3ae5acbc",
+    "ts": "2026-12-04T11:57:36.277Z",
+    "ch": "attitudefranco",
+    "artists": "Suzie Mc Lelove",
+    "title": "Mon Big Bang"
+  },
+  {
+    "id": "906393d0-3cd5-188b-54f9-b1394041565f",
+    "ts": "2026-12-04T11:57:00.068Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "For me, for me, formidable (1964)"
+  },
+  {
+    "id": "0b613a5c-bd90-aa5d-0454-58680396921b",
+    "ts": "2026-12-04T11:55:14.875Z",
+    "ch": "influencefranco",
+    "artists": "Imposs & Tina Leon",
+    "title": "Lumiere"
+  },
+  {
+    "id": "754d6794-d446-a780-07cd-2d0cb80e4ec2",
+    "ts": "2026-12-04T11:54:37.813Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
     "id": "499bf7c9-5d1b-9ac6-0703-efdef363c55d",
     "ts": "2026-12-04T11:52:34.626Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cath Darbouze et Rose Adam",
     "title": "Soulagée"
-  },
-  {
-    "id": "03e605ea-3197-560d-526b-ce557fbbc418",
-    "ts": "2026-12-03T17:09:34.652Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "ddd2289b-35a6-5041-edaf-359e1e2bde10",
-    "ts": "2026-12-03T17:09:12.500Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "c9958ce9-05d5-1d16-67a3-972002870dce",
-    "ts": "2026-12-03T17:08:24.467Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "b129a78d-40a0-db19-8fab-861848e01c1e",
-    "ts": "2026-12-03T17:06:11.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "acc0ce3b-0771-90cb-aa8a-fc44422e87ec",
-    "ts": "2026-12-03T17:06:09.314Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
   }
 ]
