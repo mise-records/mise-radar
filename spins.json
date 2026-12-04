@@ -1,5 +1,40 @@
 [
   {
+    "id": "01045093-9ed4-d47d-bcb5-d741e97167a1",
+    "ts": "2026-12-04T17:49:33.345Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "5c803343-0c9f-b46a-9aa9-2e988c66bfad",
+    "ts": "2026-12-04T17:49:32.474Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Eh Oh!"
+  },
+  {
+    "id": "b519f7cc-0583-4000-8e1f-dc90f270bd28",
+    "ts": "2026-12-04T17:47:41.011Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "2a071b3d-ceee-97c7-adb1-4d3dd12c2e8e",
+    "ts": "2026-12-04T17:46:25.719Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "f537d24d-7fe3-e31b-da98-f970b480db2b",
+    "ts": "2026-12-04T17:45:08.088Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
     "id": "736833a6-231f-16e4-27a7-d5bb8bccdf60",
     "ts": "2026-12-04T17:43:17.389Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "1990 (1990)"
-  },
-  {
-    "id": "a052d469-6bf8-0e54-56d8-2cab620f9bdf",
-    "ts": "2026-12-03T23:03:56.150Z",
-    "ch": "influencefranco",
-    "artists": "Andrean Lindsay et Luc Delarochellière",
-    "title": "Toi pour mon Noël"
-  },
-  {
-    "id": "443f3fa4-8ec0-457c-7247-17cad091baf2",
-    "ts": "2026-12-03T23:03:50.733Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "917ecaea-7f21-a391-a986-b723c3c13d5b",
-    "ts": "2026-12-03T23:02:39.169Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "J'irai ou tu iras (1995)"
-  },
-  {
-    "id": "50826668-d0e0-84e7-b87d-2e6895c83a19",
-    "ts": "2026-12-03T23:00:21.934Z",
-    "ch": "influencefranco",
-    "artists": "DM SANINGA",
-    "title": "SANS EFFORT"
-  },
-  {
-    "id": "94629ae9-ea81-2896-48d2-fd85fa0e3911",
-    "ts": "2026-12-03T23:00:19.671Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Concentration"
   }
 ]
