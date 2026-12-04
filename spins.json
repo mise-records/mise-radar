@@ -1,5 +1,47 @@
 [
   {
+    "id": "b62faabe-5391-5069-64cd-21b47d1bd400",
+    "ts": "2026-12-04T13:29:00.446Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Pate chinois"
+  },
+  {
+    "id": "e2ad7845-ce0f-a528-6b90-3b2dbc4bb973",
+    "ts": "2026-12-04T13:27:54.447Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "d575bddc-6049-e595-3ac9-fcb43c5c8a18",
+    "ts": "2026-12-04T13:27:53.331Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "d1edd85c-fdca-fa40-07cf-061ca24bf465",
+    "ts": "2026-12-04T13:25:59.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Desmarets",
+    "title": "Les petites croix"
+  },
+  {
+    "id": "dd746446-5089-8a5a-2977-0d7ad8092ab7",
+    "ts": "2026-12-04T13:25:25.943Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Couleur peau (Your Next Token Asian Friend)"
+  },
+  {
+    "id": "42b21239-67df-9f09-8266-a37a149b2d04",
+    "ts": "2026-12-04T13:24:41.983Z",
+    "ch": "influencefranco",
+    "artists": "jgamalielz, Greezy",
+    "title": "Vaisseau"
+  },
+  {
     "id": "3bc27b66-d8dc-20f7-89e0-e53a547142ae",
     "ts": "2026-12-04T13:22:17.928Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Statzz",
     "title": "Noel Encore"
-  },
-  {
-    "id": "674a89f0-62e6-1813-5523-fd464ccd029e",
-    "ts": "2026-12-03T18:40:43.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "06501611-82c1-57b6-f213-097974c7e06f",
-    "ts": "2026-12-03T18:40:23.708Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "0aa85b58-da9a-41b8-89b3-c8173928c185",
-    "ts": "2026-12-03T18:38:04.626Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "3d7adfef-2022-dd3d-fd7b-54cd0ace06e3",
-    "ts": "2026-12-03T18:37:57.954Z",
-    "ch": "attitudefranco",
-    "artists": "Zoey Daferuru",
-    "title": "Danser autour du sapin vert"
-  },
-  {
-    "id": "8813ea9c-297f-88b2-2737-53c3612bdf90",
-    "ts": "2026-12-03T18:36:13.862Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "aa898277-abe2-5ec5-ad25-77a909e467ff",
-    "ts": "2026-12-03T18:34:35.424Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
   }
 ]
