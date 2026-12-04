@@ -1,5 +1,33 @@
 [
   {
+    "id": "05b2ad62-048b-a062-6eb6-5d74bdb7a1c1",
+    "ts": "2026-12-04T17:11:41.073Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "03c6bed6-d782-f568-6cef-b26ce6b5fb50",
+    "ts": "2026-12-04T17:11:03.722Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "892c3d1e-5e01-4236-0ee6-4b7af9085ed2",
+    "ts": "2026-12-04T17:10:49.352Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
+    "id": "2734e020-cda6-125e-ff5e-ddb7bd84acaa",
+    "ts": "2026-12-04T17:10:01.072Z",
+    "ch": "influencefranco",
+    "artists": "Sorai",
+    "title": "LATENIGHTSNACK"
+  },
+  {
     "id": "367b3c81-2d31-c8cf-1b77-b6a7e0ae9f93",
     "ts": "2026-12-04T17:07:50.816Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "59ba96ec-ce06-c09d-8398-9e50b5913941",
-    "ts": "2026-12-03T22:29:18.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "8aa16db0-d902-d175-c36a-dc4335453b14",
-    "ts": "2026-12-03T22:29:06.151Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Le bonheur"
-  },
-  {
-    "id": "daa48ccc-ac82-0f71-9e60-5a959cfcb36f",
-    "ts": "2026-12-03T22:29:03.617Z",
-    "ch": "influencefranco",
-    "artists": "Marieme & Souldia",
-    "title": "Bruler les ponts"
-  },
-  {
-    "id": "555d1121-6cac-9e18-83dc-9b633fa6dad4",
-    "ts": "2026-12-03T22:26:07.670Z",
-    "ch": "lestubesfranco",
-    "artists": "TIBZ",
-    "title": "Nation"
   }
 ]
