@@ -1,5 +1,26 @@
 [
   {
+    "id": "6c9861e4-009a-be1c-e0e4-dd661d6f9d44",
+    "ts": "2026-12-04T04:02:29.661Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "f5f3dc4b-55ae-bd71-facf-f3a2a69aa915",
+    "ts": "2026-12-04T04:02:25.668Z",
+    "ch": "attitudefranco",
+    "artists": "Julie Aube",
+    "title": "Le temps des mures"
+  },
+  {
+    "id": "f6136903-ddb7-f7d0-65ca-5dc14c15f09e",
+    "ts": "2026-12-04T04:00:58.815Z",
+    "ch": "influencefranco",
+    "artists": "Litige",
+    "title": "Tu dates"
+  },
+  {
     "id": "63e193b0-2830-5c42-597b-d58644670d6f",
     "ts": "2026-12-04T03:58:03.167Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Stéphanie Boulay",
     "title": "On s'haïssait pas"
-  },
-  {
-    "id": "9862bc49-da06-7a7a-10de-da20c3e75f8a",
-    "ts": "2026-12-03T09:18:34.501Z",
-    "ch": "influencefranco",
-    "artists": "Thx4Crying, Yoa & Safia Nolin",
-    "title": "Bizarre"
-  },
-  {
-    "id": "0225a0f6-cb78-6417-45ab-cf7bbf9aa577",
-    "ts": "2026-12-03T09:16:21.118Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "af93fa72-d695-79d6-8023-4a668db0bd86",
-    "ts": "2026-12-03T09:16:17.974Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
   }
 ]
