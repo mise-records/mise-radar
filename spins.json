@@ -1,5 +1,33 @@
 [
   {
+    "id": "4d3f0736-0963-b90f-bd1a-b21820aa169c",
+    "ts": "2026-12-04T06:42:01.536Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
+    "id": "10c269a4-5321-e4ad-2eba-779743cc113c",
+    "ts": "2026-12-04T06:41:35.667Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc' Serge & Anonymus",
+    "title": "Redoubler"
+  },
+  {
+    "id": "a04956e3-bd75-f69b-bb7e-eef403751493",
+    "ts": "2026-12-04T06:41:06.124Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "f477107b-e536-588f-486f-3462f65fc647",
+    "ts": "2026-12-04T06:39:20.939Z",
+    "ch": "attitudefranco",
+    "artists": "The Matchup",
+    "title": "Aimes-tu la vie"
+  },
+  {
     "id": "981ed62e-b204-4146-bf2e-bd6599392b31",
     "ts": "2026-12-04T06:37:55.487Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Bertrand",
     "title": "Un air d'ete (1983)"
-  },
-  {
-    "id": "1b7f908f-fd0b-831c-39ac-70b69999ce67",
-    "ts": "2026-12-03T11:50:52.745Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "118551a7-2818-53b6-eb13-80d00e88467f",
-    "ts": "2026-12-03T11:50:44.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "4f576725-3437-0186-aa09-770c3eca4d70",
-    "ts": "2026-12-03T11:48:26.673Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "69eddab9-6a0a-2d86-5361-bbaa73bd29b7",
-    "ts": "2026-12-03T11:48:18.204Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
   }
 ]
