@@ -1,5 +1,26 @@
 [
   {
+    "id": "3d50708a-54dc-ab5c-8fe0-ad9c2a33ab78",
+    "ts": "2026-12-04T14:17:26.843Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "de213ce6-12e6-cb5f-cf9f-de8a02110414",
+    "ts": "2026-12-04T14:17:01.919Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Betta Lemme",
+    "title": "Dance With the Sun (Ole Ole)"
+  },
+  {
+    "id": "112009d6-5cc9-8a44-96ee-80494b14a44f",
+    "ts": "2026-12-04T14:15:06.243Z",
+    "ch": "attitudefranco",
+    "artists": "Claude Dubois",
+    "title": "Si dieu existe (1986)"
+  },
+  {
     "id": "23a498e2-66c1-f025-df5f-839e5c1aa8dc",
     "ts": "2026-12-04T14:14:04.489Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Tchiki Boum (1985)"
-  },
-  {
-    "id": "9555e964-f0a3-85e6-2c64-6c7755d564f9",
-    "ts": "2026-12-03T19:29:06.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "c6fd4f33-f239-5730-b369-62d3d5a18bf3",
-    "ts": "2026-12-03T19:28:46.374Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
-  },
-  {
-    "id": "b9efc958-9156-8764-d0b0-9afc7d10d63a",
-    "ts": "2026-12-03T19:28:34.641Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
   }
 ]
