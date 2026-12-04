@@ -1,5 +1,33 @@
 [
   {
+    "id": "7cb0bd50-05b7-2280-54f9-dab182f6e3ee",
+    "ts": "2026-12-04T19:38:36.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
+    "id": "d7c2ccd5-8102-5a89-9244-ce1cb226c834",
+    "ts": "2026-12-04T19:36:29.265Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
+    "id": "4e660c71-2538-ea00-af32-fd6fed62dc52",
+    "ts": "2026-12-04T19:36:07.163Z",
+    "ch": "attitudefranco",
+    "artists": "Genevieve Legault",
+    "title": "Toune De Noel"
+  },
+  {
+    "id": "29bb57bd-6e99-c0e4-9946-b008c7d24077",
+    "ts": "2026-12-04T19:35:14.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
     "id": "8993bf51-0363-69c0-af72-6aa808a9de09",
     "ts": "2026-12-04T19:33:33.071Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro Chino, Enomis",
     "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "3bddb467-7f5e-4b6f-d285-a2290a4a10ba",
-    "ts": "2026-12-04T00:54:59.156Z",
-    "ch": "attitudefranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "7c8e7ed5-8199-c04a-387b-8f39d52b8e28",
-    "ts": "2026-12-04T00:53:02.195Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "f17d9753-4d0a-adb6-735b-97f4feef1c95",
-    "ts": "2026-12-04T00:52:37.572Z",
-    "ch": "influencefranco",
-    "artists": "Izzy-S, Shreez",
-    "title": "Merite"
-  },
-  {
-    "id": "e5b8cb3f-8766-1058-1e51-10ca86a6a2e8",
-    "ts": "2026-12-04T00:51:32.531Z",
-    "ch": "attitudefranco",
-    "artists": "Orloge Simard",
-    "title": "Casino"
   }
 ]
