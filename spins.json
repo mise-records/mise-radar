@@ -1,5 +1,40 @@
 [
   {
+    "id": "1bce8494-e6d0-cea0-76d9-a8e7f8baa647",
+    "ts": "2026-12-04T11:50:01.330Z",
+    "ch": "influencefranco",
+    "artists": "Luis Clavis",
+    "title": "Courtside"
+  },
+  {
+    "id": "7d41fd44-51ed-702b-9d86-1f2a5df59503",
+    "ts": "2026-12-04T11:47:45.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "c0de3218-c5dc-52cd-89cb-c89c318a825a",
+    "ts": "2026-12-04T11:46:48.797Z",
+    "ch": "influencefranco",
+    "artists": "kinji00 & lb66",
+    "title": "Le love c'est ce que je chase"
+  },
+  {
+    "id": "253ec184-f00b-424b-3bb5-07fb88f3be29",
+    "ts": "2026-12-04T11:46:38.741Z",
+    "ch": "attitudefranco",
+    "artists": "Pied Léger",
+    "title": "Reine des papillons"
+  },
+  {
+    "id": "f63f595d-11da-f1e6-ef01-b99c80fb4564",
+    "ts": "2026-12-04T11:44:32.689Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "971ee51c-ba67-aa22-31e3-7f9d8c03d6d7",
     "ts": "2026-12-04T11:43:18.247Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Claude",
     "title": "Tu trouveras la paix dans ton coeur"
-  },
-  {
-    "id": "bc934e0d-b465-7a7b-203a-4f17293838d5",
-    "ts": "2026-12-03T17:01:10.368Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "bf004dad-7707-06d6-3c08-14b338c0ddb2",
-    "ts": "2026-12-03T17:00:20.604Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Nouveau niveau (feat. Lost)"
-  },
-  {
-    "id": "1c2037a5-d4e0-6293-084f-3d85befe13eb",
-    "ts": "2026-12-03T16:59:58.476Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "2e6eb835-6411-9db5-f444-51275cb9a60a",
-    "ts": "2026-12-03T16:59:02.604Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "4d6f0e74-f13e-7053-415b-2129df2c3559",
-    "ts": "2026-12-03T16:56:45.579Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
   }
 ]
