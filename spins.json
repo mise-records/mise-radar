@@ -1,5 +1,47 @@
 [
   {
+    "id": "75076f9e-ef37-247d-d281-fc20af071072",
+    "ts": "2026-12-04T11:09:21.744Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "8b5908af-146e-9c2e-10ee-1286abce2857",
+    "ts": "2026-12-04T11:08:11.391Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Je sais, je sais (1990)"
+  },
+  {
+    "id": "55378886-d590-0878-69e7-2d347af1ae1f",
+    "ts": "2026-12-04T11:07:30.801Z",
+    "ch": "attitudefranco",
+    "artists": "Flot",
+    "title": "Fuir"
+  },
+  {
+    "id": "33252ee5-6875-92a3-ae9e-6da57c04e06c",
+    "ts": "2026-12-04T11:05:21.905Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
+    "id": "9d1a153c-2459-a1b3-4ce9-540bf96c0850",
+    "ts": "2026-12-04T11:03:58.391Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "c75d4d4f-ce9a-60e0-1fd9-f574c96f2d87",
+    "ts": "2026-12-04T11:03:50.988Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
     "id": "2e412c07-0c2b-6fcd-bd69-8c21b48694db",
     "ts": "2026-12-04T11:02:42.978Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Classe Moyenne",
     "title": "Autour du feu"
-  },
-  {
-    "id": "74fb78b6-1f4d-3b48-3f9e-2892a2d3dcf0",
-    "ts": "2026-12-03T16:20:54.344Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "99c3c64b-d4ad-86fe-70be-5a6cacebb5f8",
-    "ts": "2026-12-03T16:19:07.301Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "c474548b-56ba-d746-b9fc-2764c26db9a1",
-    "ts": "2026-12-03T16:18:41.107Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "c8eb329c-85d5-37a5-6ca6-fe5bc3500b6f",
-    "ts": "2026-12-03T16:17:06.422Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "904da0fa-5b05-78a4-a373-3e81b94730b6",
-    "ts": "2026-12-03T16:16:19.656Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leclerc",
-    "title": "Tangerine"
-  },
-  {
-    "id": "f5c3e133-3472-03b1-d552-12de18c09566",
-    "ts": "2026-12-03T16:16:02.751Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
   }
 ]
