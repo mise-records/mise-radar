@@ -1,5 +1,33 @@
 [
   {
+    "id": "50b8354c-c65e-b400-1331-a64fac55f190",
+    "ts": "2026-12-04T15:48:38.302Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "7060fe3a-5729-ec8a-2ed6-9f6b36906a17",
+    "ts": "2026-12-04T15:48:12.273Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
+    "id": "47e387e4-f709-2cfb-4ca5-4e71613ce4cc",
+    "ts": "2026-12-04T15:47:37.824Z",
+    "ch": "attitudefranco",
+    "artists": "Mélina Lequy",
+    "title": "Sous la neige"
+  },
+  {
+    "id": "8cd3afa2-bc61-94cd-4464-71d01d873837",
+    "ts": "2026-12-04T15:45:45.693Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
     "id": "f2f8983e-65a9-0282-e66c-5cc75bdf10d2",
     "ts": "2026-12-04T15:45:02.588Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thomas Fersen",
     "title": "Deux pieds (2003)"
-  },
-  {
-    "id": "07febd61-025b-2a8b-e017-92931fb6d5ea",
-    "ts": "2026-12-03T21:04:41.697Z",
-    "ch": "influencefranco",
-    "artists": "Kristine St-Pierre et Justin Lacroix",
-    "title": "Ma commande de Noel"
-  },
-  {
-    "id": "85acbaab-b4ea-7461-4046-d32269bd5505",
-    "ts": "2026-12-03T21:04:06.191Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "57a79aac-c4a8-8db5-f53a-a3248887562c",
-    "ts": "2026-12-03T21:03:40.314Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "6c35c342-9e5f-9ac1-b1f7-a26cd0a1790e",
-    "ts": "2026-12-03T21:01:46.793Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
