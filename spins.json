@@ -1,5 +1,54 @@
 [
   {
+    "id": "2d099542-2c30-8a9e-4e5f-59fae49a51ea",
+    "ts": "2026-12-04T01:44:53.694Z",
+    "ch": "influencefranco",
+    "artists": "Allen B.",
+    "title": "Pour la vie"
+  },
+  {
+    "id": "fb1a700a-6f1d-c6fd-defd-155b48521ab6",
+    "ts": "2026-12-04T01:43:46.063Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "ada5b45d-8b39-033d-1803-e1a631f6afa3",
+    "ts": "2026-12-04T01:42:50.384Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Fais-moi Confiance"
+  },
+  {
+    "id": "e626da8c-b8ba-98cc-c556-773ad6cdaf0b",
+    "ts": "2026-12-04T01:42:35.988Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "dd8295ef-442a-2c7d-be85-47a81d7aaa61",
+    "ts": "2026-12-04T01:40:32.511Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Comment Te Dire"
+  },
+  {
+    "id": "c8381737-f929-97c6-945d-ac8cb09a7674",
+    "ts": "2026-12-04T01:40:08.697Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
+    "id": "8875c6a5-46c2-04ae-36cc-547b59c95cb9",
+    "ts": "2026-12-04T01:39:07.002Z",
+    "ch": "attitudefranco",
+    "artists": "de Melissa Ouimet",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "6d50ece4-f4d3-54ac-9d35-941f37258926",
     "ts": "2026-12-04T01:38:28.439Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Fievre",
     "title": "Medusa (feat. Narcisse)"
-  },
-  {
-    "id": "7e3a177f-a3ae-b57f-2726-9584ea5aa607",
-    "ts": "2026-12-03T06:58:18.783Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "2a662581-cf67-7196-ad85-fc5e9082b860",
-    "ts": "2026-12-03T06:56:04.850Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "C'est comme ça"
-  },
-  {
-    "id": "c04428b8-a02f-401d-3757-2fc3fd14043d",
-    "ts": "2026-12-03T06:55:13.451Z",
-    "ch": "attitudefranco",
-    "artists": "Ressak",
-    "title": "D'autres galaxies"
-  },
-  {
-    "id": "a0130438-fcca-7589-941a-e8818e3c2dfe",
-    "ts": "2026-12-03T06:54:56.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "8d14a385-b944-2847-faa2-e629d4aa3308",
-    "ts": "2026-12-03T06:52:07.141Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo, Ramon Chicharron",
-    "title": "Apres la pluie"
-  },
-  {
-    "id": "be9094e6-26a0-a679-75b7-95df0e2246b2",
-    "ts": "2026-12-03T06:51:38.509Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie Spear",
-    "title": "Plus qu'une fable"
-  },
-  {
-    "id": "8e9853b8-3e81-8b8d-f2e0-7c92cb3e0ffa",
-    "ts": "2026-12-03T06:50:51.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
   }
 ]
