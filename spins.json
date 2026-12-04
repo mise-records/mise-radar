@@ -1,5 +1,47 @@
 [
   {
+    "id": "62ca5ecd-773e-2626-e06e-4e8b16bf3900",
+    "ts": "2026-12-04T05:49:42.988Z",
+    "ch": "attitudefranco",
+    "artists": "Pataugeoire",
+    "title": "Supermonkeyball"
+  },
+  {
+    "id": "953b24d9-a087-5860-44be-f25ebff4a38f",
+    "ts": "2026-12-04T05:49:20.537Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'arc",
+    "title": "Comme les garçons"
+  },
+  {
+    "id": "434ffab9-7cac-d9de-e79d-8d0a37321592",
+    "ts": "2026-12-04T05:48:58.222Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "e0ad6c07-fe7f-d88d-cec7-bf8ee9725f98",
+    "ts": "2026-12-04T05:46:57.835Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
+    "id": "f34dea31-6d72-59f2-0fc4-60cc0a0fee59",
+    "ts": "2026-12-04T05:46:42.522Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Camion",
+    "title": "Gros buck"
+  },
+  {
+    "id": "0f53d6c7-34ec-995b-d981-289c538bdad3",
+    "ts": "2026-12-04T05:45:35.520Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "b30a1755-da71-fd47-deb7-8edbe920b2a7",
     "ts": "2026-12-04T05:44:04.357Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "a7cec569-488c-cc13-70e3-2cd4ee6aff17",
-    "ts": "2026-12-03T11:01:12.070Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "ea39cc6c-b62f-ccbb-9def-796b12f47a8d",
-    "ts": "2026-12-03T11:00:27.507Z",
-    "ch": "influencefranco",
-    "artists": "Artiste du mois : Irdens Exantus",
-    "title": "SPACQ-AE & SiriusXM"
-  },
-  {
-    "id": "7d35ce4d-e45d-3865-8fce-31f34a004dc4",
-    "ts": "2026-12-03T10:59:58.873Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "394a3ef4-012b-3468-809b-ec3db8a8147f",
-    "ts": "2026-12-03T10:58:19.105Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "2eb0050d-ceb7-8f26-1d33-8fef7d57b94d",
-    "ts": "2026-12-03T10:56:50.686Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Tercel"
-  },
-  {
-    "id": "6177ba87-739c-b0df-7b92-95030f00b5c6",
-    "ts": "2026-12-03T10:56:24.213Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
   }
 ]
