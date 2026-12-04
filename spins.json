@@ -1,5 +1,40 @@
 [
   {
+    "id": "8cf36403-86a2-105d-20bf-d77b4cb0808a",
+    "ts": "2026-12-04T14:54:21.662Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
+    "id": "da53cb96-a450-fa54-8fb3-c0f6fadb5a55",
+    "ts": "2026-12-04T14:53:30.143Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "f3e95c9b-1674-224f-972a-2761c8556908",
+    "ts": "2026-12-04T14:51:08.319Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "0a7dc600-f7bf-6122-1aab-92d446687e5a",
+    "ts": "2026-12-04T14:50:10.273Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "7d1b4e2a-28c4-f51a-b73c-3783b3d95284",
+    "ts": "2026-12-04T14:50:08.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
     "id": "d0025532-c49f-011a-16fb-5da1cee130bb",
     "ts": "2026-12-04T14:48:36.773Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "53201386-88a5-d7d4-e3cf-f6d8c2727fad",
-    "ts": "2026-12-03T20:06:02.414Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bouche et FAB",
-    "title": "Noel sous les cocottiers"
-  },
-  {
-    "id": "595dd70e-d7d1-541a-f9a8-54789e04dc04",
-    "ts": "2026-12-03T20:03:46.034Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "fe4df127-b30e-4f14-f473-0e7154291c25",
-    "ts": "2026-12-03T20:02:08.025Z",
-    "ch": "influencefranco",
-    "artists": "Manu Militari",
-    "title": "Revelation"
-  },
-  {
-    "id": "338a6f34-1adb-3d33-9169-80d8a2d86c5f",
-    "ts": "2026-12-03T20:01:21.657Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "72d97e28-b153-6be9-85b4-d2040721b404",
-    "ts": "2026-12-03T20:00:31.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
