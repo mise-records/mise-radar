@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d9b7a76-459d-c9ee-2bc3-19d175d9306c",
+    "ts": "2026-12-04T19:50:42.529Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "d164397c-7e41-22e5-2653-b98d81d59d06",
+    "ts": "2026-12-04T19:49:37.525Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "790a161f-7865-a38a-fb73-23a09778046f",
+    "ts": "2026-12-04T19:49:17.578Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "efcf8de7-2f11-17e2-c3f4-1f920fdb045e",
     "ts": "2026-12-04T19:48:39.728Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Nuit Magique"
-  },
-  {
-    "id": "bbad6fdc-a14f-6ecf-8e86-b6ccb0065002",
-    "ts": "2026-12-04T01:08:41.329Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "5878286a-e03e-46f7-3d06-7a0d720c4b7a",
-    "ts": "2026-12-04T01:06:57.256Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Le repondeur (1998)"
-  },
-  {
-    "id": "6244b579-a299-93c9-cc5a-f94badd23819",
-    "ts": "2026-12-04T01:06:05.841Z",
-    "ch": "influencefranco",
-    "artists": "Marie-France Lantin",
-    "title": "Enfin"
   }
 ]
