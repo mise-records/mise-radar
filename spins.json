@@ -1,5 +1,33 @@
 [
   {
+    "id": "a3afe764-a384-40a8-422e-58c1ad8345ec",
+    "ts": "2026-12-04T18:13:53.597Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "On ne change pas (1998)"
+  },
+  {
+    "id": "3122f959-3e6a-5b3d-95e9-0e36bc5beb96",
+    "ts": "2026-12-04T18:12:09.016Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "9b79c1d7-4bbf-4c5c-68a0-908948470f34",
+    "ts": "2026-12-04T18:10:29.925Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "768b8039-e843-4663-2750-e19d75c5013a",
+    "ts": "2026-12-04T18:10:24.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
     "id": "3d74595c-665f-42c3-d2c2-5353928f1f8d",
     "ts": "2026-12-04T18:08:22.694Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "dfd6223b-26cf-64be-773b-95ecbbe9a8b6",
-    "ts": "2026-12-03T23:29:29.414Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Voyager (1998)"
-  },
-  {
-    "id": "f7d18b3d-0599-b2e8-5a16-f35d62a27735",
-    "ts": "2026-12-03T23:27:59.364Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "48be0ce9-8d9b-d6c1-7423-5f7353e1beed",
-    "ts": "2026-12-03T23:26:31.183Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "155d4818-aad0-4a5f-9a4f-d42a3a9a0da2",
-    "ts": "2026-12-03T23:25:37.361Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Y'a des matins (1990)"
   }
 ]
