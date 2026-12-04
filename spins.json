@@ -1,5 +1,40 @@
 [
   {
+    "id": "cb388dcc-0cec-b43e-7bcd-eb0c9753fbcd",
+    "ts": "2026-12-04T10:18:19.387Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "ddc98d30-e768-7c80-f3ba-a151c9f65199",
+    "ts": "2026-12-04T10:17:11.643Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
+    "id": "239c740c-59fa-37fd-0446-c9bbddad6c10",
+    "ts": "2026-12-04T10:16:48.923Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "1eb89e19-3e50-6c0f-e632-13c5dce5f558",
+    "ts": "2026-12-04T10:14:35.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "2bdce77f-51cc-4273-fa40-d34cc19b3c5a",
+    "ts": "2026-12-04T10:14:08.728Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
     "id": "80701358-b664-2261-49f9-99a00a2d0fb9",
     "ts": "2026-12-04T10:13:19.033Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Damso, Kalash",
     "title": "Alpha"
-  },
-  {
-    "id": "cf31f4d6-57c3-df3c-a1a7-5a3c0342139d",
-    "ts": "2026-12-03T15:30:20.457Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "6e54159f-32ab-f679-2742-655f5ba38e8d",
-    "ts": "2026-12-03T15:29:04.830Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "e3fc1d1b-6fc7-aec8-1f3d-87dce734e6ca",
-    "ts": "2026-12-03T15:28:00.477Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "2d1173cf-6c5b-d735-c42a-9d4ca1a4b27b",
-    "ts": "2026-12-03T15:26:19.105Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "b1de1be6-f312-709b-f75f-451e3c4a4f88",
-    "ts": "2026-12-03T15:26:00.438Z",
-    "ch": "attitudefranco",
-    "artists": "Makenzie",
-    "title": "Dans ma chambre d'echo"
   }
 ]
