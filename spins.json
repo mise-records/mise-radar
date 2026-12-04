@@ -1,5 +1,33 @@
 [
   {
+    "id": "2bf6012b-5e58-4d89-24b7-799d8eb34027",
+    "ts": "2026-12-04T03:08:11.352Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "ba3a8aa7-7ec9-8a4c-7fad-26f6c05ad8b8",
+    "ts": "2026-12-04T03:06:15.909Z",
+    "ch": "attitudefranco",
+    "artists": "Ponteix",
+    "title": "the way it is"
+  },
+  {
+    "id": "771bb216-b7b4-0443-6620-5b183872840a",
+    "ts": "2026-12-04T03:05:47.245Z",
+    "ch": "influencefranco",
+    "artists": "Hurch",
+    "title": "Balloon"
+  },
+  {
+    "id": "db8f3dd0-626a-d786-2ae2-45de654374e6",
+    "ts": "2026-12-04T03:05:08.540Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Tous les juke-box (1988)"
+  },
+  {
     "id": "96796b3c-5963-2662-2fab-2b8b703596e9",
     "ts": "2026-12-04T03:03:10.205Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia & Cupidon",
     "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "c26eda3f-9445-7335-6ef5-44b64d18e41c",
-    "ts": "2026-12-03T08:21:53.461Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "372e11d9-b388-9c13-f414-2cdd380b9f16",
-    "ts": "2026-12-03T08:19:12.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "aa232474-4680-0b9f-eb3f-21c4cd15b561",
-    "ts": "2026-12-03T08:18:54.286Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "6dfa16fd-3eeb-557f-e849-e05ba522d57b",
-    "ts": "2026-12-03T08:17:37.005Z",
-    "ch": "influencefranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
   }
 ]
