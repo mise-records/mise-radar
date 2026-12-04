@@ -1,5 +1,47 @@
 [
   {
+    "id": "f9803f27-14c4-c45c-e0ff-49149da9da51",
+    "ts": "2026-12-04T03:48:46.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "88bddb9e-8b97-ef58-0392-b5ee4f85bdfe",
+    "ts": "2026-12-04T03:47:31.745Z",
+    "ch": "influencefranco",
+    "artists": "Taktika",
+    "title": "Un ete chez nous (avec Manu) (2005)"
+  },
+  {
+    "id": "569d0cf2-1cdb-b6cd-8088-c466cce5c856",
+    "ts": "2026-12-04T03:46:40.504Z",
+    "ch": "attitudefranco",
+    "artists": "Armoire",
+    "title": "C'est de ma faute"
+  },
+  {
+    "id": "6befc857-d7ae-df42-7c59-362d5e5a1d59",
+    "ts": "2026-12-04T03:45:06.091Z",
+    "ch": "lestubesfranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "69e945b2-4389-6d2c-a39a-301c535a42be",
+    "ts": "2026-12-04T03:45:01.202Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Ecoute"
+  },
+  {
+    "id": "daf14f4e-3392-e644-77c1-ff9619971d99",
+    "ts": "2026-12-04T03:44:47.849Z",
+    "ch": "influencefranco",
+    "artists": "Elné Réel",
+    "title": "T'es pas ma soeur"
+  },
+  {
     "id": "b6519ad4-c0fd-2b8c-c2a8-13ef28723a8b",
     "ts": "2026-12-04T03:42:05.393Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Tomber (1990)"
-  },
-  {
-    "id": "f0f3689d-ddac-b51f-f5f1-23eadd597a59",
-    "ts": "2026-12-03T09:04:15.637Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "3ae4305a-1c0a-b04c-2bfa-8b13be69f34b",
-    "ts": "2026-12-03T09:01:57.349Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Je cours plus vite que toi"
-  },
-  {
-    "id": "22e99674-ede5-3fff-3e49-94ae61632d25",
-    "ts": "2026-12-03T09:01:33.640Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "1ffff082-8ed5-6ce5-c336-195625662bbc",
-    "ts": "2026-12-03T09:00:48.387Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "c48fc342-641a-cfd6-4a74-e9a7546a02e2",
-    "ts": "2026-12-03T08:57:44.355Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Ciel"
-  },
-  {
-    "id": "411b40d9-243b-5c5b-a09f-e3d18817cf00",
-    "ts": "2026-12-03T08:56:42.767Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
   }
 ]
