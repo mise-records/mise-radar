@@ -1,5 +1,33 @@
 [
   {
+    "id": "975541dd-9eaf-7b36-4040-37ed5dc77327",
+    "ts": "2026-12-04T12:43:12.059Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "2246432f-9fce-0671-5d50-df70b6a23a61",
+    "ts": "2026-12-04T12:42:46.039Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
+    "id": "2c0965bf-ab27-704c-305e-39505e8f63a1",
+    "ts": "2026-12-04T12:41:43.020Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "470387d2-ab12-9176-4189-8c812a40fc33",
+    "ts": "2026-12-04T12:40:10.283Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "048d8109-27de-fcfe-ab2e-4b693e057bdc",
     "ts": "2026-12-04T12:39:55.174Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sylvain Lelievre",
     "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "1eb89116-3539-f1f8-15ad-3cb002d2f5b5",
-    "ts": "2026-12-03T17:52:47.617Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "1485a122-9a42-43e6-e9d7-f71a4352a808",
-    "ts": "2026-12-03T17:52:31.500Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "dc1b2bf6-1553-9d29-0bb6-0e28730a68a6",
-    "ts": "2026-12-03T17:50:46.376Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "19df1481-a6c1-deda-3b3a-10ba61675b45",
-    "ts": "2026-12-03T17:50:23.020Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
   }
 ]
