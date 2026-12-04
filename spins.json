@@ -1,5 +1,33 @@
 [
   {
+    "id": "2dd38115-1821-ff14-3135-b00388eb9f3c",
+    "ts": "2026-12-04T10:09:15.402Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "bfc16f93-23ee-5df5-c490-b7fd8789af4f",
+    "ts": "2026-12-04T10:08:36.176Z",
+    "ch": "influencefranco",
+    "artists": "La Bronze",
+    "title": "Un feu, mes larmes, les armes"
+  },
+  {
+    "id": "41dd52e7-70f7-d97c-fe15-68a805c8a9b7",
+    "ts": "2026-12-04T10:06:54.229Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "ae6891fb-4bf1-c2d6-4608-e8147e4ae8cd",
+    "ts": "2026-12-04T10:05:52.288Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "2dcf1614-0ecc-c80d-1c55-1b36a389946c",
     "ts": "2026-12-04T10:05:01.121Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wahlee",
     "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "35930c8b-0a20-7c78-43da-402ba6cd6df5",
-    "ts": "2026-12-03T15:20:08.886Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "b1fb1263-a2bb-cdba-6542-56c0d3ba566c",
-    "ts": "2026-12-03T15:18:21.748Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "022d983e-c7b6-ff00-a585-f0adaba8fb7c",
-    "ts": "2026-12-03T15:17:40.239Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Tous les cris, les S.O.S (1987)"
-  },
-  {
-    "id": "a877c953-1110-b3aa-ee28-df1599139c39",
-    "ts": "2026-12-03T15:16:32.314Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
   }
 ]
