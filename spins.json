@@ -1,5 +1,26 @@
 [
   {
+    "id": "549d360d-e1f5-836d-369c-e467bdc014ff",
+    "ts": "2026-12-04T17:33:36.852Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "515f4da4-6176-9ebb-a7cb-867ba09667e4",
+    "ts": "2026-12-04T17:33:07.283Z",
+    "ch": "lestubesfranco",
+    "artists": "Enigma",
+    "title": "Sadeness (1991)"
+  },
+  {
+    "id": "e870116a-aada-401e-43c6-15af1ad3d143",
+    "ts": "2026-12-04T17:32:41.274Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Passion Poire"
+  },
+  {
     "id": "e4d175d8-3d22-f9da-a782-0f156b23cbe4",
     "ts": "2026-12-04T17:29:32.779Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "63fe020a-8308-5caf-92c5-9ba058d372ba",
-    "ts": "2026-12-03T22:49:17.692Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "30f43068-db60-d78d-5637-cd7496ff1fc0",
-    "ts": "2026-12-03T22:48:35.407Z",
-    "ch": "attitudefranco",
-    "artists": "Julien Clerc",
-    "title": "Coeur de rocker (1982)"
-  },
-  {
-    "id": "f504e7cf-fa55-35dd-6d88-38a93024347e",
-    "ts": "2026-12-03T22:48:30.649Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
   }
 ]
