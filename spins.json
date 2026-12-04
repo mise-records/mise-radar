@@ -1,5 +1,33 @@
 [
   {
+    "id": "42f1b33f-b5da-7168-6346-892c2878c391",
+    "ts": "2026-12-04T03:35:10.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "590b5d28-c0a2-3d55-c023-ced8da00532d",
+    "ts": "2026-12-04T03:32:24.545Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Spleen et Montreal (2004)"
+  },
+  {
+    "id": "37911914-99b0-5b15-4b86-ab0c8cf58f9d",
+    "ts": "2026-12-04T03:31:55.926Z",
+    "ch": "attitudefranco",
+    "artists": "Laymen Twaist",
+    "title": "Jeudi sans oxygene (1996)"
+  },
+  {
+    "id": "a3605ad8-23ea-6842-5e5a-549a4bb01d76",
+    "ts": "2026-12-04T03:31:03.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
     "id": "46cadf6e-8a99-f202-5ba1-edd9d67c504e",
     "ts": "2026-12-04T03:29:19.810Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Andrea Prochazka",
     "title": "Hotel Anonyme"
-  },
-  {
-    "id": "65665649-fc24-8739-fa07-80352d76479b",
-    "ts": "2026-12-03T08:47:57.521Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Fuego (feat. Souldia)"
-  },
-  {
-    "id": "3b998d86-291a-7055-94d1-a7bf65bbdf97",
-    "ts": "2026-12-03T08:46:13.179Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "ad0bb6e1-112b-18c0-97bc-686a97e671fd",
-    "ts": "2026-12-03T08:45:20.458Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "1dd9320f-8584-a136-c98a-48373f127794",
-    "ts": "2026-12-03T08:44:13.161Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "C'est moi (2009)"
   }
 ]
