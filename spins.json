@@ -1,5 +1,47 @@
 [
   {
+    "id": "8973f13d-5f01-cb20-7d71-c5cce7511ea4",
+    "ts": "2026-12-04T00:59:19.016Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Clio",
+    "title": "Telephone"
+  },
+  {
+    "id": "7bb3952d-4a1a-5c0b-a81e-26e9d2c4268f",
+    "ts": "2026-12-04T00:59:13.345Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Rivard",
+    "title": "Je reviens"
+  },
+  {
+    "id": "b50e7619-b58f-d3e5-e43c-0066dbfa599c",
+    "ts": "2026-12-04T00:59:10.444Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "55a9ceae-995b-f3f8-bc9e-80afff434244",
+    "ts": "2026-12-04T00:55:33.641Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "1fe775e7-5baa-4355-d646-6bcef1076656",
+    "ts": "2026-12-04T00:55:16.178Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
+    "id": "3bddb467-7f5e-4b6f-d285-a2290a4a10ba",
+    "ts": "2026-12-04T00:54:59.156Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
     "id": "7c8e7ed5-8199-c04a-387b-8f39d52b8e28",
     "ts": "2026-12-04T00:53:02.195Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Xela Edna",
     "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
-  },
-  {
-    "id": "5e5802e5-a9e4-cdb5-d57c-8d209799796a",
-    "ts": "2026-12-03T05:54:54.924Z",
-    "ch": "attitudefranco",
-    "artists": "Trop Belle",
-    "title": "Lolita Gangnam style"
-  },
-  {
-    "id": "545ceb51-282e-2ffb-4f1a-49c07cbe1b77",
-    "ts": "2026-12-03T05:53:33.964Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
-  },
-  {
-    "id": "9828d0ef-d5d5-d1a4-24e6-0eb29b4915ea",
-    "ts": "2026-12-03T05:52:50.870Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Defonce"
-  },
-  {
-    "id": "acb4c1ac-10d3-e56c-ec8c-699b8e4a916d",
-    "ts": "2026-12-03T05:52:07.936Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Calme le jeu"
-  },
-  {
-    "id": "f493e9ac-261e-d3f2-05bb-1d62de3d4b62",
-    "ts": "2026-12-03T05:49:57.532Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "ca9a2b4a-6184-6a1e-dde1-515203f8050a",
-    "ts": "2026-12-03T05:49:45.701Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
   }
 ]
