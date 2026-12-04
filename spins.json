@@ -1,5 +1,47 @@
 [
   {
+    "id": "e5b46357-bbeb-bc0b-87a8-396de738abc5",
+    "ts": "2026-12-04T14:04:23.575Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "ba48562f-0e9f-4783-3343-bbe5561a5271",
+    "ts": "2026-12-04T14:04:01.687Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "8bbe6231-3a23-baf3-39db-6bb170cf1c7d",
+    "ts": "2026-12-04T14:03:58.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "0011a492-32de-32f9-a5c2-4a51ebe80a13",
+    "ts": "2026-12-04T14:01:11.044Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "0911ee4d-35da-e280-1a19-235faeb8a685",
+    "ts": "2026-12-04T14:00:53.881Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "da1e1b0c-9ecb-72fb-bdd4-f1316547bd51",
+    "ts": "2026-12-04T14:00:39.729Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Loin loin de la ville (1976)"
+  },
+  {
     "id": "65a2274c-aa68-7433-b122-e6f375cbffdc",
     "ts": "2026-12-04T13:57:32.340Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "f76ee3da-b727-7bf8-5eab-7bfc86a7efec",
-    "ts": "2026-12-03T19:18:04.486Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "fa9759e1-f911-364c-51e3-b52d53a347c2",
-    "ts": "2026-12-03T19:16:15.475Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "La vallee des reputations (2002)"
-  },
-  {
-    "id": "9b12edc0-8638-8718-7cfb-c89fc7fd3ce5",
-    "ts": "2026-12-03T19:15:21.423Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1980)"
-  },
-  {
-    "id": "d7001cec-dcb7-cf43-6698-1938b3aafc77",
-    "ts": "2026-12-03T19:13:34.778Z",
-    "ch": "attitudefranco",
-    "artists": "Papagroove",
-    "title": "Solange"
-  },
-  {
-    "id": "6436f122-6f95-b0b9-aac3-4a7550f3eeca",
-    "ts": "2026-12-03T19:13:06.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "57d9b7cd-57e5-ff8a-801c-86fbf6cffd60",
-    "ts": "2026-12-03T19:12:52.625Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
   }
 ]
