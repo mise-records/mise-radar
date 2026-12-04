@@ -1,5 +1,33 @@
 [
   {
+    "id": "db193f44-c040-7c26-a8c4-40256426fe89",
+    "ts": "2026-12-04T01:18:51.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "8f839940-7f1e-685b-f033-36201b94c602",
+    "ts": "2026-12-04T01:18:27.742Z",
+    "ch": "attitudefranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "fe97c782-a9d7-7b8c-ad0f-67d7db7703c0",
+    "ts": "2026-12-04T01:17:43.900Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "a664c259-bc8b-9a5c-435b-f4f3f65600fa",
+    "ts": "2026-12-04T01:15:20.983Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin et Lysandre Nadeau",
+    "title": "Parenthese"
+  },
+  {
     "id": "0abd089b-36a4-28fc-5ef0-b6785c5b874d",
     "ts": "2026-12-04T01:14:24.850Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Boom Desjardins",
     "title": "Pour te voir (2005)"
-  },
-  {
-    "id": "4d772ef5-541f-3f9a-c5f5-4c8955c94bf0",
-    "ts": "2026-12-03T06:33:30.008Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "620a86f1-e58f-e3af-03c2-f0685bca0216",
-    "ts": "2026-12-03T06:31:16.597Z",
-    "ch": "attitudefranco",
-    "artists": "Drogue",
-    "title": "Pas vrai"
-  },
-  {
-    "id": "9071c3c4-0253-bcc7-50c3-c1efdd98eb90",
-    "ts": "2026-12-03T06:30:04.066Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "aca0918d-c2e2-81b8-30ab-f1d2770a1de4",
-    "ts": "2026-12-03T06:29:15.136Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
   }
 ]
