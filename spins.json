@@ -1,5 +1,26 @@
 [
   {
+    "id": "3bc27b66-d8dc-20f7-89e0-e53a547142ae",
+    "ts": "2026-12-04T13:22:17.928Z",
+    "ch": "attitudefranco",
+    "artists": "Edgar Bori",
+    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
+  },
+  {
+    "id": "150bfb56-f489-8747-792e-992529dc4ce0",
+    "ts": "2026-12-04T13:21:56.146Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "da40a84a-899e-042b-4372-83b8f65e3726",
+    "ts": "2026-12-04T13:21:26.654Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
     "id": "f3297ea9-2709-39a1-7111-258d4b069e64",
     "ts": "2026-12-04T13:19:01.753Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Baltringue",
     "title": "Dansent"
-  },
-  {
-    "id": "7179c2f0-ad38-83a8-9356-43c60b48c6bc",
-    "ts": "2026-12-03T18:34:04.779Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur Petiquay",
-    "title": "Miro Kicikaw"
-  },
-  {
-    "id": "73c53f43-ae35-5079-a215-9bb4f6e1c0d6",
-    "ts": "2026-12-03T18:33:28.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "d70ae509-04c2-e6d7-e4d1-f71f2b1a603e",
-    "ts": "2026-12-03T18:31:59.258Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
   }
 ]
