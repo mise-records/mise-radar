@@ -1,5 +1,33 @@
 [
   {
+    "id": "e6bb9cf9-418d-a64a-9ef2-c03990bf9977",
+    "ts": "2026-12-04T09:55:27.030Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Marrakech"
+  },
+  {
+    "id": "264aa625-d177-3ee1-4846-ac128763ccc6",
+    "ts": "2026-12-04T09:52:25.482Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "494981c6-8b7f-e383-b1eb-4722b18c7bed",
+    "ts": "2026-12-04T09:51:57.136Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "c05a49ce-4e60-24eb-ba31-3fe742032e92",
+    "ts": "2026-12-04T09:51:48.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
     "id": "0283b10e-4ed3-3a2f-7503-db16be183cb1",
     "ts": "2026-12-04T09:49:03.250Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chiens Dog",
     "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "ca1a6e74-71c3-c482-f98d-0dea235401cc",
-    "ts": "2026-12-03T15:06:53.607Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "0bea0528-d890-3488-ed0c-6397fc9d5429",
-    "ts": "2026-12-03T15:04:23.444Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "3b7b13b2-a1d7-6b54-a63a-feefb2c41ff5",
-    "ts": "2026-12-03T15:04:13.880Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "1d4648e1-5519-e683-b890-2ea2e521bf7c",
-    "ts": "2026-12-03T15:04:13.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
   }
 ]
