@@ -1,5 +1,40 @@
 [
   {
+    "id": "02b2bf00-06e5-db10-93f2-6b26e10e0790",
+    "ts": "2026-12-04T01:34:35.982Z",
+    "ch": "influencefranco",
+    "artists": "Queen Ka",
+    "title": "Ce soir (Poeme d'Helene Monette)"
+  },
+  {
+    "id": "51321884-7e2b-a690-7c4f-dcf0e3627a2e",
+    "ts": "2026-12-04T01:31:52.046Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "d9190a8c-d2ff-ec0a-b53b-5c6d9a08f686",
+    "ts": "2026-12-04T01:31:37.543Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "9cd2f682-1e43-523e-c82a-ad34e77e5432",
+    "ts": "2026-12-04T01:31:33.427Z",
+    "ch": "influencefranco",
+    "artists": "Nicky D Soundz",
+    "title": "Il faudra danser"
+  },
+  {
+    "id": "9e79ab28-5828-a565-4e93-e49367af6e93",
+    "ts": "2026-12-04T01:29:12.660Z",
+    "ch": "influencefranco",
+    "artists": "Thais et Lucill",
+    "title": "Si j'etais toi"
+  },
+  {
     "id": "77420e49-ea08-38cf-e00d-e439c303258a",
     "ts": "2026-12-04T01:27:40.343Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naïma Frank",
     "title": "Peau blanche"
-  },
-  {
-    "id": "f46633e1-bc67-26e5-005d-d3763289a3c0",
-    "ts": "2026-12-03T06:45:18.049Z",
-    "ch": "attitudefranco",
-    "artists": "Conifère",
-    "title": "Faits d'armes en chants"
-  },
-  {
-    "id": "d13ff4cb-1756-a6c4-fa1d-daafac0030d0",
-    "ts": "2026-12-03T06:43:59.755Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "3bba56fd-bd7d-d864-7baa-df8170c8ffd1",
-    "ts": "2026-12-03T06:43:12.699Z",
-    "ch": "attitudefranco",
-    "artists": "Rose Fargo",
-    "title": "Willy Wonka"
-  },
-  {
-    "id": "124b1511-5d93-f048-660b-424da47b1f60",
-    "ts": "2026-12-03T06:42:59.148Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "df426a52-ef27-3f51-5c63-b87c3c025e16",
-    "ts": "2026-12-03T06:40:21.844Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Dolly Parton"
   }
 ]
