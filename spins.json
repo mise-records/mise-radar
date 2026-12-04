@@ -1,5 +1,33 @@
 [
   {
+    "id": "17d8136b-d7c4-3089-7c3a-9b12ef4e0c9b",
+    "ts": "2026-12-04T20:19:13.319Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "b7a381bf-a985-7f40-90cb-a22c7a6e3f2d",
+    "ts": "2026-12-04T20:18:53.502Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
+    "id": "712ed41e-a8dc-5232-6924-30ebec8a3c0c",
+    "ts": "2026-12-04T20:18:38.275Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
+    "id": "5d4c823d-1c5d-b4d2-f711-f4df9c99e80c",
+    "ts": "2026-12-04T20:15:49.154Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
     "id": "f6b06525-7e7d-5b2c-976e-9218b79e9f6c",
     "ts": "2026-12-04T20:14:45.357Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "6d50ece4-f4d3-54ac-9d35-941f37258926",
-    "ts": "2026-12-04T01:38:28.439Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "f2226643-b2f4-5c72-0ad5-b4763571d8d5",
-    "ts": "2026-12-04T01:37:24.498Z",
-    "ch": "influencefranco",
-    "artists": "Madriina",
-    "title": "S'capter"
-  },
-  {
-    "id": "4f5b2d13-cf7e-e807-d85c-d44a56db050d",
-    "ts": "2026-12-04T01:36:08.796Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "02b2bf00-06e5-db10-93f2-6b26e10e0790",
-    "ts": "2026-12-04T01:34:35.982Z",
-    "ch": "influencefranco",
-    "artists": "Queen Ka",
-    "title": "Ce soir (Poeme d'Helene Monette)"
   }
 ]
