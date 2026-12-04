@@ -1,5 +1,33 @@
 [
   {
+    "id": "e548759e-220c-1efc-f0d8-3be450022542",
+    "ts": "2026-12-04T13:03:46.857Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "ecd1d43b-3fc8-de75-356d-0b3a5eb92429",
+    "ts": "2026-12-04T13:02:06.825Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "aa38d5c8-e7e6-8daf-40fe-9f3f2464f708",
+    "ts": "2026-12-04T13:01:07.661Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "4c067977-bc44-29b8-ebdd-b7a18257a478",
+    "ts": "2026-12-04T13:00:49.762Z",
+    "ch": "influencefranco",
+    "artists": "Plame OKT",
+    "title": "RAISONS"
+  },
+  {
     "id": "370a3a66-156b-c7c1-1bab-c691ac827bdc",
     "ts": "2026-12-04T12:59:33.617Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "L'amour existe encore (1991)"
-  },
-  {
-    "id": "2d887f22-7ea7-1d62-16d5-4399191ea702",
-    "ts": "2026-12-03T18:13:59.325Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "cc30ecc2-f579-b182-6ad1-eb7b3cdb2fb5",
-    "ts": "2026-12-03T18:12:47.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Lucille Starr",
-    "title": "Quand le soleil dit bonjour(1964)"
-  },
-  {
-    "id": "94be7642-f678-9df6-e6bc-b87e5248e14c",
-    "ts": "2026-12-03T18:11:28.656Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "d10c82dd-8ec1-0b48-72d8-4d94fee6cbb5",
-    "ts": "2026-12-03T18:10:09.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
   }
 ]
