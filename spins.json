@@ -1,5 +1,40 @@
 [
   {
+    "id": "1db707ff-2006-b248-71d6-4fefeb227d50",
+    "ts": "2026-12-04T10:28:58.164Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Destin (1995)"
+  },
+  {
+    "id": "53b1174c-58fa-8bf2-e963-c5a90323ea96",
+    "ts": "2026-12-04T10:28:30.679Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin, Lysandre Nadeau",
+    "title": "Qu'est-ce qu'on attend"
+  },
+  {
+    "id": "4637b5ec-a883-5ee8-6930-87cf45dc8e55",
+    "ts": "2026-12-04T10:26:26.489Z",
+    "ch": "attitudefranco",
+    "artists": "Jacques Dutronc",
+    "title": "Il est cinq heures, Paris s'eveille"
+  },
+  {
+    "id": "c1864d6d-df3d-562a-3a4d-8e48163706ad",
+    "ts": "2026-12-04T10:25:56.801Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Lendemain"
+  },
+  {
+    "id": "6a49cd93-ee27-779b-6a95-7d23f6a4dfca",
+    "ts": "2026-12-04T10:24:28.005Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
     "id": "cf0f3475-a730-2a15-0ae9-5d01fdf413c4",
     "ts": "2026-12-04T10:22:59.015Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "William Cloutier & Katrine Sansregret",
     "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "51d0f080-7321-aafe-4d4a-d5ed46640f81",
-    "ts": "2026-12-03T15:40:18.619Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "cf2a6326-23e6-dcff-b759-f5989750f75d",
-    "ts": "2026-12-03T15:39:28.259Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "e58ff441-5939-3fd8-c53a-1d06d81eb240",
-    "ts": "2026-12-03T15:37:37.399Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "4ab58878-c471-5866-08ed-2611383d6626",
-    "ts": "2026-12-03T15:37:27.546Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "cdb419fa-57c8-161e-69f9-b7a121f05300",
-    "ts": "2026-12-03T15:36:05.650Z",
-    "ch": "attitudefranco",
-    "artists": "Emmanuel Dubelman & Catherine Laurin",
-    "title": "J'pense Sahel"
   }
 ]
