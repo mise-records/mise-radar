@@ -1,5 +1,12 @@
 [
   {
+    "id": "74a6e115-c718-ad66-7703-34d2c16984ec",
+    "ts": "2026-12-04T15:50:24.561Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
     "id": "50b8354c-c65e-b400-1331-a64fac55f190",
     "ts": "2026-12-04T15:48:38.302Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "0e807822-5318-c40f-453f-92a8fe415635",
-    "ts": "2026-12-03T21:05:35.785Z",
-    "ch": "attitudefranco",
-    "artists": "Thomas Fersen",
-    "title": "Deux pieds (2003)"
   }
 ]
