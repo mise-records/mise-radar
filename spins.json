@@ -1,5 +1,47 @@
 [
   {
+    "id": "a4b2d0fc-6253-cdb1-937d-e611999a4ce2",
+    "ts": "2026-12-04T18:30:06.392Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "f7aed9f5-a53f-13d2-499a-3960a0061703",
+    "ts": "2026-12-04T18:29:54.509Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
+    "id": "d8f33b75-9fc9-20de-ea75-1f42a1da33b7",
+    "ts": "2026-12-04T18:28:54.582Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "33eee291-f969-466f-34cd-94c69be9b330",
+    "ts": "2026-12-04T18:26:52.974Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "feab4aef-a224-4327-d6ba-9d9464887b00",
+    "ts": "2026-12-04T18:26:05.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Plattsburgh Drive-In Blues (1969)"
+  },
+  {
+    "id": "7894a60b-8f01-d63f-14c1-a3f9f612601a",
+    "ts": "2026-12-04T18:25:07.983Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
     "id": "ace718be-e05a-a059-f371-7f15174b3d03",
     "ts": "2026-12-04T18:23:46.706Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Barrdo",
     "title": "4900$"
-  },
-  {
-    "id": "9f4bd384-6821-131b-a292-24c8e26123ed",
-    "ts": "2026-12-03T23:46:59.925Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "e27eaee4-6dc3-9c29-e971-89b9ba69f2f2",
-    "ts": "2026-12-03T23:46:51.641Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "775be4c3-47e8-c5a6-5c44-edfc31d90ae8",
-    "ts": "2026-12-03T23:44:27.587Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "1000 coeurs debout"
-  },
-  {
-    "id": "4b3f74bc-11d1-5ddf-cbaf-e16d1b45dafd",
-    "ts": "2026-12-03T23:42:43.986Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Il neige (feat. Marc Papillon)"
-  },
-  {
-    "id": "84ab6152-b42e-3578-01b8-764b66e22e30",
-    "ts": "2026-12-03T23:42:20.013Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "f58cd621-8641-c06e-948d-db76a8c6ec60",
-    "ts": "2026-12-03T23:41:40.429Z",
-    "ch": "attitudefranco",
-    "artists": "Late Night Drives",
-    "title": "11:11"
   }
 ]
