@@ -1,5 +1,19 @@
 [
   {
+    "id": "c18d0c84-66ff-4951-5fc4-27519e43b426",
+    "ts": "2026-12-04T13:55:37.236Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "Sur Le Plancher"
+  },
+  {
+    "id": "a5926f14-c219-e27a-7cfe-baf5de45f69b",
+    "ts": "2026-12-04T13:54:54.896Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
     "id": "795a756d-da3e-fef6-13d7-864eeadc2ba6",
     "ts": "2026-12-04T13:53:43.370Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "50826a3d-f8a3-bcbb-fbdd-a9fa145bf4e4",
-    "ts": "2026-12-03T19:07:27.770Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Et si c'etait vrai (1998)"
-  },
-  {
-    "id": "6eef1dd9-e901-ebe4-ffa9-79e657129f31",
-    "ts": "2026-12-03T19:06:46.470Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
   }
 ]
