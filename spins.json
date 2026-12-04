@@ -1,5 +1,33 @@
 [
   {
+    "id": "db060d75-9290-3a42-e109-863460bb9d85",
+    "ts": "2026-12-04T19:24:34.796Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "Elle m'a dit (2003)"
+  },
+  {
+    "id": "d43547a5-5ff7-7f4d-71fd-a5c9491c7d99",
+    "ts": "2026-12-04T19:23:45.860Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Bel-Canto",
+    "title": "Une croix sur mon nom"
+  },
+  {
+    "id": "e97f291e-7e7c-efdc-4102-f7e789576c7f",
+    "ts": "2026-12-04T19:22:31.479Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "54997034-2d84-fc9d-95e1-b570af647099",
+    "ts": "2026-12-04T19:21:05.651Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
     "id": "d36fdfa6-299e-a59e-5fa9-f56c8950e9b5",
     "ts": "2026-12-04T19:18:30.510Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "d31cf1cf-5de2-01e6-969d-dd520f746b30",
-    "ts": "2026-12-04T00:38:46.594Z",
-    "ch": "influencefranco",
-    "artists": "Kevin Bazinet",
-    "title": "En ce soir de Noel"
-  },
-  {
-    "id": "2e5f6e41-604b-267f-1a1a-75a8c71ffee2",
-    "ts": "2026-12-04T00:37:31.589Z",
-    "ch": "attitudefranco",
-    "artists": "Mehdi Cayenne",
-    "title": "Bye mon bebe bye ma belle"
-  },
-  {
-    "id": "1bd75340-7b89-fa75-da04-811eb3de360c",
-    "ts": "2026-12-04T00:35:35.961Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "c1d70d3c-e371-1bc2-40e3-ae08d7be218f",
-    "ts": "2026-12-04T00:34:10.878Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
   }
 ]
