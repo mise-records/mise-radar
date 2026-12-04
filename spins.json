@@ -1,5 +1,47 @@
 [
   {
+    "id": "a109197c-e8dd-af62-49fa-2c4f72a1da4e",
+    "ts": "2026-12-04T10:48:50.032Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "9e35348e-d656-ea65-d554-60b9820cb3cf",
+    "ts": "2026-12-04T10:48:07.210Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "252b29f3-b4b5-5aad-5fd6-4e471442b847",
+    "ts": "2026-12-04T10:47:02.360Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, Djely Tapa & Bosq",
+    "title": "Wili (Bosq Remix)"
+  },
+  {
+    "id": "30d1ca67-4c4a-7cb7-94e0-3e43e6d638a8",
+    "ts": "2026-12-04T10:44:35.772Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "c16bea43-ec35-6991-463c-70d056d80b4f",
+    "ts": "2026-12-04T10:44:21.224Z",
+    "ch": "influencefranco",
+    "artists": "Shreez",
+    "title": "Diamant"
+  },
+  {
+    "id": "058e306e-420c-25a6-2b8f-a126c9b4f075",
+    "ts": "2026-12-04T10:44:01.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un voyou (1987)"
+  },
+  {
     "id": "eb6fe149-8285-a3b7-3e23-2da4dcc23a47",
     "ts": "2026-12-04T10:41:19.714Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Caelin Rivers",
     "title": "si j'avais les mots"
-  },
-  {
-    "id": "69509d8f-8ba5-09f9-dd60-3073b66e3730",
-    "ts": "2026-12-03T15:58:44.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "93022da2-d10d-3634-234f-033e0ef0ff6d",
-    "ts": "2026-12-03T15:58:28.244Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "78666963-50bc-ab01-c2f5-08574f6be6d0",
-    "ts": "2026-12-03T15:57:59.504Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "La vie, la mort"
-  },
-  {
-    "id": "24aabf28-a66d-7679-7f95-ed97b4a41c8d",
-    "ts": "2026-12-03T15:55:22.922Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "b73d843b-6059-ebe6-fd2a-b57fd8cfcd6e",
-    "ts": "2026-12-03T15:54:59.551Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "87253929-bbee-ec35-0969-fa4d75c320ca",
-    "ts": "2026-12-03T15:53:51.975Z",
-    "ch": "attitudefranco",
-    "artists": "Ingrid St-Pierre & Frannie Holder",
-    "title": "Elles"
   }
 ]
