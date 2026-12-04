@@ -1,5 +1,26 @@
 [
   {
+    "id": "b0237060-380c-95f0-246c-556e22db6895",
+    "ts": "2026-12-04T20:07:47.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "9e51821a-9682-9893-4fab-428446d90ea4",
+    "ts": "2026-12-04T20:06:40.531Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "8567cf5c-aae1-ddf7-a799-d8d27557dd8e",
+    "ts": "2026-12-04T20:06:03.586Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
     "id": "d65b7366-2afa-ca0a-5ab2-70e433794a07",
     "ts": "2026-12-04T20:04:28.992Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dubmatique",
     "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "c9ab25cd-336d-8cf9-0b18-15e0fc105e96",
-    "ts": "2026-12-04T01:27:35.498Z",
-    "ch": "attitudefranco",
-    "artists": "Perséide",
-    "title": "Amsterdam"
-  },
-  {
-    "id": "cf65af9f-569e-6b59-2ada-d60f89e8f942",
-    "ts": "2026-12-04T01:25:11.631Z",
-    "ch": "influencefranco",
-    "artists": "Soleil Secret",
-    "title": "Saison des feux"
-  },
-  {
-    "id": "6165edb7-6450-f791-5eef-ca4f2fb29256",
-    "ts": "2026-12-04T01:24:53.130Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbe",
-    "title": "Deserteur"
   }
 ]
