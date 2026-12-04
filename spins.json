@@ -1,5 +1,26 @@
 [
   {
+    "id": "56aae58f-a338-6503-890a-f4017442390d",
+    "ts": "2026-12-04T18:02:53.015Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "aa2fea94-1235-aa72-8f90-c0ae17302dc3",
+    "ts": "2026-12-04T18:01:57.376Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "a27c51c1-1e53-81c7-7028-407d0e7fb9d6",
+    "ts": "2026-12-04T18:00:55.851Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
     "id": "19fd5d17-dfea-1527-b0f2-d8b1758c1c0f",
     "ts": "2026-12-04T17:58:48.791Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Amoue",
     "title": "L'horizon"
-  },
-  {
-    "id": "14321430-2ab0-a34d-f6a7-0d64830ac1f8",
-    "ts": "2026-12-03T23:17:29.109Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "f64c3f23-8b13-b282-8f92-b2e4a8091a74",
-    "ts": "2026-12-03T23:17:24.516Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "c5f61d69-6aa2-786a-1c67-52b5deb39d77",
-    "ts": "2026-12-03T23:14:30.530Z",
-    "ch": "lestubesfranco",
-    "artists": "Genevieve Lapointe",
-    "title": "La rue Rachel"
   }
 ]
