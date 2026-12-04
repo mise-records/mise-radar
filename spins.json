@@ -1,5 +1,40 @@
 [
   {
+    "id": "00855328-9d6e-7447-549c-b2ed53ad813b",
+    "ts": "2026-12-04T02:28:54.850Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "Cours toujours"
+  },
+  {
+    "id": "6e14bae9-e92c-15ee-de27-1ae214d68497",
+    "ts": "2026-12-04T02:28:19.730Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Blouin",
+    "title": "Le temps de la grippe"
+  },
+  {
+    "id": "65e78829-4a6c-8859-52c0-34310a2af03e",
+    "ts": "2026-12-04T02:27:02.539Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "ecf8fc1b-22f6-957d-6920-43db80f9b0d7",
+    "ts": "2026-12-04T02:26:23.343Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
+    "id": "5aec5667-60d5-e387-0a4b-a955ec4acf63",
+    "ts": "2026-12-04T02:25:53.173Z",
+    "ch": "influencefranco",
+    "artists": "Blynk",
+    "title": "Sans voix"
+  },
+  {
     "id": "da5a9f6d-8cee-6197-bfcb-e703b4c21494",
     "ts": "2026-12-04T02:24:00.785Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Rau_Ze",
     "title": "La dérive"
-  },
-  {
-    "id": "9f1ef6cd-7232-d88b-529d-03baee69624c",
-    "ts": "2026-12-03T07:42:25.553Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "0facd1a5-fc9e-dcca-3972-1f08775fc55a",
-    "ts": "2026-12-03T07:42:14.621Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "ebcc2d49-559c-1d67-1ae1-6100754babcc",
-    "ts": "2026-12-03T07:40:57.902Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "d7e19148-037f-556e-ead8-614624f0efbb",
-    "ts": "2026-12-03T07:38:47.711Z",
-    "ch": "attitudefranco",
-    "artists": "Véronique Claveau",
-    "title": "Dans nos vieilles maisons (feat. Rémi Chassé)"
-  },
-  {
-    "id": "d93c58f6-dc37-0b64-696a-c34aa6021e7d",
-    "ts": "2026-12-03T07:38:24.301Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
   }
 ]
