@@ -1,5 +1,26 @@
 [
   {
+    "id": "cb0d884a-d325-5bf8-4e11-284bef8033f3",
+    "ts": "2026-12-04T01:23:07.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
+    "id": "382c4220-b6b5-816b-e74a-2b8258ad6308",
+    "ts": "2026-12-04T01:21:42.400Z",
+    "ch": "influencefranco",
+    "artists": "Sympa Cesar",
+    "title": "Au bout de ta langue"
+  },
+  {
+    "id": "3c2de49c-433a-acfa-31e1-561087ed8705",
+    "ts": "2026-12-04T01:21:17.648Z",
+    "ch": "attitudefranco",
+    "artists": "LUMIERE",
+    "title": "Simone"
+  },
+  {
     "id": "db193f44-c040-7c26-a8c4-40256426fe89",
     "ts": "2026-12-04T01:18:51.896Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Hier encore (1964)"
-  },
-  {
-    "id": "91504cc4-b834-fb49-549c-bc7e058c70d3",
-    "ts": "2026-12-03T06:36:16.453Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "db4231e2-4c56-8aae-c43f-fa178bdfcd93",
-    "ts": "2026-12-03T06:34:22.572Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
-  },
-  {
-    "id": "dfc9990b-ac9f-2ab0-e15c-9fc03d94984e",
-    "ts": "2026-12-03T06:33:35.785Z",
-    "ch": "lestubesfranco",
-    "artists": "Boom Desjardins",
-    "title": "Pour te voir (2005)"
   }
 ]
