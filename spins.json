@@ -1,5 +1,26 @@
 [
   {
+    "id": "c1d70d3c-e371-1bc2-40e3-ae08d7be218f",
+    "ts": "2026-12-04T00:34:10.878Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "48376625-7883-fac4-a950-9c38223d012c",
+    "ts": "2026-12-04T00:33:45.878Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "a58c1278-a5aa-eb68-a7b3-1940205f352f",
+    "ts": "2026-12-04T00:33:28.472Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
     "id": "5c5e6679-b6b1-72f5-ace0-0e0ce88c01e4",
     "ts": "2026-12-04T00:30:28.237Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alice Bro",
     "title": "Six-pack"
-  },
-  {
-    "id": "fc31fee1-cbe1-3d06-4db7-e2025b05b794",
-    "ts": "2026-12-03T04:18:51.395Z",
-    "ch": "influencefranco",
-    "artists": "Jodo Kast, L'Gros, DJ.Horg",
-    "title": "Hard"
-  },
-  {
-    "id": "1a8fcda3-f237-042e-3b64-5edf733644da",
-    "ts": "2026-12-03T04:16:36.029Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Les gens qui m'aiment"
-  },
-  {
-    "id": "8362b27a-1b23-de4c-1e54-ef1414a59e55",
-    "ts": "2026-12-03T04:16:20.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
   }
 ]
