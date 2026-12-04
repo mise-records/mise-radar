@@ -1,5 +1,40 @@
 [
   {
+    "id": "0e112ca3-1d82-c4fb-63b5-5937e18ce814",
+    "ts": "2026-12-04T15:34:54.506Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "218e3a87-971e-8372-7b6b-3c4e7df299af",
+    "ts": "2026-12-04T15:33:38.803Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "7d766f3f-17cf-ec7c-9f64-17f341024c14",
+    "ts": "2026-12-04T15:31:29.428Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "86038b22-99d6-74ce-7f52-237b05d44100",
+    "ts": "2026-12-04T15:31:13.657Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
+    "id": "84671284-0121-43d7-28cc-6384dd59c15e",
+    "ts": "2026-12-04T15:31:11.945Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
     "id": "bac43838-8743-9182-1604-ed1ba9525434",
     "ts": "2026-12-04T15:28:45.182Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "maudit vincent",
     "title": "Complique"
-  },
-  {
-    "id": "832e8dcc-2e4e-f2f6-57d7-5a1fd3311478",
-    "ts": "2026-12-03T20:49:22.167Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "e137e758-409c-b27f-6664-9319a5a89414",
-    "ts": "2026-12-03T20:46:51.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "1d0652e0-9861-768c-9f4e-94afbfe9044f",
-    "ts": "2026-12-03T20:46:34.267Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "2f5c41cc-68bd-8ada-7f20-59e28996dc01",
-    "ts": "2026-12-03T20:46:10.985Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Elaine Thibert",
-    "title": "Vive Le Vent - Un Jour Noel"
-  },
-  {
-    "id": "673cff91-3ccc-2fa8-7e86-cd591efb41d4",
-    "ts": "2026-12-03T20:43:39.221Z",
-    "ch": "attitudefranco",
-    "artists": "Meteo",
-    "title": "Paradis"
   }
 ]
