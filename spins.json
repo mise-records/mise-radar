@@ -1,5 +1,33 @@
 [
   {
+    "id": "b7e975af-fb90-46d8-c1d1-4dbcbcbac53a",
+    "ts": "2026-12-04T15:12:37.189Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "489cb534-9135-3e55-76d5-4640ccbde76a",
+    "ts": "2026-12-04T15:11:03.382Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "bc3d05ca-982c-774b-ae5d-92fdf4329664",
+    "ts": "2026-12-04T15:11:02.720Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "73d804e9-8a2c-25fb-6fd1-266554267247",
+    "ts": "2026-12-04T15:09:33.524Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
     "id": "83b65d3d-b32b-4de9-47de-d43fcb033e30",
     "ts": "2026-12-04T15:08:32.169Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "1fc41bae-51ce-5a11-8f38-2ddb03a7445a",
-    "ts": "2026-12-03T20:25:55.440Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "84b94e66-3dac-c1ab-96fa-9a0d21bbb41b",
-    "ts": "2026-12-03T20:25:03.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "38d5dbf1-ab1b-c8ca-ade1-b40b64500f8d",
-    "ts": "2026-12-03T20:22:55.476Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "db8528fe-b953-3bd7-dfbc-dc27145cc7c4",
-    "ts": "2026-12-03T20:20:37.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
   }
 ]
