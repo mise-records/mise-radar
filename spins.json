@@ -1,5 +1,47 @@
 [
   {
+    "id": "cce4625b-1a49-163f-d133-8f44f877e96f",
+    "ts": "2026-12-04T21:38:20.386Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "30fae19a-58fc-1127-d471-f37e2c81f068",
+    "ts": "2026-12-04T21:38:00.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
+    "id": "17571ec5-3f56-7332-14a7-4e0fc27b4f53",
+    "ts": "2026-12-04T21:37:57.949Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Super bien!"
+  },
+  {
+    "id": "39165971-1bff-3622-4201-2c6fbfbe27e2",
+    "ts": "2026-12-04T21:35:27.102Z",
+    "ch": "influencefranco",
+    "artists": "David Paradis",
+    "title": "J'pars pas sans toi"
+  },
+  {
+    "id": "a4b0764c-4104-ba48-9bd3-9cbff2f71dff",
+    "ts": "2026-12-04T21:35:23.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "c1c189b8-0fc8-fe2f-31f8-ae2a5a50905a",
+    "ts": "2026-12-04T21:34:04.968Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Le temps passe (2003)"
+  },
+  {
     "id": "57530404-3a24-b392-0dfc-4e9d473c7313",
     "ts": "2026-12-04T21:32:08.239Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallieres",
     "title": "Le temps passe (2003)"
-  },
-  {
-    "id": "7f700df0-3399-09e2-5473-3467e7177301",
-    "ts": "2026-12-04T02:56:28.183Z",
-    "ch": "influencefranco",
-    "artists": "TjrsTjrsTriste",
-    "title": "Amour Fatal (avec Claudia Bouvette)"
-  },
-  {
-    "id": "ad843872-aa73-fe48-f3c1-c760a0ae34dc",
-    "ts": "2026-12-04T02:55:30.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "bd9612da-9767-4a3d-ccde-9445d4f40a8d",
-    "ts": "2026-12-04T02:54:11.255Z",
-    "ch": "influencefranco",
-    "artists": "Lili-Ann De Francesco",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "a0a09e6c-17be-0db9-abbb-16279a2e233f",
-    "ts": "2026-12-04T02:54:02.789Z",
-    "ch": "attitudefranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
-  },
-  {
-    "id": "9b87c429-e32b-a0b4-dd7e-2ceb46b75b0c",
-    "ts": "2026-12-04T02:51:26.518Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "c72c964a-b7fd-733e-be6a-b92eeef3c682",
-    "ts": "2026-12-04T02:50:54.652Z",
-    "ch": "influencefranco",
-    "artists": "Martin Guy",
-    "title": "Martin Guy-Coconut cafe"
   }
 ]
