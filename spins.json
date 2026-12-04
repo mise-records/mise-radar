@@ -1,5 +1,33 @@
 [
   {
+    "id": "bb12c546-e9d1-283e-fcf3-d4afebb06baa",
+    "ts": "2026-12-04T13:14:26.521Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
+    "id": "804c964a-2d9f-e12b-ad9c-8dd278285b2c",
+    "ts": "2026-12-04T13:14:23.067Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "0579a376-5e57-18b2-163c-8ed9e12a8518",
+    "ts": "2026-12-04T13:11:15.630Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "7905ac81-8e66-3812-5f73-175d3adf6775",
+    "ts": "2026-12-04T13:11:10.349Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
     "id": "369298aa-9d91-48bc-1cbf-422382830db3",
     "ts": "2026-12-04T13:10:02.687Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
     "title": "Distortions"
-  },
-  {
-    "id": "14a333f7-4bf8-29fd-9feb-b7e43efcea93",
-    "ts": "2026-12-03T18:24:35.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "1cb5fa05-ba80-d829-0131-f45b1de9a301",
-    "ts": "2026-12-03T18:23:55.458Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier & 3 & Moi",
-    "title": "L'envie de la vie"
-  },
-  {
-    "id": "8210e083-f123-2adc-f560-8f39a87b3b1e",
-    "ts": "2026-12-03T18:21:55.961Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "dd66e31a-83a9-7a30-7aa0-60417b27124d",
-    "ts": "2026-12-03T18:21:31.656Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Chinatown (1974)"
   }
 ]
