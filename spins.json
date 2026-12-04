@@ -1,5 +1,26 @@
 [
   {
+    "id": "9cd1ea93-6119-4e7a-900a-3eb2b6ac2248",
+    "ts": "2026-12-04T21:08:12.184Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "2d9c9a92-8803-6b41-7d3f-71ea9ed57224",
+    "ts": "2026-12-04T21:07:42.326Z",
+    "ch": "attitudefranco",
+    "artists": "Metivier",
+    "title": "Feux de joie"
+  },
+  {
+    "id": "a10ecee3-a72f-703b-6458-7e201c1cafac",
+    "ts": "2026-12-04T21:05:52.234Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
     "id": "5f880a70-0ebc-dade-07df-28767a4dee48",
     "ts": "2026-12-04T21:05:01.661Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Choses Sauvages",
     "title": "Cours toujours"
-  },
-  {
-    "id": "6e14bae9-e92c-15ee-de27-1ae214d68497",
-    "ts": "2026-12-04T02:28:19.730Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Blouin",
-    "title": "Le temps de la grippe"
-  },
-  {
-    "id": "65e78829-4a6c-8859-52c0-34310a2af03e",
-    "ts": "2026-12-04T02:27:02.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "ecf8fc1b-22f6-957d-6920-43db80f9b0d7",
-    "ts": "2026-12-04T02:26:23.343Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
   }
 ]
