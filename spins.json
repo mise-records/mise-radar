@@ -1,5 +1,33 @@
 [
   {
+    "id": "cd310c33-03b4-f3e7-0635-498e9e1edd56",
+    "ts": "2026-12-04T00:23:36.910Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "0209f177-e29d-3158-28ca-d4ec239892e0",
+    "ts": "2026-12-04T00:23:09.528Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "28f4cabf-ce43-c730-736e-6ccca0b2d579",
+    "ts": "2026-12-04T00:22:04.321Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "4c5bc57d-edd0-a8c6-6889-677d0b6eaba6",
+    "ts": "2026-12-04T00:20:37.221Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
     "id": "3ba017ad-a617-a31a-34f9-ad27637b5912",
     "ts": "2026-12-04T00:19:22.347Z",
     "ch": "lestubesfranco",
@@ -6970,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zachary Richard",
     "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "artists": "FouKi",
-    "ch": "influencefranco",
-    "id": "71e3f448-61b2-56cc-ab46-df3f9fd950ff",
-    "title": "Ciel (avec Alicia Moffet)",
-    "ts": "2026-12-03T03:41:21.284Z"
   }
 ]
