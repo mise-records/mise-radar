@@ -1,5 +1,40 @@
 [
   {
+    "id": "5bb19515-aa23-d592-597d-3de3255d41d8",
+    "ts": "2026-12-04T01:53:58.401Z",
+    "ch": "influencefranco",
+    "artists": "Sissi",
+    "title": "La nuit sera longue"
+  },
+  {
+    "id": "d0a6785c-6f9f-31bf-99a2-d48826099130",
+    "ts": "2026-12-04T01:53:06.701Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "3423d332-536e-057a-d482-a0a362323efc",
+    "ts": "2026-12-04T01:52:34.986Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Freak Show"
+  },
+  {
+    "id": "0bd70a3e-e2a5-e608-b568-5ec0435d794d",
+    "ts": "2026-12-04T01:51:00.686Z",
+    "ch": "influencefranco",
+    "artists": "Fouki, Soran",
+    "title": "Allez"
+  },
+  {
+    "id": "b1632efe-2a3b-1e7f-f542-aa1a42b782ed",
+    "ts": "2026-12-04T01:50:15.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "f76970a4-1d9b-f7bd-0be8-7c2315463326",
     "ts": "2026-12-04T01:47:56.582Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "822cecab-137c-df25-1e7a-a6e45a9dbde8",
-    "ts": "2026-12-03T07:05:34.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "f4d6e0eb-ae5f-6cce-25b8-c1d22c991cdb",
-    "ts": "2026-12-03T07:05:26.212Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "2cf1c7f0-ce0f-462a-a17a-1c8c6f6feae0",
-    "ts": "2026-12-03T07:04:47.385Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bllom",
-    "title": "Sammy Sammy (2014)"
-  },
-  {
-    "id": "c8ddc1b2-b90f-08b2-fe90-ba4cd05b1d79",
-    "ts": "2026-12-03T07:03:16.932Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "2d0d45da-7bcb-7884-374e-c82c4c838c72",
-    "ts": "2026-12-03T07:02:26.768Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
   }
 ]
