@@ -1,5 +1,26 @@
 [
   {
+    "id": "ec1f9155-93bb-4d46-7274-5e23b178e3ec",
+    "ts": "2026-12-04T20:48:42.738Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "0a4688a2-b435-5e85-2b21-ab21331f9a76",
+    "ts": "2026-12-04T20:47:32.065Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Les plaisirs demodes (1972)"
+  },
+  {
+    "id": "ef60aee4-74c3-8305-a6d5-5ccd9944e620",
+    "ts": "2026-12-04T20:46:09.550Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "7db7bba5-fbae-be2c-2d92-55a491d988ea",
     "ts": "2026-12-04T20:45:01.625Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lili Gauthier",
     "title": "Plus rien à dire"
-  },
-  {
-    "id": "024438a8-b82f-70ca-7f4b-35dd42cde3af",
-    "ts": "2026-12-04T02:08:22.744Z",
-    "ch": "influencefranco",
-    "artists": "Amay Laoni",
-    "title": "L'heritiere"
-  },
-  {
-    "id": "6c80e157-4993-29bf-85b3-6eafd5e2192a",
-    "ts": "2026-12-04T02:07:12.226Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Impoesie (1986)"
-  },
-  {
-    "id": "ecb0254a-a666-a57d-280f-29653e22736b",
-    "ts": "2026-12-04T02:05:54.111Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Léo (rentre à la maison)"
   }
 ]
