@@ -1,5 +1,26 @@
 [
   {
+    "id": "e2287f79-be1e-9b57-2526-4f65b7e092c8",
+    "ts": "2026-12-04T19:57:32.916Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "795b2172-8c94-ed9a-f993-50b49271c70b",
+    "ts": "2026-12-04T19:57:07.517Z",
+    "ch": "influencefranco",
+    "artists": "Angele",
+    "title": "Amour, haine & danger"
+  },
+  {
+    "id": "1b3acfd0-b313-5a1e-6342-98f3f938c3e6",
+    "ts": "2026-12-04T19:56:58.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
     "id": "0540c638-3bd5-6821-8699-16004df8be35",
     "ts": "2026-12-04T19:54:00.124Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille",
     "title": "Parce qu'on vient de loin (2002)"
-  },
-  {
-    "id": "a664c259-bc8b-9a5c-435b-f4f3f65600fa",
-    "ts": "2026-12-04T01:15:20.983Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin et Lysandre Nadeau",
-    "title": "Parenthese"
-  },
-  {
-    "id": "0abd089b-36a4-28fc-5ef0-b6785c5b874d",
-    "ts": "2026-12-04T01:14:24.850Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "eb301c19-bdcc-bbd1-7bd9-68a38be192bb",
-    "ts": "2026-12-04T01:13:57.861Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
