@@ -1,5 +1,33 @@
 [
   {
+    "id": "100cfb50-ca6f-fbbc-06d8-cb7208955c6f",
+    "ts": "2026-12-04T05:17:01.721Z",
+    "ch": "lestubesfranco",
+    "artists": "Galaxie",
+    "title": "Piste01 (2011)"
+  },
+  {
+    "id": "ab0d655d-b9fc-d8c9-1ed6-95e97cf8e5a8",
+    "ts": "2026-12-04T05:16:59.982Z",
+    "ch": "attitudefranco",
+    "artists": "Fokyoushima",
+    "title": "Comment ca coute"
+  },
+  {
+    "id": "43dcc6ed-fa74-db79-7554-67a16bf464cc",
+    "ts": "2026-12-04T05:16:55.473Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "L'amour, le danger"
+  },
+  {
+    "id": "d8f83faa-903c-1ced-73fa-f69c827a1216",
+    "ts": "2026-12-04T05:13:47.662Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Appelby",
+    "title": "Immobile"
+  },
+  {
     "id": "88e01a95-aeea-eedf-fd66-50d7a306a9b0",
     "ts": "2026-12-04T05:13:22.741Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Olivia Stone",
     "title": "Isabelle"
-  },
-  {
-    "id": "74a66d2c-64cf-c4f8-f0d7-8f84eb583713",
-    "ts": "2026-12-03T10:27:47.156Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Te quitter (2001)"
-  },
-  {
-    "id": "864d5b3b-f7ed-42ca-fb43-5a67108810d9",
-    "ts": "2026-12-03T10:27:38.043Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Les humains (1982)"
-  },
-  {
-    "id": "192242c2-fb47-4b50-01de-bb2de2845ed0",
-    "ts": "2026-12-03T10:25:06.986Z",
-    "ch": "attitudefranco",
-    "artists": "A.Roy, T. Larose, L-A. Cassidy",
-    "title": "Le Roy, La Rose Et Lou[p]"
-  },
-  {
-    "id": "a11eeffe-92bd-4fe5-5695-745dd4bd281f",
-    "ts": "2026-12-03T10:24:11.255Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
   }
 ]
