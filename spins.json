@@ -1,5 +1,40 @@
 [
   {
+    "id": "ba012b8d-1860-99db-b179-9939a5f69dc5",
+    "ts": "2026-12-04T14:23:10.680Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
+    "id": "d9ddc849-9064-ef43-fce9-ab8c1da1c3fd",
+    "ts": "2026-12-04T14:23:02.104Z",
+    "ch": "attitudefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
+    "id": "9911a26e-94cb-d0eb-1d0e-f984aaf331d7",
+    "ts": "2026-12-04T14:21:32.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Je dois m'en aller (1986)"
+  },
+  {
+    "id": "21f17592-d5d4-f590-1ed7-30a7296d4233",
+    "ts": "2026-12-04T14:19:35.761Z",
+    "ch": "attitudefranco",
+    "artists": "Kaëlla",
+    "title": "TON OMBRE"
+  },
+  {
+    "id": "5d36dd6e-86ca-4562-9ec6-03061a299ac3",
+    "ts": "2026-12-04T14:19:12.427Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
     "id": "3d50708a-54dc-ab5c-8fe0-ad9c2a33ab78",
     "ts": "2026-12-04T14:17:26.843Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Annie Villeneuve",
     "title": "Tout premier Noël"
-  },
-  {
-    "id": "b34e9360-e624-db7b-59eb-b87e36816c9d",
-    "ts": "2026-12-03T19:35:08.161Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "a4de67e7-4655-e33b-a90d-eb64eeafe489",
-    "ts": "2026-12-03T19:34:28.540Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo",
-    "title": "Shewing Gum"
-  },
-  {
-    "id": "c9bef212-58ba-e1df-c753-3318a778d983",
-    "ts": "2026-12-03T19:32:00.359Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "1bf39e1b-f401-3d5f-14f1-bd0590176195",
-    "ts": "2026-12-03T19:31:50.074Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "7c48316f-8d1f-7efa-aea4-51b95ded03ed",
-    "ts": "2026-12-03T19:31:42.299Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Tchiki Boum (1985)"
   }
 ]
