@@ -1,5 +1,26 @@
 [
   {
+    "id": "7f521df0-1d0e-c72f-ede0-dff39b444e9e",
+    "ts": "2026-12-04T05:53:30.300Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Rester dehors"
+  },
+  {
+    "id": "cdd79706-b4bc-7073-8b44-efcd7c082a6c",
+    "ts": "2026-12-04T05:53:11.202Z",
+    "ch": "influencefranco",
+    "artists": "Élage Diouf",
+    "title": "Tolouway"
+  },
+  {
+    "id": "c3e6bd7d-72d4-61ff-dcd7-3705406ef98e",
+    "ts": "2026-12-04T05:52:40.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
     "id": "62ca5ecd-773e-2626-e06e-4e8b16bf3900",
     "ts": "2026-12-04T05:49:42.988Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "La Vie Devant Toi (1996)"
-  },
-  {
-    "id": "4073665e-4836-1ffb-d1a0-45f0381175bd",
-    "ts": "2026-12-03T11:03:30.910Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "7d2a5146-3bfb-2c4c-6ab7-383f78ceef59",
-    "ts": "2026-12-03T11:01:55.685Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "0c06a383-a5f7-8634-53e4-c6f7224b663a",
-    "ts": "2026-12-03T11:01:46.605Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
