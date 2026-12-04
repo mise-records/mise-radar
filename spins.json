@@ -1,5 +1,47 @@
 [
   {
+    "id": "8fd981a6-6c8a-c056-356a-b6f7e54f9801",
+    "ts": "2026-12-04T03:13:44.963Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Rocky IV"
+  },
+  {
+    "id": "a5c2521f-edd6-4c79-09ff-a40176eedf5f",
+    "ts": "2026-12-04T03:13:39.157Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "5cd4381d-0e5a-613d-9a54-ade25bb946fd",
+    "ts": "2026-12-04T03:13:19.376Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "75c2d750-fab9-23d7-a832-d86893c648b6",
+    "ts": "2026-12-04T03:10:56.297Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "959a716a-e545-38ea-d3c8-f7845359e855",
+    "ts": "2026-12-04T03:10:14.921Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "62517c46-b930-6e84-ea70-a527946a8991",
+    "ts": "2026-12-04T03:09:52.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
     "id": "2bf6012b-5e58-4d89-24b7-799d8eb34027",
     "ts": "2026-12-04T03:08:11.352Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "2d73310f-816f-c074-6bab-21aa4e0c8a89",
-    "ts": "2026-12-03T08:28:47.095Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "4c95222a-0c94-77ff-c26b-6340a3988b47",
-    "ts": "2026-12-03T08:28:42.709Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "2f83a0c0-6e29-0f82-1471-4bf301e47763",
-    "ts": "2026-12-03T08:27:26.034Z",
-    "ch": "influencefranco",
-    "artists": "Mayfly",
-    "title": "Ma peau brule"
-  },
-  {
-    "id": "528e3529-e5c6-d4ae-2d38-070f089c23c8",
-    "ts": "2026-12-03T08:25:14.495Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "Elle m'a dit (2003)"
-  },
-  {
-    "id": "3dfd460c-e379-7eaa-a718-f5bd7e80f54a",
-    "ts": "2026-12-03T08:24:14.768Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "2ee7904f-5590-9e60-0fa3-2f178d888e3e",
-    "ts": "2026-12-03T08:23:40.714Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
