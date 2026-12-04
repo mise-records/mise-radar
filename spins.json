@@ -1,5 +1,33 @@
 [
   {
+    "id": "e4b9e520-0631-5561-b79b-c99289b0e714",
+    "ts": "2026-12-04T16:29:32.874Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "ad56f779-6558-e54c-3e87-3e142a08015c",
+    "ts": "2026-12-04T16:28:39.391Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "8fd634e5-ef2c-55b0-cedb-eac01cc2a3b7",
+    "ts": "2026-12-04T16:26:27.709Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "786fb65f-649c-8cad-4b32-c29bba55fd9e",
+    "ts": "2026-12-04T16:25:39.706Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est notre fete aujourd'hui"
+  },
+  {
     "id": "fac1f0c5-cd51-466f-030a-ce9622115c72",
     "ts": "2026-12-04T16:25:20.202Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fouki",
     "title": "80s"
-  },
-  {
-    "id": "106dd8b4-61b3-8f97-f220-b2e2a9df7c00",
-    "ts": "2026-12-03T21:44:10.799Z",
-    "ch": "influencefranco",
-    "artists": "goodgoodgood, Zach Chico, benjamiin",
-    "title": "goodgoodgood"
-  },
-  {
-    "id": "2bc3aaf7-b702-f82d-5e8e-29eb193a1754",
-    "ts": "2026-12-03T21:44:05.889Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
-  },
-  {
-    "id": "137d9374-a6ca-a75f-a813-c02a2b24c445",
-    "ts": "2026-12-03T21:41:50.191Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "7aa72bf3-9de7-e645-e0bc-039164fbfbc2",
-    "ts": "2026-12-03T21:41:23.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
   }
 ]
