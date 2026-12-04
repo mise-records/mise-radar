@@ -1,5 +1,26 @@
 [
   {
+    "id": "910e6277-d773-24a3-08fd-82e5a03b511a",
+    "ts": "2026-12-04T20:24:03.221Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Nathalie (1990)"
+  },
+  {
+    "id": "f95285ef-7174-46ec-5bc5-7392e49eab91",
+    "ts": "2026-12-04T20:22:42.364Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "7fe4d5ea-ac0a-db6a-22db-57a0100ca42e",
+    "ts": "2026-12-04T20:22:24.385Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Rien faire"
+  },
+  {
     "id": "17d8136b-d7c4-3089-7c3a-9b12ef4e0c9b",
     "ts": "2026-12-04T20:19:13.319Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dumas",
     "title": "J'erre (2003)"
-  },
-  {
-    "id": "dd8295ef-442a-2c7d-be85-47a81d7aaa61",
-    "ts": "2026-12-04T01:40:32.511Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Comment Te Dire"
-  },
-  {
-    "id": "c8381737-f929-97c6-945d-ac8cb09a7674",
-    "ts": "2026-12-04T01:40:08.697Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "8875c6a5-46c2-04ae-36cc-547b59c95cb9",
-    "ts": "2026-12-04T01:39:07.002Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
   }
 ]
