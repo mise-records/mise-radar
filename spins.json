@@ -1,5 +1,40 @@
 [
   {
+    "id": "88f305f7-60dc-4b37-2873-6e287e4a5f64",
+    "ts": "2026-12-04T08:43:43.016Z",
+    "ch": "attitudefranco",
+    "artists": "Noir Silence",
+    "title": "Martin de la Chasse-Galerie"
+  },
+  {
+    "id": "70ac1962-19e9-e695-832f-47c7e1fae0b3",
+    "ts": "2026-12-04T08:43:12.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "cfa349ea-5180-7e59-f86a-4c40b4ed832c",
+    "ts": "2026-12-04T08:42:05.549Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "58badd5c-2744-0166-1ffe-f193fc3c87a9",
+    "ts": "2026-12-04T08:40:11.664Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "a6c4eb93-73ec-e431-dd46-68d2175a513b",
+    "ts": "2026-12-04T08:39:43.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
     "id": "ae586acd-00cd-f963-344a-67479f802d8f",
     "ts": "2026-12-04T08:38:31.478Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "42cc6325-964f-535d-84f0-0ee3da9a9d04",
-    "ts": "2026-12-03T13:53:12.467Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "AFROKEB"
-  },
-  {
-    "id": "1536db74-b9e0-f1d0-fbb0-4f40aafcde7d",
-    "ts": "2026-12-03T13:51:20.127Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jamais trop tard (avec Lou Doillon)"
-  },
-  {
-    "id": "24d970d1-e4a8-bcd1-0e16-eae9c82a4dac",
-    "ts": "2026-12-03T13:51:05.321Z",
-    "ch": "lestubesfranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
-  },
-  {
-    "id": "453e9aaa-119d-cd49-aba9-7ec015098b5a",
-    "ts": "2026-12-03T13:49:35.270Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "99d3d4ad-e566-90e3-2f71-821a0e978ec3",
-    "ts": "2026-12-03T13:48:37.041Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
   }
 ]
