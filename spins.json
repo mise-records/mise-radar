@@ -1,5 +1,33 @@
 [
   {
+    "id": "b6519ad4-c0fd-2b8c-c2a8-13ef28723a8b",
+    "ts": "2026-12-04T03:42:05.393Z",
+    "ch": "influencefranco",
+    "artists": "Jo & Lazy",
+    "title": "Au Canada"
+  },
+  {
+    "id": "f9148464-8293-d99b-e494-25b79c197ccd",
+    "ts": "2026-12-04T03:41:12.321Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Cool Surf Bop"
+  },
+  {
+    "id": "66c499af-8ea5-06cd-3bcd-a68fd03adf3a",
+    "ts": "2026-12-04T03:40:47.203Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "673fd468-01c1-8bec-bc6e-525c5b868ea4",
+    "ts": "2026-12-04T03:40:02.214Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon, Cruzito & Karma Atchykah",
+    "title": "Supra All The Way"
+  },
+  {
     "id": "76958ff3-4405-dec2-96f8-80cb3181bb18",
     "ts": "2026-12-04T03:38:02.836Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet et Marjo",
     "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "43d3aab5-028f-6274-d733-d8e077f0aa56",
-    "ts": "2026-12-03T08:56:12.675Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
-  },
-  {
-    "id": "6f7249d2-8aa4-05b2-5e39-8111970ce496",
-    "ts": "2026-12-03T08:54:56.066Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Clo",
-    "title": "Leve tes voiles"
-  },
-  {
-    "id": "5f8d071f-29a9-b364-1e2b-b2592133e497",
-    "ts": "2026-12-03T08:53:38.562Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "60ee91de-8636-68d5-8d7a-a1535b4fa5ae",
-    "ts": "2026-12-03T08:52:39.642Z",
-    "ch": "attitudefranco",
-    "artists": "Perséide",
-    "title": "Amsterdam"
   }
 ]
