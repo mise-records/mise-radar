@@ -1,5 +1,40 @@
 [
   {
+    "id": "f3297ea9-2709-39a1-7111-258d4b069e64",
+    "ts": "2026-12-04T13:19:01.753Z",
+    "ch": "attitudefranco",
+    "artists": "DoMarier",
+    "title": "Helicoptere"
+  },
+  {
+    "id": "7ee4b9e0-ee5c-dc8e-efa0-98053ccaa7b8",
+    "ts": "2026-12-04T13:18:13.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "c3c0d7ea-fdb8-ecdd-ce85-f7531af5fe9c",
+    "ts": "2026-12-04T13:17:38.295Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "7d2a53d5-eae5-4b11-0d44-d02752689399",
+    "ts": "2026-12-04T13:16:05.017Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "Ziggy (Un garçon...) (1991)"
+  },
+  {
+    "id": "52e9a337-c84f-e5d5-ba05-ddff21bb4822",
+    "ts": "2026-12-04T13:15:02.622Z",
+    "ch": "lestubesfranco",
+    "artists": "Jenny Rock",
+    "title": "C'est un secret"
+  },
+  {
     "id": "bb12c546-e9d1-283e-fcf3-d4afebb06baa",
     "ts": "2026-12-04T13:14:26.521Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Simard",
     "title": "Rêver trop"
-  },
-  {
-    "id": "21e9fd6e-c834-057a-e19d-f17f0cfcfe77",
-    "ts": "2026-12-03T18:30:23.936Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Dynastie"
-  },
-  {
-    "id": "02000fdf-d454-07df-585f-a2fa5e4a1d88",
-    "ts": "2026-12-03T18:29:07.514Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "2f218d79-3fd5-bc40-0435-11c47148a603",
-    "ts": "2026-12-03T18:29:05.188Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "4452a0b6-a482-fc26-b60e-b28cd999ba40",
-    "ts": "2026-12-03T18:26:36.494Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
-  },
-  {
-    "id": "778dc2a5-cdd9-b178-9176-cb9f68a7214a",
-    "ts": "2026-12-03T18:25:36.181Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
   }
 ]
