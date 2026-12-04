@@ -1,5 +1,47 @@
 [
   {
+    "id": "491190e9-9a01-534a-a93f-c36d9922f0de",
+    "ts": "2026-12-04T11:19:05.204Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "fb97d6ae-9e9f-8e80-d6b5-527a814038f5",
+    "ts": "2026-12-04T11:18:45.998Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "L'argent fait le bonheur (1999)"
+  },
+  {
+    "id": "5701fa01-1b98-cddd-4c66-8bef2054f657",
+    "ts": "2026-12-04T11:18:14.897Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
+    "id": "9ca9b626-6db8-7816-ba49-f43d0b156fc7",
+    "ts": "2026-12-04T11:16:08.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "db099ceb-b1df-c075-66dd-5f1c93741825",
+    "ts": "2026-12-04T11:15:54.340Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "61f3d3cb-0280-1702-1865-9be9a5dad822",
+    "ts": "2026-12-04T11:14:23.768Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
     "id": "889c5762-c2f9-96cc-2ecb-aeef5bf7eb7d",
     "ts": "2026-12-04T11:12:31.249Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bran Van 3000",
     "title": "Forest (1998)"
-  },
-  {
-    "id": "158c9329-623e-b5f9-2bf0-91d3278ff12a",
-    "ts": "2026-12-03T16:30:52.794Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "16043752-bd57-45cd-b01c-f00474f291ed",
-    "ts": "2026-12-03T16:30:26.357Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "Rebarbatives"
-  },
-  {
-    "id": "33a531fb-847a-f2bf-3071-763c405e8b0d",
-    "ts": "2026-12-03T16:27:42.831Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "430ecc99-4696-6bb0-fe37-8f6ddac999f1",
-    "ts": "2026-12-03T16:26:44.676Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "2673460b-f444-e004-454d-78d9743077d6",
-    "ts": "2026-12-03T16:25:38.470Z",
-    "ch": "attitudefranco",
-    "artists": "Lord Huron",
-    "title": "Ton Autre Vie (feat. Sarah Dugas)"
-  },
-  {
-    "id": "de025d5b-4462-af3f-eca4-16683930e62e",
-    "ts": "2026-12-03T16:24:15.698Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
   }
 ]
