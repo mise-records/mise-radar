@@ -1,5 +1,47 @@
 [
   {
+    "id": "c3723bc1-5aca-0516-b94e-177a1f04a794",
+    "ts": "2026-12-04T06:00:17.748Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Jusque-la"
+  },
+  {
+    "id": "02d5367a-4914-c03d-5011-cdc960705ce1",
+    "ts": "2026-12-04T06:00:09.646Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "bfec8579-2037-5ad5-8dd3-b625ede3507e",
+    "ts": "2026-12-04T05:59:17.625Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Le deni de l'evidence (2008)"
+  },
+  {
+    "id": "c19824dd-faf7-1367-f076-27398031df21",
+    "ts": "2026-12-04T05:57:05.732Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie 500",
+    "title": "La fievre"
+  },
+  {
+    "id": "76c310d9-4927-8c87-663f-0b6a8a030e15",
+    "ts": "2026-12-04T05:56:42.354Z",
+    "ch": "influencefranco",
+    "artists": "Calamine",
+    "title": "Mona Lise"
+  },
+  {
+    "id": "d59bc124-09c4-f4b7-c13e-f60a891a3047",
+    "ts": "2026-12-04T05:55:30.010Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "7f521df0-1d0e-c72f-ede0-dff39b444e9e",
     "ts": "2026-12-04T05:53:30.300Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Valérie Carpentier",
     "title": "Fidji (remix) (ft. Izzy Scal)"
-  },
-  {
-    "id": "afd7a89d-2bfc-a776-528f-b59a74f0e573",
-    "ts": "2026-12-03T11:11:18.892Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "5650ac62-da2c-734d-2774-ac804f30d567",
-    "ts": "2026-12-03T11:10:02.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "6c5be701-7948-b6e5-4b33-7156252cd585",
-    "ts": "2026-12-03T11:08:55.487Z",
-    "ch": "influencefranco",
-    "artists": "Polo et Pan",
-    "title": "Coeur croise"
-  },
-  {
-    "id": "4f427f57-1992-0956-9110-26a342d814db",
-    "ts": "2026-12-03T11:07:13.432Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "4993a95d-fbd1-a243-4f59-bc129f7e1f58",
-    "ts": "2026-12-03T11:05:59.998Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "7119771d-8e18-5aef-8b02-5f2f81f54a75",
-    "ts": "2026-12-03T11:05:42.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "La Vie Devant Toi (1996)"
   }
 ]
