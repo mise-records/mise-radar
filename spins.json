@@ -1,5 +1,40 @@
 [
   {
+    "id": "fabb5ba3-2195-4727-a5ca-cd874d263fa7",
+    "ts": "2026-12-04T18:47:31.572Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "a3fea706-7d0e-59c1-306b-678b612294ee",
+    "ts": "2026-12-04T18:47:21.034Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "7925fde5-1db5-1564-bf62-08c09d33e8f0",
+    "ts": "2026-12-04T18:45:48.302Z",
+    "ch": "attitudefranco",
+    "artists": "Julie Aubé",
+    "title": "Ce que mon coeur pense"
+  },
+  {
+    "id": "fad1220f-0b18-8105-702f-76b0b5256eaf",
+    "ts": "2026-12-04T18:45:28.664Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "5a2a32c7-1626-b34d-f772-b0acb1e28cb7",
+    "ts": "2026-12-04T18:45:02.405Z",
+    "ch": "influencefranco",
+    "artists": "MARCH",
+    "title": "New Desires [VF]"
+  },
+  {
     "id": "63b29e82-f605-e80c-4ccf-9509363eafeb",
     "ts": "2026-12-04T18:43:36.773Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les B.B.",
     "title": "Voici le Père Noël"
-  },
-  {
-    "id": "e001d7a3-71d5-a672-8ae0-f5fa4228b260",
-    "ts": "2026-12-04T00:02:46.957Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "ad2b089f-6f80-865a-fc6a-fd99144982b6",
-    "ts": "2026-12-04T00:00:40.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
-  },
-  {
-    "id": "00ebad65-9b50-fdd5-46be-500dfbb6b562",
-    "ts": "2026-12-04T00:00:34.678Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "501604c1-9352-a3c7-f0ac-843cfbaf291a",
-    "ts": "2026-12-03T23:59:22.820Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Madone"
-  },
-  {
-    "id": "32526930-96fd-bff5-e91a-4b0e6a6b6436",
-    "ts": "2026-12-03T23:59:21.205Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
