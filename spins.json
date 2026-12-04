@@ -1,5 +1,47 @@
 [
   {
+    "id": "0283b10e-4ed3-3a2f-7503-db16be183cb1",
+    "ts": "2026-12-04T09:49:03.250Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "fce11a74-b765-8b89-d9b4-8c5a8a9da3ae",
+    "ts": "2026-12-04T09:48:59.045Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "1143e3b6-6881-0305-09b5-148875123704",
+    "ts": "2026-12-04T09:47:22.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Durand",
+    "title": "Coeurs Migratoires (2008)"
+  },
+  {
+    "id": "004cc038-a88c-a99f-399c-fd9f7910f222",
+    "ts": "2026-12-04T09:46:21.969Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Ou je m'en vais"
+  },
+  {
+    "id": "1f04f4e0-f6f6-3abf-668f-d7ac898c7c1f",
+    "ts": "2026-12-04T09:45:38.977Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "683af984-ad1b-7de4-9848-2376663abea1",
+    "ts": "2026-12-04T09:44:47.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "74f15f27-663b-916f-8369-39e0d2db6888",
     "ts": "2026-12-04T09:42:38.402Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "6630fb92-01eb-9943-8c05-0997c811551e",
-    "ts": "2026-12-03T15:01:14.219Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "a9272f4f-8cc4-10a0-b427-78208db759ad",
-    "ts": "2026-12-03T15:01:02.037Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "9bc284dd-d580-7a79-35ec-efb32c8bf2ed",
-    "ts": "2026-12-03T14:59:14.100Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "J'lache pas (1981)"
-  },
-  {
-    "id": "8aa60cee-0164-4473-9723-3d3a5384dad7",
-    "ts": "2026-12-03T14:57:49.864Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
-  },
-  {
-    "id": "426189e9-065d-ac87-2905-96ff6d61c8c4",
-    "ts": "2026-12-03T14:57:32.286Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "F*ck You"
-  },
-  {
-    "id": "b9fa05bb-4c32-91b8-f976-ed86c859dbf9",
-    "ts": "2026-12-03T14:56:11.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
