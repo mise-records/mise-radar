@@ -1,5 +1,26 @@
 [
   {
+    "id": "39e68e1b-e49b-7121-52f6-8ff319e79b09",
+    "ts": "2026-12-04T06:03:57.600Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "8902b4c4-f92f-dd8f-035a-1c2536659c36",
+    "ts": "2026-12-04T06:03:33.581Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
+    "id": "65137df2-61f9-e18a-e535-5c5495e66394",
+    "ts": "2026-12-04T06:03:00.324Z",
+    "ch": "attitudefranco",
+    "artists": "Nick Neo",
+    "title": "Astrale"
+  },
+  {
     "id": "c3723bc1-5aca-0516-b94e-177a1f04a794",
     "ts": "2026-12-04T06:00:17.748Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura & Joé Dwèt Filé",
     "title": "Baddies"
-  },
-  {
-    "id": "5cfe3a48-800c-c2bf-a845-97ce9d42451c",
-    "ts": "2026-12-03T11:13:38.850Z",
-    "ch": "attitudefranco",
-    "artists": "Jim Corcoran",
-    "title": "Perdus dans le meme decor (1986)"
-  },
-  {
-    "id": "f9dd8cb9-298d-3501-5d20-08d3793aec66",
-    "ts": "2026-12-03T11:12:44.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "d7e475a3-dd7a-2cb7-a40b-d0ed31e5c0eb",
-    "ts": "2026-12-03T11:12:04.877Z",
-    "ch": "influencefranco",
-    "artists": "Valérie Carpentier",
-    "title": "Fidji (remix) (ft. Izzy Scal)"
   }
 ]
