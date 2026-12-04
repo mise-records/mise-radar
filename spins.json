@@ -1,5 +1,47 @@
 [
   {
+    "id": "5f880a70-0ebc-dade-07df-28767a4dee48",
+    "ts": "2026-12-04T21:05:01.661Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "f42f4864-c44f-ecd0-4b57-8a2638323564",
+    "ts": "2026-12-04T21:04:58.099Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "bb9f2710-b405-bacb-bdf9-a64901103a9d",
+    "ts": "2026-12-04T21:02:32.964Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "4f0ede72-b5a3-560d-2984-03f356cfd21b",
+    "ts": "2026-12-04T21:02:15.277Z",
+    "ch": "influencefranco",
+    "artists": "Komo, Sans Pression, OG Cyrus, Zarah Jamieson",
+    "title": "Noel d'avant"
+  },
+  {
+    "id": "dcc3f7e9-8b6d-4036-85c1-d71557a6f59b",
+    "ts": "2026-12-04T21:01:12.113Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "On se demande"
+  },
+  {
+    "id": "f433d7e7-5263-fa2c-c135-e54bbb9e9fb9",
+    "ts": "2026-12-04T20:59:31.685Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
     "id": "e2017659-7105-7a73-6b25-50ca32f61ea0",
     "ts": "2026-12-04T20:59:12.041Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "5aec5667-60d5-e387-0a4b-a955ec4acf63",
-    "ts": "2026-12-04T02:25:53.173Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Sans voix"
-  },
-  {
-    "id": "da5a9f6d-8cee-6197-bfcb-e703b4c21494",
-    "ts": "2026-12-04T02:24:00.785Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "a5bbd4ee-59ce-b7ff-0014-5fb115f6372e",
-    "ts": "2026-12-04T02:22:51.078Z",
-    "ch": "influencefranco",
-    "artists": "Debbie Tebbs",
-    "title": "Best Life"
-  },
-  {
-    "id": "90061d9a-08fe-0e3b-cdbd-550330f34a5a",
-    "ts": "2026-12-04T02:21:36.106Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "36dc3275-abf8-ea26-fa2f-b7c98ae0563e",
-    "ts": "2026-12-04T02:20:48.410Z",
-    "ch": "influencefranco",
-    "artists": "Loryann",
-    "title": "Gimme Some Love (VF)"
-  },
-  {
-    "id": "5d81982b-bd1c-067c-d4c1-e846db96c37d",
-    "ts": "2026-12-04T02:19:59.107Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
   }
 ]
