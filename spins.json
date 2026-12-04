@@ -1,5 +1,33 @@
 [
   {
+    "id": "e6757eca-77a3-ae46-69c1-ffaf987381eb",
+    "ts": "2026-12-04T00:39:03.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "d31cf1cf-5de2-01e6-969d-dd520f746b30",
+    "ts": "2026-12-04T00:38:46.594Z",
+    "ch": "influencefranco",
+    "artists": "Kevin Bazinet",
+    "title": "En ce soir de Noel"
+  },
+  {
+    "id": "2e5f6e41-604b-267f-1a1a-75a8c71ffee2",
+    "ts": "2026-12-04T00:37:31.589Z",
+    "ch": "attitudefranco",
+    "artists": "Mehdi Cayenne",
+    "title": "Bye mon bebe bye ma belle"
+  },
+  {
+    "id": "1bd75340-7b89-fa75-da04-811eb3de360c",
+    "ts": "2026-12-04T00:35:35.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
     "id": "c1d70d3c-e371-1bc2-40e3-ae08d7be218f",
     "ts": "2026-12-04T00:34:10.878Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "7c0a5b20-238e-d720-055b-7bf186665d19",
-    "ts": "2026-12-03T04:22:54.349Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Echos"
-  },
-  {
-    "id": "5f344264-29ab-b849-7816-484c68bfac5d",
-    "ts": "2026-12-03T04:22:27.205Z",
-    "ch": "influencefranco",
-    "artists": "St-Prince",
-    "title": "TOUT OU RIEN"
-  },
-  {
-    "id": "e0b40aaa-d7dc-7a00-da0c-dccd8c3f9a4d",
-    "ts": "2026-12-03T04:19:48.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "b8f0d8db-5444-28b7-c1eb-71f8f4321251",
-    "ts": "2026-12-03T04:19:48.094Z",
-    "ch": "attitudefranco",
-    "artists": "Alice Bro",
-    "title": "Six-pack"
   }
 ]
