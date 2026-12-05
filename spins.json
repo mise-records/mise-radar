@@ -1,5 +1,33 @@
 [
   {
+    "id": "0ffd1313-1442-04a8-9d22-f848bb9e5542",
+    "ts": "2026-12-05T03:49:06.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "8ecd3763-4ae6-07f5-59d0-73794d59f02f",
+    "ts": "2026-12-05T03:49:05.439Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Moto",
+    "title": "FRAP"
+  },
+  {
+    "id": "963167c6-920a-5cb3-9860-6088bd4de46d",
+    "ts": "2026-12-05T03:46:53.783Z",
+    "ch": "attitudefranco",
+    "artists": "Janvier l'été",
+    "title": "Les disparus"
+  },
+  {
+    "id": "bbf65fc2-3b81-77fb-ed91-6a35607b7945",
+    "ts": "2026-12-05T03:46:23.343Z",
+    "ch": "influencefranco",
+    "artists": "S.B., St-Saoul & Madizm",
+    "title": "Chats sauvages"
+  },
+  {
     "id": "361a6004-025c-a1c0-2cc4-c47020476849",
     "ts": "2026-12-05T03:44:49.389Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeGlobe",
     "title": "L'age du Bronze"
-  },
-  {
-    "id": "75ca01fe-f6e1-04cd-f584-bbe56a674a10",
-    "ts": "2026-12-04T09:10:25.780Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "This Is My Life"
-  },
-  {
-    "id": "2910f3fc-b043-a4c2-2544-dfe9faac4663",
-    "ts": "2026-12-04T09:09:06.981Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "76b267b4-e3b7-344c-dd28-201fa51ec9d1",
-    "ts": "2026-12-04T09:07:03.463Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "a5491b52-a0c8-0f12-a0c1-6c7dedac33c7",
-    "ts": "2026-12-04T09:05:56.365Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
