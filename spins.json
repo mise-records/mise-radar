@@ -1,5 +1,40 @@
 [
   {
+    "id": "747711ed-ea8a-28a0-6b77-da262183e434",
+    "ts": "2026-12-05T05:59:11.325Z",
+    "ch": "attitudefranco",
+    "artists": "PUST",
+    "title": "Y a pas d'pantoute"
+  },
+  {
+    "id": "aeb18366-5aef-4081-85f6-3fef4f882ed9",
+    "ts": "2026-12-05T05:59:02.123Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "c69fb841-f3f7-c3c7-7467-9a09d65657d5",
+    "ts": "2026-12-05T05:56:40.206Z",
+    "ch": "attitudefranco",
+    "artists": "Trop Belle",
+    "title": "Va Viens"
+  },
+  {
+    "id": "c60c25af-9630-a029-3d47-999eb89cd38d",
+    "ts": "2026-12-05T05:56:14.454Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Ciao ft. O.Z"
+  },
+  {
+    "id": "34e3df7f-c284-8505-e769-c06a9cdcd3fc",
+    "ts": "2026-12-05T05:56:12.958Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
     "id": "969cb1b0-4d60-29e4-7ff7-4e55f4df71c2",
     "ts": "2026-12-05T05:52:54.312Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simon Kearney",
     "title": "Out of stock"
-  },
-  {
-    "id": "49874fe9-550e-1b9a-2a9d-66be34945d12",
-    "ts": "2026-12-04T11:21:43.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "e623d7d5-7533-3ef7-c63a-85884de6b184",
-    "ts": "2026-12-04T11:21:24.550Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
-  },
-  {
-    "id": "491190e9-9a01-534a-a93f-c36d9922f0de",
-    "ts": "2026-12-04T11:19:05.204Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "fb97d6ae-9e9f-8e80-d6b5-527a814038f5",
-    "ts": "2026-12-04T11:18:45.998Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "L'argent fait le bonheur (1999)"
-  },
-  {
-    "id": "5701fa01-1b98-cddd-4c66-8bef2054f657",
-    "ts": "2026-12-04T11:18:14.897Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
   }
 ]
