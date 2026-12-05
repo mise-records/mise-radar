@@ -1,5 +1,26 @@
 [
   {
+    "id": "ed01b704-57b7-e638-4521-d4864b541d80",
+    "ts": "2026-12-05T02:48:32.038Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Tornade"
+  },
+  {
+    "id": "9d555c6a-b2bc-f27e-1e4d-18ac8654cb7f",
+    "ts": "2026-12-05T02:48:00.065Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "9281e33a-dd35-87c2-0ee6-ae4df8c50105",
+    "ts": "2026-12-05T02:46:42.875Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
     "id": "ad1883d9-85d1-35cd-165f-591de73d3e6c",
     "ts": "2026-12-05T02:44:20.477Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lili Fatale",
     "title": "Mimi (1997)"
-  },
-  {
-    "id": "c9884af8-4797-c07b-4040-be5681a5cc2a",
-    "ts": "2026-12-04T08:11:05.042Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "e71c6d41-cd84-4adb-45ff-0c96461d9662",
-    "ts": "2026-12-04T08:10:03.044Z",
-    "ch": "attitudefranco",
-    "artists": "FUUDGE",
-    "title": "La honte"
-  },
-  {
-    "id": "bfc39001-2def-0c71-c275-28539fbbbd25",
-    "ts": "2026-12-04T08:07:56.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
   }
 ]
