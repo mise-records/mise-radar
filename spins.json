@@ -1,5 +1,33 @@
 [
   {
+    "id": "4f33752c-832b-5137-bdb8-8ea2c4e03385",
+    "ts": "2026-12-05T08:18:16.891Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "197574c8-6b24-cd08-8881-2b5a68b2dd92",
+    "ts": "2026-12-05T08:17:35.848Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
+    "id": "12d76b64-56a2-175a-6c77-c87fc4492303",
+    "ts": "2026-12-05T08:15:41.677Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Plan a trois"
+  },
+  {
+    "id": "580bcd91-279e-ed34-f435-c1d9636d27b2",
+    "ts": "2026-12-05T08:14:34.248Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
     "id": "7e4355e5-3802-95a8-e69b-57e1a5dd7d65",
     "ts": "2026-12-05T08:13:52.826Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian",
     "title": "Genocide"
-  },
-  {
-    "id": "f2c71849-3eb8-cba5-d74f-c11a55ede346",
-    "ts": "2026-12-04T13:32:29.828Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
-  },
-  {
-    "id": "7fdfa6ca-b7ef-927b-de86-b17b888fc5c2",
-    "ts": "2026-12-04T13:32:09.992Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "a548dec8-5140-d6a8-fe18-3848290267b5",
-    "ts": "2026-12-04T13:30:55.105Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "b62faabe-5391-5069-64cd-21b47d1bd400",
-    "ts": "2026-12-04T13:29:00.446Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Pate chinois"
   }
 ]
