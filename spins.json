@@ -1,5 +1,40 @@
 [
   {
+    "id": "ff09cd6a-aacf-e868-6dd6-3bcbe7ec2845",
+    "ts": "2026-12-05T01:44:10.057Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Courir"
+  },
+  {
+    "id": "4221b2c0-5c69-9e2c-51b1-43be97e7086a",
+    "ts": "2026-12-05T01:43:23.666Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "962699b4-a382-e0be-4ab1-39583a5b2afc",
+    "ts": "2026-12-05T01:40:56.349Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "De trop"
+  },
+  {
+    "id": "438f8d29-c997-65bf-4321-d64809ecb75a",
+    "ts": "2026-12-05T01:40:52.843Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "9c8a2474-a892-a005-7270-6a50b0a83cea",
+    "ts": "2026-12-05T01:40:50.213Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
     "id": "ac3f00a1-471b-3aef-edf2-14e29114c4af",
     "ts": "2026-12-05T01:38:07.348Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "bcc8a627-d991-2329-c6cd-7eb1c532d53c",
-    "ts": "2026-12-04T07:03:54.632Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Revolte vers (feat. Dan Fiyah Beats)"
-  },
-  {
-    "id": "a7553265-73ba-df96-c7be-8e693b1808c1",
-    "ts": "2026-12-04T07:03:02.604Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "6a5e8c71-a7dd-06b0-3c3f-87b7ebd1992a",
-    "ts": "2026-12-04T07:01:02.980Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "a3586e5a-fd10-ec7f-13e1-c43638266916",
-    "ts": "2026-12-04T07:00:16.585Z",
-    "ch": "influencefranco",
-    "artists": "Sabrina Sabotage",
-    "title": "Dans mes DMs"
-  },
-  {
-    "id": "6a679412-a246-b2a9-c03a-a48816ab74dc",
-    "ts": "2026-12-04T07:00:12.993Z",
-    "ch": "attitudefranco",
-    "artists": "Florence K",
-    "title": "Mon joyeux Noel"
   }
 ]
