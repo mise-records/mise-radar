@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c5fcc6a-3d15-a83f-8023-4eade76b0688",
+    "ts": "2026-12-05T03:23:41.483Z",
+    "ch": "influencefranco",
+    "artists": "Brown Family",
+    "title": "Parapluie"
+  },
+  {
+    "id": "fd8303ec-9649-cc00-d8a1-dc9e873e9f3f",
+    "ts": "2026-12-05T03:23:25.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "A toutes les fois (1974)"
+  },
+  {
+    "id": "72ead039-1224-57b0-b78c-b6b9934bbe68",
+    "ts": "2026-12-05T03:23:20.538Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Robert",
+    "title": "FMLP"
+  },
+  {
+    "id": "b0c7e577-8796-df29-7598-e427e0ea96b2",
+    "ts": "2026-12-05T03:21:32.154Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
+  },
+  {
+    "id": "db1dde5b-28da-1141-05b9-3fb5db3c99f7",
+    "ts": "2026-12-05T03:20:36.259Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "884e7f14-32e5-bfe3-e4a2-daabdf1fe503",
+    "ts": "2026-12-05T03:19:48.426Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Si on allait"
+  },
+  {
     "id": "471701f0-fcb1-2d78-6e3a-0a81bc0f60e0",
     "ts": "2026-12-05T03:18:14.092Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adieu Narcisse",
     "title": "Jamais"
-  },
-  {
-    "id": "c1900aa5-317b-ccdf-c5e6-32d8853dd7e2",
-    "ts": "2026-12-04T08:47:15.118Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Chantal Toupin",
-    "title": "Cette melodie (2005)"
-  },
-  {
-    "id": "78901588-3520-29c3-a943-79347643512d",
-    "ts": "2026-12-04T08:45:58.399Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "88f305f7-60dc-4b37-2873-6e287e4a5f64",
-    "ts": "2026-12-04T08:43:43.016Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "Martin de la Chasse-Galerie"
-  },
-  {
-    "id": "70ac1962-19e9-e695-832f-47c7e1fae0b3",
-    "ts": "2026-12-04T08:43:12.888Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "cfa349ea-5180-7e59-f86a-4c40b4ed832c",
-    "ts": "2026-12-04T08:42:05.549Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "58badd5c-2744-0166-1ffe-f193fc3c87a9",
-    "ts": "2026-12-04T08:40:11.664Z",
-    "ch": "attitudefranco",
-    "artists": "Valence, Ariane Roy",
-    "title": "Charlie"
   }
 ]
