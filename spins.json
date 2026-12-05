@@ -1,5 +1,19 @@
 [
   {
+    "id": "1e5361ab-f99b-6957-c275-69606838f251",
+    "ts": "2026-12-05T12:51:30.630Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "92b93a82-85ca-bf5c-d664-3318ba5b87d9",
+    "ts": "2026-12-05T12:51:17.125Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "3f0f72ef-7d54-7d17-6432-f48821deafa9",
     "ts": "2026-12-05T12:48:05.538Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "442ada41-ff3e-4442-222d-9b06a6900c8e",
-    "ts": "2026-12-04T18:06:42.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "54bbcff2-bdbe-19f5-b072-f8c707b0308b",
-    "ts": "2026-12-04T18:04:23.738Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
