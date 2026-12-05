@@ -1,5 +1,26 @@
 [
   {
+    "id": "969cb1b0-4d60-29e4-7ff7-4e55f4df71c2",
+    "ts": "2026-12-05T05:52:54.312Z",
+    "ch": "influencefranco",
+    "artists": "Naya Ali Feat. Connaisseur Ticaso",
+    "title": "Air Ali - Remix"
+  },
+  {
+    "id": "823a49de-8948-89bc-8e22-84f57eb44117",
+    "ts": "2026-12-05T05:52:25.946Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "dbcc706f-f875-d767-8b76-7e3966ac047d",
+    "ts": "2026-12-05T05:52:00.619Z",
+    "ch": "attitudefranco",
+    "artists": "Tempete",
+    "title": "Patente"
+  },
+  {
     "id": "6e9be790-47ff-2a61-a6ca-e885098381bd",
     "ts": "2026-12-05T05:49:56.303Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kethe Magane",
     "title": "Downtown"
-  },
-  {
-    "id": "9ca9b626-6db8-7816-ba49-f43d0b156fc7",
-    "ts": "2026-12-04T11:16:08.961Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "db099ceb-b1df-c075-66dd-5f1c93741825",
-    "ts": "2026-12-04T11:15:54.340Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "61f3d3cb-0280-1702-1865-9be9a5dad822",
-    "ts": "2026-12-04T11:14:23.768Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
   }
 ]
