@@ -1,5 +1,26 @@
 [
   {
+    "id": "32cd1dbb-d3a6-956e-98cd-0d6b21f39a65",
+    "ts": "2026-12-05T19:28:24.674Z",
+    "ch": "attitudefranco",
+    "artists": "LNH P2",
+    "title": "FLA 2 MTL 1"
+  },
+  {
+    "id": "80e79cfc-0779-525a-2bb3-307e10b9dee0",
+    "ts": "2026-12-05T19:28:23.044Z",
+    "ch": "influencefranco",
+    "artists": "Racine",
+    "title": "D.D.C. (Drogue de choix)"
+  },
+  {
+    "id": "ad9c0a6f-16ac-1ade-d3e5-e51a68a24786",
+    "ts": "2026-12-05T19:25:42.559Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
     "id": "43aabfe5-362b-220f-d6c0-134bdf3f75ee",
     "ts": "2026-12-05T19:25:04.760Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "824dd015-8835-feea-2049-d4ab4a0d03a3",
-    "ts": "2026-12-05T00:19:56.895Z",
-    "ch": "attitudefranco",
-    "artists": "Anis",
-    "title": "Tour Eiffel"
-  },
-  {
-    "id": "34065bef-c31c-4c02-c5af-eb6a6b558b25",
-    "ts": "2026-12-05T00:17:39.430Z",
-    "ch": "influencefranco",
-    "artists": "Le Couleur",
-    "title": "Le Dernier Noel"
-  },
-  {
-    "id": "1f91a027-b14e-ae48-e8fe-565de5b06487",
-    "ts": "2026-12-05T00:17:13.709Z",
-    "ch": "attitudefranco",
-    "artists": "Carla Chanelle",
-    "title": "Lilas"
   }
 ]
