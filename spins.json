@@ -1,5 +1,19 @@
 [
   {
+    "id": "637cfaa3-e896-6cd5-ee7d-5bdf734c2a2b",
+    "ts": "2026-12-05T21:21:41.970Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "96b8fe96-573b-93ec-0dfb-1497933ad3e7",
+    "ts": "2026-12-05T21:19:55.310Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
     "id": "d5c05565-07b1-3294-97f6-dfcbbd22f307",
     "ts": "2026-12-05T21:19:33.185Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "1c100e75-599f-1f5d-7590-876ecd7a4a06",
-    "ts": "2026-12-05T01:49:43.558Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "L'amour est un jeu"
-  },
-  {
-    "id": "e774b04b-4b93-6f0b-ba12-1d4689dcc003",
-    "ts": "2026-12-05T01:49:02.524Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
   }
 ]
