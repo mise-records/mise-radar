@@ -1,5 +1,40 @@
 [
   {
+    "id": "a6dcb170-e4fc-3dc7-c7c0-6452b528d09a",
+    "ts": "2026-12-05T02:24:35.302Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Paradis",
+    "title": "Divine idylle"
+  },
+  {
+    "id": "7fddf279-1e2f-4f8e-95ae-e3a6e26f0b47",
+    "ts": "2026-12-05T02:24:24.601Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Avant que la nuit tombe"
+  },
+  {
+    "id": "afcbf372-db19-1349-66cb-15039c7e77ac",
+    "ts": "2026-12-05T02:22:26.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Corneille",
+    "title": "Nouveau Monde"
+  },
+  {
+    "id": "04277cb0-a16e-86b6-00aa-5db9cff43d3a",
+    "ts": "2026-12-05T02:20:53.585Z",
+    "ch": "influencefranco",
+    "artists": "Sunny Duval",
+    "title": "Pourquoi faire aujourd'hui - Remix (feat. Lisa LeBlanc)"
+  },
+  {
+    "id": "a5a5c5bd-49f5-f181-8501-e389659bb61c",
+    "ts": "2026-12-05T02:20:43.331Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Le bureau du medecin (2010)"
+  },
+  {
     "id": "8f987a24-f206-67b9-415a-82518c339c3d",
     "ts": "2026-12-05T02:17:51.820Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emma Lepine",
     "title": "Dechire mes pages"
-  },
-  {
-    "id": "fa1ceb84-8f28-7f83-02a8-1be5b1003ba9",
-    "ts": "2026-12-04T07:45:31.419Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "ca2f52f7-dc3f-fdfa-2787-e47472d251cf",
-    "ts": "2026-12-04T07:43:34.134Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "15bdd00a-dd7a-1f76-096c-24175509d4b9",
-    "ts": "2026-12-04T07:42:13.394Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
-  },
-  {
-    "id": "621df7ff-e82e-d1a3-6095-b1071f827810",
-    "ts": "2026-12-04T07:40:28.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Le temps de m'y faire (1996)"
-  },
-  {
-    "id": "020891e8-6ec4-8abd-6d7e-88a275ff4f63",
-    "ts": "2026-12-04T07:39:58.633Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
   }
 ]
