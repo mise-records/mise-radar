@@ -1,5 +1,40 @@
 [
   {
+    "id": "12c32ca9-61b2-e437-0ca4-7a1a68566033",
+    "ts": "2026-12-05T06:59:29.369Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "8f25a256-7096-a266-4823-d598ed96f93d",
+    "ts": "2026-12-05T06:59:14.216Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "42b9d0b9-0e7c-b1bb-5f1b-a016d9b0a260",
+    "ts": "2026-12-05T06:56:03.719Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "La marge"
+  },
+  {
+    "id": "5ccb0ccb-55be-d763-5da5-2414f8380d99",
+    "ts": "2026-12-05T06:56:01.587Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "Pour Toi"
+  },
+  {
+    "id": "b6ac5e46-d7b5-71ab-362a-3e9e67894b3e",
+    "ts": "2026-12-05T06:55:16.535Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
     "id": "d27989ba-40b1-891a-d4ea-c7b4b4c9a556",
     "ts": "2026-12-05T06:53:05.502Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "e7192a22-8d5a-456e-1697-8fe58d3ea98c",
-    "ts": "2026-12-04T12:17:11.852Z",
-    "ch": "attitudefranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "6da3cbdb-90c6-3bf8-57db-c37a07553609",
-    "ts": "2026-12-04T12:16:38.384Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "9f3823e6-ac7f-ae75-6143-9ab27af17a92",
-    "ts": "2026-12-04T12:14:51.059Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Demontigny",
-    "title": "Je suis un mari fidele"
-  },
-  {
-    "id": "e2ba3c5b-5a13-a019-2f06-f7ac593b8e21",
-    "ts": "2026-12-04T12:13:47.661Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "c11fb3af-a148-4b58-437a-0792de7eb9ce",
-    "ts": "2026-12-04T12:12:59.243Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
   }
 ]
