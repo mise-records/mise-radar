@@ -1,5 +1,47 @@
 [
   {
+    "id": "2b4ca13a-8492-31f4-9b7e-07a257d1611a",
+    "ts": "2026-12-05T10:23:38.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "a46249b6-f345-820d-26c7-404bb4b1cef7",
+    "ts": "2026-12-05T10:23:11.387Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Qui Sait? (1990)"
+  },
+  {
+    "id": "af3c144e-c2ba-d1c1-fb69-1a333d5c6a37",
+    "ts": "2026-12-05T10:22:15.518Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "9ae38ad7-30c5-d8ee-2d4c-762e966e33d7",
+    "ts": "2026-12-05T10:20:49.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "07347bf1-5e4b-06ec-ccd5-94af51a14d99",
+    "ts": "2026-12-05T10:19:54.202Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "4ff991b8-bf84-2f65-cfa5-70966b5e2d96",
+    "ts": "2026-12-05T10:19:09.335Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
     "id": "79c1860f-1912-9304-3806-8275044a7e61",
     "ts": "2026-12-05T10:17:22.865Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Quétiapine",
     "title": "Parcelles"
-  },
-  {
-    "id": "696b6255-3b3a-7c5a-3a2c-5cbd45e0a805",
-    "ts": "2026-12-04T15:38:20.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Cherry Chérie",
-    "title": "J'entends la bête (2015)"
-  },
-  {
-    "id": "3aad52b4-d10a-0181-a348-ee42b0711ff6",
-    "ts": "2026-12-04T15:37:50.264Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "a5ba8f9a-6fd6-6ad6-e060-3de8fa4f4505",
-    "ts": "2026-12-04T15:37:18.475Z",
-    "ch": "attitudefranco",
-    "artists": "Maxim Doucet",
-    "title": "C'est l'hiver"
-  },
-  {
-    "id": "1a365855-54d3-f68b-b56a-86731c1374d9",
-    "ts": "2026-12-04T15:35:31.610Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "151ad572-ad7e-2a2f-1d62-7bb6cf4365bf",
-    "ts": "2026-12-04T15:35:12.068Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "0e112ca3-1d82-c4fb-63b5-5937e18ce814",
-    "ts": "2026-12-04T15:34:54.506Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
   }
 ]
