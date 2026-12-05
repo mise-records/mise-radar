@@ -1,5 +1,40 @@
 [
   {
+    "id": "6835ff00-1c86-6210-d6ea-44aa98625d44",
+    "ts": "2026-12-05T22:18:15.864Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "d06dcedd-c915-da2b-9534-f89b53a1cf73",
+    "ts": "2026-12-05T22:18:07.199Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "06cb3ac9-a2f6-bac2-6c3d-c0f81e225e5f",
+    "ts": "2026-12-05T22:18:03.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "a39ed3b6-dd7e-0eb8-2ba1-379f16d083fa",
+    "ts": "2026-12-05T22:15:15.875Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "b3729acf-1d56-dcae-71b0-cc680552765d",
+    "ts": "2026-12-05T22:15:01.273Z",
+    "ch": "attitudefranco",
+    "artists": "Maelydee",
+    "title": "Sanzaru"
+  },
+  {
     "id": "65e6aac0-1bb7-42c8-1fd2-e6b602181c0a",
     "ts": "2026-12-05T22:13:58.895Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Xela Edna & Eius Echo",
     "title": "Indigeste"
-  },
-  {
-    "id": "beb6bdc3-f382-d709-407b-751163fdf548",
-    "ts": "2026-12-05T02:43:32.388Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "3a8c8023-f157-15c0-f31a-1e1d2a2e5fce",
-    "ts": "2026-12-05T02:43:15.262Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "fc98e5dd-545e-0034-6b32-e91ae197c30f",
-    "ts": "2026-12-05T02:41:44.496Z",
-    "ch": "influencefranco",
-    "artists": "Tristan Guay",
-    "title": "Prévu d'avance"
-  },
-  {
-    "id": "bb5404b7-4c50-5026-9efa-b9506610d90c",
-    "ts": "2026-12-05T02:41:24.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "9383cae6-b758-7f98-a584-72f25c02ca29",
-    "ts": "2026-12-05T02:40:23.705Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
   }
 ]
