@@ -1,5 +1,26 @@
 [
   {
+    "id": "d9c50ce0-4bd5-4c9b-a87f-c18ba3768b0a",
+    "ts": "2026-12-05T03:07:17.235Z",
+    "ch": "attitudefranco",
+    "artists": "Cannelle",
+    "title": "Sunshine"
+  },
+  {
+    "id": "a0ab4118-c203-a17e-6133-56d11d757339",
+    "ts": "2026-12-05T03:07:00.651Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "cada71f7-25ad-bb7c-a4d2-18bae556def4",
+    "ts": "2026-12-05T03:06:32.973Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
     "id": "a20e07d3-f0ed-2fb6-7b50-2b2c55d83655",
     "ts": "2026-12-05T03:03:37.444Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lydia Kepinski",
     "title": "Juste Amis [feat. Simon Proulx]"
-  },
-  {
-    "id": "bb317e04-61bd-5bad-8150-5f214a78a258",
-    "ts": "2026-12-04T08:29:06.867Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "a69f084e-1e16-d5e8-2a0d-26b6034f25f2",
-    "ts": "2026-12-04T08:27:47.014Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "f35379ff-1016-7637-704a-75be6cde97a8",
-    "ts": "2026-12-04T08:27:45.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
   }
 ]
