@@ -1,5 +1,26 @@
 [
   {
+    "id": "53057d82-40b7-ff8d-5355-af683a313ff7",
+    "ts": "2026-12-05T07:13:51.277Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandre Poulin",
+    "title": "Contre toute espérance"
+  },
+  {
+    "id": "02269883-6073-d7d6-a6df-22ba0fa8d4f9",
+    "ts": "2026-12-05T07:13:39.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "A bout de ciel (1995)"
+  },
+  {
+    "id": "3749f26d-8f16-db66-5f22-15b915c25508",
+    "ts": "2026-12-05T07:11:51.775Z",
+    "ch": "influencefranco",
+    "artists": "Charlene",
+    "title": "Fantomes"
+  },
+  {
     "id": "5f729dc4-34a0-49b8-27ae-ef103361e80d",
     "ts": "2026-12-05T07:09:55.721Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cunnila",
     "title": "Il ment"
-  },
-  {
-    "id": "f21027ed-d626-f3be-a5ad-79449ecced42",
-    "ts": "2026-12-04T12:31:10.235Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "c5c3f7fd-af63-59ef-ed1c-818a80e83a0d",
-    "ts": "2026-12-04T12:31:09.278Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "5e306f7d-8026-6bcc-a39e-87a483c13cf8",
-    "ts": "2026-12-04T12:29:28.004Z",
-    "ch": "attitudefranco",
-    "artists": "Benjamin Biolay",
-    "title": "Comment est ta peine ?"
   }
 ]
