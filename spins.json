@@ -1,5 +1,47 @@
 [
   {
+    "id": "c7d6e5ee-f64d-2ad2-34f5-de05dbc68a52",
+    "ts": "2026-12-05T11:14:11.390Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandre Poulin",
+    "title": "Contrebande"
+  },
+  {
+    "id": "1a4b778a-3f12-2ae1-d3d8-7ea69c7ea06b",
+    "ts": "2026-12-05T11:13:05.400Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "7b048e31-9b14-7489-3328-580a575ff415",
+    "ts": "2026-12-05T11:12:48.374Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "915ab7d2-2f82-96f1-c5f9-ead607ac5b59",
+    "ts": "2026-12-05T11:10:52.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "077d8f21-1948-b5dc-6d8c-0d1dc7ee1013",
+    "ts": "2026-12-05T11:09:50.290Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "74c5f6de-9ff3-c756-8445-c2d9c85a3e70",
+    "ts": "2026-12-05T11:09:34.931Z",
+    "ch": "influencefranco",
+    "artists": "JORDANN",
+    "title": "Dehors"
+  },
+  {
     "id": "61ea4611-b7d7-979b-879f-41b512831ff2",
     "ts": "2026-12-05T11:08:14.053Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Jouer"
-  },
-  {
-    "id": "786fb65f-649c-8cad-4b32-c29bba55fd9e",
-    "ts": "2026-12-04T16:25:39.706Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "C'est notre fete aujourd'hui"
-  },
-  {
-    "id": "fac1f0c5-cd51-466f-030a-ce9622115c72",
-    "ts": "2026-12-04T16:25:20.202Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "e0d234e7-91f4-ac49-f37b-39da26c6319c",
-    "ts": "2026-12-04T16:24:06.712Z",
-    "ch": "influencefranco",
-    "artists": "Jeycee",
-    "title": "RAR"
-  },
-  {
-    "id": "5289116b-2122-6f71-ddc8-96df7dc96d1a",
-    "ts": "2026-12-04T16:21:48.920Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "J'veux m'en r'tourner chez nous (vers. 1980)"
-  },
-  {
-    "id": "b9bb57e9-3ad2-5a49-1dc4-c67c1f0cfbbf",
-    "ts": "2026-12-04T16:21:10.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "7072dbec-aa48-d273-aab4-d4757d508fdc",
-    "ts": "2026-12-04T16:19:37.200Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
   }
 ]
