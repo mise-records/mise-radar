@@ -1,5 +1,26 @@
 [
   {
+    "id": "dc051ca3-937a-1a79-68da-e94c32724153",
+    "ts": "2026-12-05T14:42:11.517Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "8af14823-9b61-0235-9525-ea8841edda45",
+    "ts": "2026-12-05T14:42:07.822Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "e8fdeb26-4bd0-b2e6-9f74-4ea67a9d8a79",
+    "ts": "2026-12-05T14:41:36.747Z",
+    "ch": "attitudefranco",
+    "artists": "Mehdi Cayenne",
+    "title": "Cupidon"
+  },
+  {
     "id": "27175b33-ce33-e799-455a-f8e619669ca4",
     "ts": "2026-12-05T14:38:33.741Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Élyse Robineault",
     "title": "Emmène-moi"
-  },
-  {
-    "id": "795b2172-8c94-ed9a-f993-50b49271c70b",
-    "ts": "2026-12-04T19:57:07.517Z",
-    "ch": "influencefranco",
-    "artists": "Angele",
-    "title": "Amour, haine & danger"
-  },
-  {
-    "id": "1b3acfd0-b313-5a1e-6342-98f3f938c3e6",
-    "ts": "2026-12-04T19:56:58.809Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "0540c638-3bd5-6821-8699-16004df8be35",
-    "ts": "2026-12-04T19:54:00.124Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
