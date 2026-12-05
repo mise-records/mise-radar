@@ -1,5 +1,47 @@
 [
   {
+    "id": "73d2ba19-392b-4275-c2bd-0de079827c7b",
+    "ts": "2026-12-05T11:35:04.101Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "5575edb0-9671-52e4-4154-fded810e1f81",
+    "ts": "2026-12-05T11:35:00.309Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Tinayre",
+    "title": "Au royaume du bonhomme hiver"
+  },
+  {
+    "id": "890ba08d-258a-c89f-c2b6-dd0226b14633",
+    "ts": "2026-12-05T11:34:31.540Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "7fe704f9-8dfa-b52b-0862-5eb0e042cd76",
+    "ts": "2026-12-05T11:32:10.447Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "64d8166c-6dbd-68c7-2104-e337ba2d0750",
+    "ts": "2026-12-05T11:31:52.474Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "b8894ba7-b890-1584-c183-fb1e369509aa",
+    "ts": "2026-12-05T11:31:09.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Comment j'pourrais te l'dire (2000)"
+  },
+  {
     "id": "f39a392e-af8c-54fc-f157-ecfb7ee9c2ab",
     "ts": "2026-12-05T11:29:25.595Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Salgrimo, Le Ice",
     "title": "Collimateur"
-  },
-  {
-    "id": "0cdc22c1-de65-b7c4-d69b-7b94c2198a99",
-    "ts": "2026-12-04T16:49:06.607Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "Le bruit des origines (1997)"
-  },
-  {
-    "id": "b3942548-9b15-c628-ffa6-505513820c17",
-    "ts": "2026-12-04T16:48:11.029Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "e2c8b23f-e571-0251-f87c-f48ac5394d59",
-    "ts": "2026-12-04T16:47:19.971Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "a905624d-bcf5-d7d5-54e2-38076e5e8699",
-    "ts": "2026-12-04T16:45:14.458Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "fd3a130b-82b2-bad9-baa0-35bebd0a2a62",
-    "ts": "2026-12-04T16:45:09.836Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
-  },
-  {
-    "id": "480a2b6d-de89-cd93-d451-59b7e4bb13e3",
-    "ts": "2026-12-04T16:43:40.241Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
   }
 ]
