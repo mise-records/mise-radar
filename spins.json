@@ -1,5 +1,26 @@
 [
   {
+    "id": "519c9d26-2f8c-9703-636c-4327b3dca6e8",
+    "ts": "2026-12-05T08:47:08.241Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "adf58db0-efe4-5c11-1b2d-e63c9f24b3d2",
+    "ts": "2026-12-05T08:46:21.531Z",
+    "ch": "influencefranco",
+    "artists": "Daria Colonna",
+    "title": "Les valises"
+  },
+  {
+    "id": "1d353eda-6aa2-c9ae-a76b-9a29ddc6b1cd",
+    "ts": "2026-12-05T08:45:01.691Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
     "id": "e13f1321-c172-6ce5-3cb8-e420e61573fe",
     "ts": "2026-12-05T08:44:14.312Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom, Valaire",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "ba48562f-0e9f-4783-3343-bbe5561a5271",
-    "ts": "2026-12-04T14:04:01.687Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "8bbe6231-3a23-baf3-39db-6bb170cf1c7d",
-    "ts": "2026-12-04T14:03:58.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "0011a492-32de-32f9-a5c2-4a51ebe80a13",
-    "ts": "2026-12-04T14:01:11.044Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
   }
 ]
