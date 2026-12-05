@@ -1,5 +1,33 @@
 [
   {
+    "id": "309d46e7-60b6-50eb-ccf0-c9e930943aa9",
+    "ts": "2026-12-05T07:02:59.765Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "1c9603a0-e470-2906-5561-ab715072a68c",
+    "ts": "2026-12-05T07:02:43.168Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
+    "id": "9f80b5ad-d62f-0e98-2f7d-fa2ba955562c",
+    "ts": "2026-12-05T07:02:29.334Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "1ce70aff-81b2-0667-9035-40d5df637a1f",
+    "ts": "2026-12-05T07:00:17.288Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
     "id": "12c32ca9-61b2-e437-0ca4-7a1a68566033",
     "ts": "2026-12-05T06:59:29.369Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Manon Lisa",
     "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "d164f9bb-62cc-3fbf-a892-0cc2486d559c",
-    "ts": "2026-12-04T12:21:07.423Z",
-    "ch": "attitudefranco",
-    "artists": "Ivytide",
-    "title": "Detours"
-  },
-  {
-    "id": "fe928c0d-6390-d577-db6f-fd5797d2a4d2",
-    "ts": "2026-12-04T12:20:28.693Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "4b585167-36c0-9e31-268e-c0ac37fa49e6",
-    "ts": "2026-12-04T12:20:04.634Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "7397d8db-68bd-7a57-6087-176565e9dd99",
-    "ts": "2026-12-04T12:17:16.037Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
