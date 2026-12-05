@@ -1,5 +1,47 @@
 [
   {
+    "id": "a5483a22-6ff8-9ce8-cebd-2e6f2b9dfd8a",
+    "ts": "2026-12-05T09:34:28.088Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Minuit, chrétiens"
+  },
+  {
+    "id": "4561e80b-e219-add5-2e8d-aea988842cd7",
+    "ts": "2026-12-05T09:32:57.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "e6d6e021-7bfc-1552-234f-8607a2588f88",
+    "ts": "2026-12-05T09:32:04.001Z",
+    "ch": "influencefranco",
+    "artists": "Zamdane",
+    "title": "Bad Day (SABR)"
+  },
+  {
+    "id": "4ddfabf2-ec91-12d1-4cd2-f76589673eac",
+    "ts": "2026-12-05T09:31:21.678Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "6015fb73-f9eb-c139-4623-8b114ff18ac9",
+    "ts": "2026-12-05T09:29:29.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "2e6e4c92-e963-4446-6a67-a9f00820f520",
+    "ts": "2026-12-05T09:28:45.747Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
     "id": "4dbdcf43-86fa-1b01-426f-75989808a91e",
     "ts": "2026-12-05T09:27:14.767Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "La fin du show"
-  },
-  {
-    "id": "7d1b4e2a-28c4-f51a-b73c-3783b3d95284",
-    "ts": "2026-12-04T14:50:08.541Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "d0025532-c49f-011a-16fb-5da1cee130bb",
-    "ts": "2026-12-04T14:48:36.773Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "6b75452e-d1e1-4a53-85f4-d08b62c75a1c",
-    "ts": "2026-12-04T14:47:05.945Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "66afc63d-3a2d-4572-5e88-50e5cb1b0549",
-    "ts": "2026-12-04T14:47:00.778Z",
-    "ch": "attitudefranco",
-    "artists": "Tamara Weber",
-    "title": "Fraude"
-  },
-  {
-    "id": "bd068e31-b1b6-d462-4851-d0b36102260d",
-    "ts": "2026-12-04T14:45:01.976Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
-  },
-  {
-    "id": "1293ad87-960d-bce4-3f73-addc47bfaa7d",
-    "ts": "2026-12-04T14:43:35.255Z",
-    "ch": "attitudefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Mensonge"
   }
 ]
