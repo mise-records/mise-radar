@@ -1,5 +1,33 @@
 [
   {
+    "id": "940a26a1-ec51-1e48-2517-d4ed19ec2b20",
+    "ts": "2026-12-05T06:18:47.269Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Mariano (Jamais je ne t’oublierai)"
+  },
+  {
+    "id": "b76baf34-8b26-67b3-e89c-81481383248f",
+    "ts": "2026-12-05T06:16:57.971Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "493fcde1-2690-7618-065d-9760a5f79222",
+    "ts": "2026-12-05T06:16:26.301Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Les Olympiques"
+  },
+  {
+    "id": "0f1bf501-86db-978a-2136-6b652e2ef0f2",
+    "ts": "2026-12-05T06:15:57.871Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
     "id": "e9222982-ecbf-ad72-b89e-14bd66dfc657",
     "ts": "2026-12-05T06:11:55.468Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Pookie"
-  },
-  {
-    "id": "6fa44ab7-ce9e-35af-2425-564a48454938",
-    "ts": "2026-12-04T11:38:00.343Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Je m'en Christmas"
-  },
-  {
-    "id": "f40f455b-85ff-1e38-bf2c-3aab4f35c9d7",
-    "ts": "2026-12-04T11:35:57.744Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "260a0c27-9075-a142-2e4d-63aae8002ce4",
-    "ts": "2026-12-04T11:35:48.173Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "445842f3-d6b8-7b96-b959-8bad32895b63",
-    "ts": "2026-12-04T11:35:20.931Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
   }
 ]
