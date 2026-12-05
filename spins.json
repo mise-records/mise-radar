@@ -1,5 +1,26 @@
 [
   {
+    "id": "9fc5e4a1-fcb4-362e-2684-19e39d3a15bd",
+    "ts": "2026-12-05T01:46:49.884Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "9aabfff5-77ac-a4f6-31d8-14b95639ce2b",
+    "ts": "2026-12-05T01:46:43.043Z",
+    "ch": "influencefranco",
+    "artists": "Jaymie",
+    "title": "Ciel azur"
+  },
+  {
+    "id": "11cbd1a1-21a1-52ce-8b98-f938297221aa",
+    "ts": "2026-12-05T01:45:09.963Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
     "id": "ff09cd6a-aacf-e868-6dd6-3bcbe7ec2845",
     "ts": "2026-12-05T01:44:10.057Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgio & Coeur de Pirate",
     "title": "Concept flou"
-  },
-  {
-    "id": "8e2d49b2-c69a-7407-f3ee-1ca5c434e09a",
-    "ts": "2026-12-04T07:07:52.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "b0620d03-455c-49db-0eef-87da9736ce8a",
-    "ts": "2026-12-04T07:06:25.717Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Seulement qu'une aventure (1985)"
-  },
-  {
-    "id": "0ccae89f-a89f-6a90-70b4-fd9e2256f59d",
-    "ts": "2026-12-04T07:04:12.045Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
   }
 ]
