@@ -1,5 +1,33 @@
 [
   {
+    "id": "7f9b527a-a5c6-a188-c1aa-7cd71e916bac",
+    "ts": "2026-12-05T01:28:15.264Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "d243b7cb-39fc-d9c6-fcb3-cf956b9bb553",
+    "ts": "2026-12-05T01:26:56.917Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good (Version Acoustique)"
+  },
+  {
+    "id": "93ebff15-a669-39f4-6618-dc8e8c7a9591",
+    "ts": "2026-12-05T01:25:17.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
+    "id": "4e6c949a-103f-7051-da61-c8f52d54f4a9",
+    "ts": "2026-12-05T01:24:39.382Z",
+    "ch": "attitudefranco",
+    "artists": "Axlaustade",
+    "title": "Oui no na"
+  },
+  {
     "id": "7a17274e-f4d2-f8dd-685e-bae7fc6498e3",
     "ts": "2026-12-05T01:23:36.364Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud",
     "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "48cd8cad-8bbc-af91-9e11-11a38e371dc9",
-    "ts": "2026-12-04T06:47:30.639Z",
-    "ch": "attitudefranco",
-    "artists": "Renard Blanc",
-    "title": "Mon corps m'hait"
-  },
-  {
-    "id": "a57b62ef-9ccb-8c7a-9cd3-174620e82334",
-    "ts": "2026-12-04T06:45:02.545Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
-  },
-  {
-    "id": "71899099-e0fd-b1c7-4841-46bed9e0557d",
-    "ts": "2026-12-04T06:45:02.111Z",
-    "ch": "attitudefranco",
-    "artists": "Mademoizelle Philippe",
-    "title": "Rien"
-  },
-  {
-    "id": "a6856134-c2cc-dfcd-ac95-213c42034c21",
-    "ts": "2026-12-04T06:44:27.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
   }
 ]
