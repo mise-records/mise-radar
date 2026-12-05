@@ -1,5 +1,26 @@
 [
   {
+    "id": "4acf5e35-754d-318a-09ea-678eefcb8c24",
+    "ts": "2026-12-05T20:18:33.451Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "5091a6ee-9618-6c4a-9c2e-e72135bd9d8f",
+    "ts": "2026-12-05T20:16:31.073Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "fea398b1-ac8a-d904-1167-ff2a54cd90b7",
+    "ts": "2026-12-05T20:15:18.114Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
     "id": "71489592-df86-b13a-e4b3-7a8074f5c856",
     "ts": "2026-12-05T20:12:46.581Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "6794bf86-43eb-5674-aff6-948a2df808ab",
-    "ts": "2026-12-05T00:54:35.883Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "f352a675-fdba-6b48-09cc-93ed0950142d",
-    "ts": "2026-12-05T00:53:34.763Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
-  },
-  {
-    "id": "4ad7e060-d3df-552f-032d-12635b525bf4",
-    "ts": "2026-12-05T00:53:16.344Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
   }
 ]
