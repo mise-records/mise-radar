@@ -1,5 +1,61 @@
 [
   {
+    "id": "6e9be790-47ff-2a61-a6ca-e885098381bd",
+    "ts": "2026-12-05T05:49:56.303Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Souffle Sur Moi"
+  },
+  {
+    "id": "be73779a-89cb-9300-6e82-4203795a3ba8",
+    "ts": "2026-12-05T05:49:47.500Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "2280697b-f023-20f3-499a-2ee5df0bbd22",
+    "ts": "2026-12-05T05:49:25.383Z",
+    "ch": "attitudefranco",
+    "artists": "Bolduc tout croche",
+    "title": "Année de repêchage (Alt)"
+  },
+  {
+    "id": "c2019181-ab40-3053-6a95-757c9ac99023",
+    "ts": "2026-12-05T05:47:15.372Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "83b46e74-b871-733d-abac-e713c9c60348",
+    "ts": "2026-12-05T05:47:14.621Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Whip It"
+  },
+  {
+    "id": "36716c49-4c30-b465-b10b-024ea9a12088",
+    "ts": "2026-12-05T05:45:54.208Z",
+    "ch": "attitudefranco",
+    "artists": "Le mieux de la mort",
+    "title": "Les chiens"
+  },
+  {
+    "id": "b171ecda-f85d-b4b0-5dbc-22f539803388",
+    "ts": "2026-12-05T05:44:21.696Z",
+    "ch": "attitudefranco",
+    "artists": "RIPÉ",
+    "title": "J'veux sniffer d'la colle maintenant"
+  },
+  {
+    "id": "327ab605-a448-eb19-00ae-45543da8e360",
+    "ts": "2026-12-05T05:44:11.087Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
     "id": "4f9f95d5-eb6e-8098-00f8-f4570c5b9d47",
     "ts": "2026-12-05T05:43:05.193Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sir Pathétik",
     "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "889c5762-c2f9-96cc-2ecb-aeef5bf7eb7d",
-    "ts": "2026-12-04T11:12:31.249Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "50b04063-892b-1c6e-bd77-e119e3b24142",
-    "ts": "2026-12-04T11:11:51.675Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "00d3a109-26d1-88c3-03b7-03e5938d5a86",
-    "ts": "2026-12-04T11:11:24.092Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "75076f9e-ef37-247d-d281-fc20af071072",
-    "ts": "2026-12-04T11:09:21.744Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Ce soir je danse"
-  },
-  {
-    "id": "8b5908af-146e-9c2e-10ee-1286abce2857",
-    "ts": "2026-12-04T11:08:11.391Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Je sais, je sais (1990)"
-  },
-  {
-    "id": "55378886-d590-0878-69e7-2d347af1ae1f",
-    "ts": "2026-12-04T11:07:30.801Z",
-    "ch": "attitudefranco",
-    "artists": "Flot",
-    "title": "Fuir"
-  },
-  {
-    "id": "33252ee5-6875-92a3-ae9e-6da57c04e06c",
-    "ts": "2026-12-04T11:05:21.905Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "9d1a153c-2459-a1b3-4ce9-540bf96c0850",
-    "ts": "2026-12-04T11:03:58.391Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
   }
 ]
