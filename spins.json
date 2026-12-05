@@ -1,5 +1,33 @@
 [
   {
+    "id": "281dc85d-786e-8358-9789-f76b9ef95697",
+    "ts": "2026-12-05T05:02:50.156Z",
+    "ch": "attitudefranco",
+    "artists": "Alantar",
+    "title": "Velours vulgaire"
+  },
+  {
+    "id": "b20fb387-d9f4-6eef-b90e-e2de110c2993",
+    "ts": "2026-12-05T05:00:53.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "08c4345a-5243-9e68-2776-0f64213ce5a4",
+    "ts": "2026-12-05T05:00:25.827Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
+    "id": "a57c31be-7df2-9f7f-6c7d-a8de3c1b4a17",
+    "ts": "2026-12-05T05:00:03.559Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Malaise"
+  },
+  {
     "id": "55c2e7b6-b386-047f-af73-7278811f8350",
     "ts": "2026-12-05T04:58:07.369Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "cf0f3475-a730-2a15-0ae9-5d01fdf413c4",
-    "ts": "2026-12-04T10:22:59.015Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "095b1e95-281f-d00c-4fc0-2069398c77f7",
-    "ts": "2026-12-04T10:22:46.248Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "0dcb3c97-f9e2-9975-73eb-ff6cd2466219",
-    "ts": "2026-12-04T10:21:06.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "365f79c8-3747-62d7-7233-4ec8ece1d350",
-    "ts": "2026-12-04T10:20:29.699Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
   }
 ]
