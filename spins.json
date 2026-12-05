@@ -1,5 +1,19 @@
 [
   {
+    "id": "02d694e4-a9d3-5955-bae2-e701d11f8756",
+    "ts": "2026-12-05T04:41:09.591Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "df2d05df-2e8d-909d-06f0-9e26475bc577",
+    "ts": "2026-12-05T04:40:56.141Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
     "id": "771c6164-9a36-5af7-1ffc-6d2c971bd79e",
     "ts": "2026-12-05T04:39:20.056Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "071affc8-730f-4e86-1cac-e621a5af545c",
-    "ts": "2026-12-04T10:01:27.660Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Dans Nos Rues (2003)"
-  },
-  {
-    "id": "006b9ba0-9599-2ef1-f9b4-63ee469aad6f",
-    "ts": "2026-12-04T09:58:59.233Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "Je veux jouer"
   }
 ]
