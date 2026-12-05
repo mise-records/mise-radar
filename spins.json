@@ -1,5 +1,47 @@
 [
   {
+    "id": "a30a03d2-e329-3fba-cc06-21f52601af84",
+    "ts": "2026-12-05T09:04:38.415Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "California (1995)"
+  },
+  {
+    "id": "aba057e0-e2c3-56d7-bbce-00347c8b5e2e",
+    "ts": "2026-12-05T09:03:53.950Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "6934279a-c840-b26b-3a0d-878b44f29bff",
+    "ts": "2026-12-05T09:02:57.084Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "957d2490-f0c0-5693-2a9c-ba401b2d0f98",
+    "ts": "2026-12-05T09:00:07.518Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "86481c9d-f927-c981-86cd-7e5fb0740e09",
+    "ts": "2026-12-05T09:00:00.859Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "f3d19d79-2eeb-f83d-b5ad-731a9a5614f9",
+    "ts": "2026-12-05T08:58:45.793Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
     "id": "80fa91cc-3be3-587b-b970-8ad7fb333e9f",
     "ts": "2026-12-05T08:58:32.687Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jenny Salgado",
     "title": "Artiste"
-  },
-  {
-    "id": "9911a26e-94cb-d0eb-1d0e-f984aaf331d7",
-    "ts": "2026-12-04T14:21:32.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Je dois m'en aller (1986)"
-  },
-  {
-    "id": "21f17592-d5d4-f590-1ed7-30a7296d4233",
-    "ts": "2026-12-04T14:19:35.761Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
-  },
-  {
-    "id": "5d36dd6e-86ca-4562-9ec6-03061a299ac3",
-    "ts": "2026-12-04T14:19:12.427Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "3d50708a-54dc-ab5c-8fe0-ad9c2a33ab78",
-    "ts": "2026-12-04T14:17:26.843Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Julie (1993)"
-  },
-  {
-    "id": "de213ce6-12e6-cb5f-cf9f-de8a02110414",
-    "ts": "2026-12-04T14:17:01.919Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "112009d6-5cc9-8a44-96ee-80494b14a44f",
-    "ts": "2026-12-04T14:15:06.243Z",
-    "ch": "attitudefranco",
-    "artists": "Claude Dubois",
-    "title": "Si dieu existe (1986)"
   }
 ]
