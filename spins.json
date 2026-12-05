@@ -1,5 +1,26 @@
 [
   {
+    "id": "a322642b-5a9b-4f9d-76d7-d63c19baab7c",
+    "ts": "2026-12-05T21:03:15.496Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "19754309-0e5e-d475-ba68-1b224b9fbdf5",
+    "ts": "2026-12-05T21:02:21.186Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "8502c20a-756b-4c6a-aba7-cdeeb54c2c5e",
+    "ts": "2026-12-05T21:00:57.423Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
     "id": "5d016ec6-7ca1-70a5-5f53-6011dda1275f",
     "ts": "2026-12-05T20:59:36.711Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Veronique Bilodeau",
     "title": "Ecran"
-  },
-  {
-    "id": "8f4a5ca7-c400-0492-96e8-8e404c47c34c",
-    "ts": "2026-12-05T01:31:15.151Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "69eebad6-19dc-3aee-d3f5-6e92d43d81a4",
-    "ts": "2026-12-05T01:29:23.204Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "La femme que tu es"
-  },
-  {
-    "id": "147db91a-18a7-f04c-e8a2-9232da43c243",
-    "ts": "2026-12-05T01:29:09.126Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
   }
 ]
