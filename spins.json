@@ -1,5 +1,26 @@
 [
   {
+    "id": "cfd0577a-bab8-12c0-64e7-a4c5e0b1600d",
+    "ts": "2026-12-05T20:03:27.800Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "44a50f8b-e4ac-5f1c-4cde-9ffc0ed7d046",
+    "ts": "2026-12-05T20:00:43.375Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "0cc45129-f1a8-6826-6c32-6705081187db",
+    "ts": "2026-12-05T20:00:04.678Z",
+    "ch": "influencefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Tout premier Noël"
+  },
+  {
     "id": "8dc15873-0a07-7f53-e4e3-50bd75938b4f",
     "ts": "2026-12-05T19:57:19.893Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Étienne Coppée",
     "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "a09e46dc-7c8e-b92e-381f-237aba7a0909",
-    "ts": "2026-12-05T00:44:48.778Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Laisse Moi"
-  },
-  {
-    "id": "bd8c0112-534f-e06c-af97-abfc55848626",
-    "ts": "2026-12-05T00:43:50.019Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "76168632-acda-37d3-1ce8-a9df33110062",
-    "ts": "2026-12-05T00:43:10.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Youri (2006)"
   }
 ]
