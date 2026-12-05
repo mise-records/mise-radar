@@ -1,5 +1,26 @@
 [
   {
+    "id": "a31249d1-dcc9-4bc0-b354-e2ade37254f7",
+    "ts": "2026-12-05T06:38:02.526Z",
+    "ch": "attitudefranco",
+    "artists": "Hate It Too",
+    "title": "Rien a faire"
+  },
+  {
+    "id": "45d496b3-2e8e-abf8-a72e-14b08147c7fb",
+    "ts": "2026-12-05T06:36:32.079Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "83a5deb5-e73c-b63b-f586-742fc38532a3",
+    "ts": "2026-12-05T06:35:11.854Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "bb4343f0-863f-5a18-e315-32d252bb0381",
     "ts": "2026-12-05T06:34:01.405Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "0b613a5c-bd90-aa5d-0454-58680396921b",
-    "ts": "2026-12-04T11:55:14.875Z",
-    "ch": "influencefranco",
-    "artists": "Imposs & Tina Leon",
-    "title": "Lumiere"
-  },
-  {
-    "id": "754d6794-d446-a780-07cd-2d0cb80e4ec2",
-    "ts": "2026-12-04T11:54:37.813Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Correct"
-  },
-  {
-    "id": "499bf7c9-5d1b-9ac6-0703-efdef363c55d",
-    "ts": "2026-12-04T11:52:34.626Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
   }
 ]
