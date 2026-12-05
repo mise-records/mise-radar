@@ -1,5 +1,40 @@
 [
   {
+    "id": "7e4355e5-3802-95a8-e69b-57e1a5dd7d65",
+    "ts": "2026-12-05T08:13:52.826Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "6f4e4667-8807-c47a-2627-9bebc92ae59d",
+    "ts": "2026-12-05T08:11:49.961Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
+    "id": "aa1a6b4d-8487-ff20-53b0-808ce4a13d48",
+    "ts": "2026-12-05T08:11:05.395Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Ti-cul (2004)"
+  },
+  {
+    "id": "ca447ad9-1348-1bf9-acd4-7dcc328cc478",
+    "ts": "2026-12-05T08:09:51.656Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "c6382266-6615-2a2a-c2a9-2cdb3ddc1f1e",
+    "ts": "2026-12-05T08:09:37.164Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
     "id": "052b74b1-00fa-4473-a11b-4a326341b10d",
     "ts": "2026-12-05T08:06:40.518Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Pate chinois"
-  },
-  {
-    "id": "e2ad7845-ce0f-a528-6b90-3b2dbc4bb973",
-    "ts": "2026-12-04T13:27:54.447Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "d575bddc-6049-e595-3ac9-fcb43c5c8a18",
-    "ts": "2026-12-04T13:27:53.331Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "d1edd85c-fdca-fa40-07cf-061ca24bf465",
-    "ts": "2026-12-04T13:25:59.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Desmarets",
-    "title": "Les petites croix"
-  },
-  {
-    "id": "dd746446-5089-8a5a-2977-0d7ad8092ab7",
-    "ts": "2026-12-04T13:25:25.943Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "42b21239-67df-9f09-8266-a37a149b2d04",
-    "ts": "2026-12-04T13:24:41.983Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
   }
 ]
