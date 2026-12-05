@@ -1,5 +1,33 @@
 [
   {
+    "id": "d65a5981-3e6d-a792-1a1f-7b1925aa54e4",
+    "ts": "2026-12-05T15:03:48.130Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel dans ton lit"
+  },
+  {
+    "id": "3cfe96d4-2cc7-9a28-f536-6d92a7335f39",
+    "ts": "2026-12-05T15:01:54.478Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "9b86d6f2-9b9c-4717-5d48-34acf5e3a9ef",
+    "ts": "2026-12-05T15:01:17.317Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "2c6aa48e-adc6-e1b7-b7d2-1ce2be890fe8",
+    "ts": "2026-12-05T15:00:35.367Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
     "id": "0fa9cb45-8cac-d108-7072-37fae001e538",
     "ts": "2026-12-05T14:58:12.496Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Oxygene (1982)"
-  },
-  {
-    "id": "b7a381bf-a985-7f40-90cb-a22c7a6e3f2d",
-    "ts": "2026-12-04T20:18:53.502Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
-    "title": "Film d'amour"
-  },
-  {
-    "id": "712ed41e-a8dc-5232-6924-30ebec8a3c0c",
-    "ts": "2026-12-04T20:18:38.275Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "5d4c823d-1c5d-b4d2-f711-f4df9c99e80c",
-    "ts": "2026-12-04T20:15:49.154Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "f6b06525-7e7d-5b2c-976e-9218b79e9f6c",
-    "ts": "2026-12-04T20:14:45.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "L'amour du jour (2007)"
   }
 ]
