@@ -1,5 +1,40 @@
 [
   {
+    "id": "bb4343f0-863f-5a18-e315-32d252bb0381",
+    "ts": "2026-12-05T06:34:01.405Z",
+    "ch": "attitudefranco",
+    "artists": "Nuage Flou",
+    "title": "La vie des rois"
+  },
+  {
+    "id": "6f75b308-180d-ac4e-92c8-c8de6439acc2",
+    "ts": "2026-12-05T06:33:58.612Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "f4f0e64a-ca74-18d2-cd0b-70b2421a3986",
+    "ts": "2026-12-05T06:31:09.104Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "f83fff5d-70fa-1df7-d09a-a784d877ce68",
+    "ts": "2026-12-05T06:30:56.700Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Je tire sur la lune"
+  },
+  {
+    "id": "5bc12ed5-f519-25ef-307c-b6a3f9b46ada",
+    "ts": "2026-12-05T06:30:30.475Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
     "id": "a7bd0f10-cc69-56ac-cc57-be13689f178e",
     "ts": "2026-12-05T06:28:33.032Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Souvenir"
-  },
-  {
-    "id": "c9de0fbb-dbfa-deb2-3c5b-016e6ee7fab4",
-    "ts": "2026-12-04T11:51:50.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "f06fdaa7-c91d-1484-cc94-bc913571d895",
-    "ts": "2026-12-04T11:51:38.556Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Kaleidoscope"
-  },
-  {
-    "id": "1bce8494-e6d0-cea0-76d9-a8e7f8baa647",
-    "ts": "2026-12-04T11:50:01.330Z",
-    "ch": "influencefranco",
-    "artists": "Luis Clavis",
-    "title": "Courtside"
-  },
-  {
-    "id": "7d41fd44-51ed-702b-9d86-1f2a5df59503",
-    "ts": "2026-12-04T11:47:45.565Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "c0de3218-c5dc-52cd-89cb-c89c318a825a",
-    "ts": "2026-12-04T11:46:48.797Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
   }
 ]
