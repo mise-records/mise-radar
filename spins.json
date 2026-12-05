@@ -1,5 +1,47 @@
 [
   {
+    "id": "8066c7c7-8fd6-a188-939b-b159cff94805",
+    "ts": "2026-12-05T13:38:07.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "f6d0fc02-ce71-847e-fdec-075dd2ac2519",
+    "ts": "2026-12-05T13:37:56.734Z",
+    "ch": "attitudefranco",
+    "artists": "Zoey Daferuru",
+    "title": "Danser autour du sapin vert"
+  },
+  {
+    "id": "33195c57-2b69-ecb4-4766-d7674acc27d4",
+    "ts": "2026-12-05T13:37:31.922Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
+    "id": "beb649c2-85ce-4c8a-0377-6cd64128d535",
+    "ts": "2026-12-05T13:35:47.455Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "89ff2af2-4b59-0703-de51-f2aa3d052cae",
+    "ts": "2026-12-05T13:34:35.860Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "39e9a099-90cb-fd1e-3935-540af8f020bd",
+    "ts": "2026-12-05T13:34:25.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
     "id": "d2932e7a-1675-7b0f-6aad-bd53289b446d",
     "ts": "2026-12-05T13:33:45.391Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords, Coeur de Pirate",
     "title": "Toujours les vacances"
-  },
-  {
-    "id": "f434860e-a325-77d2-21c1-475f2174e2ea",
-    "ts": "2026-12-04T18:54:58.453Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "20f5b3fd-0719-8f26-069c-36625e085347",
-    "ts": "2026-12-04T18:54:13.811Z",
-    "ch": "lestubesfranco",
-    "artists": "Tex Lecor",
-    "title": "Le frigidaire (1972)"
-  },
-  {
-    "id": "3ed59bd4-2ca8-23e9-52ad-57af97533104",
-    "ts": "2026-12-04T18:52:19.021Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "7215d434-ea18-5bb3-3d4e-600eace45742",
-    "ts": "2026-12-04T18:52:06.248Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "60e9a2cc-3a47-f18b-0071-25fe2a576aa2",
-    "ts": "2026-12-04T18:50:23.671Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "879880a6-4d31-c093-3de4-133d613c0d07",
-    "ts": "2026-12-04T18:49:33.836Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
   }
 ]
