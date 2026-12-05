@@ -1,5 +1,40 @@
 [
   {
+    "id": "04e74bba-5f47-4d28-61b3-5597eb6cddcf",
+    "ts": "2026-12-05T17:24:13.594Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "4f57972f-7350-ca4e-e4ca-992ffb3d5e80",
+    "ts": "2026-12-05T17:21:26.368Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "a9c017cf-b6aa-c8d2-8f98-5699951b2a12",
+    "ts": "2026-12-05T17:20:59.046Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "21d7daf2-4f21-7d06-e073-169bf0929589",
+    "ts": "2026-12-05T17:20:03.609Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "ff3a95c4-712b-802f-c4db-a2c57e7049a1",
+    "ts": "2026-12-05T17:19:17.619Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
     "id": "4bee0ce5-c597-cdb1-06c8-77b66b1f6c52",
     "ts": "2026-12-05T17:17:30.402Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sylvain Lelievre",
     "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "74067b3c-8769-da59-50f9-3b28c149c0ec",
-    "ts": "2026-12-04T22:42:58.726Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "48699a8b-a5dc-4861-e9a2-a5ea6fdc2ab8",
-    "ts": "2026-12-04T22:42:45.959Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "1fc61a17-0fe3-4107-c8f4-c2bcb85890b8",
-    "ts": "2026-12-04T22:41:38.821Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "0e106d93-defd-2024-7485-4b3d76b567b9",
-    "ts": "2026-12-04T22:39:21.241Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Dans les yeux d'Emilie (1977)"
-  },
-  {
-    "id": "3e518e5c-7095-e453-8559-4a98eb1df7d1",
-    "ts": "2026-12-04T22:39:11.868Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
   }
 ]
