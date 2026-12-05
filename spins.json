@@ -1,5 +1,33 @@
 [
   {
+    "id": "ae42f0a9-e80e-5272-78a3-bc74bafde4ea",
+    "ts": "2026-12-05T17:28:27.068Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "31389f2f-a021-06a9-f859-abef6aabffb0",
+    "ts": "2026-12-05T17:27:47.799Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "580c6402-38e3-45ed-6635-472b0fd73641",
+    "ts": "2026-12-05T17:27:43.163Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "5639e5ed-be69-ba3f-c6ff-b6ab03c44bec",
+    "ts": "2026-12-05T17:25:43.902Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
     "id": "04e74bba-5f47-4d28-61b3-5597eb6cddcf",
     "ts": "2026-12-05T17:24:13.594Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gabrielle Glasow",
     "title": "Mirage"
-  },
-  {
-    "id": "e3ad8ae1-235c-2ce6-ef55-abf323ad4193",
-    "ts": "2026-12-04T22:48:42.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "cba29727-07cf-da44-b74d-46bab3429e08",
-    "ts": "2026-12-04T22:45:58.860Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "f66ffbf1-7aa0-de33-8840-d0650ea95dce",
-    "ts": "2026-12-04T22:45:50.618Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "d098db93-4630-8931-2653-3dbc0a82b06c",
-    "ts": "2026-12-04T22:45:41.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
   }
 ]
