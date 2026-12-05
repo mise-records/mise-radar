@@ -1,5 +1,26 @@
 [
   {
+    "id": "6a6edb5d-1ad9-054d-b47f-77120d10d565",
+    "ts": "2026-12-05T02:07:08.857Z",
+    "ch": "influencefranco",
+    "artists": "Monastere",
+    "title": "Hey you !"
+  },
+  {
+    "id": "c305863d-9a81-39bc-0e32-34e42f7424bf",
+    "ts": "2026-12-05T02:06:27.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "cfdeb58c-1973-f41c-03e2-5c7f5f5d1bfa",
+    "ts": "2026-12-05T02:06:23.141Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "9f6ecbdb-d4f4-a2d3-0882-f8028801750a",
     "ts": "2026-12-05T02:04:11.572Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Joseph Edgar",
     "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "092801de-e6fe-c9b3-9a7c-7c43e14f5043",
-    "ts": "2026-12-04T07:26:17.050Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "ebb2c96e-78b5-57f2-0db3-2c570ebd17dd",
-    "ts": "2026-12-04T07:25:26.495Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "c3600d0a-8f06-ec2c-d4db-c40666267324",
-    "ts": "2026-12-04T07:25:10.170Z",
-    "ch": "influencefranco",
-    "artists": "Ludovick Bourgeois",
-    "title": "Promets toujours"
   }
 ]
