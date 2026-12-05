@@ -1,5 +1,33 @@
 [
   {
+    "id": "a388f739-8797-24d8-de6d-24b60e4f87eb",
+    "ts": "2026-12-05T10:31:53.687Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
+    "id": "d544e386-ca7a-98e4-477e-63dd5aacad62",
+    "ts": "2026-12-05T10:31:37.004Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "3274e2bc-ebd8-c46d-69c2-581a3f3ce316",
+    "ts": "2026-12-05T10:29:16.701Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Brunet",
+    "title": "J'fais d'mon mieux"
+  },
+  {
+    "id": "678a1739-81eb-bc34-606c-5014ea292cd2",
+    "ts": "2026-12-05T10:29:15.167Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
     "id": "60c2a14d-14a0-38e4-0301-630cb5ab7b86",
     "ts": "2026-12-05T10:27:59.943Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Greezy",
     "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "f2f8983e-65a9-0282-e66c-5cc75bdf10d2",
-    "ts": "2026-12-04T15:45:02.588Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "08877d65-fa9e-d8a0-4d5b-68b8a2e1e80e",
-    "ts": "2026-12-04T15:43:58.722Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Déry",
-    "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "bf97d287-47ad-f510-bdf9-0172248cf4c5",
-    "ts": "2026-12-04T15:42:48.033Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Ma Peau"
-  },
-  {
-    "id": "7764ce8c-7958-d9e8-c3e5-2d68c9134d97",
-    "ts": "2026-12-04T15:41:01.827Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
   }
 ]
