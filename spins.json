@@ -1,5 +1,26 @@
 [
   {
+    "id": "56ce1560-794b-6eac-0ffc-c43e8696cbe4",
+    "ts": "2026-12-05T19:18:54.023Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "84049091-d8c7-63a7-98c9-778488541251",
+    "ts": "2026-12-05T19:17:47.208Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
+  },
+  {
+    "id": "4fac6784-3888-1d03-d288-56820879de80",
+    "ts": "2026-12-05T19:15:30.170Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
     "id": "c4526429-fbec-d815-e763-b93590c91514",
     "ts": "2026-12-05T19:13:35.395Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Baltringue",
     "title": "Dansent"
-  },
-  {
-    "id": "60340b47-9a3b-f2c0-57d0-3ddcda10249d",
-    "ts": "2026-12-05T00:12:38.511Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "15b13068-6706-39ee-51e6-75e27bb608c3",
-    "ts": "2026-12-05T00:10:46.587Z",
-    "ch": "influencefranco",
-    "artists": "Obia Le Chef & Neutron The Plug",
-    "title": "Le temps des lilas"
-  },
-  {
-    "id": "7ce773e2-8b48-8274-a643-918d0bcb00fc",
-    "ts": "2026-12-05T00:09:09.868Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Cacher l'hiver"
   }
 ]
