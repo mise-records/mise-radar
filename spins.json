@@ -1,5 +1,26 @@
 [
   {
+    "id": "7d375717-7043-9881-7e84-92dc65ff4bde",
+    "ts": "2026-12-05T11:39:04.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
+    "id": "a275af98-1b7e-70f2-ca29-0c1622e8d51a",
+    "ts": "2026-12-05T11:38:38.401Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "En berne (2002)"
+  },
+  {
+    "id": "37fcc74b-14b9-3ae2-229e-5ace3eac9e73",
+    "ts": "2026-12-05T11:38:07.490Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
     "id": "73d2ba19-392b-4275-c2bd-0de079827c7b",
     "ts": "2026-12-05T11:35:04.101Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Che_nous, D-Track & Dumis9ne I",
     "title": "Imagine"
-  },
-  {
-    "id": "f1183bc9-2e54-2fd5-dccf-b79007495c74",
-    "ts": "2026-12-04T16:53:03.748Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "38043ae7-a0e3-5f02-4b72-09233fae5c1a",
-    "ts": "2026-12-04T16:52:06.786Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "a4cba609-05d6-2466-742e-16fe0dc56ace",
-    "ts": "2026-12-04T16:51:47.527Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
