@@ -1,5 +1,33 @@
 [
   {
+    "id": "5614f574-c12a-94d6-ba78-bede6af38855",
+    "ts": "2026-12-05T00:24:00.027Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "504f4f4c-74e9-d0a9-26e3-11178f3511ab",
+    "ts": "2026-12-05T00:23:37.388Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "d982454a-3e99-9301-a94d-fc6dda5e81f0",
+    "ts": "2026-12-05T00:21:09.222Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "77f86c5d-832d-306a-6c7c-c44a2939fa68",
+    "ts": "2026-12-05T00:20:58.375Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
     "id": "824dd015-8835-feea-2049-d4ab4a0d03a3",
     "ts": "2026-12-05T00:19:56.895Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Madiba King",
     "title": "Territoire"
-  },
-  {
-    "id": "37aebe5f-73a7-857f-f606-6af875b3054f",
-    "ts": "2026-12-04T05:43:27.173Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "55e9ad0d-d600-493c-b202-bae56918e5d4",
-    "ts": "2026-12-04T05:40:41.469Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Pas le temps de jouer"
-  },
-  {
-    "id": "0f85640c-c346-24e3-507d-30502a198797",
-    "ts": "2026-12-04T05:40:32.454Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
-  },
-  {
-    "id": "cdd3e413-f2d5-7d81-44d4-a6f65c6cdffd",
-    "ts": "2026-12-04T05:40:13.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
   }
 ]
