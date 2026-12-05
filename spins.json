@@ -1,5 +1,26 @@
 [
   {
+    "id": "401df6ed-e5cc-02c4-1ec9-20ba983cd0f4",
+    "ts": "2026-12-05T04:13:00.064Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "99bdb29a-abf6-4516-9561-a20f6f85cdaa",
+    "ts": "2026-12-05T04:11:56.763Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "b5dc2897-875e-8cab-0a2f-af9ba5730975",
+    "ts": "2026-12-05T04:10:12.420Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "624fbe54-a05c-31de-fe61-1a639cffb93b",
     "ts": "2026-12-05T04:09:15.308Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Le geant beaupre (1974)"
-  },
-  {
-    "id": "55dccefa-b20f-1e12-8c40-cea561ebc42f",
-    "ts": "2026-12-04T09:33:00.418Z",
-    "ch": "attitudefranco",
-    "artists": "Valérie Carpentier",
-    "title": "La plus belle nuit du monde"
-  },
-  {
-    "id": "1aeb2626-d43e-7804-cc62-a072e01584ef",
-    "ts": "2026-12-04T09:32:59.492Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "b38bdc08-8280-a8dd-58c6-1f921e74f1f9",
-    "ts": "2026-12-04T09:30:38.879Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
   }
 ]
