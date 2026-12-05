@@ -1,5 +1,26 @@
 [
   {
+    "id": "b68cdfb1-12c2-1efd-00c4-4aaf65aed97e",
+    "ts": "2026-12-05T09:58:07.734Z",
+    "ch": "influencefranco",
+    "artists": "Sos",
+    "title": "Mailler"
+  },
+  {
+    "id": "0fc1b78e-94ac-74df-4598-7931e454d1f0",
+    "ts": "2026-12-05T09:56:47.084Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "f12206a8-ea9c-57a8-44ff-041024af8765",
+    "ts": "2026-12-05T09:56:46.138Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
     "id": "d16f0f0a-6c4e-eb17-1cad-df3d2401fbfc",
     "ts": "2026-12-05T09:54:19.545Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Érika Zarya",
     "title": "When I'm Gone"
-  },
-  {
-    "id": "178a164d-f780-7813-1e1a-92e6b097ca11",
-    "ts": "2026-12-04T15:15:15.481Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "b7e975af-fb90-46d8-c1d1-4dbcbcbac53a",
-    "ts": "2026-12-04T15:12:37.189Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "489cb534-9135-3e55-76d5-4640ccbde76a",
-    "ts": "2026-12-04T15:11:03.382Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
   }
 ]
