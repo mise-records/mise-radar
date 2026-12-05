@@ -1,5 +1,40 @@
 [
   {
+    "id": "dc9c9504-1378-e08b-3f5f-0020f46b8b0d",
+    "ts": "2026-12-05T03:38:57.323Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Oh Gawd"
+  },
+  {
+    "id": "1eec8a42-3601-ab78-e233-3c9ca165d63c",
+    "ts": "2026-12-05T03:38:20.811Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Comme Chartrand (1973)"
+  },
+  {
+    "id": "687866d3-3cb8-f1d0-7674-dc5c860b91d0",
+    "ts": "2026-12-05T03:36:45.613Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "353e2d10-9d73-88a8-0bd1-ff5f7d435eab",
+    "ts": "2026-12-05T03:36:08.737Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "243be7b4-64e2-2d13-d43b-9d0036b0be8c",
+    "ts": "2026-12-05T03:35:51.609Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "f2a1d372-892c-51ee-d9cb-f777477a9908",
     "ts": "2026-12-05T03:33:16.121Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "avec Bermuda",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "9246bab8-31fa-05d3-b343-ca45e184335c",
-    "ts": "2026-12-04T08:58:29.582Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "c0922664-a1cd-b336-8777-e8ae5dff1649",
-    "ts": "2026-12-04T08:57:55.456Z",
-    "ch": "influencefranco",
-    "artists": "CEA",
-    "title": "Les ailes d'un ange (feat. Karim Ouellet & Webster)"
-  },
-  {
-    "id": "28221554-a276-0e48-5ada-6a48517bfe34",
-    "ts": "2026-12-04T08:57:38.729Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Dufresne",
-    "title": "Rien"
-  },
-  {
-    "id": "5f5c32ee-37a0-80b9-e90a-84fe863a3c35",
-    "ts": "2026-12-04T08:56:28.023Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "e5a6c701-6acf-0726-88d6-ecc6c95e3f0b",
-    "ts": "2026-12-04T08:54:40.413Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Tu peux crever la-bas"
   }
 ]
