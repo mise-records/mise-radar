@@ -1,5 +1,33 @@
 [
   {
+    "id": "4beafd21-5216-08cc-72eb-d3d47132c64f",
+    "ts": "2026-12-05T12:43:08.496Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "103342ee-1d99-4667-75d6-62bad2a2a864",
+    "ts": "2026-12-05T12:42:58.043Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "6d7855f0-4008-6857-3fec-6cf67fff5ba8",
+    "ts": "2026-12-05T12:40:18.333Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "f11da20a-2537-4ef8-79b5-afbd9784aa9c",
+    "ts": "2026-12-05T12:40:11.352Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Noel Encore"
+  },
+  {
     "id": "a22c4759-977d-5ba1-667c-decf72e112a6",
     "ts": "2026-12-05T12:38:08.138Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott",
     "title": "Noel chez nous"
-  },
-  {
-    "id": "19fd5d17-dfea-1527-b0f2-d8b1758c1c0f",
-    "ts": "2026-12-04T17:58:48.791Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "1ed949d7-a2f7-603f-fd76-fd1ff2c627fc",
-    "ts": "2026-12-04T17:58:29.202Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "8ab62106-7dc1-33db-8ba3-1abf0ddf31e7",
-    "ts": "2026-12-04T17:57:01.566Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "5d15d242-9fad-4bde-44b3-2d00ac7e8c02",
-    "ts": "2026-12-04T17:55:13.039Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
   }
 ]
