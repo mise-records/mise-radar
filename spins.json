@@ -1,5 +1,40 @@
 [
   {
+    "id": "df647a15-56e4-9357-df23-cac2061feee1",
+    "ts": "2026-12-05T06:09:04.866Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Amour ecran"
+  },
+  {
+    "id": "132d1919-257a-ccf2-544b-ffd69b64bde3",
+    "ts": "2026-12-05T06:08:30.389Z",
+    "ch": "attitudefranco",
+    "artists": "Puddy",
+    "title": "Ça Plane Pour Moi"
+  },
+  {
+    "id": "600587d2-99f4-555b-5fcd-c95674fa7648",
+    "ts": "2026-12-05T06:07:40.090Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Ca fait du bien (1978)"
+  },
+  {
+    "id": "43627c4c-81ee-550b-491b-05cb7d725108",
+    "ts": "2026-12-05T06:06:24.796Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "52d627a2-4002-e692-8f6d-9eb6d48730f2",
+    "ts": "2026-12-05T06:05:15.104Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
     "id": "251a5964-c3ef-466b-e445-0de5ce0cd674",
     "ts": "2026-12-05T06:03:44.394Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "a1a0918c-6343-0b57-f2e7-8f12da66f1ea",
-    "ts": "2026-12-04T11:31:37.894Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "4533ef5c-de23-9362-bc11-507be1f33858",
-    "ts": "2026-12-04T11:29:32.437Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "4ccb54ff-6107-b55b-4982-589f88628ecb",
-    "ts": "2026-12-04T11:29:22.844Z",
-    "ch": "attitudefranco",
-    "artists": "Juste Robert",
-    "title": "Il fait toujours beau"
-  },
-  {
-    "id": "b3a27875-0ef1-4025-95f9-810ddcdf8c3f",
-    "ts": "2026-12-04T11:27:58.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "4adcbef1-4031-bb62-95bb-575454b4408c",
-    "ts": "2026-12-04T11:27:00.162Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
   }
 ]
