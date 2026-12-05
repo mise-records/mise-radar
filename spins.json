@@ -1,5 +1,33 @@
 [
   {
+    "id": "96c636c0-3306-054f-c4e2-58d75c4d58bd",
+    "ts": "2026-12-05T01:53:57.518Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "75d83224-aba5-b62c-aec9-f45f4bdd3415",
+    "ts": "2026-12-05T01:52:09.964Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Disco Serge"
+  },
+  {
+    "id": "64e2af63-5c2b-1ef0-b83a-ce0a7ea9e32a",
+    "ts": "2026-12-05T01:51:49.362Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Envie de me reposer"
+  },
+  {
+    "id": "3a05f72a-7dcb-f2e2-7426-0bd611034725",
+    "ts": "2026-12-05T01:50:59.587Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
     "id": "1c100e75-599f-1f5d-7590-876ecd7a4a06",
     "ts": "2026-12-05T01:49:43.558Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Swing",
     "title": "ILY"
-  },
-  {
-    "id": "649614de-ada5-c156-823c-56d86eb53645",
-    "ts": "2026-12-04T07:14:47.377Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "716726e6-6501-d322-8e8e-950469066a33",
-    "ts": "2026-12-04T07:13:16.134Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "1dc3b37f-e28c-a103-0634-3a9724734226",
-    "ts": "2026-12-04T07:12:19.545Z",
-    "ch": "lestubesfranco",
-    "artists": "Gene Williams",
-    "title": "Elle ne m'aimait pas (1967)"
-  },
-  {
-    "id": "57b0d272-4aa0-5e66-5ae8-7a67736949a8",
-    "ts": "2026-12-04T07:11:29.052Z",
-    "ch": "influencefranco",
-    "artists": "Tali-B & Marieme",
-    "title": "ONLY U"
   }
 ]
