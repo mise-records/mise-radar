@@ -1,5 +1,26 @@
 [
   {
+    "id": "34065bef-c31c-4c02-c5af-eb6a6b558b25",
+    "ts": "2026-12-05T00:17:39.430Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur",
+    "title": "Le Dernier Noel"
+  },
+  {
+    "id": "1f91a027-b14e-ae48-e8fe-565de5b06487",
+    "ts": "2026-12-05T00:17:13.709Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
+    "id": "99a89be5-606d-1437-3d83-18e703d40dd4",
+    "ts": "2026-12-05T00:17:08.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Formidable (2013)"
+  },
+  {
     "id": "97e9bb44-bcf8-3812-194e-24721fab21db",
     "ts": "2026-12-05T00:13:56.075Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamakazi",
     "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "edbc1ea7-152e-d13b-2269-cdcbafccbba9",
-    "ts": "2026-12-04T05:37:39.109Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "1a592c0b-be96-c1bc-8685-95270eb33244",
-    "ts": "2026-12-04T05:37:05.111Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "84d63946-7191-8a33-87ca-5db7876cd8f2",
-    "ts": "2026-12-04T05:36:35.943Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
   }
 ]
