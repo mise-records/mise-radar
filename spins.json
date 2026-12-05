@@ -1,5 +1,33 @@
 [
   {
+    "id": "97e9bb44-bcf8-3812-194e-24721fab21db",
+    "ts": "2026-12-05T00:13:56.075Z",
+    "ch": "attitudefranco",
+    "artists": "Antoine Gratton",
+    "title": "Ah ! Que (2006)"
+  },
+  {
+    "id": "70a579b9-2cee-1549-7bde-ac5249670b45",
+    "ts": "2026-12-05T00:13:36.351Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "60340b47-9a3b-f2c0-57d0-3ddcda10249d",
+    "ts": "2026-12-05T00:12:38.511Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "15b13068-6706-39ee-51e6-75e27bb608c3",
+    "ts": "2026-12-05T00:10:46.587Z",
+    "ch": "influencefranco",
+    "artists": "Obia Le Chef & Neutron The Plug",
+    "title": "Le temps des lilas"
+  },
+  {
     "id": "7ce773e2-8b48-8274-a643-918d0bcb00fc",
     "ts": "2026-12-05T00:09:09.868Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "@siriusxmfranco",
     "title": "Le Stade de Fredz revu par Kamakazi"
-  },
-  {
-    "id": "6cdcfc3a-13a0-72e2-139b-64f31ba54803",
-    "ts": "2026-12-04T05:34:55.378Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "194877ac-3a87-93b6-f379-b9e93e1ce3a9",
-    "ts": "2026-12-04T05:34:44.083Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "f2c9335f-6223-39d7-7ce6-8e2652a7db7a",
-    "ts": "2026-12-04T05:32:19.485Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "7eeacc96-d684-d63a-7a9d-ebe6d26e1bcd",
-    "ts": "2026-12-04T05:31:59.835Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Introspection"
   }
 ]
