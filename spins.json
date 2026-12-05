@@ -1,5 +1,47 @@
 [
   {
+    "id": "431da9b8-60e8-395e-000b-dbce8fe2571d",
+    "ts": "2026-12-05T03:13:47.144Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
+    "id": "a2ec6742-f9c8-718c-d95b-750afd815a38",
+    "ts": "2026-12-05T03:13:36.996Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
+    "id": "050efed4-4d32-80cd-6a45-22b0668b7f1c",
+    "ts": "2026-12-05T03:12:56.837Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "bcb3a48a-1176-b148-5e2e-1486a1a2660f",
+    "ts": "2026-12-05T03:10:36.351Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "86231589-d520-6d88-e2b9-bad239467ae6",
+    "ts": "2026-12-05T03:10:07.032Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "Ville fantombe"
+  },
+  {
+    "id": "61abd3fd-cddd-30df-402b-cbaf379df588",
+    "ts": "2026-12-05T03:09:34.739Z",
+    "ch": "lestubesfranco",
+    "artists": "René Simard",
+    "title": "Comment ca va (1983)"
+  },
+  {
     "id": "d9c50ce0-4bd5-4c9b-a87f-c18ba3768b0a",
     "ts": "2026-12-05T03:07:17.235Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Louanges",
     "title": "Bonne chance"
-  },
-  {
-    "id": "5d806ad9-9146-a64a-bbb4-4501a281a35d",
-    "ts": "2026-12-04T08:35:22.808Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "6b22407d-0176-63e6-5dd6-666e4a81541c",
-    "ts": "2026-12-04T08:35:00.536Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "947d3119-5eda-bf72-bf82-00e8ae9f3796",
-    "ts": "2026-12-04T08:34:09.813Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "793e9c56-6fbb-3236-e2c0-531806e15f80",
-    "ts": "2026-12-04T08:31:51.513Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "013253c0-c561-f7bc-b517-fa4c8a9aae7f",
-    "ts": "2026-12-04T08:31:35.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Anne Anderssen",
-    "title": "Romeo et Julianne (1974)"
-  },
-  {
-    "id": "8f6fbc47-96e5-dbd3-7fdc-6fa0a661c8f3",
-    "ts": "2026-12-04T08:31:05.858Z",
-    "ch": "attitudefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Juste Amis [feat. Simon Proulx]"
   }
 ]
