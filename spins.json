@@ -1,5 +1,33 @@
 [
   {
+    "id": "5ee793aa-39f4-69c2-b398-fe0217a18860",
+    "ts": "2026-12-05T01:58:33.143Z",
+    "ch": "attitudefranco",
+    "artists": "Glass Tiger, Andrea Lindsay",
+    "title": "Pour L'amour Du Monde"
+  },
+  {
+    "id": "48623f40-ad12-826e-4b19-7d0870663d5b",
+    "ts": "2026-12-05T01:56:46.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "9834f09c-b717-5bfd-448a-7d1e3578d577",
+    "ts": "2026-12-05T01:55:39.122Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "deefe5e3-1ac9-a4c5-a5d1-5a065c3ff689",
+    "ts": "2026-12-05T01:55:08.610Z",
+    "ch": "influencefranco",
+    "artists": "High Klassified, Hubert Lenoir",
+    "title": "Rouge Blanc"
+  },
+  {
     "id": "96c636c0-3306-054f-c4e2-58d75c4d58bd",
     "ts": "2026-12-05T01:53:57.518Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Virginie B",
     "title": "Hana"
-  },
-  {
-    "id": "f67ce7b7-8e47-ead6-aaea-5032b5138414",
-    "ts": "2026-12-04T07:18:47.587Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "d91519c9-1283-f1d1-cdf2-4616c3c2a75b",
-    "ts": "2026-12-04T07:17:54.238Z",
-    "ch": "influencefranco",
-    "artists": "Sunny",
-    "title": "Te Quiero"
-  },
-  {
-    "id": "aac5f82f-9466-271e-621b-6ac974057931",
-    "ts": "2026-12-04T07:16:52.447Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "783eb2db-9c99-cff7-bb2c-8c08e6776c65",
-    "ts": "2026-12-04T07:15:01.353Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
   }
 ]
