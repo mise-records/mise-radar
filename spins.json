@@ -1,5 +1,33 @@
 [
   {
+    "id": "95c3fecf-b79b-8abd-fa36-81535bcfe62b",
+    "ts": "2026-12-05T21:49:30.166Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "acbae1b0-ef17-256d-324c-051e3400787d",
+    "ts": "2026-12-05T21:46:39.260Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
+    "id": "0511a0e6-a065-e431-e947-0d2317f5f0ad",
+    "ts": "2026-12-05T21:46:33.981Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "2737ad19-67cc-1f03-29d6-653dad38d81e",
+    "ts": "2026-12-05T21:46:23.691Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "caa677fb-04b2-3403-d1d2-61b1211261a0",
     "ts": "2026-12-05T21:43:50.024Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille, Aya Nakamura, Trinix",
     "title": "Avec classe"
-  },
-  {
-    "id": "fdfd0088-f26b-b0f4-b154-008a2cbcbfbe",
-    "ts": "2026-12-05T02:14:24.282Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "3704b51a-1569-d94b-7fd0-c77682fb5a34",
-    "ts": "2026-12-05T02:13:25.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Delpech",
-    "title": "Pour un flirt (1971)"
-  },
-  {
-    "id": "88f95eab-4d12-c88f-aec2-ec1ad73d4efe",
-    "ts": "2026-12-05T02:11:56.562Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "724cb2c8-5395-36d7-06ff-fa0a50a624e0",
-    "ts": "2026-12-05T02:11:10.557Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Faut que tu dises wow!"
   }
 ]
