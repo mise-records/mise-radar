@@ -1,5 +1,47 @@
 [
   {
+    "id": "a809e4ef-af23-c577-077c-69c26f75855f",
+    "ts": "2026-12-05T02:34:12.385Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "54892e31-cbc7-e87c-a50c-e7bbe491ab0a",
+    "ts": "2026-12-05T02:32:46.197Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "6cc270ef-d1c3-fd53-d97d-fa71eeae427e",
+    "ts": "2026-12-05T02:32:39.238Z",
+    "ch": "influencefranco",
+    "artists": "possibles",
+    "title": "accalmie"
+  },
+  {
+    "id": "317df91a-8905-6c0d-02d4-99978791a5ad",
+    "ts": "2026-12-05T02:30:47.392Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "f99205e2-113e-a2c2-5fd8-de60647bebdf",
+    "ts": "2026-12-05T02:30:37.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "d213eee5-2de4-c25a-3e12-3dc0e407e471",
+    "ts": "2026-12-05T02:29:31.169Z",
+    "ch": "influencefranco",
+    "artists": "Jayleen Mc Carty",
+    "title": "Queendom"
+  },
+  {
     "id": "70c8efeb-5293-638d-e798-71da09ac88b0",
     "ts": "2026-12-05T02:27:08.230Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shah Frank",
     "title": "Nonchalante"
-  },
-  {
-    "id": "825f2b3e-dc5e-1035-40ac-98b801519017",
-    "ts": "2026-12-04T07:56:40.983Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "e19eaaf6-627a-e4f6-03e0-74c7458354c7",
-    "ts": "2026-12-04T07:56:13.777Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "1e6f7a2a-a9bf-7803-1d19-db766f747289",
-    "ts": "2026-12-04T07:53:46.768Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "91580d18-85f9-fd2d-35ec-cc09a128c47a",
-    "ts": "2026-12-04T07:53:38.692Z",
-    "ch": "influencefranco",
-    "artists": "Joe Rocca",
-    "title": "Blues de Jeans"
-  },
-  {
-    "id": "982a4bbb-f7ae-0a4f-fbd8-eaa710fbc66c",
-    "ts": "2026-12-04T07:51:11.621Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "a418e06f-95ec-8750-c27a-dbe527e6ecbf",
-    "ts": "2026-12-04T07:50:52.945Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
   }
 ]
