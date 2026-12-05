@@ -1,5 +1,47 @@
 [
   {
+    "id": "a9189a47-afea-84ff-6b97-bde63553b9b0",
+    "ts": "2026-12-05T20:49:31.955Z",
+    "ch": "attitudefranco",
+    "artists": "LNH F",
+    "title": "FLA 2 MTL 4"
+  },
+  {
+    "id": "17471d3c-a7fc-740c-aa8b-ff02aa7fe7d9",
+    "ts": "2026-12-05T20:48:26.984Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Dion",
+    "title": "Vraiment"
+  },
+  {
+    "id": "8a2176f1-c512-5c25-5c87-4fcea399847d",
+    "ts": "2026-12-05T20:48:07.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "19d0454f-b2db-9f71-3382-36764ea5c19f",
+    "ts": "2026-12-05T20:45:57.516Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
+    "id": "3f5e4ef4-bd18-9d3c-c82e-28055ed1ebc0",
+    "ts": "2026-12-05T20:45:20.795Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "11ba3328-34f1-06cc-1603-2a4f7dc64f82",
+    "ts": "2026-12-05T20:43:51.534Z",
+    "ch": "influencefranco",
+    "artists": "Phil Rxcket",
+    "title": "Jealous (VF) [feat. William Cloutier]"
+  },
+  {
     "id": "99328e68-5ddd-79e3-ba81-573c3f3fb745",
     "ts": "2026-12-05T20:41:39.862Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Corridor",
     "title": "Mourir Demain"
-  },
-  {
-    "id": "cc0b963b-476d-4e8e-84b4-704a80715e84",
-    "ts": "2026-12-05T01:17:45.282Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "5d80d144-5ff9-ed0c-f98e-ab848fcdd359",
-    "ts": "2026-12-05T01:15:42.272Z",
-    "ch": "influencefranco",
-    "artists": "Leonie Gray",
-    "title": "Pris mes jambes a mon cou"
-  },
-  {
-    "id": "05069efc-857b-4014-9de5-44ac8868b3e7",
-    "ts": "2026-12-05T01:14:23.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Marie tu pleures (2010)"
-  },
-  {
-    "id": "0fb4c3a7-0c67-bbb4-3860-515e80264ce3",
-    "ts": "2026-12-05T01:13:18.378Z",
-    "ch": "influencefranco",
-    "artists": "Sarah",
-    "title": "Tu me manques"
-  },
-  {
-    "id": "35293d35-ed9a-3ee8-540d-3bd4873b6cd8",
-    "ts": "2026-12-05T01:11:16.826Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "5e10caba-6a23-1973-a85f-dcdc5b44b7a9",
-    "ts": "2026-12-05T01:10:18.355Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
   }
 ]
