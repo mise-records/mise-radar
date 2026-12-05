@@ -1,5 +1,40 @@
 [
   {
+    "id": "3a1107ea-0ef4-6d58-836c-1f77778c6781",
+    "ts": "2026-12-05T09:18:37.072Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
+    "id": "c85da389-e675-f53c-08b7-0902117adf05",
+    "ts": "2026-12-05T09:18:34.379Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "16b95bc3-7d1c-5baa-6d75-43245d51ab42",
+    "ts": "2026-12-05T09:16:51.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "d3c40256-5889-4eb6-c4a4-b7615e0cbeea",
+    "ts": "2026-12-05T09:15:03.267Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "d0ed7f84-90d3-2c48-4c4a-c14fb95566cc",
+    "ts": "2026-12-05T09:15:01.451Z",
+    "ch": "influencefranco",
+    "artists": "Pomme",
+    "title": "seule dans la foule"
+  },
+  {
     "id": "1861c924-c710-7462-31fd-658a09e387ff",
     "ts": "2026-12-05T09:13:36.611Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noël s'invite chez vous (Holiday)",
     "title": "Noël s'invite chez vous"
-  },
-  {
-    "id": "56457db8-f645-c4ab-5c86-6aef5716cf9d",
-    "ts": "2026-12-04T14:35:20.327Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "a2b5c114-89de-63fc-d579-175d7eecbbc7",
-    "ts": "2026-12-04T14:34:50.786Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "e03473a8-a56e-53f8-9661-1f3c2e942be9",
-    "ts": "2026-12-04T14:33:21.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "92aa35ff-d528-6dae-864b-667baf0625c8",
-    "ts": "2026-12-04T14:32:08.790Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "2db49ee5-07d1-1075-c6bc-a0021273aa9f",
-    "ts": "2026-12-04T14:31:40.292Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
   }
 ]
