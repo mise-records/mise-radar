@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a445d15-76cf-3062-57be-10c6f3629b83",
+    "ts": "2026-12-05T16:17:19.939Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "beaba565-c5f3-7490-325c-882e1ad74fd7",
+    "ts": "2026-12-05T16:16:13.141Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "53478c6c-bc17-1ee6-58a8-c001236c89b8",
+    "ts": "2026-12-05T16:15:30.292Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
     "id": "888fd563-ef8b-2013-714a-be6e50e2d5ec",
     "ts": "2026-12-05T16:13:57.353Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "MONSTRE"
-  },
-  {
-    "id": "30fae19a-58fc-1127-d471-f37e2c81f068",
-    "ts": "2026-12-04T21:38:00.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "17571ec5-3f56-7332-14a7-4e0fc27b4f53",
-    "ts": "2026-12-04T21:37:57.949Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Super bien!"
-  },
-  {
-    "id": "39165971-1bff-3622-4201-2c6fbfbe27e2",
-    "ts": "2026-12-04T21:35:27.102Z",
-    "ch": "influencefranco",
-    "artists": "David Paradis",
-    "title": "J'pars pas sans toi"
   }
 ]
