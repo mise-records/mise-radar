@@ -1,5 +1,40 @@
 [
   {
+    "id": "d4b4cd6e-5d5f-0f02-5202-1d57dc7249d1",
+    "ts": "2026-12-05T16:44:21.758Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "a2a2c747-ab6d-171e-5528-82e7ea6f4c25",
+    "ts": "2026-12-05T16:42:18.892Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "724da58f-8d34-5f5e-8ec3-fb5378e80fcc",
+    "ts": "2026-12-05T16:41:05.768Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "bea5b7ed-d00b-8ec1-ffde-5ceee4e84bdc",
+    "ts": "2026-12-05T16:40:47.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Hôtel Morphée",
+    "title": "Dernier jour"
+  },
+  {
+    "id": "c1e2ce18-933f-3662-1da9-224b4974fff0",
+    "ts": "2026-12-05T16:38:44.360Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
     "id": "208894bb-0a4e-f1f7-4065-fa1c1725abc9",
     "ts": "2026-12-05T16:38:37.990Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Double vie (1985)"
-  },
-  {
-    "id": "7c65dc02-faa5-873d-c9ec-e67504515bf9",
-    "ts": "2026-12-04T22:03:12.037Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "031d8f69-a39f-823c-a672-bbf879a12c17",
-    "ts": "2026-12-04T22:02:17.009Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "027fa7d7-f579-e3d3-4923-14b8f8b483c3",
-    "ts": "2026-12-04T22:01:33.131Z",
-    "ch": "influencefranco",
-    "artists": "Niagara",
-    "title": "Quand la ville dort (1987)"
-  },
-  {
-    "id": "78009b98-cdb6-50d5-d872-3904caa068d2",
-    "ts": "2026-12-04T22:00:20.891Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "57678adc-246f-db9d-38dc-ca1324b3ca7a",
-    "ts": "2026-12-04T21:59:03.360Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
   }
 ]
