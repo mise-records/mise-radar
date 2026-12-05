@@ -1,5 +1,40 @@
 [
   {
+    "id": "d87ce92f-1e1e-458b-5cb3-01e6a7ab5a34",
+    "ts": "2026-12-05T23:10:10.437Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "b34b4e5c-eb5a-ef0c-7826-764ff51651b3",
+    "ts": "2026-12-05T23:10:00.883Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
+    "id": "c24338e6-1f1a-9dc6-179f-10980308b4c3",
+    "ts": "2026-12-05T23:09:58.788Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "288f02ff-2d2e-6b71-4513-da74b7a08f75",
+    "ts": "2026-12-05T23:07:33.012Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Zaybae"
+  },
+  {
+    "id": "14216fdd-b7f9-b53e-15ac-5727b0af4854",
+    "ts": "2026-12-05T23:06:39.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
     "id": "2f66a104-0b66-51e4-33db-9ffd45245e24",
     "ts": "2026-12-05T23:04:09.649Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sloan Lucas",
     "title": "Oh Gawd"
-  },
-  {
-    "id": "1eec8a42-3601-ab78-e233-3c9ca165d63c",
-    "ts": "2026-12-05T03:38:20.811Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Comme Chartrand (1973)"
-  },
-  {
-    "id": "687866d3-3cb8-f1d0-7674-dc5c860b91d0",
-    "ts": "2026-12-05T03:36:45.613Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "353e2d10-9d73-88a8-0bd1-ff5f7d435eab",
-    "ts": "2026-12-05T03:36:08.737Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "243be7b4-64e2-2d13-d43b-9d0036b0be8c",
-    "ts": "2026-12-05T03:35:51.609Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "f2a1d372-892c-51ee-d9cb-f777477a9908",
-    "ts": "2026-12-05T03:33:16.121Z",
-    "ch": "attitudefranco",
-    "artists": "Lucill",
-    "title": "Compte a rebours"
   }
 ]
