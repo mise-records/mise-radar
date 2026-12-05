@@ -1,5 +1,33 @@
 [
   {
+    "id": "6330859a-4821-9e99-a08f-7d374ff11ccc",
+    "ts": "2026-12-05T20:09:28.059Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "218140ab-91d2-4714-6d95-4d84e94af4ac",
+    "ts": "2026-12-05T20:07:55.660Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "f581b7e1-c5a2-0081-4a35-b9bd182c934a",
+    "ts": "2026-12-05T20:06:58.727Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "f8ecc2c5-c200-e2f0-7706-141ce2fffd74",
+    "ts": "2026-12-05T20:04:13.238Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "cfd0577a-bab8-12c0-64e7-a4c5e0b1600d",
     "ts": "2026-12-05T20:03:27.800Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Louanges",
     "title": "Correct"
-  },
-  {
-    "id": "efe1f4a3-8791-118a-d778-48923a0bbda8",
-    "ts": "2026-12-05T00:50:20.388Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "102f6309-cb9b-b9c4-5224-83c729b54f4e",
-    "ts": "2026-12-05T00:47:51.872Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "d35819ad-8c43-ca99-da1a-85b432dd79f1",
-    "ts": "2026-12-05T00:47:05.244Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "cb7539df-d7c8-d033-47ea-81a123229fc9",
-    "ts": "2026-12-05T00:46:19.114Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
   }
 ]
