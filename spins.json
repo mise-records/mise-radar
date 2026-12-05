@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8704142-8097-7405-7184-e261f4c606dd",
+    "ts": "2026-12-05T21:53:05.860Z",
+    "ch": "influencefranco",
+    "artists": "N NAO",
+    "title": "Fleuron"
+  },
+  {
+    "id": "0e7d65f7-6027-78e1-61a7-ec271106437e",
+    "ts": "2026-12-05T21:52:12.343Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "56ad9a52-ebc6-b928-f8a9-6d9e62c7191f",
+    "ts": "2026-12-05T21:51:50.345Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "7c32e9b1-1ab3-eec6-b785-c8ff8a9da8b6",
+    "ts": "2026-12-05T21:50:00.891Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
     "id": "95c3fecf-b79b-8abd-fa36-81535bcfe62b",
     "ts": "2026-12-05T21:49:30.166Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Le bureau du medecin (2010)"
-  },
-  {
-    "id": "8f987a24-f206-67b9-415a-82518c339c3d",
-    "ts": "2026-12-05T02:17:51.820Z",
-    "ch": "influencefranco",
-    "artists": "Leo Rafael",
-    "title": "Un ete au fond de mon coeur"
-  },
-  {
-    "id": "3c9288d2-7090-843c-e8e7-ce5aeed6b8fa",
-    "ts": "2026-12-05T02:17:20.887Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "172cb661-c86a-f89f-b90a-6748dbeb4533",
-    "ts": "2026-12-05T02:16:46.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "5da6f707-ada3-0004-c75e-ebed45259240",
-    "ts": "2026-12-05T02:14:39.087Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
   }
 ]
