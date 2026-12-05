@@ -1,5 +1,33 @@
 [
   {
+    "id": "62dbab5a-74cc-976f-b4cd-51c51ade2682",
+    "ts": "2026-12-05T07:22:45.987Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "d12111c5-6664-da26-acca-2f314dacb17a",
+    "ts": "2026-12-05T07:22:44.069Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "4532b15b-019c-3d8c-8b5b-105015cb89b0",
+    "ts": "2026-12-05T07:21:15.617Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "181b62f4-29d3-b66f-cd7c-e3e535fc07ce",
+    "ts": "2026-12-05T07:20:29.649Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Claude Bégin",
+    "title": "J'veux pas qu'tu t'en ailles"
+  },
+  {
     "id": "3fb5f78c-25ff-5894-b6ee-0b5ffcd7a6a9",
     "ts": "2026-12-05T07:19:31.104Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dubmatique",
     "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "470387d2-ab12-9176-4189-8c812a40fc33",
-    "ts": "2026-12-04T12:40:10.283Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "048d8109-27de-fcfe-ab2e-4b693e057bdc",
-    "ts": "2026-12-04T12:39:55.174Z",
-    "ch": "attitudefranco",
-    "artists": "Romie Lacasse",
-    "title": "J'ai vu maman embrasser le Père Noël"
-  },
-  {
-    "id": "1586ad22-83fd-a2a9-a80f-8ace8ecaecb0",
-    "ts": "2026-12-04T12:39:23.882Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Katrine Sansregret",
-    "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "17df804e-3127-183d-36a7-65f64f7693ea",
-    "ts": "2026-12-04T12:37:30.384Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
   }
 ]
