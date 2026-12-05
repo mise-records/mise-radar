@@ -1,5 +1,40 @@
 [
   {
+    "id": "2e13424d-75f6-0d0d-3928-28d89e52d31f",
+    "ts": "2026-12-05T16:24:24.389Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "d1f27189-a878-543e-77ec-7df188af4ea1",
+    "ts": "2026-12-05T16:22:41.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "467bf27c-4955-6c8c-e9e0-88e772b21e50",
+    "ts": "2026-12-05T16:20:10.370Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "c7019fda-137b-7345-ca55-5e67e725cd88",
+    "ts": "2026-12-05T16:19:52.819Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
+    "id": "d6726d6b-8643-d738-26a2-6ad79a163aaf",
+    "ts": "2026-12-05T16:19:44.631Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "De la chambre au salon (1974)"
+  },
+  {
     "id": "5a445d15-76cf-3062-57be-10c6f3629b83",
     "ts": "2026-12-05T16:17:19.939Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chiens Dog",
     "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "c32e9b32-796e-f105-453b-ecad2bbaacc2",
-    "ts": "2026-12-04T21:43:57.377Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "c44a85f7-ce0f-d74d-f014-0b50480bcd02",
-    "ts": "2026-12-04T21:42:31.926Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Piaf chanterait du rock (1989)"
-  },
-  {
-    "id": "037b0be0-b148-6c72-3aa8-bba4ed35fe8f",
-    "ts": "2026-12-04T21:41:26.922Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "La fin d'une époque"
-  },
-  {
-    "id": "c851262b-d325-3236-79a9-74ed298ae65a",
-    "ts": "2026-12-04T21:41:20.381Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Chocolat"
-  },
-  {
-    "id": "cce4625b-1a49-163f-d133-8f44f877e96f",
-    "ts": "2026-12-04T21:38:20.386Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
   }
 ]
