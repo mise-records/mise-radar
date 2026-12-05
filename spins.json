@@ -1,5 +1,33 @@
 [
   {
+    "id": "80fa91cc-3be3-587b-b970-8ad7fb333e9f",
+    "ts": "2026-12-05T08:58:32.687Z",
+    "ch": "influencefranco",
+    "artists": "Artiste du mois : Irdens Exantus",
+    "title": "SPACQ-AE & SiriusXM"
+  },
+  {
+    "id": "c06ddfee-1704-651d-99de-9f8e365d4fe1",
+    "ts": "2026-12-05T08:57:03.124Z",
+    "ch": "attitudefranco",
+    "artists": "Nik Segoya",
+    "title": "Me Sauver"
+  },
+  {
+    "id": "94f282b3-0de8-3dcf-72f5-3b6bb26c7b80",
+    "ts": "2026-12-05T08:54:56.454Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
+    "id": "fba6abc0-4a29-e3bb-0690-27415202d543",
+    "ts": "2026-12-05T08:54:42.827Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Je me seme"
+  },
+  {
     "id": "e07122a6-d3fe-4f56-9637-98d4a62ace76",
     "ts": "2026-12-05T08:54:16.076Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Claude Dubois",
     "title": "Si dieu existe (1986)"
-  },
-  {
-    "id": "23a498e2-66c1-f025-df5f-839e5c1aa8dc",
-    "ts": "2026-12-04T14:14:04.489Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "ff0b8ba6-03e6-3411-1f98-99dd9922836f",
-    "ts": "2026-12-04T14:13:02.380Z",
-    "ch": "influencefranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "e51d189e-69d5-53b8-5cad-1203c3a021b4",
-    "ts": "2026-12-04T14:11:04.982Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
-  },
-  {
-    "id": "44e55110-19d1-6d83-ddd9-c47c3224b09f",
-    "ts": "2026-12-04T14:10:22.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Te quitter (2001)"
   }
 ]
