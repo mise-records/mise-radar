@@ -1,5 +1,33 @@
 [
   {
+    "id": "d6c57cad-e72b-e7eb-9a74-ff308b4b648e",
+    "ts": "2026-12-05T17:07:21.994Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "On Fait C'qu'on Aime (2002)"
+  },
+  {
+    "id": "99112c54-e742-8812-0527-89eabeb00568",
+    "ts": "2026-12-05T17:06:31.065Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "82616bd9-e678-b5ab-5ba1-0220b63a98ec",
+    "ts": "2026-12-05T17:06:05.148Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "0af94093-0112-97d7-3eaf-2cd95a14491a",
+    "ts": "2026-12-05T17:05:09.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
     "id": "d28d7bbd-55e8-95b7-5a82-61de0e5b1b01",
     "ts": "2026-12-05T17:03:17.682Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Feu! Chatterton",
     "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "627f9f69-3f6a-705f-f22e-93cddb25a0cb",
-    "ts": "2026-12-04T22:26:00.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "9aa75c20-31f5-99e0-a501-21306e27223f",
-    "ts": "2026-12-04T22:25:38.304Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "391ca9f2-2dd0-140e-7148-9ae470e74a32",
-    "ts": "2026-12-04T22:23:46.178Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome Miniere",
-    "title": "Le Monde Est La"
-  },
-  {
-    "id": "4561a950-5730-4c07-948a-4b47f7d5662a",
-    "ts": "2026-12-04T22:23:10.295Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
   }
 ]
