@@ -1,5 +1,33 @@
 [
   {
+    "id": "a7bd0f10-cc69-56ac-cc57-be13689f178e",
+    "ts": "2026-12-05T06:28:33.032Z",
+    "ch": "attitudefranco",
+    "artists": "We Are Wolves",
+    "title": "Magique (2007)"
+  },
+  {
+    "id": "d7861b8e-475e-4042-2f50-486d51c35b9b",
+    "ts": "2026-12-05T06:26:39.295Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "77a46876-91a3-add4-dd2e-6d11233fd867",
+    "ts": "2026-12-05T06:25:38.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "9acde31c-b00b-4799-73df-f69d7f1afd05",
+    "ts": "2026-12-05T06:25:36.925Z",
+    "ch": "attitudefranco",
+    "artists": "Chyenex",
+    "title": "Gueule de bois"
+  },
+  {
     "id": "2e45392c-edaf-6397-86fd-4dad2016d7d6",
     "ts": "2026-12-05T06:23:15.428Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00 & lb66",
     "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "253ec184-f00b-424b-3bb5-07fb88f3be29",
-    "ts": "2026-12-04T11:46:38.741Z",
-    "ch": "attitudefranco",
-    "artists": "Pied Léger",
-    "title": "Reine des papillons"
-  },
-  {
-    "id": "f63f595d-11da-f1e6-ef01-b99c80fb4564",
-    "ts": "2026-12-04T11:44:32.689Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "971ee51c-ba67-aa22-31e3-7f9d8c03d6d7",
-    "ts": "2026-12-04T11:43:18.247Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "La Route Est Longue (1988)"
-  },
-  {
-    "id": "7439fcc5-6d05-d559-148c-13ec8a07ac47",
-    "ts": "2026-12-04T11:43:03.373Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie-Jade",
-    "title": "vous"
   }
 ]
