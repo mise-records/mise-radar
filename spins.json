@@ -1,5 +1,26 @@
 [
   {
+    "id": "052b74b1-00fa-4473-a11b-4a326341b10d",
+    "ts": "2026-12-05T08:06:40.518Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "6daed16f-432c-3114-c29e-8c21afdd9ceb",
+    "ts": "2026-12-05T08:06:07.741Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Mademoiselle"
+  },
+  {
+    "id": "9f91460e-e418-dc05-5cfd-67ad935c4ba6",
+    "ts": "2026-12-05T08:05:36.056Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
     "id": "e52305e6-cc5c-eb9f-4fb2-b799fe88c250",
     "ts": "2026-12-05T08:03:17.024Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "jgamalielz, Greezy",
     "title": "Vaisseau"
-  },
-  {
-    "id": "3bc27b66-d8dc-20f7-89e0-e53a547142ae",
-    "ts": "2026-12-04T13:22:17.928Z",
-    "ch": "attitudefranco",
-    "artists": "Edgar Bori",
-    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
-  },
-  {
-    "id": "150bfb56-f489-8747-792e-992529dc4ce0",
-    "ts": "2026-12-04T13:21:56.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "da40a84a-899e-042b-4372-83b8f65e3726",
-    "ts": "2026-12-04T13:21:26.654Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
   }
 ]
