@@ -1,5 +1,26 @@
 [
   {
+    "id": "2e6d443c-44ea-463b-de51-deac5ebaac51",
+    "ts": "2026-12-05T18:03:41.106Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "b457337e-0af3-aead-1034-f98b715dd5ce",
+    "ts": "2026-12-05T18:01:39.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "d1796191-cedb-72d0-ff70-aa1b14d4097b",
+    "ts": "2026-12-05T18:01:01.141Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
     "id": "1094c3c7-271a-036a-80cb-ac632006bc36",
     "ts": "2026-12-05T17:57:50.378Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Will Verreault",
     "title": "Feu de foret"
-  },
-  {
-    "id": "1f56d726-7039-b63a-8a28-a0e40aec2ac8",
-    "ts": "2026-12-04T23:22:05.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "b01a90e4-7e6e-0c18-a6f6-15b984f68216",
-    "ts": "2026-12-04T23:21:39.863Z",
-    "ch": "influencefranco",
-    "artists": "Calamine",
-    "title": "CHOP CHOP"
-  },
-  {
-    "id": "49f2aaef-69cb-c2b1-0ba5-06cfdf011504",
-    "ts": "2026-12-04T23:21:16.550Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
   }
 ]
