@@ -1,5 +1,33 @@
 [
   {
+    "id": "d70522de-c840-4068-1874-f0bde77fc020",
+    "ts": "2026-12-05T13:43:11.530Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "5d597890-41ce-b62c-9bfb-34bd5339458d",
+    "ts": "2026-12-05T13:41:56.986Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "2a596913-de4b-0d15-04d8-33473a4664d8",
+    "ts": "2026-12-05T13:40:31.976Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "96b8a260-1c86-f21d-8ac1-93f195d08c6b",
+    "ts": "2026-12-05T13:40:15.454Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Les Champs-Elysées"
+  },
+  {
     "id": "8066c7c7-8fd6-a188-939b-b159cff94805",
     "ts": "2026-12-05T13:38:07.431Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Etienne Drapeau",
     "title": "Le Pere Noel Existe Vraiment"
-  },
-  {
-    "id": "5af0aa5f-6705-f4ba-cdb6-73b78a46f0bd",
-    "ts": "2026-12-04T18:59:28.995Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "783da4aa-5d30-e5ca-2089-ee4b1945a08d",
-    "ts": "2026-12-04T18:58:04.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "776e31b1-01d3-62c4-b342-916c2acc6d2a",
-    "ts": "2026-12-04T18:57:19.481Z",
-    "ch": "influencefranco",
-    "artists": "Lotti",
-    "title": "Braise"
-  },
-  {
-    "id": "7fdc9825-98d1-3b39-d4f4-189897a2343a",
-    "ts": "2026-12-04T18:56:16.101Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
   }
 ]
