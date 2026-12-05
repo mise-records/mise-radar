@@ -1,5 +1,26 @@
 [
   {
+    "id": "70c8efeb-5293-638d-e798-71da09ac88b0",
+    "ts": "2026-12-05T02:27:08.230Z",
+    "ch": "attitudefranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "936cf60b-946d-31aa-4470-9254c53e4f01",
+    "ts": "2026-12-05T02:27:02.048Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Feeling Good"
+  },
+  {
+    "id": "7f7a5057-9075-21d0-e212-a11933b97379",
+    "ts": "2026-12-05T02:25:43.286Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
     "id": "a6dcb170-e4fc-3dc7-c7c0-6452b528d09a",
     "ts": "2026-12-05T02:24:35.302Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Thais",
     "title": "Arrete de danser"
-  },
-  {
-    "id": "e8acbed2-46d5-a6f9-095c-116fe460591e",
-    "ts": "2026-12-04T07:49:02.941Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "94c57b06-73ea-2a4a-4c36-542de06cc2f8",
-    "ts": "2026-12-04T07:47:40.332Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "282f2c89-b73c-7b99-1136-7d6cabbcda1a",
-    "ts": "2026-12-04T07:46:33.233Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
   }
 ]
