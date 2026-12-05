@@ -1,5 +1,40 @@
 [
   {
+    "id": "0d8317e9-31c6-e2fe-5293-21383b01f3e0",
+    "ts": "2026-12-05T23:20:23.777Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "3de9a170-f431-4067-4b0b-79f46b10d1c3",
+    "ts": "2026-12-05T23:19:37.749Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "dee845f9-ddb1-f19b-25b8-1bcfb0b7ce1d",
+    "ts": "2026-12-05T23:17:31.640Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "a74c6654-5429-92ec-d642-efda59ed3f0a",
+    "ts": "2026-12-05T23:16:26.796Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
+    "id": "a95b510c-d42f-9b51-6d2d-8d04bec8c2dc",
+    "ts": "2026-12-05T23:16:16.885Z",
+    "ch": "influencefranco",
+    "artists": "6ODEM3",
+    "title": "Hedi Dior"
+  },
+  {
     "id": "caf56251-06ad-c28b-c5d2-b1f3f484d8e6",
     "ts": "2026-12-05T23:14:15.306Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Janvier l'été",
     "title": "Les disparus"
-  },
-  {
-    "id": "bbf65fc2-3b81-77fb-ed91-6a35607b7945",
-    "ts": "2026-12-05T03:46:23.343Z",
-    "ch": "influencefranco",
-    "artists": "S.B., St-Saoul & Madizm",
-    "title": "Chats sauvages"
-  },
-  {
-    "id": "361a6004-025c-a1c0-2cc4-c47020476849",
-    "ts": "2026-12-05T03:44:49.389Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "501797a1-9d85-40c2-5028-db715723ee59",
-    "ts": "2026-12-05T03:44:08.446Z",
-    "ch": "influencefranco",
-    "artists": "Soraï",
-    "title": "GRHOE UP"
-  },
-  {
-    "id": "a1fcda00-b235-c277-a985-44df2058c5b7",
-    "ts": "2026-12-05T03:43:52.938Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-Anne",
-    "title": "C'est un virus"
-  },
-  {
-    "id": "36fcbd1e-e754-da4e-e6db-61b608f779f0",
-    "ts": "2026-12-05T03:42:33.070Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
   }
 ]
