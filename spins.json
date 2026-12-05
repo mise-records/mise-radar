@@ -1,5 +1,33 @@
 [
   {
+    "id": "109b00ff-6e12-9184-ca13-73efb173f216",
+    "ts": "2026-12-05T10:45:00.561Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "cf2c73ed-2b7d-34b4-5943-356d5939b651",
+    "ts": "2026-12-05T10:42:31.791Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "ef9e9d3f-2a87-9c85-5b3e-721fbd325b17",
+    "ts": "2026-12-05T10:42:31.393Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "e8d37044-f8b3-c7a0-1c81-f94397ec8247",
+    "ts": "2026-12-05T10:42:00.065Z",
+    "ch": "attitudefranco",
+    "artists": "Noé Talbot",
+    "title": "Signe vital (feat. Vanille)"
+  },
+  {
     "id": "e3970c72-9e18-7310-82ee-870bfa1e0939",
     "ts": "2026-12-05T10:38:38.533Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Essiambre",
     "title": "Piscine !"
-  },
-  {
-    "id": "2aee6dca-9dfa-c33c-fd2c-a47487935ade",
-    "ts": "2026-12-04T15:56:31.721Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "J'entends tout ce qui joue ( dans ta tete )"
-  },
-  {
-    "id": "5242c526-dd47-b5f6-fa37-9d4a851ce440",
-    "ts": "2026-12-04T15:54:32.997Z",
-    "ch": "influencefranco",
-    "artists": "HAWA B",
-    "title": "Je veux rester"
-  },
-  {
-    "id": "54efa237-4f82-5e88-345e-abd9f580e296",
-    "ts": "2026-12-04T15:54:28.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "cfb888e3-c859-cbdc-f6f4-e27e12018991",
-    "ts": "2026-12-04T15:53:00.809Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Tu ne mourras pas"
   }
 ]
