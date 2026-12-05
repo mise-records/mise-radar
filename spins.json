@@ -1,5 +1,40 @@
 [
   {
+    "id": "0fa9cb45-8cac-d108-7072-37fae001e538",
+    "ts": "2026-12-05T14:58:12.496Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
+    "id": "a7d36b5c-23ef-c631-3c18-dcaad32241ca",
+    "ts": "2026-12-05T14:57:32.433Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vivant·e"
+  },
+  {
+    "id": "5f878915-596f-f7fa-ae13-cd85f58e7ce2",
+    "ts": "2026-12-05T14:57:23.367Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "c5be7621-1b39-d5c8-72c7-a373de847815",
+    "ts": "2026-12-05T14:55:32.798Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si Tu Comprends Pas Maintenant..."
+  },
+  {
+    "id": "b7dde4f4-f52b-42e5-2712-747a6b49bb54",
+    "ts": "2026-12-05T14:54:38.848Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
     "id": "2d60e00b-5de4-e6e8-042f-c75e7f2d9abb",
     "ts": "2026-12-05T14:53:20.277Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "L'amour du jour (2007)"
-  },
-  {
-    "id": "394e4f06-961e-02ed-11f9-ae92caaa335f",
-    "ts": "2026-12-04T20:13:02.554Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "9ccc4d25-beff-8c33-6ddc-c6c6d3e35e06",
-    "ts": "2026-12-04T20:12:13.914Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "35041daa-4006-09dc-76b8-404622e185d5",
-    "ts": "2026-12-04T20:11:08.419Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine Leduc",
-    "title": "Tes sommets sont mes montagnes"
-  },
-  {
-    "id": "7e44a944-75e1-9d9b-305c-73839085b14d",
-    "ts": "2026-12-04T20:09:37.707Z",
-    "ch": "influencefranco",
-    "artists": "Domeno",
-    "title": "Alleys (Version francaise) [feat. Kain]"
-  },
-  {
-    "id": "b0237060-380c-95f0-246c-556e22db6895",
-    "ts": "2026-12-04T20:07:47.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
   }
 ]
