@@ -1,5 +1,40 @@
 [
   {
+    "id": "9f6ecbdb-d4f4-a2d3-0882-f8028801750a",
+    "ts": "2026-12-05T02:04:11.572Z",
+    "ch": "influencefranco",
+    "artists": "LeFLOFRANCO",
+    "title": "Encore & Encore"
+  },
+  {
+    "id": "a246bf0c-30e2-d2f3-c458-eca8a8d7b2cf",
+    "ts": "2026-12-05T02:02:08.122Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "fed2cb33-edff-1d97-5e5b-052dc5114b7d",
+    "ts": "2026-12-05T02:02:03.991Z",
+    "ch": "attitudefranco",
+    "artists": "Hipshot",
+    "title": "Encore et encore"
+  },
+  {
+    "id": "6058cf47-b8f9-b65b-36e1-25bccb14d406",
+    "ts": "2026-12-05T02:01:51.360Z",
+    "ch": "influencefranco",
+    "artists": "Malko",
+    "title": "Club Story"
+  },
+  {
+    "id": "42706a9a-7680-454c-3712-0a5f047b1900",
+    "ts": "2026-12-05T01:58:44.901Z",
+    "ch": "influencefranco",
+    "artists": "Seb et Jess",
+    "title": "Aimer d'amour"
+  },
+  {
     "id": "5ee793aa-39f4-69c2-b398-fe0217a18860",
     "ts": "2026-12-05T01:58:33.143Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ludovick Bourgeois",
     "title": "Promets toujours"
-  },
-  {
-    "id": "555c41a7-94f6-bbdd-9e56-01b649db4d6d",
-    "ts": "2026-12-04T07:23:51.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Chocolat",
-    "title": "Ah ouin (2016)"
-  },
-  {
-    "id": "349a0fa7-cee8-75a3-5eee-f09431a51034",
-    "ts": "2026-12-04T07:22:42.652Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "6e019454-7eac-c0e3-cd72-596e07128f64",
-    "ts": "2026-12-04T07:22:09.191Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "d20dc7cb-f91a-6651-379c-3c0358c4e130",
-    "ts": "2026-12-04T07:19:59.437Z",
-    "ch": "influencefranco",
-    "artists": "Domeno, Eli Rose",
-    "title": "Gratte-Ciel"
-  },
-  {
-    "id": "d6648187-6422-5264-ad56-7ec4a7e90c60",
-    "ts": "2026-12-04T07:19:03.956Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Hana"
   }
 ]
