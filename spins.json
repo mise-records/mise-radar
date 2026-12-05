@@ -1,5 +1,47 @@
 [
   {
+    "id": "c428d346-18d8-d71f-a601-903a11940e2c",
+    "ts": "2026-12-05T05:23:46.495Z",
+    "ch": "attitudefranco",
+    "artists": "Berurier Noir",
+    "title": "Vive le feu (1985)"
+  },
+  {
+    "id": "f5b56340-d860-39e5-8be3-e9e13828eec0",
+    "ts": "2026-12-05T05:23:37.366Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "9d285481-9dec-8b3e-0be2-cf810c8e124f",
+    "ts": "2026-12-05T05:22:51.183Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "d81d6942-424e-91a3-e4a3-f57f701cf73c",
+    "ts": "2026-12-05T05:21:34.006Z",
+    "ch": "attitudefranco",
+    "artists": "Victime",
+    "title": "Voir dans le noir"
+  },
+  {
+    "id": "e9b018c6-8e60-72b6-5a66-e11e9d8282a2",
+    "ts": "2026-12-05T05:20:38.597Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "de169f5d-e031-69cf-3def-0b4544eb3fa5",
+    "ts": "2026-12-05T05:20:20.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Ginette (1974)"
+  },
+  {
     "id": "ad7cb4f4-7827-2141-a216-f1f23b500f74",
     "ts": "2026-12-05T05:18:59.308Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Poirier, Djely Tapa & Bosq",
     "title": "Wili (Bosq Remix)"
-  },
-  {
-    "id": "30d1ca67-4c4a-7cb7-94e0-3e43e6d638a8",
-    "ts": "2026-12-04T10:44:35.772Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "c16bea43-ec35-6991-463c-70d056d80b4f",
-    "ts": "2026-12-04T10:44:21.224Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "058e306e-420c-25a6-2b8f-a126c9b4f075",
-    "ts": "2026-12-04T10:44:01.521Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "eb6fe149-8285-a3b7-3e23-2da4dcc23a47",
-    "ts": "2026-12-04T10:41:19.714Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "946e0cfb-075c-6dfd-8817-481638814b5a",
-    "ts": "2026-12-04T10:41:11.691Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "c5b21cc1-0955-06df-9d04-ba4f418afda8",
-    "ts": "2026-12-04T10:40:23.221Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
   }
 ]
