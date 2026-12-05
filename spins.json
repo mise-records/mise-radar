@@ -1,5 +1,47 @@
 [
   {
+    "id": "c9ae9f20-9256-1960-339c-9236c0a9514e",
+    "ts": "2026-12-05T07:49:42.669Z",
+    "ch": "attitudefranco",
+    "artists": "Maheja",
+    "title": "Je fais confiance au temps"
+  },
+  {
+    "id": "f83a08ec-45ac-d65f-cad9-7eb06417ec0b",
+    "ts": "2026-12-05T07:48:29.524Z",
+    "ch": "influencefranco",
+    "artists": "Calamine",
+    "title": "Backlash"
+  },
+  {
+    "id": "00b7ddaf-bb5a-7ffd-c2dc-b80544d2f4b0",
+    "ts": "2026-12-05T07:46:45.301Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "8cb87c0b-f42e-cf48-39bd-9294a9127a3d",
+    "ts": "2026-12-05T07:46:07.446Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "fe39929b-a5bb-9430-de65-307229fd0994",
+    "ts": "2026-12-05T07:45:03.582Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "b62e41b7-f585-9603-a1a0-ae56133640e2",
+    "ts": "2026-12-05T07:44:20.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
     "id": "cb39c406-fdb8-6c3f-906e-4abb8d5a95d1",
     "ts": "2026-12-05T07:43:24.490Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "f36b48ff-c6f8-cd38-26de-ea84548ab9af",
-    "ts": "2026-12-04T13:05:43.288Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "27a94e5e-981a-4307-c8c6-63fc9633a6d6",
-    "ts": "2026-12-04T13:03:51.807Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "e548759e-220c-1efc-f0d8-3be450022542",
-    "ts": "2026-12-04T13:03:46.857Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "ecd1d43b-3fc8-de75-356d-0b3a5eb92429",
-    "ts": "2026-12-04T13:02:06.825Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "aa38d5c8-e7e6-8daf-40fe-9f3f2464f708",
-    "ts": "2026-12-04T13:01:07.661Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "4c067977-bc44-29b8-ebdd-b7a18257a478",
-    "ts": "2026-12-04T13:00:49.762Z",
-    "ch": "influencefranco",
-    "artists": "Plame OKT",
-    "title": "RAISONS"
   }
 ]
