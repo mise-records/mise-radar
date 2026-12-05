@@ -1,5 +1,40 @@
 [
   {
+    "id": "163b2bb8-abd2-b627-bcf0-41939cabf375",
+    "ts": "2026-12-05T13:58:51.378Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
+    "id": "c02b5106-577d-868c-4b7e-066243bbfba0",
+    "ts": "2026-12-05T13:56:47.032Z",
+    "ch": "influencefranco",
+    "artists": "Kapois Lamort",
+    "title": "Sansarica"
+  },
+  {
+    "id": "6537c81c-d26e-b6b3-4c5e-370dada7b61f",
+    "ts": "2026-12-05T13:56:03.377Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
+    "id": "b64190ed-c9e6-d9c1-4568-4cd148e7b081",
+    "ts": "2026-12-05T13:55:45.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "63388b91-31d3-cefe-602b-597596653cb2",
+    "ts": "2026-12-05T13:54:16.494Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
     "id": "497e5d25-7503-4445-aa54-4f8d8aec9076",
     "ts": "2026-12-05T13:52:29.965Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "e9ade3c3-7bfc-f079-b1ab-f59001323699",
-    "ts": "2026-12-04T19:15:09.211Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
-  },
-  {
-    "id": "d819eb58-8526-e8a4-3f74-7024bda87528",
-    "ts": "2026-12-04T19:14:23.911Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "ed5edd35-966a-bb2a-4b6d-88a8eebbf9de",
-    "ts": "2026-12-04T19:11:41.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "1839e8dd-dc00-4cc5-7bea-163e50cd665e",
-    "ts": "2026-12-04T19:11:23.039Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "Presque Rien MMXXV"
-  },
-  {
-    "id": "f8fa1010-814b-a8f2-906e-2c1a8b3a96ef",
-    "ts": "2026-12-04T19:11:02.899Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
   }
 ]
