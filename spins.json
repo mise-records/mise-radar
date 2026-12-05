@@ -1,5 +1,47 @@
 [
   {
+    "id": "47c76cb7-3772-84ae-ae06-5bd1a06502f6",
+    "ts": "2026-12-05T23:43:37.783Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "f656b55f-8431-d75b-78b2-df1f763956d3",
+    "ts": "2026-12-05T23:42:32.740Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Cantalou"
+  },
+  {
+    "id": "7d90f5d4-8612-5f97-ce6e-094e5473c0a8",
+    "ts": "2026-12-05T23:42:23.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
+    "id": "47074c08-d882-dfc1-0887-a2242242e980",
+    "ts": "2026-12-05T23:39:19.173Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "2c789aef-f6c5-d02d-12e5-36031b89db04",
+    "ts": "2026-12-05T23:39:15.915Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "0901dd3d-45f8-556d-f256-9cad7565f3e8",
+    "ts": "2026-12-05T23:38:46.267Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
     "id": "3f6c36c1-c39e-71ee-1777-a03d276ebcdd",
     "ts": "2026-12-05T23:37:10.136Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "624fbe54-a05c-31de-fe61-1a639cffb93b",
-    "ts": "2026-12-05T04:09:15.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "8ddb38ab-f4af-513a-27c7-d14ff963169d",
-    "ts": "2026-12-05T04:08:28.089Z",
-    "ch": "attitudefranco",
-    "artists": "Keith Kouna",
-    "title": "C'est un bum"
-  },
-  {
-    "id": "b8f2279b-e059-d880-37d0-365f697a6bc5",
-    "ts": "2026-12-05T04:06:52.166Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
-  },
-  {
-    "id": "6a312d1e-2d48-2c1a-fdef-4ea20ab1c90c",
-    "ts": "2026-12-05T04:06:30.331Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "99f17a64-3ebd-3cbc-435b-cac0ab90ce79",
-    "ts": "2026-12-05T04:03:47.175Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "1ee8cd17-b108-7087-9fc7-eddcada986d8",
-    "ts": "2026-12-05T04:03:23.524Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lacas",
-    "title": "Apres l'hiver"
   }
 ]
