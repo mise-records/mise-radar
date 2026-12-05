@@ -1,5 +1,26 @@
 [
   {
+    "id": "61ea4611-b7d7-979b-879f-41b512831ff2",
+    "ts": "2026-12-05T11:08:14.053Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "1a0a39de-b069-61c4-33d1-783937ee82fd",
+    "ts": "2026-12-05T11:07:04.069Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "2ea33ec8-9d96-659d-508c-5e1c191d9f4e",
+    "ts": "2026-12-05T11:06:24.197Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
     "id": "a9227875-284c-3d50-0ec6-07ac8adbb308",
     "ts": "2026-12-05T11:04:30.587Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "ae7b2b24-229f-380d-0d63-236c9a3b0693",
-    "ts": "2026-12-04T16:19:15.437Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "6e8b59f0-94d4-d727-d7a8-07d35cc9b59e",
-    "ts": "2026-12-04T16:16:57.193Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "56277442-9cd4-9752-3ef3-225f1898c6b3",
-    "ts": "2026-12-04T16:15:46.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
   }
 ]
