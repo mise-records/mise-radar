@@ -1,5 +1,26 @@
 [
   {
+    "id": "70ddd7e6-df3a-f554-c6e3-93df26358020",
+    "ts": "2026-12-05T05:37:25.153Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "12f6d660-ba0b-543b-5328-b5ee19708ba1",
+    "ts": "2026-12-05T05:36:56.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
+    "id": "0995eb9e-34b4-4c6f-2ac8-8e7b585409b1",
+    "ts": "2026-12-05T05:35:31.009Z",
+    "ch": "attitudefranco",
+    "artists": "Dany Nicolas",
+    "title": "Ravale ta pluie"
+  },
+  {
     "id": "4f4c2ee6-255c-d662-b3f3-63feb7936f43",
     "ts": "2026-12-05T05:33:31.405Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Noel dans ton lit"
-  },
-  {
-    "id": "f049e8bc-eeb5-8d27-f0c1-0a5ea3e1001e",
-    "ts": "2026-12-04T10:57:21.230Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "9c5ff136-8e79-4688-c72a-c59a5feb0f65",
-    "ts": "2026-12-04T10:56:42.619Z",
-    "ch": "influencefranco",
-    "artists": "Burna Boy & Stromae",
-    "title": "Pardon"
-  },
-  {
-    "id": "258626c1-82ab-736b-b99e-1bb6535959ae",
-    "ts": "2026-12-04T10:55:31.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
   }
 ]
