@@ -1,5 +1,19 @@
 [
   {
+    "id": "2f16b760-4d79-8e6f-b8c0-a0760225286e",
+    "ts": "2026-12-05T19:31:22.929Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Dommages"
+  },
+  {
+    "id": "3ef7f20d-b404-fb07-1106-e6d9fafe7a54",
+    "ts": "2026-12-05T19:30:44.854Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
     "id": "32cd1dbb-d3a6-956e-98cd-0d6b21f39a65",
     "ts": "2026-12-05T19:28:24.674Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "d982454a-3e99-9301-a94d-fc6dda5e81f0",
-    "ts": "2026-12-05T00:21:09.222Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "77f86c5d-832d-306a-6c7c-c44a2939fa68",
-    "ts": "2026-12-05T00:20:58.375Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
   }
 ]
