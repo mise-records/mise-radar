@@ -1,5 +1,40 @@
 [
   {
+    "id": "d5c05565-07b1-3294-97f6-dfcbbd22f307",
+    "ts": "2026-12-05T21:19:33.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
+    "id": "7facf002-6b34-a7ff-f55f-e9ad6e918972",
+    "ts": "2026-12-05T21:18:06.599Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
+    "id": "fff9af40-cbdd-b404-1a53-996949daff76",
+    "ts": "2026-12-05T21:17:40.810Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "c1e61663-752b-2857-1907-dc8b3cc091fa",
+    "ts": "2026-12-05T21:16:57.664Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
+    "id": "a630813f-65cb-fac9-4dd6-9f42c5dd49bb",
+    "ts": "2026-12-05T21:15:17.479Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
     "id": "6415b94e-1fea-5ce9-d3f4-e20f6c8d3187",
     "ts": "2026-12-05T21:13:29.055Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thierry Larose",
     "title": "Si j'avais un clou"
-  },
-  {
-    "id": "9fc5e4a1-fcb4-362e-2684-19e39d3a15bd",
-    "ts": "2026-12-05T01:46:49.884Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "9aabfff5-77ac-a4f6-31d8-14b95639ce2b",
-    "ts": "2026-12-05T01:46:43.043Z",
-    "ch": "influencefranco",
-    "artists": "Jaymie",
-    "title": "Ciel azur"
-  },
-  {
-    "id": "11cbd1a1-21a1-52ce-8b98-f938297221aa",
-    "ts": "2026-12-05T01:45:09.963Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "ff09cd6a-aacf-e868-6dd6-3bcbe7ec2845",
-    "ts": "2026-12-05T01:44:10.057Z",
-    "ch": "influencefranco",
-    "artists": "Marjolaine Morasse",
-    "title": "Courir"
-  },
-  {
-    "id": "4221b2c0-5c69-9e2c-51b1-43be97e7086a",
-    "ts": "2026-12-05T01:43:23.666Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
