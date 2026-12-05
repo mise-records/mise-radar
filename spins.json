@@ -1,5 +1,26 @@
 [
   {
+    "id": "9f197ff9-31d2-8c0e-2b36-148ef0d43ce7",
+    "ts": "2026-12-05T15:14:04.464Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Pi si o moins (1998)"
+  },
+  {
+    "id": "0872dd8d-1bac-cce9-39f9-12421cd1906c",
+    "ts": "2026-12-05T15:12:10.059Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
+    "id": "1304d9d8-5cb0-185e-3ca7-6d5b3a442008",
+    "ts": "2026-12-05T15:11:21.150Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
     "id": "3717b355-c30f-80aa-87b4-62411f010902",
     "ts": "2026-12-05T15:09:59.199Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeRoux",
     "title": "Toune triste"
-  },
-  {
-    "id": "f70c6f29-a92b-2a52-3b0e-121822dad497",
-    "ts": "2026-12-04T20:31:40.056Z",
-    "ch": "influencefranco",
-    "artists": "THA DUNDUNZ INFAMOUS",
-    "title": "Navette"
-  },
-  {
-    "id": "40001cb0-60e0-dc77-80d3-009b9ae1f9f7",
-    "ts": "2026-12-04T20:30:23.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "c70acfc6-552d-c174-71d8-950aaa669195",
-    "ts": "2026-12-04T20:29:41.989Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
   }
 ]
