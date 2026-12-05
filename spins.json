@@ -1,5 +1,40 @@
 [
   {
+    "id": "e3970c72-9e18-7310-82ee-870bfa1e0939",
+    "ts": "2026-12-05T10:38:38.533Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "2abd2167-0afc-d8f0-7512-071c6322768b",
+    "ts": "2026-12-05T10:38:13.943Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "b90b314f-edc1-50ca-229d-e4af96220703",
+    "ts": "2026-12-05T10:37:47.185Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "a990f2b0-1b5b-ff60-fb70-465541f2033a",
+    "ts": "2026-12-05T10:35:36.386Z",
+    "ch": "attitudefranco",
+    "artists": "Vanille",
+    "title": "As-tu vu le père Noël?"
+  },
+  {
+    "id": "1ed6c1ff-e506-4c94-f9e5-b7b7117da387",
+    "ts": "2026-12-05T10:35:07.601Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
     "id": "24839d50-7d70-fb8d-03ab-4a0d5beedc17",
     "ts": "2026-12-05T10:34:59.488Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Tu ne mourras pas"
-  },
-  {
-    "id": "cd210997-7e6a-4903-ff64-71f7d4b8f22c",
-    "ts": "2026-12-04T15:51:53.701Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "409398be-e512-621d-f00f-636eb98bc831",
-    "ts": "2026-12-04T15:51:46.465Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "74a6e115-c718-ad66-7703-34d2c16984ec",
-    "ts": "2026-12-04T15:50:24.561Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "50b8354c-c65e-b400-1331-a64fac55f190",
-    "ts": "2026-12-04T15:48:38.302Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "7060fe3a-5729-ec8a-2ed6-9f6b36906a17",
-    "ts": "2026-12-04T15:48:12.273Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
