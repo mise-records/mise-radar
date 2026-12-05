@@ -1,5 +1,40 @@
 [
   {
+    "id": "3fb5f78c-25ff-5894-b6ee-0b5ffcd7a6a9",
+    "ts": "2026-12-05T07:19:31.104Z",
+    "ch": "attitudefranco",
+    "artists": "Phil Murray",
+    "title": "On reviendra de loin"
+  },
+  {
+    "id": "10360c21-2cd5-c14b-a279-6411e41f039d",
+    "ts": "2026-12-05T07:17:17.342Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Le feu de chaque jour (2014)"
+  },
+  {
+    "id": "97e4af27-d918-9478-a775-2d2fc6280cd1",
+    "ts": "2026-12-05T07:17:16.297Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "37756f0d-5ece-dbfa-d710-531bcf3ad546",
+    "ts": "2026-12-05T07:16:31.989Z",
+    "ch": "attitudefranco",
+    "artists": "Signee florence",
+    "title": "Donne-moi"
+  },
+  {
+    "id": "081ca55b-901d-cc16-59cb-7c9ade9cc4d4",
+    "ts": "2026-12-05T07:15:06.187Z",
+    "ch": "influencefranco",
+    "artists": "Yes*",
+    "title": "Problemes"
+  },
+  {
     "id": "53057d82-40b7-ff8d-5355-af683a313ff7",
     "ts": "2026-12-05T07:13:51.277Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sara Dufour",
     "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "2dc7c699-d914-7db5-57d7-ce070f027a14",
-    "ts": "2026-12-04T12:36:47.620Z",
-    "ch": "lestubesfranco",
-    "artists": "Gazoline",
-    "title": "New York (2017)"
-  },
-  {
-    "id": "d1bc5b34-fcde-3ae7-64e9-26058f86d422",
-    "ts": "2026-12-04T12:36:17.748Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "096d323e-e8a9-c399-b823-088f56f3337f",
-    "ts": "2026-12-04T12:34:27.079Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres Petra",
-    "title": "Mes Chums De Boys"
-  },
-  {
-    "id": "2744d411-be40-01ae-41f1-4817822585bb",
-    "ts": "2026-12-04T12:34:08.234Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "9007ad76-288f-86a2-97a0-5d885141328f",
-    "ts": "2026-12-04T12:33:58.820Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
