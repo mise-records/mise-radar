@@ -1,5 +1,33 @@
 [
   {
+    "id": "d9cbba4e-f583-779b-a029-2f18191b1f83",
+    "ts": "2026-12-05T14:13:22.353Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "La voix que j'ai (1979)"
+  },
+  {
+    "id": "4eee2418-1c81-4785-fafb-830b46135560",
+    "ts": "2026-12-05T14:12:24.719Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1980)"
+  },
+  {
+    "id": "35b3b4e1-0c2c-8a0d-4034-e48fe9eb70da",
+    "ts": "2026-12-05T14:11:06.096Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Météore (2011)"
+  },
+  {
+    "id": "21899cd7-8893-b6f2-0543-9fe772184fed",
+    "ts": "2026-12-05T14:10:44.486Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
     "id": "366c98f6-8095-afaf-b296-eebdd4d490c7",
     "ts": "2026-12-05T14:09:07.247Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Teri Moise",
     "title": "Les Poemes De Michelle"
-  },
-  {
-    "id": "6537b224-9d8f-258d-f2c5-065a091971b3",
-    "ts": "2026-12-04T19:30:02.404Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "7f4f3f47-2e9a-c950-21d5-15405a048a7a",
-    "ts": "2026-12-04T19:28:46.570Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "40ebcd83-1d05-a88d-dd37-e0d7fea23e0c",
-    "ts": "2026-12-04T19:28:02.458Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "f558e8b5-b019-2bb2-7cc2-12aaf9f7ffcc",
-    "ts": "2026-12-04T19:27:39.511Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
   }
 ]
