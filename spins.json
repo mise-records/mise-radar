@@ -1,5 +1,33 @@
 [
   {
+    "id": "be8b854a-81cc-22a0-25b7-71b2ae7feaf1",
+    "ts": "2026-12-06T08:48:13.319Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "L’amour et c’est tout"
+  },
+  {
+    "id": "5311a8f8-e15d-e1b7-ac10-3928c85ca0bc",
+    "ts": "2026-12-06T08:46:40.527Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "bc172058-5a6a-c2f5-42be-464babd7278a",
+    "ts": "2026-12-06T08:46:29.839Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Willie"
+  },
+  {
+    "id": "c06b5f1b-68eb-be78-1301-62230cbec366",
+    "ts": "2026-12-06T08:45:35.782Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
     "id": "9b5afe19-3658-3770-da53-77413ebb1228",
     "ts": "2026-12-06T08:43:49.849Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Brigitte Boisjoli",
     "title": "Sans regret (2014)"
-  },
-  {
-    "id": "be2833f4-ac78-9d9f-4b49-43084d60e401",
-    "ts": "2026-12-05T13:11:19.388Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "La saison des pluies"
-  },
-  {
-    "id": "020a98fa-ecf3-955f-d7ed-5ffc9eb07f68",
-    "ts": "2026-12-05T13:11:01.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je l'savais (1977)"
-  },
-  {
-    "id": "bd26fb6c-ff27-f9ab-72fd-d0261fbc22cb",
-    "ts": "2026-12-05T13:09:32.128Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "2574b4ce-5cfb-66f9-f4a1-c4734db18c6e",
-    "ts": "2026-12-05T13:08:22.538Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
   }
 ]
