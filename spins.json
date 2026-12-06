@@ -1,5 +1,26 @@
 [
   {
+    "id": "83af8401-c79b-9716-e6a2-a319f495baff",
+    "ts": "2026-12-06T07:02:14.865Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Runaway"
+  },
+  {
+    "id": "fac5cd6c-1164-9ca9-4253-cf71f87355a9",
+    "ts": "2026-12-06T07:02:11.122Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "3a9d92e2-3d6b-f682-2f76-0700a88431de",
+    "ts": "2026-12-06T07:01:40.026Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
     "id": "d31e0509-fe28-973e-6e51-ec386ea86b33",
     "ts": "2026-12-06T06:59:58.846Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "92ada903-0f5b-4971-a0ba-78b241874daf",
-    "ts": "2026-12-05T11:26:56.694Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "f75e74b3-5251-aeb6-8cab-db6b7260fee0",
-    "ts": "2026-12-05T11:26:13.848Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Grenier",
-    "title": "Velo Tandem (2014)"
-  },
-  {
-    "id": "c64c7e3b-413d-a1ad-5eab-a2f929b15cc2",
-    "ts": "2026-12-05T11:24:10.934Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
   }
 ]
