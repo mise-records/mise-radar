@@ -1,5 +1,26 @@
 [
   {
+    "id": "dab7c827-15b6-d244-f838-4edf8344a25f",
+    "ts": "2026-12-06T05:03:04.817Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Type"
+  },
+  {
+    "id": "72cbda53-8435-a4a9-a89f-0b16246f895a",
+    "ts": "2026-12-06T05:00:03.484Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
+    "id": "8c633d4e-d077-d162-4b9a-3cb14a408d7b",
+    "ts": "2026-12-06T04:59:52.963Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
     "id": "8b8200db-e0e2-7326-7b3c-f20b5bdd8426",
     "ts": "2026-12-06T04:59:38.191Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lili Fatale",
     "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "cd96c7ed-5c62-03c2-3380-7f0916b8b954",
-    "ts": "2026-12-05T09:21:03.957Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
-  },
-  {
-    "id": "79c9a191-a596-bdf0-2a43-4291476c5835",
-    "ts": "2026-12-05T09:20:50.773Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "3a1107ea-0ef4-6d58-836c-1f77778c6781",
-    "ts": "2026-12-05T09:18:37.072Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
   }
 ]
