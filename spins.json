@@ -1,5 +1,19 @@
 [
   {
+    "id": "2558964d-c311-36e5-93be-936c1f275da7",
+    "ts": "2026-12-06T03:12:00.739Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Rocky IV"
+  },
+  {
+    "id": "694173dd-352d-9716-23e7-2f53c99cbcc7",
+    "ts": "2026-12-06T03:11:54.988Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Nectar",
+    "title": "Même Vase Qu'hier"
+  },
+  {
     "id": "3c3a92fb-bef9-b683-39cd-89ccce40a4c8",
     "ts": "2026-12-06T03:09:16.337Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Damso, Blynk",
     "title": "MTL"
-  },
-  {
-    "id": "27fdb756-cad0-97b0-186c-f824cc66710d",
-    "ts": "2026-12-05T07:40:25.104Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "b1289db8-4c76-8748-4c12-01cc88e8524e",
-    "ts": "2026-12-05T07:40:04.953Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
   }
 ]
