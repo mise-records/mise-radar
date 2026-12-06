@@ -1,5 +1,26 @@
 [
   {
+    "id": "2080b85e-2908-c2d6-abd1-ec990bac7275",
+    "ts": "2026-12-06T15:07:14.299Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "6b02cc1d-c4af-7ebd-407f-dfc8de07b6cf",
+    "ts": "2026-12-06T15:06:09.276Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
+    "id": "4926e4e5-6cd9-28d6-4301-c17c6e893621",
+    "ts": "2026-12-06T15:05:28.405Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
     "id": "ffa273e6-0b50-c662-c3c9-79a61b5e28f0",
     "ts": "2026-12-06T15:03:26.038Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Evelyne Brochu",
     "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "218140ab-91d2-4714-6d95-4d84e94af4ac",
-    "ts": "2026-12-05T20:07:55.660Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "f581b7e1-c5a2-0081-4a35-b9bd182c934a",
-    "ts": "2026-12-05T20:06:58.727Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "f8ecc2c5-c200-e2f0-7706-141ce2fffd74",
-    "ts": "2026-12-05T20:04:13.238Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
   }
 ]
