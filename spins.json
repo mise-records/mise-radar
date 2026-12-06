@@ -1,5 +1,26 @@
 [
   {
+    "id": "d854b8a8-a9a6-8288-fd29-dbf3056b8e6b",
+    "ts": "2026-12-06T05:12:45.745Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "5ff4b5e5-5d50-e432-1c13-3ed6bbcd7c8c",
+    "ts": "2026-12-06T05:11:50.412Z",
+    "ch": "influencefranco",
+    "artists": "Ludovick Bourgeois",
+    "title": "Dans tes mains"
+  },
+  {
+    "id": "4cf8a179-b370-c561-2d99-255bbb16822a",
+    "ts": "2026-12-06T05:10:50.553Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Nightclub (Live chez Moune)"
+  },
+  {
     "id": "f62dc8e5-9678-3a26-43b4-d7f5b53ab54e",
     "ts": "2026-12-06T05:08:46.157Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Montreal (2005)"
-  },
-  {
-    "id": "e6d6e021-7bfc-1552-234f-8607a2588f88",
-    "ts": "2026-12-05T09:32:04.001Z",
-    "ch": "influencefranco",
-    "artists": "Zamdane",
-    "title": "Bad Day (SABR)"
-  },
-  {
-    "id": "4ddfabf2-ec91-12d1-4cd2-f76589673eac",
-    "ts": "2026-12-05T09:31:21.678Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "6015fb73-f9eb-c139-4623-8b114ff18ac9",
-    "ts": "2026-12-05T09:29:29.591Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
   }
 ]
