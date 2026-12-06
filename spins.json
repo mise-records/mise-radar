@@ -1,5 +1,40 @@
 [
   {
+    "id": "19aa302b-d3b4-93aa-fd8d-99a32468089b",
+    "ts": "2026-12-06T20:58:23.269Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Revolution (la Chanson)"
+  },
+  {
+    "id": "a8a6fa00-b698-b67a-d353-b9745206bff3",
+    "ts": "2026-12-06T20:58:15.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "9033745a-1802-3dfc-75bb-760ae0387dd8",
+    "ts": "2026-12-06T20:57:01.455Z",
+    "ch": "influencefranco",
+    "artists": "Litige",
+    "title": "Tu dates"
+  },
+  {
+    "id": "3bd11d60-f6da-84c8-5356-d9ec72071f8e",
+    "ts": "2026-12-06T20:56:32.386Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "9eb76c0c-8d9c-5e4e-44ec-dedd03796053",
+    "ts": "2026-12-06T20:55:04.613Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "e1d5dad9-49af-dd50-38ba-47403758a748",
     "ts": "2026-12-06T20:53:48.851Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "7949d379-187d-0712-49e2-a50314808f85",
-    "ts": "2026-12-06T02:09:09.909Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "a76f76f4-48c4-8495-51f8-6b9a021d0490",
-    "ts": "2026-12-06T02:08:44.963Z",
-    "ch": "influencefranco",
-    "artists": "Sarah Justine",
-    "title": "Blanc et noir"
-  },
-  {
-    "id": "34e3abe2-00d1-046c-4306-58dcd17ca11c",
-    "ts": "2026-12-06T02:07:11.960Z",
-    "ch": "attitudefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Lumiere"
-  },
-  {
-    "id": "3b77a887-9b69-370f-345b-eb22382912d2",
-    "ts": "2026-12-06T02:06:26.472Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "6bc7a219-7a68-2ac4-689e-d3ed5b40bd34",
-    "ts": "2026-12-06T02:05:37.549Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Houston"
   }
 ]
