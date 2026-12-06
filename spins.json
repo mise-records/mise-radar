@@ -1,5 +1,33 @@
 [
   {
+    "id": "d1852dab-15e6-3194-fcc9-49b2aa735b35",
+    "ts": "2026-12-06T00:47:34.335Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Mon voisin (1997)"
+  },
+  {
+    "id": "40602680-7334-683a-4a26-c24b01d394a8",
+    "ts": "2026-12-06T00:47:14.348Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "e2b7a667-6e9f-5b9e-86e1-35d2af8db1df",
+    "ts": "2026-12-06T00:45:49.658Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "e62f6296-bd2e-8e94-6bb8-03a642ec597e",
+    "ts": "2026-12-06T00:44:45.868Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Castera",
+    "title": "La manière"
+  },
+  {
     "id": "7c54424f-0f32-8ce7-f984-9af08c3c3a69",
     "ts": "2026-12-06T00:43:29.027Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "1990 (1990)"
-  },
-  {
-    "id": "ad727ba0-71cb-75bf-df8c-14f6f701ca20",
-    "ts": "2026-12-05T05:12:46.582Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "Take Me Home"
-  },
-  {
-    "id": "95efc0cf-4c20-3c88-9668-06420d174c9a",
-    "ts": "2026-12-05T05:12:28.229Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "On ne prête qu'aux riches"
-  },
-  {
-    "id": "217986d3-d2ed-07d9-4115-9e5b7e21d313",
-    "ts": "2026-12-05T05:10:21.544Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Tranquille"
-  },
-  {
-    "id": "a72f7eb2-b104-68ec-ebc3-50579e009119",
-    "ts": "2026-12-05T05:09:41.813Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Le p'tit monsieur pas d'cou"
   }
 ]
