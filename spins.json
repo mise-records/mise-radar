@@ -1,5 +1,40 @@
 [
   {
+    "id": "4fad38db-724a-a867-7fe2-4288a822410a",
+    "ts": "2026-12-06T20:09:04.887Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
+    "id": "63449326-e485-4ee7-a837-ec799fcb8bf6",
+    "ts": "2026-12-06T20:08:03.641Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "La Grenade"
+  },
+  {
+    "id": "21169233-386d-a107-7c2b-a9c74fbef582",
+    "ts": "2026-12-06T20:06:22.249Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "c6fc7781-a293-9e1a-7e9a-31ae799ca1bc",
+    "ts": "2026-12-06T20:04:24.564Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "cae264aa-3433-4f9f-c868-5cb900ed5c39",
+    "ts": "2026-12-06T20:04:23.989Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "62b65d74-bd9c-1b52-7ef8-a3cdff3bd568",
     "ts": "2026-12-06T20:03:08.455Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rose Bonbon",
     "title": "Ma soeur a moi"
-  },
-  {
-    "id": "7df8de4b-6fb4-d1c3-ed30-ec3b8e89762e",
-    "ts": "2026-12-06T01:16:17.287Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Magog"
-  },
-  {
-    "id": "d7da385c-bea3-58f5-8971-949aa9ee685b",
-    "ts": "2026-12-06T01:15:09.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "ee304334-7337-dd12-80ce-2dc5eadb98c2",
-    "ts": "2026-12-06T01:13:00.153Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Faut que tu dises wow!"
-  },
-  {
-    "id": "20695a16-87c1-3cce-08e8-c32b705460dd",
-    "ts": "2026-12-06T01:12:45.147Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "0ac097d1-89a7-679c-af59-b6882e5b7a89",
-    "ts": "2026-12-06T01:10:47.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
   }
 ]
