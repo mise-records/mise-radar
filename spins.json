@@ -1,5 +1,33 @@
 [
   {
+    "id": "3cf88dc1-e042-7595-020a-d9f9bf041dec",
+    "ts": "2026-12-06T04:33:10.534Z",
+    "ch": "attitudefranco",
+    "artists": "Rational Youth",
+    "title": "Cité  phosphore (1982)"
+  },
+  {
+    "id": "b4541d03-5e9e-cd89-2f9b-8cc0ce7a07d2",
+    "ts": "2026-12-06T04:32:18.960Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Vle Ale"
+  },
+  {
+    "id": "b724c5ae-2603-95ca-63bc-1f886675c860",
+    "ts": "2026-12-06T04:31:09.106Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "312a1b39-ee66-8c69-f3a0-dd3820a51cca",
+    "ts": "2026-12-06T04:29:53.919Z",
+    "ch": "attitudefranco",
+    "artists": "Matt Moln",
+    "title": "Tragique deces d'une ame sensible"
+  },
+  {
     "id": "bea325e9-fa68-9044-7d79-2662d228bddc",
     "ts": "2026-12-06T04:29:25.465Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sara Dufour",
     "title": "J't'ecoeuree"
-  },
-  {
-    "id": "fba6abc0-4a29-e3bb-0690-27415202d543",
-    "ts": "2026-12-05T08:54:42.827Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Je me seme"
-  },
-  {
-    "id": "e07122a6-d3fe-4f56-9637-98d4a62ace76",
-    "ts": "2026-12-05T08:54:16.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Je joue de la guitare (1998)"
-  },
-  {
-    "id": "96af29ec-5ac3-2fa6-e1d9-ebdcc6f740c2",
-    "ts": "2026-12-05T08:51:39.484Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "ca8a412f-85aa-fe58-5c54-bc2c548221d3",
-    "ts": "2026-12-05T08:51:31.139Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
   }
 ]
