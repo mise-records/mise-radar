@@ -1,5 +1,33 @@
 [
   {
+    "id": "62b65d74-bd9c-1b52-7ef8-a3cdff3bd568",
+    "ts": "2026-12-06T20:03:08.455Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "2a985d15-d642-fff7-eb99-b52c872db525",
+    "ts": "2026-12-06T20:01:49.632Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "566d010f-59ff-6864-ff56-047e4cca64d3",
+    "ts": "2026-12-06T20:00:23.395Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "40b7a057-bbe9-ffd3-fd3c-9e03b0cd5c1c",
+    "ts": "2026-12-06T20:00:07.999Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
     "id": "d89fbe6a-0177-9681-d954-d2b803afdc1f",
     "ts": "2026-12-06T19:59:25.565Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "a3bb843d-427a-0ac2-b2be-648a660b6761",
-    "ts": "2026-12-06T01:10:24.496Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "8761aba3-228f-339f-7d0c-56bdce39bbbe",
-    "ts": "2026-12-06T01:09:42.612Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Whine"
-  },
-  {
-    "id": "8f5d66c3-a557-a71c-4e14-7f059c6009e1",
-    "ts": "2026-12-06T01:08:38.715Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lalonde",
-    "title": "Winnipeg (1973)"
-  },
-  {
-    "id": "e2b442d7-5577-662a-aef2-d5db50a79836",
-    "ts": "2026-12-06T01:08:36.922Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "J'espère encore que quelque part..."
   }
 ]
