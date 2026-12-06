@@ -1,5 +1,33 @@
 [
   {
+    "id": "be15b0fe-2709-0432-de04-639f86262808",
+    "ts": "2026-12-06T19:13:00.147Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "80b39f86-68e3-a22a-9f80-2c93621929cf",
+    "ts": "2026-12-06T19:12:51.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Celle qui va (1986)"
+  },
+  {
+    "id": "a0d79e97-9885-eae1-e82e-3d22e5dd5efc",
+    "ts": "2026-12-06T19:10:33.521Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Une raison d'exister"
+  },
+  {
+    "id": "a29aa526-eac6-b565-0208-956f74a6ac0d",
+    "ts": "2026-12-06T19:10:03.982Z",
+    "ch": "attitudefranco",
+    "artists": "Laviolette",
+    "title": "Duel"
+  },
+  {
     "id": "4e2ae0a7-f3ad-8547-a57e-4c37343cc686",
     "ts": "2026-12-06T19:08:49.670Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Joé Dwèt Filé & Burna Boy",
     "title": "4 Kampé II"
-  },
-  {
-    "id": "33f85a81-c216-05d8-e96a-15649dc11be5",
-    "ts": "2026-12-06T00:23:32.192Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "d26a9993-1371-2c10-4eef-90d80ee47602",
-    "ts": "2026-12-06T00:22:20.761Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "52330f60-8495-7537-eebc-f2ebe740254e",
-    "ts": "2026-12-06T00:21:32.101Z",
-    "ch": "attitudefranco",
-    "artists": "Perséide",
-    "title": "Amsterdam"
-  },
-  {
-    "id": "3b0342a4-f876-1203-ca1f-88e1db487fb0",
-    "ts": "2026-12-06T00:20:03.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
   }
 ]
