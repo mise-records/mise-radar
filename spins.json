@@ -1,5 +1,54 @@
 [
   {
+    "id": "754068bd-a069-813d-d4d0-f4e05e1cc650",
+    "ts": "2026-12-06T10:38:53.338Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scøtt",
+    "title": "Buzzé"
+  },
+  {
+    "id": "653f1e23-db88-3bb3-1577-3bb3e8e2039d",
+    "ts": "2026-12-06T10:38:48.815Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Drapeau",
+    "title": "Ton Chandail De Noel"
+  },
+  {
+    "id": "c9a615c4-0425-df17-774b-b53123aa24e3",
+    "ts": "2026-12-06T10:37:55.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "7c3bcbbf-fb17-a9b1-3ea7-16195c839b8d",
+    "ts": "2026-12-06T10:36:36.656Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "9bd257cc-1b28-2002-6e57-780a9e5ad127",
+    "ts": "2026-12-06T10:36:14.892Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
+    "id": "612c43a6-8d5e-aa05-f053-549e27020115",
+    "ts": "2026-12-06T10:35:43.856Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Laisse tomber les filles (1964)"
+  },
+  {
+    "id": "638fba83-c59a-351e-2385-b1e9e805dae7",
+    "ts": "2026-12-06T10:35:23.292Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "78901417-12da-a974-b30e-a5e86b916025",
     "ts": "2026-12-06T10:34:08.794Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Felix Leclerc",
     "title": "Moi, mes souliers (1950)"
-  },
-  {
-    "id": "d65a5981-3e6d-a792-1a1f-7b1925aa54e4",
-    "ts": "2026-12-05T15:03:48.130Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "3cfe96d4-2cc7-9a28-f536-6d92a7335f39",
-    "ts": "2026-12-05T15:01:54.478Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "9b86d6f2-9b9c-4717-5d48-34acf5e3a9ef",
-    "ts": "2026-12-05T15:01:17.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "2c6aa48e-adc6-e1b7-b7d2-1ce2be890fe8",
-    "ts": "2026-12-05T15:00:35.367Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "0fa9cb45-8cac-d108-7072-37fae001e538",
-    "ts": "2026-12-05T14:58:12.496Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "a7d36b5c-23ef-c631-3c18-dcaad32241ca",
-    "ts": "2026-12-05T14:57:32.433Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Vivant·e"
-  },
-  {
-    "id": "5f878915-596f-f7fa-ae13-cd85f58e7ce2",
-    "ts": "2026-12-05T14:57:23.367Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
   }
 ]
