@@ -1,5 +1,19 @@
 [
   {
+    "id": "8a70a2a8-2975-e97a-5574-e98d24565914",
+    "ts": "2026-12-06T03:30:31.863Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Toujours au club"
+  },
+  {
+    "id": "fd0bb887-295d-be1d-f411-55724c71d7ce",
+    "ts": "2026-12-06T03:30:17.998Z",
+    "ch": "attitudefranco",
+    "artists": "Amoue",
+    "title": "L'horizon"
+  },
+  {
     "id": "cba2978e-f43e-6ce7-d96c-65c184947895",
     "ts": "2026-12-06T03:29:14.832Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Alex Poulin",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "49591359-fcf9-ceff-042d-8626574f49b7",
-    "ts": "2026-12-05T07:58:11.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "03aa0562-f09a-2e9a-bfd5-062eacb84777",
-    "ts": "2026-12-05T07:57:44.226Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
