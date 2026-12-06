@@ -1,5 +1,33 @@
 [
   {
+    "id": "5c78d96e-7d6c-89fb-6f9e-5c77e38ce6d6",
+    "ts": "2026-12-06T02:28:54.627Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Salut, ça va, je t'aime"
+  },
+  {
+    "id": "3f3f68d1-08c0-ed74-c31e-8c8512218afb",
+    "ts": "2026-12-06T02:27:22.702Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "768f15e3-8693-516e-3d4c-85cfe00234fc",
+    "ts": "2026-12-06T02:26:07.242Z",
+    "ch": "influencefranco",
+    "artists": "Jean L'Ocean",
+    "title": "Ensemble (ft Janie Lapierre Wazy Vargas)"
+  },
+  {
+    "id": "7b1dff8d-e715-093f-42c9-39105d04b431",
+    "ts": "2026-12-06T02:25:53.168Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
     "id": "931257cf-b9a3-addc-ce3e-31c8dc06294b",
     "ts": "2026-12-06T02:23:29.626Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "42b9d0b9-0e7c-b1bb-5f1b-a016d9b0a260",
-    "ts": "2026-12-05T06:56:03.719Z",
-    "ch": "attitudefranco",
-    "artists": "La Fievre",
-    "title": "La marge"
-  },
-  {
-    "id": "5ccb0ccb-55be-d763-5da5-2414f8380d99",
-    "ts": "2026-12-05T06:56:01.587Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "Pour Toi"
-  },
-  {
-    "id": "b6ac5e46-d7b5-71ab-362a-3e9e67894b3e",
-    "ts": "2026-12-05T06:55:16.535Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "d27989ba-40b1-891a-d4ea-c7b4b4c9a556",
-    "ts": "2026-12-05T06:53:05.502Z",
-    "ch": "influencefranco",
-    "artists": "Emmanuelle Querry",
-    "title": "Quatre coins"
   }
 ]
