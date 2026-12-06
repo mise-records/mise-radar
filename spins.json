@@ -1,5 +1,33 @@
 [
   {
+    "id": "f9f2b58b-7d41-ca63-c19d-bbd0e8bff91f",
+    "ts": "2026-12-06T16:07:55.103Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "fb95e6fd-b7b6-63cf-85f5-3748b37a9fe3",
+    "ts": "2026-12-06T16:06:54.738Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "acc0e6bd-ac3c-291b-325a-255c7f6f5624",
+    "ts": "2026-12-06T16:06:47.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "e4eec8c8-df59-dda4-e9f0-336006ad3927",
+    "ts": "2026-12-06T16:05:27.076Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
     "id": "bbb99438-cf61-a577-b261-46c95b7166d0",
     "ts": "2026-12-06T16:03:32.194Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Meteo",
     "title": "Paradis"
-  },
-  {
-    "id": "d5c05565-07b1-3294-97f6-dfcbbd22f307",
-    "ts": "2026-12-05T21:19:33.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "7facf002-6b34-a7ff-f55f-e9ad6e918972",
-    "ts": "2026-12-05T21:18:06.599Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "fff9af40-cbdd-b404-1a53-996949daff76",
-    "ts": "2026-12-05T21:17:40.810Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "c1e61663-752b-2857-1907-dc8b3cc091fa",
-    "ts": "2026-12-05T21:16:57.664Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Bonne chance"
   }
 ]
