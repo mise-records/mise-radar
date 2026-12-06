@@ -1,5 +1,33 @@
 [
   {
+    "id": "54d29100-0f6f-b0d5-9509-eabf8327a942",
+    "ts": "2026-12-06T12:13:07.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Tant qu'on aura de l'amour (2008)"
+  },
+  {
+    "id": "fcba9b98-140b-5c69-991a-dc8565b5e0c5",
+    "ts": "2026-12-06T12:11:51.078Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "c8b7d00a-f6fe-f33b-f574-ddd9de676542",
+    "ts": "2026-12-06T12:10:52.100Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "b2a9211a-7508-b42e-eb18-832d41510fe2",
+    "ts": "2026-12-06T12:09:39.520Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
     "id": "f9cbd24f-f5e8-f9cb-c5cb-4b160e1f3b8a",
     "ts": "2026-12-06T12:08:06.758Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Léa Morgane",
     "title": "Décoré d'un ruban"
-  },
-  {
-    "id": "0bac1d05-1fd5-d3d3-61df-0f81b08d3fd0",
-    "ts": "2026-12-05T16:35:19.938Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "64812ca8-4c50-a522-b5b7-e8953ba16162",
-    "ts": "2026-12-05T16:33:17.962Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "8549a71a-00af-ea38-bb66-9066a6c87fc5",
-    "ts": "2026-12-05T16:33:11.407Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "c5102d47-af4f-df1c-0bc0-9da90139b2b7",
-    "ts": "2026-12-05T16:31:07.086Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Fuego (feat. Souldia)"
   }
 ]
