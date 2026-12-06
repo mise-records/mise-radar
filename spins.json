@@ -1,5 +1,26 @@
 [
   {
+    "id": "40e580e0-d11d-83d2-db04-df007e5320bc",
+    "ts": "2026-12-06T07:37:33.862Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "d4055b56-2d04-33cb-ee78-b2020163d2ce",
+    "ts": "2026-12-06T07:36:12.315Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
+    "id": "49b0d117-cac1-8eed-6ba5-f3e2339b6168",
+    "ts": "2026-12-06T07:35:02.904Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Boston"
+  },
+  {
     "id": "f58325ab-9380-6e74-313e-e2bc8894acfb",
     "ts": "2026-12-06T07:34:12.853Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Joseph Edgar",
     "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "e0e87e3c-0e5c-0dd6-a64e-425d8f753d88",
-    "ts": "2026-12-05T11:59:31.160Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "eb2d1985-5346-601c-56ee-50eebf96e8f0",
-    "ts": "2026-12-05T11:58:50.552Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "Men malad yo!"
-  },
-  {
-    "id": "e05297de-334a-37c5-ee14-1d26f682e701",
-    "ts": "2026-12-05T11:56:49.662Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
   }
 ]
