@@ -1,5 +1,40 @@
 [
   {
+    "id": "5227f92b-8a11-27b2-d352-ead74a488959",
+    "ts": "2026-12-06T00:52:29.380Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & L'Aube",
+    "title": "Pas de cob"
+  },
+  {
+    "id": "4f7be59e-c8a0-75a4-bd4e-a2a4cd5002fc",
+    "ts": "2026-12-06T00:52:10.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "c48854f5-a658-875e-6fa0-c830d7ab2012",
+    "ts": "2026-12-06T00:51:25.616Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "86ae6aa2-b63a-ec60-6bf8-17dd003023c5",
+    "ts": "2026-12-06T00:49:46.235Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Down"
+  },
+  {
+    "id": "8c79ed10-e592-abd7-0fb9-5e0db86b7706",
+    "ts": "2026-12-06T00:49:37.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "d1852dab-15e6-3194-fcc9-49b2aa735b35",
     "ts": "2026-12-06T00:47:34.335Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Ginette (1974)"
-  },
-  {
-    "id": "ad7cb4f4-7827-2141-a216-f1f23b500f74",
-    "ts": "2026-12-05T05:18:59.308Z",
-    "ch": "attitudefranco",
-    "artists": "Steel Bridges",
-    "title": "Pour jamais oublier"
-  },
-  {
-    "id": "0f513e3b-8f65-a107-3cd6-1e8c046f8a9f",
-    "ts": "2026-12-05T05:17:48.905Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Trop tard"
-  },
-  {
-    "id": "2f46069a-5553-51d9-cb9f-c4b1044e49c5",
-    "ts": "2026-12-05T05:15:49.514Z",
-    "ch": "attitudefranco",
-    "artists": "La Quête",
-    "title": "Dans ton piège"
-  },
-  {
-    "id": "a1fb4f73-0de2-df2b-7fad-e65a68911b56",
-    "ts": "2026-12-05T05:15:46.656Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "5d123589-68cc-cf6b-dc6e-2a34e1c7886f",
-    "ts": "2026-12-05T05:14:52.143Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
   }
 ]
