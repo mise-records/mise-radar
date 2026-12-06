@@ -1,5 +1,47 @@
 [
   {
+    "id": "1168b87e-55ee-5ab6-2928-ca2f36ddf24a",
+    "ts": "2026-12-06T13:50:06.259Z",
+    "ch": "attitudefranco",
+    "artists": "MARIE NEIGES",
+    "title": "Maintenant"
+  },
+  {
+    "id": "2dd34a15-9dd8-acbb-d14e-cdc1b82b93ce",
+    "ts": "2026-12-06T13:49:36.586Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "4877e176-a919-b2a6-c310-5d2925c54259",
+    "ts": "2026-12-06T13:49:04.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "5a077739-e16a-7fbc-d4ec-adc24c196ffd",
+    "ts": "2026-12-06T13:47:10.864Z",
+    "ch": "attitudefranco",
+    "artists": "Ced Auger (ft. Sarah Fortin)",
+    "title": "N'importe quelle langue"
+  },
+  {
+    "id": "105af3ec-70fb-5c7d-1e64-ec4afc2128f5",
+    "ts": "2026-12-06T13:46:26.005Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "96e20701-0d0c-0b94-dfea-f7978ec2d416",
+    "ts": "2026-12-06T13:45:18.757Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
     "id": "c8556af6-13ea-6718-a38a-7dd4d8936f9a",
     "ts": "2026-12-06T13:43:39.189Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Toxic (to Me) - French Version"
-  },
-  {
-    "id": "6b5f0722-7380-9a10-ae3e-56d5ac960fce",
-    "ts": "2026-12-05T18:20:16.942Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "87f6f7d5-02d0-bd5b-a008-2b960e926a2e",
-    "ts": "2026-12-05T18:19:30.424Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "Coffee (feat. Dub Silence et Adamo)"
-  },
-  {
-    "id": "141476fc-060d-c559-a3c7-19e5197d5ea1",
-    "ts": "2026-12-05T18:16:46.650Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "5634288c-2d12-d00f-d1f0-b152c494fefc",
-    "ts": "2026-12-05T18:16:32.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Coma",
-    "title": "Une araignee au plafond (1996)"
-  },
-  {
-    "id": "8786abac-030b-e84f-2032-71df9ee33daa",
-    "ts": "2026-12-05T18:13:43.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "8dac68ea-3af4-3f68-efe8-45a09fb85616",
-    "ts": "2026-12-05T18:12:56.339Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
   }
 ]
