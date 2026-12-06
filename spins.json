@@ -1,5 +1,26 @@
 [
   {
+    "id": "8255aadc-a433-cf3d-9af5-d58e19da9b77",
+    "ts": "2026-12-06T04:03:22.059Z",
+    "ch": "attitudefranco",
+    "artists": "Douance",
+    "title": "J'attends"
+  },
+  {
+    "id": "e3c2a511-a52d-dc2c-2c69-2cf2057a5f90",
+    "ts": "2026-12-06T04:02:00.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Je cours après Marie (2014)"
+  },
+  {
+    "id": "326bb7ca-4a7b-acf8-d121-e36d933eaff5",
+    "ts": "2026-12-06T04:01:12.353Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "J'fonce (Feat. Shreez)"
+  },
+  {
     "id": "c1c262cb-c701-75df-f2e3-d5ff491467fd",
     "ts": "2026-12-06T03:59:20.358Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "ZOEY",
     "title": "STP"
-  },
-  {
-    "id": "6a92c7f0-1cb9-7ee6-dff8-0723cd40de3e",
-    "ts": "2026-12-05T08:28:05.293Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "b176bade-099f-9bf2-f19c-cf1be2568d75",
-    "ts": "2026-12-05T08:27:38.479Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "e91150c8-82e7-c5f3-6174-f33a117469f0",
-    "ts": "2026-12-05T08:25:59.828Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
   }
 ]
