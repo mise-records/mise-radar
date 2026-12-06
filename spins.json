@@ -1,5 +1,26 @@
 [
   {
+    "id": "b750cd75-825a-4f9b-f2fd-fc7ec561cc04",
+    "ts": "2026-12-06T01:28:43.147Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbe",
+    "title": "Deserteur"
+  },
+  {
+    "id": "7e067e77-a210-2b9d-e464-de5b31f8d06c",
+    "ts": "2026-12-06T01:26:01.387Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
+    "id": "04e66ae3-6c2e-0604-e16d-6060f46d3f24",
+    "ts": "2026-12-06T01:25:53.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "28aa3718-0257-0e3f-9275-de1450292abd",
     "ts": "2026-12-06T01:24:03.230Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jay Scott",
     "title": "Broken"
-  },
-  {
-    "id": "969cb1b0-4d60-29e4-7ff7-4e55f4df71c2",
-    "ts": "2026-12-05T05:52:54.312Z",
-    "ch": "influencefranco",
-    "artists": "Naya Ali Feat. Connaisseur Ticaso",
-    "title": "Air Ali - Remix"
-  },
-  {
-    "id": "823a49de-8948-89bc-8e22-84f57eb44117",
-    "ts": "2026-12-05T05:52:25.946Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "dbcc706f-f875-d767-8b76-7e3966ac047d",
-    "ts": "2026-12-05T05:52:00.619Z",
-    "ch": "attitudefranco",
-    "artists": "Tempete",
-    "title": "Patente"
   }
 ]
