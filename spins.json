@@ -1,5 +1,26 @@
 [
   {
+    "id": "54de1272-ea37-7a8a-3f76-e40d0c07c0e8",
+    "ts": "2026-12-06T10:16:28.934Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Gaye"
+  },
+  {
+    "id": "0308812f-f4f2-d465-ffce-82f6f37bd2f9",
+    "ts": "2026-12-06T10:15:55.176Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "4b518691-9850-8b54-410f-3660437562d9",
+    "ts": "2026-12-06T10:15:39.555Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
     "id": "a7bdeef8-55dd-e2cf-106d-0909a353eb4e",
     "ts": "2026-12-06T10:13:41.906Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mehdi Cayenne",
     "title": "Cupidon"
-  },
-  {
-    "id": "27175b33-ce33-e799-455a-f8e619669ca4",
-    "ts": "2026-12-05T14:38:33.741Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de pirate",
-    "title": "Danse et danse (2012)"
-  },
-  {
-    "id": "040c0f24-e6f3-f571-c506-9d751d9fb90c",
-    "ts": "2026-12-05T14:38:31.122Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "d337e7c0-7791-2da2-b292-47a225d7ad5b",
-    "ts": "2026-12-05T14:38:14.293Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
   }
 ]
