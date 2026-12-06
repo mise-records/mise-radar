@@ -1,5 +1,26 @@
 [
   {
+    "id": "3f7d00a7-f37a-d551-aedf-f73863cf4ffa",
+    "ts": "2026-12-06T03:52:32.111Z",
+    "ch": "attitudefranco",
+    "artists": "Birdie Veilleux",
+    "title": "Air Guitar"
+  },
+  {
+    "id": "8d58a3f3-d401-e517-3afa-eb760a676fb1",
+    "ts": "2026-12-06T03:50:46.752Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "bcbd892c-6b38-a803-a0f2-93081299100a",
+    "ts": "2026-12-06T03:49:53.562Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "514-50 Dans mon réseau"
+  },
+  {
     "id": "999d0f8f-ff97-f6cb-d18b-1623e4cc5fed",
     "ts": "2026-12-06T03:48:34.669Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roger Whittaker",
     "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "ed8090ef-789c-615d-9d94-130e334777e2",
-    "ts": "2026-12-05T08:18:50.135Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "4f33752c-832b-5137-bdb8-8ea2c4e03385",
-    "ts": "2026-12-05T08:18:16.891Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "197574c8-6b24-cd08-8881-2b5a68b2dd92",
-    "ts": "2026-12-05T08:17:35.848Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
   }
 ]
