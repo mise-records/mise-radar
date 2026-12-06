@@ -1,5 +1,40 @@
 [
   {
+    "id": "ea4b4ac6-af16-3f9d-c524-16cc6a971d19",
+    "ts": "2026-12-06T16:38:26.736Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "ae81e426-7493-9575-8932-8a1601d47adc",
+    "ts": "2026-12-06T16:37:34.361Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "3e66fff0-2895-020b-d9e1-f3f8abb8f870",
+    "ts": "2026-12-06T16:36:40.891Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "d7c1e621-1eca-a138-e1f1-ba094647a5ca",
+    "ts": "2026-12-06T16:35:54.768Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "eb9a7a92-a930-48fa-2be7-76f2eb3495be",
+    "ts": "2026-12-06T16:34:59.473Z",
+    "ch": "lestubesfranco",
+    "artists": "Annie Philippe",
+    "title": "Sensationnel Jeffry"
+  },
+  {
     "id": "ff354786-9482-839c-c6cd-771f72ee511c",
     "ts": "2026-12-06T16:34:43.164Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Éléonore Dessureault",
     "title": "Elles fanent"
-  },
-  {
-    "id": "7c32e9b1-1ab3-eec6-b785-c8ff8a9da8b6",
-    "ts": "2026-12-05T21:50:00.891Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "95c3fecf-b79b-8abd-fa36-81535bcfe62b",
-    "ts": "2026-12-05T21:49:30.166Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "acbae1b0-ef17-256d-324c-051e3400787d",
-    "ts": "2026-12-05T21:46:39.260Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "0511a0e6-a065-e431-e947-0d2317f5f0ad",
-    "ts": "2026-12-05T21:46:33.981Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "2737ad19-67cc-1f03-29d6-653dad38d81e",
-    "ts": "2026-12-05T21:46:23.691Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
