@@ -1,5 +1,33 @@
 [
   {
+    "id": "c47399d5-51fb-ba9f-5997-940fc0e2a261",
+    "ts": "2026-12-06T23:38:29.725Z",
+    "ch": "influencefranco",
+    "artists": "Marion Brunelle",
+    "title": "Noel a deux"
+  },
+  {
+    "id": "58c91cb1-ba91-64a0-f636-4c333afad4af",
+    "ts": "2026-12-06T23:38:01.455Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "8f3cefd2-edf7-07ae-96a3-b274f18fd7dd",
+    "ts": "2026-12-06T23:37:24.619Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "0e75b72f-f022-e1c3-6138-3ba3121dbfc9",
+    "ts": "2026-12-06T23:35:24.979Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
     "id": "5f07917e-d722-4531-e421-e154054c6e60",
     "ts": "2026-12-06T23:34:06.044Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Pookie"
-  },
-  {
-    "id": "6554c890-fe80-02d5-c6bf-73e130422197",
-    "ts": "2026-12-06T04:56:12.842Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Dupre",
-    "title": "La Foudre"
-  },
-  {
-    "id": "40d7314b-8cb7-7d70-b0d3-4e663817292d",
-    "ts": "2026-12-06T04:55:06.457Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "82b7a157-7cc6-7b14-d53b-30c825e004c0",
-    "ts": "2026-12-06T04:53:36.869Z",
-    "ch": "influencefranco",
-    "artists": "Nibi704",
-    "title": "Pas la peine"
-  },
-  {
-    "id": "964b357f-3310-dc1d-4e90-3955a67dee76",
-    "ts": "2026-12-06T04:53:08.698Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Ford",
-    "title": "Château De Cartes"
   }
 ]
