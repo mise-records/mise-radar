@@ -1,5 +1,26 @@
 [
   {
+    "id": "70cf93b4-e868-fae1-7549-fbc8829fc2eb",
+    "ts": "2026-12-06T10:20:17.446Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon & ANJXLXE",
+    "title": "Reve un peu"
+  },
+  {
+    "id": "47639323-4293-586f-1bb1-a81809404e02",
+    "ts": "2026-12-06T10:19:57.303Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Y'a des matins (1990)"
+  },
+  {
+    "id": "847f11bd-9e87-fde1-347e-c39678fa522a",
+    "ts": "2026-12-06T10:19:54.477Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "54de1272-ea37-7a8a-3f76-e40d0c07c0e8",
     "ts": "2026-12-06T10:16:28.934Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Myriam Arseneau",
     "title": "Guerir les murs"
-  },
-  {
-    "id": "dc051ca3-937a-1a79-68da-e94c32724153",
-    "ts": "2026-12-05T14:42:11.517Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "8af14823-9b61-0235-9525-ea8841edda45",
-    "ts": "2026-12-05T14:42:07.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "e8fdeb26-4bd0-b2e6-9f74-4ea67a9d8a79",
-    "ts": "2026-12-05T14:41:36.747Z",
-    "ch": "attitudefranco",
-    "artists": "Mehdi Cayenne",
-    "title": "Cupidon"
   }
 ]
