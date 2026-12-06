@@ -1,5 +1,40 @@
 [
   {
+    "id": "83dab00d-077d-ae1d-74aa-57969b3c7b43",
+    "ts": "2026-12-06T01:38:54.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "ee6a2cd8-ef5f-d104-cd88-8f41b312ef8e",
+    "ts": "2026-12-06T01:38:36.259Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Celeste",
+    "title": "Ciao bye bonsoir!"
+  },
+  {
+    "id": "90061a3a-3854-e5bb-4558-75c9d14dda44",
+    "ts": "2026-12-06T01:38:33.736Z",
+    "ch": "influencefranco",
+    "artists": "Phono",
+    "title": "Point De Mire (feat. Joly)"
+  },
+  {
+    "id": "bbd39446-7fd2-a278-06c0-82937f909f2a",
+    "ts": "2026-12-06T01:36:15.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Si jamais on me cherche"
+  },
+  {
+    "id": "4e6f44d7-a3f2-5de7-5112-35daad6b0f62",
+    "ts": "2026-12-06T01:35:21.948Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Mtl me deteste"
+  },
+  {
     "id": "eac2f4a2-7785-079e-ee7b-e9b2ad6d337f",
     "ts": "2026-12-06T01:34:51.196Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Souvenir"
-  },
-  {
-    "id": "52d627a2-4002-e692-8f6d-9eb6d48730f2",
-    "ts": "2026-12-05T06:05:15.104Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "251a5964-c3ef-466b-e445-0de5ce0cd674",
-    "ts": "2026-12-05T06:03:44.394Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Replay"
-  },
-  {
-    "id": "10e6237d-b33c-4bf4-8509-232ba8e35070",
-    "ts": "2026-12-05T06:03:11.453Z",
-    "ch": "lestubesfranco",
-    "artists": "Kashtin",
-    "title": "Tipatshimun (1989)"
-  },
-  {
-    "id": "1d146d79-8681-79d8-7814-24a8b98743d9",
-    "ts": "2026-12-05T06:01:31.563Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute des Autres",
-    "title": "Le Cortège des Fugitives"
-  },
-  {
-    "id": "5431755d-d141-b802-a77f-d16479856322",
-    "ts": "2026-12-05T06:00:05.734Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
   }
 ]
