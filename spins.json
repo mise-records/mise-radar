@@ -1,5 +1,26 @@
 [
   {
+    "id": "b0d4ca48-5d31-c763-c128-35085fdc13f1",
+    "ts": "2026-12-06T00:37:05.986Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "5077b114-b08b-fb3d-98aa-09ebc003a3d1",
+    "ts": "2026-12-06T00:35:40.111Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "bfde1a92-d27e-fadb-129a-796b4cd92938",
+    "ts": "2026-12-06T00:35:11.165Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
     "id": "df00acdd-5900-765e-03ab-98ef4e90a1ff",
     "ts": "2026-12-06T00:33:08.481Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alantar",
     "title": "Velours vulgaire"
-  },
-  {
-    "id": "b20fb387-d9f4-6eef-b90e-e2de110c2993",
-    "ts": "2026-12-05T05:00:53.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "08c4345a-5243-9e68-2776-0f64213ce5a4",
-    "ts": "2026-12-05T05:00:25.827Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "a57c31be-7df2-9f7f-6c7d-a8de3c1b4a17",
-    "ts": "2026-12-05T05:00:03.559Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Malaise"
   }
 ]
