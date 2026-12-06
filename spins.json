@@ -1,5 +1,26 @@
 [
   {
+    "id": "30e72e38-fd8c-c8b4-13a6-dd8c164bdb6e",
+    "ts": "2026-12-06T21:14:02.262Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "b085d19b-2bc6-624e-47e8-8e4bf3aa5a3b",
+    "ts": "2026-12-06T21:11:45.942Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "d342d1d3-599a-26ad-399e-09729e7535c8",
+    "ts": "2026-12-06T21:10:31.425Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "fb9368b3-b849-b416-a177-754bef382c3d",
     "ts": "2026-12-06T21:09:02.794Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "931257cf-b9a3-addc-ce3e-31c8dc06294b",
-    "ts": "2026-12-06T02:23:29.626Z",
-    "ch": "influencefranco",
-    "artists": "Meghan Oak",
-    "title": "Safe and Sexy"
-  },
-  {
-    "id": "26909089-b9cc-b6f6-b599-7985895a8561",
-    "ts": "2026-12-06T02:23:16.673Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "6b5d8b41-a332-a6d3-6a3b-d207769c518d",
-    "ts": "2026-12-06T02:20:10.857Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
   }
 ]
