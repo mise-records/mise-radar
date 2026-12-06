@@ -1,5 +1,40 @@
 [
   {
+    "id": "bdfa6322-aabb-bd1f-5d9e-8c98a24eaf1d",
+    "ts": "2026-12-06T11:38:53.712Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "740ab584-e9b6-caef-ab59-5eeef9785cdf",
+    "ts": "2026-12-06T11:37:06.025Z",
+    "ch": "attitudefranco",
+    "artists": "Forêt Marine",
+    "title": "Je construis mon château"
+  },
+  {
+    "id": "3ef668f0-055f-4653-6e86-3d4a2507fc42",
+    "ts": "2026-12-06T11:36:28.154Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "832960d5-e697-388a-c42e-38674c73e41f",
+    "ts": "2026-12-06T11:34:35.864Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "19ff391a-9bb9-2e33-aa56-0148876708f4",
+    "ts": "2026-12-06T11:34:05.899Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le Secret"
+  },
+  {
     "id": "b43bcc30-8b18-0512-8add-cf79ba1387f2",
     "ts": "2026-12-06T11:31:52.427Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pauline Julien",
     "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "ee171445-75ad-486c-8318-8f6922b3bdfc",
-    "ts": "2026-12-05T16:00:33.195Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "0365d513-45b4-f4f1-2d0f-2f3cf9e7b3ea",
-    "ts": "2026-12-05T15:58:26.304Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "a264f34b-17db-8995-71fd-43310399d009",
-    "ts": "2026-12-05T15:58:06.256Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "67199d50-18da-85bd-82c9-656541775282",
-    "ts": "2026-12-05T15:57:33.839Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "3fc4d739-6648-35da-0b72-c78e2154bdcd",
-    "ts": "2026-12-05T15:55:44.569Z",
-    "ch": "influencefranco",
-    "artists": "Jayleen Mc Carty",
-    "title": "Être adulte c'est l'ghetto"
   }
 ]
