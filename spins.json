@@ -1,5 +1,40 @@
 [
   {
+    "id": "9fa28244-218d-9fd2-13e9-0ff335fb725e",
+    "ts": "2026-12-06T18:42:51.114Z",
+    "ch": "attitudefranco",
+    "artists": "Helene Barbier",
+    "title": "Plastique Couch"
+  },
+  {
+    "id": "5487bbd0-85fe-3a35-3fd5-433439dee595",
+    "ts": "2026-12-06T18:42:34.437Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
+    "id": "bc3b99a6-f6ec-ae62-b12f-0430ec35d75f",
+    "ts": "2026-12-06T18:42:06.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Femme de reve (1973)"
+  },
+  {
+    "id": "baeacc32-e883-ae8a-3774-d797782749a5",
+    "ts": "2026-12-06T18:40:52.993Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "a2f5e1d8-15b8-7325-8b21-c982daae4b85",
+    "ts": "2026-12-06T18:40:07.021Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
     "id": "c816a464-45fb-06f8-3161-76e688e01fc7",
     "ts": "2026-12-06T18:38:53.028Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "0f66ca00-e492-3da2-12cf-152ef9fddba4",
-    "ts": "2026-12-05T23:52:34.201Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "1a5407b7-06d6-fa52-d1e2-c92e0bbf987c",
-    "ts": "2026-12-05T23:50:40.875Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Money Up (feat. Imposs)"
-  },
-  {
-    "id": "02dafc13-b70d-e930-0953-79d1a209f789",
-    "ts": "2026-12-05T23:49:03.498Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "085d988f-aa9d-aa89-5341-04ec8e70e870",
-    "ts": "2026-12-05T23:48:41.296Z",
-    "ch": "influencefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Dans un elan"
-  },
-  {
-    "id": "1f58323d-3f8b-0f17-2e20-c3aadd510249",
-    "ts": "2026-12-05T23:48:33.242Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
   }
 ]
