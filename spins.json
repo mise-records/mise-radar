@@ -1,5 +1,26 @@
 [
   {
+    "id": "b87d5c59-73c2-1f57-3b81-e58e6299dcb8",
+    "ts": "2026-12-06T11:17:13.067Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "dc28bf23-13fc-1c59-a9ef-759adbda2889",
+    "ts": "2026-12-06T11:16:31.883Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Bonjour bonsoir (1971)"
+  },
+  {
+    "id": "32c2f2a9-dd67-e69b-2989-827c765ca839",
+    "ts": "2026-12-06T11:16:05.776Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
     "id": "8cfb50c4-bf3e-a357-1bf0-d2e9f78cdc1c",
     "ts": "2026-12-06T11:13:17.888Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kinkead, Julyan",
     "title": "Sugar"
-  },
-  {
-    "id": "38d31eb4-06b1-8c94-48a0-f8cfc6111168",
-    "ts": "2026-12-05T15:42:32.696Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
-  },
-  {
-    "id": "577e3f01-8291-035f-ef0c-3e22b814bf5e",
-    "ts": "2026-12-05T15:41:08.750Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "11261940-421f-da8a-446e-3f63bfd68a85",
-    "ts": "2026-12-05T15:39:18.564Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Noel a l'annee longue"
   }
 ]
