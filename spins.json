@@ -1,5 +1,26 @@
 [
   {
+    "id": "28b0665f-3db4-fc19-ff6c-67df2edf91d4",
+    "ts": "2026-12-06T18:07:57.963Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "a5e6d9ae-c783-95ec-d33c-beda7f6d626e",
+    "ts": "2026-12-06T18:06:03.291Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "7e3b8839-d9f2-2055-527b-85bef7b9f7e2",
+    "ts": "2026-12-06T18:05:57.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
     "id": "c5abb065-d87c-4f22-0642-8e00b9ac63d9",
     "ts": "2026-12-06T18:03:53.460Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Disiz & theodora",
     "title": "melodrama"
-  },
-  {
-    "id": "dee845f9-ddb1-f19b-25b8-1bcfb0b7ce1d",
-    "ts": "2026-12-05T23:17:31.640Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "a74c6654-5429-92ec-d642-efda59ed3f0a",
-    "ts": "2026-12-05T23:16:26.796Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "Corrina"
-  },
-  {
-    "id": "a95b510c-d42f-9b51-6d2d-8d04bec8c2dc",
-    "ts": "2026-12-05T23:16:16.885Z",
-    "ch": "influencefranco",
-    "artists": "6ODEM3",
-    "title": "Hedi Dior"
   }
 ]
