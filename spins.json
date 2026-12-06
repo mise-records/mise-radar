@@ -1,5 +1,33 @@
 [
   {
+    "id": "6297b427-735f-5f63-b26a-1d6bce67a96a",
+    "ts": "2026-12-06T15:53:49.006Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "ceb1f51a-c980-6c9f-6df0-b1ae07dcdae2",
+    "ts": "2026-12-06T15:52:59.486Z",
+    "ch": "attitudefranco",
+    "artists": "Monastere",
+    "title": "Good News"
+  },
+  {
+    "id": "f32b793c-3f34-d31e-c34d-5586d374bb5a",
+    "ts": "2026-12-06T15:50:52.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "7c6dc22d-bfd2-0b3c-810f-5c20beeba0b3",
+    "ts": "2026-12-06T15:50:25.225Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
     "id": "ef0036d7-8976-26d4-1280-99c1ae3676ba",
     "ts": "2026-12-06T15:48:30.607Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "MARCH",
     "title": "New Desires [VF]"
-  },
-  {
-    "id": "4a07c894-35bc-4b9a-a5e0-572031d14925",
-    "ts": "2026-12-05T21:05:21.046Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "c5829375-56bd-5106-d18f-9e17780f428f",
-    "ts": "2026-12-05T21:04:58.163Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "a322642b-5a9b-4f9d-76d7-d63c19baab7c",
-    "ts": "2026-12-05T21:03:15.496Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "19754309-0e5e-d475-ba68-1b224b9fbdf5",
-    "ts": "2026-12-05T21:02:21.186Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
   }
 ]
