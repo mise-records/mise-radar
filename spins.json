@@ -1,5 +1,26 @@
 [
   {
+    "id": "58f00096-4c14-fa9c-5bc5-bdda417d2ac0",
+    "ts": "2026-12-06T12:03:26.606Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "30137c9a-ce51-3f0e-8857-ab00eb22265c",
+    "ts": "2026-12-06T12:01:46.990Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "afebfcc8-b941-109f-f834-dc9ff04944ab",
+    "ts": "2026-12-06T11:59:52.689Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
     "id": "6213a555-73d5-d8de-5018-e3d5ae7eac43",
     "ts": "2026-12-06T11:59:20.773Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Tension attention (1984)"
-  },
-  {
-    "id": "aecabca6-e387-fc37-e15e-88c2e4973f78",
-    "ts": "2026-12-05T16:25:24.886Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "2e13424d-75f6-0d0d-3928-28d89e52d31f",
-    "ts": "2026-12-05T16:24:24.389Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "d1f27189-a878-543e-77ec-7df188af4ea1",
-    "ts": "2026-12-05T16:22:41.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
   }
 ]
