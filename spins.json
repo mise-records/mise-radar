@@ -1,5 +1,26 @@
 [
   {
+    "id": "bad5ebbd-0bd3-d094-24ae-639090873013",
+    "ts": "2026-12-06T08:36:46.865Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "e60f42ea-7b21-7287-e0f8-f206399c96da",
+    "ts": "2026-12-06T08:36:12.943Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "9b1e3b86-3863-4934-a23c-1d546d598fe9",
+    "ts": "2026-12-06T08:35:36.545Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "dc926899-41c1-c3aa-d8cb-63ed021143b0",
     "ts": "2026-12-06T08:33:49.255Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louve",
     "title": "laplusbelle"
-  },
-  {
-    "id": "0da00564-7f0d-c227-cbf0-fd010cb72355",
-    "ts": "2026-12-05T13:00:38.576Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "e1644d5d-2e09-447f-5e24-43ebb762e06d",
-    "ts": "2026-12-05T13:00:35.525Z",
-    "ch": "influencefranco",
-    "artists": "Jnt",
-    "title": "Seul toi"
-  },
-  {
-    "id": "7067426c-77d8-2e3a-d10f-d74371fef1b2",
-    "ts": "2026-12-05T12:57:41.019Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
   }
 ]
