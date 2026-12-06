@@ -1,5 +1,33 @@
 [
   {
+    "id": "4f38d0c4-3ff1-32ac-b05f-4dab5f99cf89",
+    "ts": "2026-12-06T22:13:46.083Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "8b6fd111-e583-3f80-2b8f-d6ec720501d3",
+    "ts": "2026-12-06T22:13:15.947Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "73913ac9-6b2c-43c0-6eb6-2a6b92ae1ec7",
+    "ts": "2026-12-06T22:12:14.670Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "J'ai peur j'ai peur (1983)"
+  },
+  {
+    "id": "c3b20c82-26ea-c38e-352e-6ca71343eba2",
+    "ts": "2026-12-06T22:10:38.550Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
     "id": "834dae45-fe50-8977-a2ed-05c9a543df14",
     "ts": "2026-12-06T22:08:16.793Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "5sang14",
     "title": "PLG"
-  },
-  {
-    "id": "8b242471-510f-8dd0-59fb-6a36dbb3cb2b",
-    "ts": "2026-12-06T03:25:19.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Tex Lecor",
-    "title": "Le frigidaire (1972)"
-  },
-  {
-    "id": "0bbda7e3-24a4-1e9c-24ee-9e2c7504db7d",
-    "ts": "2026-12-06T03:23:59.288Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "358190e4-f5df-a10a-12e7-fe3725f633b7",
-    "ts": "2026-12-06T03:23:30.170Z",
-    "ch": "influencefranco",
-    "artists": "KingAlexBeats, FouKi",
-    "title": "KETCHUP"
-  },
-  {
-    "id": "5a9d7684-5acc-f726-c0a0-fb70fe0c98c2",
-    "ts": "2026-12-06T03:22:02.588Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
   }
 ]
