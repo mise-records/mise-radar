@@ -1,5 +1,47 @@
 [
   {
+    "id": "6306b972-9194-1ac4-781b-4be6b50f8f9a",
+    "ts": "2026-12-06T03:19:17.191Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
+    "id": "c4671144-70ad-2b3c-57ad-d9bd4f7686dd",
+    "ts": "2026-12-06T03:17:51.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "f50cdd32-f011-841b-8cb7-cda4c7ab2601",
+    "ts": "2026-12-06T03:17:32.404Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "2ebd7cef-cccb-2634-696a-ac8fad27455d",
+    "ts": "2026-12-06T03:15:52.758Z",
+    "ch": "attitudefranco",
+    "artists": "Noem",
+    "title": "SANS TOi"
+  },
+  {
+    "id": "6dea132e-784c-50a1-7343-120942c8049b",
+    "ts": "2026-12-06T03:14:16.127Z",
+    "ch": "influencefranco",
+    "artists": "Cyrano de Montreal",
+    "title": "G.O.A.T. de Pierrefonds"
+  },
+  {
+    "id": "e10352a2-cf7c-4e99-d552-fc4b71d4abf9",
+    "ts": "2026-12-06T03:13:43.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "2558964d-c311-36e5-93be-936c1f275da7",
     "ts": "2026-12-06T03:12:00.739Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Calamine",
     "title": "Backlash"
-  },
-  {
-    "id": "00b7ddaf-bb5a-7ffd-c2dc-b80544d2f4b0",
-    "ts": "2026-12-05T07:46:45.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "8cb87c0b-f42e-cf48-39bd-9294a9127a3d",
-    "ts": "2026-12-05T07:46:07.446Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "fe39929b-a5bb-9430-de65-307229fd0994",
-    "ts": "2026-12-05T07:45:03.582Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "b62e41b7-f585-9603-a1a0-ae56133640e2",
-    "ts": "2026-12-05T07:44:20.771Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "cb39c406-fdb8-6c3f-906e-4abb8d5a95d1",
-    "ts": "2026-12-05T07:43:24.490Z",
-    "ch": "attitudefranco",
-    "artists": "Cassily",
-    "title": "Oublier ton Nom"
-  },
-  {
-    "id": "935edf53-f0a1-2c77-3638-9b60ebb52001",
-    "ts": "2026-12-05T07:41:32.910Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
   }
 ]
