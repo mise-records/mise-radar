@@ -1,5 +1,33 @@
 [
   {
+    "id": "e6c84c9b-c4f5-d0a3-1303-55ebc81e44f9",
+    "ts": "2026-12-06T05:48:45.848Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Phenomenal"
+  },
+  {
+    "id": "68f596a0-67ae-3551-7d45-c4ab77de6e26",
+    "ts": "2026-12-06T05:47:20.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
+    "id": "7fb64ba1-b831-cc11-fd3a-212122baa7e8",
+    "ts": "2026-12-06T05:45:18.914Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "035fc478-a7f3-24a7-98c8-4217bc03939b",
+    "ts": "2026-12-06T05:44:45.288Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Booster",
+    "title": "Le sergent recruteur/La 153/St-Tite Express"
+  },
+  {
     "id": "debaf2cc-8eb4-d505-7a6c-29d5f756d4e9",
     "ts": "2026-12-06T05:43:13.755Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "NYMPHE"
-  },
-  {
-    "id": "b006dfd8-5cdf-e97b-f11f-453aad552983",
-    "ts": "2026-12-05T10:07:29.632Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "03f0a5a6-bbd3-62bf-a3d3-6dd4f0489045",
-    "ts": "2026-12-05T10:06:49.069Z",
-    "ch": "influencefranco",
-    "artists": "Souldia",
-    "title": "Mourir sur scene"
-  },
-  {
-    "id": "30e08157-71e1-812f-8c2d-64770fa710a7",
-    "ts": "2026-12-05T10:05:00.635Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "fd65b979-372d-0c89-9096-7fbd1c77fb5f",
-    "ts": "2026-12-05T10:04:15.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
   }
 ]
