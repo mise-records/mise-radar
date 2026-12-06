@@ -1,5 +1,33 @@
 [
   {
+    "id": "ee049019-cfa1-7c0c-52d9-51e2f0dc449f",
+    "ts": "2026-12-06T15:37:34.140Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Le temps passe (2003)"
+  },
+  {
+    "id": "1b99dc88-ce11-6321-738f-902032f9de9a",
+    "ts": "2026-12-06T15:36:33.133Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "8bfae35e-c84e-ba96-c070-97a31a9e63a4",
+    "ts": "2026-12-06T15:36:04.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "9a89fda8-92b3-da61-0a5f-fbf4cd90321f",
+    "ts": "2026-12-06T15:35:13.051Z",
+    "ch": "attitudefranco",
+    "artists": "Zoey Daferuru",
+    "title": "Danser autour du sapin vert"
+  },
+  {
     "id": "3863ebf7-9505-7849-5f8a-26366124e507",
     "ts": "2026-12-06T15:32:52.737Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "810e03d8-8b64-24b5-88a1-635cfc0584a7",
-    "ts": "2026-12-05T20:50:15.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "be476d82-32fc-705f-94f5-09a1bed75ff1",
-    "ts": "2026-12-05T20:49:49.691Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Déry",
-    "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "a9189a47-afea-84ff-6b97-bde63553b9b0",
-    "ts": "2026-12-05T20:49:31.955Z",
-    "ch": "attitudefranco",
-    "artists": "LNH F",
-    "title": "FLA 2 MTL 4"
-  },
-  {
-    "id": "17471d3c-a7fc-740c-aa8b-ff02aa7fe7d9",
-    "ts": "2026-12-05T20:48:26.984Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Dion",
-    "title": "Vraiment"
   }
 ]
