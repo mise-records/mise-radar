@@ -1,5 +1,33 @@
 [
   {
+    "id": "4d793c5a-7c01-8454-2339-d9b8345e0db4",
+    "ts": "2026-12-06T22:04:05.151Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "5909aefa-7ef3-54ac-8a3a-1b04f5720a3e",
+    "ts": "2026-12-06T22:03:33.503Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "68e490bc-37e4-116e-089f-72fec387d7a7",
+    "ts": "2026-12-06T22:01:27.444Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Dis-moi que tu m'aimes (2011)"
+  },
+  {
+    "id": "d9f9b30b-30a6-4444-ac11-53f848eee017",
+    "ts": "2026-12-06T22:00:26.508Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "b0bcb3f6-3688-db04-e337-208959733e53",
     "ts": "2026-12-06T22:00:02.451Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noem",
     "title": "SANS TOi"
-  },
-  {
-    "id": "6dea132e-784c-50a1-7343-120942c8049b",
-    "ts": "2026-12-06T03:14:16.127Z",
-    "ch": "influencefranco",
-    "artists": "Cyrano de Montreal",
-    "title": "G.O.A.T. de Pierrefonds"
-  },
-  {
-    "id": "e10352a2-cf7c-4e99-d552-fc4b71d4abf9",
-    "ts": "2026-12-06T03:13:43.855Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "2558964d-c311-36e5-93be-936c1f275da7",
-    "ts": "2026-12-06T03:12:00.739Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Rocky IV"
-  },
-  {
-    "id": "694173dd-352d-9716-23e7-2f53c99cbcc7",
-    "ts": "2026-12-06T03:11:54.988Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Nectar",
-    "title": "Même Vase Qu'hier"
   }
 ]
