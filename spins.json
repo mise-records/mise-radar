@@ -1,5 +1,26 @@
 [
   {
+    "id": "1fba2d41-ae05-9dd7-c76b-a1235da0c4a4",
+    "ts": "2026-12-06T08:16:20.074Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "0f51e314-7b6c-3149-ef47-2679eaddeac6",
+    "ts": "2026-12-06T08:15:43.798Z",
+    "ch": "influencefranco",
+    "artists": "Tamara Weber",
+    "title": "La vague"
+  },
+  {
+    "id": "5d0e48e9-864c-9479-b79c-4a980c438396",
+    "ts": "2026-12-06T08:15:23.769Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
     "id": "4e8dc1d4-6d22-0b02-4880-001adc71bbf2",
     "ts": "2026-12-06T08:13:01.581Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Statzz",
     "title": "Noel Encore"
-  },
-  {
-    "id": "a22c4759-977d-5ba1-667c-decf72e112a6",
-    "ts": "2026-12-05T12:38:08.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "2ab3aa27-be6a-cc32-2686-250abe0c7150",
-    "ts": "2026-12-05T12:36:41.840Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "48ac5d42-9ca3-3edc-52bd-44dada79883d",
-    "ts": "2026-12-05T12:36:37.451Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
