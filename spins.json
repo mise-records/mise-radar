@@ -1,5 +1,33 @@
 [
   {
+    "id": "82b7a157-7cc6-7b14-d53b-30c825e004c0",
+    "ts": "2026-12-06T04:53:36.869Z",
+    "ch": "influencefranco",
+    "artists": "Nibi704",
+    "title": "Pas la peine"
+  },
+  {
+    "id": "964b357f-3310-dc1d-4e90-3955a67dee76",
+    "ts": "2026-12-06T04:53:08.698Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Ford",
+    "title": "Château De Cartes"
+  },
+  {
+    "id": "b628c98b-7945-fd16-9eae-1bc5d9f85cf3",
+    "ts": "2026-12-06T04:52:01.482Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Grand champion (2006)"
+  },
+  {
+    "id": "218fc5ea-e1d9-d298-782f-3fad42621480",
+    "ts": "2026-12-06T04:50:45.890Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Entre mes jambes"
+  },
+  {
     "id": "2e028e68-4f4f-5ac3-b4b2-3782c8c27f27",
     "ts": "2026-12-06T04:49:09.164Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Pomme",
     "title": "seule dans la foule"
-  },
-  {
-    "id": "1861c924-c710-7462-31fd-658a09e387ff",
-    "ts": "2026-12-05T09:13:36.611Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "a61e3668-7ac6-3085-b46d-67586c2d40dc",
-    "ts": "2026-12-05T09:12:32.863Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "df03fa9b-dd6d-ecfd-3fd9-a0ac7d6576a9",
-    "ts": "2026-12-05T09:11:45.202Z",
-    "ch": "attitudefranco",
-    "artists": "Jacques Dutronc",
-    "title": "J'aime les filles (1967)"
-  },
-  {
-    "id": "d514ace1-52f4-c0df-4ec0-bcdc1ff1fafd",
-    "ts": "2026-12-05T09:09:50.838Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
   }
 ]
