@@ -1,5 +1,54 @@
 [
   {
+    "id": "d7005c24-177b-3eba-8119-c86af9ceec5c",
+    "ts": "2026-12-06T08:24:23.303Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "23b46632-2a64-eb2d-0cf5-5be41f9c1bf1",
+    "ts": "2026-12-06T08:23:43.368Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
+    "id": "0382a3b4-3a76-8724-086e-e2a69d48024e",
+    "ts": "2026-12-06T08:23:06.263Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "d7c8a1e6-b13e-41f1-0715-5681eb8cc897",
+    "ts": "2026-12-06T08:22:26.711Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "MTL - Paris V2"
+  },
+  {
+    "id": "8840cc1b-53cd-df2b-5534-becec0de745c",
+    "ts": "2026-12-06T08:20:54.323Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "04d58abc-aa18-49a0-9cce-367ef3ea4e96",
+    "ts": "2026-12-06T08:19:14.559Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "99b2da74-be03-7f47-31ae-7cd8427cda4d",
+    "ts": "2026-12-06T08:19:06.381Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
     "id": "1fba2d41-ae05-9dd7-c76b-a1235da0c4a4",
     "ts": "2026-12-06T08:16:20.074Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "6c7919f3-791a-4b04-3e06-b9a253bfecf0",
-    "ts": "2026-12-05T12:47:59.866Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "1976866e-9c1b-c840-d88f-3b2517795b75",
-    "ts": "2026-12-05T12:47:01.485Z",
-    "ch": "influencefranco",
-    "artists": "JJJu",
-    "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "3839afdd-f605-ce80-d160-5bb77ecde7f8",
-    "ts": "2026-12-05T12:45:06.589Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "4beafd21-5216-08cc-72eb-d3d47132c64f",
-    "ts": "2026-12-05T12:43:08.496Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "103342ee-1d99-4667-75d6-62bad2a2a864",
-    "ts": "2026-12-05T12:42:58.043Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "6d7855f0-4008-6857-3fec-6cf67fff5ba8",
-    "ts": "2026-12-05T12:40:18.333Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "f11da20a-2537-4ef8-79b5-afbd9784aa9c",
-    "ts": "2026-12-05T12:40:11.352Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
   }
 ]
