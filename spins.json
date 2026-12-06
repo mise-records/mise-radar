@@ -1,5 +1,47 @@
 [
   {
+    "id": "d7f7ca73-d3d9-b016-dcfc-9b60fcbdbf08",
+    "ts": "2026-12-06T00:03:49.986Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
+    "id": "4bac5e0f-3462-49be-5ae0-f25c6ac8bf42",
+    "ts": "2026-12-06T00:03:22.398Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "a6a3f272-b7d8-c5f6-7089-d70db2084fe2",
+    "ts": "2026-12-06T00:02:46.551Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "0a3b1964-d856-388c-4f4b-de0d96a95f71",
+    "ts": "2026-12-05T23:59:45.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "1b509c20-89bd-a06e-5622-e390e5277d9f",
+    "ts": "2026-12-05T23:59:45.478Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "2cc6f911-1136-5898-8035-d030454f2238",
+    "ts": "2026-12-05T23:59:42.856Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Annick Lépine",
+    "title": "Noel Noel"
+  },
+  {
     "id": "8fd73333-c58d-0406-1ac5-04018d7a9fc1",
     "ts": "2026-12-05T23:57:29.640Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Amel Bent x Benny Adam",
     "title": "Lossa"
-  },
-  {
-    "id": "e1356748-ded4-3e96-ee7d-bf7ab8ff1c0a",
-    "ts": "2026-12-05T04:33:50.547Z",
-    "ch": "attitudefranco",
-    "artists": "Renard Blanc",
-    "title": "Babylone"
-  },
-  {
-    "id": "5432c1de-2993-5154-b968-04ce6c44e9a4",
-    "ts": "2026-12-05T04:31:59.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Melissa Ouimet",
-    "title": "Amours jetables"
-  },
-  {
-    "id": "b48a9067-a2c7-96e1-e378-d840e912685a",
-    "ts": "2026-12-05T04:30:55.480Z",
-    "ch": "influencefranco",
-    "artists": "Marlogang",
-    "title": "Carree"
-  },
-  {
-    "id": "753939bc-28d5-7a05-f106-d221711df64d",
-    "ts": "2026-12-05T04:30:43.681Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "R'viens pas trop tard"
-  },
-  {
-    "id": "094892e9-5690-f3ab-2114-e10d6793ced3",
-    "ts": "2026-12-05T04:28:22.144Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jenny"
-  },
-  {
-    "id": "0d84df77-5c84-87de-a619-f4598c661561",
-    "ts": "2026-12-05T04:27:48.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
   }
 ]
