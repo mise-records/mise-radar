@@ -1,5 +1,40 @@
 [
   {
+    "id": "a452e79f-2d33-a2dd-0538-9408a8f22536",
+    "ts": "2026-12-06T09:24:56.397Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
+    "id": "3c72a1c5-c769-ebbc-0e9d-a04a00340849",
+    "ts": "2026-12-06T09:24:27.925Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "551668bb-7496-e6ad-0802-c7a962fcb49c",
+    "ts": "2026-12-06T09:21:05.403Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
+    "id": "1f2c9c55-3d43-8064-39ec-8a6607594944",
+    "ts": "2026-12-06T09:20:58.466Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "dfba5ff7-a901-d20e-b456-43ed5590c167",
+    "ts": "2026-12-06T09:20:49.822Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "c43b2956-bec1-9e7e-bffd-5de30d264249",
     "ts": "2026-12-06T09:18:24.887Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lily Tea",
     "title": "Rien a comprendre"
-  },
-  {
-    "id": "dc994b57-8d76-a787-1ab8-b9bc4571f126",
-    "ts": "2026-12-05T13:45:38.164Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "c5f3fa33-ff2c-b961-3bab-9834449340c2",
-    "ts": "2026-12-05T13:44:04.877Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "d70522de-c840-4068-1874-f0bde77fc020",
-    "ts": "2026-12-05T13:43:11.530Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
-  },
-  {
-    "id": "5d597890-41ce-b62c-9bfb-34bd5339458d",
-    "ts": "2026-12-05T13:41:56.986Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "2a596913-de4b-0d15-04d8-33473a4664d8",
-    "ts": "2026-12-05T13:40:31.976Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
   }
 ]
