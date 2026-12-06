@@ -1,5 +1,26 @@
 [
   {
+    "id": "5bb04e48-acaf-322e-adde-14eecd518b16",
+    "ts": "2026-12-06T18:18:28.561Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "3db83088-0ef7-d383-fed0-463992c799ba",
+    "ts": "2026-12-06T18:17:52.306Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Desormais (1969)"
+  },
+  {
+    "id": "4a23562f-e9d7-56ff-736c-e9ac1defafc9",
+    "ts": "2026-12-06T18:16:56.717Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
     "id": "0b368b3f-d18a-062d-74ad-9709efa50c9c",
     "ts": "2026-12-06T18:14:46.480Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Emmène-moi (2012)"
-  },
-  {
-    "id": "900b30f0-43b9-20df-c37f-1f734b95ed15",
-    "ts": "2026-12-05T23:28:48.771Z",
-    "ch": "influencefranco",
-    "artists": "Silo Black",
-    "title": "911"
-  },
-  {
-    "id": "2f7220c3-18e7-dcf6-f46b-716ae66a6529",
-    "ts": "2026-12-05T23:27:23.813Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
-  },
-  {
-    "id": "950f12dc-fc87-a444-713e-ca6a26c28cb5",
-    "ts": "2026-12-05T23:25:49.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
   }
 ]
