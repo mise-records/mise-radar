@@ -1,5 +1,19 @@
 [
   {
+    "id": "eb4dc460-7dd3-d853-09ba-89011df8702f",
+    "ts": "2026-12-06T19:23:43.412Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "c56ae81a-3e43-e5de-f229-fd888435bf6b",
+    "ts": "2026-12-06T19:23:40.217Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
     "id": "2b8f0482-b0ad-d6ca-8f26-4033205dc270",
     "ts": "2026-12-06T19:23:15.138Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "5077b114-b08b-fb3d-98aa-09ebc003a3d1",
-    "ts": "2026-12-06T00:35:40.111Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "bfde1a92-d27e-fadb-129a-796b4cd92938",
-    "ts": "2026-12-06T00:35:11.165Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
   }
 ]
