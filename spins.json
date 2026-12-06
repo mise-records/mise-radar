@@ -1,5 +1,19 @@
 [
   {
+    "id": "24149b1c-99d2-4000-f502-322533f402af",
+    "ts": "2026-12-06T17:46:26.417Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Coppee",
+    "title": "Demain il fera beau"
+  },
+  {
+    "id": "ccbc8ee3-f625-f02a-85f5-9a42cac486c6",
+    "ts": "2026-12-06T17:46:09.512Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
     "id": "5ebdd155-2afb-346b-a1da-fddfc4eaa3a4",
     "ts": "2026-12-06T17:44:50.175Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grenades",
     "title": "Simulation"
-  },
-  {
-    "id": "6df7e803-4a9e-2129-e9be-1b8b5484ddd1",
-    "ts": "2026-12-05T22:56:00.972Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Hawaienne (2004)"
-  },
-  {
-    "id": "7303bcfd-4e90-558e-8d58-a92b67e7fdde",
-    "ts": "2026-12-05T22:54:59.008Z",
-    "ch": "influencefranco",
-    "artists": "Arpin Lépine",
-    "title": "Chance"
   }
 ]
