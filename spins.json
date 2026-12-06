@@ -1,5 +1,40 @@
 [
   {
+    "id": "f9be3876-9980-b71d-197a-d6861584f754",
+    "ts": "2026-12-06T13:34:00.277Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "6d41f0ae-0c8e-acf6-f09b-315329010a2d",
+    "ts": "2026-12-06T13:33:53.954Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "f7a08f2d-82da-2275-9971-258bebbf8025",
+    "ts": "2026-12-06T13:32:22.347Z",
+    "ch": "attitudefranco",
+    "artists": "Steven & Steeven",
+    "title": "Asteur"
+  },
+  {
+    "id": "5451c500-e063-eda1-ab7f-7704f50f2782",
+    "ts": "2026-12-06T13:30:21.696Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca & Dix-Iple Deca",
+    "title": "So Petty (feat. D-Baby)"
+  },
+  {
+    "id": "d4d3a5bb-50d5-faaf-fc6c-7b73846e97e7",
+    "ts": "2026-12-06T13:30:17.692Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Comme je suis (2000)"
+  },
+  {
     "id": "ab803176-abed-99be-776b-710c8927e97b",
     "ts": "2026-12-06T13:28:22.915Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Suzie Mc Lelove",
     "title": "Mon Big Bang"
-  },
-  {
-    "id": "80d9ed42-9acd-70c6-e312-8cbfc25c94a8",
-    "ts": "2026-12-05T17:56:20.581Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "ff72896b-37dc-a7d5-7840-7963fb2e9655",
-    "ts": "2026-12-05T17:54:47.523Z",
-    "ch": "influencefranco",
-    "artists": "Vietotale",
-    "title": "Toile boréale"
-  },
-  {
-    "id": "aa08e624-d6ad-c2b1-2ea1-82be1be55491",
-    "ts": "2026-12-05T17:53:28.718Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "J'entends tout ce qui joue ( dans ta tete )"
-  },
-  {
-    "id": "4a822ab1-9d0b-58c0-cb37-f6555ba7ee95",
-    "ts": "2026-12-05T17:52:50.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
-  },
-  {
-    "id": "6236b7b2-5576-4996-37a5-59fcec65e349",
-    "ts": "2026-12-05T17:51:54.158Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
   }
 ]
