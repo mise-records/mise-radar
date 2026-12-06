@@ -1,5 +1,26 @@
 [
   {
+    "id": "b6def190-f27e-cdef-cf76-c266b607f360",
+    "ts": "2026-12-06T20:23:11.351Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Rivard",
+    "title": "Je reviens"
+  },
+  {
+    "id": "a3a5549c-a721-bcb6-e97a-bd8676c21fd0",
+    "ts": "2026-12-06T20:22:59.882Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "dbab940f-e96f-0353-8b43-e5e6209c810d",
+    "ts": "2026-12-06T20:22:16.633Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
     "id": "f972aa52-f248-cba4-72ff-5e8c94bb1541",
     "ts": "2026-12-06T20:19:44.040Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sally Folk",
     "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "6c36f9cc-ce36-cf84-4566-2f62001cb00d",
-    "ts": "2026-12-06T01:32:18.314Z",
-    "ch": "influencefranco",
-    "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
-    "title": "Rien"
-  },
-  {
-    "id": "eb0c06e4-3d72-9ca5-116b-2a0e4632c05b",
-    "ts": "2026-12-06T01:30:27.377Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "45ed190c-8bf0-3983-1a52-ac56a3c4b286",
-    "ts": "2026-12-06T01:29:52.556Z",
-    "ch": "influencefranco",
-    "artists": "Chloé Doyon & Mc Grizz",
-    "title": "Rester"
   }
 ]
