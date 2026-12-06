@@ -1,5 +1,33 @@
 [
   {
+    "id": "ea369e2f-d23a-5a5e-7475-95d938e06ea4",
+    "ts": "2026-12-06T19:38:24.186Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "42e62abf-acd1-659b-3fd3-f90d25edbe3e",
+    "ts": "2026-12-06T19:38:03.925Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "f3bc3a42-d844-a88f-0c78-4734315cba8e",
+    "ts": "2026-12-06T19:36:11.305Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "388f4759-182a-2297-9d6b-b87f2e5cbb0e",
+    "ts": "2026-12-06T19:35:18.352Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
     "id": "786df399-b467-9fef-9f5e-8482d483da34",
     "ts": "2026-12-06T19:33:20.208Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scott",
     "title": "Down"
-  },
-  {
-    "id": "8c79ed10-e592-abd7-0fb9-5e0db86b7706",
-    "ts": "2026-12-06T00:49:37.574Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "d1852dab-15e6-3194-fcc9-49b2aa735b35",
-    "ts": "2026-12-06T00:47:34.335Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "40602680-7334-683a-4a26-c24b01d394a8",
-    "ts": "2026-12-06T00:47:14.348Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
-  },
-  {
-    "id": "e2b7a667-6e9f-5b9e-86e1-35d2af8db1df",
-    "ts": "2026-12-06T00:45:49.658Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
   }
 ]
