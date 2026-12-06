@@ -1,5 +1,47 @@
 [
   {
+    "id": "e9f058ca-a8c3-a1a1-60aa-02f4379c6d83",
+    "ts": "2026-12-06T02:34:10.580Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Premonition"
+  },
+  {
+    "id": "2f635231-4d6e-cdf0-4b28-3477559e7861",
+    "ts": "2026-12-06T02:33:59.490Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "6f2aea84-8aaa-9db2-5aa2-ad3602a853b6",
+    "ts": "2026-12-06T02:33:48.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "adafd7b6-45c1-0e73-cb94-0e11e1314dda",
+    "ts": "2026-12-06T02:31:43.022Z",
+    "ch": "influencefranco",
+    "artists": "Trudy",
+    "title": "Flash Fire (vf)"
+  },
+  {
+    "id": "5392d456-2005-16dd-3f97-0da61cb5606d",
+    "ts": "2026-12-06T02:31:07.870Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
+  },
+  {
+    "id": "6dbc0c03-64cd-6634-7293-478f86e80d0d",
+    "ts": "2026-12-06T02:30:46.436Z",
+    "ch": "attitudefranco",
+    "artists": "Elia Laure",
+    "title": "Ca sent Noel"
+  },
+  {
     "id": "5c78d96e-7d6c-89fb-6f9e-5c77e38ce6d6",
     "ts": "2026-12-06T02:28:54.627Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Racasse, KNLO",
     "title": "La vie d'reve"
-  },
-  {
-    "id": "309d46e7-60b6-50eb-ccf0-c9e930943aa9",
-    "ts": "2026-12-05T07:02:59.765Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "1c9603a0-e470-2906-5561-ab715072a68c",
-    "ts": "2026-12-05T07:02:43.168Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "9f80b5ad-d62f-0e98-2f7d-fa2ba955562c",
-    "ts": "2026-12-05T07:02:29.334Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Parce qu'on vient de loin (2002)"
-  },
-  {
-    "id": "1ce70aff-81b2-0667-9035-40d5df637a1f",
-    "ts": "2026-12-05T07:00:17.288Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "12c32ca9-61b2-e437-0ca4-7a1a68566033",
-    "ts": "2026-12-05T06:59:29.369Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "8f25a256-7096-a266-4823-d598ed96f93d",
-    "ts": "2026-12-05T06:59:14.216Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
   }
 ]
