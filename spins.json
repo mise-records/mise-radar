@@ -1,5 +1,33 @@
 [
   {
+    "id": "c43b2956-bec1-9e7e-bffd-5de30d264249",
+    "ts": "2026-12-06T09:18:24.887Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Les etoiles"
+  },
+  {
+    "id": "3084412c-98b0-1988-990f-fa2a10deffa1",
+    "ts": "2026-12-06T09:17:40.948Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "58c771b4-5ea9-96e1-dd1d-41ca9f57be72",
+    "ts": "2026-12-06T09:17:22.794Z",
+    "ch": "lestubesfranco",
+    "artists": "Nicolas",
+    "title": "Blanche comme la nuit (1991)"
+  },
+  {
+    "id": "ed2b1cc4-a1f9-cf32-228f-6fb796f51e2a",
+    "ts": "2026-12-06T09:16:23.438Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "5845e1db-36c9-618a-8b15-6c48cb263ecf",
     "ts": "2026-12-06T09:13:50.762Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom, Valaire",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "96b8a260-1c86-f21d-8ac1-93f195d08c6b",
-    "ts": "2026-12-05T13:40:15.454Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Coppée",
-    "title": "Les Champs-Elysées"
-  },
-  {
-    "id": "8066c7c7-8fd6-a188-939b-b159cff94805",
-    "ts": "2026-12-05T13:38:07.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "La Manic (1966)"
-  },
-  {
-    "id": "f6d0fc02-ce71-847e-fdec-075dd2ac2519",
-    "ts": "2026-12-05T13:37:56.734Z",
-    "ch": "attitudefranco",
-    "artists": "Zoey Daferuru",
-    "title": "Danser autour du sapin vert"
-  },
-  {
-    "id": "33195c57-2b69-ecb4-4766-d7674acc27d4",
-    "ts": "2026-12-05T13:37:31.922Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
   }
 ]
