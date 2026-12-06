@@ -1,5 +1,47 @@
 [
   {
+    "id": "a1ff64c0-e57a-a281-d8d3-f9dd350c33f4",
+    "ts": "2026-12-06T14:39:39.286Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "fbf0d992-52ba-77da-dc9d-130677e1116a",
+    "ts": "2026-12-06T14:39:16.652Z",
+    "ch": "attitudefranco",
+    "artists": "Maxim Doucet",
+    "title": "C'est l'hiver"
+  },
+  {
+    "id": "6808a7ee-4de0-a14f-980e-dbd9706fc989",
+    "ts": "2026-12-06T14:38:33.063Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "9accbc53-419e-37ce-95f7-0770695b20fc",
+    "ts": "2026-12-06T14:36:50.150Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "835a1b73-b0ef-7a74-2627-4c24802cd2ff",
+    "ts": "2026-12-06T14:36:08.717Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "53135f93-73d3-b09b-2e6f-19af771c130f",
+    "ts": "2026-12-06T14:35:32.928Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
     "id": "58996648-2e01-b318-4717-9e4279bf6520",
     "ts": "2026-12-06T14:33:58.875Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gaston Mandeville",
     "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "7e605ca8-2ff8-fc4f-ae71-4f6f310e72b7",
-    "ts": "2026-12-05T19:34:14.374Z",
-    "ch": "influencefranco",
-    "artists": "Serena Wu",
-    "title": "Détruit (Hate U Now)"
-  },
-  {
-    "id": "7c07db75-02b9-08f6-cbbc-de36b8c2d6b3",
-    "ts": "2026-12-05T19:33:44.790Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "2f16b760-4d79-8e6f-b8c0-a0760225286e",
-    "ts": "2026-12-05T19:31:22.929Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Dommages"
-  },
-  {
-    "id": "3ef7f20d-b404-fb07-1106-e6d9fafe7a54",
-    "ts": "2026-12-05T19:30:44.854Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "32cd1dbb-d3a6-956e-98cd-0d6b21f39a65",
-    "ts": "2026-12-05T19:28:24.674Z",
-    "ch": "attitudefranco",
-    "artists": "LNH P2",
-    "title": "FLA 2 MTL 1"
-  },
-  {
-    "id": "80e79cfc-0779-525a-2bb3-307e10b9dee0",
-    "ts": "2026-12-05T19:28:23.044Z",
-    "ch": "influencefranco",
-    "artists": "Racine",
-    "title": "D.D.C. (Drogue de choix)"
   }
 ]
