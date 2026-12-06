@@ -1,5 +1,26 @@
 [
   {
+    "id": "5517b7a1-2d8c-b931-ec7f-773df53dd573",
+    "ts": "2026-12-06T13:22:50.862Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "13da1a00-f689-63db-4e7c-87775ddab3f1",
+    "ts": "2026-12-06T13:21:21.256Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "9d57951a-a677-3158-6546-8f7444893258",
+    "ts": "2026-12-06T13:21:07.985Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
     "id": "770730a3-48fa-927c-8a13-7ed0cbd4487a",
     "ts": "2026-12-06T13:18:36.772Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "8be85d77-a59c-2dd9-7b0d-24998a33e3d3",
-    "ts": "2026-12-05T17:44:26.968Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "6ae13fcf-e5f8-90ff-e25d-f4d7282bd4a2",
-    "ts": "2026-12-05T17:44:26.092Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "28888449-39a5-e895-5eaa-51a19a4ec17f",
-    "ts": "2026-12-05T17:42:11.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
   }
 ]
