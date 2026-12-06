@@ -1,5 +1,33 @@
 [
   {
+    "id": "f7146df7-cdd2-86ce-58f1-957c2bc8ee2c",
+    "ts": "2026-12-06T04:13:28.709Z",
+    "ch": "influencefranco",
+    "artists": "Poirier",
+    "title": "Rien n'est impossible feat. Sarahmee & FXLR"
+  },
+  {
+    "id": "8fe9d7d8-11d8-7611-9f5c-c3fa9f64c099",
+    "ts": "2026-12-06T04:12:47.454Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur, Olivier Langevin, François Lafontaine",
+    "title": "Tout Recommence"
+  },
+  {
+    "id": "eccb7d5d-99c9-58ed-fd13-0ed64e4256bc",
+    "ts": "2026-12-06T04:12:38.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "f21def1a-b18a-edf7-de5d-582b0f116e85",
+    "ts": "2026-12-06T04:10:13.646Z",
+    "ch": "attitudefranco",
+    "artists": "Wouf Wouf",
+    "title": "Job de marde"
+  },
+  {
     "id": "07f7579f-f1dd-3507-697e-7200e0c7804f",
     "ts": "2026-12-06T04:09:22.561Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "bb29d830-f34d-3937-ef2e-488f96a6836a",
-    "ts": "2026-12-05T08:37:13.920Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "6e02066e-7e7f-6d6c-bec9-72e17dd2127c",
-    "ts": "2026-12-05T08:37:07.239Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "08a19af0-1919-0f49-d818-e8f346aa1c1e",
-    "ts": "2026-12-05T08:34:41.602Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "3eebc173-a06b-166c-e8fa-020c3c0a8032",
-    "ts": "2026-12-05T08:34:41.572Z",
-    "ch": "attitudefranco",
-    "artists": "Janvier L'ete",
-    "title": "Noel C'est Trop Triste"
   }
 ]
