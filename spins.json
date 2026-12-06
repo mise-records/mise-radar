@@ -1,5 +1,40 @@
 [
   {
+    "id": "dc7661dc-bce5-2a71-ddbf-84ca2eb51ed9",
+    "ts": "2026-12-06T23:24:34.198Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "ed4845c5-0fdb-cc6a-ec9f-02dd5520d254",
+    "ts": "2026-12-06T23:23:55.335Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "b37db3a1-60de-9c46-252b-114491402d73",
+    "ts": "2026-12-06T23:22:24.041Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "53b1ba9a-b93f-7d09-2705-af2ca852bd8f",
+    "ts": "2026-12-06T23:21:45.944Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "1003c683-e96a-5ecf-7d2d-dec0a69f354d",
+    "ts": "2026-12-06T23:21:08.584Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
     "id": "26f836d6-48b9-6011-3376-1b1ce72112fa",
     "ts": "2026-12-06T23:19:21.545Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rosie Valland",
     "title": "Attiser le dilemme"
-  },
-  {
-    "id": "68e048ac-030b-776d-22cb-2644a45ea3ea",
-    "ts": "2026-12-06T04:41:15.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "b36edded-f950-28dc-3c04-978d634378a0",
-    "ts": "2026-12-06T04:40:27.908Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "96d4f2f9-8846-0668-84f7-fe525c176c31",
-    "ts": "2026-12-06T04:40:05.849Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H, Jenny Selgado",
-    "title": "Critère palace"
-  },
-  {
-    "id": "74c2e233-4712-4831-8a7d-124cebb3f4ed",
-    "ts": "2026-12-06T04:37:53.293Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Marie tu pleures (2010)"
-  },
-  {
-    "id": "749d75d0-b0d0-2bac-f486-96cb2191c762",
-    "ts": "2026-12-06T04:37:19.294Z",
-    "ch": "attitudefranco",
-    "artists": "Je Lalune",
-    "title": "Reste la"
   }
 ]
