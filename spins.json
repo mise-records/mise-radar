@@ -1,5 +1,33 @@
 [
   {
+    "id": "c63d2198-fad3-1f0c-948e-59f6798377be",
+    "ts": "2026-12-06T16:22:14.107Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "8bb184bd-b1f1-b67f-3111-f0002936aaf7",
+    "ts": "2026-12-06T16:20:32.502Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Sans visage"
+  },
+  {
+    "id": "a6864e15-ddc6-97bd-b38e-36c2ca71f2da",
+    "ts": "2026-12-06T16:20:27.947Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Tant qu'il y aura des enfants"
+  },
+  {
+    "id": "1f87592d-ebe1-22e9-4cc4-37950d4b3203",
+    "ts": "2026-12-06T16:19:51.690Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
     "id": "ecc7f9c7-660c-f6f4-8134-0a3853980696",
     "ts": "2026-12-06T16:17:46.140Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Elliot Maginot",
     "title": "Marie-Noël"
-  },
-  {
-    "id": "76797048-2ba8-8a3f-e59e-9b05fa3403c4",
-    "ts": "2026-12-05T21:33:49.534Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "Pas fait en chocolat (2007)"
-  },
-  {
-    "id": "1724f2ea-f6e4-8b03-8be9-c2beeac0a943",
-    "ts": "2026-12-05T21:30:33.194Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "31ba3acf-ba8d-440d-6e43-8be539f0893b",
-    "ts": "2026-12-05T21:30:20.567Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "61d662c2-6e02-3a3f-68d1-fb7a2b133ab0",
-    "ts": "2026-12-05T21:29:26.134Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
