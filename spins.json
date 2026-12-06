@@ -1,5 +1,33 @@
 [
   {
+    "id": "0500a354-a929-c1c6-353d-80461310a4a8",
+    "ts": "2026-12-06T12:43:38.062Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "35bc7d9d-3b9c-ef17-d22f-fe1aa2b33150",
+    "ts": "2026-12-06T12:42:45.025Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "8b803c7f-a2ee-66ea-0faf-cd2d875a2fda",
+    "ts": "2026-12-06T12:41:56.309Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "18817918-8e13-bf47-ba64-c796c20e715a",
+    "ts": "2026-12-06T12:40:19.139Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
     "id": "e8cdcf5a-403a-cd5a-b59f-024495f8d684",
     "ts": "2026-12-06T12:38:36.066Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "On Fait C'qu'on Aime (2002)"
-  },
-  {
-    "id": "99112c54-e742-8812-0527-89eabeb00568",
-    "ts": "2026-12-05T17:06:31.065Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "82616bd9-e678-b5ab-5ba1-0220b63a98ec",
-    "ts": "2026-12-05T17:06:05.148Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "0af94093-0112-97d7-3eaf-2cd95a14491a",
-    "ts": "2026-12-05T17:05:09.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "d28d7bbd-55e8-95b7-5a82-61de0e5b1b01",
-    "ts": "2026-12-05T17:03:17.682Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
   }
 ]
