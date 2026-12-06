@@ -1,5 +1,40 @@
 [
   {
+    "id": "83d5fb02-329d-8d66-e486-9601727887ba",
+    "ts": "2026-12-06T09:44:26.839Z",
+    "ch": "attitudefranco",
+    "artists": "Les Passagers",
+    "title": "Coca cola"
+  },
+  {
+    "id": "6b17ab37-1355-88e8-9d5c-4f3a4d21332a",
+    "ts": "2026-12-06T09:44:16.082Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "f7f25c9c-a24c-3a93-171e-9d03e40cbafc",
+    "ts": "2026-12-06T09:42:48.007Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "20d5afe6-80e9-d1c8-088f-82f8f25fe9f2",
+    "ts": "2026-12-06T09:40:36.062Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "94997b2e-60bd-77c5-b4df-a2e18a478925",
+    "ts": "2026-12-06T09:40:15.028Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
     "id": "41f9ccc7-661c-2489-1350-783e8e01ea48",
     "ts": "2026-12-06T09:39:00.627Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Andrea Prochazka",
     "title": "Le delire"
-  },
-  {
-    "id": "5d1b8f06-0ebd-dcd1-ed4d-73707f64921a",
-    "ts": "2026-12-05T14:06:19.250Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "ff257d5a-b757-18d6-3d82-eb0f85985f8f",
-    "ts": "2026-12-05T14:05:21.006Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "35faa084-daef-a4a0-cdd2-e7d8596f1a9a",
-    "ts": "2026-12-05T14:03:39.026Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "c4090148-57c0-4f30-f43b-a3ae519545df",
-    "ts": "2026-12-05T14:02:58.864Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "d78d16ba-ccdd-40f6-12d9-d96d537cf606",
-    "ts": "2026-12-05T14:02:00.282Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
   }
 ]
