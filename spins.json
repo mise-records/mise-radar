@@ -1,5 +1,40 @@
 [
   {
+    "id": "20a8cdc4-6d79-3a76-6d04-61673aa43c92",
+    "ts": "2026-12-06T21:19:21.736Z",
+    "ch": "attitudefranco",
+    "artists": "Pépé et sa guitare",
+    "title": "Toué tu l'as"
+  },
+  {
+    "id": "0d6b62d4-a740-b1ad-e2be-bd6e49d16026",
+    "ts": "2026-12-06T21:18:05.619Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "J'lache pas (1981)"
+  },
+  {
+    "id": "5c1930d6-a178-66e8-b115-8bf64a874524",
+    "ts": "2026-12-06T21:17:37.558Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "987f544d-55c2-e7f8-e1e6-3961e5a74b16",
+    "ts": "2026-12-06T21:15:00.708Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "bfa7558a-98a8-3ede-a305-60b8aab2fbb6",
+    "ts": "2026-12-06T21:14:17.488Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
     "id": "30e72e38-fd8c-c8b4-13a6-dd8c164bdb6e",
     "ts": "2026-12-06T21:14:02.262Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres",
     "title": "Ok on part (2004)"
-  },
-  {
-    "id": "6dbc0c03-64cd-6634-7293-478f86e80d0d",
-    "ts": "2026-12-06T02:30:46.436Z",
-    "ch": "attitudefranco",
-    "artists": "Elia Laure",
-    "title": "Ca sent Noel"
-  },
-  {
-    "id": "5c78d96e-7d6c-89fb-6f9e-5c77e38ce6d6",
-    "ts": "2026-12-06T02:28:54.627Z",
-    "ch": "influencefranco",
-    "artists": "Marjolaine Morasse",
-    "title": "Salut, ça va, je t'aime"
-  },
-  {
-    "id": "3f3f68d1-08c0-ed74-c31e-8c8512218afb",
-    "ts": "2026-12-06T02:27:22.702Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "768f15e3-8693-516e-3d4c-85cfe00234fc",
-    "ts": "2026-12-06T02:26:07.242Z",
-    "ch": "influencefranco",
-    "artists": "Jean L'Ocean",
-    "title": "Ensemble (ft Janie Lapierre Wazy Vargas)"
-  },
-  {
-    "id": "7b1dff8d-e715-093f-42c9-39105d04b431",
-    "ts": "2026-12-06T02:25:53.168Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
   }
 ]
