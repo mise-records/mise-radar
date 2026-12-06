@@ -1,5 +1,33 @@
 [
   {
+    "id": "a76f76f4-48c4-8495-51f8-6b9a021d0490",
+    "ts": "2026-12-06T02:08:44.963Z",
+    "ch": "influencefranco",
+    "artists": "Sarah Justine",
+    "title": "Blanc et noir"
+  },
+  {
+    "id": "34e3abe2-00d1-046c-4306-58dcd17ca11c",
+    "ts": "2026-12-06T02:07:11.960Z",
+    "ch": "attitudefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Lumiere"
+  },
+  {
+    "id": "3b77a887-9b69-370f-345b-eb22382912d2",
+    "ts": "2026-12-06T02:06:26.472Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "6bc7a219-7a68-2ac4-689e-d3ed5b40bd34",
+    "ts": "2026-12-06T02:05:37.549Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Houston"
+  },
+  {
     "id": "99a329ac-256f-dce8-d432-76fc08868422",
     "ts": "2026-12-06T02:04:18.014Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lou-adriane Cassidy",
     "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "a31249d1-dcc9-4bc0-b354-e2ade37254f7",
-    "ts": "2026-12-05T06:38:02.526Z",
-    "ch": "attitudefranco",
-    "artists": "Hate It Too",
-    "title": "Rien a faire"
-  },
-  {
-    "id": "45d496b3-2e8e-abf8-a72e-14b08147c7fb",
-    "ts": "2026-12-05T06:36:32.079Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "83a5deb5-e73c-b63b-f586-742fc38532a3",
-    "ts": "2026-12-05T06:35:11.854Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "bb4343f0-863f-5a18-e315-32d252bb0381",
-    "ts": "2026-12-05T06:34:01.405Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
   }
 ]
