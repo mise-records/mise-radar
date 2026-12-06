@@ -1,5 +1,40 @@
 [
   {
+    "id": "a2f729e5-d75e-823a-df83-5c912bee2b3e",
+    "ts": "2026-12-06T02:14:25.238Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "d18b50ed-7fd2-9018-382b-407bab3685e1",
+    "ts": "2026-12-06T02:12:17.264Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Make it alright"
+  },
+  {
+    "id": "6ad6e852-a5ef-9b76-bf68-99b646bd24be",
+    "ts": "2026-12-06T02:11:39.632Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "27fda463-f440-b3c9-976c-c611b40b7866",
+    "ts": "2026-12-06T02:10:32.844Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "7949d379-187d-0712-49e2-a50314808f85",
+    "ts": "2026-12-06T02:09:09.909Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
     "id": "a76f76f4-48c4-8495-51f8-6b9a021d0490",
     "ts": "2026-12-06T02:08:44.963Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "a01f5574-a39c-9cb5-e507-d252f232241d",
-    "ts": "2026-12-05T06:43:48.667Z",
-    "ch": "attitudefranco",
-    "artists": "Victime",
-    "title": "Fatigue"
-  },
-  {
-    "id": "07447f91-63b6-6d6f-c637-1582ef489209",
-    "ts": "2026-12-05T06:42:17.659Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "453d99db-8cc5-bace-bfcf-157825e5f04f",
-    "ts": "2026-12-05T06:40:56.291Z",
-    "ch": "attitudefranco",
-    "artists": "Thick Glasses",
-    "title": "Mon accalmie"
-  },
-  {
-    "id": "8fc0110e-db7c-0771-a2ba-471447aa922f",
-    "ts": "2026-12-05T06:40:38.707Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "8526e3f4-3f37-4531-5454-a21799633922",
-    "ts": "2026-12-05T06:39:26.873Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
   }
 ]
