@@ -1,5 +1,47 @@
 [
   {
+    "id": "66ce2d2e-89f2-7900-3fe1-8d8ec717fcf6",
+    "ts": "2026-12-06T06:20:06.922Z",
+    "ch": "lestubesfranco",
+    "artists": "Dan Bigras",
+    "title": "Tue-Moi (1992)"
+  },
+  {
+    "id": "05e41966-f6e8-aae6-77f1-35af77cb062c",
+    "ts": "2026-12-06T06:19:15.361Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc Serge & Anonymus",
+    "title": "Metal Canadien Francais"
+  },
+  {
+    "id": "9b39811a-adf5-b794-436d-c78f0b72c9a9",
+    "ts": "2026-12-06T06:18:31.474Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "3b6cfd5c-aa2e-a95d-8802-5b802cd6d99d",
+    "ts": "2026-12-06T06:16:03.488Z",
+    "ch": "influencefranco",
+    "artists": "Miro",
+    "title": "Beau dimanche"
+  },
+  {
+    "id": "d5b17107-e923-2172-88d4-cd547dad17cf",
+    "ts": "2026-12-06T06:15:15.820Z",
+    "ch": "attitudefranco",
+    "artists": "Tony Rust and the Mudhorses",
+    "title": "La route est longue"
+  },
+  {
+    "id": "ae711a41-386b-4f98-4920-0d7de30e1a5b",
+    "ts": "2026-12-06T06:15:05.040Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
     "id": "57b00288-80fc-4d41-f832-90a76300c3bb",
     "ts": "2026-12-06T06:13:12.948Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "ef9e9d3f-2a87-9c85-5b3e-721fbd325b17",
-    "ts": "2026-12-05T10:42:31.393Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "e8d37044-f8b3-c7a0-1c81-f94397ec8247",
-    "ts": "2026-12-05T10:42:00.065Z",
-    "ch": "attitudefranco",
-    "artists": "Noé Talbot",
-    "title": "Signe vital (feat. Vanille)"
-  },
-  {
-    "id": "e3970c72-9e18-7310-82ee-870bfa1e0939",
-    "ts": "2026-12-05T10:38:38.533Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "2abd2167-0afc-d8f0-7512-071c6322768b",
-    "ts": "2026-12-05T10:38:13.943Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "b90b314f-edc1-50ca-229d-e4af96220703",
-    "ts": "2026-12-05T10:37:47.185Z",
-    "ch": "attitudefranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "a990f2b0-1b5b-ff60-fb70-465541f2033a",
-    "ts": "2026-12-05T10:35:36.386Z",
-    "ch": "attitudefranco",
-    "artists": "Vanille",
-    "title": "As-tu vu le père Noël?"
   }
 ]
