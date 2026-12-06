@@ -1,5 +1,33 @@
 [
   {
+    "id": "9d06ec17-2747-c45f-4d95-a06896aae34e",
+    "ts": "2026-12-06T11:56:57.007Z",
+    "ch": "attitudefranco",
+    "artists": "A.Roy, T. Larose, L-A. Cassidy",
+    "title": "Le Roy, La Rose Et Lou[p]"
+  },
+  {
+    "id": "3d90de29-6585-eff7-8d1b-928206023991",
+    "ts": "2026-12-06T11:56:24.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "76e6533b-f40b-b40a-a3eb-e0d2eda36bb3",
+    "ts": "2026-12-06T11:56:11.231Z",
+    "ch": "influencefranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (Arthur Miro Afro House Edit)"
+  },
+  {
+    "id": "fa69e265-cc96-97bd-da9e-6efd53766f1d",
+    "ts": "2026-12-06T11:54:34.235Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "Le mauvais temps"
+  },
+  {
     "id": "ab24cad2-4079-0dca-533e-9a355c63a788",
     "ts": "2026-12-06T11:53:03.836Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "d6726d6b-8643-d738-26a2-6ad79a163aaf",
-    "ts": "2026-12-05T16:19:44.631Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "De la chambre au salon (1974)"
-  },
-  {
-    "id": "5a445d15-76cf-3062-57be-10c6f3629b83",
-    "ts": "2026-12-05T16:17:19.939Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "beaba565-c5f3-7490-325c-882e1ad74fd7",
-    "ts": "2026-12-05T16:16:13.141Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "53478c6c-bc17-1ee6-58a8-c001236c89b8",
-    "ts": "2026-12-05T16:15:30.292Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
   }
 ]
