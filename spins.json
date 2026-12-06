@@ -1,5 +1,33 @@
 [
   {
+    "id": "c8556af6-13ea-6718-a38a-7dd4d8936f9a",
+    "ts": "2026-12-06T13:43:39.189Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "130c93b5-1638-4a73-58a1-fcf1cd77ea2d",
+    "ts": "2026-12-06T13:43:13.773Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Les filles de mon age"
+  },
+  {
+    "id": "5031916e-9af4-a7c1-e239-88cdcbfe877d",
+    "ts": "2026-12-06T13:40:53.394Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
+    "id": "fdc64e88-c7ad-a10e-f4f3-c6018b6e11d0",
+    "ts": "2026-12-06T13:40:49.060Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
     "id": "7cceff87-6095-ca04-2c51-f96ebe64b971",
     "ts": "2026-12-06T13:40:05.105Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "7be9e019-42e9-df5b-eb72-50e069126abd",
-    "ts": "2026-12-05T18:11:20.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "f26a34b7-9921-fb39-4572-c9871ba2cc72",
-    "ts": "2026-12-05T18:09:45.806Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "fd40c79d-7ff4-51cb-3c62-a4d6392ce45e",
-    "ts": "2026-12-05T18:06:42.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "77286a80-3d9e-798b-3130-06bae3b1ecdd",
-    "ts": "2026-12-05T18:06:23.334Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
   }
 ]
