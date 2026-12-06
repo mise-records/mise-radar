@@ -1,5 +1,33 @@
 [
   {
+    "id": "28aa3718-0257-0e3f-9275-de1450292abd",
+    "ts": "2026-12-06T01:24:03.230Z",
+    "ch": "attitudefranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "b70af0af-ef92-81eb-b68b-7449306557e7",
+    "ts": "2026-12-06T01:22:44.225Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "Rien ne sert de courir (2014)"
+  },
+  {
+    "id": "5ab888d7-3fa8-ef49-7001-c9c9d5209b5b",
+    "ts": "2026-12-06T01:21:12.583Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "33d2e444-044e-474b-83dc-1042f3926631",
+    "ts": "2026-12-06T01:19:33.111Z",
+    "ch": "influencefranco",
+    "artists": "Cruzito & St-Prince",
+    "title": "Champagne (avec Nissa Seych et St-Prince)"
+  },
+  {
     "id": "fc43b3c6-0338-3731-b33e-4d085b238283",
     "ts": "2026-12-06T01:19:01.828Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Tempete",
     "title": "Patente"
-  },
-  {
-    "id": "6e9be790-47ff-2a61-a6ca-e885098381bd",
-    "ts": "2026-12-05T05:49:56.303Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Souffle Sur Moi"
-  },
-  {
-    "id": "be73779a-89cb-9300-6e82-4203795a3ba8",
-    "ts": "2026-12-05T05:49:47.500Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "2280697b-f023-20f3-499a-2ee5df0bbd22",
-    "ts": "2026-12-05T05:49:25.383Z",
-    "ch": "attitudefranco",
-    "artists": "Bolduc tout croche",
-    "title": "Année de repêchage (Alt)"
-  },
-  {
-    "id": "c2019181-ab40-3053-6a95-757c9ac99023",
-    "ts": "2026-12-05T05:47:15.372Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
   }
 ]
