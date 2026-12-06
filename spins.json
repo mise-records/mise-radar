@@ -1,5 +1,33 @@
 [
   {
+    "id": "8b8200db-e0e2-7326-7b3c-f20b5bdd8426",
+    "ts": "2026-12-06T04:59:38.191Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Doux (1986)"
+  },
+  {
+    "id": "01bd8cbd-822e-5b06-fe25-b7a8b4b85c67",
+    "ts": "2026-12-06T04:56:46.380Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Pookie"
+  },
+  {
+    "id": "6554c890-fe80-02d5-c6bf-73e130422197",
+    "ts": "2026-12-06T04:56:12.842Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Dupre",
+    "title": "La Foudre"
+  },
+  {
+    "id": "40d7314b-8cb7-7d70-b0d3-4e663817292d",
+    "ts": "2026-12-06T04:55:06.457Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
     "id": "82b7a157-7cc6-7b14-d53b-30c825e004c0",
     "ts": "2026-12-06T04:53:36.869Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Différents"
-  },
-  {
-    "id": "c85da389-e675-f53c-08b7-0902117adf05",
-    "ts": "2026-12-05T09:18:34.379Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "16b95bc3-7d1c-5baa-6d75-43245d51ab42",
-    "ts": "2026-12-05T09:16:51.374Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "d3c40256-5889-4eb6-c4a4-b7615e0cbeea",
-    "ts": "2026-12-05T09:15:03.267Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "d0ed7f84-90d3-2c48-4c4a-c14fb95566cc",
-    "ts": "2026-12-05T09:15:01.451Z",
-    "ch": "influencefranco",
-    "artists": "Pomme",
-    "title": "seule dans la foule"
   }
 ]
