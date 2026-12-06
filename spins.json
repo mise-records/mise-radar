@@ -1,5 +1,26 @@
 [
   {
+    "id": "ec6ea0c3-9c02-7f82-026a-20f2e3846754",
+    "ts": "2026-12-06T02:47:54.233Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un voyou (1987)"
+  },
+  {
+    "id": "dc5f960d-70f9-2f44-fc1e-d580bdafd2ee",
+    "ts": "2026-12-06T02:47:53.938Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
+    "id": "6fb82ca0-e409-ac77-91d8-8970e54004a1",
+    "ts": "2026-12-06T02:47:42.020Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
     "id": "e22ca061-2bfd-2c20-570e-aae8ad51a1aa",
     "ts": "2026-12-06T02:45:13.436Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Phil Murray",
     "title": "On reviendra de loin"
-  },
-  {
-    "id": "10360c21-2cd5-c14b-a279-6411e41f039d",
-    "ts": "2026-12-05T07:17:17.342Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Le feu de chaque jour (2014)"
-  },
-  {
-    "id": "97e4af27-d918-9478-a775-2d2fc6280cd1",
-    "ts": "2026-12-05T07:17:16.297Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "37756f0d-5ece-dbfa-d710-531bcf3ad546",
-    "ts": "2026-12-05T07:16:31.989Z",
-    "ch": "attitudefranco",
-    "artists": "Signee florence",
-    "title": "Donne-moi"
   }
 ]
