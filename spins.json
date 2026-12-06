@@ -1,5 +1,26 @@
 [
   {
+    "id": "5af05cf8-c662-8772-a5f4-1d82682559aa",
+    "ts": "2026-12-06T06:30:01.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "51048b5f-ad50-0bfc-1a03-caa68f9893e5",
+    "ts": "2026-12-06T06:29:29.367Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "8205a271-f58e-b72b-c9b5-1d5b8b1c9fd8",
+    "ts": "2026-12-06T06:28:43.255Z",
+    "ch": "attitudefranco",
+    "artists": "Sam & The Terrible News",
+    "title": "Revolver (Version francaise)"
+  },
+  {
     "id": "61f87aaf-50e3-b6b2-d360-3d13b79a799c",
     "ts": "2026-12-06T06:26:58.781Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Léa"
-  },
-  {
-    "id": "e0cd3e35-6ba4-d35b-cd63-c6a8289d56b3",
-    "ts": "2026-12-05T10:56:10.406Z",
-    "ch": "attitudefranco",
-    "artists": "Kris Kinokewin",
-    "title": "Kiapatc"
-  },
-  {
-    "id": "fb24ca03-540e-ac75-9d72-360402b002a5",
-    "ts": "2026-12-05T10:55:18.924Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "c498e4f3-5fa3-c59b-9b3d-7b9a594cee87",
-    "ts": "2026-12-05T10:52:30.871Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
   }
 ]
