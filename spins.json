@@ -1,5 +1,40 @@
 [
   {
+    "id": "6198bea9-e2f3-0750-1ff4-2c12013fda68",
+    "ts": "2026-12-06T08:54:12.162Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "1ac8f40d-5806-6fa2-a1fb-33f04c484e01",
+    "ts": "2026-12-06T08:54:04.219Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "c2a32e7d-a2f8-bf2d-73e7-789bdb690e80",
+    "ts": "2026-12-06T08:52:23.916Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'Arc",
+    "title": "Je ne veux pas"
+  },
+  {
+    "id": "fe6daf21-3f26-f352-77fb-55c02e9dde88",
+    "ts": "2026-12-06T08:50:43.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "10e4b82e-3ace-f0cb-3f1a-d9f97a1169e2",
+    "ts": "2026-12-06T08:50:33.779Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
     "id": "be8b854a-81cc-22a0-25b7-71b2ae7feaf1",
     "ts": "2026-12-06T08:48:13.319Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Shauit",
     "title": "Eku nimushum"
-  },
-  {
-    "id": "0995bded-1b97-c89e-b842-6042a970ce27",
-    "ts": "2026-12-05T13:17:33.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Eloi et Jonathan Painchaud",
-    "title": "Parle parle (2002)"
-  },
-  {
-    "id": "59fbc6ff-9d0f-5992-016e-3dd4bae6eae3",
-    "ts": "2026-12-05T13:15:30.077Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "d2204189-7c57-5e1d-1e89-ddcd874b45a5",
-    "ts": "2026-12-05T13:15:06.865Z",
-    "ch": "attitudefranco",
-    "artists": "Karelle Beaudoin",
-    "title": "MAYDAY"
-  },
-  {
-    "id": "69a55064-5cc6-fa1a-19c6-598e4c4ae365",
-    "ts": "2026-12-05T13:14:13.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "65018188-cd33-9886-1e83-e3170a874f3c",
-    "ts": "2026-12-05T13:12:15.164Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
