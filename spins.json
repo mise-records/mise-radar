@@ -1,5 +1,33 @@
 [
   {
+    "id": "d9a0051f-300b-0de6-bc66-e8b176535f90",
+    "ts": "2026-12-06T18:48:58.993Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "59621c81-4b1b-cc1e-a0b4-a35f997216b1",
+    "ts": "2026-12-06T18:46:15.007Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "4176b71e-e086-4ed5-8a05-872f04301db4",
+    "ts": "2026-12-06T18:46:03.514Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "31e57777-7fad-3636-00db-b090c977cbdd",
+    "ts": "2026-12-06T18:45:13.168Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
     "id": "9fa28244-218d-9fd2-13e9-0ff335fb725e",
     "ts": "2026-12-06T18:42:51.114Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jeffrey Piton",
     "title": "Tes Yeux Etincelles"
-  },
-  {
-    "id": "3d3ad028-2e90-3834-5b66-cb611d8d23e8",
-    "ts": "2026-12-05T23:56:04.835Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "a4550bbb-3a3c-64c9-2ff3-9345a7b0c456",
-    "ts": "2026-12-05T23:55:59.845Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "a6fb5525-ffb7-7ca0-e0ca-bc1c5da17fd0",
-    "ts": "2026-12-05T23:53:56.008Z",
-    "ch": "influencefranco",
-    "artists": "Le Couleur",
-    "title": "Discolombo"
-  },
-  {
-    "id": "7b918728-5961-0b52-e8b2-8666967531cc",
-    "ts": "2026-12-05T23:52:45.081Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
   }
 ]
