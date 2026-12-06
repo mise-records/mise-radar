@@ -1,5 +1,26 @@
 [
   {
+    "id": "4e8dc1d4-6d22-0b02-4880-001adc71bbf2",
+    "ts": "2026-12-06T08:13:01.581Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Un Peu Moins Que Nous"
+  },
+  {
+    "id": "dd1f10c7-4250-7625-3dcd-ba9b655c6d46",
+    "ts": "2026-12-06T08:12:46.022Z",
+    "ch": "influencefranco",
+    "artists": "Orange Lessard",
+    "title": "Un jour sur deux"
+  },
+  {
+    "id": "393f83fe-9aab-4e85-3286-31972ee69008",
+    "ts": "2026-12-06T08:11:30.239Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
     "id": "511e0965-cd90-9345-4a13-2244ebce7d62",
     "ts": "2026-12-06T08:08:42.124Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "5597b676-5e77-67d6-8fde-a5d351041915",
-    "ts": "2026-12-05T12:34:25.156Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
-  },
-  {
-    "id": "ce42e656-812b-dc97-d7e7-9663e857315d",
-    "ts": "2026-12-05T12:33:03.250Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "f6c9e7b1-3e6b-a2cf-6b87-9599eae9d9af",
-    "ts": "2026-12-05T12:32:03.064Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "Martin de la Chasse-Galerie"
   }
 ]
