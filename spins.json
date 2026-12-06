@@ -1,5 +1,26 @@
 [
   {
+    "id": "72db8c89-d196-0104-4f30-74906a3f378d",
+    "ts": "2026-12-06T09:03:14.638Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "beacf788-3267-e6f6-eb3d-f8d06038c20e",
+    "ts": "2026-12-06T09:01:38.867Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "75ba4241-9111-d055-ba45-455c525e6bdb",
+    "ts": "2026-12-06T09:00:21.998Z",
+    "ch": "lestubesfranco",
+    "artists": "Air",
+    "title": "Sexy Boy (1998)"
+  },
+  {
     "id": "1c8f0f4a-33c6-f0f3-a0b7-03755ccc2613",
     "ts": "2026-12-06T08:58:32.005Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jerome 50",
     "title": "Tokebakicitte"
-  },
-  {
-    "id": "66980744-eb43-3ddc-f2a9-49602b6e62c0",
-    "ts": "2026-12-05T13:24:30.000Z",
-    "ch": "attitudefranco",
-    "artists": "Beyries (ft. Albin De La Simone)",
-    "title": "Derriere Le Jour"
-  },
-  {
-    "id": "a9cbc421-3746-e9ae-b713-8cf51b798944",
-    "ts": "2026-12-05T13:23:55.200Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-mai",
-    "title": "Tout le monde a ses raisons"
-  },
-  {
-    "id": "a0df82b7-cf3f-7f5d-de68-888d96eaa81b",
-    "ts": "2026-12-05T13:22:23.211Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
   }
 ]
