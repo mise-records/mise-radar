@@ -1,5 +1,26 @@
 [
   {
+    "id": "262db981-c927-17d1-7756-435a6245805d",
+    "ts": "2026-12-06T16:57:39.392Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Ensemble"
+  },
+  {
+    "id": "9baa72b3-b10b-ffd4-c66c-abb8c6502342",
+    "ts": "2026-12-06T16:57:10.384Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "3f99b5ea-b099-a8a9-dcae-d1aec50ab932",
+    "ts": "2026-12-06T16:55:53.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
     "id": "2ad1663e-a62f-234b-b5ee-1ff225a18d72",
     "ts": "2026-12-06T16:54:32.594Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgio & Coeur de Pirate",
     "title": "Concept flou"
-  },
-  {
-    "id": "4c1d0059-ad03-541a-3355-33c99c5e1dbd",
-    "ts": "2026-12-05T22:07:43.009Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "7785cd3f-a424-898b-23ed-2480d4d399f0",
-    "ts": "2026-12-05T22:07:36.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "1ccebab1-ebfb-c76a-39f4-188be8838853",
-    "ts": "2026-12-05T22:05:20.606Z",
-    "ch": "influencefranco",
-    "artists": "Jay & Melodie-Jade Valiquette Claude",
-    "title": "Tout le monde"
   }
 ]
