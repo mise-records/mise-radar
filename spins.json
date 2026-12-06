@@ -1,5 +1,47 @@
 [
   {
+    "id": "d89fbe6a-0177-9681-d954-d2b803afdc1f",
+    "ts": "2026-12-06T19:59:25.565Z",
+    "ch": "influencefranco",
+    "artists": "Axelle Red",
+    "title": "Sensualite (1993)"
+  },
+  {
+    "id": "649ba6f7-f29f-f84b-7af3-e3ac91ebdd83",
+    "ts": "2026-12-06T19:58:14.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "71c2ae56-7a5d-8d4e-ccea-847619df29d3",
+    "ts": "2026-12-06T19:57:11.294Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "7036e147-9d53-4a64-6f77-a36738b3a6d8",
+    "ts": "2026-12-06T19:57:04.548Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "98baa34b-e90d-0789-3878-897001873e7a",
+    "ts": "2026-12-06T19:55:24.709Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "5ae798db-1fd0-7562-f13e-896fe57a55e6",
+    "ts": "2026-12-06T19:53:58.550Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
     "id": "b7254b73-9364-4538-4796-10510d33cc3f",
     "ts": "2026-12-06T19:53:06.878Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lou-Adriane Cassidy",
     "title": "J'espère encore que quelque part..."
-  },
-  {
-    "id": "c99ff656-1b72-e8e1-8e4a-cda8e664576c",
-    "ts": "2026-12-06T01:06:52.426Z",
-    "ch": "influencefranco",
-    "artists": "Orange Cuervo",
-    "title": "Burnout"
-  },
-  {
-    "id": "58253c50-6f43-6282-cd14-b5c004407ed6",
-    "ts": "2026-12-06T01:05:44.297Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
-  },
-  {
-    "id": "c2046dfe-ecd6-12d9-fe9b-9daa3022e1fb",
-    "ts": "2026-12-06T01:04:08.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "8bca76fe-5c74-98b8-eaf6-259970c38b62",
-    "ts": "2026-12-06T01:03:34.383Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Fous n'importe ou"
-  },
-  {
-    "id": "252b790e-c94f-8bb9-5941-d8f457b8f80d",
-    "ts": "2026-12-06T01:03:30.738Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "b71e9b70-435a-f858-32a8-0ee8a9fdc8e6",
-    "ts": "2026-12-06T01:02:17.780Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
   }
 ]
