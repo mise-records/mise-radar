@@ -1,5 +1,26 @@
 [
   {
+    "id": "5c15ca56-8273-ed6a-8a45-e743e1091b58",
+    "ts": "2026-12-06T18:21:33.036Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "75882a09-322a-430c-f506-64438cd85e85",
+    "ts": "2026-12-06T18:21:27.858Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
+    "id": "5661a1e5-066f-f180-6d7b-eed2c057143f",
+    "ts": "2026-12-06T18:20:59.021Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "5bb04e48-acaf-322e-adde-14eecd518b16",
     "ts": "2026-12-06T18:18:28.561Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emile Bilodeau",
     "title": "Ca va (2016)"
-  },
-  {
-    "id": "5cfc2c7f-ec6b-2867-2ac2-25dd6fe2b286",
-    "ts": "2026-12-05T23:31:48.322Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "dfae1cda-c0e4-e626-5f74-cda44dd4339d",
-    "ts": "2026-12-05T23:31:18.764Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "3f65249a-421a-0ce0-f703-261a86686095",
-    "ts": "2026-12-05T23:29:36.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Emmène-moi (2012)"
   }
 ]
