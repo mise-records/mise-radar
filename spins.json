@@ -1,5 +1,40 @@
 [
   {
+    "id": "6a690c5f-6b58-0b33-f7aa-3d1dc25ed73e",
+    "ts": "2026-12-06T03:38:02.144Z",
+    "ch": "influencefranco",
+    "artists": "Keny Arkana",
+    "title": "Quelque chose de pur"
+  },
+  {
+    "id": "c4485122-0381-9423-b7cb-3a8ee083df2b",
+    "ts": "2026-12-06T03:36:49.746Z",
+    "ch": "attitudefranco",
+    "artists": "FICTION",
+    "title": "Bateau"
+  },
+  {
+    "id": "c2423b63-9878-a6ee-ce15-4a27a382500b",
+    "ts": "2026-12-06T03:36:27.053Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Formidable (2013)"
+  },
+  {
+    "id": "31e9e8b0-f9be-26fc-857e-0517d3f32fe7",
+    "ts": "2026-12-06T03:33:42.616Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Enfant de la terre (Feat. H'Sao)"
+  },
+  {
+    "id": "719d997a-cfdc-1117-1748-c0479a556d9f",
+    "ts": "2026-12-06T03:33:38.952Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
     "id": "2636b24a-db24-db55-d159-516a33c1abbd",
     "ts": "2026-12-06T03:33:12.619Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fredz",
     "title": "Mademoiselle"
-  },
-  {
-    "id": "9f91460e-e418-dc05-5cfd-67ad935c4ba6",
-    "ts": "2026-12-05T08:05:36.056Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "e52305e6-cc5c-eb9f-4fb2-b799fe88c250",
-    "ts": "2026-12-05T08:03:17.024Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "c6254576-0d68-3ff6-2e6f-d427f04fd2fe",
-    "ts": "2026-12-05T08:02:12.317Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Fous n'importe ou (2001)"
-  },
-  {
-    "id": "db1a9464-e376-652a-9993-35c4a877ba3a",
-    "ts": "2026-12-05T08:01:59.596Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "d3cf2086-51f5-aa67-8ff4-bf5a2e021ce8",
-    "ts": "2026-12-05T08:00:45.986Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
   }
 ]
