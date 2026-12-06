@@ -1,5 +1,26 @@
 [
   {
+    "id": "b8d162fa-9346-d8cf-06b0-f9728ddc421c",
+    "ts": "2026-12-06T17:37:49.581Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "619c71c6-84c6-770a-1d67-1481b646ed8f",
+    "ts": "2026-12-06T17:37:22.115Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
+    "id": "ae3c654b-b96b-0773-51d9-8727c82b2d14",
+    "ts": "2026-12-06T17:36:40.909Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "f4a40700-f141-dc7d-549e-8ded19b4b833",
     "ts": "2026-12-06T17:34:44.428Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Provocante (1990)"
-  },
-  {
-    "id": "79254673-b963-8897-010c-e6ceef11daab",
-    "ts": "2026-12-05T22:47:14.968Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Cookie (1990)"
-  },
-  {
-    "id": "23bccb4b-49bf-3ffd-0d83-aa05f45ba37d",
-    "ts": "2026-12-05T22:45:59.425Z",
-    "ch": "influencefranco",
-    "artists": "Jean-Felix",
-    "title": "Mexique"
-  },
-  {
-    "id": "a159f35f-5590-b664-cb6f-33a822a1dec0",
-    "ts": "2026-12-05T22:44:54.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
   }
 ]
