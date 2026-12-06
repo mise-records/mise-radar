@@ -1,5 +1,26 @@
 [
   {
+    "id": "a62e6ce9-c077-9f35-0026-0b0aa788d55e",
+    "ts": "2026-12-06T20:42:00.447Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "338a4c46-2b90-6778-c896-65afbb661e05",
+    "ts": "2026-12-06T20:41:09.191Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "ff976b44-02d8-f77e-bea3-d3e95bb9aaa7",
+    "ts": "2026-12-06T20:41:05.439Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
     "id": "9bab553f-ffed-8247-dfcc-3b0a32df1bc2",
     "ts": "2026-12-06T20:38:28.052Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Kawasaki"
-  },
-  {
-    "id": "89da24d9-3617-6baa-867e-068f1b6ba9f7",
-    "ts": "2026-12-06T01:51:09.965Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "3d5abe4a-6325-0c01-910b-2858891a5d0c",
-    "ts": "2026-12-06T01:50:56.070Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
-  },
-  {
-    "id": "75777168-7bde-488a-44cc-52dd54a4f63d",
-    "ts": "2026-12-06T01:49:37.654Z",
-    "ch": "influencefranco",
-    "artists": "Aiza",
-    "title": "Kite"
   }
 ]
