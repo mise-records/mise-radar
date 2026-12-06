@@ -1,5 +1,33 @@
 [
   {
+    "id": "8f5d66c3-a557-a71c-4e14-7f059c6009e1",
+    "ts": "2026-12-06T01:08:38.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lalonde",
+    "title": "Winnipeg (1973)"
+  },
+  {
+    "id": "e2b442d7-5577-662a-aef2-d5db50a79836",
+    "ts": "2026-12-06T01:08:36.922Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "J'espère encore que quelque part..."
+  },
+  {
+    "id": "c99ff656-1b72-e8e1-8e4a-cda8e664576c",
+    "ts": "2026-12-06T01:06:52.426Z",
+    "ch": "influencefranco",
+    "artists": "Orange Cuervo",
+    "title": "Burnout"
+  },
+  {
+    "id": "58253c50-6f43-6282-cd14-b5c004407ed6",
+    "ts": "2026-12-06T01:05:44.297Z",
+    "ch": "attitudefranco",
+    "artists": "Sakay Ottawa",
+    "title": "Mitcetwaw"
+  },
+  {
     "id": "c2046dfe-ecd6-12d9-fe9b-9daa3022e1fb",
     "ts": "2026-12-06T01:04:08.552Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lisa LeBlanc",
     "title": "Pourquoi faire aujourd'hui"
-  },
-  {
-    "id": "12f6d660-ba0b-543b-5328-b5ee19708ba1",
-    "ts": "2026-12-05T05:36:56.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Place de la République (2011)"
-  },
-  {
-    "id": "0995eb9e-34b4-4c6f-2ac8-8e7b585409b1",
-    "ts": "2026-12-05T05:35:31.009Z",
-    "ch": "attitudefranco",
-    "artists": "Dany Nicolas",
-    "title": "Ravale ta pluie"
-  },
-  {
-    "id": "4f4c2ee6-255c-d662-b3f3-63feb7936f43",
-    "ts": "2026-12-05T05:33:31.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "L'acouphene (2010)"
-  },
-  {
-    "id": "6fcb8d67-2835-1bcf-82d4-9bc1dc27834b",
-    "ts": "2026-12-05T05:32:08.445Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
   }
 ]
