@@ -1,5 +1,33 @@
 [
   {
+    "id": "1f6ecd22-7079-a577-a98b-bc6d8937b7a1",
+    "ts": "2026-12-06T06:33:05.734Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "8fb1ab35-65f3-6057-3ed0-0e6b7d18549c",
+    "ts": "2026-12-06T06:32:25.260Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "440ac5d5-1e36-72b4-7fb5-c1c2e598854f",
+    "ts": "2026-12-06T06:32:09.968Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute Des Autres",
+    "title": "Gaspé broue"
+  },
+  {
+    "id": "8f65f1a7-e233-074d-87a7-2bfd17b90585",
+    "ts": "2026-12-06T06:30:56.744Z",
+    "ch": "attitudefranco",
+    "artists": "Enfants Sauvages",
+    "title": "Peau"
+  },
+  {
     "id": "5af05cf8-c662-8772-a5f4-1d82682559aa",
     "ts": "2026-12-06T06:30:01.347Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott",
     "title": "Noel chez nous"
-  },
-  {
-    "id": "aaac6e09-ac2b-f0c9-2ad0-8d2fb826f853",
-    "ts": "2026-12-05T11:00:26.872Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "f25cb396-cea7-af1a-522f-8eb9f69087fd",
-    "ts": "2026-12-05T11:00:11.548Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "04e6095a-2701-3356-fcff-14db9fe69d88",
-    "ts": "2026-12-05T10:57:39.155Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "f17faf3d-ea49-63f0-1867-030a23fddbea",
-    "ts": "2026-12-05T10:57:24.924Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Léa"
   }
 ]
