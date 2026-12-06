@@ -1,5 +1,33 @@
 [
   {
+    "id": "ef0036d7-8976-26d4-1280-99c1ae3676ba",
+    "ts": "2026-12-06T15:48:30.607Z",
+    "ch": "attitudefranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "c7c3d375-10cd-3d96-782d-f017229ccc4d",
+    "ts": "2026-12-06T15:47:35.279Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "efc8cfc7-d143-129f-97f0-02f62015d99d",
+    "ts": "2026-12-06T15:46:12.946Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "258364e2-e96d-565e-e5b0-eb4f1818e7fa",
+    "ts": "2026-12-06T15:44:42.205Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
     "id": "67f2d17c-6a9a-ba37-5e13-98d30465c833",
     "ts": "2026-12-06T15:44:26.606Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Noel mille feux"
-  },
-  {
-    "id": "8502c20a-756b-4c6a-aba7-cdeeb54c2c5e",
-    "ts": "2026-12-05T21:00:57.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "5d016ec6-7ca1-70a5-5f53-6011dda1275f",
-    "ts": "2026-12-05T20:59:36.711Z",
-    "ch": "influencefranco",
-    "artists": "Nicole Arrage",
-    "title": "Je t'attends pour Noel"
-  },
-  {
-    "id": "d097f2c1-b7c9-a5a6-70f0-1e60af745b8d",
-    "ts": "2026-12-05T20:58:24.674Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "caff864b-c4c2-bf1a-4cb6-2ee3c49a2576",
-    "ts": "2026-12-05T20:56:53.193Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
