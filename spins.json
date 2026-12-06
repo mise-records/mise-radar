@@ -1,5 +1,26 @@
 [
   {
+    "id": "7d7e8186-aedd-bb12-960b-49e5f7239147",
+    "ts": "2026-12-06T22:16:54.118Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "379780f9-677f-979d-7bee-d2cb83f88ed6",
+    "ts": "2026-12-06T22:16:15.911Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "2b0e535c-6abe-dda8-53a9-82d6260b6a83",
+    "ts": "2026-12-06T22:15:36.614Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
     "id": "4f38d0c4-3ff1-32ac-b05f-4dab5f99cf89",
     "ts": "2026-12-06T22:13:46.083Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Amoue",
     "title": "L'horizon"
-  },
-  {
-    "id": "cba2978e-f43e-6ce7-d96c-65c184947895",
-    "ts": "2026-12-06T03:29:14.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "2e04045c-cad8-f958-be0b-00b8f7355a0c",
-    "ts": "2026-12-06T03:27:15.472Z",
-    "ch": "attitudefranco",
-    "artists": "Peter Peter",
-    "title": "Laurie (2011)"
-  },
-  {
-    "id": "346c18d0-3f1f-5f1a-29c1-659f20e58584",
-    "ts": "2026-12-06T03:26:39.724Z",
-    "ch": "influencefranco",
-    "artists": "5sang14",
-    "title": "PLG"
   }
 ]
