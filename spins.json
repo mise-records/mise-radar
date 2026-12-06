@@ -1,5 +1,40 @@
 [
   {
+    "id": "67f2d17c-6a9a-ba37-5e13-98d30465c833",
+    "ts": "2026-12-06T15:44:26.606Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "7a5e97ae-5104-53f1-45a4-07e2c6bf2b72",
+    "ts": "2026-12-06T15:43:28.739Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "e7afd1bf-fe24-9a57-d4ef-a2b7d3820036",
+    "ts": "2026-12-06T15:40:48.494Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "La jeunesse est un autre pays"
+  },
+  {
+    "id": "5fd5fb12-ad11-58f6-e89b-92333eb5ad51",
+    "ts": "2026-12-06T15:40:11.685Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La manifestation (2002)"
+  },
+  {
+    "id": "744c1c1c-f4b3-3005-ca4d-39e8c4a27fb9",
+    "ts": "2026-12-06T15:40:09.738Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
     "id": "ee049019-cfa1-7c0c-52d9-51e2f0dc449f",
     "ts": "2026-12-06T15:37:34.140Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "d5883156-91f2-649d-d284-5aa5837ebb4e",
-    "ts": "2026-12-05T20:55:52.656Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha Schneider",
-    "title": "Julia"
-  },
-  {
-    "id": "5331f2ac-040c-3434-0a59-4c0d78243980",
-    "ts": "2026-12-05T20:54:31.418Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Les Chinois (1988)"
-  },
-  {
-    "id": "11c4cb38-06ca-f342-dccd-86de9657b36e",
-    "ts": "2026-12-05T20:52:54.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "cbb86113-db09-9ff3-188b-af3a0067df69",
-    "ts": "2026-12-05T20:52:54.150Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "c8495e8b-d6fc-7928-525c-b618ada3f6a6",
-    "ts": "2026-12-05T20:51:23.919Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
