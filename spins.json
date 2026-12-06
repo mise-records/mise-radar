@@ -1,5 +1,40 @@
 [
   {
+    "id": "949270ba-49a0-1157-4c85-c1f7c26a0010",
+    "ts": "2026-12-06T05:23:45.630Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "33b38907-7dad-df76-cd31-895cfe5878a3",
+    "ts": "2026-12-06T05:22:56.074Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "4ffbe40d-5bf9-cd22-82b5-c7529e25858d",
+    "ts": "2026-12-06T05:22:11.967Z",
+    "ch": "attitudefranco",
+    "artists": "Steel Bridges",
+    "title": "Le Train"
+  },
+  {
+    "id": "72914241-4d7f-3cad-1f48-9e18b4171f9d",
+    "ts": "2026-12-06T05:20:23.195Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Vasectomia"
+  },
+  {
+    "id": "4c98fb76-c5d5-66d2-c3db-42c903dfa28a",
+    "ts": "2026-12-06T05:20:22.458Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
     "id": "735a1600-746d-b457-65a7-7eb4891011ae",
     "ts": "2026-12-06T05:18:51.585Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamakazi",
     "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "95846342-01fc-9425-8ab7-0de0c949d797",
-    "ts": "2026-12-05T09:43:14.528Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "34889f4d-16c1-2662-f17f-534107eaf153",
-    "ts": "2026-12-05T09:42:18.134Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
-  },
-  {
-    "id": "8905d2cd-70a6-e4c4-ab54-7887261d89a1",
-    "ts": "2026-12-05T09:40:43.256Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "b4d38afb-f815-7f6e-d3e5-1bda24263cd3",
-    "ts": "2026-12-05T09:40:38.046Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "f230f064-c150-27c3-7377-e13cc5838a27",
-    "ts": "2026-12-05T09:39:09.840Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
   }
 ]
