@@ -1,5 +1,47 @@
 [
   {
+    "id": "b5e04639-3252-55fa-de83-9ad429f785cc",
+    "ts": "2026-12-06T20:48:34.460Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "ee39e57b-ac79-0e50-2885-70fd784b87bb",
+    "ts": "2026-12-06T20:48:16.187Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "a85e475b-72aa-6bd4-b77a-1643b6a20f75",
+    "ts": "2026-12-06T20:47:53.468Z",
+    "ch": "attitudefranco",
+    "artists": "Celeste Levis",
+    "title": "Chante Noel"
+  },
+  {
+    "id": "eba5ae6e-69dd-60e5-fa8d-79840837c6f8",
+    "ts": "2026-12-06T20:44:58.683Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "ed96ebda-734a-8dfb-1401-748e2d724fdf",
+    "ts": "2026-12-06T20:44:44.479Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "49373217-a434-d483-9b27-064617d08ddf",
+    "ts": "2026-12-06T20:44:25.841Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
     "id": "a62e6ce9-c077-9f35-0026-0b0aa788d55e",
     "ts": "2026-12-06T20:42:00.447Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "MJE Cassettes",
     "title": "Un mirage"
-  },
-  {
-    "id": "92ab2e92-524a-7ff8-cee5-e2fc3c015ca6",
-    "ts": "2026-12-06T01:59:21.348Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "8c4f6cfc-c86f-e586-3dc5-e157f4d6cd0b",
-    "ts": "2026-12-06T01:57:37.066Z",
-    "ch": "attitudefranco",
-    "artists": "Chloe Leclerc",
-    "title": "Decembre"
-  },
-  {
-    "id": "a531dfdc-d538-d42d-9dea-085babeb8ab4",
-    "ts": "2026-12-06T01:56:11.769Z",
-    "ch": "influencefranco",
-    "artists": "Qualite Motel",
-    "title": "Didgeridoo (avec Simon Proulx)"
-  },
-  {
-    "id": "117600b6-3df4-5d7f-ac5b-d52ed5ae49b8",
-    "ts": "2026-12-06T01:54:52.105Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "9eaa3d87-72d0-dca4-f6e8-550817a4559d",
-    "ts": "2026-12-06T01:53:53.485Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "8930fca4-023d-3ca6-7fbe-d46cda9a8f50",
-    "ts": "2026-12-06T01:53:08.926Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Kawasaki"
   }
 ]
