@@ -1,5 +1,47 @@
 [
   {
+    "id": "a7bdeef8-55dd-e2cf-106d-0909a353eb4e",
+    "ts": "2026-12-06T10:13:41.906Z",
+    "ch": "attitudefranco",
+    "artists": "Douance",
+    "title": "Tranquillité I"
+  },
+  {
+    "id": "e4c49ecc-07d1-6ffb-f9fb-0aff101e64ff",
+    "ts": "2026-12-06T10:13:01.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Atomes",
+    "title": "Michelle (1967)"
+  },
+  {
+    "id": "8ae8f133-751e-5f6e-8ddc-df62458f6586",
+    "ts": "2026-12-06T10:12:54.734Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Noir Eden"
+  },
+  {
+    "id": "5fe6252a-1d60-d9df-a6f0-3e3776311168",
+    "ts": "2026-12-06T10:10:34.252Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "a1912225-3d5d-57bf-113b-9e06b20a9971",
+    "ts": "2026-12-06T10:10:23.227Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "d12d400a-e07c-bf93-e310-42f43895d019",
+    "ts": "2026-12-06T10:09:19.226Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
     "id": "883cdbac-041c-fb8f-459a-28e2e58d25ac",
     "ts": "2026-12-06T10:08:13.069Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "b53ef703-3763-facc-351c-8ce81a062b06",
-    "ts": "2026-12-05T14:36:22.223Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
-  },
-  {
-    "id": "4d64dad1-a8ee-42f5-4a47-d81be56fc87a",
-    "ts": "2026-12-05T14:36:04.993Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Je m'en Christmas"
-  },
-  {
-    "id": "0246ce25-dabc-a94c-da0a-441b958ac26c",
-    "ts": "2026-12-05T14:34:56.610Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "59a9398c-3749-1248-c4d5-78b37b5f3036",
-    "ts": "2026-12-05T14:32:57.861Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Feat. Sarahmée, Souldia",
-    "title": "Epitaphe"
-  },
-  {
-    "id": "5356a319-06b0-5484-19fe-52742c2d3f6f",
-    "ts": "2026-12-05T14:31:43.194Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "00ef8fd0-8523-8d66-6e01-9e2c5a72bf8a",
-    "ts": "2026-12-05T14:31:35.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Et si tu n'existais pas (1975)"
   }
 ]
