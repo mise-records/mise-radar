@@ -1,5 +1,26 @@
 [
   {
+    "id": "03b72b71-6e59-07d0-5c7d-9b4b6d0e4655",
+    "ts": "2026-12-06T13:02:18.872Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "b422176d-8a32-2e41-fba6-edca9e14a247",
+    "ts": "2026-12-06T13:01:52.072Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "2ed677d4-1cae-ee28-2ef8-0976d590442c",
+    "ts": "2026-12-06T13:01:06.860Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
     "id": "e20c69fc-b7f8-522b-6be0-aa6ace0caafc",
     "ts": "2026-12-06T12:58:49.441Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "580c6402-38e3-45ed-6635-472b0fd73641",
-    "ts": "2026-12-05T17:27:43.163Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "5639e5ed-be69-ba3f-c6ff-b6ab03c44bec",
-    "ts": "2026-12-05T17:25:43.902Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "04e74bba-5f47-4d28-61b3-5597eb6cddcf",
-    "ts": "2026-12-05T17:24:13.594Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
   }
 ]
