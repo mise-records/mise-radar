@@ -1,5 +1,40 @@
 [
   {
+    "id": "957ab57c-0025-6a47-2c2e-bb4695853b0e",
+    "ts": "2026-12-07T16:37:50.291Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "2b21ff3e-c736-e375-a4c5-86c35afcff80",
+    "ts": "2026-12-07T16:37:00.496Z",
+    "ch": "attitudefranco",
+    "artists": "Elia Laure",
+    "title": "Ca sent Noel"
+  },
+  {
+    "id": "a8470eae-522e-e6a4-7ea8-6ee112c39503",
+    "ts": "2026-12-07T16:36:46.507Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "4b4b2885-721c-f288-ae8d-e3fcb809aa63",
+    "ts": "2026-12-07T16:34:59.754Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "034f0697-8732-8c9b-ea67-1b1289097d27",
+    "ts": "2026-12-07T16:33:39.953Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
     "id": "14abd58b-6ee1-2ae4-d826-770143d8affd",
     "ts": "2026-12-07T16:33:23.873Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Ghir hak"
-  },
-  {
-    "id": "19aa302b-d3b4-93aa-fd8d-99a32468089b",
-    "ts": "2026-12-06T20:58:23.269Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Revolution (la Chanson)"
-  },
-  {
-    "id": "a8a6fa00-b698-b67a-d353-b9745206bff3",
-    "ts": "2026-12-06T20:58:15.627Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "9033745a-1802-3dfc-75bb-760ae0387dd8",
-    "ts": "2026-12-06T20:57:01.455Z",
-    "ch": "influencefranco",
-    "artists": "Litige",
-    "title": "Tu dates"
-  },
-  {
-    "id": "3bd11d60-f6da-84c8-5356-d9ec72071f8e",
-    "ts": "2026-12-06T20:56:32.386Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "9eb76c0c-8d9c-5e4e-44ec-dedd03796053",
-    "ts": "2026-12-06T20:55:04.613Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
   }
 ]
