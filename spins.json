@@ -1,5 +1,40 @@
 [
   {
+    "id": "32392e3b-312b-3a2b-3ec9-809ffc8c13af",
+    "ts": "2026-12-07T08:43:40.685Z",
+    "ch": "attitudefranco",
+    "artists": "Benjamin Biolay",
+    "title": "Ecran total"
+  },
+  {
+    "id": "7e64e174-714f-7598-fe38-55a1ca05be84",
+    "ts": "2026-12-07T08:43:05.372Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Laisse Moi"
+  },
+  {
+    "id": "ac905bbc-4fc6-fffa-5dd9-f0c1661b8c7f",
+    "ts": "2026-12-07T08:42:20.087Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Echappe belle (1994)"
+  },
+  {
+    "id": "85b80021-9056-8a12-73c6-0baf780df20d",
+    "ts": "2026-12-07T08:40:31.285Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "6a26448a-a794-a66b-a75a-9f2ed047053b",
+    "ts": "2026-12-07T08:40:19.471Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "de465661-9f1e-e575-4d27-8bd055194d13",
     "ts": "2026-12-07T08:38:22.308Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maryse Letarte",
     "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "b422176d-8a32-2e41-fba6-edca9e14a247",
-    "ts": "2026-12-06T13:01:52.072Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "2ed677d4-1cae-ee28-2ef8-0976d590442c",
-    "ts": "2026-12-06T13:01:06.860Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "e20c69fc-b7f8-522b-6be0-aa6ace0caafc",
-    "ts": "2026-12-06T12:58:49.441Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Katrine Sansregret",
-    "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "e280675e-5e01-b9d0-1589-b220040b21d0",
-    "ts": "2026-12-06T12:58:32.559Z",
-    "ch": "attitudefranco",
-    "artists": "La Fonte",
-    "title": "Laissez-moi dormir"
-  },
-  {
-    "id": "c43decbe-399f-05c7-1600-32defd850ff7",
-    "ts": "2026-12-06T12:57:48.962Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
