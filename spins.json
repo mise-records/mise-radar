@@ -1,5 +1,47 @@
 [
   {
+    "id": "b3a734f3-7324-2866-bbf7-3ad3235a8f90",
+    "ts": "2026-12-07T10:19:11.710Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "M'a vivre avec toi (2000)"
+  },
+  {
+    "id": "21941536-3bc4-a3b8-3285-9fda80f7c34a",
+    "ts": "2026-12-07T10:18:28.891Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "ad7afbb1-3b9a-974e-fc4d-fbcb02242644",
+    "ts": "2026-12-07T10:16:50.225Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
+    "id": "ea899bb9-cd8d-e4d0-2722-80ea9d98d1a1",
+    "ts": "2026-12-07T10:16:49.967Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "9ef16032-76ab-659f-9a88-e4831c3df5c3",
+    "ts": "2026-12-07T10:15:46.735Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "e946d004-c99a-2981-6231-8d211c599dfb",
+    "ts": "2026-12-07T10:13:50.749Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "ee9ebabe-0ece-37e2-1ef0-f55beda70c0e",
     "ts": "2026-12-07T10:12:55.398Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "9accbc53-419e-37ce-95f7-0770695b20fc",
-    "ts": "2026-12-06T14:36:50.150Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "835a1b73-b0ef-7a74-2627-4c24802cd2ff",
-    "ts": "2026-12-06T14:36:08.717Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "53135f93-73d3-b09b-2e6f-19af771c130f",
-    "ts": "2026-12-06T14:35:32.928Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "58996648-2e01-b318-4717-9e4279bf6520",
-    "ts": "2026-12-06T14:33:58.875Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Decembre"
-  },
-  {
-    "id": "fb395224-be83-d58e-7b34-6ade239f2153",
-    "ts": "2026-12-06T14:31:55.677Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
-  },
-  {
-    "id": "e7a0bc86-23f6-4e0f-7c62-c5d2e68723f4",
-    "ts": "2026-12-06T14:31:42.788Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
   }
 ]
