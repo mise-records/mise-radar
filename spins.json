@@ -1,5 +1,19 @@
 [
   {
+    "id": "16c3eb98-2711-3c14-0d41-cb50462e5ab7",
+    "ts": "2026-12-07T07:17:28.748Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "e7b7f377-b819-2086-fe0f-9f55b686fda0",
+    "ts": "2026-12-07T07:16:18.238Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "c689f310-05cb-eb7b-39c9-1dc09edaa797",
     "ts": "2026-12-07T07:14:25.394Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "bdfa6322-aabb-bd1f-5d9e-8c98a24eaf1d",
-    "ts": "2026-12-06T11:38:53.712Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "740ab584-e9b6-caef-ab59-5eeef9785cdf",
-    "ts": "2026-12-06T11:37:06.025Z",
-    "ch": "attitudefranco",
-    "artists": "Forêt Marine",
-    "title": "Je construis mon château"
   }
 ]
