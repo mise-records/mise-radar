@@ -1,5 +1,33 @@
 [
   {
+    "id": "b23b192b-e081-e7ff-93d2-adb2bfb6bba4",
+    "ts": "2026-12-07T11:03:11.041Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "f725aee6-35f9-3815-2a7f-89baae55ecb2",
+    "ts": "2026-12-07T11:02:56.866Z",
+    "ch": "influencefranco",
+    "artists": "Wahlee Ft Baxter Dexter",
+    "title": "Cheat Code"
+  },
+  {
+    "id": "ee798586-aa41-3c31-a55a-9e56caafc651",
+    "ts": "2026-12-07T11:00:24.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "7fd9c4b9-02ca-df1a-01f4-a297ec81de07",
+    "ts": "2026-12-07T10:59:58.813Z",
+    "ch": "attitudefranco",
+    "artists": "Nik Segoya",
+    "title": "Me Sauver"
+  },
+  {
     "id": "d2a3421a-6762-5629-b94d-2dc26d9c100a",
     "ts": "2026-12-07T10:59:38.343Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Redge Olibrice & Allen B.",
     "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "fa19485c-44ae-ca75-da03-a01570168622",
-    "ts": "2026-12-06T15:22:23.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Baby Carni Bird"
-  },
-  {
-    "id": "b9f74713-0f92-817b-d968-cd4183f8c0fa",
-    "ts": "2026-12-06T15:21:51.385Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "8a46df3c-8f78-8d95-4838-6ecdc68dbc3e",
-    "ts": "2026-12-06T15:21:04.048Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "56d7eda6-72c9-a996-759c-4ef41b770597",
-    "ts": "2026-12-06T15:19:23.368Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres Petra",
-    "title": "Mes Chums De Boys"
   }
 ]
