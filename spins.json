@@ -1,5 +1,33 @@
 [
   {
+    "id": "bcfe5cc1-531a-2610-6fae-3a2cc86c9619",
+    "ts": "2026-12-07T10:28:06.275Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "61516fad-e372-5e68-d7f7-883e89d8d236",
+    "ts": "2026-12-07T10:25:58.739Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
+    "id": "b9e87333-e5e2-fba0-4e62-746600f15656",
+    "ts": "2026-12-07T10:25:38.262Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Seulement qu'une aventure (1985)"
+  },
+  {
+    "id": "fdce50df-4a63-2878-d930-0f0d0fc1f1a2",
+    "ts": "2026-12-07T10:24:51.980Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Sultans",
+    "title": "La poupee qui fait non (1966)"
+  },
+  {
     "id": "6477ac87-0811-1193-4a10-e6ecb1f4ca11",
     "ts": "2026-12-07T10:23:02.785Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Che_nous, D-Track & KNLO",
     "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "eac1e3cd-d5e2-ea1d-79e6-ee17128fb1e5",
-    "ts": "2026-12-06T14:44:43.223Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "c389e8f2-d13b-c125-c44b-5c3dbf8708f7",
-    "ts": "2026-12-06T14:42:53.215Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "bd3a255e-6a49-b163-db31-1c24da16361a",
-    "ts": "2026-12-06T14:42:26.967Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "69227c01-7956-d390-5f5b-80880327ec87",
-    "ts": "2026-12-06T14:41:50.458Z",
-    "ch": "lestubesfranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
   }
 ]
