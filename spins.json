@@ -1,5 +1,26 @@
 [
   {
+    "id": "1766b88b-a0c1-b58a-9d04-d31faa2c16f4",
+    "ts": "2026-12-07T04:32:55.798Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Venus du Mile-End (2010)"
+  },
+  {
+    "id": "cbdd2fc1-79a9-04d3-70c6-48464e99a35b",
+    "ts": "2026-12-07T04:32:40.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "fd754440-39b3-9053-0423-095bfe508040",
+    "ts": "2026-12-07T04:31:45.528Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "Tequila"
+  },
+  {
     "id": "4516a79a-2d40-2876-076d-fff564dec3c5",
     "ts": "2026-12-07T04:29:48.783Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "c2a32e7d-a2f8-bf2d-73e7-789bdb690e80",
-    "ts": "2026-12-06T08:52:23.916Z",
-    "ch": "influencefranco",
-    "artists": "Catherine Jeanne-D'Arc",
-    "title": "Je ne veux pas"
-  },
-  {
-    "id": "fe6daf21-3f26-f352-77fb-55c02e9dde88",
-    "ts": "2026-12-06T08:50:43.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "10e4b82e-3ace-f0cb-3f1a-d9f97a1169e2",
-    "ts": "2026-12-06T08:50:33.779Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
   }
 ]
