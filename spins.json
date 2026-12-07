@@ -1,5 +1,26 @@
 [
   {
+    "id": "2c8b76cc-d953-0936-31f7-b0608fb61027",
+    "ts": "2026-12-07T00:28:30.036Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "The frog song (1976)"
+  },
+  {
+    "id": "eea45c88-d278-8047-a0d2-5d7a3d929644",
+    "ts": "2026-12-07T00:27:33.259Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "On est toute pareils (feat. King Melrose, Marc Dupré)"
+  },
+  {
+    "id": "74e274c5-8899-81b3-3c49-4e8f043f027d",
+    "ts": "2026-12-07T00:25:40.589Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
     "id": "bb0527f1-d646-f3fb-0b44-1fc0b197c8e1",
     "ts": "2026-12-07T00:24:46.633Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Joe Dassin",
     "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "7b742205-578f-ae56-b17b-5f6be949911d",
-    "ts": "2026-12-06T05:36:34.517Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "Tu dis rien"
-  },
-  {
-    "id": "6a8c9db5-9efa-ec9c-bc2d-0652014775f4",
-    "ts": "2026-12-06T05:35:46.417Z",
-    "ch": "influencefranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "254b4055-9243-1bde-f22b-22475a77754e",
-    "ts": "2026-12-06T05:33:20.173Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
   }
 ]
