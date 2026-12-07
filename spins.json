@@ -1,5 +1,47 @@
 [
   {
+    "id": "b913bd58-dcec-646c-c587-0dcf7081cabe",
+    "ts": "2026-12-07T17:59:34.163Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "8caa0f0e-b374-f27d-f52b-2ab39a5be60b",
+    "ts": "2026-12-07T17:59:13.508Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "9f65270e-d4ef-c10a-cdc6-f896c3ad5919",
+    "ts": "2026-12-07T17:57:42.126Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "733b838d-82c0-c44d-cd2b-fa328695b3f3",
+    "ts": "2026-12-07T17:56:56.826Z",
+    "ch": "influencefranco",
+    "artists": "Jace",
+    "title": "Noel dans l'pickup"
+  },
+  {
+    "id": "83bffa85-cd90-7929-c4a8-bb119e3ea458",
+    "ts": "2026-12-07T17:55:08.099Z",
+    "ch": "attitudefranco",
+    "artists": "Laure Herno",
+    "title": "De toutes les couleurs"
+  },
+  {
+    "id": "734ecb57-503c-5e2a-2bdc-8b893561b6ff",
+    "ts": "2026-12-07T17:54:55.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
     "id": "304bee4c-0f16-2c78-a771-7851166d60f7",
     "ts": "2026-12-07T17:53:08.692Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Je chante comme un coyote (1978)"
-  },
-  {
-    "id": "71f91862-dc19-9de4-9c39-8b0a1abce83d",
-    "ts": "2026-12-06T22:24:18.801Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Avant de me dire adieu (1964)"
-  },
-  {
-    "id": "573e4c10-5a64-a9c2-f73e-fa53b30b97d7",
-    "ts": "2026-12-06T22:23:14.154Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "a8276b30-fbd4-3c1e-63f3-a5351188acf7",
-    "ts": "2026-12-06T22:22:19.140Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "494322ce-016d-05df-3806-2371691a9587",
-    "ts": "2026-12-06T22:19:23.840Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "775f8c4f-69d2-55a8-fe2d-27272153401d",
-    "ts": "2026-12-06T22:18:26.001Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "7d7e8186-aedd-bb12-960b-49e5f7239147",
-    "ts": "2026-12-06T22:16:54.118Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
