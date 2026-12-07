@@ -1,5 +1,47 @@
 [
   {
+    "id": "86ba94f1-2373-62a5-c920-9b8c34512c90",
+    "ts": "2026-12-07T05:18:58.160Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "cb80ed60-77af-d4bc-d42a-d44b0b0ce2b6",
+    "ts": "2026-12-07T05:18:24.900Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "7509734b-c0cf-4168-75b9-0f25fda7db8f",
+    "ts": "2026-12-07T05:18:04.911Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Golden Age"
+  },
+  {
+    "id": "71c4d2d1-d00f-47f4-565e-7c20ffe6d0f9",
+    "ts": "2026-12-07T05:15:41.938Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur (feat. Standard Emmanuel)",
+    "title": "A la rencontre de Barbara"
+  },
+  {
+    "id": "f10fcf56-d105-2b8b-002e-4aba6e14191d",
+    "ts": "2026-12-07T05:15:21.436Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "0fd86aea-e639-82c3-6512-33cebcd80189",
+    "ts": "2026-12-07T05:14:45.066Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "Mutation"
+  },
+  {
     "id": "1f4c0c6f-1396-2d65-80ac-076634415158",
     "ts": "2026-12-07T05:13:14.432Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jimmy Hunt",
     "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "41f9ccc7-661c-2489-1350-783e8e01ea48",
-    "ts": "2026-12-06T09:39:00.627Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "6bbdf2df-7d51-1b68-6b64-3f14967b2e09",
-    "ts": "2026-12-06T09:37:00.770Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "5e0fe22c-777b-4863-1778-bcf8439d212f",
-    "ts": "2026-12-06T09:36:21.428Z",
-    "ch": "attitudefranco",
-    "artists": "Arielle Soucy",
-    "title": "Trois anges"
-  },
-  {
-    "id": "8b19640f-7d2a-b88d-b6ea-2d181ef5ee3c",
-    "ts": "2026-12-06T09:35:31.853Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "b47d83f5-a9db-24b6-d872-317d091b88b6",
-    "ts": "2026-12-06T09:34:42.301Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "6391843e-3c24-f7b4-d8df-58944d824d4d",
-    "ts": "2026-12-06T09:33:38.660Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
   }
 ]
