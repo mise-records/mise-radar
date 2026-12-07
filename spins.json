@@ -1,5 +1,26 @@
 [
   {
+    "id": "8d52b80b-2739-6283-9e88-70e3b9357b3b",
+    "ts": "2026-12-07T01:48:04.879Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Cowgirl (Feat. Mitsou)"
+  },
+  {
+    "id": "bb96399f-02dd-08dc-ee01-adfe257ea6ad",
+    "ts": "2026-12-07T01:45:15.071Z",
+    "ch": "influencefranco",
+    "artists": "Christa Maria",
+    "title": "Le Cri"
+  },
+  {
+    "id": "9335eeab-e564-c539-6765-a0646893cc02",
+    "ts": "2026-12-07T01:44:16.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "889e42dd-2483-31d3-890d-f042e94d1f18",
     "ts": "2026-12-07T01:43:20.812Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sam & The Terrible News",
     "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "61f87aaf-50e3-b6b2-d360-3d13b79a799c",
-    "ts": "2026-12-06T06:26:58.781Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "50031ff7-83a2-33c5-a067-91c81a7fb334",
-    "ts": "2026-12-06T06:26:52.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
-  },
-  {
-    "id": "2d6ff847-2b64-efcf-7daf-cd9924ab94eb",
-    "ts": "2026-12-06T06:26:33.856Z",
-    "ch": "attitudefranco",
-    "artists": "Miels",
-    "title": "Barracuda"
   }
 ]
