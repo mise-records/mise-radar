@@ -1,5 +1,26 @@
 [
   {
+    "id": "13acf350-0159-c44e-14da-d53990609587",
+    "ts": "2026-12-07T02:43:31.917Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Avec classe (2002)"
+  },
+  {
+    "id": "9fd869a4-c39e-c1ef-35cd-7c4c509ba2a4",
+    "ts": "2026-12-07T02:41:32.475Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
+    "id": "afdd6731-b4b0-5705-17fa-a62b98418594",
+    "ts": "2026-12-07T02:41:08.081Z",
+    "ch": "influencefranco",
+    "artists": "Sens Uniq",
+    "title": "Demain"
+  },
+  {
     "id": "5fbbc0de-7408-59d0-92c1-eb225750556b",
     "ts": "2026-12-07T02:38:42.493Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "21dbe146-cf97-f71d-7f60-af88f2cf334f",
-    "ts": "2026-12-06T07:08:55.760Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
-  },
-  {
-    "id": "2e938573-c681-ddc0-178d-07e92b03196c",
-    "ts": "2026-12-06T07:06:39.211Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "1e6b10f7-fea2-3f4e-59e1-cf2c30eb1c9f",
-    "ts": "2026-12-06T07:06:32.772Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
   }
 ]
