@@ -1,5 +1,19 @@
 [
   {
+    "id": "7a6ff097-3b04-4c42-ac78-bc203e5d405c",
+    "ts": "2026-12-07T01:37:13.874Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Chaussee"
+  },
+  {
+    "id": "8cbc58e5-81f4-23a4-763d-e687672f83d4",
+    "ts": "2026-12-07T01:36:59.226Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Dery",
+    "title": "Le monde est rendu peace"
+  },
+  {
     "id": "cab2e303-3577-99b9-473c-8de63969c28a",
     "ts": "2026-12-07T01:34:49.817Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Le Carcajou",
     "title": "Et demain sera comme hier"
-  },
-  {
-    "id": "6a4cc009-2ec0-07d8-e97d-c14201d403a8",
-    "ts": "2026-12-06T06:21:50.403Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Laisse Moi"
-  },
-  {
-    "id": "66ce2d2e-89f2-7900-3fe1-8d8ec717fcf6",
-    "ts": "2026-12-06T06:20:06.922Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
   }
 ]
