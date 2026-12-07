@@ -1,5 +1,75 @@
 [
   {
+    "id": "787bcf45-f987-453d-fe35-7cf9ce1cd3bb",
+    "ts": "2026-12-07T15:19:12.182Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "8d57a320-2c34-9a0d-13d3-20b245c9a4d9",
+    "ts": "2026-12-07T15:17:34.950Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le spaghetti de papa (1999)"
+  },
+  {
+    "id": "74349f93-765a-5228-f620-2dac7d0a53f0",
+    "ts": "2026-12-07T15:17:10.982Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "84cb2fe7-ae88-ceb2-9399-9724cf31e028",
+    "ts": "2026-12-07T15:16:34.388Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "7d491978-b72a-0e98-cb78-be1a548a25f2",
+    "ts": "2026-12-07T15:13:47.339Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
+    "id": "93f403aa-a279-76ea-7079-a7fb610e926f",
+    "ts": "2026-12-07T15:13:41.178Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "c2216691-fb59-519d-ea76-5b9af6e56aad",
+    "ts": "2026-12-07T15:13:10.876Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "26dce84c-aab9-70e0-ec9b-eb0a25d1a76b",
+    "ts": "2026-12-07T15:10:57.863Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "6cb4e4d0-2b42-5ab6-b4c2-de6f87e60fdd",
+    "ts": "2026-12-07T15:10:06.883Z",
+    "ch": "influencefranco",
+    "artists": "Naisha Azor",
+    "title": "Bye Bye"
+  },
+  {
+    "id": "b9b2ab14-dd84-8075-fda1-b52cadb37d37",
+    "ts": "2026-12-07T15:09:59.478Z",
+    "ch": "attitudefranco",
+    "artists": "Djou",
+    "title": "Immobile"
+  },
+  {
     "id": "e32743ce-84ff-959f-8318-de95c77f24b1",
     "ts": "2026-12-07T15:07:00.182Z",
     "ch": "lestubesfranco",
@@ -6928,75 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jimmy Hunt",
     "title": "Everything crash"
-  },
-  {
-    "id": "2a232442-9d86-2ff3-cfca-bb0ba033c580",
-    "ts": "2026-12-06T19:44:37.042Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "c26e46c6-7a99-3a85-4d83-302a92382e78",
-    "ts": "2026-12-06T19:42:16.436Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "affdb3a7-4b1d-ce86-de60-da8c5522629c",
-    "ts": "2026-12-06T19:40:58.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "130367b5-c5e5-15e3-9b89-f91e924699cc",
-    "ts": "2026-12-06T19:39:54.097Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "ea369e2f-d23a-5a5e-7475-95d938e06ea4",
-    "ts": "2026-12-06T19:38:24.186Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "42e62abf-acd1-659b-3fd3-f90d25edbe3e",
-    "ts": "2026-12-06T19:38:03.925Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "f3bc3a42-d844-a88f-0c78-4734315cba8e",
-    "ts": "2026-12-06T19:36:11.305Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "388f4759-182a-2297-9d6b-b87f2e5cbb0e",
-    "ts": "2026-12-06T19:35:18.352Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "786df399-b467-9fef-9f5e-8482d483da34",
-    "ts": "2026-12-06T19:33:20.208Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "0db00231-27af-0ff8-c2b3-fafa2127d058",
-    "ts": "2026-12-06T19:32:56.664Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
