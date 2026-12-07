@@ -1,5 +1,26 @@
 [
   {
+    "id": "f77517a1-3309-41cd-a3db-e50461642ea1",
+    "ts": "2026-12-07T12:03:41.189Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
+    "id": "cb9f1a7d-8c15-e0ef-9118-1f7d7c4214b8",
+    "ts": "2026-12-07T12:02:36.763Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "105df776-ec29-71a7-44d1-563a73008c40",
+    "ts": "2026-12-07T12:01:30.680Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
     "id": "b70699be-b171-42a0-b083-1343ef2b2e1e",
     "ts": "2026-12-07T12:00:07.002Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Ma generation (1990)"
-  },
-  {
-    "id": "724574f9-31bd-dfa0-2837-5fe0d561f1f3",
-    "ts": "2026-12-06T16:28:44.483Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "En berne (2002)"
-  },
-  {
-    "id": "2880a1c5-c4f2-7ea4-a371-fddc9ef39651",
-    "ts": "2026-12-06T16:26:25.405Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "aee643cc-b13c-d8dd-64cd-e08c6f33775e",
-    "ts": "2026-12-06T16:25:37.990Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
   }
 ]
