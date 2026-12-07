@@ -1,5 +1,40 @@
 [
   {
+    "id": "19c6e46b-4307-7c39-ccdf-fc5aed66f1e9",
+    "ts": "2026-12-07T20:02:55.350Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Willie"
+  },
+  {
+    "id": "e3c8303e-9ca0-7b5f-8e04-9b9187e27e32",
+    "ts": "2026-12-07T20:02:02.368Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "J'ai vu maman embrasser le Pere Noel"
+  },
+  {
+    "id": "d954f6dc-9eeb-07d7-9bb2-6472d6c75582",
+    "ts": "2026-12-07T20:01:53.022Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
+    "id": "fd3a7ba3-4f27-f82f-917c-fcb240061725",
+    "ts": "2026-12-07T20:00:08.583Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "1dae6da1-9e2f-b4ae-7bea-4c61f02819f0",
+    "ts": "2026-12-07T19:58:39.207Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
     "id": "7a70310c-bce7-c6d8-d5a1-6b6fba52aeea",
     "ts": "2026-12-07T19:58:13.512Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Call girl (1983)"
-  },
-  {
-    "id": "3b3c95f9-5e77-04c0-34ee-36be746661c7",
-    "ts": "2026-12-07T00:37:55.724Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "a64983ae-e266-0d1d-c090-f7d28b0acb5f",
-    "ts": "2026-12-07T00:35:14.062Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "0f2e43e6-d6e6-b22c-f982-ae5deefa46d6",
-    "ts": "2026-12-07T00:34:04.575Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "a949c379-ab47-5576-59e0-a191dacc206e",
-    "ts": "2026-12-07T00:30:52.292Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Elaine Thibert",
-    "title": "Vive Le Vent - Un Jour Noel"
-  },
-  {
-    "id": "bdde4c84-b9e8-b16e-4ffc-589bdebedc63",
-    "ts": "2026-12-07T00:30:49.744Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "J'etais bien etonne (1980)"
   }
 ]
