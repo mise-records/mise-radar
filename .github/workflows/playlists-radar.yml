@@ -1,0 +1,72 @@
+name: playlists-radar
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - watch.json
+permissions:
+  contents: write
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: poll
+        run: |
+          python3 - <<'PY'
+          import re, json, subprocess, datetime, os, sys, unicodedata
+          UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
+          now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
+          def slug(s):
+              s = unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode()
+              return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+          def get(u):
+              return subprocess.run(['curl', '-sfL', '-m', '40', '-A', UA, u], capture_output=True, text=True, check=True).stdout
+          watch = json.load(open('watch.json'))
+          state = json.load(open('playlists-state.json')) if os.path.exists('playlists-state.json') else {}
+          ns = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
+          ids = {x['id'] for x in ns}
+          dead = False
+          for pl in watch['playlists']:
+              st = state.setdefault(pl['id'], {'hits': []})
+              try:
+                  html = get('https://open.spotify.com/embed/playlist/' + pl['id'])
+                  uris = set(re.findall(r'spotify:track:([A-Za-z0-9]{22})', html))
+              except Exception as e:
+                  print(pl['name'], 'ECHEC', e)
+                  uris = set()
+              st['name'] = pl['name']; st['checked'] = now; st['n'] = len(uris)
+              if not uris:
+                  print(pl['name'], 'AUCUN TITRE LU (page changee ou bloquee)')
+                  dead = True
+                  continue
+              if len(uris) >= 100:
+                  print(pl['name'], 'ATTENTION: plafond de 100 titres de la page embed, la fin de liste peut manquer')
+              for t in watch['tracks']:
+                  found = t['id'] in uris
+                  was = t['id'] in st['hits']
+                  if found and not was:
+                      st['hits'].append(t['id'])
+                      eid = 'pl-' + pl['id'] + '-' + t['id']
+                      if eid not in ids:
+                          ns.append({'id': eid, 'ts': now, 'ch': 'playlist-' + slug(pl['name']), 'artists': t['artists'], 'title': t['title']})
+                      print('NOUVEAU:', t['title'], 'dans', pl['name'])
+                  elif was and not found:
+                      st['hits'].remove(t['id'])
+                      print('RETIRE:', t['title'], 'de', pl['name'])
+              print(pl['name'], len(uris), 'titres lus')
+          ns = sorted(ns, key=lambda x: x['ts'], reverse=True)[:3000]
+          json.dump(ns, open('nouveaux-sons.json', 'w'), ensure_ascii=False)
+          json.dump(state, open('playlists-state.json', 'w'), ensure_ascii=False, indent=1)
+          open('dead.flag', 'w').write('1' if dead else '0')
+          PY
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          git add nouveaux-sons.json playlists-state.json
+          if ! git diff --cached --quiet; then
+            git commit -m playlists
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 8; done
+          fi
+          [ "$(cat dead.flag)" = "0" ]
