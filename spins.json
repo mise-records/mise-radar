@@ -1,5 +1,26 @@
 [
   {
+    "id": "0c1e912e-c964-fdd1-284b-c1f838754597",
+    "ts": "2026-12-07T10:52:52.978Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "5ba29f55-6bdb-6a22-35f7-2005e286b075",
+    "ts": "2026-12-07T10:51:12.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "3d960dbb-abba-0da5-a925-92e65f4b5b11",
+    "ts": "2026-12-07T10:50:51.761Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
     "id": "c739d77c-3eb0-eb86-e87c-80889ad37332",
     "ts": "2026-12-07T10:48:57.119Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Flora Luna",
     "title": "Trop peu trop tard"
-  },
-  {
-    "id": "67e4b8fc-e988-7b60-092a-4cb7e98b6bdc",
-    "ts": "2026-12-06T15:09:53.686Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "efac3af3-0f74-8054-42fc-62437bad7a1e",
-    "ts": "2026-12-06T15:08:47.307Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "60787f48-3ac2-917e-07b0-df1804961c0f",
-    "ts": "2026-12-06T15:08:32.061Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
