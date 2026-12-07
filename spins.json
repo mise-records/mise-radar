@@ -1,5 +1,26 @@
 [
   {
+    "id": "fe69e0ad-6795-7869-a4d3-d9d05cc22f2a",
+    "ts": "2026-12-07T13:12:23.599Z",
+    "ch": "influencefranco",
+    "artists": "THA DUNDUNZ INFAMOUS",
+    "title": "Navette"
+  },
+  {
+    "id": "8005996a-4b17-caf9-cdb5-e19e1b952675",
+    "ts": "2026-12-07T13:12:10.466Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "fa58d643-c56e-6a7c-fbe5-3d83f8f8b45c",
+    "ts": "2026-12-07T13:11:07.466Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
     "id": "0e0d2307-f12d-94e7-33b2-109cf2dfc170",
     "ts": "2026-12-07T13:09:01.071Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "ae3c654b-b96b-0773-51d9-8727c82b2d14",
-    "ts": "2026-12-06T17:36:40.909Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "f4a40700-f141-dc7d-549e-8ded19b4b833",
-    "ts": "2026-12-06T17:34:44.428Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "3ab07d03-a88a-1fa1-04bc-43886df3eceb",
-    "ts": "2026-12-06T17:33:33.238Z",
-    "ch": "attitudefranco",
-    "artists": "Nathalie Simard",
-    "title": "Marie-Noel"
   }
 ]
