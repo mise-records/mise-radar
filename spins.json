@@ -1,5 +1,26 @@
 [
   {
+    "id": "85c6918d-b9c6-e6c6-8c1a-7e486e1997fb",
+    "ts": "2026-12-07T21:39:14.043Z",
+    "ch": "influencefranco",
+    "artists": "Raffy & King Melrose",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "7723bd38-7a51-18a7-b454-abc8be7369f1",
+    "ts": "2026-12-07T21:38:33.692Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "dffa5b52-2b7d-0e9a-0b96-6e23dae0b470",
+    "ts": "2026-12-07T21:37:23.043Z",
+    "ch": "attitudefranco",
+    "artists": "Claudia Bouvette, Sophia Bel",
+    "title": "First Date (Version francaise)"
+  },
+  {
     "id": "149cfab2-69ac-fe7d-8cf4-f4f896715f81",
     "ts": "2026-12-07T21:36:08.578Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jonathan Guilbault",
     "title": "Je tombe"
-  },
-  {
-    "id": "9e5f8ba7-9e45-a03d-5d66-5ce3749733b7",
-    "ts": "2026-12-07T02:47:04.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "13acf350-0159-c44e-14da-d53990609587",
-    "ts": "2026-12-07T02:43:31.917Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Avec classe (2002)"
-  },
-  {
-    "id": "9fd869a4-c39e-c1ef-35cd-7c4c509ba2a4",
-    "ts": "2026-12-07T02:41:32.475Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
   }
 ]
