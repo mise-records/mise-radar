@@ -1,5 +1,40 @@
 [
   {
+    "id": "b6ff127e-ef02-0040-b4cf-3664952a836f",
+    "ts": "2026-12-07T08:14:25.622Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "4932e79e-7c16-929c-6ca5-b97fe7534e9b",
+    "ts": "2026-12-07T08:13:30.751Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "9c47919e-8203-12f4-6bed-68185f8a84ca",
+    "ts": "2026-12-07T08:11:08.772Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
+    "id": "d195d88f-4a8f-e66b-422f-2f3c454514ce",
+    "ts": "2026-12-07T08:10:51.521Z",
+    "ch": "influencefranco",
+    "artists": "Pierre Lapointe, Fishbach",
+    "title": "L'origine du mal"
+  },
+  {
+    "id": "906ea46f-56c2-dbc6-ef1d-8b2121720950",
+    "ts": "2026-12-07T08:09:23.380Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un voyou (1987)"
+  },
+  {
     "id": "8ea14f66-cd52-c12c-7615-9401176a06c8",
     "ts": "2026-12-07T08:08:00.975Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kingdom Street",
     "title": "Pour Noel"
-  },
-  {
-    "id": "bb301e6d-d59e-219f-7856-521aee048b23",
-    "ts": "2026-12-06T12:31:28.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "0a3fea29-f59e-fe61-4125-97ce8afd79b4",
-    "ts": "2026-12-06T12:30:42.625Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "c4adfb82-234d-4a12-6704-122a3a3cad24",
-    "ts": "2026-12-06T12:30:06.252Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "1943135f-0949-6ed8-0085-7b79cdbd8615",
-    "ts": "2026-12-06T12:27:58.014Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
-  },
-  {
-    "id": "8cce66d2-8923-2354-2db9-ac0869f2b2dc",
-    "ts": "2026-12-06T12:27:46.889Z",
-    "ch": "attitudefranco",
-    "artists": "Mathieu petitBIG Leduc",
-    "title": "La petite chanson"
   }
 ]
