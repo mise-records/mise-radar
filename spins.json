@@ -1,5 +1,33 @@
 [
   {
+    "id": "2d25dc5e-40bc-adb4-8dad-5aee67500f7c",
+    "ts": "2026-12-07T18:44:01.101Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Lili"
+  },
+  {
+    "id": "0f4c3429-0179-99e3-c859-28b2155c29f6",
+    "ts": "2026-12-07T18:42:30.775Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
+    "id": "b1f73e93-027f-21c8-cef9-55a02df1d992",
+    "ts": "2026-12-07T18:42:29.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "371f41dd-0eb0-d36a-9d1a-920a9d883cd5",
+    "ts": "2026-12-07T18:40:28.888Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Dormir dans l'auto"
+  },
+  {
     "id": "1e71f788-e927-f6c1-c63e-001efc9971e6",
     "ts": "2026-12-07T18:38:56.693Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Les ferrofluides fleurs"
-  },
-  {
-    "id": "7f41dd05-633c-6637-cad3-26073528ca9e",
-    "ts": "2026-12-06T23:06:35.591Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Martel",
-    "title": "Nos jeux d'enfants"
-  },
-  {
-    "id": "b1c8440c-8760-8ab4-b1a5-96b5316134f0",
-    "ts": "2026-12-06T23:04:43.211Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "0824a900-715e-ed39-99ab-f89154376554",
-    "ts": "2026-12-06T23:04:29.194Z",
-    "ch": "influencefranco",
-    "artists": "Jay & Melodie-Jade Valiquette Claude",
-    "title": "Tout le monde"
-  },
-  {
-    "id": "81862fdc-d214-f1ad-1fa2-92498f0a07c4",
-    "ts": "2026-12-06T23:04:21.138Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
   }
 ]
