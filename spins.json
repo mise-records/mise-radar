@@ -1,5 +1,47 @@
 [
   {
+    "id": "42d25131-3a0a-977b-b161-f824436743a9",
+    "ts": "2026-12-07T14:14:40.233Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "fbb8a839-f6e5-3b78-c767-e830a54cf79f",
+    "ts": "2026-12-07T14:13:46.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Le Show",
+    "title": "L'homme de la rue (1984)"
+  },
+  {
+    "id": "eee2cea7-91e2-62bf-dbd3-44591dab4481",
+    "ts": "2026-12-07T14:12:27.515Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "90f89494-f7de-c172-78e6-5ce18ac2b291",
+    "ts": "2026-12-07T14:12:11.526Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "c62018ed-624e-000c-0fb1-069d01aecc4a",
+    "ts": "2026-12-07T14:11:28.653Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "c2562679-8fc5-caa4-f2b0-c6dc44fd1df7",
+    "ts": "2026-12-07T14:08:44.722Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
     "id": "e72957de-6511-46f2-7778-91771f8f74c2",
     "ts": "2026-12-07T14:08:20.337Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Femme de reve (1973)"
-  },
-  {
-    "id": "baeacc32-e883-ae8a-3774-d797782749a5",
-    "ts": "2026-12-06T18:40:52.993Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "a2f5e1d8-15b8-7325-8b21-c982daae4b85",
-    "ts": "2026-12-06T18:40:07.021Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "c816a464-45fb-06f8-3161-76e688e01fc7",
-    "ts": "2026-12-06T18:38:53.028Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "ffa8c47f-6ca0-02a3-c605-88a10e478689",
-    "ts": "2026-12-06T18:37:10.321Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "1c3f3f1b-7c92-2e17-1c54-b98160afbf95",
-    "ts": "2026-12-06T18:36:06.751Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "0d941cd9-d7ef-d3d0-f114-265a3726067d",
-    "ts": "2026-12-06T18:34:37.499Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Salut Salaud (1990)"
   }
 ]
