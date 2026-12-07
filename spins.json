@@ -1,5 +1,26 @@
 [
   {
+    "id": "967ad410-c3fd-b6b0-f4cb-728069d9c597",
+    "ts": "2026-12-07T05:02:56.724Z",
+    "ch": "attitudefranco",
+    "artists": "Aleas",
+    "title": "Chialeuse"
+  },
+  {
+    "id": "4aae1f17-35a9-499c-8cff-f5a95f0d5bfb",
+    "ts": "2026-12-07T05:02:54.275Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "a0a1caed-080a-02d6-20a0-22c228ed8090",
+    "ts": "2026-12-07T05:01:34.164Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
     "id": "dc221324-fd75-bc87-566c-0cb0f9191c85",
     "ts": "2026-12-07T05:00:00.583Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Loin de moi"
-  },
-  {
-    "id": "551668bb-7496-e6ad-0802-c7a962fcb49c",
-    "ts": "2026-12-06T09:21:05.403Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "1f2c9c55-3d43-8064-39ec-8a6607594944",
-    "ts": "2026-12-06T09:20:58.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "dfba5ff7-a901-d20e-b456-43ed5590c167",
-    "ts": "2026-12-06T09:20:49.822Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
