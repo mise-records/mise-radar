@@ -1,5 +1,26 @@
 [
   {
+    "id": "16ed3747-ac1b-9008-9fad-a2c2dafb675d",
+    "ts": "2026-12-07T06:16:32.628Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "6b3c0e6c-f5cf-7230-294a-d4ed133986ba",
+    "ts": "2026-12-07T06:16:20.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Déry",
+    "title": "Ostie qu'y s'lève tard (2002)"
+  },
+  {
+    "id": "b558d3fe-fa9d-4d8f-797c-959f6086d123",
+    "ts": "2026-12-07T06:16:09.170Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Corrine"
+  },
+  {
     "id": "20729c05-e252-723f-9339-41e603efa2c7",
     "ts": "2026-12-07T06:13:44.565Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scøtt",
     "title": "Buzzé"
-  },
-  {
-    "id": "653f1e23-db88-3bb3-1577-3bb3e8e2039d",
-    "ts": "2026-12-06T10:38:48.815Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Drapeau",
-    "title": "Ton Chandail De Noel"
-  },
-  {
-    "id": "c9a615c4-0425-df17-774b-b53123aa24e3",
-    "ts": "2026-12-06T10:37:55.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "7c3bcbbf-fb17-a9b1-3ea7-16195c839b8d",
-    "ts": "2026-12-06T10:36:36.656Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
   }
 ]
