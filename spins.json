@@ -1,5 +1,26 @@
 [
   {
+    "id": "2b8a6963-32ee-493e-6591-c62b0538dd8a",
+    "ts": "2026-12-07T20:51:57.213Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "5893d50a-63d5-1536-48b0-88a44fe67786",
+    "ts": "2026-12-07T20:51:49.978Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "c623bddc-2d9f-9993-ac2c-1c453b253b29",
+    "ts": "2026-12-07T20:51:24.047Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
     "id": "d32f4da0-e394-559b-3494-aed4fbd04625",
     "ts": "2026-12-07T20:49:00.792Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Christa Maria",
     "title": "Le Cri"
-  },
-  {
-    "id": "9335eeab-e564-c539-6765-a0646893cc02",
-    "ts": "2026-12-07T01:44:16.309Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "889e42dd-2483-31d3-890d-f042e94d1f18",
-    "ts": "2026-12-07T01:43:20.812Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Un peu de nous (feat. Zach Chico)"
-  },
-  {
-    "id": "3d52bfd6-0d88-0b14-6c79-49e53826b3ec",
-    "ts": "2026-12-07T01:40:20.548Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
