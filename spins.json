@@ -1,5 +1,26 @@
 [
   {
+    "id": "bc6f7019-e5a0-3270-7e29-60ccb9206e19",
+    "ts": "2026-12-07T09:20:35.138Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "144d1686-2b04-c119-4c68-8c816cc8e698",
+    "ts": "2026-12-07T09:20:14.979Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
+    "id": "aa52e960-fee6-a56a-13f4-b72f6667cc33",
+    "ts": "2026-12-07T09:20:09.703Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "e293b947-1f31-d49b-6026-14a76bf485a1",
     "ts": "2026-12-07T09:17:15.103Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KC L.M.N.O.P.",
     "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "07eef45f-2750-e35d-8995-70820e48b7af",
-    "ts": "2026-12-06T13:38:21.187Z",
-    "ch": "attitudefranco",
-    "artists": "Romie Lacasse",
-    "title": "J'ai vu maman embrasser le Père Noël"
-  },
-  {
-    "id": "3f018710-b70c-60fb-3eff-ab6338a2b7f4",
-    "ts": "2026-12-06T13:37:22.454Z",
-    "ch": "influencefranco",
-    "artists": "Charlene Blanchette",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "c93d7416-9a1b-a8a9-5b64-781e70db47be",
-    "ts": "2026-12-06T13:37:03.998Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
