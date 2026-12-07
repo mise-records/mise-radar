@@ -1,5 +1,40 @@
 [
   {
+    "id": "dc221324-fd75-bc87-566c-0cb0f9191c85",
+    "ts": "2026-12-07T05:00:00.583Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Le vice et le culte"
+  },
+  {
+    "id": "f6751821-6e79-9dc3-cd5b-026ddb73c764",
+    "ts": "2026-12-07T04:59:20.739Z",
+    "ch": "influencefranco",
+    "artists": "Arkells, Coeur De Pirate, Aly & AJ",
+    "title": "Danser avec toi"
+  },
+  {
+    "id": "30c9255c-5cc6-288a-216d-9d2780f1a687",
+    "ts": "2026-12-07T04:56:53.672Z",
+    "ch": "attitudefranco",
+    "artists": "Rosie Valland",
+    "title": "Blue"
+  },
+  {
+    "id": "7c692954-300c-82d8-9bde-6a746b390a59",
+    "ts": "2026-12-07T04:56:43.869Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "a20faff9-76b1-9715-34a0-b5e0926a5d96",
+    "ts": "2026-12-07T04:54:29.028Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
     "id": "18e09c82-b874-ad03-d3e5-204aecea9454",
     "ts": "2026-12-07T04:53:10.222Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeRoux",
     "title": "Toune triste"
-  },
-  {
-    "id": "c43b2956-bec1-9e7e-bffd-5de30d264249",
-    "ts": "2026-12-06T09:18:24.887Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Les etoiles"
-  },
-  {
-    "id": "3084412c-98b0-1988-990f-fa2a10deffa1",
-    "ts": "2026-12-06T09:17:40.948Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "58c771b4-5ea9-96e1-dd1d-41ca9f57be72",
-    "ts": "2026-12-06T09:17:22.794Z",
-    "ch": "lestubesfranco",
-    "artists": "Nicolas",
-    "title": "Blanche comme la nuit (1991)"
-  },
-  {
-    "id": "ed2b1cc4-a1f9-cf32-228f-6fb796f51e2a",
-    "ts": "2026-12-06T09:16:23.438Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "5845e1db-36c9-618a-8b15-6c48cb263ecf",
-    "ts": "2026-12-06T09:13:50.762Z",
-    "ch": "influencefranco",
-    "artists": "Jefferson Bridge",
-    "title": "Comme si"
   }
 ]
