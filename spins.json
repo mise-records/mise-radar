@@ -1,5 +1,54 @@
 [
   {
+    "id": "c689f310-05cb-eb7b-39c9-1dc09edaa797",
+    "ts": "2026-12-07T07:14:25.394Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "28b82f90-daae-6ce1-471c-77908a909e86",
+    "ts": "2026-12-07T07:13:36.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "8c3f8111-29da-cf39-1906-49c747219f4d",
+    "ts": "2026-12-07T07:12:53.304Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
+    "id": "1df41b32-062f-5da1-8389-6ffaf7301544",
+    "ts": "2026-12-07T07:11:46.018Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "À l'exterieur"
+  },
+  {
+    "id": "84143e49-d1ae-d659-0ee5-665c8453cb36",
+    "ts": "2026-12-07T07:09:38.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "0dc55b30-1074-e069-118e-c3a3345d7759",
+    "ts": "2026-12-07T07:08:55.684Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "a9cb8769-db11-b9c6-3c8e-c07d84a8c44d",
+    "ts": "2026-12-07T07:08:54.953Z",
+    "ch": "attitudefranco",
+    "artists": "Jade Lessard",
+    "title": "Je te quitte"
+  },
+  {
     "id": "a5d5ee59-b882-e5d6-48a9-4fa4900cc350",
     "ts": "2026-12-07T07:06:03.678Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Forêt Marine",
     "title": "Je construis mon château"
-  },
-  {
-    "id": "3ef668f0-055f-4653-6e86-3d4a2507fc42",
-    "ts": "2026-12-06T11:36:28.154Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "832960d5-e697-388a-c42e-38674c73e41f",
-    "ts": "2026-12-06T11:34:35.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "19ff391a-9bb9-2e33-aa56-0148876708f4",
-    "ts": "2026-12-06T11:34:05.899Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le Secret"
-  },
-  {
-    "id": "b43bcc30-8b18-0512-8add-cf79ba1387f2",
-    "ts": "2026-12-06T11:31:52.427Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
-  },
-  {
-    "id": "4cbaa60a-f5fd-ea20-a011-bacac2ee1238",
-    "ts": "2026-12-06T11:31:22.679Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "9aefa655-64ef-1f09-b8dd-cffcdce9d3e3",
-    "ts": "2026-12-06T11:29:18.811Z",
-    "ch": "attitudefranco",
-    "artists": "La Grosse Équipe",
-    "title": "Ma Yaris"
-  },
-  {
-    "id": "9fb11305-ea42-7994-2909-cf874c850db0",
-    "ts": "2026-12-06T11:29:01.632Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
   }
 ]
