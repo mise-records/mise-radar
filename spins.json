@@ -1,5 +1,26 @@
 [
   {
+    "id": "8c93ed29-70ff-a745-ae05-e0c775eb36bc",
+    "ts": "2026-12-07T03:22:04.471Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Oh Gawd"
+  },
+  {
+    "id": "140b31e5-f35f-8af6-8ef9-3e1790423603",
+    "ts": "2026-12-07T03:21:46.846Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "331811af-e3da-4dae-996e-5df887e073a7",
+    "ts": "2026-12-07T03:20:48.977Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
     "id": "1e1c7b7f-d800-6b4a-2fcd-9b353dc2ee8d",
     "ts": "2026-12-07T03:19:08.322Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamakazi",
     "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "8e958cc9-4dd2-3688-1b16-8269ac0832d5",
-    "ts": "2026-12-06T07:42:09.654Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "69ba170d-c748-6407-c63e-db3d2b8e83c6",
-    "ts": "2026-12-06T07:41:54.147Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "0a6d3a1c-cf75-6d4f-454f-ac4f6c526503",
-    "ts": "2026-12-06T07:40:48.646Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
   }
 ]
