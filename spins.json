@@ -1,5 +1,33 @@
 [
   {
+    "id": "cb895566-c7fb-b57f-af64-78d960ccce70",
+    "ts": "2026-12-07T05:24:02.241Z",
+    "ch": "attitudefranco",
+    "artists": "Francbatards",
+    "title": "Chien noir (Black Dog)"
+  },
+  {
+    "id": "608e4625-7102-deeb-821d-619ebb766376",
+    "ts": "2026-12-07T05:22:50.756Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "39988255-05e6-6b92-337b-1afb134a6e17",
+    "ts": "2026-12-07T05:21:16.639Z",
+    "ch": "influencefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "Si je pleure c'est à cause de lui"
+  },
+  {
+    "id": "1ce5f6aa-f6d5-5935-3bdf-518db6ffd1dd",
+    "ts": "2026-12-07T05:20:36.598Z",
+    "ch": "attitudefranco",
+    "artists": "Remi Chasse",
+    "title": "Je refuse de nous laisser mourir"
+  },
+  {
     "id": "86ba94f1-2373-62a5-c920-9b8c34512c90",
     "ts": "2026-12-07T05:18:58.160Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Passagers",
     "title": "Coca cola"
-  },
-  {
-    "id": "6b17ab37-1355-88e8-9d5c-4f3a4d21332a",
-    "ts": "2026-12-06T09:44:16.082Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Le Stade"
-  },
-  {
-    "id": "f7f25c9c-a24c-3a93-171e-9d03e40cbafc",
-    "ts": "2026-12-06T09:42:48.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "20d5afe6-80e9-d1c8-088f-82f8f25fe9f2",
-    "ts": "2026-12-06T09:40:36.062Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
-  },
-  {
-    "id": "94997b2e-60bd-77c5-b4df-a2e18a478925",
-    "ts": "2026-12-06T09:40:15.028Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
   }
 ]
