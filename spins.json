@@ -1,5 +1,26 @@
 [
   {
+    "id": "3fb06d8e-5903-d3a3-1157-4124252f9a2e",
+    "ts": "2026-12-07T18:12:11.526Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "c26744ec-c3cd-7cd4-6954-f1b01eca312e",
+    "ts": "2026-12-07T18:11:46.158Z",
+    "ch": "influencefranco",
+    "artists": "Samian & Loco Locass",
+    "title": "La paix des braves"
+  },
+  {
+    "id": "7ce427b4-3995-2eb7-9341-620af98d6169",
+    "ts": "2026-12-07T18:10:55.070Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Durand",
+    "title": "Coeurs Migratoires (2008)"
+  },
+  {
     "id": "7bb4302d-ac89-f66d-29bc-bd88d0f9c5ec",
     "ts": "2026-12-07T18:08:54.774Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chiens Dog",
     "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "bfc72d2f-1804-4e6e-d1f3-1822b0a035ef",
-    "ts": "2026-12-06T22:34:51.350Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "3bd797a8-af71-4207-1ab2-1e93baa7da79",
-    "ts": "2026-12-06T22:34:10.775Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "17017b05-95e3-df63-cc83-2140e70f357c",
-    "ts": "2026-12-06T22:33:47.539Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
   }
 ]
