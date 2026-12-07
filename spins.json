@@ -1,5 +1,33 @@
 [
   {
+    "id": "e293b947-1f31-d49b-6026-14a76bf485a1",
+    "ts": "2026-12-07T09:17:15.103Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "cbc6aa65-c999-a943-9dcd-674f578283d6",
+    "ts": "2026-12-07T09:17:11.473Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Hysteria"
+  },
+  {
+    "id": "f9850dc8-39d5-3644-f9f6-0e39ad0f9585",
+    "ts": "2026-12-07T09:15:43.572Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
+    "id": "3fe99a2b-dcea-b92f-fc93-1ed71a92ce47",
+    "ts": "2026-12-07T09:13:56.066Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "a4429795-c391-2466-1e52-363c7f399fbb",
     "ts": "2026-12-07T09:13:13.842Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "3044ed90-c24f-8216-adf1-193fe46b4d0d",
-    "ts": "2026-12-06T13:35:21.721Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
-  },
-  {
-    "id": "f9be3876-9980-b71d-197a-d6861584f754",
-    "ts": "2026-12-06T13:34:00.277Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "6d41f0ae-0c8e-acf6-f09b-315329010a2d",
-    "ts": "2026-12-06T13:33:53.954Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "f7a08f2d-82da-2275-9971-258bebbf8025",
-    "ts": "2026-12-06T13:32:22.347Z",
-    "ch": "attitudefranco",
-    "artists": "Steven & Steeven",
-    "title": "Asteur"
   }
 ]
