@@ -1,5 +1,26 @@
 [
   {
+    "id": "1754164b-d542-0006-e429-d5e7d05e0d9e",
+    "ts": "2026-12-07T22:41:57.730Z",
+    "ch": "attitudefranco",
+    "artists": "Adieu Narcisse",
+    "title": "Jamais"
+  },
+  {
+    "id": "fe667102-bd37-aeaa-6c5a-f0d6a0f085b4",
+    "ts": "2026-12-07T22:40:58.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
+    "id": "d784d0be-8aa1-82ea-937f-bfb4023a8302",
+    "ts": "2026-12-07T22:40:43.725Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
     "id": "5200264f-03f3-6649-d3cb-a596bb1c00ce",
     "ts": "2026-12-07T22:38:49.434Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Numba 1 (feat. Aiza)"
-  },
-  {
-    "id": "378087cd-7617-e5da-cb8e-434c741fcd22",
-    "ts": "2026-12-07T03:54:52.542Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Drapeau",
-    "title": "Le fil d'Aariane"
-  },
-  {
-    "id": "0a39da2f-5f97-2494-b3b2-98a87bb610fb",
-    "ts": "2026-12-07T03:54:09.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "361b512b-88c6-a0b1-070b-51a6d5401eba",
-    "ts": "2026-12-07T03:54:04.254Z",
-    "ch": "influencefranco",
-    "artists": "Elliot June",
-    "title": "On Est Deux"
   }
 ]
