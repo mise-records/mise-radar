@@ -1,5 +1,33 @@
 [
   {
+    "id": "fbe04b98-6e08-5b23-1ee0-22c45c91538f",
+    "ts": "2026-12-07T14:52:35.372Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie-Jade",
+    "title": "vous"
+  },
+  {
+    "id": "3add22c8-830b-7d74-3606-cf7c4919eb86",
+    "ts": "2026-12-07T14:52:02.505Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
+    "id": "ffe392a4-f804-e85c-698b-bc282a11acfe",
+    "ts": "2026-12-07T14:51:50.788Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "3ff690d1-b285-4ad9-580a-bdd21e676879",
+    "ts": "2026-12-07T14:49:05.801Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
     "id": "cb1b0335-a975-6a7d-132e-5743a795f56b",
     "ts": "2026-12-07T14:48:02.954Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "635ec797-ac9e-da24-ce05-540330940740",
-    "ts": "2026-12-06T19:16:39.436Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "333eb761-e569-5097-7bf8-305315d615e4",
-    "ts": "2026-12-06T19:15:23.665Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "4eb3c04b-325a-7382-1318-07eec45723ad",
-    "ts": "2026-12-06T19:13:58.167Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "be15b0fe-2709-0432-de04-639f86262808",
-    "ts": "2026-12-06T19:13:00.147Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
   }
 ]
