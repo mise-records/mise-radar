@@ -1,5 +1,40 @@
 [
   {
+    "id": "2400e891-d054-6e42-f769-29496256900a",
+    "ts": "2026-12-07T14:33:31.122Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Envie de me reposer"
+  },
+  {
+    "id": "b0fc7c1a-97b7-fc34-afbf-76df6101a125",
+    "ts": "2026-12-07T14:32:48.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "a728ce48-68b4-04bc-050a-ff377151c292",
+    "ts": "2026-12-07T14:32:12.759Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "8856395f-fb7e-e3de-93e4-66083e39df59",
+    "ts": "2026-12-07T14:30:04.181Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
+    "id": "dd8f313c-d4ff-5344-dc8c-2d4a3ea2914a",
+    "ts": "2026-12-07T14:29:11.664Z",
+    "ch": "attitudefranco",
+    "artists": "Makenzie",
+    "title": "Dans ma chambre d'echo"
+  },
+  {
     "id": "deac5c0d-209c-b6d9-fb2e-56e9cec28048",
     "ts": "2026-12-07T14:28:19.074Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Classels",
     "title": "Le sentier de neige"
-  },
-  {
-    "id": "e70a5ca4-297c-d9e6-7ffd-93cb8301f417",
-    "ts": "2026-12-06T18:57:54.342Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "9d24852a-7cad-6763-ca83-99f08613ca5d",
-    "ts": "2026-12-06T18:57:21.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "719241fa-98ac-159d-c257-d273d13e20fc",
-    "ts": "2026-12-06T18:56:12.479Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "f6024208-355a-f2c3-0a83-b1d0f2159aac",
-    "ts": "2026-12-06T18:54:57.027Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Rien pour rien"
-  },
-  {
-    "id": "7a5862e7-fabd-0fe0-d877-002a7b4381bd",
-    "ts": "2026-12-06T18:54:11.403Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
