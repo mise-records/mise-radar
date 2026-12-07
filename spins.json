@@ -1,5 +1,26 @@
 [
   {
+    "id": "361b512b-88c6-a0b1-070b-51a6d5401eba",
+    "ts": "2026-12-07T03:54:04.254Z",
+    "ch": "influencefranco",
+    "artists": "Elliot June",
+    "title": "On Est Deux"
+  },
+  {
+    "id": "785e4179-2c2d-630b-a72a-35dcca0becf7",
+    "ts": "2026-12-07T03:51:32.519Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "a0e68f36-ee60-9af0-4671-9147f8e21836",
+    "ts": "2026-12-07T03:50:34.873Z",
+    "ch": "attitudefranco",
+    "artists": "Charlie-Rose",
+    "title": "Echos"
+  },
+  {
     "id": "35eb0a29-40d6-3bf5-e399-e5f8698b00b0",
     "ts": "2026-12-07T03:49:29.894Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Melissa Ouimet",
     "title": "Un Peu Moins Que Nous"
-  },
-  {
-    "id": "dd1f10c7-4250-7625-3dcd-ba9b655c6d46",
-    "ts": "2026-12-06T08:12:46.022Z",
-    "ch": "influencefranco",
-    "artists": "Orange Lessard",
-    "title": "Un jour sur deux"
-  },
-  {
-    "id": "393f83fe-9aab-4e85-3286-31972ee69008",
-    "ts": "2026-12-06T08:11:30.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "511e0965-cd90-9345-4a13-2244ebce7d62",
-    "ts": "2026-12-06T08:08:42.124Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
   }
 ]
