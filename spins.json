@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5d5ee59-b882-e5d6-48a9-4fa4900cc350",
+    "ts": "2026-12-07T07:06:03.678Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Tu m'connais trop bien"
+  },
+  {
+    "id": "36e4a4d1-2b5d-12c6-58a8-0b5d71cdb009",
+    "ts": "2026-12-07T07:05:51.377Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "03085f0a-1bd5-27ad-edc9-66af92dcc1e2",
+    "ts": "2026-12-07T07:05:32.684Z",
+    "ch": "influencefranco",
+    "artists": "Adamo",
+    "title": "Montrez-Moi (feat. Farfadet)"
+  },
+  {
     "id": "ef0b34d8-215c-8474-f8b7-15604e874d00",
     "ts": "2026-12-07T07:03:51.159Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naisha Azor",
     "title": "Bye Bye"
-  },
-  {
-    "id": "482d5a95-5040-8042-090f-e6cc083c2681",
-    "ts": "2026-12-06T11:28:51.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "5116f8c1-373d-e48f-3ca9-767c5b8999cc",
-    "ts": "2026-12-06T11:26:26.245Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "On se demande"
-  },
-  {
-    "id": "ff4be035-2879-66b3-5e3d-77cb2eec3be8",
-    "ts": "2026-12-06T11:26:20.486Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
   }
 ]
