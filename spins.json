@@ -1,5 +1,26 @@
 [
   {
+    "id": "fc66b26f-eb5f-cb9f-16b7-c5b134915c3c",
+    "ts": "2026-12-07T01:28:56.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Il est cinq heures, Paris s'eveille"
+  },
+  {
+    "id": "6a492515-91cc-0253-5769-5860f21e2d2b",
+    "ts": "2026-12-07T01:26:23.395Z",
+    "ch": "influencefranco",
+    "artists": "Gladysse",
+    "title": "Dysphorie"
+  },
+  {
+    "id": "a1ecec09-b9d3-efae-5aab-e37c8519dda1",
+    "ts": "2026-12-07T01:25:58.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Clement Jacques",
+    "title": "Ariane (2011)"
+  },
+  {
     "id": "2b959dc0-c2bb-9230-78ad-32170a77475a",
     "ts": "2026-12-07T01:23:45.356Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro",
     "title": "Beau dimanche"
-  },
-  {
-    "id": "d5b17107-e923-2172-88d4-cd547dad17cf",
-    "ts": "2026-12-06T06:15:15.820Z",
-    "ch": "attitudefranco",
-    "artists": "Tony Rust and the Mudhorses",
-    "title": "La route est longue"
-  },
-  {
-    "id": "ae711a41-386b-4f98-4920-0d7de30e1a5b",
-    "ts": "2026-12-06T06:15:05.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "57b00288-80fc-4d41-f832-90a76300c3bb",
-    "ts": "2026-12-06T06:13:12.948Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
   }
 ]
