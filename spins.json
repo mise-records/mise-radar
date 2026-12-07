@@ -1,5 +1,33 @@
 [
   {
+    "id": "668f89c2-13e6-59e2-587d-952ae1ed698a",
+    "ts": "2026-12-07T15:38:23.722Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "577cd3bd-e1bf-4947-c8db-2c21d0263711",
+    "ts": "2026-12-07T15:37:43.193Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "80605aaf-a18b-60af-a2ac-2c92254b5e81",
+    "ts": "2026-12-07T15:37:15.947Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "4a5dd2c5-0f09-6533-387d-28a25136bc97",
+    "ts": "2026-12-07T15:35:05.919Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
     "id": "11e07646-2ab5-a8ec-bb1d-385234f14f9f",
     "ts": "2026-12-07T15:34:14.419Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "avec Jay Essiambre",
     "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "2a985d15-d642-fff7-eb99-b52c872db525",
-    "ts": "2026-12-06T20:01:49.632Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
-  },
-  {
-    "id": "566d010f-59ff-6864-ff56-047e4cca64d3",
-    "ts": "2026-12-06T20:00:23.395Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "40b7a057-bbe9-ffd3-fd3c-9e03b0cd5c1c",
-    "ts": "2026-12-06T20:00:07.999Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "d89fbe6a-0177-9681-d954-d2b803afdc1f",
-    "ts": "2026-12-06T19:59:25.565Z",
-    "ch": "influencefranco",
-    "artists": "Axelle Red",
-    "title": "Sensualite (1993)"
   }
 ]
