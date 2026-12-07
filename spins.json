@@ -1,5 +1,26 @@
 [
   {
+    "id": "a93a5442-bb5b-5faf-bf2b-2b9c6e81b67d",
+    "ts": "2026-12-07T17:22:43.784Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
+    "id": "d6e80334-b7e9-7e78-b0ca-95cdc8a1bf71",
+    "ts": "2026-12-07T17:22:18.831Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "ac540f1d-688e-64c0-5fdf-c3678c5db92f",
+    "ts": "2026-12-07T17:21:34.912Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
     "id": "a1178c48-e08e-14b1-ab50-81696f7daa47",
     "ts": "2026-12-07T17:19:01.076Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Essiambre",
     "title": "Piscine !"
-  },
-  {
-    "id": "77dfe45a-8162-ba25-facb-120c017c1863",
-    "ts": "2026-12-06T21:46:36.559Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "79ccc500-1508-89d6-6e8b-004bc9782a99",
-    "ts": "2026-12-06T21:45:50.868Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "65106a47-15dc-e8fa-99c5-78854fa2742d",
-    "ts": "2026-12-06T21:44:59.984Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
   }
 ]
