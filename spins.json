@@ -1,5 +1,47 @@
 [
   {
+    "id": "b70699be-b171-42a0-b083-1343ef2b2e1e",
+    "ts": "2026-12-07T12:00:07.002Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
+    "id": "01a1d63a-ddae-380b-923a-ec14862216ad",
+    "ts": "2026-12-07T11:59:17.809Z",
+    "ch": "attitudefranco",
+    "artists": "Alix Fernz",
+    "title": "2h15"
+  },
+  {
+    "id": "289d5919-197c-aa99-5a9a-451c713ec862",
+    "ts": "2026-12-07T11:58:39.144Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
+    "id": "c5b33b1c-c295-ca91-013c-f639cf72386a",
+    "ts": "2026-12-07T11:56:22.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "6cab5e4d-312b-ee75-64a7-cc682295357a",
+    "ts": "2026-12-07T11:55:14.452Z",
+    "ch": "influencefranco",
+    "artists": "Vendredi sur mer",
+    "title": "La femme a la peau bleue"
+  },
+  {
+    "id": "1ce7fd61-68ac-60c9-6225-4ecc8459300d",
+    "ts": "2026-12-07T11:54:43.761Z",
+    "ch": "attitudefranco",
+    "artists": "Lord Huron",
+    "title": "Ton Autre Vie (feat. Sarah Dugas)"
+  },
+  {
     "id": "022fc328-e1dc-2453-cd72-cd5641587342",
     "ts": "2026-12-07T11:53:25.391Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "aa23a96b-e282-9d9d-7e94-fa501eafc5ca",
-    "ts": "2026-12-06T16:24:52.361Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Les bouts de papier (1991)"
-  },
-  {
-    "id": "c63d2198-fad3-1f0c-948e-59f6798377be",
-    "ts": "2026-12-06T16:22:14.107Z",
-    "ch": "influencefranco",
-    "artists": "JJJu",
-    "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "8bb184bd-b1f1-b67f-3111-f0002936aaf7",
-    "ts": "2026-12-06T16:20:32.502Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Sans visage"
-  },
-  {
-    "id": "a6864e15-ddc6-97bd-b38e-36c2ca71f2da",
-    "ts": "2026-12-06T16:20:27.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Tant qu'il y aura des enfants"
-  },
-  {
-    "id": "1f87592d-ebe1-22e9-4cc4-37950d4b3203",
-    "ts": "2026-12-06T16:19:51.690Z",
-    "ch": "influencefranco",
-    "artists": "Stromae, Pomme",
-    "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "ecc7f9c7-660c-f6f4-8134-0a3853980696",
-    "ts": "2026-12-06T16:17:46.140Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
   }
 ]
