@@ -1,5 +1,33 @@
 [
   {
+    "id": "8091d3b2-a958-316a-fa78-22e4e2137a25",
+    "ts": "2026-12-07T08:48:44.457Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "C'est comme ça"
+  },
+  {
+    "id": "bb6ace0d-ac7a-5b21-152b-05f7ff7c52cc",
+    "ts": "2026-12-07T08:47:24.817Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "9d1da9aa-53d1-df81-ac37-5af16a34eff7",
+    "ts": "2026-12-07T08:46:34.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "8e56431a-9721-1fab-5f9d-f8bd25dd5253",
+    "ts": "2026-12-07T08:45:35.948Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Femme like U"
+  },
+  {
     "id": "32392e3b-312b-3a2b-3ec9-809ffc8c13af",
     "ts": "2026-12-07T08:43:40.685Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "f72f700d-79ab-3a75-e880-0498b0fd1351",
-    "ts": "2026-12-06T13:06:46.708Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "3aae0617-d7a5-0886-6637-b809aa02fe84",
-    "ts": "2026-12-06T13:04:58.637Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Cacher l'hiver"
-  },
-  {
-    "id": "39edf112-4b17-d71a-06f4-a4bedd6ec8bc",
-    "ts": "2026-12-06T13:04:26.397Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "03b72b71-6e59-07d0-5c7d-9b4b6d0e4655",
-    "ts": "2026-12-06T13:02:18.872Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
