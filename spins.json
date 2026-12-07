@@ -1,5 +1,47 @@
 [
   {
+    "id": "65fec18f-0d5f-4866-96c8-d11bf14c1086",
+    "ts": "2026-12-07T16:17:44.286Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "a3686301-33c5-06a8-c048-2a27ac6a3d3d",
+    "ts": "2026-12-07T16:17:25.001Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "307f90c6-caef-dda4-812d-cb2b168c4f1d",
+    "ts": "2026-12-07T16:16:49.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "58ea4ca6-1154-7d7b-c0af-18e26f17828a",
+    "ts": "2026-12-07T16:15:26.847Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "d3320a39-20d9-1ffd-15da-2aab7cea2419",
+    "ts": "2026-12-07T16:14:51.953Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "La valse des trottoirs"
+  },
+  {
+    "id": "31142723-439c-e8d4-a3fe-3ac3b6903f60",
+    "ts": "2026-12-07T16:13:53.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
     "id": "ee600110-733a-4747-54a8-ba63dcca3b49",
     "ts": "2026-12-07T16:12:32.193Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "ff976b44-02d8-f77e-bea3-d3e95bb9aaa7",
-    "ts": "2026-12-06T20:41:05.439Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "9bab553f-ffed-8247-dfcc-3b0a32df1bc2",
-    "ts": "2026-12-06T20:38:28.052Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "bf183282-afee-4249-031e-6d142a74543f",
-    "ts": "2026-12-06T20:38:27.665Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Les chemins de verre (2010)"
-  },
-  {
-    "id": "d667bf54-04c6-bfd4-2e6a-bb635b67b974",
-    "ts": "2026-12-06T20:37:56.047Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "2ab25207-3c61-8718-1666-9f4fa320ab28",
-    "ts": "2026-12-06T20:35:59.415Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine Marin, Komedza & Ryan Payne",
-    "title": "Elegie"
-  },
-  {
-    "id": "d803444f-21a1-fc25-b48e-3db2d5cad19c",
-    "ts": "2026-12-06T20:35:20.340Z",
-    "ch": "attitudefranco",
-    "artists": "Visrei",
-    "title": "A demi-croise"
   }
 ]
