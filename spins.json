@@ -1,5 +1,26 @@
 [
   {
+    "id": "dd800f88-f6e7-67e4-5d82-db4ca5bb1a40",
+    "ts": "2026-12-07T04:04:02.729Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "d31537e8-03df-6678-73a7-eef1e33fc53d",
+    "ts": "2026-12-07T04:01:53.859Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "La Malinche (2015)"
+  },
+  {
+    "id": "da502f85-83de-5be5-8345-25f8d1f14179",
+    "ts": "2026-12-07T04:00:25.711Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
     "id": "db6e02d9-a970-6522-36a5-0714de0c706d",
     "ts": "2026-12-07T03:58:14.370Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Groovy Aardvark",
     "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "d7c8a1e6-b13e-41f1-0715-5681eb8cc897",
-    "ts": "2026-12-06T08:22:26.711Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "MTL - Paris V2"
-  },
-  {
-    "id": "8840cc1b-53cd-df2b-5534-becec0de745c",
-    "ts": "2026-12-06T08:20:54.323Z",
-    "ch": "lestubesfranco",
-    "artists": "Jay Scott",
-    "title": "Broken"
-  },
-  {
-    "id": "04d58abc-aa18-49a0-9cce-367ef3ea4e96",
-    "ts": "2026-12-06T08:19:14.559Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
