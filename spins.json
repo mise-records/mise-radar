@@ -1,5 +1,33 @@
 [
   {
+    "id": "84b18a67-7e01-2323-6ba7-36491ec04b6f",
+    "ts": "2026-12-07T13:47:47.273Z",
+    "ch": "influencefranco",
+    "artists": "Eadse",
+    "title": "Le corbeau"
+  },
+  {
+    "id": "fdd4fedf-5a3c-cbf8-2ae6-932ee665966d",
+    "ts": "2026-12-07T13:46:58.713Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
+    "id": "b80dcef2-e600-95b1-7925-43cc31cddcf6",
+    "ts": "2026-12-07T13:45:23.745Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "f54f2a96-34d3-9f96-d78f-f445104d71a6",
+    "ts": "2026-12-07T13:44:39.889Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "99c1f07f-717c-2817-6b62-fde7f538b8aa",
     "ts": "2026-12-07T13:43:44.695Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "73b03cd4-1ea3-ed9f-01b4-b8496028a053",
-    "ts": "2026-12-06T18:13:26.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "a7729f4a-44da-6c49-7264-4464a36f8769",
-    "ts": "2026-12-06T18:10:27.510Z",
-    "ch": "attitudefranco",
-    "artists": "Jim & Bertrand",
-    "title": "Comme Chartrand (1973)"
-  },
-  {
-    "id": "113e79e9-662b-fae5-77ee-ffc095d743d4",
-    "ts": "2026-12-06T18:10:17.241Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "dfa32e9f-1eca-5192-606a-36c16e72b08e",
-    "ts": "2026-12-06T18:09:43.406Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
