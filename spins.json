@@ -1,5 +1,33 @@
 [
   {
+    "id": "7a3c2367-76e5-f5f6-b185-5d0e18b243f2",
+    "ts": "2026-12-07T12:12:36.904Z",
+    "ch": "attitudefranco",
+    "artists": "Bye Parula",
+    "title": "Still Got The Spirit (version francophone)"
+  },
+  {
+    "id": "465d660e-a3c1-71e2-47a8-c300cd9cc2c6",
+    "ts": "2026-12-07T12:12:04.724Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "f4f6814f-9c2a-8cdf-cc76-7b477899a9a9",
+    "ts": "2026-12-07T12:11:10.802Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
+    "id": "d20bc3cc-7852-3a75-77c4-325d78dfa04e",
+    "ts": "2026-12-07T12:10:32.396Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
     "id": "2c12507a-122e-6f08-d3ac-1894eccda9e2",
     "ts": "2026-12-07T12:08:44.433Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Offenbach",
     "title": "Ayoye (1978)"
-  },
-  {
-    "id": "ae81e426-7493-9575-8932-8a1601d47adc",
-    "ts": "2026-12-06T16:37:34.361Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "3e66fff0-2895-020b-d9e1-f3f8abb8f870",
-    "ts": "2026-12-06T16:36:40.891Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "d7c1e621-1eca-a138-e1f1-ba094647a5ca",
-    "ts": "2026-12-06T16:35:54.768Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "eb9a7a92-a930-48fa-2be7-76f2eb3495be",
-    "ts": "2026-12-06T16:34:59.473Z",
-    "ch": "lestubesfranco",
-    "artists": "Annie Philippe",
-    "title": "Sensationnel Jeffry"
   }
 ]
