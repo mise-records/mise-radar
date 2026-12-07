@@ -1,5 +1,47 @@
 [
   {
+    "id": "9b292487-c63b-d553-6e36-05024cfe791c",
+    "ts": "2026-12-07T05:30:22.001Z",
+    "ch": "influencefranco",
+    "artists": "Samian Feat. Shauit",
+    "title": "Les nomades (2007)"
+  },
+  {
+    "id": "fcca8886-4b39-1a39-930d-42dc6aec93b4",
+    "ts": "2026-12-07T05:30:14.791Z",
+    "ch": "attitudefranco",
+    "artists": "Palais",
+    "title": "Las Vegas (ou rien)"
+  },
+  {
+    "id": "df942b48-cca8-e1b9-dcca-cce6036823a5",
+    "ts": "2026-12-07T05:28:08.622Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "737b8446-5964-41d8-de4d-65b4ca405182",
+    "ts": "2026-12-07T05:27:25.484Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La reine (2004)"
+  },
+  {
+    "id": "c3f8fb64-76d7-91c3-7834-0355dbe97595",
+    "ts": "2026-12-07T05:27:22.406Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "7bafa43b-2a4d-a837-2682-319e46ae1217",
+    "ts": "2026-12-07T05:24:34.731Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
     "id": "cb895566-c7fb-b57f-af64-78d960ccce70",
     "ts": "2026-12-07T05:24:02.241Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandrine Larson",
     "title": "L'equinoxe"
-  },
-  {
-    "id": "0d71239e-12a6-ec81-9e13-e3fac4632bf5",
-    "ts": "2026-12-06T09:49:50.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "ef1e8295-99da-515e-8794-c49de01b2dd3",
-    "ts": "2026-12-06T09:49:11.798Z",
-    "ch": "influencefranco",
-    "artists": "Claude Bégin",
-    "title": "Garde-Malade"
-  },
-  {
-    "id": "4c680944-1541-bcf8-4dfe-775e69a6ba1a",
-    "ts": "2026-12-06T09:47:43.983Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
-  },
-  {
-    "id": "6cfb2c4a-d8aa-7def-c74d-d7dcbd519daa",
-    "ts": "2026-12-06T09:46:52.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "a2d5bf6d-f2ea-404c-6968-87bcb3d6a500",
-    "ts": "2026-12-06T09:46:37.960Z",
-    "ch": "influencefranco",
-    "artists": "Avril Jensen",
-    "title": "Karoshi (feat Sarahmee)"
-  },
-  {
-    "id": "83d5fb02-329d-8d66-e486-9601727887ba",
-    "ts": "2026-12-06T09:44:26.839Z",
-    "ch": "attitudefranco",
-    "artists": "Les Passagers",
-    "title": "Coca cola"
   }
 ]
