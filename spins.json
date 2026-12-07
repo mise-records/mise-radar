@@ -1,5 +1,33 @@
 [
   {
+    "id": "1e6a5324-3822-7ef9-e78f-72212eb817d8",
+    "ts": "2026-12-07T22:28:46.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "1cd73733-ac99-6878-646a-4a5c9460485e",
+    "ts": "2026-12-07T22:28:12.785Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
+    "id": "72cece26-02e1-55b1-922d-b394fcaa3833",
+    "ts": "2026-12-07T22:27:20.571Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "33625f45-cf68-a291-3a4c-a988b2e0fe84",
+    "ts": "2026-12-07T22:25:53.846Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
     "id": "cddddbca-71d2-a3bb-726f-68cc6da23e00",
     "ts": "2026-12-07T22:23:36.560Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Amylie",
     "title": "À quoi bon"
-  },
-  {
-    "id": "d2beeb96-e4df-01cc-6df0-c16f53b59ed9",
-    "ts": "2026-12-07T03:39:01.830Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "b5857bb4-21e2-6d0f-2b3c-1562712915bb",
-    "ts": "2026-12-07T03:38:40.711Z",
-    "ch": "attitudefranco",
-    "artists": "Rosemarie Gauthier, Kourage",
-    "title": "Chambre Noire"
-  },
-  {
-    "id": "9ec80a26-52c5-9b85-9e39-ae18de0f1808",
-    "ts": "2026-12-07T03:38:40.594Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Vrai Charo"
-  },
-  {
-    "id": "01636780-1d41-5cd5-0e60-3cc1a0246986",
-    "ts": "2026-12-07T03:35:50.895Z",
-    "ch": "attitudefranco",
-    "artists": "Mat Vezio",
-    "title": "A l'avenir"
   }
 ]
