@@ -1,5 +1,47 @@
 [
   {
+    "id": "d024ecbd-47eb-d9fe-3cda-004311beaf13",
+    "ts": "2026-12-07T16:49:11.391Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso, Bouldat & JuicemanSF",
+    "title": "Brigands"
+  },
+  {
+    "id": "6372e9c4-2e68-2471-ec05-969e0ccba359",
+    "ts": "2026-12-07T16:48:05.752Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Domino"
+  },
+  {
+    "id": "3da711c1-7059-fede-5381-e4e942038784",
+    "ts": "2026-12-07T16:48:04.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "5267e9e7-2145-3e01-a700-b1ff65d4bf40",
+    "ts": "2026-12-07T16:45:43.970Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Farfadet",
+    "title": "On se bat"
+  },
+  {
+    "id": "4c4ebb27-5ba9-cdc4-c87b-4237a713d3c2",
+    "ts": "2026-12-07T16:44:56.587Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "f0d1e888-43fd-225b-704a-4a8afd89f122",
+    "ts": "2026-12-07T16:44:15.061Z",
+    "ch": "attitudefranco",
+    "artists": "Kathia Rock",
+    "title": "Terre De Nos Aieux"
+  },
+  {
     "id": "bb60d0ad-d5be-8521-a5eb-eaf8f8fbfcf5",
     "ts": "2026-12-07T16:42:55.684Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "d342d1d3-599a-26ad-399e-09729e7535c8",
-    "ts": "2026-12-06T21:10:31.425Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "fb9368b3-b849-b416-a177-754bef382c3d",
-    "ts": "2026-12-06T21:09:02.794Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "c175c479-2d35-5680-f44e-2b30107070c7",
-    "ts": "2026-12-06T21:08:06.480Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "4fe9ac79-3658-1d16-668e-49f7a35e84ba",
-    "ts": "2026-12-06T21:07:37.920Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "9fd199cd-2603-b3f1-2dc3-79a7e5eedc02",
-    "ts": "2026-12-06T21:06:13.697Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "fe4b8736-cb4c-f4d9-6e4f-88eb5dea170c",
-    "ts": "2026-12-06T21:05:36.713Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
   }
 ]
