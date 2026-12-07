@@ -1,5 +1,40 @@
 [
   {
+    "id": "50decff4-89e2-4273-66b4-2cf812a78d5f",
+    "ts": "2026-12-07T04:08:32.887Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Sultans",
+    "title": "La poupee qui fait non (1966)"
+  },
+  {
+    "id": "d68db37a-1f20-b78a-254b-fe2bddfb96f7",
+    "ts": "2026-12-07T04:08:18.417Z",
+    "ch": "attitudefranco",
+    "artists": "Cannelle",
+    "title": "Sunshine"
+  },
+  {
+    "id": "11e5cb93-1be9-99bf-32ec-2302df2bf784",
+    "ts": "2026-12-07T04:07:36.168Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "c47ae916-4253-8180-606e-39a8c82fc766",
+    "ts": "2026-12-07T04:05:43.750Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
+    "id": "36e78a66-4320-2c1b-72ad-da3602ed21b4",
+    "ts": "2026-12-07T04:04:40.789Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
     "id": "dd800f88-f6e7-67e4-5d82-db4ca5bb1a40",
     "ts": "2026-12-07T04:04:02.729Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "b3ac6127-697c-9733-8ab0-72112eac3981",
-    "ts": "2026-12-06T08:27:08.853Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "4b13f2bd-619e-3c0f-b60d-a88a8ed251d2",
-    "ts": "2026-12-06T08:26:56.711Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "d7005c24-177b-3eba-8119-c86af9ceec5c",
-    "ts": "2026-12-06T08:24:23.303Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "23b46632-2a64-eb2d-0cf5-5be41f9c1bf1",
-    "ts": "2026-12-06T08:23:43.368Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "0382a3b4-3a76-8724-086e-e2a69d48024e",
-    "ts": "2026-12-06T08:23:06.263Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
   }
 ]
