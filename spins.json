@@ -1,5 +1,33 @@
 [
   {
+    "id": "8fa9d7aa-773d-1499-74ed-ff65994b0c40",
+    "ts": "2026-12-07T18:48:57.921Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "f3d1ce6b-a1bf-808c-a555-0adc9b509fdd",
+    "ts": "2026-12-07T18:47:15.775Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "c4b95c2b-beee-9d89-41f8-6a1d5aa757e4",
+    "ts": "2026-12-07T18:46:32.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "bd49120e-ff9d-16ce-e4c4-7f9fd9c9c822",
+    "ts": "2026-12-07T18:45:12.614Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "2d25dc5e-40bc-adb4-8dad-5aee67500f7c",
     "ts": "2026-12-07T18:44:01.101Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "MONSTRE"
-  },
-  {
-    "id": "da4f33eb-d674-013e-5e6c-d1496036348d",
-    "ts": "2026-12-06T23:09:26.744Z",
-    "ch": "attitudefranco",
-    "artists": "Chances",
-    "title": "L'heure bleue"
-  },
-  {
-    "id": "aebbe680-c6b3-7a68-157b-2880c991755a",
-    "ts": "2026-12-06T23:09:16.958Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "617783c1-0108-deec-79ce-5841a8669805",
-    "ts": "2026-12-06T23:08:03.654Z",
-    "ch": "influencefranco",
-    "artists": "Claude Bégin",
-    "title": "Avant de disparaître"
-  },
-  {
-    "id": "7701b18e-fd55-e56c-b03d-4b80df1d6952",
-    "ts": "2026-12-06T23:06:49.257Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les ferrofluides fleurs"
   }
 ]
