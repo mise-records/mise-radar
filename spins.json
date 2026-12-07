@@ -1,5 +1,40 @@
 [
   {
+    "id": "2860de1e-0c5c-8502-534c-9f8a0bca1ab9",
+    "ts": "2026-12-07T13:34:29.709Z",
+    "ch": "attitudefranco",
+    "artists": "Piste et Pelouse",
+    "title": "Le goût d'exister"
+  },
+  {
+    "id": "72516e36-e435-e072-9c3c-596e3c3bae93",
+    "ts": "2026-12-07T13:33:32.925Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "48c13212-2b79-8902-501b-f5e330c6cb44",
+    "ts": "2026-12-07T13:31:34.433Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Le petit pain au chocolat"
+  },
+  {
+    "id": "dfe59f64-4aec-59af-ec4e-9790a5883a22",
+    "ts": "2026-12-07T13:30:54.390Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "7e76f085-0fd6-fb3e-635f-60aadb1d0078",
+    "ts": "2026-12-07T13:30:21.125Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
     "id": "a84d4924-b3d6-4f57-37d4-35568b08ae84",
     "ts": "2026-12-07T13:28:09.130Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "00ea2cab-3cc5-d391-e4c2-ff361ce648bc",
-    "ts": "2026-12-06T17:56:04.326Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski (feat. Les Louanges)",
-    "title": "J'aime quand on danse (tes mains sur mes hanches)"
-  },
-  {
-    "id": "77acbf94-7aed-d69f-68ee-a80b23be0d60",
-    "ts": "2026-12-06T17:55:55.791Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
-  },
-  {
-    "id": "735ef7cd-ff92-5492-313a-7ba56d573151",
-    "ts": "2026-12-06T17:55:51.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "11cd7dfe-ae2e-ca71-f5ce-f3ff3ed2b2ee",
-    "ts": "2026-12-06T17:53:14.723Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si Tu Comprends Pas Maintenant..."
-  },
-  {
-    "id": "0bdd309e-1519-64fa-ce07-07b0b758b33c",
-    "ts": "2026-12-06T17:52:56.942Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
