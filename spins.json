@@ -1,5 +1,54 @@
 [
   {
+    "id": "4ef12f11-56b5-b9bb-4a4f-4ee4b1d8c5c3",
+    "ts": "2026-12-07T16:05:23.300Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "f9296210-5b6b-52e8-1627-714fc80dd7c9",
+    "ts": "2026-12-07T16:04:50.751Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "a7107a52-4a80-2c9f-ac4d-ab7eb4162266",
+    "ts": "2026-12-07T16:04:14.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "71cd96f1-bff7-8d2a-634c-7e66c3391a11",
+    "ts": "2026-12-07T16:02:11.517Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
+    "id": "2e99760f-3524-29c9-ac13-1d5af6389566",
+    "ts": "2026-12-07T16:00:42.401Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "52657dac-19f6-2690-b76d-a11b3ffedf5e",
+    "ts": "2026-12-07T16:00:33.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "914bea74-fa58-657f-2222-294e6eccd8d2",
+    "ts": "2026-12-07T15:59:29.891Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "1ed67161-f5cd-595f-0549-1030eb1ebea1",
     "ts": "2026-12-07T15:57:22.167Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les soeurs Boulay",
     "title": "Mappemonde"
-  },
-  {
-    "id": "2c5893d8-0f9a-6392-066e-db85fcf3bd8e",
-    "ts": "2026-12-06T20:29:36.939Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "6305f9a8-6878-c7a1-5c1a-699ec945ffde",
-    "ts": "2026-12-06T20:29:16.998Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
-  },
-  {
-    "id": "952daae5-380d-9fce-653a-235856ac0d63",
-    "ts": "2026-12-06T20:27:16.691Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "0ed1783e-0119-d058-9b11-2a0199e966df",
-    "ts": "2026-12-06T20:27:03.470Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "88dba106-0f10-05ba-99fc-9f1f124bf51c",
-    "ts": "2026-12-06T20:25:54.825Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "b6def190-f27e-cdef-cf76-c266b607f360",
-    "ts": "2026-12-06T20:23:11.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Rivard",
-    "title": "Je reviens"
-  },
-  {
-    "id": "a3a5549c-a721-bcb6-e97a-bd8676c21fd0",
-    "ts": "2026-12-06T20:22:59.882Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
   }
 ]
