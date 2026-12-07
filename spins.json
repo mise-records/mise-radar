@@ -1,5 +1,33 @@
 [
   {
+    "id": "bb60d0ad-d5be-8521-a5eb-eaf8f8fbfcf5",
+    "ts": "2026-12-07T16:42:55.684Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "a4bd8ac0-7e7b-1eeb-375c-52d81f963ebf",
+    "ts": "2026-12-07T16:40:39.576Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "dfca8e9e-55b4-1f66-617c-93a9d00efe2e",
+    "ts": "2026-12-07T16:40:27.350Z",
+    "ch": "attitudefranco",
+    "artists": "Julien Clerc",
+    "title": "Coeur de rocker (1982)"
+  },
+  {
+    "id": "ad4eb75b-1990-5733-6116-ecb3a57b7551",
+    "ts": "2026-12-07T16:40:23.669Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
     "id": "957ab57c-0025-6a47-2c2e-bb4695853b0e",
     "ts": "2026-12-07T16:37:50.291Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "2b15da92-a65e-3cc0-3ee5-2e25cfe68140",
-    "ts": "2026-12-06T21:03:48.850Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Noel a Saint-Marc"
-  },
-  {
-    "id": "2fa840e9-e630-c21a-66c4-9e5c67f1800d",
-    "ts": "2026-12-06T21:02:30.407Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Place de la République (2011)"
-  },
-  {
-    "id": "6ee8c525-5455-8bec-c111-79f5e355f89d",
-    "ts": "2026-12-06T21:02:09.650Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "8baf804f-a8d0-9692-79f7-510e785c30a4",
-    "ts": "2026-12-06T21:00:49.204Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
   }
 ]
