@@ -1,5 +1,47 @@
 [
   {
+    "id": "9bb70dda-3b33-8740-4ba3-d51de2e24e8e",
+    "ts": "2026-12-07T09:27:55.291Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "689ec8a4-d6d3-1636-6e90-e228568cb304",
+    "ts": "2026-12-07T09:26:34.205Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "72918349-24fd-6c42-aa52-e9d3ded875d6",
+    "ts": "2026-12-07T09:26:25.898Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "901fe458-1714-77d8-1b55-e723dab22c1b",
+    "ts": "2026-12-07T09:23:46.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "aefa903a-8f01-28c1-32fd-22be3351f245",
+    "ts": "2026-12-07T09:23:39.271Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
+    "id": "93df4955-122d-6220-e0c7-71c0b4b0af35",
+    "ts": "2026-12-07T09:23:29.222Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "bc6f7019-e5a0-3270-7e29-60ccb9206e19",
     "ts": "2026-12-07T09:20:35.138Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "96e20701-0d0c-0b94-dfea-f7978ec2d416",
-    "ts": "2026-12-06T13:45:18.757Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "c8556af6-13ea-6718-a38a-7dd4d8936f9a",
-    "ts": "2026-12-06T13:43:39.189Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "130c93b5-1638-4a73-58a1-fcf1cd77ea2d",
-    "ts": "2026-12-06T13:43:13.773Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Les filles de mon age"
-  },
-  {
-    "id": "5031916e-9af4-a7c1-e239-88cdcbfe877d",
-    "ts": "2026-12-06T13:40:53.394Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "fdc64e88-c7ad-a10e-f4f3-c6018b6e11d0",
-    "ts": "2026-12-06T13:40:49.060Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Je joue de la guitare (1998)"
-  },
-  {
-    "id": "7cceff87-6095-ca04-2c51-f96ebe64b971",
-    "ts": "2026-12-06T13:40:05.105Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
   }
 ]
