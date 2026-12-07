@@ -1,5 +1,26 @@
 [
   {
+    "id": "cb1b0335-a975-6a7d-132e-5743a795f56b",
+    "ts": "2026-12-07T14:48:02.954Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "88b78b31-0eba-006d-007f-7935a2a47985",
+    "ts": "2026-12-07T14:47:59.127Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
+    "title": "100 raccourcis"
+  },
+  {
+    "id": "673099c2-cc87-83a2-fff3-08ffdda330e7",
+    "ts": "2026-12-07T14:45:34.508Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
     "id": "88380f5f-8d63-213f-a665-b384289448d1",
     "ts": "2026-12-07T14:44:56.852Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Allo Allo",
     "title": "La Fin du Monde"
-  },
-  {
-    "id": "80b39f86-68e3-a22a-9f80-2c93621929cf",
-    "ts": "2026-12-06T19:12:51.280Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Celle qui va (1986)"
-  },
-  {
-    "id": "a0d79e97-9885-eae1-e82e-3d22e5dd5efc",
-    "ts": "2026-12-06T19:10:33.521Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "a29aa526-eac6-b565-0208-956f74a6ac0d",
-    "ts": "2026-12-06T19:10:03.982Z",
-    "ch": "attitudefranco",
-    "artists": "Laviolette",
-    "title": "Duel"
   }
 ]
