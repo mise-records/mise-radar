@@ -1,5 +1,26 @@
 [
   {
+    "id": "cc28e553-766a-46e5-cc8e-f6c1c3f9d59f",
+    "ts": "2026-12-07T15:53:42.625Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Rive-Sud (1994)"
+  },
+  {
+    "id": "8b30e1f8-b9ba-5cdb-eff7-601712961d77",
+    "ts": "2026-12-07T15:53:29.843Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel dans ton lit"
+  },
+  {
+    "id": "c8ca66b0-1c96-8c11-b5d8-07999fff15cb",
+    "ts": "2026-12-07T15:51:26.203Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "c92e6e32-487d-184c-a762-08a5f09043a8",
     "ts": "2026-12-07T15:50:20.439Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme, Webster",
     "title": "Gogo Gadget"
-  },
-  {
-    "id": "14dc9fd1-cb04-eef0-1816-9a8b04c1ce4b",
-    "ts": "2026-12-06T20:19:10.457Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "06cc64fa-6746-c8bb-fd36-af31c8cfdfad",
-    "ts": "2026-12-06T20:16:28.866Z",
-    "ch": "influencefranco",
-    "artists": "SINZA",
-    "title": "Mon bébé"
-  },
-  {
-    "id": "b0e9ddb2-ef06-733c-da22-470aba40b134",
-    "ts": "2026-12-06T20:16:11.487Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Amaro"
   }
 ]
