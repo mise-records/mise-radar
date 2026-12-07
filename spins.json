@@ -1,5 +1,47 @@
 [
   {
+    "id": "e9ca4b37-c3c4-19fa-8890-5aed3ce9d3f2",
+    "ts": "2026-12-07T20:24:17.741Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "2a0792e8-7366-f82b-8dba-861d1f221e6f",
+    "ts": "2026-12-07T20:23:27.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "7ab43661-4293-c701-efb6-97b92ab5e403",
+    "ts": "2026-12-07T20:22:26.025Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "195a4dbb-4d71-09cf-63cb-0b254f7fdffd",
+    "ts": "2026-12-07T20:21:10.488Z",
+    "ch": "influencefranco",
+    "artists": "jgamalielz, Greezy",
+    "title": "Vaisseau"
+  },
+  {
+    "id": "6107ac0c-d81f-f0aa-30d1-cc269dc0b078",
+    "ts": "2026-12-07T20:20:05.712Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Je dois m'en aller (1986)"
+  },
+  {
+    "id": "f9e89778-7a39-2874-3ac8-429a061efb8b",
+    "ts": "2026-12-07T20:20:04.397Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
     "id": "cab48994-d1ba-a2d4-8ac4-3ff2e948e7b5",
     "ts": "2026-12-07T20:17:12.988Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "A qui pense Marie (2003)"
-  },
-  {
-    "id": "0fc62336-ed4e-661e-93a9-db92d0bb1e5a",
-    "ts": "2026-12-07T01:07:42.588Z",
-    "ch": "attitudefranco",
-    "artists": "LNH P2",
-    "title": "OTT 0 MTL 1"
-  },
-  {
-    "id": "db664333-e4be-4bed-e317-a667f149bf63",
-    "ts": "2026-12-07T01:06:12.216Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage",
-    "title": "+1 (ft Virginie B, Meggie Lennon)"
-  },
-  {
-    "id": "d878d372-2c55-dfc0-9837-ecead9f4fb6e",
-    "ts": "2026-12-07T01:04:23.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "bbf74ccb-a0f4-6242-7986-8fdc8e9d66d3",
-    "ts": "2026-12-07T01:03:50.429Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Makeup"
-  },
-  {
-    "id": "feebc174-4920-df8e-2277-ecff2bfb7c36",
-    "ts": "2026-12-07T01:00:26.837Z",
-    "ch": "influencefranco",
-    "artists": "Élodie Orsei",
-    "title": "On va loin"
-  },
-  {
-    "id": "07777fcc-bb0b-12ec-6269-007030c3fea6",
-    "ts": "2026-12-07T01:00:01.959Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
