@@ -1,5 +1,47 @@
 [
   {
+    "id": "8daa592c-ac4b-090e-37e1-a36583867d0b",
+    "ts": "2026-12-07T21:14:04.023Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Bardot et Serge Gainsbourg",
+    "title": "Bonnie and Clyde (1968)"
+  },
+  {
+    "id": "b8b15d40-5433-55ce-23c4-e868b6b76d05",
+    "ts": "2026-12-07T21:13:21.129Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "70404fdd-c4c0-0c98-ac80-b95a3fe93be2",
+    "ts": "2026-12-07T21:13:01.408Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "8cd26b97-8e60-fe75-03ae-43d3be943118",
+    "ts": "2026-12-07T21:10:26.571Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "1534e3f5-c366-1d5d-6251-f46cdf1af9f2",
+    "ts": "2026-12-07T21:10:01.793Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "b2151b96-d79a-05f0-b9f6-cad5e1c951c9",
+    "ts": "2026-12-07T21:10:01.315Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Automate en amour"
+  },
+  {
     "id": "bca8c28a-959e-7240-3e92-dc845d4dd12c",
     "ts": "2026-12-07T21:06:33.242Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "3e757b1a-60eb-09e9-4173-1c5b1931ab3e",
-    "ts": "2026-12-07T02:12:21.811Z",
-    "ch": "influencefranco",
-    "artists": "Marieme & Souldia",
-    "title": "Bruler les ponts"
-  },
-  {
-    "id": "75009545-7b6c-29de-9048-50f133991104",
-    "ts": "2026-12-07T02:11:28.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "460b7c2e-71a0-11d7-07da-1de3a8df45d3",
-    "ts": "2026-12-07T02:09:33.526Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Murcielago"
-  },
-  {
-    "id": "114aaf4c-f1fd-8637-8ce3-04af481d63e2",
-    "ts": "2026-12-07T02:08:14.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "9c4433af-8cfd-f3cf-66b7-0ec80277a601",
-    "ts": "2026-12-07T02:07:34.571Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Fais-moi Confiance"
-  },
-  {
-    "id": "73f0cd0c-454b-9b19-dd70-46c01142ec12",
-    "ts": "2026-12-07T02:04:48.318Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
