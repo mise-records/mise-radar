@@ -1,5 +1,33 @@
 [
   {
+    "id": "29c7ed86-fac9-81a7-98b2-1735648322b6",
+    "ts": "2026-12-07T06:58:43.540Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "dea95162-8e1a-0c9b-d4c3-f872f8f63ff8",
+    "ts": "2026-12-07T06:58:12.266Z",
+    "ch": "attitudefranco",
+    "artists": "Zéro 3, 4",
+    "title": "Sur le rock"
+  },
+  {
+    "id": "23f9f32b-545a-7742-6e38-232b9a595317",
+    "ts": "2026-12-07T06:56:44.310Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna",
+    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
+  },
+  {
+    "id": "b2ec7b11-b4d0-687f-ff54-d3d6d71f0320",
+    "ts": "2026-12-07T06:55:04.040Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Soleil",
+    "title": "No Name (l'homme libre)"
+  },
+  {
     "id": "ec72b734-430d-269d-8060-eaaeeec39eff",
     "ts": "2026-12-07T06:54:43.850Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "b87d5c59-73c2-1f57-3b81-e58e6299dcb8",
-    "ts": "2026-12-06T11:17:13.067Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "dc28bf23-13fc-1c59-a9ef-759adbda2889",
-    "ts": "2026-12-06T11:16:31.883Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Bonjour bonsoir (1971)"
-  },
-  {
-    "id": "32c2f2a9-dd67-e69b-2989-827c765ca839",
-    "ts": "2026-12-06T11:16:05.776Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "8cfb50c4-bf3e-a357-1bf0-d2e9f78cdc1c",
-    "ts": "2026-12-06T11:13:17.888Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
   }
 ]
