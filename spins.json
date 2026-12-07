@@ -1,5 +1,47 @@
 [
   {
+    "id": "69c28a97-a45b-da44-b9e1-45ed5cd80f82",
+    "ts": "2026-12-07T22:04:45.121Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "98945cf7-32be-dd7d-7dd5-97bc3b129f02",
+    "ts": "2026-12-07T22:04:43.678Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "f58cbe94-166d-e2ff-3c82-c5aff5e2f346",
+    "ts": "2026-12-07T22:03:50.349Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "ee563b4c-db7e-c236-9f2f-9365e4bf2403",
+    "ts": "2026-12-07T22:01:05.408Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "ede90636-355a-46af-6b88-e9377125d2c5",
+    "ts": "2026-12-07T22:01:03.478Z",
+    "ch": "influencefranco",
+    "artists": "Karine Ste-Marie",
+    "title": "Noel c'est toi"
+  },
+  {
+    "id": "0bd8c510-b425-cd6c-77ca-a9eac8a05d07",
+    "ts": "2026-12-07T22:00:10.045Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Brel",
+    "title": "Ne me quitte pas (1959)"
+  },
+  {
     "id": "8c7538cf-3b38-6087-a956-63a19cac8709",
     "ts": "2026-12-07T21:58:53.428Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Loic Lafrance",
     "title": "400 CROIX"
-  },
-  {
-    "id": "fec5c350-efa2-e97d-3e6d-f4ee460b85a0",
-    "ts": "2026-12-07T03:16:09.614Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "b1115fce-bb98-2dd7-c068-e261401d1681",
-    "ts": "2026-12-07T03:15:53.519Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "ae6a675e-6b54-2efe-d290-b27cc9c49d3e",
-    "ts": "2026-12-07T03:13:14.478Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "dfa477e6-1319-9416-1048-8518701bdf54",
-    "ts": "2026-12-07T03:13:06.594Z",
-    "ch": "influencefranco",
-    "artists": "DawaMafia",
-    "title": "Super freak"
-  },
-  {
-    "id": "d056d00f-1eb6-1db5-1a0e-9d4c48c4a95b",
-    "ts": "2026-12-07T03:11:00.204Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "d837c22a-0376-5620-674d-c179b869805b",
-    "ts": "2026-12-07T03:10:39.571Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
   }
 ]
