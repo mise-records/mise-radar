@@ -1,5 +1,26 @@
 [
   {
+    "id": "e32743ce-84ff-959f-8318-de95c77f24b1",
+    "ts": "2026-12-07T15:07:00.182Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "bc5b41bc-ff49-f04c-4a60-0d1ea4d5cbd4",
+    "ts": "2026-12-07T15:06:22.391Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Gaye"
+  },
+  {
+    "id": "dbf97ba5-116b-9d5d-1da6-bd2157f35ebc",
+    "ts": "2026-12-07T15:06:18.224Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
     "id": "3388d60c-772b-bbb1-8e61-73130202017b",
     "ts": "2026-12-07T15:04:01.063Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cunnila",
     "title": "Il ment"
-  },
-  {
-    "id": "612b5d53-99b6-a8f4-fd85-17e0cf867df1",
-    "ts": "2026-12-06T19:32:56.102Z",
-    "ch": "attitudefranco",
-    "artists": "Lynda Lemay",
-    "title": "Reveillon en 20 temps sur 4 accords"
-  },
-  {
-    "id": "ba0ef92f-6222-09eb-d0a0-2bb3df801e12",
-    "ts": "2026-12-06T19:30:31.014Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "4c7d28e4-da11-2ded-fc30-1bfed6ef69c9",
-    "ts": "2026-12-06T19:30:18.218Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
   }
 ]
