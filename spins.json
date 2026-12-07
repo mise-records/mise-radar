@@ -1,5 +1,26 @@
 [
   {
+    "id": "3e63a7cb-3623-7170-8835-14eac8fb29cc",
+    "ts": "2026-12-07T20:14:05.610Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "34a42e8f-28ca-f4cd-915e-ba3e519244b0",
+    "ts": "2026-12-07T20:13:04.941Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "cc19b2bb-eaed-bec8-444e-b6b614f5513a",
+    "ts": "2026-12-07T20:13:00.317Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
     "id": "54ce0a29-2d24-8761-e571-7b91ac2b98c9",
     "ts": "2026-12-07T20:09:58.056Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Corridor (1993)"
-  },
-  {
-    "id": "c987545c-dde0-6287-fc51-5ad4c3653ec9",
-    "ts": "2026-12-07T00:51:56.051Z",
-    "ch": "influencefranco",
-    "artists": "La Fievre",
-    "title": "Medusa (feat. Narcisse)"
-  },
-  {
-    "id": "d2b0714a-bb9c-58eb-800b-cfdba875401b",
-    "ts": "2026-12-07T00:50:32.532Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "8c46e727-1170-8558-7a26-d237fa827059",
-    "ts": "2026-12-07T00:49:44.013Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
   }
 ]
