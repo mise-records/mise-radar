@@ -1,5 +1,19 @@
 [
   {
+    "id": "cab2e303-3577-99b9-473c-8de63969c28a",
+    "ts": "2026-12-07T01:34:49.817Z",
+    "ch": "influencefranco",
+    "artists": "Sissi",
+    "title": "La nuit sera longue"
+  },
+  {
+    "id": "6ce40b25-e05d-ed73-2a35-c862fdafbddd",
+    "ts": "2026-12-07T01:32:09.319Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "207203e5-12e3-0ecf-9549-749ef46be252",
     "ts": "2026-12-07T01:30:17.060Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dan Bigras",
     "title": "Tue-Moi (1992)"
-  },
-  {
-    "id": "05e41966-f6e8-aae6-77f1-35af77cb062c",
-    "ts": "2026-12-06T06:19:15.361Z",
-    "ch": "attitudefranco",
-    "artists": "Mononc Serge & Anonymus",
-    "title": "Metal Canadien Francais"
-  },
-  {
-    "id": "9b39811a-adf5-b794-436d-c78f0b72c9a9",
-    "ts": "2026-12-06T06:18:31.474Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
   }
 ]
