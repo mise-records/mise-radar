@@ -1,5 +1,47 @@
 [
   {
+    "id": "d2beeb96-e4df-01cc-6df0-c16f53b59ed9",
+    "ts": "2026-12-07T03:39:01.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "b5857bb4-21e2-6d0f-2b3c-1562712915bb",
+    "ts": "2026-12-07T03:38:40.711Z",
+    "ch": "attitudefranco",
+    "artists": "Rosemarie Gauthier, Kourage",
+    "title": "Chambre Noire"
+  },
+  {
+    "id": "9ec80a26-52c5-9b85-9e39-ae18de0f1808",
+    "ts": "2026-12-07T03:38:40.594Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Vrai Charo"
+  },
+  {
+    "id": "01636780-1d41-5cd5-0e60-3cc1a0246986",
+    "ts": "2026-12-07T03:35:50.895Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "A l'avenir"
+  },
+  {
+    "id": "b909b9f0-c62c-aec9-f3a7-b1e045d326ca",
+    "ts": "2026-12-07T03:35:47.047Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "272ed7a2-e857-d8a7-ef98-2e4c5cb70f0d",
+    "ts": "2026-12-07T03:35:46.300Z",
+    "ch": "influencefranco",
+    "artists": "Plame Okt, Jeycee",
+    "title": "JCOKT"
+  },
+  {
     "id": "14ba35d6-293a-1ce4-56ed-9e40b1320ac2",
     "ts": "2026-12-07T03:33:06.968Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet",
     "title": "Un beau grand bateau"
-  },
-  {
-    "id": "4215f7ea-5e43-4bcb-72e9-d04b24ad743d",
-    "ts": "2026-12-06T07:58:46.349Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il faut s'accorder"
-  },
-  {
-    "id": "279799f5-ce7d-4610-762f-27b8c3024dba",
-    "ts": "2026-12-06T07:58:20.028Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "935d14fa-fab9-09df-74ff-83a38206ad3d",
-    "ts": "2026-12-06T07:55:46.177Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "64441586-0e0a-3a51-417e-4c8c03081e8d",
-    "ts": "2026-12-06T07:55:12.967Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "f285fcc3-1f2a-4369-25d4-4cac39794ff6",
-    "ts": "2026-12-06T07:54:34.968Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "b9a1aade-0678-f09d-3243-a507fe2d81b8",
-    "ts": "2026-12-06T07:52:02.716Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
   }
 ]
