@@ -1,5 +1,26 @@
 [
   {
+    "id": "e67c9788-8e4b-0260-179d-1c52490399e3",
+    "ts": "2026-12-07T18:02:44.946Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "254bce93-3e00-ff19-951b-3fdf1e43c4e9",
+    "ts": "2026-12-07T18:02:00.165Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "adb134bf-c15f-2e45-2661-ddd2cbe47376",
+    "ts": "2026-12-07T18:01:45.816Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
     "id": "b913bd58-dcec-646c-c587-0dcf7081cabe",
     "ts": "2026-12-07T17:59:34.163Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Greezy",
     "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "87b9100c-1297-f3ae-3727-00afb6521f16",
-    "ts": "2026-12-06T22:27:04.208Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "14bf56b7-bcf0-e4b0-4c3a-657789270f65",
-    "ts": "2026-12-06T22:26:11.119Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "518357c5-ec34-ea5d-1e77-f336c6dc13b3",
-    "ts": "2026-12-06T22:25:02.298Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Je chante comme un coyote (1978)"
   }
 ]
