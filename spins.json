@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7595063-6338-36ee-cd78-ad2372fbcda5",
+    "ts": "2026-12-07T09:40:57.175Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Cote passager (feat. Souldia)"
+  },
+  {
+    "id": "41537756-3d29-1764-c20b-e95afd0e2a01",
+    "ts": "2026-12-07T09:40:47.768Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "e0cd5648-3398-29e5-9ac5-824718d0311e",
+    "ts": "2026-12-07T09:40:17.681Z",
+    "ch": "attitudefranco",
+    "artists": "Mimi O'Bonsawin",
+    "title": "Elle danse (Boogát remix)"
+  },
+  {
     "id": "be210235-670b-b33e-c7ed-15e360df45ff",
     "ts": "2026-12-07T09:38:24.298Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe",
     "title": "Le sentier de neige"
-  },
-  {
-    "id": "53c61284-e046-c412-e1bb-1005b854b7bb",
-    "ts": "2026-12-06T14:00:00.264Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "fa4b4292-bfcd-2823-0108-769372335b53",
-    "ts": "2026-12-06T13:59:20.958Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "5928b9db-9d10-b400-927a-54dfb307c636",
-    "ts": "2026-12-06T13:57:02.307Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
   }
 ]
