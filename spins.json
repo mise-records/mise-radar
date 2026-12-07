@@ -1,5 +1,47 @@
 [
   {
+    "id": "eae7274b-3ec2-d084-9804-c3991895774c",
+    "ts": "2026-12-07T09:58:37.282Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "ffa35e81-cbc0-df44-b3da-6a4f12d454df",
+    "ts": "2026-12-07T09:58:22.023Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "b466979c-b78c-fc13-6de0-9e59cf7deb94",
+    "ts": "2026-12-07T09:57:24.645Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "45788cad-cd84-5f54-8360-63e14405461e",
+    "ts": "2026-12-07T09:55:34.023Z",
+    "ch": "influencefranco",
+    "artists": "Valérie Carpentier",
+    "title": "Fidji (remix) (ft. Izzy Scal)"
+  },
+  {
+    "id": "e3462934-aebc-d56c-a44c-d7ac4602b4de",
+    "ts": "2026-12-07T09:54:36.382Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "86fa17c8-76bd-1a8c-b3fb-5defe8ede3ed",
+    "ts": "2026-12-07T09:54:14.561Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
     "id": "8f3ccde5-1128-a6a3-37e8-7cc6b2cddb7a",
     "ts": "2026-12-07T09:52:49.993Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pauline Julien",
     "title": "La Manic (1966)"
-  },
-  {
-    "id": "f0a81f0a-c8e2-98e4-774e-8ad9cb7ad73e",
-    "ts": "2026-12-06T14:17:29.507Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "32fa0880-1a97-0311-ad5c-67d7f6529239",
-    "ts": "2026-12-06T14:17:04.944Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "0a39414c-5d64-746e-d9ae-9437f49ab553",
-    "ts": "2026-12-06T14:14:39.306Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "6c3a84ef-9fb7-aebb-a329-28a612f8b60b",
-    "ts": "2026-12-06T14:14:31.382Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Ca va ca va"
-  },
-  {
-    "id": "0f90be95-e4c4-e64a-eb50-1e854feb45b6",
-    "ts": "2026-12-06T14:14:07.315Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "83ee5e84-cf03-558e-4e46-f380c0d58f3b",
-    "ts": "2026-12-06T14:11:59.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
   }
 ]
