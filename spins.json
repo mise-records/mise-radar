@@ -1,5 +1,47 @@
 [
   {
+    "id": "b347e5c0-e1c8-cc72-d1c0-234694c338ee",
+    "ts": "2026-12-07T23:03:19.247Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "8f5032e1-b250-4221-0ea0-0a8ee4fffb36",
+    "ts": "2026-12-07T23:03:15.697Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "0c092103-be29-afea-e553-33724f3b19f5",
+    "ts": "2026-12-07T23:01:52.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "8df1cc44-2809-9d6d-f0bb-bac07bcf5187",
+    "ts": "2026-12-07T23:00:39.030Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "db1f0b30-8e59-42b8-6110-04aca3281d80",
+    "ts": "2026-12-07T22:59:41.316Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Elaine Thibert et Gregory Charles",
+    "title": "Un jour Noel"
+  },
+  {
+    "id": "fdf7176a-9b53-33e5-1506-c36bc9485075",
+    "ts": "2026-12-07T22:59:39.931Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
     "id": "2e3ebd18-1e6f-7793-f567-67879184fbcb",
     "ts": "2026-12-07T22:56:26.248Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "RATATA"
-  },
-  {
-    "id": "efffe606-e7c5-e89e-42b5-8dc40f34abbf",
-    "ts": "2026-12-07T04:17:56.461Z",
-    "ch": "lestubesfranco",
-    "artists": "La Patere Rose",
-    "title": "Decapote (2010)"
-  },
-  {
-    "id": "0d2006d1-093d-5f7f-f4a5-bf02649e0125",
-    "ts": "2026-12-07T04:15:53.910Z",
-    "ch": "influencefranco",
-    "artists": "Lartiste, Benny Adam, Nej, khadija taayalt",
-    "title": "HADAK ZINE"
-  },
-  {
-    "id": "c0c4224b-8bb3-ba5e-ed5f-b5fa714c76a8",
-    "ts": "2026-12-07T04:15:00.045Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "5f82120e-3964-f650-a5ad-80eb1416f969",
-    "ts": "2026-12-07T04:14:57.126Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Je n'ai pas compris"
-  },
-  {
-    "id": "2b3bcb2c-1b61-1725-0262-17323574b95c",
-    "ts": "2026-12-07T04:13:52.560Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Fayolle"
-  },
-  {
-    "id": "afc1382b-9e22-6ba5-1041-a299d6d5f717",
-    "ts": "2026-12-07T04:11:47.171Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
   }
 ]
