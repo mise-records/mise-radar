@@ -1,5 +1,33 @@
 [
   {
+    "id": "ab1e6ec3-b290-6230-cb3c-06657d2cd622",
+    "ts": "2026-12-07T23:53:10.936Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "f6a7bc61-2f63-2fe1-c92e-824b775bc1a2",
+    "ts": "2026-12-07T23:52:10.580Z",
+    "ch": "influencefranco",
+    "artists": "Barnev",
+    "title": "Ça nous ressemble pas"
+  },
+  {
+    "id": "18b91300-4602-5f2f-7017-1d2b6ef552c3",
+    "ts": "2026-12-07T23:50:43.119Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "1201ae36-342c-9fcf-1ca8-6e2911e05822",
+    "ts": "2026-12-07T23:50:17.790Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
     "id": "64496026-9ce0-b01d-9571-21aa0674977a",
     "ts": "2026-12-07T23:48:32.434Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Saison"
-  },
-  {
-    "id": "36d450e1-7419-e685-d463-880a8b87b6bd",
-    "ts": "2026-12-07T05:05:37.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Me, Mom & Morgentaler",
-    "title": "Anarchie (1993)"
-  },
-  {
-    "id": "ffbce27f-efda-0d1e-e770-312c60c5758c",
-    "ts": "2026-12-07T05:05:27.121Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
-  },
-  {
-    "id": "967ad410-c3fd-b6b0-f4cb-728069d9c597",
-    "ts": "2026-12-07T05:02:56.724Z",
-    "ch": "attitudefranco",
-    "artists": "Aleas",
-    "title": "Chialeuse"
-  },
-  {
-    "id": "4aae1f17-35a9-499c-8cff-f5a95f0d5bfb",
-    "ts": "2026-12-07T05:02:54.275Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
