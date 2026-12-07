@@ -1,5 +1,47 @@
 [
   {
+    "id": "be210235-670b-b33e-c7ed-15e360df45ff",
+    "ts": "2026-12-07T09:38:24.298Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "e8e1320a-35cd-34dd-47a4-2cecf97673c3",
+    "ts": "2026-12-07T09:38:06.613Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "2b363dc4-b10b-faeb-983d-0c2ca2cee8cf",
+    "ts": "2026-12-07T09:37:39.064Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "4d280a9e-cb4f-02e4-8037-dc40d1374720",
+    "ts": "2026-12-07T09:35:16.005Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "28f8b28a-a048-e762-50b4-8a742f024a46",
+    "ts": "2026-12-07T09:35:03.186Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "7c4dd8d2-ac1d-caee-fa8d-f725e95320fc",
+    "ts": "2026-12-07T09:33:54.332Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
     "id": "4a8683ad-bf59-a37b-0350-35648cb297fd",
     "ts": "2026-12-07T09:32:26.879Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Victorella",
     "title": "La femme invisible"
-  },
-  {
-    "id": "ed285329-6fdc-9c70-4370-55a73162202f",
-    "ts": "2026-12-06T13:55:42.617Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "07d17747-d99f-8f66-4d88-04b8338af632",
-    "ts": "2026-12-06T13:54:50.660Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "e33472f6-669b-0555-9ffe-53543eb9815e",
-    "ts": "2026-12-06T13:53:40.412Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Mourir Demain"
-  },
-  {
-    "id": "e3ac5581-c70d-e48e-2289-a243a991b6c7",
-    "ts": "2026-12-06T13:52:50.690Z",
-    "ch": "influencefranco",
-    "artists": "Izzy-S",
-    "title": "Corleone"
-  },
-  {
-    "id": "e5e02755-f8b9-1461-772e-aa28f18bf76b",
-    "ts": "2026-12-06T13:52:02.124Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
-  },
-  {
-    "id": "1168b87e-55ee-5ab6-2928-ca2f36ddf24a",
-    "ts": "2026-12-06T13:50:06.259Z",
-    "ch": "attitudefranco",
-    "artists": "MARIE NEIGES",
-    "title": "Maintenant"
   }
 ]
