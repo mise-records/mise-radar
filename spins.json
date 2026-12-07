@@ -1,5 +1,40 @@
 [
   {
+    "id": "11e07646-2ab5-a8ec-bb1d-385234f14f9f",
+    "ts": "2026-12-07T15:34:14.419Z",
+    "ch": "attitudefranco",
+    "artists": "Kaëlla",
+    "title": "TON OMBRE"
+  },
+  {
+    "id": "27a18b63-024d-c75b-09da-4ad800708f8b",
+    "ts": "2026-12-07T15:34:01.178Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "24642deb-7716-2f0c-2aa9-edc7900d43ef",
+    "ts": "2026-12-07T15:31:29.557Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "dc891cbd-957f-6ccf-869f-f6a16e0fe24c",
+    "ts": "2026-12-07T15:31:02.655Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson & Solann",
+    "title": "Ça va"
+  },
+  {
+    "id": "2eb3dbb0-7c11-51e6-32a7-86806b3c44e4",
+    "ts": "2026-12-07T15:30:28.646Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
     "id": "42d93911-9281-5e18-65eb-78e79bd9c0d2",
     "ts": "2026-12-07T15:27:48.161Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Axelle Red",
     "title": "Sensualite (1993)"
-  },
-  {
-    "id": "649ba6f7-f29f-f84b-7af3-e3ac91ebdd83",
-    "ts": "2026-12-06T19:58:14.474Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "71c2ae56-7a5d-8d4e-ccea-847619df29d3",
-    "ts": "2026-12-06T19:57:11.294Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "7036e147-9d53-4a64-6f77-a36738b3a6d8",
-    "ts": "2026-12-06T19:57:04.548Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "98baa34b-e90d-0789-3878-897001873e7a",
-    "ts": "2026-12-06T19:55:24.709Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "5ae798db-1fd0-7562-f13e-896fe57a55e6",
-    "ts": "2026-12-06T19:53:58.550Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Je marche comme on tombe"
   }
 ]
