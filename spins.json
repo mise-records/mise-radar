@@ -1,5 +1,26 @@
 [
   {
+    "id": "329a26f6-8ba6-478b-39d3-eed10cb81fe8",
+    "ts": "2026-12-07T08:58:18.006Z",
+    "ch": "attitudefranco",
+    "artists": "Tom Leger",
+    "title": "Toujours mieux"
+  },
+  {
+    "id": "6b0103d2-4bbe-ab60-9253-043d0cbb46dc",
+    "ts": "2026-12-07T08:58:15.152Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "97be96cf-c765-fdd3-eec3-e630a5535fcc",
+    "ts": "2026-12-07T08:57:58.739Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
     "id": "dda02726-98e3-d696-2f18-6950de99fd6b",
     "ts": "2026-12-07T08:55:10.699Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daran Et Les Chaises",
     "title": "Dormir dehors (1994)"
-  },
-  {
-    "id": "db5569aa-3d06-730d-1d98-739ff60afbb1",
-    "ts": "2026-12-06T13:17:30.294Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "dc5b6fab-5cc6-94af-eb44-1b0aeedb3699",
-    "ts": "2026-12-06T13:16:28.772Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "e4228d5f-1199-eaa0-9fc9-c5b122d57454",
-    "ts": "2026-12-06T13:14:29.450Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
   }
 ]
