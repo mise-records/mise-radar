@@ -1,5 +1,26 @@
 [
   {
+    "id": "bccd1312-14c0-f8ad-02a5-0b901ecbe926",
+    "ts": "2026-12-07T01:52:23.740Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "40c5638f-5e22-4d1c-6eb0-8a717631f098",
+    "ts": "2026-12-07T01:50:45.714Z",
+    "ch": "influencefranco",
+    "artists": "Éléa",
+    "title": "Bientôt"
+  },
+  {
+    "id": "e62dcb31-d6b6-1712-7932-70c42e3207ee",
+    "ts": "2026-12-07T01:49:41.462Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
     "id": "8d52b80b-2739-6283-9e88-70e3b9357b3b",
     "ts": "2026-12-07T01:48:04.879Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Enfants Sauvages",
     "title": "Peau"
-  },
-  {
-    "id": "5af05cf8-c662-8772-a5f4-1d82682559aa",
-    "ts": "2026-12-06T06:30:01.347Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "51048b5f-ad50-0bfc-1a03-caa68f9893e5",
-    "ts": "2026-12-06T06:29:29.367Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "8205a271-f58e-b72b-c9b5-1d5b8b1c9fd8",
-    "ts": "2026-12-06T06:28:43.255Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
   }
 ]
