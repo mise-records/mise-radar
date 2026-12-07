@@ -1,5 +1,33 @@
 [
   {
+    "id": "84f74b45-cddb-2251-b0a5-eb5401b2b92b",
+    "ts": "2026-12-07T14:38:09.618Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "d3df08a6-352e-b944-75e8-7a40b01a73b9",
+    "ts": "2026-12-07T14:37:38.768Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "64386a6d-fcb7-4f6d-85e9-afe13acb919a",
+    "ts": "2026-12-07T14:37:02.055Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Idiot"
+  },
+  {
+    "id": "7d71678d-544a-2fc0-7f1c-e1e457908c62",
+    "ts": "2026-12-07T14:35:28.092Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
     "id": "2400e891-d054-6e42-f769-29496256900a",
     "ts": "2026-12-07T14:33:31.122Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Jay",
     "title": "SCOTT"
-  },
-  {
-    "id": "f0514ca6-f451-0e5f-0ed5-717fecc9f996",
-    "ts": "2026-12-06T19:02:37.618Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "14cf6f92-9f02-00a2-50bb-a7a1660c6cc6",
-    "ts": "2026-12-06T19:02:34.411Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "bf15c305-2ceb-15c1-202f-507af9343739",
-    "ts": "2026-12-06T19:01:06.191Z",
-    "ch": "influencefranco",
-    "artists": "Julie Belanger",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "36ade755-b64b-35d0-c8a9-9fd5f91ab881",
-    "ts": "2026-12-06T19:00:06.299Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
   }
 ]
