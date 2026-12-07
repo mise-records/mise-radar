@@ -1,5 +1,26 @@
 [
   {
+    "id": "48a4ebf5-c88d-8050-4d0b-1794caf9e5f7",
+    "ts": "2026-12-07T17:42:05.904Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "0b4e9afd-bd4a-397c-58fb-1a7e7db67059",
+    "ts": "2026-12-07T17:41:53.515Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "d6123487-a429-ce03-e82b-19fb08e5ace2",
+    "ts": "2026-12-07T17:40:48.137Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
     "id": "bd9e77a3-e6a8-1024-c77d-9f43e9be8ddf",
     "ts": "2026-12-07T17:39:32.068Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lalancette",
     "title": "Noel Revient"
-  },
-  {
-    "id": "a713c896-907a-d5f1-f4fe-06749385c12b",
-    "ts": "2026-12-06T22:04:47.026Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "4d793c5a-7c01-8454-2339-d9b8345e0db4",
-    "ts": "2026-12-06T22:04:05.151Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
-  },
-  {
-    "id": "5909aefa-7ef3-54ac-8a3a-1b04f5720a3e",
-    "ts": "2026-12-06T22:03:33.503Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
