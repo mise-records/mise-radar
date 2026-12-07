@@ -1,5 +1,26 @@
 [
   {
+    "id": "9e131677-1952-dfca-8d22-5f572aab537a",
+    "ts": "2026-12-07T22:08:00.075Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Le temps passe (2003)"
+  },
+  {
+    "id": "be384fe2-46d9-4e84-e205-22598b6e8271",
+    "ts": "2026-12-07T22:07:38.709Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "006a6239-1d5e-6a73-b8b8-b82bce10bb3b",
+    "ts": "2026-12-07T22:07:16.554Z",
+    "ch": "influencefranco",
+    "artists": "Jay & Melodie-Jade Valiquette Claude",
+    "title": "Tout le monde"
+  },
+  {
     "id": "69c28a97-a45b-da44-b9e1-45ed5cd80f82",
     "ts": "2026-12-07T22:04:45.121Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Quedam",
     "title": "Boule de cristal"
-  },
-  {
-    "id": "1e1c7b7f-d800-6b4a-2fcd-9b353dc2ee8d",
-    "ts": "2026-12-07T03:19:08.322Z",
-    "ch": "influencefranco",
-    "artists": "Eman",
-    "title": "Bientot"
-  },
-  {
-    "id": "b19f462b-c60d-a5be-64ad-4e19cfe7b1b2",
-    "ts": "2026-12-07T03:18:51.421Z",
-    "ch": "lestubesfranco",
-    "artists": "TIBZ",
-    "title": "Nation"
-  },
-  {
-    "id": "d3604916-77bd-c12d-8ce2-c3f70b260653",
-    "ts": "2026-12-07T03:17:50.071Z",
-    "ch": "attitudefranco",
-    "artists": "Loic Lafrance",
-    "title": "400 CROIX"
   }
 ]
