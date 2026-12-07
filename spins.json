@@ -1,5 +1,26 @@
 [
   {
+    "id": "4b4348f0-835a-5a81-cbc5-1d739face3be",
+    "ts": "2026-12-07T05:46:46.160Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Pour l'amour du ciel"
+  },
+  {
+    "id": "8b773c78-f0b8-cc19-8ef8-4dd3f99fe7d9",
+    "ts": "2026-12-07T05:46:18.629Z",
+    "ch": "lestubesfranco",
+    "artists": "Tex Lecor",
+    "title": "Le frigidaire (1972)"
+  },
+  {
+    "id": "bd384cad-a317-2386-2b26-43f9aabbdd3a",
+    "ts": "2026-12-07T05:46:01.349Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Le grand rendez-vous"
+  },
+  {
     "id": "6c32ca7d-8a06-4971-48bb-b66a0b6972c7",
     "ts": "2026-12-07T05:43:38.616Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "TROP"
-  },
-  {
-    "id": "d12d400a-e07c-bf93-e310-42f43895d019",
-    "ts": "2026-12-06T10:09:19.226Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "883cdbac-041c-fb8f-459a-28e2e58d25ac",
-    "ts": "2026-12-06T10:08:13.069Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "3ab87cfb-370d-d992-c88d-2f16682b7106",
-    "ts": "2026-12-06T10:07:28.178Z",
-    "ch": "attitudefranco",
-    "artists": "Florence K",
-    "title": "Mon joyeux Noel"
   }
 ]
