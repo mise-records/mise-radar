@@ -1,5 +1,33 @@
 [
   {
+    "id": "5291c5aa-ddb9-3c71-6dd4-4775275ffc81",
+    "ts": "2026-12-07T10:43:26.958Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "bf667751-3a71-a81f-a198-1baff930e6c4",
+    "ts": "2026-12-07T10:43:14.847Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "374ee012-2201-00ef-f280-6fdc12d96099",
+    "ts": "2026-12-07T10:42:32.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
+    "id": "6ebf29f8-a0f8-0a5e-e5a3-c2f8143bfd72",
+    "ts": "2026-12-07T10:39:55.663Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "63160458-b96c-e1c0-f034-d2a8d45ede99",
     "ts": "2026-12-07T10:39:49.246Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Hubert Lenoir",
     "title": "Fille de personne II (2018)"
-  },
-  {
-    "id": "218b59ff-077f-e512-5f96-54fcbcd303bd",
-    "ts": "2026-12-06T15:03:20.001Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "c3265e7c-54ca-907a-3a6c-4940ff9beeca",
-    "ts": "2026-12-06T15:03:01.306Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "778437c3-3be7-0407-2bb1-a34ee2a8e672",
-    "ts": "2026-12-06T14:59:42.413Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "fe7760cb-74c3-02c4-e27d-4173712dee06",
-    "ts": "2026-12-06T14:59:35.707Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
   }
 ]
