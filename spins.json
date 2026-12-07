@@ -1,5 +1,26 @@
 [
   {
+    "id": "bca8c28a-959e-7240-3e92-dc845d4dd12c",
+    "ts": "2026-12-07T21:06:33.242Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "Elle m'a dit (2003)"
+  },
+  {
+    "id": "fd6f0141-d552-57a6-bfba-1cae133159f7",
+    "ts": "2026-12-07T21:06:25.717Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
+    "id": "5c4ea19b-f7f4-50a3-cd40-2fb212594ab9",
+    "ts": "2026-12-07T21:06:23.192Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Droit devant"
+  },
+  {
     "id": "adf5bbec-a41c-032f-41c6-e8f7f1e73a6d",
     "ts": "2026-12-07T21:03:38.027Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "2c719351-ba3f-ce7e-8f56-0bf978ea85dd",
-    "ts": "2026-12-07T02:04:46.094Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "C’est La Vie (feat. Dinos)"
-  },
-  {
-    "id": "eb181721-e03f-ccff-a063-8b04a0467822",
-    "ts": "2026-12-07T02:01:24.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "1d161c7e-cc83-dbd2-71cc-2b0821dccf58",
-    "ts": "2026-12-07T02:01:16.489Z",
-    "ch": "influencefranco",
-    "artists": "En Stereo",
-    "title": "Clair-obscur"
   }
 ]
