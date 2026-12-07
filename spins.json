@@ -1,5 +1,19 @@
 [
   {
+    "id": "04967405-8142-9b09-9a07-20d1a5df84eb",
+    "ts": "2026-12-07T21:27:41.949Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
+    "id": "cec12939-1a17-ee18-5dd2-d9bda80490c7",
+    "ts": "2026-12-07T21:26:58.795Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
     "id": "364d8328-f1b2-4fec-46bf-139557acfdb9",
     "ts": "2026-12-07T21:23:53.559Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "c66bab9c-6f38-1306-87a8-bfc35d2ac50e",
-    "ts": "2026-12-07T02:27:34.521Z",
-    "ch": "influencefranco",
-    "artists": "Queen Ka",
-    "title": "Ce soir (Poeme d'Helene Monette)"
-  },
-  {
-    "id": "83a3820a-07c2-f493-7452-f8aa8a8018c1",
-    "ts": "2026-12-07T02:26:22.281Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
