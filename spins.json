@@ -1,5 +1,33 @@
 [
   {
+    "id": "c739d77c-3eb0-eb86-e87c-80889ad37332",
+    "ts": "2026-12-07T10:48:57.119Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "4705bd56-1a89-4bdb-7b00-b87ca48ede5e",
+    "ts": "2026-12-07T10:46:57.830Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Eugène",
+    "title": "Cimetière"
+  },
+  {
+    "id": "ebc2bfc5-0955-74a7-c737-730f8b90f493",
+    "ts": "2026-12-07T10:46:18.773Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "926bb68e-cda4-f71b-8dc9-9782f4a78a56",
+    "ts": "2026-12-07T10:45:58.925Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
     "id": "5291c5aa-ddb9-3c71-6dd4-4775275ffc81",
     "ts": "2026-12-07T10:43:26.958Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "2080b85e-2908-c2d6-abd1-ec990bac7275",
-    "ts": "2026-12-06T15:07:14.299Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "6b02cc1d-c4af-7ebd-407f-dfc8de07b6cf",
-    "ts": "2026-12-06T15:06:09.276Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "4926e4e5-6cd9-28d6-4301-c17c6e893621",
-    "ts": "2026-12-06T15:05:28.405Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "ffa273e6-0b50-c662-c3c9-79a61b5e28f0",
-    "ts": "2026-12-06T15:03:26.038Z",
-    "ch": "lestubesfranco",
-    "artists": "Hubert Lenoir",
-    "title": "Fille de personne II (2018)"
   }
 ]
