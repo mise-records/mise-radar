@@ -1,5 +1,33 @@
 [
   {
+    "id": "10f20ae6-26b0-46a0-ca75-4f9c21721b0c",
+    "ts": "2026-12-07T06:33:07.166Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "'tit Verrat (1985)"
+  },
+  {
+    "id": "86fd1a35-8749-49e8-2b23-3f48d8b897ca",
+    "ts": "2026-12-07T06:32:15.628Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "95859033-99ed-1d01-cf96-29cfef9d5c46",
+    "ts": "2026-12-07T06:30:32.320Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis Perdu (2002)"
+  },
+  {
+    "id": "7a85bb87-d6d7-d276-30fa-6b635b12a4c8",
+    "ts": "2026-12-07T06:29:23.005Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Calme le jeu"
+  },
+  {
     "id": "cdc04fe4-8442-981b-8f4c-ab8c7339e913",
     "ts": "2026-12-07T06:27:47.551Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Éric Dion",
     "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "5b3e6bcb-0cef-9c84-3194-8f8e378c5d5c",
-    "ts": "2026-12-06T10:53:06.249Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "625c325d-718e-425f-5394-df3dce784ce8",
-    "ts": "2026-12-06T10:53:02.439Z",
-    "ch": "influencefranco",
-    "artists": "Domeno, Zagata",
-    "title": "Stay with me"
-  },
-  {
-    "id": "9331ee9c-e5bf-7878-65a6-b9f794d07094",
-    "ts": "2026-12-06T10:50:37.486Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "873017f9-ed6b-4f0b-1f10-97b8b459845a",
-    "ts": "2026-12-06T10:50:00.911Z",
-    "ch": "attitudefranco",
-    "artists": "Bayta",
-    "title": "Personne après nous"
   }
 ]
