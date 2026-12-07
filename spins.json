@@ -1,5 +1,40 @@
 [
   {
+    "id": "db6e02d9-a970-6522-36a5-0714de0c706d",
+    "ts": "2026-12-07T03:58:14.370Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
+    "id": "57cdf6bc-c0e3-235e-0cb5-a669c3d2167e",
+    "ts": "2026-12-07T03:58:04.868Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "5a946f82-48b7-b82e-362c-967e4d21073c",
+    "ts": "2026-12-07T03:56:54.854Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Numba 1 (feat. Aiza)"
+  },
+  {
+    "id": "378087cd-7617-e5da-cb8e-434c741fcd22",
+    "ts": "2026-12-07T03:54:52.542Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Drapeau",
+    "title": "Le fil d'Aariane"
+  },
+  {
+    "id": "0a39da2f-5f97-2494-b3b2-98a87bb610fb",
+    "ts": "2026-12-07T03:54:09.517Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
     "id": "361b512b-88c6-a0b1-070b-51a6d5401eba",
     "ts": "2026-12-07T03:54:04.254Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "99b2da74-be03-7f47-31ae-7cd8427cda4d",
-    "ts": "2026-12-06T08:19:06.381Z",
-    "ch": "attitudefranco",
-    "artists": "Alphonse Bisaillon",
-    "title": "l'avenir et moi"
-  },
-  {
-    "id": "1fba2d41-ae05-9dd7-c76b-a1235da0c4a4",
-    "ts": "2026-12-06T08:16:20.074Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "0f51e314-7b6c-3149-ef47-2679eaddeac6",
-    "ts": "2026-12-06T08:15:43.798Z",
-    "ch": "influencefranco",
-    "artists": "Tamara Weber",
-    "title": "La vague"
-  },
-  {
-    "id": "5d0e48e9-864c-9479-b79c-4a980c438396",
-    "ts": "2026-12-06T08:15:23.769Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "4e8dc1d4-6d22-0b02-4880-001adc71bbf2",
-    "ts": "2026-12-06T08:13:01.581Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Un Peu Moins Que Nous"
   }
 ]
