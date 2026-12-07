@@ -1,5 +1,19 @@
 [
   {
+    "id": "e4f6a202-faeb-5451-3282-4925465bded4",
+    "ts": "2026-12-07T12:15:40.815Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "7c5a4c36-bd82-5612-460b-5698182dbbf1",
+    "ts": "2026-12-07T12:15:39.291Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
     "id": "7a3c2367-76e5-f5f6-b185-5d0e18b243f2",
     "ts": "2026-12-07T12:12:36.904Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mahéja",
     "title": "Une seconde."
-  },
-  {
-    "id": "433e2a82-0806-845f-7c11-fad29b491ff5",
-    "ts": "2026-12-06T16:40:07.569Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "ea4b4ac6-af16-3f9d-c524-16cc6a971d19",
-    "ts": "2026-12-06T16:38:26.736Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
