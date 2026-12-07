@@ -1,5 +1,40 @@
 [
   {
+    "id": "0e0d2307-f12d-94e7-33b2-109cf2dfc170",
+    "ts": "2026-12-07T13:09:01.071Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "0dd57c9e-0d15-3561-b592-f87f882a8e01",
+    "ts": "2026-12-07T13:08:35.649Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "d18618d9-b3ad-1a1e-9460-94749352a0ec",
+    "ts": "2026-12-07T13:05:57.882Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "9d24ccc3-5721-8b7c-358c-6af7d922db5a",
+    "ts": "2026-12-07T13:05:18.844Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "7f16a030-27ad-49fa-a34d-8e83d3719418",
+    "ts": "2026-12-07T13:05:16.669Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
     "id": "3575366c-4af9-8a59-a790-71e002e5081f",
     "ts": "2026-12-07T13:03:05.220Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nathalie Simard",
     "title": "Marie-Noel"
-  },
-  {
-    "id": "394ef04b-8252-e22d-38c5-19ddb7abee25",
-    "ts": "2026-12-06T17:32:40.884Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "be649b6a-f64c-d641-277d-0fa65840e9c4",
-    "ts": "2026-12-06T17:32:15.841Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "867d0f0e-f804-a582-e44a-e55f16c618d6",
-    "ts": "2026-12-06T17:30:20.204Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "daacf4c4-5187-aafa-9a3b-2e2a7e667166",
-    "ts": "2026-12-06T17:30:11.522Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "50c4e41c-aed7-cffc-2b2a-fc6788121ea4",
-    "ts": "2026-12-06T17:29:10.315Z",
-    "ch": "lestubesfranco",
-    "artists": "Indila",
-    "title": "Derniere danse (2013)"
   }
 ]
