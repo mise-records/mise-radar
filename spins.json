@@ -1,5 +1,26 @@
 [
   {
+    "id": "3164e96b-a816-2692-8b0d-4ce554597e34",
+    "ts": "2026-12-07T20:07:35.228Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "88d2a31d-19cb-d048-245f-3a01454ce976",
+    "ts": "2026-12-07T20:06:59.951Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandre Poulin",
+    "title": "Contre toute espérance"
+  },
+  {
+    "id": "c0395a0d-ed36-6e02-cf1b-4248c9df65df",
+    "ts": "2026-12-07T20:04:45.964Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
     "id": "19c6e46b-4307-7c39-ccdf-fc5aed66f1e9",
     "ts": "2026-12-07T20:02:55.350Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "69add7fa-90d8-73a2-096a-8366497b00b8",
-    "ts": "2026-12-07T00:42:59.458Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Baert",
-    "title": "Laisse-moi tranquille"
-  },
-  {
-    "id": "31e92893-eb3e-0f3f-371a-e7c661fa06a7",
-    "ts": "2026-12-07T00:40:57.200Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "65c90ed0-bbc9-aaea-8a4a-fab0e98f57a4",
-    "ts": "2026-12-07T00:39:35.440Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
   }
 ]
