@@ -1,5 +1,40 @@
 [
   {
+    "id": "5b5333be-a710-9f05-534b-69cdbf234438",
+    "ts": "2026-12-07T06:03:41.155Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "059972ae-1d3b-444c-d9bd-af84ee036468",
+    "ts": "2026-12-07T06:03:08.702Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
+    "id": "f34cccb9-81c0-bed1-2cfa-ef8fc864c57c",
+    "ts": "2026-12-07T06:01:22.146Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
+    "id": "1ab3a674-90eb-ebb3-e471-f164eebfa1e5",
+    "ts": "2026-12-07T06:00:52.671Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
+    "id": "871b2862-47f8-7ea4-8c7d-7d41c5ce090e",
+    "ts": "2026-12-07T06:00:05.857Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
     "id": "85d4f479-0554-cb41-be54-0b33d0777ebd",
     "ts": "2026-12-07T05:58:04.911Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "9465de2a-9e11-b303-f3a0-a22e69615da8",
-    "ts": "2026-12-06T10:24:52.133Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Volutes (1991)"
-  },
-  {
-    "id": "369894aa-ff94-e2d2-7d9a-be6b123353e2",
-    "ts": "2026-12-06T10:24:07.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "074e1b72-1e77-9ebe-1432-3269271dcbd5",
-    "ts": "2026-12-06T10:22:41.663Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "d8f0f134-7a9f-0dd7-569b-7a6631bf073f",
-    "ts": "2026-12-06T10:22:05.656Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Hana"
-  },
-  {
-    "id": "70cf93b4-e868-fae1-7549-fbc8829fc2eb",
-    "ts": "2026-12-06T10:20:17.446Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon & ANJXLXE",
-    "title": "Reve un peu"
   }
 ]
