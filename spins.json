@@ -1,5 +1,40 @@
 [
   {
+    "id": "817ad263-5447-e27f-e720-9875544fecac",
+    "ts": "2026-12-08T14:50:13.465Z",
+    "ch": "attitudefranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "6c0b9d5d-6362-a48a-3f4c-3b22e9cd5849",
+    "ts": "2026-12-08T14:50:09.145Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "bc0ce75f-6b93-4c19-3182-13109edae076",
+    "ts": "2026-12-08T14:49:23.775Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "8859f336-dd80-3f45-fa98-a2c97d9ab8c4",
+    "ts": "2026-12-08T14:46:23.994Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
+    "id": "d2472ba0-3b87-200d-08f3-0e0988cc08f4",
+    "ts": "2026-12-08T14:46:00.683Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
     "id": "6c620a9b-a412-5ffa-7db3-b15a5649ac0d",
     "ts": "2026-12-08T14:43:48.465Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "6ed1703e-89e4-312a-009b-a1591bdacaff",
-    "ts": "2026-12-07T20:09:41.278Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "6a7da91c-6f22-e879-40f1-94c80528712b",
-    "ts": "2026-12-07T20:09:11.945Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "3164e96b-a816-2692-8b0d-4ce554597e34",
-    "ts": "2026-12-07T20:07:35.228Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "88d2a31d-19cb-d048-245f-3a01454ce976",
-    "ts": "2026-12-07T20:06:59.951Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandre Poulin",
-    "title": "Contre toute espérance"
-  },
-  {
-    "id": "c0395a0d-ed36-6e02-cf1b-4248c9df65df",
-    "ts": "2026-12-07T20:04:45.964Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
