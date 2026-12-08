@@ -1,5 +1,47 @@
 [
   {
+    "id": "4b4f9e2b-36ad-8505-cc10-1e0163fbe88e",
+    "ts": "2026-12-08T16:14:06.304Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "c40a3e7b-7130-5583-a8b2-8f31ee4abd70",
+    "ts": "2026-12-08T16:12:56.625Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "e84dd7c4-d0a5-c5d7-ae41-ad47a76ae3f8",
+    "ts": "2026-12-08T16:12:36.349Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "13ebfcfd-4e86-1865-df44-209a8caba4a0",
+    "ts": "2026-12-08T16:11:28.683Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "72d046c4-7cb1-cfc5-41d6-b6cac01ec8cd",
+    "ts": "2026-12-08T16:09:58.298Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "10bd9952-56fd-248f-07d1-598a0f70de5a",
+    "ts": "2026-12-08T16:09:52.563Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
     "id": "7fd2a68b-f66f-3da6-c431-450c39fb8be4",
     "ts": "2026-12-08T16:07:41.675Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "fad2c5e4-eba8-de6e-86c2-8ed2b1768f21",
-    "ts": "2026-12-07T21:33:40.171Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "4289a262-5abd-ed59-0490-b8e7f910ee5d",
-    "ts": "2026-12-07T21:33:39.371Z",
-    "ch": "influencefranco",
-    "artists": "Noemie Element",
-    "title": "Mon coeur en decembre"
-  },
-  {
-    "id": "7a48e8c0-9221-4ab9-ede2-f823e3b3effc",
-    "ts": "2026-12-07T21:32:56.740Z",
-    "ch": "lestubesfranco",
-    "artists": "Annie Philippe",
-    "title": "Pour la gloire"
-  },
-  {
-    "id": "032aa2c4-2d2f-f72d-fada-126f983f93e9",
-    "ts": "2026-12-07T21:31:33.631Z",
-    "ch": "attitudefranco",
-    "artists": "Barnabe",
-    "title": "Bleu Nowell"
-  },
-  {
-    "id": "1bcdfe1c-e85a-0898-2958-53a1ffd5adbf",
-    "ts": "2026-12-07T21:31:10.784Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "28b1f8a0-ec4d-693e-693a-4fb2dc2cfa2d",
-    "ts": "2026-12-07T21:29:59.164Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
   }
 ]
