@@ -1,5 +1,26 @@
 [
   {
+    "id": "e3db79d2-545f-8159-6068-b65e1131622b",
+    "ts": "2026-12-08T20:12:28.667Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "07084e54-dcca-7d40-a6e8-2983a0d9d870",
+    "ts": "2026-12-08T20:11:33.020Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Boston"
+  },
+  {
+    "id": "deaf529b-a2e4-b2ac-be44-57791fbc7b6d",
+    "ts": "2026-12-08T20:10:56.556Z",
+    "ch": "influencefranco",
+    "artists": "Yseult",
+    "title": "Corps"
+  },
+  {
     "id": "90957643-578d-8237-6cd8-df8937dae2d6",
     "ts": "2026-12-08T20:09:39.592Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Alex Poulin",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "9639a8c7-9056-3be2-a712-3eff2334c3bd",
-    "ts": "2026-12-08T01:30:52.134Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage",
-    "title": "MINI CLUB"
-  },
-  {
-    "id": "07893245-f8af-9dbf-6141-8b7ee24806cb",
-    "ts": "2026-12-08T01:30:25.356Z",
-    "ch": "attitudefranco",
-    "artists": "Déjà vu",
-    "title": "Darlin"
-  },
-  {
-    "id": "e8c1717c-1b30-58f0-1997-628a2a84b73b",
-    "ts": "2026-12-08T01:29:47.095Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
   }
 ]
