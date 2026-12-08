@@ -1,5 +1,47 @@
 [
   {
+    "id": "fe525186-2981-070c-dcd6-ec968f2d41fc",
+    "ts": "2026-12-08T13:49:49.327Z",
+    "ch": "attitudefranco",
+    "artists": "Francine Raymond",
+    "title": "Pense a moi (1993)"
+  },
+  {
+    "id": "330652fa-7ddf-7f87-8879-c9a38d11ee8e",
+    "ts": "2026-12-08T13:48:21.815Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "be9604d3-2be1-3d85-7497-bade454b2295",
+    "ts": "2026-12-08T13:47:24.398Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "Le mauvais temps"
+  },
+  {
+    "id": "c67cc6ad-50be-ac00-03f3-451f50a21339",
+    "ts": "2026-12-08T13:45:31.269Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "e1f4da76-a0c8-4ac7-710d-0bc506dfb268",
+    "ts": "2026-12-08T13:45:11.922Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "055b3d28-7c15-b53b-adf2-a11c9119b8d2",
+    "ts": "2026-12-08T13:44:33.843Z",
+    "ch": "attitudefranco",
+    "artists": "Aliocha",
+    "title": "C'est tout, c'est rien"
+  },
+  {
     "id": "7aec278e-edd6-16b3-4da2-200fd9db357e",
     "ts": "2026-12-08T13:42:31.626Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "f35894d9-6d39-5c51-0e85-e0e19beedef7",
-    "ts": "2026-12-07T19:06:38.744Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "9a75002c-7b18-6141-95ff-0f5b71216789",
-    "ts": "2026-12-07T19:03:49.926Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "cfaf7443-f4ff-a933-1b8b-591ecc128a16",
-    "ts": "2026-12-07T19:03:44.447Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "8e52968b-a7de-cb81-65cd-e42cc756e042",
-    "ts": "2026-12-07T19:03:14.471Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "4dff256b-5ea4-b0b9-0a39-81c7be1dacff",
-    "ts": "2026-12-07T19:01:20.097Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "3531c5ee-b0f9-66c2-1d0f-5fff3787e773",
-    "ts": "2026-12-07T18:59:19.677Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
