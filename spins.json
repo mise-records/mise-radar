@@ -1,5 +1,26 @@
 [
   {
+    "id": "30de4ca6-c6a5-85ea-dd24-35e4d1f3df1e",
+    "ts": "2026-12-08T08:13:10.625Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "On es ne nu"
+  },
+  {
+    "id": "3db6ad47-2faf-7d1b-d3a0-a4199a727690",
+    "ts": "2026-12-08T08:11:18.136Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "L'age du Bronze"
+  },
+  {
+    "id": "bf187eaa-8d15-dec0-fdec-a38fd91d6d61",
+    "ts": "2026-12-08T08:11:05.013Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sous le soleil"
+  },
+  {
     "id": "b865c0b5-c002-191e-037e-a53f03c8278f",
     "ts": "2026-12-08T08:10:00.431Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dead Obies",
     "title": "Runnin'"
-  },
-  {
-    "id": "a84d4924-b3d6-4f57-37d4-35568b08ae84",
-    "ts": "2026-12-07T13:28:09.130Z",
-    "ch": "attitudefranco",
-    "artists": "Caelin Rivers",
-    "title": "si j'avais les mots"
-  },
-  {
-    "id": "dc2189c0-bf92-d51a-ae53-e5560a395b7b",
-    "ts": "2026-12-07T13:27:11.967Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "303ca862-eb33-9f1d-6efd-8a00b4c82145",
-    "ts": "2026-12-07T13:26:52.783Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
   }
 ]
