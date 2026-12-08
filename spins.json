@@ -1,5 +1,47 @@
 [
   {
+    "id": "d6f637b9-a7b8-65ae-4bca-77b3c2e97c06",
+    "ts": "2026-12-08T12:19:00.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "73c7ffd6-bfa2-7ee3-4ced-86149c5e0a6e",
+    "ts": "2026-12-08T12:17:17.246Z",
+    "ch": "attitudefranco",
+    "artists": "Joe Dassin",
+    "title": "Et si tu n'existais pas (1975)"
+  },
+  {
+    "id": "344d9a9d-211f-209c-3a77-8e3f667b57e0",
+    "ts": "2026-12-08T12:17:13.132Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "a9b4a06d-4dcb-530f-e3fb-2e0cdbd07be5",
+    "ts": "2026-12-08T12:15:43.742Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "aae75814-cf55-c8a1-9681-e4dfa5a29eaa",
+    "ts": "2026-12-08T12:14:42.587Z",
+    "ch": "attitudefranco",
+    "artists": "Le Clan de la Savate",
+    "title": "Grandi dans l'ombre (Radio Edit)"
+  },
+  {
+    "id": "422c8071-a855-dc32-1fda-177ff6e0db8b",
+    "ts": "2026-12-08T12:13:56.365Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "4dc50b72-ffd7-a08d-5b0e-622492f07861",
     "ts": "2026-12-08T12:12:15.090Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Opium (1992)"
-  },
-  {
-    "id": "463b443c-aca9-bafc-70f1-f257be556e01",
-    "ts": "2026-12-07T17:31:47.739Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "f477e23d-8d4f-7868-b1a1-f52127b78605",
-    "ts": "2026-12-07T17:30:55.485Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "bfdc46c1-47a2-752b-7941-67affdce5f02",
-    "ts": "2026-12-07T17:30:01.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "b64587a8-3baa-3b9b-56c6-a12995b0b5a0",
-    "ts": "2026-12-07T17:29:18.851Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "0de90c4d-7019-4dc9-934c-1eb92ebb9f11",
-    "ts": "2026-12-07T17:26:46.565Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "6cbaa9ba-f973-8408-2060-458e44e1e703",
-    "ts": "2026-12-07T17:26:25.497Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
   }
 ]
