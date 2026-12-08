@@ -1,5 +1,26 @@
 [
   {
+    "id": "14f4e969-c342-6e07-9214-16c71a9661f0",
+    "ts": "2026-12-08T15:58:04.855Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "Sur Le Plancher"
+  },
+  {
+    "id": "88b7e861-650a-1476-8a91-1098829efa0c",
+    "ts": "2026-12-08T15:56:53.622Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "57f93a90-6a51-6d85-fca2-a0e11b79cf49",
+    "ts": "2026-12-08T15:56:44.595Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
     "id": "e031b6b5-66f0-3e26-a7ab-dcd6fc8ba28a",
     "ts": "2026-12-08T15:54:31.883Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "7f401849-dc16-f5b8-491b-f7062e486b30",
-    "ts": "2026-12-07T21:15:27.045Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "8daa592c-ac4b-090e-37e1-a36583867d0b",
-    "ts": "2026-12-07T21:14:04.023Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Bardot et Serge Gainsbourg",
-    "title": "Bonnie and Clyde (1968)"
-  },
-  {
-    "id": "b8b15d40-5433-55ce-23c4-e868b6b76d05",
-    "ts": "2026-12-07T21:13:21.129Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
