@@ -1,5 +1,26 @@
 [
   {
+    "id": "2386b383-2237-0580-6b24-30ffb21d1ac9",
+    "ts": "2026-12-08T09:58:51.732Z",
+    "ch": "influencefranco",
+    "artists": "Dazmo Feat Sally Folk",
+    "title": "Sortez-moi de moi"
+  },
+  {
+    "id": "8a63f2da-baa0-dc7a-b18c-cf0984ec0942",
+    "ts": "2026-12-08T09:57:29.341Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "6a437746-4a0a-0ea8-2fef-35f0ba23c91d",
+    "ts": "2026-12-08T09:55:18.788Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
     "id": "496bbd05-96b6-9567-ef54-9ce277bbdc45",
     "ts": "2026-12-08T09:54:38.916Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "93f403aa-a279-76ea-7079-a7fb610e926f",
-    "ts": "2026-12-07T15:13:41.178Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "c2216691-fb59-519d-ea76-5b9af6e56aad",
-    "ts": "2026-12-07T15:13:10.876Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "26dce84c-aab9-70e0-ec9b-eb0a25d1a76b",
-    "ts": "2026-12-07T15:10:57.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
