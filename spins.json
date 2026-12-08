@@ -1,5 +1,40 @@
 [
   {
+    "id": "0b4453b9-4eb5-d41f-c46b-817bc8fa97f3",
+    "ts": "2026-12-08T12:33:24.198Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "7829f7c3-8a09-0dcb-996b-9c2e0932e35e",
+    "ts": "2026-12-08T12:32:14.573Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
+    "id": "4c39916e-8cdf-196c-0ad9-cd39003f36f4",
+    "ts": "2026-12-08T12:30:38.398Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "f1eed255-4770-8a7e-a099-62d3a18707a2",
+    "ts": "2026-12-08T12:30:11.413Z",
+    "ch": "attitudefranco",
+    "artists": "Leonie Gray",
+    "title": "Parachute"
+  },
+  {
+    "id": "a4188cb1-69d2-1499-db91-233b3bba4534",
+    "ts": "2026-12-08T12:30:04.685Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "d4e75a0a-1ba8-31dd-9acb-ccb7ba355085",
     "ts": "2026-12-08T12:27:19.066Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "PETiTOM",
     "title": "Où aller"
-  },
-  {
-    "id": "fe9c8a35-8ac2-2fb4-e505-39141be7fb5a",
-    "ts": "2026-12-07T17:45:25.687Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Elle"
-  },
-  {
-    "id": "a0cf321c-7999-d35f-1c87-0071cfc24aa0",
-    "ts": "2026-12-07T17:45:06.869Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "28639134-8817-4bdb-61cc-3ab775f3a877",
-    "ts": "2026-12-07T17:44:13.831Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Calfeutrer les failles (2013)"
-  },
-  {
-    "id": "48a4ebf5-c88d-8050-4d0b-1794caf9e5f7",
-    "ts": "2026-12-07T17:42:05.904Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "0b4e9afd-bd4a-397c-58fb-1a7e7db67059",
-    "ts": "2026-12-07T17:41:53.515Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
