@@ -1,5 +1,19 @@
 [
   {
+    "id": "01958d9c-4ca3-cbb7-e4d6-091b68192d15",
+    "ts": "2026-12-08T15:37:04.100Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "2200fa71-62d8-6211-3b37-8e72d71977b2",
+    "ts": "2026-12-08T15:35:40.836Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
     "id": "d5a8b0b0-f191-59ac-4826-fc30e7d5036e",
     "ts": "2026-12-08T15:33:31.900Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Brunet",
     "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "6fff32c3-0392-f77e-4a34-f91907da8f8e",
-    "ts": "2026-12-07T20:56:11.666Z",
-    "ch": "influencefranco",
-    "artists": "Comment Debord",
-    "title": "Blood pareil"
-  },
-  {
-    "id": "f076bc20-c94a-0ce3-473b-a3bf3a401665",
-    "ts": "2026-12-07T20:56:02.213Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
