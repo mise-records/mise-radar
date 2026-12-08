@@ -1,5 +1,26 @@
 [
   {
+    "id": "eecf1bf8-3511-a602-d54b-048306a6344c",
+    "ts": "2026-12-08T04:48:28.836Z",
+    "ch": "influencefranco",
+    "artists": "Caracol X High Klassified",
+    "title": "Tout Est Different (remix)"
+  },
+  {
+    "id": "a81c2229-0329-2d6d-5021-33e666e37326",
+    "ts": "2026-12-08T04:48:03.399Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Cool Surf Bop"
+  },
+  {
+    "id": "dde51d40-a0ce-f3d6-4f3a-f74770033c23",
+    "ts": "2026-12-08T04:47:30.684Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
     "id": "5575a64e-28bc-ba5c-9a9b-ff1b93fc1941",
     "ts": "2026-12-08T04:44:46.105Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "51b44d8a-7c62-7fd8-b60e-d6833b5f600e",
-    "ts": "2026-12-07T10:04:30.631Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "75f8c4b6-baca-4f06-eeab-8aa91867dbe5",
-    "ts": "2026-12-07T10:03:28.689Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "7b41047b-5285-6c19-0e02-7ba0804058df",
-    "ts": "2026-12-07T10:01:53.694Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
   }
 ]
