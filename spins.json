@@ -1,5 +1,33 @@
 [
   {
+    "id": "0deebc00-0e90-66f8-cc45-5db7d7ffd5dc",
+    "ts": "2026-12-08T23:29:02.813Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "ada34c38-cc12-5870-a94f-08619c7b6205",
+    "ts": "2026-12-08T23:27:56.548Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Derniere fois!"
+  },
+  {
+    "id": "4ee63467-a31a-da76-d6e8-1d824164737c",
+    "ts": "2026-12-08T23:27:01.446Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "1e04ab1a-4080-633a-e230-4b422cb0fff3",
+    "ts": "2026-12-08T23:25:18.561Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
     "id": "c6ccc108-4803-5117-b829-f9308c5c229f",
     "ts": "2026-12-08T23:25:07.153Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Eve Cournoyer",
     "title": "Tout arrive"
-  },
-  {
-    "id": "4fe91dc2-a5e8-dc5b-7e81-868590532bcd",
-    "ts": "2026-12-08T04:44:39.496Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Sans retenue"
-  },
-  {
-    "id": "a61b59d3-28ff-89a9-9e77-b4fb4c8e596c",
-    "ts": "2026-12-08T04:44:22.420Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "76f8d471-7c08-8948-4cc5-fa36163fe5e7",
-    "ts": "2026-12-08T04:41:53.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "b32aaec9-3b81-9be6-cf84-72bb4be4fb57",
-    "ts": "2026-12-08T04:41:33.912Z",
-    "ch": "influencefranco",
-    "artists": "Jo & Lazy",
-    "title": "Incendiaire (feat. Chloe Doyon)"
   }
 ]
