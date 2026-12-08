@@ -1,5 +1,26 @@
 [
   {
+    "id": "2cf90b81-7e51-9df5-4c1a-61053b0648f4",
+    "ts": "2026-12-08T13:13:32.946Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "1c93ed56-1185-c5d4-223e-1e5b9f5510bf",
+    "ts": "2026-12-08T13:11:44.175Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "48c145da-efe0-910e-3786-87898bfa703a",
+    "ts": "2026-12-08T13:11:05.594Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
     "id": "04bad638-4659-d35d-3446-a9129071a56d",
     "ts": "2026-12-08T13:09:31.829Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kethe Magane",
     "title": "Downtown"
-  },
-  {
-    "id": "09abde68-9ef0-2767-5bcc-ea16359f9c4f",
-    "ts": "2026-12-07T18:27:00.364Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "fcaee21f-2e9c-1e8f-26b1-ea3d8c2c59eb",
-    "ts": "2026-12-07T18:26:45.152Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "31206e6d-c340-efe4-d175-6e7c53f84c40",
-    "ts": "2026-12-07T18:24:01.828Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
