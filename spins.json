@@ -1,5 +1,40 @@
 [
   {
+    "id": "0b0a5921-4c12-c341-07bf-73b772ff798d",
+    "ts": "2026-12-08T16:03:48.146Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "989b155c-5834-b31f-5762-5ce6955a808b",
+    "ts": "2026-12-08T16:03:20.144Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Eastside Story"
+  },
+  {
+    "id": "7106fec8-4f40-b796-c62c-9bc711016b48",
+    "ts": "2026-12-08T16:01:13.681Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "48f081d4-5f25-74fd-2899-728e4dadbe7f",
+    "ts": "2026-12-08T16:00:57.465Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
+    "id": "39a732e5-404d-5df1-8de5-1c7defba3f33",
+    "ts": "2026-12-08T16:00:13.114Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "14f4e969-c342-6e07-9214-16c71a9661f0",
     "ts": "2026-12-08T15:58:04.855Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Evelyne Brochu",
     "title": "Les ombres"
-  },
-  {
-    "id": "dbf6ef2f-9913-3cb7-6f45-8ada34b66c5c",
-    "ts": "2026-12-07T21:22:21.413Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "4e0d3f0b-9eb7-1a8d-785c-278017d404c4",
-    "ts": "2026-12-07T21:19:33.833Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "c2db3f81-7ae6-8c75-c88d-c3cb441a8132",
-    "ts": "2026-12-07T21:19:02.892Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "cfb74cf1-ef37-ab84-9572-ebd42994aefd",
-    "ts": "2026-12-07T21:18:13.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "0325d3d5-d89b-8fe8-3ee8-b7ea953f18db",
-    "ts": "2026-12-07T21:16:31.144Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
   }
 ]
