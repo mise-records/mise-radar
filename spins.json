@@ -1,5 +1,33 @@
 [
   {
+    "id": "69de1552-1f9f-3371-1d4f-1390fedbfe45",
+    "ts": "2026-12-08T01:44:04.855Z",
+    "ch": "influencefranco",
+    "artists": "PETiTOM",
+    "title": "Dans ma tete"
+  },
+  {
+    "id": "3607a153-5917-2ec1-9344-12c4211dabb0",
+    "ts": "2026-12-08T01:42:09.598Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbe",
+    "title": "Deserteur"
+  },
+  {
+    "id": "fa963b44-44fe-19ab-80b5-66cf960555c3",
+    "ts": "2026-12-08T01:41:45.695Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
+    "id": "c68a46a4-578b-61f8-8e9c-0a49b9bcce5d",
+    "ts": "2026-12-08T01:41:01.011Z",
+    "ch": "influencefranco",
+    "artists": "DeFoy",
+    "title": "Je m'en fous"
+  },
+  {
     "id": "0312f249-c823-2647-4e69-4aaa133005f4",
     "ts": "2026-12-08T01:38:36.710Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zéro 3, 4",
     "title": "Sur le rock"
-  },
-  {
-    "id": "23f9f32b-545a-7742-6e38-232b9a595317",
-    "ts": "2026-12-07T06:56:44.310Z",
-    "ch": "influencefranco",
-    "artists": "Xela Edna",
-    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
-  },
-  {
-    "id": "b2ec7b11-b4d0-687f-ff54-d3d6d71f0320",
-    "ts": "2026-12-07T06:55:04.040Z",
-    "ch": "attitudefranco",
-    "artists": "Gros Soleil",
-    "title": "No Name (l'homme libre)"
-  },
-  {
-    "id": "ec72b734-430d-269d-8060-eaaeeec39eff",
-    "ts": "2026-12-07T06:54:43.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "716cb289-198d-8d47-740b-2b899ab44f89",
-    "ts": "2026-12-07T06:53:25.952Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
   }
 ]
