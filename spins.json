@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5d51fee-696e-cab0-54ae-d9354e73ac5e",
+    "ts": "2026-12-08T02:17:03.260Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema, Rose Perron",
+    "title": "Tarot"
+  },
+  {
+    "id": "973747db-b93a-33d7-f0dd-0473c88695e4",
+    "ts": "2026-12-08T02:16:54.206Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "61ab84ce-daa7-785e-685b-952be6a34bd6",
+    "ts": "2026-12-08T02:16:00.016Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
     "id": "bed5d2e5-7e4e-899b-25fc-7662b5f8ec9a",
     "ts": "2026-12-08T02:14:30.897Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vulgaires Machins",
     "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "7d00885e-8615-2466-4609-570509df71fd",
-    "ts": "2026-12-07T07:32:34.730Z",
-    "ch": "influencefranco",
-    "artists": "Domeno",
-    "title": "Alleys (Version francaise) [feat. Kain]"
-  },
-  {
-    "id": "018a47e9-19aa-b330-8848-7ce13855d91e",
-    "ts": "2026-12-07T07:32:08.721Z",
-    "ch": "attitudefranco",
-    "artists": "Glass Tiger, Andrea Lindsay",
-    "title": "Pour L'amour Du Monde"
-  },
-  {
-    "id": "0bb95c47-fe99-274a-a65e-702954821531",
-    "ts": "2026-12-07T07:30:52.141Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
