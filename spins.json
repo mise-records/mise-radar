@@ -1,5 +1,26 @@
 [
   {
+    "id": "ecd84d36-1b9c-42cb-55d5-c0df871285d7",
+    "ts": "2026-12-08T04:28:26.204Z",
+    "ch": "attitudefranco",
+    "artists": "Monia Chokri",
+    "title": "Les Disparus"
+  },
+  {
+    "id": "a80d6059-28e4-641c-ef85-aa7eb0522ba9",
+    "ts": "2026-12-08T04:28:08.120Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "20833855-4df4-30c5-9b0c-579786588d44",
+    "ts": "2026-12-08T04:26:23.072Z",
+    "ch": "influencefranco",
+    "artists": "Jamcrew",
+    "title": "Kraken"
+  },
+  {
     "id": "d0435a92-00e6-1c0e-c68e-7f94c3432cd9",
     "ts": "2026-12-08T04:25:08.190Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roch Voisine",
     "title": "Helene (1989)"
-  },
-  {
-    "id": "27d5a5f3-0756-62ab-b1e1-80de33faff62",
-    "ts": "2026-12-07T09:43:55.245Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "1ba3fdd1-944c-adb3-9c5e-91d8a1dd4751",
-    "ts": "2026-12-07T09:43:48.304Z",
-    "ch": "influencefranco",
-    "artists": "Junes",
-    "title": "Laisser aller"
-  },
-  {
-    "id": "e7595063-6338-36ee-cd78-ad2372fbcda5",
-    "ts": "2026-12-07T09:40:57.175Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
   }
 ]
