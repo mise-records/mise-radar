@@ -1,5 +1,40 @@
 [
   {
+    "id": "c23249f9-5e0d-17a1-c85a-90d591389b8e",
+    "ts": "2026-12-08T22:14:24.612Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "a35befdf-8e13-ed7d-daa0-3336da420eab",
+    "ts": "2026-12-08T22:12:20.265Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Hors du temps"
+  },
+  {
+    "id": "ee9f66e1-1f59-d5d9-70b6-3bbec1d67f93",
+    "ts": "2026-12-08T22:10:42.142Z",
+    "ch": "influencefranco",
+    "artists": "Aiza",
+    "title": "Kite"
+  },
+  {
+    "id": "d28aed1c-4fce-089b-ef63-f2d214f8a3fa",
+    "ts": "2026-12-08T22:10:29.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "a7ccedc3-c600-7a16-8ab1-95f67d3452ee",
+    "ts": "2026-12-08T22:09:18.820Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
     "id": "77f14794-dfa4-d768-9005-db85aa62e5bb",
     "ts": "2026-12-08T22:08:13.482Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charlotte Cardin",
     "title": "Faufile (2017)"
-  },
-  {
-    "id": "0e950229-9f54-d9cb-d534-102dac9f33ae",
-    "ts": "2026-12-08T03:30:19.010Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Monstre"
-  },
-  {
-    "id": "58f33453-9ffd-faae-baf7-06f4a33095d6",
-    "ts": "2026-12-08T03:27:13.321Z",
-    "ch": "attitudefranco",
-    "artists": "Anatole",
-    "title": "Donna la folle"
-  },
-  {
-    "id": "958e24d3-c2a3-54a3-20eb-1e3bd029b00e",
-    "ts": "2026-12-08T03:26:38.915Z",
-    "ch": "influencefranco",
-    "artists": "Jodo Kast, L'Gros, DJ.Horg",
-    "title": "Hard"
-  },
-  {
-    "id": "f1aebb1f-8c41-f85c-12f9-05d740dd1d5e",
-    "ts": "2026-12-08T03:26:35.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sous-sol"
-  },
-  {
-    "id": "72d4d57d-85a9-4305-73fd-49379ebcbd03",
-    "ts": "2026-12-08T03:23:19.639Z",
-    "ch": "attitudefranco",
-    "artists": "Balcon sans princesse",
-    "title": "Nouvelles couleurs"
   }
 ]
