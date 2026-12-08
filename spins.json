@@ -1,5 +1,19 @@
 [
   {
+    "id": "0c5b9f2b-c2a0-135b-694d-428db77e7b91",
+    "ts": "2026-12-08T09:17:11.610Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Dis-moi, dis-moi (1990)"
+  },
+  {
+    "id": "2f460ea6-1550-edc0-5147-9c4c32441006",
+    "ts": "2026-12-08T09:15:33.824Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
     "id": "90c14054-5efe-c504-6259-22d577eecff8",
     "ts": "2026-12-08T09:14:28.175Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vaillance",
     "title": "Envie de me reposer"
-  },
-  {
-    "id": "b0fc7c1a-97b7-fc34-afbf-76df6101a125",
-    "ts": "2026-12-07T14:32:48.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "a728ce48-68b4-04bc-050a-ff377151c292",
-    "ts": "2026-12-07T14:32:12.759Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
   }
 ]
