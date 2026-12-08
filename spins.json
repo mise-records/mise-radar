@@ -1,5 +1,26 @@
 [
   {
+    "id": "8e966336-fa6d-b633-8277-a10672afb2d6",
+    "ts": "2026-12-08T21:27:08.009Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "c1541296-8ca6-4008-a7f9-ce79a9f79d3a",
+    "ts": "2026-12-08T21:26:29.340Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "caae7307-44a3-4102-8c17-01a86113dd31",
+    "ts": "2026-12-08T21:26:28.857Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
     "id": "e0aa6f4e-1501-3816-a879-a5c9c3b56055",
     "ts": "2026-12-08T21:24:01.357Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vulgaires Machins",
     "title": "Compter les corps (2006)"
-  },
-  {
-    "id": "fc950e79-dd0a-e0d5-875e-e1f82ecac717",
-    "ts": "2026-12-08T02:43:02.384Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "99d304f6-b678-35f8-8328-83cff85b33c9",
-    "ts": "2026-12-08T02:41:57.294Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "La femme que tu es"
-  },
-  {
-    "id": "32d7a8b4-6e4a-35e3-40b5-031d14d43c38",
-    "ts": "2026-12-08T02:41:00.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
