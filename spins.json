@@ -1,5 +1,26 @@
 [
   {
+    "id": "02c252a7-ab99-523d-2cc6-110948d30408",
+    "ts": "2026-12-08T18:42:50.419Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "2c5828d1-fc40-9c48-59d5-b9eb45e83aaf",
+    "ts": "2026-12-08T18:41:37.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "26eb6654-bd71-2800-2964-e23f508f94ac",
+    "ts": "2026-12-08T18:41:00.388Z",
+    "ch": "attitudefranco",
+    "artists": "Guylaine Tanguay",
+    "title": "Ça y est, c'est Noël!"
+  },
+  {
     "id": "658cf7ad-77e8-631e-2232-bec2f1d50d89",
     "ts": "2026-12-08T18:38:59.267Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gaston Mandeville",
     "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "3de5b54f-8c79-82c0-5d4a-6c2c140cb26c",
-    "ts": "2026-12-08T00:02:28.822Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "eb6bb7be-746f-8b7d-6838-e690b884f1ac",
-    "ts": "2026-12-08T00:01:47.630Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "07ba271e-be9b-0cb0-81be-90630d287bda",
-    "ts": "2026-12-08T00:00:50.069Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
   }
 ]
