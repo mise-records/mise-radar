@@ -1,5 +1,26 @@
 [
   {
+    "id": "2502be79-2896-b2a0-5d2f-8a83fa6f67e1",
+    "ts": "2026-12-08T15:12:21.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "19f80b38-9452-5a89-86b4-36b98f8a320f",
+    "ts": "2026-12-08T15:12:12.949Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
+    "id": "e1c41711-8612-0f57-99ea-218461d37af2",
+    "ts": "2026-12-08T15:11:32.419Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
     "id": "e472bb93-58c3-534b-3bf9-fad68ad72a55",
     "ts": "2026-12-08T15:08:47.474Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cunnila",
     "title": "Il ment"
-  },
-  {
-    "id": "8f6fa169-7659-8d5c-1e20-ea2bcac3bead",
-    "ts": "2026-12-07T20:33:37.001Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "38c24403-32f2-a6a1-2cdd-a0bc454fb0fb",
-    "ts": "2026-12-07T20:31:23.235Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "93854025-2016-1a6f-5849-ed85fbbd120f",
-    "ts": "2026-12-07T20:28:50.245Z",
-    "ch": "attitudefranco",
-    "artists": "Jill Barber",
-    "title": "Vous etes mechant, M. Grinch"
   }
 ]
