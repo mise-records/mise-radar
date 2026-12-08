@@ -1,5 +1,33 @@
 [
   {
+    "id": "c4e623cd-dc7c-0e71-31d8-9a5081cb9972",
+    "ts": "2026-12-08T00:59:49.616Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "ea8065e6-5a19-ecb6-419c-c4e75440bf4c",
+    "ts": "2026-12-08T00:59:25.985Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
+    "id": "daff6a04-a1dc-c3ac-4740-d30c1455ec0c",
+    "ts": "2026-12-08T00:57:53.446Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Le Monde Est Fou"
+  },
+  {
+    "id": "5f9aebd7-dfab-197c-d72c-363cf56f0a99",
+    "ts": "2026-12-08T00:56:15.522Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
     "id": "9a043b5d-4004-99f3-cb46-f765d40e1b43",
     "ts": "2026-12-08T00:54:36.433Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Breastfeeders",
     "title": "On ne prête qu'aux riches"
-  },
-  {
-    "id": "83bb22f4-d620-977a-8f7d-b6e1c781341a",
-    "ts": "2026-12-07T06:09:22.937Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Tout pour plaire (radio edit)"
-  },
-  {
-    "id": "1d1fe0b8-78fc-69b1-d3a7-8004dbf14bb0",
-    "ts": "2026-12-07T06:08:17.961Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Les deux printemps (1996)"
-  },
-  {
-    "id": "496ac0da-d2a2-8359-c1ca-15c704df22f5",
-    "ts": "2026-12-07T06:07:10.697Z",
-    "ch": "influencefranco",
-    "artists": "Sunny",
-    "title": "Te Quiero"
-  },
-  {
-    "id": "89fb8766-4fec-8dde-0223-be13efc603b8",
-    "ts": "2026-12-07T06:06:49.264Z",
-    "ch": "attitudefranco",
-    "artists": "Gros Camion",
-    "title": "Gros buck"
   }
 ]
