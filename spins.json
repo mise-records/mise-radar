@@ -1,5 +1,33 @@
 [
   {
+    "id": "bea22e02-0d98-14f5-ccd5-df50a514b033",
+    "ts": "2026-12-08T09:08:03.318Z",
+    "ch": "influencefranco",
+    "artists": "Léonie Gray",
+    "title": "Superwoman (Deluxe)"
+  },
+  {
+    "id": "638e18d0-b79c-1453-3615-3978af8ac663",
+    "ts": "2026-12-08T09:07:35.922Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "a04c87be-963e-f128-2c32-2d66f620217f",
+    "ts": "2026-12-08T09:06:31.691Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "305f9c27-2a8f-8a9a-813f-6ba69ca7bdcf",
+    "ts": "2026-12-08T09:05:03.354Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
     "id": "6c1c304e-da4c-adf8-4094-b4d456356ea1",
     "ts": "2026-12-08T09:04:12.469Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "DoMarier",
     "title": "Helicoptere"
-  },
-  {
-    "id": "4b5e848d-2026-56d4-82ed-afbc9c6238df",
-    "ts": "2026-12-07T14:25:09.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Andie Duquette",
-    "title": "Contraire"
-  },
-  {
-    "id": "ff0f5e96-5f19-3317-ff72-09f534c2a654",
-    "ts": "2026-12-07T14:23:54.564Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "d855c564-745c-ab9a-bbd2-e034b1e2f7d6",
-    "ts": "2026-12-07T14:21:44.437Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "9ce0532a-dca9-760a-1161-000e49099ab9",
-    "ts": "2026-12-07T14:20:59.015Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Je chante comme un coyote (1978)"
   }
 ]
