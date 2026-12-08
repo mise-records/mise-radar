@@ -1,5 +1,26 @@
 [
   {
+    "id": "5b9ead8f-94f8-6827-728d-b593becaf90f",
+    "ts": "2026-12-08T02:57:18.801Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "35722a26-210d-c932-b6fe-0805bfaf2a92",
+    "ts": "2026-12-08T02:56:33.078Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, chérie",
+    "title": "Les avions"
+  },
+  {
+    "id": "e9ea8704-16f1-b565-6ae3-011367d42d52",
+    "ts": "2026-12-08T02:56:25.458Z",
+    "ch": "influencefranco",
+    "artists": "Carla Blanc",
+    "title": "Prends ca doux"
+  },
+  {
     "id": "996e58b0-7b7c-9cd2-e50d-98d85924d590",
     "ts": "2026-12-08T02:54:04.661Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "maudit vincent",
     "title": "Complique"
-  },
-  {
-    "id": "b6ff127e-ef02-0040-b4cf-3664952a836f",
-    "ts": "2026-12-07T08:14:25.622Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "4932e79e-7c16-929c-6ca5-b97fe7534e9b",
-    "ts": "2026-12-07T08:13:30.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "9c47919e-8203-12f4-6bed-68185f8a84ca",
-    "ts": "2026-12-07T08:11:08.772Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
   }
 ]
