@@ -1,5 +1,12 @@
 [
   {
+    "id": "d0165e2a-7c3f-e889-d3f6-92b264a9f9ab",
+    "ts": "2026-12-08T14:53:07.756Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
     "id": "817ad263-5447-e27f-e720-9875544fecac",
     "ts": "2026-12-08T14:50:13.465Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Octobre",
     "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "54ce0a29-2d24-8761-e571-7b91ac2b98c9",
-    "ts": "2026-12-07T20:09:58.056Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
