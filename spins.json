@@ -1,5 +1,47 @@
 [
   {
+    "id": "7adfc9f9-463a-cff5-bfff-ec07d514538f",
+    "ts": "2026-12-08T08:34:17.270Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "f26f8bdf-ff0a-12ae-f51c-7e12a5761511",
+    "ts": "2026-12-08T08:34:05.425Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "0e332b00-b276-b9e5-5fbc-63aaa060987d",
+    "ts": "2026-12-08T08:33:48.036Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "73960d5a-a087-d862-9937-98abca47609e",
+    "ts": "2026-12-08T08:31:25.719Z",
+    "ch": "attitudefranco",
+    "artists": "Jacques Dutronc",
+    "title": "La fille du Pere Noel"
+  },
+  {
+    "id": "e91c15db-760b-7a62-7b25-24d1dec357a5",
+    "ts": "2026-12-08T08:30:27.634Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "28dc6a34-b374-146d-4c0b-133053de425c",
+    "ts": "2026-12-08T08:29:27.365Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "e20cfc26-ac30-cf65-4ce9-c168a5b7025d",
     "ts": "2026-12-08T08:28:24.487Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "e633ef52-bb5a-b090-1bed-3d8273fc6cd5",
-    "ts": "2026-12-07T13:51:55.207Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "e6a06e4d-86c4-553e-a807-73862b6d1616",
-    "ts": "2026-12-07T13:49:21.917Z",
-    "ch": "attitudefranco",
-    "artists": "Hugo Perreault",
-    "title": "C'est immense"
-  },
-  {
-    "id": "84b18a67-7e01-2323-6ba7-36491ec04b6f",
-    "ts": "2026-12-07T13:47:47.273Z",
-    "ch": "influencefranco",
-    "artists": "Eadse",
-    "title": "Le corbeau"
-  },
-  {
-    "id": "fdd4fedf-5a3c-cbf8-2ae6-932ee665966d",
-    "ts": "2026-12-07T13:46:58.713Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "b80dcef2-e600-95b1-7925-43cc31cddcf6",
-    "ts": "2026-12-07T13:45:23.745Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "f54f2a96-34d3-9f96-d78f-f445104d71a6",
-    "ts": "2026-12-07T13:44:39.889Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
