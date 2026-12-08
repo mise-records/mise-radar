@@ -1,5 +1,33 @@
 [
   {
+    "id": "f6272054-9dbf-e517-bf14-d04e770cfb57",
+    "ts": "2026-12-08T15:04:06.750Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "4ef98471-f131-c164-6dce-9d6593d1b588",
+    "ts": "2026-12-08T15:03:55.454Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "739f1b96-e63e-00b0-0b9c-5a4db29551b9",
+    "ts": "2026-12-08T15:02:51.824Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "38eca3ff-712d-b4db-1e70-921c07942f5e",
+    "ts": "2026-12-08T15:01:03.281Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
     "id": "b8a0b1b8-316d-93c9-0059-02e42638c92f",
     "ts": "2026-12-08T14:59:40.082Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zachary Richard",
     "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "7ab43661-4293-c701-efb6-97b92ab5e403",
-    "ts": "2026-12-07T20:22:26.025Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "195a4dbb-4d71-09cf-63cb-0b254f7fdffd",
-    "ts": "2026-12-07T20:21:10.488Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
-  },
-  {
-    "id": "6107ac0c-d81f-f0aa-30d1-cc269dc0b078",
-    "ts": "2026-12-07T20:20:05.712Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Je dois m'en aller (1986)"
-  },
-  {
-    "id": "f9e89778-7a39-2874-3ac8-429a061efb8b",
-    "ts": "2026-12-07T20:20:04.397Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
   }
 ]
