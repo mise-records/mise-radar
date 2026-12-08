@@ -1,5 +1,26 @@
 [
   {
+    "id": "29ca9012-d5bb-a760-1857-63bac790fe46",
+    "ts": "2026-12-08T07:03:22.065Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "4dc12de9-82fe-e838-7620-fa4c5ca3b674",
+    "ts": "2026-12-08T07:03:08.091Z",
+    "ch": "influencefranco",
+    "artists": "Nic Boulay",
+    "title": "Un peu plus longtemps (av. Caro Dupont)"
+  },
+  {
+    "id": "3fbebeea-90df-011a-bc34-dc7e26516fad",
+    "ts": "2026-12-08T07:02:24.235Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "0a3f0a38-887a-77c8-a7f5-f525d09b9736",
     "ts": "2026-12-08T07:00:42.036Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jay Scott",
     "title": "Broken"
-  },
-  {
-    "id": "91534d13-f990-e403-13a3-a827007d9175",
-    "ts": "2026-12-07T12:19:00.073Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Tel un seul homme (2005)"
-  },
-  {
-    "id": "f3477a89-c1d9-9a8d-9da0-da2955dbf6e0",
-    "ts": "2026-12-07T12:18:30.101Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
-  },
-  {
-    "id": "e4f6a202-faeb-5451-3282-4925465bded4",
-    "ts": "2026-12-07T12:15:40.815Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
