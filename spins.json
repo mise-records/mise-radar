@@ -1,5 +1,47 @@
 [
   {
+    "id": "0c1a2d95-bc7b-05e7-9827-c3686b88f5ff",
+    "ts": "2026-12-08T08:18:54.786Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "e7145ca7-f04e-9953-7be9-de3e73538420",
+    "ts": "2026-12-08T08:18:03.473Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "f4c2c851-5732-b32b-84ff-542b8671475d",
+    "ts": "2026-12-08T08:17:33.270Z",
+    "ch": "influencefranco",
+    "artists": "La Bronze",
+    "title": "Un feu, mes larmes, les armes"
+  },
+  {
+    "id": "0d8dfbfd-0db2-e241-c40b-9fa334f291a4",
+    "ts": "2026-12-08T08:16:42.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "1205b5a5-40e9-24a2-be55-fc694314b4a3",
+    "ts": "2026-12-08T08:14:43.995Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "e1adfd94-4833-438e-2748-ed50f77da134",
+    "ts": "2026-12-08T08:14:43.819Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
     "id": "30de4ca6-c6a5-85ea-dd24-35e4d1f3df1e",
     "ts": "2026-12-08T08:13:10.625Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Le pyromane (2010)"
-  },
-  {
-    "id": "8c7a2292-afcd-8033-1207-703412d3b249",
-    "ts": "2026-12-07T13:34:50.111Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "2860de1e-0c5c-8502-534c-9f8a0bca1ab9",
-    "ts": "2026-12-07T13:34:29.709Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "72516e36-e435-e072-9c3c-596e3c3bae93",
-    "ts": "2026-12-07T13:33:32.925Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "48c13212-2b79-8902-501b-f5e330c6cb44",
-    "ts": "2026-12-07T13:31:34.433Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Coppée",
-    "title": "Le petit pain au chocolat"
-  },
-  {
-    "id": "dfe59f64-4aec-59af-ec4e-9790a5883a22",
-    "ts": "2026-12-07T13:30:54.390Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "7e76f085-0fd6-fb3e-635f-60aadb1d0078",
-    "ts": "2026-12-07T13:30:21.125Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
   }
 ]
