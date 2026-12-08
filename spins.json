@@ -1,5 +1,40 @@
 [
   {
+    "id": "10d6185c-b290-6055-539b-b97179cda6b7",
+    "ts": "2026-12-08T06:07:38.795Z",
+    "ch": "attitudefranco",
+    "artists": "King Khan & The Shrines",
+    "title": "Le Fils de Jacques Dutronc (2007)"
+  },
+  {
+    "id": "36b2bec2-758a-0d83-46bb-0e87dd14553d",
+    "ts": "2026-12-08T06:07:31.577Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "52fab759-1498-06ab-e1a6-10de05f6484d",
+    "ts": "2026-12-08T06:05:48.792Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "9018d5b0-934a-7459-5170-057a66c447f8",
+    "ts": "2026-12-08T06:04:37.348Z",
+    "ch": "attitudefranco",
+    "artists": "Brue",
+    "title": "Des nouveaux ami·e·s"
+  },
+  {
+    "id": "c6d25f3f-f0c0-c100-dcb5-482ef52cf66e",
+    "ts": "2026-12-08T06:03:48.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
     "id": "c1216bfb-097f-082a-68ba-7fd3e3efd57c",
     "ts": "2026-12-08T06:01:53.338Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "MARCH",
     "title": "New Desires [VF]"
-  },
-  {
-    "id": "469b02d8-53c6-beb5-fcba-e70804f11f4f",
-    "ts": "2026-12-07T11:24:07.539Z",
-    "ch": "attitudefranco",
-    "artists": "Clémentine Weck",
-    "title": "Presque"
-  },
-  {
-    "id": "443c8327-1653-13d1-9ae2-85b3ebea2e30",
-    "ts": "2026-12-07T11:23:40.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "d37abdd2-9792-1ea9-cfd0-304657f75b4c",
-    "ts": "2026-12-07T11:21:27.969Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "04e08ed6-88bf-7c63-2628-15947d36fe00",
-    "ts": "2026-12-07T11:20:52.361Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "7f0a1ef3-013f-7359-8064-5adc3cba2cc4",
-    "ts": "2026-12-07T11:20:24.377Z",
-    "ch": "attitudefranco",
-    "artists": "Cat Dio",
-    "title": "Reves si reels"
   }
 ]
