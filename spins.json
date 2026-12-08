@@ -1,5 +1,47 @@
 [
   {
+    "id": "2d6c8424-3ffc-0a9c-2ccd-f16e0fabd88d",
+    "ts": "2026-12-08T09:43:24.723Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "f6f3e95a-8d7b-f40c-bd3d-33297e8a557e",
+    "ts": "2026-12-08T09:42:22.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
+    "id": "67324c42-1bc1-f7c8-e065-c78d987feadb",
+    "ts": "2026-12-08T09:41:49.877Z",
+    "ch": "attitudefranco",
+    "artists": "Major-Moran",
+    "title": "Beatrice"
+  },
+  {
+    "id": "66bec2cb-f644-6920-6b8e-82cc9c7c4bd8",
+    "ts": "2026-12-08T09:40:00.686Z",
+    "ch": "attitudefranco",
+    "artists": "avec Catherine Major et Jeff Moran",
+    "title": "@siriusxmfranco"
+  },
+  {
+    "id": "c04da71c-2959-4838-38b8-b0d38af3a24a",
+    "ts": "2026-12-08T09:39:48.352Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "47526dae-9ea4-b0b0-dc4d-cf8e6810dcd7",
+    "ts": "2026-12-08T09:39:38.195Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
     "id": "f7ce7117-b53c-3d6d-1e79-b5e61fbf1754",
     "ts": "2026-12-08T09:37:01.350Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Surette",
     "title": "Fou fou fou"
-  },
-  {
-    "id": "d497a5cf-dc43-a7a8-55e4-bca85b4eac3b",
-    "ts": "2026-12-07T14:58:35.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "249e230f-9a59-9115-4883-806b86c7eeec",
-    "ts": "2026-12-07T14:58:08.804Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "94a5d392-ce2d-2fe8-aaa0-ec5d16e2006c",
-    "ts": "2026-12-07T14:56:35.512Z",
-    "ch": "attitudefranco",
-    "artists": "Claude Dubois",
-    "title": "Bebe jajou la toune"
-  },
-  {
-    "id": "00803d6c-db3c-e73c-ead2-b752b1d008b5",
-    "ts": "2026-12-07T14:55:30.107Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "97177845-3854-f166-1710-a444bd1242e3",
-    "ts": "2026-12-07T14:55:13.491Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "fbe04b98-6e08-5b23-1ee0-22c45c91538f",
-    "ts": "2026-12-07T14:52:35.372Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie-Jade",
-    "title": "vous"
   }
 ]
