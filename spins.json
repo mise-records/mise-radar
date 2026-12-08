@@ -1,5 +1,40 @@
 [
   {
+    "id": "b531bbad-34f0-7b01-873e-1946355d8bcc",
+    "ts": "2026-12-08T20:53:52.402Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Ailleurs"
+  },
+  {
+    "id": "06c26b0c-7f42-cbde-f544-0b244cdbcf81",
+    "ts": "2026-12-08T20:53:46.282Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "a0bb15b5-b2a2-52e0-e6a8-9f1f279990bc",
+    "ts": "2026-12-08T20:53:30.617Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Homme de rien"
+  },
+  {
+    "id": "889f91ef-9abc-ee08-96bc-91f9147358ec",
+    "ts": "2026-12-08T20:50:39.047Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "1d87e8d7-69cd-ff2c-5b26-a46689b88703",
+    "ts": "2026-12-08T20:50:21.522Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
     "id": "c16fa1ce-2451-b746-0336-2d2e180c5c19",
     "ts": "2026-12-08T20:50:15.920Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Michel Rivard",
     "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "d400021a-b383-15e0-602d-9ef15fde7bb2",
-    "ts": "2026-12-08T02:11:33.404Z",
-    "ch": "influencefranco",
-    "artists": "Nik Segoya",
-    "title": "Rester avec toi"
-  },
-  {
-    "id": "d81b2b43-4e20-c812-f2e4-5f2549305822",
-    "ts": "2026-12-08T02:11:18.488Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Plattsburgh Drive-In Blues (1969)"
-  },
-  {
-    "id": "146fcaff-1f5f-285d-d71a-c03898102843",
-    "ts": "2026-12-08T02:08:41.530Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "c7bff51a-7a8b-2b23-2737-050d5b2b5e52",
-    "ts": "2026-12-08T02:08:35.599Z",
-    "ch": "influencefranco",
-    "artists": "Laurence St-martin, Adamo",
-    "title": "Premier Rodeo"
-  },
-  {
-    "id": "a5f5a417-0d85-253e-f7c4-c1fe88b55bda",
-    "ts": "2026-12-08T02:07:07.009Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Flynn",
-    "title": "Sur la route (1987)"
   }
 ]
