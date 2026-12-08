@@ -1,5 +1,47 @@
 [
   {
+    "id": "f01b3be7-6e0a-6652-5381-5b9d72e4c080",
+    "ts": "2026-12-08T21:54:20.632Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "88191495-ff2e-6d56-2557-a9e3fe7ebc83",
+    "ts": "2026-12-08T21:54:08.973Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Si je rampe"
+  },
+  {
+    "id": "efb8534a-18fe-0a2b-f7f5-06934e1c9f9c",
+    "ts": "2026-12-08T21:53:40.195Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "5190b0af-0156-ea6a-f1de-719bef7fa5d9",
+    "ts": "2026-12-08T21:51:38.387Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "8c4a9d8e-759e-c326-e35e-20d7f6391a8a",
+    "ts": "2026-12-08T21:51:18.998Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "Tout le monde a ses raisons"
+  },
+  {
+    "id": "77cdfa6f-5978-9eda-9866-a802807b7777",
+    "ts": "2026-12-08T21:51:17.866Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
     "id": "5f76987c-2746-cb4a-e19c-6e99f852fce1",
     "ts": "2026-12-08T21:47:54.583Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stromae",
     "title": "Papaoutai (2013)"
-  },
-  {
-    "id": "3327f3f6-436c-f18b-fc24-9e56c62573f4",
-    "ts": "2026-12-08T03:09:07.879Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Le soleil a son zenith"
-  },
-  {
-    "id": "fbda66bc-9eba-1f94-20a1-c8d72a7e1877",
-    "ts": "2026-12-08T03:08:54.832Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "346dd202-3ceb-db52-81a0-00648cbc7c1f",
-    "ts": "2026-12-08T03:08:12.216Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "7ce457a6-9da3-baf7-28f7-5a1062ff6e85",
-    "ts": "2026-12-08T03:06:26.295Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Woah Stop"
-  },
-  {
-    "id": "f6a14509-c1b2-6198-a8f7-ba21f07830d8",
-    "ts": "2026-12-08T03:05:52.499Z",
-    "ch": "attitudefranco",
-    "artists": "Pascal Larose & l'Orchestre savoureux",
-    "title": "La tete a terre"
-  },
-  {
-    "id": "19addf92-dfb8-3ca8-29dd-134acfdcfab0",
-    "ts": "2026-12-08T03:05:38.520Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
   }
 ]
