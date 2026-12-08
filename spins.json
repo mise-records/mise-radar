@@ -1,5 +1,40 @@
 [
   {
+    "id": "b227b677-a363-d2b6-ae46-b131825f6f43",
+    "ts": "2026-12-08T10:53:35.839Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "c0c00f03-00bd-215f-f6d6-da88dee571b5",
+    "ts": "2026-12-08T10:53:12.802Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "4becdff9-ded9-f091-e399-92a4592e51ad",
+    "ts": "2026-12-08T10:51:59.157Z",
+    "ch": "lestubesfranco",
+    "artists": "Andreanne A. Malette",
+    "title": "Fou (2017)"
+  },
+  {
+    "id": "2ff2d124-e790-4a71-4e49-1c9f3392acdc",
+    "ts": "2026-12-08T10:51:46.953Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "6d24bf71-34cf-b7ff-a8d4-8fbfb40e6ce1",
+    "ts": "2026-12-08T10:51:08.873Z",
+    "ch": "influencefranco",
+    "artists": "Inouï & Juan Talo Naranjo",
+    "title": "Marianne (feat. Mike Clay & Juan Talo)"
+  },
+  {
     "id": "199103a8-1baf-78af-adb6-d4e1c1badeac",
     "ts": "2026-12-08T10:48:47.274Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Choses Sauvages",
     "title": "La valse des trottoirs"
-  },
-  {
-    "id": "31142723-439c-e8d4-a3fe-3ac3b6903f60",
-    "ts": "2026-12-07T16:13:53.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "ee600110-733a-4747-54a8-ba63dcca3b49",
-    "ts": "2026-12-07T16:12:32.193Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "1ebfa825-bc2b-6299-edf9-3690c639ea94",
-    "ts": "2026-12-07T16:11:16.541Z",
-    "ch": "attitudefranco",
-    "artists": "Les Respectables",
-    "title": "Ma vie a l'heure (2002)"
-  },
-  {
-    "id": "e912ad3b-d192-c002-cc13-aab0a10a3c71",
-    "ts": "2026-12-07T16:10:29.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "dd190d84-c53a-c67f-8641-8a731c32051c",
-    "ts": "2026-12-07T16:08:38.944Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
   }
 ]
