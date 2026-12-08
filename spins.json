@@ -1,5 +1,33 @@
 [
   {
+    "id": "bcdc9121-c982-4b8e-7766-df85ddb6ae88",
+    "ts": "2026-12-08T21:14:12.297Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "df060f0c-236e-14c6-a8be-9da2df1a78be",
+    "ts": "2026-12-08T21:12:32.509Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "fca075ab-1b66-7538-0ba7-f87ad265d6e3",
+    "ts": "2026-12-08T21:12:23.975Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "39188779-a19b-c73a-2846-25e6c97196fb",
+    "ts": "2026-12-08T21:11:56.787Z",
+    "ch": "attitudefranco",
+    "artists": "Olivier Couture",
+    "title": "On peut tu s'taire (feat. Maheja)"
+  },
+  {
     "id": "6782be44-2ed5-ff06-9f11-1953a704ce12",
     "ts": "2026-12-08T21:10:00.842Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "FouKi feat. Jay Scott",
     "title": "Copilote"
-  },
-  {
-    "id": "7d6d77ca-0899-f5a9-7d1c-8739fa094025",
-    "ts": "2026-12-08T02:31:30.908Z",
-    "ch": "influencefranco",
-    "artists": "ZorroSlice",
-    "title": "Last Dance"
-  },
-  {
-    "id": "cb8a95c7-ec89-a956-9f62-e6443a5bbbe5",
-    "ts": "2026-12-08T02:29:29.769Z",
-    "ch": "attitudefranco",
-    "artists": "Ti-Beat",
-    "title": "Parlez-moi de lui (feat. Marcie)"
-  },
-  {
-    "id": "752986c1-e954-5c6c-d492-ea5d8cf339f5",
-    "ts": "2026-12-08T02:28:22.055Z",
-    "ch": "influencefranco",
-    "artists": "Jaymie",
-    "title": "Ciel azur"
-  },
-  {
-    "id": "8f1d0fc5-12c4-3e91-4332-f2a1ba5604a2",
-    "ts": "2026-12-08T02:26:57.331Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
   }
 ]
