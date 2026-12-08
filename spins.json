@@ -1,5 +1,26 @@
 [
   {
+    "id": "6acebe3d-e100-70ac-cae4-9fdc4b3b5f67",
+    "ts": "2026-12-08T07:12:28.330Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Six Pieds Sur Terre (1990)"
+  },
+  {
+    "id": "08bcbb58-6668-5c26-7853-81a427b15eb5",
+    "ts": "2026-12-08T07:11:26.953Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "2b7d4536-89d7-379a-d669-f76474ff8bb0",
+    "ts": "2026-12-08T07:11:07.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
     "id": "2986fd8a-9ebf-323e-5d2a-a8bd51ec6fd5",
     "ts": "2026-12-08T07:09:38.545Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle & Benny Adam",
     "title": "Ses dents"
-  },
-  {
-    "id": "20bfa8e6-4dfd-26e4-eda7-bbe04cf2f039",
-    "ts": "2026-12-07T12:29:02.475Z",
-    "ch": "attitudefranco",
-    "artists": "Avec pas d'casque",
-    "title": "Cardinal"
-  },
-  {
-    "id": "585582b1-da78-ded1-7462-e5e42d0ec8b8",
-    "ts": "2026-12-07T12:28:51.776Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "fa11c950-60eb-d371-1cdc-9d9a0db0e94a",
-    "ts": "2026-12-07T12:25:46.091Z",
-    "ch": "attitudefranco",
-    "artists": "roman.",
-    "title": "dérange"
   }
 ]
