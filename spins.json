@@ -1,5 +1,47 @@
 [
   {
+    "id": "bc7127c7-2aff-b205-5fe4-aa2a14b1a854",
+    "ts": "2026-12-08T20:19:29.660Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "9fbafc27-032a-4d46-7fbf-92150f2ed3b4",
+    "ts": "2026-12-08T20:18:38.806Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "3cdea37b-6a46-fb73-25f8-8058538097e8",
+    "ts": "2026-12-08T20:18:27.507Z",
+    "ch": "attitudefranco",
+    "artists": "Perséide",
+    "title": "Amsterdam"
+  },
+  {
+    "id": "2c4ca3aa-0ed4-18e7-9c2f-8c498978fe96",
+    "ts": "2026-12-08T20:16:00.538Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
+    "id": "29391430-c0a7-b01b-be59-8df06e81280c",
+    "ts": "2026-12-08T20:15:16.033Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "252e4cd8-eeac-903e-15f0-3ae4f40950e8",
+    "ts": "2026-12-08T20:14:07.658Z",
+    "ch": "attitudefranco",
+    "artists": "Hipshot",
+    "title": "Encore et encore"
+  },
+  {
     "id": "e3db79d2-545f-8159-6068-b65e1131622b",
     "ts": "2026-12-08T20:12:28.667Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "J'ai mal a l'amour (1998)"
-  },
-  {
-    "id": "61e66344-ac2e-36ff-10e6-8b7455ed57a6",
-    "ts": "2026-12-08T01:37:44.461Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "e400a678-d2be-af29-5ea6-8eb37f0236ea",
-    "ts": "2026-12-08T01:36:40.524Z",
-    "ch": "influencefranco",
-    "artists": "Poirier, Djely Tapa",
-    "title": "Wili"
-  },
-  {
-    "id": "31fcc7d1-1823-5a54-6c38-77344d4f05d3",
-    "ts": "2026-12-08T01:34:55.955Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "95280b85-feab-0e49-4ec7-2c9027ab8c0e",
-    "ts": "2026-12-08T01:34:13.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Mon Joe (1978)"
-  },
-  {
-    "id": "10beb0ab-dd7c-5b18-35be-1fbcb7333de5",
-    "ts": "2026-12-08T01:34:04.028Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
-  },
-  {
-    "id": "20626738-d556-405c-5402-15de8ea5b3d2",
-    "ts": "2026-12-08T01:33:39.770Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
