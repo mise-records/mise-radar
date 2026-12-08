@@ -1,5 +1,40 @@
 [
   {
+    "id": "3d24d7f8-3099-5e6a-94fc-e0fb3933ba12",
+    "ts": "2026-12-08T00:48:57.898Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "9fbb0245-78c9-ebb5-e0b7-df495b123310",
+    "ts": "2026-12-08T00:47:47.746Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Ici-bas"
+  },
+  {
+    "id": "012a1035-385c-0d5f-9b90-d06dd09eb23d",
+    "ts": "2026-12-08T00:46:08.088Z",
+    "ch": "influencefranco",
+    "artists": "Christa Maria",
+    "title": "Le Cri"
+  },
+  {
+    "id": "ae45b0dc-5024-7126-bc05-592524ee348f",
+    "ts": "2026-12-08T00:45:15.614Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Déry",
+    "title": "Kekpart (feat. Imposs)"
+  },
+  {
+    "id": "46aa1c66-b8db-b7eb-b363-1ea5ad0d13e8",
+    "ts": "2026-12-08T00:44:55.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
     "id": "09230de2-d1e9-0128-17bf-86d2676e1ec1",
     "ts": "2026-12-08T00:43:17.402Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cornette",
     "title": "Respirateur artificiel"
-  },
-  {
-    "id": "85d4f479-0554-cb41-be54-0b33d0777ebd",
-    "ts": "2026-12-07T05:58:04.911Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
-  },
-  {
-    "id": "4e925b6c-3bc1-8d0e-df01-e15ed13d3565",
-    "ts": "2026-12-07T05:56:50.332Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Appelby",
-    "title": "Immobile"
-  },
-  {
-    "id": "21aa7f8c-f16d-47ac-66ee-25ee33c1b7bb",
-    "ts": "2026-12-07T05:55:46.537Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "9a415856-c831-8406-194d-7a73e67661c2",
-    "ts": "2026-12-07T05:54:03.750Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "253f332d-1599-2055-5a22-59dca28184f3",
-    "ts": "2026-12-07T05:53:47.588Z",
-    "ch": "attitudefranco",
-    "artists": "Les Deuxluxes",
-    "title": "Springtime Devil (Version Francaise)"
   }
 ]
