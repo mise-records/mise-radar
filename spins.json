@@ -1,5 +1,26 @@
 [
   {
+    "id": "56a32e11-5918-45d1-3ea2-7a803e44afe7",
+    "ts": "2026-12-08T08:57:41.863Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Univers"
+  },
+  {
+    "id": "4df5a451-8c50-1a3b-65fc-a6d5a361a49f",
+    "ts": "2026-12-08T08:55:24.762Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Forest",
+    "title": "5 Minutes"
+  },
+  {
+    "id": "86992d14-f069-4e1e-8298-605ffd6c7bea",
+    "ts": "2026-12-08T08:55:18.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
     "id": "b79af838-d7e2-00c9-8847-d739e47c42c7",
     "ts": "2026-12-08T08:54:10.661Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bel And Quinn",
     "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "90f89494-f7de-c172-78e6-5ce18ac2b291",
-    "ts": "2026-12-07T14:12:11.526Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "c62018ed-624e-000c-0fb1-069d01aecc4a",
-    "ts": "2026-12-07T14:11:28.653Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "c2562679-8fc5-caa4-f2b0-c6dc44fd1df7",
-    "ts": "2026-12-07T14:08:44.722Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
   }
 ]
