@@ -1,5 +1,47 @@
 [
   {
+    "id": "e8c1717c-1b30-58f0-1997-628a2a84b73b",
+    "ts": "2026-12-08T01:29:47.095Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "fe1e84ee-f823-8336-1440-a46c332e9d8f",
+    "ts": "2026-12-08T01:28:13.657Z",
+    "ch": "influencefranco",
+    "artists": "Tabi Yosha",
+    "title": "Vampire"
+  },
+  {
+    "id": "a4c69bad-e32a-1e43-ac71-ce7be9c40b24",
+    "ts": "2026-12-08T01:27:33.789Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Tu m'connais trop bien"
+  },
+  {
+    "id": "09e386a7-4b2c-4504-408b-d5363be00df8",
+    "ts": "2026-12-08T01:25:48.410Z",
+    "ch": "influencefranco",
+    "artists": "Mc12 & Zach Chico",
+    "title": "Bruce Wayne"
+  },
+  {
+    "id": "383b6454-d41a-b27d-0cdd-a1c27159e79b",
+    "ts": "2026-12-08T01:25:36.475Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
+    "id": "9b07dc35-62ae-47a6-9854-f84aa6bb6301",
+    "ts": "2026-12-08T01:25:12.222Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
     "id": "64ca4456-2c25-0ed6-4f25-e2908c8a7203",
     "ts": "2026-12-08T01:23:01.915Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "d94168ac-e6b1-65bb-cb34-92cc19155ee7",
-    "ts": "2026-12-07T06:42:30.651Z",
-    "ch": "attitudefranco",
-    "artists": "Ressak",
-    "title": "Droit dedans"
-  },
-  {
-    "id": "86f184cc-50ad-0f82-cf3d-24c45265165a",
-    "ts": "2026-12-07T06:41:42.148Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Miami"
-  },
-  {
-    "id": "e43595bc-1a24-34b1-4dde-556f7c3af1e2",
-    "ts": "2026-12-07T06:39:34.930Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Dernière fois"
-  },
-  {
-    "id": "96b0a852-6c4a-0a0b-f1be-5522aedca000",
-    "ts": "2026-12-07T06:39:28.526Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Resistence"
-  },
-  {
-    "id": "220d8969-8faf-0f85-5551-6a58633cd7e6",
-    "ts": "2026-12-07T06:39:19.127Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "9dfb94f9-db90-c5bf-0185-3febc9ec6ef7",
-    "ts": "2026-12-07T06:36:31.881Z",
-    "ch": "attitudefranco",
-    "artists": "Madiba King",
-    "title": "Territoire"
   }
 ]
