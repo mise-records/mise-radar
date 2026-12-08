@@ -1,5 +1,47 @@
 [
   {
+    "id": "53d7e509-875f-f62e-9ac0-0d36f7440737",
+    "ts": "2026-12-08T09:24:29.581Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vaslaw"
+  },
+  {
+    "id": "c36a1196-2e35-27c7-d6db-1f264880ab97",
+    "ts": "2026-12-08T09:23:58.999Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "d0dcced4-087b-61fa-d4f6-e114b451a0af",
+    "ts": "2026-12-08T09:21:50.434Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "P'tite vie p'tite misere (1992)"
+  },
+  {
+    "id": "c75e201e-2ccf-17d3-8884-abb20cc0518f",
+    "ts": "2026-12-08T09:20:46.281Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "bb11313a-70c8-754b-9c9d-1334f8d5cdcf",
+    "ts": "2026-12-08T09:19:30.186Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "2db703d5-b91b-ae49-3d81-ccc4c3fb0cf3",
+    "ts": "2026-12-08T09:19:04.439Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
     "id": "0c5b9f2b-c2a0-135b-694d-428db77e7b91",
     "ts": "2026-12-08T09:17:11.610Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stella Dupre",
     "title": "Novembre"
-  },
-  {
-    "id": "50ff5132-0222-f482-f919-dbb15f27e20f",
-    "ts": "2026-12-07T14:40:53.588Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Ariane Roy",
-    "title": "Champagne rubis"
-  },
-  {
-    "id": "84f74b45-cddb-2251-b0a5-eb5401b2b92b",
-    "ts": "2026-12-07T14:38:09.618Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "d3df08a6-352e-b944-75e8-7a40b01a73b9",
-    "ts": "2026-12-07T14:37:38.768Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "64386a6d-fcb7-4f6d-85e9-afe13acb919a",
-    "ts": "2026-12-07T14:37:02.055Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Idiot"
-  },
-  {
-    "id": "7d71678d-544a-2fc0-7f1c-e1e457908c62",
-    "ts": "2026-12-07T14:35:28.092Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "2400e891-d054-6e42-f769-29496256900a",
-    "ts": "2026-12-07T14:33:31.122Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
   }
 ]
