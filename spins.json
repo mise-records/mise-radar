@@ -1,5 +1,33 @@
 [
   {
+    "id": "bd330fa4-e33c-1d5c-0c06-efcdaf2c72da",
+    "ts": "2026-12-08T07:23:39.086Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Sortir de l’ordinaire"
+  },
+  {
+    "id": "29abd5e6-43f3-8955-f4a8-1ea0ad756f0e",
+    "ts": "2026-12-08T07:23:04.585Z",
+    "ch": "influencefranco",
+    "artists": "120e rue",
+    "title": "Ce soir oublions"
+  },
+  {
+    "id": "32c8f2c5-a4e4-e939-148e-fb2d5eab60b4",
+    "ts": "2026-12-08T07:21:50.139Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
+    "id": "bffadf54-a26d-5ab7-b6ab-de8adb718579",
+    "ts": "2026-12-08T07:20:39.931Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
     "id": "17da771d-2bb1-92b0-2e8d-55e2b6271cb2",
     "ts": "2026-12-08T07:19:54.037Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noël s'invite chez vous (Holiday)",
     "title": "Noël s'invite chez vous"
-  },
-  {
-    "id": "b286a525-f502-b640-3eaa-6cfcf76ecbc7",
-    "ts": "2026-12-07T12:40:33.555Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "694a69d7-0e3e-de49-bcb1-0e05a760ccec",
-    "ts": "2026-12-07T12:39:41.534Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "6dac0ac9-44f6-597b-288c-a0b61505ba12",
-    "ts": "2026-12-07T12:39:35.622Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "0f905c99-2525-9d0e-0672-a62fcde9de72",
-    "ts": "2026-12-07T12:38:08.678Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
   }
 ]
