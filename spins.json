@@ -1,5 +1,33 @@
 [
   {
+    "id": "1ff5bdf8-8975-f837-d831-cba1d8e53662",
+    "ts": "2026-12-08T20:33:32.078Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "90cbe57e-00af-3963-55d5-a83589d93d70",
+    "ts": "2026-12-08T20:32:06.500Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Dans nos vieilles maisons (1994)"
+  },
+  {
+    "id": "e857a2e3-f430-03cf-aa5c-61e4f58e1c9d",
+    "ts": "2026-12-08T20:30:52.206Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Comme je suis (2000)"
+  },
+  {
+    "id": "a5462c92-aff9-a95a-5a85-3f4ba1e619f8",
+    "ts": "2026-12-08T20:30:45.302Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & Dumis9ne I",
+    "title": "Imagine"
+  },
+  {
     "id": "332d3bfd-b205-d2bd-4eaa-49f01c1c943e",
     "ts": "2026-12-08T20:29:37.152Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mahé",
     "title": "Encore"
-  },
-  {
-    "id": "79ca9603-e02a-61da-758c-9cc831410a6c",
-    "ts": "2026-12-08T01:49:24.489Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "A ce qu'il parait"
-  },
-  {
-    "id": "e647a27d-db6f-3542-896e-73c8afb8434e",
-    "ts": "2026-12-08T01:48:15.383Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "e7eb1a9c-99ad-7b31-6690-84d4aaa3b2f4",
-    "ts": "2026-12-08T01:47:38.923Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "c235b047-d368-e82f-b6c5-0c1374538c56",
-    "ts": "2026-12-08T01:46:35.442Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "C'est la vie"
   }
 ]
