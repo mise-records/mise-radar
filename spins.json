@@ -1,5 +1,61 @@
 [
   {
+    "id": "a91f3904-c5b0-80d8-6a62-31a92b388e8b",
+    "ts": "2026-12-08T17:25:05.189Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "2a733c4f-0080-28f7-9949-42d443e1b8ce",
+    "ts": "2026-12-08T17:24:33.799Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "98653892-27db-9d6f-d86c-e34d7e9d4b71",
+    "ts": "2026-12-08T17:24:32.517Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "52579767-a6d2-0a52-30b2-3309bbfa68b2",
+    "ts": "2026-12-08T17:22:20.544Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "07132cbc-d3ef-7b45-8bee-1c6bcdbed4d0",
+    "ts": "2026-12-08T17:22:17.861Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le reel facile"
+  },
+  {
+    "id": "bd0bf344-49e2-9331-a414-5e5203c947e6",
+    "ts": "2026-12-08T17:21:52.171Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "1322b1d0-8c7b-8b19-04d7-302a52eda860",
+    "ts": "2026-12-08T17:19:25.093Z",
+    "ch": "attitudefranco",
+    "artists": "Frank Custeau",
+    "title": "Le hockey seul"
+  },
+  {
+    "id": "5f135c03-4c1b-cb1c-78d1-58c93496d289",
+    "ts": "2026-12-08T17:19:18.359Z",
+    "ch": "influencefranco",
+    "artists": "Cunnila",
+    "title": "Il ment"
+  },
+  {
     "id": "3c01b7f5-a0b0-908e-9322-60183ff2997f",
     "ts": "2026-12-08T17:16:29.249Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sebastien Lacombe",
     "title": "Nous serons des milliers"
-  },
-  {
-    "id": "995bd1fd-13ee-c6c3-c4ef-10072b99f655",
-    "ts": "2026-12-07T22:43:24.355Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "1754164b-d542-0006-e429-d5e7d05e0d9e",
-    "ts": "2026-12-07T22:41:57.730Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Jamais"
-  },
-  {
-    "id": "fe667102-bd37-aeaa-6c5a-f0d6a0f085b4",
-    "ts": "2026-12-07T22:40:58.363Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "d784d0be-8aa1-82ea-937f-bfb4023a8302",
-    "ts": "2026-12-07T22:40:43.725Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "5200264f-03f3-6649-d3cb-a596bb1c00ce",
-    "ts": "2026-12-07T22:38:49.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "86970f3b-8a1f-3f25-d172-1753550e9b67",
-    "ts": "2026-12-07T22:37:49.780Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
-  },
-  {
-    "id": "d5704432-f2b7-e2e4-e894-c9aaca1dee86",
-    "ts": "2026-12-07T22:36:52.590Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "29da2e8f-74d5-9b8f-4fc4-9d89700c642b",
-    "ts": "2026-12-07T22:35:45.201Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
