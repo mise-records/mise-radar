@@ -1,5 +1,33 @@
 [
   {
+    "id": "c7bff51a-7a8b-2b23-2737-050d5b2b5e52",
+    "ts": "2026-12-08T02:08:35.599Z",
+    "ch": "influencefranco",
+    "artists": "Laurence St-martin, Adamo",
+    "title": "Premier Rodeo"
+  },
+  {
+    "id": "a5f5a417-0d85-253e-f7c4-c1fe88b55bda",
+    "ts": "2026-12-08T02:07:07.009Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Flynn",
+    "title": "Sur la route (1987)"
+  },
+  {
+    "id": "ae7843f8-8512-28aa-1b26-aff652350101",
+    "ts": "2026-12-08T02:05:31.639Z",
+    "ch": "influencefranco",
+    "artists": "Yama Laurent",
+    "title": "Premieres impressions"
+  },
+  {
+    "id": "eb543184-fc2b-5384-d9a5-9055c2ffc4f8",
+    "ts": "2026-12-08T02:05:26.536Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "5aa13c18-200e-733a-30fd-daafd9a3b062",
     "ts": "2026-12-08T02:03:50.056Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "95abbe54-95b9-fb1a-0c91-a00269f6561a",
-    "ts": "2026-12-07T07:22:36.038Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "e86229db-72d5-0e7b-9e35-f79831f70d56",
-    "ts": "2026-12-07T07:21:21.210Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "a9f18334-a90c-84d2-983f-1a5e40733d9b",
-    "ts": "2026-12-07T07:20:45.382Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
-  },
-  {
-    "id": "9a9b1c0b-9983-5b54-4c6d-700d9bd31c65",
-    "ts": "2026-12-07T07:19:42.512Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
   }
 ]
