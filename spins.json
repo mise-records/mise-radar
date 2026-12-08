@@ -1,5 +1,26 @@
 [
   {
+    "id": "65fd1afe-b800-28b3-6a7a-614e6b9ac608",
+    "ts": "2026-12-08T01:58:07.202Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
+    "id": "cebba49d-1d59-3914-91a5-fbd8d4028e97",
+    "ts": "2026-12-08T01:57:11.350Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "cebf9c77-8bc8-5910-30bc-8b14f0c83cdf",
+    "ts": "2026-12-08T01:54:54.209Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Rêves d'été"
+  },
+  {
     "id": "66beeab7-3d68-de98-6f9f-ff90d5ed609a",
     "ts": "2026-12-08T01:54:04.041Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lydia Kepinski",
     "title": "À l'exterieur"
-  },
-  {
-    "id": "84143e49-d1ae-d659-0ee5-665c8453cb36",
-    "ts": "2026-12-07T07:09:38.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "0dc55b30-1074-e069-118e-c3a3345d7759",
-    "ts": "2026-12-07T07:08:55.684Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "a9cb8769-db11-b9c6-3c8e-c07d84a8c44d",
-    "ts": "2026-12-07T07:08:54.953Z",
-    "ch": "attitudefranco",
-    "artists": "Jade Lessard",
-    "title": "Je te quitte"
   }
 ]
