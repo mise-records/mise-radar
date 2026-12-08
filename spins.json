@@ -1,5 +1,47 @@
 [
   {
+    "id": "efc4ff69-3a95-cdb4-e48e-9047ddcb350e",
+    "ts": "2026-12-08T19:19:35.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "1e378bd1-f348-30d1-6892-95a286fa7166",
+    "ts": "2026-12-08T19:19:18.223Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "d2cc372b-9405-d175-d45e-03c41c42dd07",
+    "ts": "2026-12-08T19:17:48.664Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "fed47935-2b0d-dd35-79bc-f3ab66d53731",
+    "ts": "2026-12-08T19:16:13.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "9c5bd6e9-0b24-37fc-b0df-5f8604c283d4",
+    "ts": "2026-12-08T19:15:32.110Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Elle n'entend plus battre son coeur"
+  },
+  {
+    "id": "4f98421e-52c6-ae25-f62c-bf383dc52fce",
+    "ts": "2026-12-08T19:14:31.902Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "6183defe-6bd9-71b3-35f7-18fe7c43addd",
     "ts": "2026-12-08T19:11:48.688Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Statzz",
     "title": "Laisse Moi"
-  },
-  {
-    "id": "2fe35b94-7012-6021-55ae-7270faffd49c",
-    "ts": "2026-12-08T00:40:25.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "6de2cc27-f353-92e2-86e9-a6c739bedf9d",
-    "ts": "2026-12-08T00:40:05.979Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "8d29a622-5e38-e482-5e5e-845e769e68f1",
-    "ts": "2026-12-08T00:37:14.475Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "e31a467d-603c-026d-097b-6c37edcb5f9c",
-    "ts": "2026-12-08T00:36:09.483Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "c7661095-929a-5b0d-86df-86f840504c2a",
-    "ts": "2026-12-08T00:34:53.071Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Katrine Sansregret",
-    "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "c32529c9-f583-093d-6124-8cebd7cc58ea",
-    "ts": "2026-12-08T00:33:13.802Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
   }
 ]
