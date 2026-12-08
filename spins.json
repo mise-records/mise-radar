@@ -1,5 +1,40 @@
 [
   {
+    "id": "b1cf75c3-c406-575c-b631-95ea55d86f83",
+    "ts": "2026-12-08T00:08:51.698Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1980)"
+  },
+  {
+    "id": "ebab95ee-67c9-0627-114d-3bd15184a24d",
+    "ts": "2026-12-08T00:08:33.702Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "e69b9b48-3a57-a880-ade2-1b2b876ef0c6",
+    "ts": "2026-12-08T00:07:37.115Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "77e011c4-ad91-ea86-3679-867f4dc3b203",
+    "ts": "2026-12-08T00:05:56.145Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "df7c373f-4499-1c42-1cdc-de7496a3123f",
+    "ts": "2026-12-08T00:04:31.416Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna & Eius Echo",
+    "title": "Indigeste"
+  },
+  {
     "id": "92b11da6-c59a-aeaa-c6dc-d3a78ed85391",
     "ts": "2026-12-08T00:03:48.404Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet",
     "title": "Angela (1988)"
-  },
-  {
-    "id": "39988255-05e6-6b92-337b-1afb134a6e17",
-    "ts": "2026-12-07T05:21:16.639Z",
-    "ch": "influencefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "1ce5f6aa-f6d5-5935-3bdf-518db6ffd1dd",
-    "ts": "2026-12-07T05:20:36.598Z",
-    "ch": "attitudefranco",
-    "artists": "Remi Chasse",
-    "title": "Je refuse de nous laisser mourir"
-  },
-  {
-    "id": "86ba94f1-2373-62a5-c920-9b8c34512c90",
-    "ts": "2026-12-07T05:18:58.160Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "cb80ed60-77af-d4bc-d42a-d44b0b0ce2b6",
-    "ts": "2026-12-07T05:18:24.900Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "7509734b-c0cf-4168-75b9-0f25fda7db8f",
-    "ts": "2026-12-07T05:18:04.911Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Golden Age"
   }
 ]
