@@ -1,5 +1,40 @@
 [
   {
+    "id": "366fdf91-7a62-bef2-1e40-27cfb547ef47",
+    "ts": "2026-12-08T13:33:27.812Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "5ae28c2d-c33c-6150-86d1-7917b5bfb5dc",
+    "ts": "2026-12-08T13:33:12.938Z",
+    "ch": "attitudefranco",
+    "artists": "Albert Asselin",
+    "title": "Sauter dans le vide"
+  },
+  {
+    "id": "2628f2a8-8fbc-b38d-f59d-c6d5e9b14eef",
+    "ts": "2026-12-08T13:32:45.188Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Flynn",
+    "title": "Sur la route (1987)"
+  },
+  {
+    "id": "a82ef51f-6f33-97df-bfcf-9a53730ffb5d",
+    "ts": "2026-12-08T13:30:37.713Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "63d40c15-df65-a4d1-4900-94b7c0bcd1d3",
+    "ts": "2026-12-08T13:30:26.749Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
     "id": "f15a6161-274b-43e5-8662-1d0d02e04971",
     "ts": "2026-12-08T13:29:44.654Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Vol a l'etalage"
-  },
-  {
-    "id": "b12fbfd3-c9cc-fc96-0d8a-10c627892d23",
-    "ts": "2026-12-07T18:50:21.846Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
-  },
-  {
-    "id": "8fa9d7aa-773d-1499-74ed-ff65994b0c40",
-    "ts": "2026-12-07T18:48:57.921Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "f3d1ce6b-a1bf-808c-a555-0adc9b509fdd",
-    "ts": "2026-12-07T18:47:15.775Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "c4b95c2b-beee-9d89-41f8-6a1d5aa757e4",
-    "ts": "2026-12-07T18:46:32.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "La Manic (1966)"
-  },
-  {
-    "id": "bd49120e-ff9d-16ce-e4c4-7f9fd9c9c822",
-    "ts": "2026-12-07T18:45:12.614Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
