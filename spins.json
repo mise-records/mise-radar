@@ -1,5 +1,40 @@
 [
   {
+    "id": "6c620a9b-a412-5ffa-7db3-b15a5649ac0d",
+    "ts": "2026-12-08T14:43:48.465Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "47ee0463-1288-e641-bf7f-e5175737ca4b",
+    "ts": "2026-12-08T14:43:21.128Z",
+    "ch": "attitudefranco",
+    "artists": "Tristan Guay",
+    "title": "Les marees"
+  },
+  {
+    "id": "f47f8d6c-4bcd-6a23-341a-29555fc9cae2",
+    "ts": "2026-12-08T14:43:00.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "fb9c509b-f8d3-cad5-ee60-9f6b5c2375d9",
+    "ts": "2026-12-08T14:40:56.520Z",
+    "ch": "attitudefranco",
+    "artists": "Zoey Daferuru",
+    "title": "Danser autour du sapin vert"
+  },
+  {
+    "id": "b5883402-4be9-ae57-04e3-44c0b99de23e",
+    "ts": "2026-12-08T14:40:30.861Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
     "id": "ec13f11f-3e97-4333-bebd-df9764e258a9",
     "ts": "2026-12-08T14:39:34.672Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "19c6e46b-4307-7c39-ccdf-fc5aed66f1e9",
-    "ts": "2026-12-07T20:02:55.350Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Willie"
-  },
-  {
-    "id": "e3c8303e-9ca0-7b5f-8e04-9b9187e27e32",
-    "ts": "2026-12-07T20:02:02.368Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "J'ai vu maman embrasser le Pere Noel"
-  },
-  {
-    "id": "d954f6dc-9eeb-07d7-9bb2-6472d6c75582",
-    "ts": "2026-12-07T20:01:53.022Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "fd3a7ba3-4f27-f82f-917c-fcb240061725",
-    "ts": "2026-12-07T20:00:08.583Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "1dae6da1-9e2f-b4ae-7bea-4c61f02819f0",
-    "ts": "2026-12-07T19:58:39.207Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
   }
 ]
