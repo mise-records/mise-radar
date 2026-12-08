@@ -1,5 +1,40 @@
 [
   {
+    "id": "0ddbbc8f-a746-b379-eac5-0a0acd2828cf",
+    "ts": "2026-12-08T01:18:16.305Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
+    "id": "d91f89e4-e4ce-0530-6aa9-2d40c1653d4e",
+    "ts": "2026-12-08T01:17:56.143Z",
+    "ch": "lestubesfranco",
+    "artists": "Zaz",
+    "title": "De couleurs vives"
+  },
+  {
+    "id": "8ee92585-9227-ef72-96b0-5930cb5281c1",
+    "ts": "2026-12-08T01:17:22.714Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "91d4fdfa-5984-b1d7-5d1f-ba74c45bf7e2",
+    "ts": "2026-12-08T01:15:15.139Z",
+    "ch": "attitudefranco",
+    "artists": "King Melrose & Katrine Sansregret",
+    "title": "Pour que tu m'aimes"
+  },
+  {
+    "id": "8dc37650-a79a-d362-7e21-619d08931a77",
+    "ts": "2026-12-08T01:15:08.585Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "C'est N'importe Quoi (oulalala)"
+  },
+  {
     "id": "c3b68b3c-d312-c01d-ef10-fd1d5cd41b0a",
     "ts": "2026-12-08T01:14:02.192Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Karim Ouellet",
     "title": "L'amour (2012)"
-  },
-  {
-    "id": "95859033-99ed-1d01-cf96-29cfef9d5c46",
-    "ts": "2026-12-07T06:30:32.320Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis Perdu (2002)"
-  },
-  {
-    "id": "7a85bb87-d6d7-d276-30fa-6b635b12a4c8",
-    "ts": "2026-12-07T06:29:23.005Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Calme le jeu"
-  },
-  {
-    "id": "cdc04fe4-8442-981b-8f4c-ab8c7339e913",
-    "ts": "2026-12-07T06:27:47.551Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "569bc0fd-5b81-ada1-a847-5b39553dc87f",
-    "ts": "2026-12-07T06:26:29.230Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "e31f99c8-ade6-b275-dbef-5b020d2f9e9b",
-    "ts": "2026-12-07T06:25:26.524Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
