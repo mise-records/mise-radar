@@ -1,5 +1,47 @@
 [
   {
+    "id": "4bff240f-9321-af51-95ef-b7b352832584",
+    "ts": "2026-12-08T21:33:37.324Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "All Right"
+  },
+  {
+    "id": "33d679e6-78dc-6fbb-3479-eb3977dbca20",
+    "ts": "2026-12-08T21:33:16.244Z",
+    "ch": "attitudefranco",
+    "artists": "Les Charbonniers de l'Enfer",
+    "title": "La pointe du jour"
+  },
+  {
+    "id": "47dfd6b3-2a73-d674-d5ca-622e175ef55f",
+    "ts": "2026-12-08T21:32:53.719Z",
+    "ch": "influencefranco",
+    "artists": "Zagata & Rymz",
+    "title": "Legendes"
+  },
+  {
+    "id": "98973603-d5a5-436e-c33c-72e92c61b745",
+    "ts": "2026-12-08T21:29:44.844Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "beda1074-8928-4125-f72d-19be08bca9fe",
+    "ts": "2026-12-08T21:29:33.342Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "280630f0-688a-0c49-423e-13efbffab580",
+    "ts": "2026-12-08T21:29:24.237Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "8e966336-fa6d-b633-8277-a10672afb2d6",
     "ts": "2026-12-08T21:27:08.009Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lisa Leblanc",
     "title": "Dans l'jus"
-  },
-  {
-    "id": "dfd3a4be-4e10-862e-ebe3-153f60751960",
-    "ts": "2026-12-08T02:50:11.099Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "250d56e5-a107-539d-1a1b-e50445e5ecee",
-    "ts": "2026-12-08T02:48:14.835Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Un homme sentimental"
-  },
-  {
-    "id": "dc6f0bf9-af98-2030-3e3a-9db39b6de7cc",
-    "ts": "2026-12-08T02:47:44.933Z",
-    "ch": "influencefranco",
-    "artists": "Madriina",
-    "title": "S'capter"
-  },
-  {
-    "id": "1df0342f-e8a2-eb6f-d0f6-bf2d2f2927d9",
-    "ts": "2026-12-08T02:46:45.917Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "4eabcb35-6220-8547-df58-85eef4457c76",
-    "ts": "2026-12-08T02:44:42.138Z",
-    "ch": "influencefranco",
-    "artists": "Ima, Marc Papillon",
-    "title": "C'etait l'ete (remix)"
-  },
-  {
-    "id": "6c615e02-54c4-36c5-8c72-9d882dc32576",
-    "ts": "2026-12-08T02:44:18.085Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Compter les corps (2006)"
   }
 ]
