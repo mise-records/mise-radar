@@ -1,5 +1,47 @@
 [
   {
+    "id": "edfb68d1-bb95-dc64-56b9-8da8ed0ed843",
+    "ts": "2026-12-08T14:09:56.819Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "1181eea7-0e7a-bb3f-7c4b-38ac76cd42b2",
+    "ts": "2026-12-08T14:08:54.093Z",
+    "ch": "influencefranco",
+    "artists": "Orange Lessard",
+    "title": "Un jour sur deux"
+  },
+  {
+    "id": "1e3d42e5-096e-af63-018a-8aa89bf47fd6",
+    "ts": "2026-12-08T14:08:29.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "3c7a6df8-897d-3a2f-9b38-8cd1a4f8fd3c",
+    "ts": "2026-12-08T14:06:48.635Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "b7c62bb4-7740-7b44-bf6b-31630e198d73",
+    "ts": "2026-12-08T14:06:07.622Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Copines"
+  },
+  {
+    "id": "73e46e4c-555f-900c-6b1f-b6fdda3f36fe",
+    "ts": "2026-12-08T14:05:30.497Z",
+    "ch": "lestubesfranco",
+    "artists": "TIBZ",
+    "title": "Nation"
+  },
+  {
     "id": "128ae122-de97-101e-ebfc-db909c2fd34b",
     "ts": "2026-12-08T14:02:51.388Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sally Folk",
     "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "2ebc1af4-ff73-cd21-17bd-82c350e8911e",
-    "ts": "2026-12-07T19:30:29.583Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
-  },
-  {
-    "id": "6d61084d-5a23-05d0-bb1a-aaaa005409e0",
-    "ts": "2026-12-07T19:28:29.327Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "efb1f822-39a2-31e3-12ac-dc2ca2bb0488",
-    "ts": "2026-12-07T19:27:42.322Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "866332a9-d83b-065a-230e-72417c8caed4",
-    "ts": "2026-12-07T19:27:00.693Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Drop",
-    "title": "T'oublier"
-  },
-  {
-    "id": "fbb7cb29-fa88-14e1-f667-bb15fa3889a9",
-    "ts": "2026-12-07T19:24:57.662Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "d541e811-916b-8c59-7411-627901c2ce6f",
-    "ts": "2026-12-07T19:23:50.429Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
   }
 ]
