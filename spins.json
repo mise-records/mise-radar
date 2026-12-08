@@ -1,5 +1,26 @@
 [
   {
+    "id": "be364d21-b27d-4c91-91ce-0440dfed77c9",
+    "ts": "2026-12-08T09:47:07.958Z",
+    "ch": "influencefranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "b8f05724-9d4a-3852-1a6f-f315d145d69b",
+    "ts": "2026-12-08T09:45:39.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "b7fa9975-3dae-a519-19dc-9eb05ff0ced3",
+    "ts": "2026-12-08T09:45:04.651Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Mon voisin (1997)"
+  },
+  {
     "id": "2d6c8424-3ffc-0a9c-2ccd-f16e0fabd88d",
     "ts": "2026-12-08T09:43:24.723Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "5c895c51-1fdb-b305-f0e5-e261dbe927d1",
-    "ts": "2026-12-07T15:02:29.493Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "167b08a9-cbdd-d062-e9c4-28adf1df049a",
-    "ts": "2026-12-07T15:01:08.278Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "abbf04c1-73e0-65f4-7179-f0abf80be95d",
-    "ts": "2026-12-07T14:58:40.571Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
   }
 ]
