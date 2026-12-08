@@ -1,5 +1,26 @@
 [
   {
+    "id": "36d92be1-0817-24cd-7a8d-2905699cbb61",
+    "ts": "2026-12-08T16:25:56.622Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La Catherine"
+  },
+  {
+    "id": "758939c4-38b9-8128-0fa7-d3cff389e986",
+    "ts": "2026-12-08T16:25:46.015Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
+    "id": "681257f8-c23f-f6d0-1932-6c2d57c0b0f2",
+    "ts": "2026-12-08T16:24:55.225Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
     "id": "934faf92-b980-94bb-fd76-982e1254893c",
     "ts": "2026-12-08T16:23:44.651Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "0c9e9768-c24b-3e45-6225-1ae90598cbec",
-    "ts": "2026-12-07T21:44:54.762Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "fb000c48-cc13-6938-b99f-ccafe12f31ed",
-    "ts": "2026-12-07T21:44:27.614Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "b4535084-ad6a-4fd3-11d3-ff8c2f161cc9",
-    "ts": "2026-12-07T21:44:12.290Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Remora"
   }
 ]
