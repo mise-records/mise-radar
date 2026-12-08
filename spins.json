@@ -1,5 +1,33 @@
 [
   {
+    "id": "2e948f6c-5f5c-ff9d-eab5-ea1849f6def1",
+    "ts": "2026-12-08T17:08:39.289Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "4b075c42-7fc3-4ec6-0781-bab7945cae68",
+    "ts": "2026-12-08T17:06:59.912Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "8a9f89ae-8b58-7a5b-4fcc-56d24bbf0efa",
+    "ts": "2026-12-08T17:05:44.038Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "902e7d8f-d3f6-5c86-c8a6-d3682a1ec114",
+    "ts": "2026-12-08T17:05:40.720Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
     "id": "a178ed5f-2e71-8345-ada7-48263cef36aa",
     "ts": "2026-12-08T17:02:53.036Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian",
     "title": "Genocide"
-  },
-  {
-    "id": "72cece26-02e1-55b1-922d-b394fcaa3833",
-    "ts": "2026-12-07T22:27:20.571Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "33625f45-cf68-a291-3a4c-a988b2e0fe84",
-    "ts": "2026-12-07T22:25:53.846Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "cddddbca-71d2-a3bb-726f-68cc6da23e00",
-    "ts": "2026-12-07T22:23:36.560Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "1932a8a4-e0e5-83b0-b103-d92c7f563578",
-    "ts": "2026-12-07T22:23:32.459Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
   }
 ]
