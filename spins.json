@@ -1,5 +1,26 @@
 [
   {
+    "id": "cdc987b2-9a8b-a66f-7a10-9181473efe5a",
+    "ts": "2026-12-08T14:33:00.065Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "b5444262-3162-7cf6-64e0-f0490146978a",
+    "ts": "2026-12-08T14:31:58.556Z",
+    "ch": "influencefranco",
+    "artists": "Colossale",
+    "title": "Seul dans le bois"
+  },
+  {
+    "id": "04b328be-ff70-daae-a5f2-f70a3b4152e4",
+    "ts": "2026-12-08T14:31:35.115Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Hymne pour ceux qui ne s'excusent pas"
+  },
+  {
     "id": "a2fed9dd-e401-5089-6230-d56f773de082",
     "ts": "2026-12-08T14:29:34.029Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "TIBZ",
     "title": "Nation"
-  },
-  {
-    "id": "9999a902-140a-3440-34c7-361f3ada319f",
-    "ts": "2026-12-07T19:51:43.784Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Mourir Demain"
-  },
-  {
-    "id": "e6a25739-86fa-1972-7980-6d6aa4d44f62",
-    "ts": "2026-12-07T19:51:31.273Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "f9f8fbd2-39a0-48fc-5240-1da033415568",
-    "ts": "2026-12-07T19:49:38.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
   }
 ]
