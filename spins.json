@@ -1,5 +1,26 @@
 [
   {
+    "id": "387e0c7a-123f-e256-3d35-987e9ac978ce",
+    "ts": "2026-12-08T06:57:58.977Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Laisse-moi la chance "
+  },
+  {
+    "id": "ef823314-9280-d7f6-ffa2-2c5224dc7127",
+    "ts": "2026-12-08T06:56:57.844Z",
+    "ch": "influencefranco",
+    "artists": "Felix Dyotte et Evelyne Brochu",
+    "title": "C'est pire et c'est mieux"
+  },
+  {
+    "id": "f31c6b86-16b8-32f0-fe5e-ea69095c7efb",
+    "ts": "2026-12-08T06:56:39.907Z",
+    "ch": "attitudefranco",
+    "artists": "Les Ordures Ioniques",
+    "title": "Ma tribune"
+  },
+  {
     "id": "7358c5e1-b01d-ac54-3106-6d420ddf4d4c",
     "ts": "2026-12-08T06:53:41.751Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bye Parula",
     "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "465d660e-a3c1-71e2-47a8-c300cd9cc2c6",
-    "ts": "2026-12-07T12:12:04.724Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
-  },
-  {
-    "id": "f4f6814f-9c2a-8cdf-cc76-7b477899a9a9",
-    "ts": "2026-12-07T12:11:10.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Histoires Sans Paroles"
-  },
-  {
-    "id": "d20bc3cc-7852-3a75-77c4-325d78dfa04e",
-    "ts": "2026-12-07T12:10:32.396Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
