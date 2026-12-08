@@ -1,5 +1,26 @@
 [
   {
+    "id": "199103a8-1baf-78af-adb6-d4e1c1badeac",
+    "ts": "2026-12-08T10:48:47.274Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
+    "id": "f96af70d-c40d-accb-a007-32cb10540ab1",
+    "ts": "2026-12-08T10:48:30.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "e3e5d619-f65e-dcb3-e291-c2f8dc0665e0",
+    "ts": "2026-12-08T10:47:44.170Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
     "id": "f6f2abcd-f652-9e14-3596-9bb9de341be3",
     "ts": "2026-12-08T10:45:10.212Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Charge a bloc"
-  },
-  {
-    "id": "f239b6e0-6918-8cf8-8c47-8101ab905b5e",
-    "ts": "2026-12-07T16:07:53.437Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "4ef12f11-56b5-b9bb-4a4f-4ee4b1d8c5c3",
-    "ts": "2026-12-07T16:05:23.300Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "f9296210-5b6b-52e8-1627-714fc80dd7c9",
-    "ts": "2026-12-07T16:04:50.751Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
   }
 ]
