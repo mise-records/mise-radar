@@ -1,5 +1,26 @@
 [
   {
+    "id": "012384fe-25c4-b8d3-f2c4-eb7d714f887c",
+    "ts": "2026-12-08T04:08:37.017Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "017b50c3-d623-eb88-5aef-7edf41ac1584",
+    "ts": "2026-12-08T04:08:01.239Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "ee589f74-29f8-4edd-7b34-88af17526158",
+    "ts": "2026-12-08T04:07:14.967Z",
+    "ch": "attitudefranco",
+    "artists": "Beat Sexü",
+    "title": "Ouais"
+  },
+  {
     "id": "ecd8a177-08f6-c6f5-348d-289d9a1e1ecc",
     "ts": "2026-12-08T04:04:37.851Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kat Pereira",
     "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "72918349-24fd-6c42-aa52-e9d3ded875d6",
-    "ts": "2026-12-07T09:26:25.898Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "901fe458-1714-77d8-1b55-e723dab22c1b",
-    "ts": "2026-12-07T09:23:46.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Bran Van 3000",
-    "title": "Forest (1998)"
-  },
-  {
-    "id": "aefa903a-8f01-28c1-32fd-22be3351f245",
-    "ts": "2026-12-07T09:23:39.271Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
   }
 ]
