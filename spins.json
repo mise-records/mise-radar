@@ -1,5 +1,26 @@
 [
   {
+    "id": "5575a64e-28bc-ba5c-9a9b-ff1b93fc1941",
+    "ts": "2026-12-08T04:44:46.105Z",
+    "ch": "attitudefranco",
+    "artists": "Eve Cournoyer",
+    "title": "Tout arrive"
+  },
+  {
+    "id": "4fe91dc2-a5e8-dc5b-7e81-868590532bcd",
+    "ts": "2026-12-08T04:44:39.496Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Sans retenue"
+  },
+  {
+    "id": "a61b59d3-28ff-89a9-9e77-b4fb4c8e596c",
+    "ts": "2026-12-08T04:44:22.420Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "76f8d471-7c08-8948-4cc5-fa36163fe5e7",
     "ts": "2026-12-08T04:41:53.202Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "3a29917f-6a17-98c5-a972-839d378407e4",
-    "ts": "2026-12-07T10:01:49.326Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "b4bbf9b2-8f21-2730-bdaf-0fbd13bec8f3",
-    "ts": "2026-12-07T10:00:41.023Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "eae7274b-3ec2-d084-9804-c3991895774c",
-    "ts": "2026-12-07T09:58:37.282Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
   }
 ]
