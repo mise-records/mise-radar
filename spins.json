@@ -1,5 +1,26 @@
 [
   {
+    "id": "73f36299-638d-7992-0992-342fccce4246",
+    "ts": "2026-12-08T11:47:38.229Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
+    "id": "90da9093-e4a1-1e1f-4218-3f3c20480a16",
+    "ts": "2026-12-08T11:47:23.931Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "df3d79a5-8b6f-e352-160e-7f7c81cc920e",
+    "ts": "2026-12-08T11:47:12.683Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
     "id": "cc968fde-b119-33e9-89e0-e6e269b3d157",
     "ts": "2026-12-08T11:44:43.077Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "a95408a3-741e-656d-9d8b-d3e0234d61be",
-    "ts": "2026-12-07T17:06:32.671Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "141e569a-aad4-06ee-ac35-fda9b76c7ad0",
-    "ts": "2026-12-07T17:03:53.754Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "8bcbc74b-de7a-635e-dd3c-4c57689a21dc",
-    "ts": "2026-12-07T17:03:31.734Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Harmonie du soir a Chateauguay"
   }
 ]
