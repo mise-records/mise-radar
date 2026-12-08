@@ -1,5 +1,40 @@
 [
   {
+    "id": "8e52efc4-5471-cd6f-d755-2220ebe764e1",
+    "ts": "2026-12-08T18:58:50.532Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "7a5e32a7-42d1-eea9-09aa-f607f9b4bd70",
+    "ts": "2026-12-08T18:58:48.314Z",
+    "ch": "influencefranco",
+    "artists": "Marianne Gavin",
+    "title": "Je t'attends"
+  },
+  {
+    "id": "8fd9570e-1b7f-015a-f49c-3cb16384f32d",
+    "ts": "2026-12-08T18:56:18.480Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "bd06c03c-4612-c8ed-7129-3f2d0c91bb27",
+    "ts": "2026-12-08T18:55:45.500Z",
+    "ch": "influencefranco",
+    "artists": "Claudelle",
+    "title": "Perle"
+  },
+  {
+    "id": "984ef213-9a9a-1fe3-d3da-2c9af6fbfc9c",
+    "ts": "2026-12-08T18:55:31.377Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
     "id": "0436e923-cdf9-c220-40e5-163636b5b683",
     "ts": "2026-12-08T18:53:16.509Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kashtin",
     "title": "Tipatshimun (1989)"
-  },
-  {
-    "id": "07f9d23b-996f-f850-bcb8-428cfd40098d",
-    "ts": "2026-12-08T00:19:23.938Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "67872c9f-af59-6246-922d-4211e98fe26f",
-    "ts": "2026-12-08T00:17:55.446Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "J’arrive à la ville"
-  },
-  {
-    "id": "4d2b20c5-f2a1-9cb3-cb18-d66a0bc7dd56",
-    "ts": "2026-12-08T00:17:36.176Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "a10732bd-0fc1-cbc1-be05-e66736f0678c",
-    "ts": "2026-12-08T00:15:56.480Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
-  },
-  {
-    "id": "084a8573-a71e-f2ab-c098-156b33adab41",
-    "ts": "2026-12-08T00:14:56.726Z",
-    "ch": "attitudefranco",
-    "artists": "Jacques Dutronc",
-    "title": "J'aime les filles (1967)"
   }
 ]
