@@ -1,5 +1,40 @@
 [
   {
+    "id": "b45e6d56-57b4-2d0b-1c6c-9b57d51d24e1",
+    "ts": "2026-12-08T13:39:39.838Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "172e4033-f94e-c620-ff23-8e73201fb124",
+    "ts": "2026-12-08T13:38:39.100Z",
+    "ch": "attitudefranco",
+    "artists": "Noël s'invite chez vous (Holiday)",
+    "title": "Noël s'invite chez vous"
+  },
+  {
+    "id": "999baa04-eb60-636e-400c-75aa4db70c97",
+    "ts": "2026-12-08T13:38:11.818Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "c8675e9f-f17d-4dfd-77c4-522cf2090e6f",
+    "ts": "2026-12-08T13:36:56.673Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "674b8b51-7339-84b7-a346-0b3202d7ac55",
+    "ts": "2026-12-08T13:36:27.332Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
     "id": "366fdf91-7a62-bef2-1e40-27cfb547ef47",
     "ts": "2026-12-08T13:33:27.812Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Souvenir"
-  },
-  {
-    "id": "f48271b7-1548-7d46-0390-ba5a46ed6578",
-    "ts": "2026-12-07T18:54:52.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "2a62934b-0d96-6fff-d545-ed035bb2948b",
-    "ts": "2026-12-07T18:54:11.622Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
-  },
-  {
-    "id": "8fb6644f-f662-e515-b125-5c8c896c4c3a",
-    "ts": "2026-12-07T18:52:45.293Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "b39bd56f-2706-774c-2f60-4d82179ff50d",
-    "ts": "2026-12-07T18:51:29.277Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Ciel"
-  },
-  {
-    "id": "eab513cf-5b37-eab3-e829-a5cf9d569ba4",
-    "ts": "2026-12-07T18:50:54.908Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
   }
 ]
