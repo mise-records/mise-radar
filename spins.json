@@ -1,5 +1,40 @@
 [
   {
+    "id": "b865c0b5-c002-191e-037e-a53f03c8278f",
+    "ts": "2026-12-08T08:10:00.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "0e66d385-9f91-81ed-775d-b9faeabf4652",
+    "ts": "2026-12-08T08:07:20.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Sultans",
+    "title": "A toi que je pense (1967)"
+  },
+  {
+    "id": "5f3093ab-d871-ca9d-3d5b-40e2085e5b97",
+    "ts": "2026-12-08T08:07:18.756Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "70b9ce29-70a7-3f14-a7a0-f4cd31dcdd9c",
+    "ts": "2026-12-08T08:06:32.758Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "c4b4bb47-8073-b982-4744-a51657a04821",
+    "ts": "2026-12-08T08:05:07.876Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "a6420cf5-7617-a3c0-881f-e3c7ba00149c",
     "ts": "2026-12-08T08:03:58.741Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom, Valaire",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "e9d31707-2ea7-81b1-7522-18d3650708f0",
-    "ts": "2026-12-07T13:25:30.043Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lachance & Emile Bourgeault",
-    "title": "Astronaute (Deluxe)"
-  },
-  {
-    "id": "a802a4d5-c603-6ad8-c1d9-d4c806a51ab2",
-    "ts": "2026-12-07T13:24:06.411Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Chantal Toupin",
-    "title": "Cette melodie (2005)"
-  },
-  {
-    "id": "473870bf-a009-95ee-8a46-4c5b7e1b63f5",
-    "ts": "2026-12-07T13:23:59.608Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "88a4afa9-0e0f-a8f6-cfd4-884822b600a3",
-    "ts": "2026-12-07T13:21:30.011Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Le delire"
-  },
-  {
-    "id": "19c308e2-9697-9cca-a0d1-0a8f102ea644",
-    "ts": "2026-12-07T13:21:10.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
   }
 ]
