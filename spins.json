@@ -1,5 +1,40 @@
 [
   {
+    "id": "0dd653a6-8627-739c-1c09-2e8e7a998c0c",
+    "ts": "2026-12-08T17:54:00.307Z",
+    "ch": "influencefranco",
+    "artists": "Super Plage; Virginie B; Nectar Palace",
+    "title": "Nos Corps"
+  },
+  {
+    "id": "f04776bf-406a-4e9b-8c1b-b6c124b6e17b",
+    "ts": "2026-12-08T17:53:42.926Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "J'espère encore que quelque part..."
+  },
+  {
+    "id": "0fb88458-416c-6a9c-377a-383f43d80465",
+    "ts": "2026-12-08T17:51:06.632Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "c788a9c9-9501-f029-12a4-7f804339f1c8",
+    "ts": "2026-12-08T17:50:59.959Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "c5b1ac5a-cd75-43c1-dcd5-c9e91734fe0c",
+    "ts": "2026-12-08T17:50:31.503Z",
+    "ch": "attitudefranco",
+    "artists": "Les Passagers",
+    "title": "Coca cola"
+  },
+  {
     "id": "a5c3af67-5290-02ea-df9e-acd93cec6259",
     "ts": "2026-12-08T17:48:15.807Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Lendemain"
-  },
-  {
-    "id": "eed85784-5f4b-7e11-2aef-4f7e34988552",
-    "ts": "2026-12-07T23:12:27.628Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "cc1fa26d-c970-3b19-4bf3-999264d52639",
-    "ts": "2026-12-07T23:12:20.323Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "665ee140-effc-da8a-c01c-c5eecbb4b7b8",
-    "ts": "2026-12-07T23:11:59.706Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "d104f0fa-33f3-ccc1-a406-8b3404b2b112",
-    "ts": "2026-12-07T23:07:29.409Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "c9c67cfd-114e-7bd4-4483-a45642a4d97f",
-    "ts": "2026-12-07T23:06:57.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
   }
 ]
