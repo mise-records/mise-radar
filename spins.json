@@ -1,5 +1,40 @@
 [
   {
+    "id": "baeaa966-5813-6956-2810-f51ce9b72598",
+    "ts": "2026-12-08T17:58:37.563Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "b7399b65-0bd5-ba0c-114f-0847f8cdcf2c",
+    "ts": "2026-12-08T17:58:03.909Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "114c056c-6494-6076-5568-431dd7481ce3",
+    "ts": "2026-12-08T17:56:47.423Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "5e42272d-d93e-6a82-c9db-ec7abb1b2004",
+    "ts": "2026-12-08T17:55:29.835Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "c4a96c03-3124-36ac-3d5f-8516de5a9cd4",
+    "ts": "2026-12-08T17:55:29.038Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
     "id": "0dd653a6-8627-739c-1c09-2e8e7a998c0c",
     "ts": "2026-12-08T17:54:00.307Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Etienne Dufresne",
     "title": "pauvre pomme"
-  },
-  {
-    "id": "d6e45368-ae04-650d-35c3-63bdf9509594",
-    "ts": "2026-12-07T23:19:13.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Air",
-    "title": "Jeanne (avec Francoise Hardy) (1998)"
-  },
-  {
-    "id": "f00216fd-0855-0771-3034-28029ce159bc",
-    "ts": "2026-12-07T23:17:08.074Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "d9d07478-a696-a333-c0c1-11694abc9c64",
-    "ts": "2026-12-07T23:16:11.785Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Simard",
-    "title": "Tant que la musique sera bonne"
-  },
-  {
-    "id": "6a024253-3e97-bcb2-b96e-0eab88aac653",
-    "ts": "2026-12-07T23:16:02.349Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "72bb6c25-c7ac-bc82-ad92-35e260c46525",
-    "ts": "2026-12-07T23:14:38.218Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
