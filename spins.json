@@ -1,5 +1,47 @@
 [
   {
+    "id": "a5eb4ad2-d209-9c98-fe7b-9d9074e31e78",
+    "ts": "2026-12-08T01:09:36.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "ef3e23a7-1b8d-a1c1-ebf2-51cec7fb48b3",
+    "ts": "2026-12-08T01:09:35.125Z",
+    "ch": "influencefranco",
+    "artists": "Rick Pagano",
+    "title": "Comment t'oublier"
+  },
+  {
+    "id": "ad801daa-416e-3c16-8e68-b56e346f4341",
+    "ts": "2026-12-08T01:09:07.739Z",
+    "ch": "attitudefranco",
+    "artists": "Alice Bro",
+    "title": "Six-pack"
+  },
+  {
+    "id": "1830f4b1-077c-1126-25b9-8cbfe24d41af",
+    "ts": "2026-12-08T01:06:46.789Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Continue a danser"
+  },
+  {
+    "id": "7fbcc9dc-bf7f-3faf-887f-208115e64567",
+    "ts": "2026-12-08T01:06:35.478Z",
+    "ch": "lestubesfranco",
+    "artists": "Julien Clerc",
+    "title": "La Californie (1969)"
+  },
+  {
+    "id": "0647d9ce-e7da-e08f-e8b6-dfd66761cc70",
+    "ts": "2026-12-08T01:06:02.314Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
     "id": "d7f515e8-d50a-d6c2-23d4-5b56a41ee793",
     "ts": "2026-12-08T01:03:49.734Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "a9774511-17d4-a693-7cf9-746b7fd23b89",
-    "ts": "2026-12-07T06:20:12.670Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "d1e754e1-7ec2-7f46-8c0d-53afbbb0aa53",
-    "ts": "2026-12-07T06:19:29.595Z",
-    "ch": "lestubesfranco",
-    "artists": "Genevieve Lapointe",
-    "title": "La rue Rachel"
-  },
-  {
-    "id": "e88c49bc-f19c-bbc6-11b1-33e25611fde8",
-    "ts": "2026-12-07T06:19:10.684Z",
-    "ch": "attitudefranco",
-    "artists": "Max Planck",
-    "title": "Son audible"
-  },
-  {
-    "id": "16ed3747-ac1b-9008-9fad-a2c2dafb675d",
-    "ts": "2026-12-07T06:16:32.628Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
-  },
-  {
-    "id": "6b3c0e6c-f5cf-7230-294a-d4ed133986ba",
-    "ts": "2026-12-07T06:16:20.371Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Déry",
-    "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "b558d3fe-fa9d-4d8f-797c-959f6086d123",
-    "ts": "2026-12-07T06:16:09.170Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Corrine"
   }
 ]
