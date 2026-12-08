@@ -1,5 +1,33 @@
 [
   {
+    "id": "658cf7ad-77e8-631e-2232-bec2f1d50d89",
+    "ts": "2026-12-08T18:38:59.267Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "4e9225f6-f6e6-38ca-4c93-4d13e42e6c62",
+    "ts": "2026-12-08T18:38:08.604Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Cacher l'hiver"
+  },
+  {
+    "id": "86f8c7da-7d0e-e466-29f2-e5348c38152b",
+    "ts": "2026-12-08T18:36:31.119Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "5400e847-bd09-eed9-55de-4bf52e0e544f",
+    "ts": "2026-12-08T18:35:37.010Z",
+    "ch": "influencefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mon etoile de Noel"
+  },
+  {
     "id": "66301589-cad7-adbe-e475-fd7b2615a8d1",
     "ts": "2026-12-08T18:35:30.472Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "c4aa62df-cd61-1cb0-0048-cacb2a2ed3cf",
-    "ts": "2026-12-07T23:58:50.357Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "Joyeux Noel a toi mon coeur"
-  },
-  {
-    "id": "d751a79a-bed0-584d-d987-e5e77508f315",
-    "ts": "2026-12-07T23:58:29.460Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "f6c94563-fd79-c78c-3a6a-7ae67ee7437d",
-    "ts": "2026-12-07T23:57:18.342Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "a733d172-dab3-f545-c4ab-cd9062b3fe38",
-    "ts": "2026-12-07T23:56:21.210Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
   }
 ]
