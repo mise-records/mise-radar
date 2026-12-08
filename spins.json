@@ -1,5 +1,47 @@
 [
   {
+    "id": "0cdcf56b-d46d-4c43-66d8-468f55529918",
+    "ts": "2026-12-08T16:54:38.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "0a99d596-462f-0bc0-bd72-53ef57d19967",
+    "ts": "2026-12-08T16:54:25.944Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
+    "id": "08c91886-4afa-8b21-09ea-a60d727a22fd",
+    "ts": "2026-12-08T16:53:46.734Z",
+    "ch": "influencefranco",
+    "artists": "Theo Feels & Mayfly",
+    "title": "favorite shade (Version Française)"
+  },
+  {
+    "id": "2b57ef0c-8218-76a7-71a9-030dacdbeb68",
+    "ts": "2026-12-08T16:51:41.306Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "301a233c-bd81-2d9f-c3d6-29136a7fc8de",
+    "ts": "2026-12-08T16:51:18.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "58049ce0-a323-e712-f99f-1a301574814d",
+    "ts": "2026-12-08T16:50:32.000Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "b8ed021a-af96-8919-0a02-5c5eea14e23c",
     "ts": "2026-12-08T16:48:31.752Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rau_Ze",
     "title": "La dérive"
-  },
-  {
-    "id": "60368db3-ef2a-a264-0540-5277246ed936",
-    "ts": "2026-12-07T22:14:42.604Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "2e54907a-2bf6-ba87-5858-af2c9d7d55a4",
-    "ts": "2026-12-07T22:14:06.430Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "bf963639-063a-3c61-e3f4-74cec316b6e6",
-    "ts": "2026-12-07T22:11:27.557Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "virer doux"
-  },
-  {
-    "id": "aeabda8e-39bc-e6bc-d287-1e24e23ae5be",
-    "ts": "2026-12-07T22:10:49.896Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "3347a827-ec75-bf1e-4613-be17e737f0fc",
-    "ts": "2026-12-07T22:10:36.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "9e131677-1952-dfca-8d22-5f572aab537a",
-    "ts": "2026-12-07T22:08:00.075Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "Le temps passe (2003)"
   }
 ]
