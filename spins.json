@@ -1,5 +1,26 @@
 [
   {
+    "id": "3469c1f6-67e4-eee0-14f0-ddec42db6bda",
+    "ts": "2026-12-08T06:22:29.244Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Carpentier",
+    "title": "Rosie"
+  },
+  {
+    "id": "06560fce-6bf9-0dd9-e08b-750eada753fe",
+    "ts": "2026-12-08T06:21:53.276Z",
+    "ch": "attitudefranco",
+    "artists": "Jesuslesfilles",
+    "title": "Tete de mort (reprise)"
+  },
+  {
+    "id": "e0bb98a1-3572-026a-b5ab-5e97d6e883c0",
+    "ts": "2026-12-08T06:21:13.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "a1d35232-881c-d7ca-d586-07a7aaab82bc",
     "ts": "2026-12-08T06:18:06.428Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Damien Robitaille",
     "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "7c063241-8361-e7d9-0f98-716e9d9b8e77",
-    "ts": "2026-12-07T11:39:39.129Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "b83e975d-ecc0-725c-b65f-ce1f7a37ed37",
-    "ts": "2026-12-07T11:38:35.189Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "7cbafe3a-215f-fb10-1031-aaba7c3ae49f",
-    "ts": "2026-12-07T11:37:11.736Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
   }
 ]
