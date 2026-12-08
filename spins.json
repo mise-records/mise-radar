@@ -1,5 +1,40 @@
 [
   {
+    "id": "0bbda060-2873-23e5-3e48-4395a3c7c565",
+    "ts": "2026-12-08T11:08:46.867Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "ee249e69-18d8-41c2-88b1-18aed861f505",
+    "ts": "2026-12-08T11:07:52.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le geant beaupre (1974)"
+  },
+  {
+    "id": "3bef7739-a60e-eefd-1549-baa4a796bca7",
+    "ts": "2026-12-08T11:07:52.115Z",
+    "ch": "influencefranco",
+    "artists": "Zagata, Souldia",
+    "title": "Minuit trop tard"
+  },
+  {
+    "id": "20f6a290-5161-2d8b-8b98-1c9fc976add7",
+    "ts": "2026-12-08T11:06:23.568Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "3a549ba4-42d6-c97d-02c7-5266c8d76da9",
+    "ts": "2026-12-08T11:05:21.590Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
     "id": "69cc1eda-8e43-4e7a-e188-87c51d927825",
     "ts": "2026-12-08T11:03:33.060Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Patrice Michaud",
     "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "131748c6-bd38-0644-5148-cdbd99a49c94",
-    "ts": "2026-12-07T16:27:15.875Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
-  },
-  {
-    "id": "8261cd3b-bb39-7785-9d39-59b846965b39",
-    "ts": "2026-12-07T16:26:43.339Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "515f3579-645b-3a88-fdcc-8dd52788359e",
-    "ts": "2026-12-07T16:26:24.018Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Les amoureux qui s'aiment (2012)"
-  },
-  {
-    "id": "28681637-dec3-6e3c-f9a1-59c943e6d66c",
-    "ts": "2026-12-07T16:23:53.120Z",
-    "ch": "attitudefranco",
-    "artists": "A.Roy, T. Larose, L-A. Cassidy",
-    "title": "Le Roy, La Rose Et Lou[p]"
-  },
-  {
-    "id": "f32cb505-cbe1-4c74-6a23-98bd31d36376",
-    "ts": "2026-12-07T16:23:48.331Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
   }
 ]
