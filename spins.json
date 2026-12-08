@@ -1,5 +1,47 @@
 [
   {
+    "id": "d19ad7f0-51b6-856d-ca9e-f0fec970eed4",
+    "ts": "2026-12-08T21:44:25.469Z",
+    "ch": "influencefranco",
+    "artists": "Audrey Gagnon & Mike Lee",
+    "title": "Noel Chez Moi Noel Chez Toi"
+  },
+  {
+    "id": "1940a3a8-6648-4b1b-d988-a58ec6b28b4d",
+    "ts": "2026-12-08T21:43:15.755Z",
+    "ch": "attitudefranco",
+    "artists": "Juste Robert, Ariane Roy",
+    "title": "Cap-Pele"
+  },
+  {
+    "id": "718918e9-0987-8651-d7da-54f1858c88a5",
+    "ts": "2026-12-08T21:43:07.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "977683eb-2c43-434a-0268-36c61a82bb6c",
+    "ts": "2026-12-08T21:40:51.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "fd0b8eb3-5485-6453-8ea5-e0a27bee14a2",
+    "ts": "2026-12-08T21:40:19.260Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "9d8927a7-9f98-83d7-440c-0fd6130e83cc",
+    "ts": "2026-12-08T21:39:29.900Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
     "id": "c55fba7c-9906-1b79-20dd-c5b4e16d1446",
     "ts": "2026-12-08T21:37:10.475Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Weedon",
     "title": "Magog"
-  },
-  {
-    "id": "81f35d0d-dfc5-e1eb-1ed9-67aa55cfdd6d",
-    "ts": "2026-12-08T03:00:04.408Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "8e465da7-48c2-10b9-92cc-0cdcda0add89",
-    "ts": "2026-12-08T03:00:00.068Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee, Sunshan, Naufrage, Dice B & Dada le Double D",
-    "title": "L'Est-Perience"
-  },
-  {
-    "id": "5b9ead8f-94f8-6827-728d-b593becaf90f",
-    "ts": "2026-12-08T02:57:18.801Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "35722a26-210d-c932-b6fe-0805bfaf2a92",
-    "ts": "2026-12-08T02:56:33.078Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "e9ea8704-16f1-b565-6ae3-011367d42d52",
-    "ts": "2026-12-08T02:56:25.458Z",
-    "ch": "influencefranco",
-    "artists": "Carla Blanc",
-    "title": "Prends ca doux"
-  },
-  {
-    "id": "996e58b0-7b7c-9cd2-e50d-98d85924d590",
-    "ts": "2026-12-08T02:54:04.661Z",
-    "ch": "influencefranco",
-    "artists": "Passion Poire",
-    "title": "Feeling Good"
   }
 ]
