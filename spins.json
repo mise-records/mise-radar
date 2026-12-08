@@ -1,5 +1,26 @@
 [
   {
+    "id": "c1216bfb-097f-082a-68ba-7fd3e3efd57c",
+    "ts": "2026-12-08T06:01:53.338Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Malaise"
+  },
+  {
+    "id": "61ea2037-4cfa-5a0b-7716-4ffebd943a24",
+    "ts": "2026-12-08T06:01:11.548Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "6c925f7b-8221-93a2-4ed0-ae7b1b96a672",
+    "ts": "2026-12-08T06:00:58.467Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
     "id": "49aeb787-a43e-387c-e903-cf744c100656",
     "ts": "2026-12-08T05:58:47.898Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cat Dio",
     "title": "Reves si reels"
-  },
-  {
-    "id": "154eca54-fbf3-7363-e8ac-f4245ade0b2f",
-    "ts": "2026-12-07T11:18:14.226Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "0e75b095-82e8-de74-d786-56875014904d",
-    "ts": "2026-12-07T11:17:52.899Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "234be6aa-c95d-f6e0-1471-fb41d93ecec2",
-    "ts": "2026-12-07T11:17:15.473Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
   }
 ]
