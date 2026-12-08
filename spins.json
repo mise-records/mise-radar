@@ -1,5 +1,33 @@
 [
   {
+    "id": "4146dd87-075d-102c-4fa6-65e136ccff4e",
+    "ts": "2026-12-08T23:48:53.271Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "49f64fdd-3c18-1775-9598-71aea04c1719",
+    "ts": "2026-12-08T23:46:29.359Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "En berne (2002)"
+  },
+  {
+    "id": "d47669e2-2194-48e6-e91f-e4629adfd786",
+    "ts": "2026-12-08T23:45:37.550Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "42d3541f-ed23-1534-d928-a4593c44c7b3",
+    "ts": "2026-12-08T23:45:20.250Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "21731fdd-5e6e-d9bb-fa44-c67eef544ed9",
     "ts": "2026-12-08T23:42:55.647Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Breastfeeders",
     "title": "Mini jupe et watusi"
-  },
-  {
-    "id": "ccf9eda8-a5b4-4623-a1e9-ff3df1d57884",
-    "ts": "2026-12-08T05:04:04.418Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "Le tour de la terre"
-  },
-  {
-    "id": "32e90944-8754-0338-7b8e-97007b459899",
-    "ts": "2026-12-08T05:03:24.253Z",
-    "ch": "influencefranco",
-    "artists": "JORDANN",
-    "title": "Dehors"
-  },
-  {
-    "id": "e17ddeb8-b2f8-079f-cf69-84180b141148",
-    "ts": "2026-12-08T05:01:59.122Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute des Autres",
-    "title": "Le Cortège des Fugitives"
-  },
-  {
-    "id": "a3a792df-df40-3a7a-b95d-8d20b4b4dd85",
-    "ts": "2026-12-08T05:01:30.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
   }
 ]
