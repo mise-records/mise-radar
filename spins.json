@@ -1,5 +1,26 @@
 [
   {
+    "id": "58f33453-9ffd-faae-baf7-06f4a33095d6",
+    "ts": "2026-12-08T03:27:13.321Z",
+    "ch": "attitudefranco",
+    "artists": "Anatole",
+    "title": "Donna la folle"
+  },
+  {
+    "id": "958e24d3-c2a3-54a3-20eb-1e3bd029b00e",
+    "ts": "2026-12-08T03:26:38.915Z",
+    "ch": "influencefranco",
+    "artists": "Jodo Kast, L'Gros, DJ.Horg",
+    "title": "Hard"
+  },
+  {
+    "id": "f1aebb1f-8c41-f85c-12f9-05d740dd1d5e",
+    "ts": "2026-12-08T03:26:35.915Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
     "id": "72d4d57d-85a9-4305-73fd-49379ebcbd03",
     "ts": "2026-12-08T03:23:19.639Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "9d1da9aa-53d1-df81-ac37-5af16a34eff7",
-    "ts": "2026-12-07T08:46:34.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "8e56431a-9721-1fab-5f9d-f8bd25dd5253",
-    "ts": "2026-12-07T08:45:35.948Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Femme like U"
-  },
-  {
-    "id": "32392e3b-312b-3a2b-3ec9-809ffc8c13af",
-    "ts": "2026-12-07T08:43:40.685Z",
-    "ch": "attitudefranco",
-    "artists": "Benjamin Biolay",
-    "title": "Ecran total"
   }
 ]
