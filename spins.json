@@ -1,5 +1,26 @@
 [
   {
+    "id": "c67eca71-61a6-3ca5-5914-04ceaaf40e4a",
+    "ts": "2026-12-08T08:46:45.318Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "499688bd-ba42-61a6-08d4-b877ce3a763e",
+    "ts": "2026-12-08T08:45:29.935Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "01e8b307-4d89-e103-0938-641c8ec2d3ff",
+    "ts": "2026-12-08T08:45:11.402Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
     "id": "5f066ad9-3b89-ef81-6395-89d3d6a9bd5c",
     "ts": "2026-12-08T08:43:09.816Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "4ed3b6e6-170e-9cbf-cb75-484ae15ad9a7",
-    "ts": "2026-12-07T14:02:07.287Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "209bcf15-ef88-1cbc-1d46-6ec69eebfbe6",
-    "ts": "2026-12-07T14:02:00.035Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "dcc169b4-7638-6ae3-a15b-4b7c25cacc62",
-    "ts": "2026-12-07T13:59:58.676Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
   }
 ]
