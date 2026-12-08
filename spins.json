@@ -1,5 +1,47 @@
 [
   {
+    "id": "bed5d2e5-7e4e-899b-25fc-7662b5f8ec9a",
+    "ts": "2026-12-08T02:14:30.897Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Quitte ou double"
+  },
+  {
+    "id": "74af07b7-9388-ba53-4821-46386f2701e2",
+    "ts": "2026-12-08T02:14:07.645Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "ebbd7dac-3193-bee7-0774-4fd54eb27773",
+    "ts": "2026-12-08T02:11:57.704Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "d400021a-b383-15e0-602d-9ef15fde7bb2",
+    "ts": "2026-12-08T02:11:33.404Z",
+    "ch": "influencefranco",
+    "artists": "Nik Segoya",
+    "title": "Rester avec toi"
+  },
+  {
+    "id": "d81b2b43-4e20-c812-f2e4-5f2549305822",
+    "ts": "2026-12-08T02:11:18.488Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Plattsburgh Drive-In Blues (1969)"
+  },
+  {
+    "id": "146fcaff-1f5f-285d-d71a-c03898102843",
+    "ts": "2026-12-08T02:08:41.530Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
     "id": "c7bff51a-7a8b-2b23-2737-050d5b2b5e52",
     "ts": "2026-12-08T02:08:35.599Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "7be87b9b-f1fd-472b-c006-17c6b2a98f33",
-    "ts": "2026-12-07T07:29:57.522Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "dc10a67d-3274-16e1-7dbf-38ab70eebb7d",
-    "ts": "2026-12-07T07:28:44.867Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "13232170-5193-6fcf-2e31-803d91017a84",
-    "ts": "2026-12-07T07:27:10.358Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "852de2c0-446f-d2d0-9d4c-091b83a9b372",
-    "ts": "2026-12-07T07:26:32.374Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Saskatchewan (2004)"
-  },
-  {
-    "id": "2240806f-16e5-80bc-fc52-0ebeafdbb67e",
-    "ts": "2026-12-07T07:25:40.698Z",
-    "ch": "attitudefranco",
-    "artists": "Phil Murray",
-    "title": "On reviendra de loin"
-  },
-  {
-    "id": "eb57fcf2-7c8b-b529-3909-55f93206f754",
-    "ts": "2026-12-07T07:24:31.432Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
