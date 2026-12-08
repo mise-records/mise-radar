@@ -1,5 +1,26 @@
 [
   {
+    "id": "4dc50b72-ffd7-a08d-5b0e-622492f07861",
+    "ts": "2026-12-08T12:12:15.090Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
+    "id": "f94cbb80-4e1d-f6f1-105e-ad067193d6c6",
+    "ts": "2026-12-08T12:10:58.486Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
+    "id": "d8813d11-1c44-e533-e82b-2da7a0ff96ba",
+    "ts": "2026-12-08T12:10:07.590Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Mentir (2007)"
+  },
+  {
     "id": "8c3d059c-38b1-fb03-793c-c722a4964be8",
     "ts": "2026-12-08T12:08:08.630Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "a69928cf-90e8-18df-3b57-18e1494640cf",
-    "ts": "2026-12-07T17:26:09.162Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Salut les amoureux (1973)"
-  },
-  {
-    "id": "b6f52778-57b2-051c-2a21-68b9b4371d52",
-    "ts": "2026-12-07T17:24:12.457Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "a93a5442-bb5b-5faf-bf2b-2b9c6e81b67d",
-    "ts": "2026-12-07T17:22:43.784Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "10$"
   }
 ]
