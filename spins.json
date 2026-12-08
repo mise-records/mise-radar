@@ -1,5 +1,40 @@
 [
   {
+    "id": "81a1aacf-1509-0d95-0e11-9d326f2ddc08",
+    "ts": "2026-12-08T14:18:51.555Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "8512bdc2-8c2c-a5c0-28bb-296e00112626",
+    "ts": "2026-12-08T14:17:41.590Z",
+    "ch": "lestubesfranco",
+    "artists": "Tex Lecor",
+    "title": "La theiere"
+  },
+  {
+    "id": "8160d0d5-d6e7-5d8c-f41e-7ea68c3713b7",
+    "ts": "2026-12-08T14:16:46.067Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Rivard",
+    "title": "La lune d'automne (1992)"
+  },
+  {
+    "id": "c2d87fff-444f-ac55-4ce7-33b57148928d",
+    "ts": "2026-12-08T14:16:04.729Z",
+    "ch": "influencefranco",
+    "artists": "Hurch",
+    "title": "Balloon"
+  },
+  {
+    "id": "c6d3926a-652e-2f40-a1b7-beac2e013488",
+    "ts": "2026-12-08T14:15:16.042Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
     "id": "75421de1-1849-6821-0939-25525127d82f",
     "ts": "2026-12-08T14:13:11.624Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "d292c1b4-3331-7c77-90e7-54a7afc8f894",
-    "ts": "2026-12-07T19:39:13.067Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Decembre"
-  },
-  {
-    "id": "2202aa73-09f9-fb33-2873-31cd8d7e3c76",
-    "ts": "2026-12-07T19:36:38.607Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "99daa2b5-a07c-ff97-a3c2-2101c5148161",
-    "ts": "2026-12-07T19:36:23.846Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "f2e357e4-c1b4-2e10-c4e6-d66d3d95c9d7",
-    "ts": "2026-12-07T19:36:20.383Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "71b3bac8-3607-7476-c4ac-f840d5b75c0a",
-    "ts": "2026-12-07T19:33:41.391Z",
-    "ch": "attitudefranco",
-    "artists": "Andie Therio",
-    "title": "Doux Noel"
   }
 ]
