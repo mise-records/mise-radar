@@ -1,5 +1,40 @@
 [
   {
+    "id": "6782be44-2ed5-ff06-9f11-1953a704ce12",
+    "ts": "2026-12-08T21:10:00.842Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "4c27df58-3ead-de2f-896e-341f1fe26549",
+    "ts": "2026-12-08T21:08:46.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "f56c82b7-d569-45db-1be9-b8d0d9eef935",
+    "ts": "2026-12-08T21:08:42.313Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "dc9a2513-9a1f-b060-cab0-fdfbe21d7cf3",
+    "ts": "2026-12-08T21:06:29.910Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "f9542ea7-c74d-0612-9509-30c71cc28da6",
+    "ts": "2026-12-08T21:05:56.147Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "3340cb18-ca50-a4c9-1412-96a90c217ba2",
     "ts": "2026-12-08T21:04:01.906Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Boucher",
     "title": "La desise (1999)"
-  },
-  {
-    "id": "9b2c8826-d6f1-7b87-2c80-8de52fd88b04",
-    "ts": "2026-12-08T02:26:27.884Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La vie a 2 (1999)"
-  },
-  {
-    "id": "6f4b4727-4cf8-1620-5c74-2b8732d8d2c8",
-    "ts": "2026-12-08T02:25:43.529Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "LOVING YOU CAREFULLY (v.f.)"
-  },
-  {
-    "id": "9947c614-7dbc-63d1-4f6c-879e307b1cce",
-    "ts": "2026-12-08T02:23:06.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "0bcd28e5-7f85-f64f-cc0e-d9c99caafb85",
-    "ts": "2026-12-08T02:22:56.411Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "Bad luck"
-  },
-  {
-    "id": "216785d0-3839-4e06-eaf8-3e4a5ef21a1c",
-    "ts": "2026-12-08T02:22:29.925Z",
-    "ch": "influencefranco",
-    "artists": "Chloe Doyon, Mc Grizz",
-    "title": "Pouvoir magique"
   }
 ]
