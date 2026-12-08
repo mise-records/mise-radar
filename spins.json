@@ -1,5 +1,47 @@
 [
   {
+    "id": "1131936c-ae3f-3ff0-c35a-9f720e553956",
+    "ts": "2026-12-08T07:49:26.272Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "40069f53-8d70-645e-d7cd-e5be0f17d78f",
+    "ts": "2026-12-08T07:48:56.445Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "29fa6523-126a-cd36-b9bd-4c7615b2b7b1",
+    "ts": "2026-12-08T07:48:16.242Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Ghir hak"
+  },
+  {
+    "id": "c02c10e5-5c2e-e0bd-02e5-a164fb67474e",
+    "ts": "2026-12-08T07:46:08.034Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "00b28235-16f1-ccf1-483f-c713a4c81b2d",
+    "ts": "2026-12-08T07:45:46.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "c22f5a8d-38ec-f0ec-ec8c-886eb544c76c",
+    "ts": "2026-12-08T07:45:33.391Z",
+    "ch": "attitudefranco",
+    "artists": "Daran",
+    "title": "JE N'AI JAMAIS VU PERSONNE"
+  },
+  {
     "id": "4038e310-8720-7186-5837-4ca193c9dded",
     "ts": "2026-12-08T07:43:35.010Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dubmatique",
     "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "d18618d9-b3ad-1a1e-9460-94749352a0ec",
-    "ts": "2026-12-07T13:05:57.882Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "9d24ccc3-5721-8b7c-358c-6af7d922db5a",
-    "ts": "2026-12-07T13:05:18.844Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "7f16a030-27ad-49fa-a34d-8e83d3719418",
-    "ts": "2026-12-07T13:05:16.669Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "3575366c-4af9-8a59-a790-71e002e5081f",
-    "ts": "2026-12-07T13:03:05.220Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "8122738a-3194-8d62-e2ec-4dd41953f5e4",
-    "ts": "2026-12-07T13:02:11.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "48784676-2649-adac-0b3a-7e777e0ff466",
-    "ts": "2026-12-07T13:02:02.453Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Fous n'importe ou (2001)"
   }
 ]
