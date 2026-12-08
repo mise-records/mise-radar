@@ -1,5 +1,40 @@
 [
   {
+    "id": "996e58b0-7b7c-9cd2-e50d-98d85924d590",
+    "ts": "2026-12-08T02:54:04.661Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Feeling Good"
+  },
+  {
+    "id": "4b4383bd-ce8b-f2fa-dcaa-c737c7190114",
+    "ts": "2026-12-08T02:52:54.446Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "2b90cf6d-8d62-53f5-8d28-b2b8dc801303",
+    "ts": "2026-12-08T02:51:56.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "ddb772a4-11dd-faa7-7252-2325f1448b44",
+    "ts": "2026-12-08T02:50:48.916Z",
+    "ch": "influencefranco",
+    "artists": "Lisa Leblanc",
+    "title": "Dans l'jus"
+  },
+  {
+    "id": "dfd3a4be-4e10-862e-ebe3-153f60751960",
+    "ts": "2026-12-08T02:50:11.099Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
     "id": "250d56e5-a107-539d-1a1b-e50445e5ecee",
     "ts": "2026-12-08T02:48:14.835Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Jalbert",
     "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "d195d88f-4a8f-e66b-422f-2f3c454514ce",
-    "ts": "2026-12-07T08:10:51.521Z",
-    "ch": "influencefranco",
-    "artists": "Pierre Lapointe, Fishbach",
-    "title": "L'origine du mal"
-  },
-  {
-    "id": "906ea46f-56c2-dbc6-ef1d-8b2121720950",
-    "ts": "2026-12-07T08:09:23.380Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "8ea14f66-cd52-c12c-7615-9401176a06c8",
-    "ts": "2026-12-07T08:08:00.975Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Invincible"
-  },
-  {
-    "id": "1da29182-1593-4be4-69f9-11c008c50bda",
-    "ts": "2026-12-07T08:06:37.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "120c9852-7b6d-7f9b-8f78-c89597d24b0e",
-    "ts": "2026-12-07T08:05:38.830Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
   }
 ]
