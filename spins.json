@@ -1,5 +1,47 @@
 [
   {
+    "id": "ec13f11f-3e97-4333-bebd-df9764e258a9",
+    "ts": "2026-12-08T14:39:34.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "d584b739-4813-151a-cae1-87cc01a7be73",
+    "ts": "2026-12-08T14:38:31.481Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "43a9afdf-fc41-c640-425f-3fdbe5eba7dc",
+    "ts": "2026-12-08T14:38:02.394Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Je veux jouer"
+  },
+  {
+    "id": "31d76b68-4a0d-0af3-62ae-830b75540b8e",
+    "ts": "2026-12-08T14:35:57.999Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
+    "id": "d3d08817-4131-6ab0-250e-ffa554d07e2f",
+    "ts": "2026-12-08T14:34:55.251Z",
+    "ch": "influencefranco",
+    "artists": "Petipe",
+    "title": "Oulala"
+  },
+  {
+    "id": "399b544c-ff5e-a10d-a1d6-300d7fdc4826",
+    "ts": "2026-12-08T14:34:54.429Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
     "id": "cdc987b2-9a8b-a66f-7a10-9181473efe5a",
     "ts": "2026-12-08T14:33:00.065Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "7a70310c-bce7-c6d8-d5a1-6b6fba52aeea",
-    "ts": "2026-12-07T19:58:13.512Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "2fe348a0-0f6d-d794-4f55-e2d3404474e1",
-    "ts": "2026-12-07T19:57:52.829Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
-  },
-  {
-    "id": "95e71e4f-b242-b059-52d5-b570db3a71c6",
-    "ts": "2026-12-07T19:55:29.993Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Déry",
-    "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "b8485f42-b318-5d93-6487-3e62b4edaac3",
-    "ts": "2026-12-07T19:55:09.488Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "79147686-dc88-a3b0-d856-aa796e9850cb",
-    "ts": "2026-12-07T19:54:50.555Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "KIA RIO"
-  },
-  {
-    "id": "e7703a03-1da2-57ac-8ae6-b4347ad3f7a9",
-    "ts": "2026-12-07T19:52:31.048Z",
-    "ch": "lestubesfranco",
-    "artists": "TIBZ",
-    "title": "Nation"
   }
 ]
