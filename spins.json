@@ -1,5 +1,26 @@
 [
   {
+    "id": "f84ef15d-9058-ed8c-4928-7abdb9f5365d",
+    "ts": "2026-12-08T05:31:50.969Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "f538f026-fe93-ed44-f899-ec914c1d3347",
+    "ts": "2026-12-08T05:31:21.320Z",
+    "ch": "attitudefranco",
+    "artists": "Pust",
+    "title": "La faute de la boite"
+  },
+  {
+    "id": "273edb78-19a0-2f48-1465-06a315c3316d",
+    "ts": "2026-12-08T05:30:05.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Je combats le spleen (2000)"
+  },
+  {
     "id": "84e6f385-aef3-e774-ac3d-4f49fa883804",
     "ts": "2026-12-08T05:29:17.330Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "France D'Amour",
     "title": "Animal (1992)"
-  },
-  {
-    "id": "c739d77c-3eb0-eb86-e87c-80889ad37332",
-    "ts": "2026-12-07T10:48:57.119Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "4705bd56-1a89-4bdb-7b00-b87ca48ede5e",
-    "ts": "2026-12-07T10:46:57.830Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Eugène",
-    "title": "Cimetière"
-  },
-  {
-    "id": "ebc2bfc5-0955-74a7-c737-730f8b90f493",
-    "ts": "2026-12-07T10:46:18.773Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
