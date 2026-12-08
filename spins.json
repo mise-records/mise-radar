@@ -1,5 +1,47 @@
 [
   {
+    "id": "ebf3776b-485e-48c2-7819-9219628e46d8",
+    "ts": "2026-12-08T13:58:56.948Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
+    "id": "dac3ddf2-561b-2e3a-e33c-a37ec1fe30ba",
+    "ts": "2026-12-08T13:57:41.919Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "5775d0a8-74b9-7a46-b65f-c231408f2c4b",
+    "ts": "2026-12-08T13:57:31.528Z",
+    "ch": "influencefranco",
+    "artists": "Plastic Bertrand",
+    "title": "Tout petit la planete (1978)"
+  },
+  {
+    "id": "00eae3cc-251e-e25b-adc6-8c0c6ad83c90",
+    "ts": "2026-12-08T13:55:10.520Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "8ee1dbb8-b107-2f27-2ffc-1f3f3897f91d",
+    "ts": "2026-12-08T13:54:56.183Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Zoe sur la montagne"
+  },
+  {
+    "id": "246a5586-1f9b-7602-63d7-e6d290a6fb98",
+    "ts": "2026-12-08T13:54:28.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
     "id": "3fa1f29d-c1c0-1ab0-9f66-1aed76868531",
     "ts": "2026-12-08T13:52:08.475Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chenier",
     "title": "Dans les cendres"
-  },
-  {
-    "id": "a709774a-b276-8174-196f-03a839929168",
-    "ts": "2026-12-07T19:16:35.257Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "702b1271-873e-9a38-3788-0bd0dccf472a",
-    "ts": "2026-12-07T19:15:45.790Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "62c4a390-6d6c-3451-f481-254cc466a3d3",
-    "ts": "2026-12-07T19:13:29.167Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "583f7a00-b70d-f32c-0c16-62d8103f89ee",
-    "ts": "2026-12-07T19:13:09.771Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Goulet",
-    "title": "Mauvais Sang"
-  },
-  {
-    "id": "79b17637-4240-fa24-e707-739d5c948fca",
-    "ts": "2026-12-07T19:10:15.974Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "8bdcd520-e664-665b-0c12-2d5a5fa31116",
-    "ts": "2026-12-07T19:09:56.597Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
   }
 ]
