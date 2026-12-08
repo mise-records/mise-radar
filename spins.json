@@ -1,5 +1,26 @@
 [
   {
+    "id": "9d43238d-4c11-51fd-3216-d2a5bf7b2103",
+    "ts": "2026-12-08T11:28:24.227Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "67e3a5dc-eac3-4640-fee1-44886e98ab4e",
+    "ts": "2026-12-08T11:26:30.168Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "2bdc3a94-3f55-fafe-d8a3-a8d78e2cea6e",
+    "ts": "2026-12-08T11:26:24.202Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
     "id": "ae51a266-194f-e1d9-d0f4-e42083ac7f95",
     "ts": "2026-12-08T11:24:23.447Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "5267e9e7-2145-3e01-a700-b1ff65d4bf40",
-    "ts": "2026-12-07T16:45:43.970Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Farfadet",
-    "title": "On se bat"
-  },
-  {
-    "id": "4c4ebb27-5ba9-cdc4-c87b-4237a713d3c2",
-    "ts": "2026-12-07T16:44:56.587Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "f0d1e888-43fd-225b-704a-4a8afd89f122",
-    "ts": "2026-12-07T16:44:15.061Z",
-    "ch": "attitudefranco",
-    "artists": "Kathia Rock",
-    "title": "Terre De Nos Aieux"
   }
 ]
