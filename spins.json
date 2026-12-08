@@ -1,5 +1,33 @@
 [
   {
+    "id": "4e5732f2-bcce-23cc-cfbb-9696b2b45264",
+    "ts": "2026-12-08T12:23:17.242Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "7f497125-fe72-c602-6374-4ef992a53ab5",
+    "ts": "2026-12-08T12:22:11.890Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "e85527a0-d881-0b97-9320-033e0c1d5df1",
+    "ts": "2026-12-08T12:20:38.678Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "618620fd-edc7-7d44-d479-3a9d64da3d35",
+    "ts": "2026-12-08T12:20:13.107Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
     "id": "d6f637b9-a7b8-65ae-4bca-77b3c2e97c06",
     "ts": "2026-12-08T12:19:00.886Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "9b4a6554-50cd-f230-b6f5-8def6f72ff55",
-    "ts": "2026-12-07T17:36:56.241Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "104f28d2-41c9-dc53-fe99-3cae442cecbf",
-    "ts": "2026-12-07T17:34:31.987Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Annick Lépine",
-    "title": "Noel Noel"
-  },
-  {
-    "id": "8af8ae4d-9cc9-1eb3-bb05-8e5302382490",
-    "ts": "2026-12-07T17:34:26.564Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "e8d019d8-3fc3-cf8f-aa3a-da3353b293ae",
-    "ts": "2026-12-07T17:33:47.744Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
   }
 ]
