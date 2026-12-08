@@ -1,5 +1,33 @@
 [
   {
+    "id": "cc85a024-8b42-5d88-006c-121b8d2ac5a1",
+    "ts": "2026-12-08T15:44:10.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Casanova (2000)"
+  },
+  {
+    "id": "bbe90bc8-77ef-583c-c587-f63e230d67e5",
+    "ts": "2026-12-08T15:42:37.161Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Tinayre",
+    "title": "Au royaume du bonhomme hiver"
+  },
+  {
+    "id": "fcdd7dd7-d120-9373-33e9-117a3d6c1e7c",
+    "ts": "2026-12-08T15:40:44.497Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "141bba67-02a3-b12c-f17b-5fdfe9f65048",
+    "ts": "2026-12-08T15:39:59.902Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
     "id": "01958d9c-4ca3-cbb7-e4d6-091b68192d15",
     "ts": "2026-12-08T15:37:04.100Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Hipshot",
     "title": "Encore et encore"
-  },
-  {
-    "id": "a7138596-82a0-d28c-a3a1-c28ea9bc5f90",
-    "ts": "2026-12-07T21:02:01.754Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "10a90679-7ffd-32b2-0671-31c4d0712177",
-    "ts": "2026-12-07T20:59:55.567Z",
-    "ch": "influencefranco",
-    "artists": "Emmanuelle Boucher",
-    "title": "Noel Chez Moi"
-  },
-  {
-    "id": "bef32b7b-089f-f519-953c-05621623ee8a",
-    "ts": "2026-12-07T20:59:23.397Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "2a85e132-5963-840f-0a58-0e76777b2558",
-    "ts": "2026-12-07T20:58:50.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
   }
 ]
