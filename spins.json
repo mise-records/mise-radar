@@ -1,5 +1,47 @@
 [
   {
+    "id": "e2aa6c1e-67aa-dbd1-edfe-d66a9b478fdd",
+    "ts": "2026-12-08T22:44:28.729Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
+    "id": "23fda652-367d-758c-0b64-ba0814274c2a",
+    "ts": "2026-12-08T22:44:06.835Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "36a40425-75e6-1dfa-ab4f-ca75ccef8be5",
+    "ts": "2026-12-08T22:42:01.695Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "dfc36071-2fec-25a8-6999-ded3de99366f",
+    "ts": "2026-12-08T22:41:24.539Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "3a6bd9cb-227f-67e1-59b1-c1ba38bdeb71",
+    "ts": "2026-12-08T22:40:16.920Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "15c0d03c-d255-c53d-32e6-a6337cf2055b",
+    "ts": "2026-12-08T22:39:37.497Z",
+    "ch": "influencefranco",
+    "artists": "Les B.B.",
+    "title": "Voici le Père Noël"
+  },
+  {
     "id": "81903aed-4154-a9de-6704-1b78e486b03e",
     "ts": "2026-12-08T22:36:37.598Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "00ab28c3-71cf-41f5-44af-2c9ae9cdf7ce",
-    "ts": "2026-12-08T04:01:02.236Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Monopole"
-  },
-  {
-    "id": "dbdbf9e2-e5f6-5a13-8f2d-25f7dd185f77",
-    "ts": "2026-12-08T04:00:22.158Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "6f9d5acb-9531-a003-33f3-6386efe26c89",
-    "ts": "2026-12-08T04:00:08.370Z",
-    "ch": "influencefranco",
-    "artists": "Loud Lary Ajust",
-    "title": "Cendres (av. Fanny Bloom) (2013)"
-  },
-  {
-    "id": "61dc7c40-2087-a7ef-c963-d5000061ae21",
-    "ts": "2026-12-08T03:57:21.715Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "9c83f6e2-0c70-c6ab-99ed-66cd835fe3d4",
-    "ts": "2026-12-08T03:56:38.693Z",
-    "ch": "influencefranco",
-    "artists": "Souldia, Blynk",
-    "title": "Le coeur à la bonne place"
-  },
-  {
-    "id": "efd35680-80e2-52b7-76ae-9af1d17d2160",
-    "ts": "2026-12-08T03:56:26.398Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
