@@ -1,5 +1,47 @@
 [
   {
+    "id": "3340cb18-ca50-a4c9-1412-96a90c217ba2",
+    "ts": "2026-12-08T21:04:01.906Z",
+    "ch": "attitudefranco",
+    "artists": "Sluice",
+    "title": "Joyeux Noël (j'veux pas fighter desoir)"
+  },
+  {
+    "id": "566288cc-e250-3dbc-c66f-9375af3d5a2d",
+    "ts": "2026-12-08T21:04:00.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "753aec1f-e623-7d46-4284-7c84a4b63e4a",
+    "ts": "2026-12-08T21:03:58.509Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "02bc0218-b5ff-bf1a-994c-ceff4afb30c8",
+    "ts": "2026-12-08T21:00:46.217Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "db107421-3f3a-6a60-bec3-d87cf26d54cf",
+    "ts": "2026-12-08T21:00:44.375Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "9d12c71d-bdaa-6542-b07b-2bb7c0ad8d16",
+    "ts": "2026-12-08T21:00:26.172Z",
+    "ch": "attitudefranco",
+    "artists": "Nicole Martin",
+    "title": "Glory Glory Alleluia"
+  },
+  {
     "id": "2ec0b6fc-88e0-7797-ce1f-c1024e02c65a",
     "ts": "2026-12-08T20:57:28.815Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Chloe Doyon, Mc Grizz",
     "title": "Pouvoir magique"
-  },
-  {
-    "id": "ecf2e5a1-d0de-bd78-f57a-7725aa3d47f4",
-    "ts": "2026-12-08T02:20:15.525Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "b910072c-8dc3-3633-b844-9c9ec66dd10c",
-    "ts": "2026-12-08T02:19:52.826Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "4a8e393b-25f3-a7ed-1e18-e3712b1e1fd1",
-    "ts": "2026-12-08T02:19:51.199Z",
-    "ch": "influencefranco",
-    "artists": "Pascale",
-    "title": "Emmene-moi"
-  },
-  {
-    "id": "a5d51fee-696e-cab0-54ae-d9354e73ac5e",
-    "ts": "2026-12-08T02:17:03.260Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
-  },
-  {
-    "id": "973747db-b93a-33d7-f0dd-0473c88695e4",
-    "ts": "2026-12-08T02:16:54.206Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "61ab84ce-daa7-785e-685b-952be6a34bd6",
-    "ts": "2026-12-08T02:16:00.016Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
   }
 ]
