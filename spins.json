@@ -1,5 +1,47 @@
 [
   {
+    "id": "b8a0b1b8-316d-93c9-0059-02e42638c92f",
+    "ts": "2026-12-08T14:59:40.082Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Vle Ale"
+  },
+  {
+    "id": "ca43adbe-7807-9826-05c3-176cc4cb575f",
+    "ts": "2026-12-08T14:58:36.084Z",
+    "ch": "attitudefranco",
+    "artists": "Laure Herno",
+    "title": "De toutes les couleurs"
+  },
+  {
+    "id": "11b86a17-2389-efaf-85e2-50051ad2523c",
+    "ts": "2026-12-08T14:57:35.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "97d0331f-eda7-b34d-b872-d954a7a2821e",
+    "ts": "2026-12-08T14:56:38.436Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "acebb47c-9ac3-4824-50f1-d0d6e997cd18",
+    "ts": "2026-12-08T14:54:50.472Z",
+    "ch": "attitudefranco",
+    "artists": "Antoine Corriveau",
+    "title": "Parc Avenue (feat. Cherry Lena)"
+  },
+  {
+    "id": "47425be2-84a8-2c15-676e-e6de873e991f",
+    "ts": "2026-12-08T14:54:50.375Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
     "id": "d0165e2a-7c3f-e889-d3f6-92b264a9f9ab",
     "ts": "2026-12-08T14:53:07.756Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "cab48994-d1ba-a2d4-8ac4-3ff2e948e7b5",
-    "ts": "2026-12-07T20:17:12.988Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "b387cc46-755b-9d99-d88b-f5d7b8a26e0b",
-    "ts": "2026-12-07T20:17:11.495Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "bc446b50-b01e-2b73-7145-d8c49ab2e3ed",
-    "ts": "2026-12-07T20:16:52.827Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "3e63a7cb-3623-7170-8835-14eac8fb29cc",
-    "ts": "2026-12-07T20:14:05.610Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "34a42e8f-28ca-f4cd-915e-ba3e519244b0",
-    "ts": "2026-12-07T20:13:04.941Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "cc19b2bb-eaed-bec8-444e-b6b614f5513a",
-    "ts": "2026-12-07T20:13:00.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
   }
 ]
