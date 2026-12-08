@@ -1,5 +1,26 @@
 [
   {
+    "id": "2ec0b6fc-88e0-7797-ce1f-c1024e02c65a",
+    "ts": "2026-12-08T20:57:28.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "ca94a737-2c2d-2277-98a1-71b782d6d79a",
+    "ts": "2026-12-08T20:57:25.703Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
+    "id": "670029a8-0c1f-88a5-5f63-262e76257638",
+    "ts": "2026-12-08T20:57:02.339Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
     "id": "b531bbad-34f0-7b01-873e-1946355d8bcc",
     "ts": "2026-12-08T20:53:52.402Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "bed5d2e5-7e4e-899b-25fc-7662b5f8ec9a",
-    "ts": "2026-12-08T02:14:30.897Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Quitte ou double"
-  },
-  {
-    "id": "74af07b7-9388-ba53-4821-46386f2701e2",
-    "ts": "2026-12-08T02:14:07.645Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "ebbd7dac-3193-bee7-0774-4fd54eb27773",
-    "ts": "2026-12-08T02:11:57.704Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
   }
 ]
