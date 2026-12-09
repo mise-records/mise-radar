@@ -1,5 +1,33 @@
 [
   {
+    "id": "b1fc4ad1-9b08-6ec0-11a2-6d9e518e399b",
+    "ts": "2026-12-09T15:02:13.411Z",
+    "ch": "influencefranco",
+    "artists": "Alexandre Désilets",
+    "title": "Tout Est Parfait"
+  },
+  {
+    "id": "ed75ce2e-c643-9cf2-421a-5286b7531ffa",
+    "ts": "2026-12-09T15:01:55.483Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "59671313-0458-7308-13eb-ae06a5a83f2b",
+    "ts": "2026-12-09T15:01:48.360Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "ee9ff70f-81e7-d85b-7b5f-683a9f2bb60e",
+    "ts": "2026-12-09T14:59:44.844Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
     "id": "58446d20-13f4-8bfe-c714-d80602ae93c3",
     "ts": "2026-12-09T14:58:21.986Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "a150009c-0a69-7cdc-2154-953208aca4a8",
-    "ts": "2026-12-08T19:30:19.717Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Docteur (1978)"
-  },
-  {
-    "id": "e4124ca6-2284-94b9-8165-0f2fdebdab2a",
-    "ts": "2026-12-08T19:29:02.736Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "6aa510e4-81d4-c2a6-96ad-9a39ddd68f3d",
-    "ts": "2026-12-08T19:28:30.908Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "41327212-8bcf-bd10-c96a-30b68b9b297f",
-    "ts": "2026-12-08T19:26:50.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
   }
 ]
