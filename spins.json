@@ -1,5 +1,47 @@
 [
   {
+    "id": "66cc82dc-1f6e-bf41-2d8e-6c25d3796ef2",
+    "ts": "2026-12-09T09:09:48.243Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "0fe6fa16-0f6f-9774-016a-99cd65d32a24",
+    "ts": "2026-12-09T09:09:07.631Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "6443ea4a-957e-ed8a-aa7a-83a0180f0c70",
+    "ts": "2026-12-09T09:07:41.329Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "4eab9de9-0c3b-4d1d-6f45-e33c067e7aa3",
+    "ts": "2026-12-09T09:05:50.992Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "d0a20408-d2d7-59c4-3fa8-d99fc32b18cd",
+    "ts": "2026-12-09T09:05:32.241Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vivant·e"
+  },
+  {
+    "id": "9af23aed-c75f-d836-3278-f8dbe878bc64",
+    "ts": "2026-12-09T09:04:19.467Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
     "id": "e091aa98-1bcd-dce8-d2a2-8541ac858205",
     "ts": "2026-12-09T09:02:57.384Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Albert Asselin",
     "title": "Sauter dans le vide"
-  },
-  {
-    "id": "2628f2a8-8fbc-b38d-f59d-c6d5e9b14eef",
-    "ts": "2026-12-08T13:32:45.188Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Flynn",
-    "title": "Sur la route (1987)"
-  },
-  {
-    "id": "a82ef51f-6f33-97df-bfcf-9a53730ffb5d",
-    "ts": "2026-12-08T13:30:37.713Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "63d40c15-df65-a4d1-4900-94b7c0bcd1d3",
-    "ts": "2026-12-08T13:30:26.749Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "f15a6161-274b-43e5-8662-1d0d02e04971",
-    "ts": "2026-12-08T13:29:44.654Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Paradis",
-    "title": "Le retour des beaux jours"
-  },
-  {
-    "id": "297062ab-6b69-902a-9748-1f1824ba88e8",
-    "ts": "2026-12-08T13:28:24.069Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
-  },
-  {
-    "id": "1fb09197-c88c-23e3-e601-87b709ab9acd",
-    "ts": "2026-12-08T13:26:31.610Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
   }
 ]
