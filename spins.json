@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7020c0c-3519-0709-494d-08940f2bbfe1",
+    "ts": "2026-12-09T02:13:27.598Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
+    "id": "41276255-6cd8-9b98-1ae7-04185ba4f194",
+    "ts": "2026-12-09T02:10:56.779Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Ginette (1974)"
+  },
+  {
+    "id": "82a7d713-42d9-588e-74fd-7c4231b9197a",
+    "ts": "2026-12-09T02:10:51.738Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
     "id": "454fa157-662e-78b7-85d9-e2232336ab3e",
     "ts": "2026-12-09T02:07:34.125Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dubmatique",
     "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "ead7707c-b327-c571-ce0f-516b2650bdcb",
-    "ts": "2026-12-08T06:41:27.480Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "fad11770-6ec4-11d2-8428-6146e4b183a7",
-    "ts": "2026-12-08T06:40:05.692Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "89dbee10-5807-8b7d-a43d-db75ed506894",
-    "ts": "2026-12-08T06:39:22.941Z",
-    "ch": "attitudefranco",
-    "artists": "Oktoplut",
-    "title": "Rester dehors"
   }
 ]
