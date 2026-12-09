@@ -1,5 +1,33 @@
 [
   {
+    "id": "5def074f-45d2-9d7c-31a0-dc7b15295006",
+    "ts": "2026-12-09T07:28:54.782Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "0e85150d-7daa-5b14-b1c3-7550cb59b2c2",
+    "ts": "2026-12-09T07:27:49.385Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "2dc65a82-09fa-9b1b-33b4-9849949f7c69",
+    "ts": "2026-12-09T07:26:13.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Lumiere (2014)"
+  },
+  {
+    "id": "e6d92a98-7014-1755-9830-bc2f63a23c3b",
+    "ts": "2026-12-09T07:25:30.902Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
     "id": "774a8d1c-f250-cbd6-ea69-2cdcd48f57eb",
     "ts": "2026-12-09T07:23:38.378Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille",
     "title": "Rope A Dope"
-  },
-  {
-    "id": "776e35a3-77e1-65c6-79d3-aed858fc34ab",
-    "ts": "2026-12-08T11:55:29.800Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "c6e38596-46ba-fcaa-05bf-17ab60f4bacb",
-    "ts": "2026-12-08T11:53:53.156Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "a3e54f4c-2060-545f-8eaa-1e2112e9faf9",
-    "ts": "2026-12-08T11:51:50.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "6cae73fc-74ac-20dd-c447-f9582c0bb71a",
-    "ts": "2026-12-08T11:51:40.836Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Claude Bégin",
-    "title": "J'veux pas qu'tu t'en ailles"
   }
 ]
