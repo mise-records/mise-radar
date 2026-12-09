@@ -1,5 +1,26 @@
 [
   {
+    "id": "9b57b499-f617-39de-8364-0b1cfef6afb0",
+    "ts": "2026-12-09T09:13:11.400Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
+    "id": "8e0c013f-dae1-2473-a955-142a60e2d91b",
+    "ts": "2026-12-09T09:12:34.230Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "8387108f-f528-a4f0-2634-fc8ed4765759",
+    "ts": "2026-12-09T09:09:59.408Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Femme de reve (1973)"
+  },
+  {
     "id": "66cc82dc-1f6e-bf41-2d8e-6c25d3796ef2",
     "ts": "2026-12-09T09:09:48.243Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur De Pirate",
     "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "674b8b51-7339-84b7-a346-0b3202d7ac55",
-    "ts": "2026-12-08T13:36:27.332Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "366fdf91-7a62-bef2-1e40-27cfb547ef47",
-    "ts": "2026-12-08T13:33:27.812Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "5ae28c2d-c33c-6150-86d1-7917b5bfb5dc",
-    "ts": "2026-12-08T13:33:12.938Z",
-    "ch": "attitudefranco",
-    "artists": "Albert Asselin",
-    "title": "Sauter dans le vide"
   }
 ]
