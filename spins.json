@@ -1,5 +1,33 @@
 [
   {
+    "id": "de6c7bf4-63d3-2706-240b-51d5f461e9ec",
+    "ts": "2026-12-09T09:23:44.570Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "205e77da-42cd-de72-89aa-f1b2eef023e7",
+    "ts": "2026-12-09T09:22:37.716Z",
+    "ch": "influencefranco",
+    "artists": "Emmanuelle Querry",
+    "title": "Quatre coins"
+  },
+  {
+    "id": "9d1b76c4-aee4-d7ed-4182-2f4fa1ede386",
+    "ts": "2026-12-09T09:21:05.173Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "63a779d0-e9a2-c062-d1d5-66f3794bf36b",
+    "ts": "2026-12-09T09:21:04.359Z",
+    "ch": "attitudefranco",
+    "artists": "Maheja",
+    "title": "Je fais confiance au temps"
+  },
+  {
     "id": "8195abd2-8901-e788-3c7c-452de997795b",
     "ts": "2026-12-09T09:19:24.368Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Ayoye (1978)"
-  },
-  {
-    "id": "055b3d28-7c15-b53b-adf2-a11c9119b8d2",
-    "ts": "2026-12-08T13:44:33.843Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha",
-    "title": "C'est tout, c'est rien"
-  },
-  {
-    "id": "7aec278e-edd6-16b3-4da2-200fd9db357e",
-    "ts": "2026-12-08T13:42:31.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "ca5ca0a9-829a-526e-ee11-54b19cf2416e",
-    "ts": "2026-12-08T13:42:05.048Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "5dc4f800-2395-a2a3-8176-d755b6868841",
-    "ts": "2026-12-08T13:41:44.236Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
   }
 ]
