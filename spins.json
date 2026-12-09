@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7ce54be-8b5c-9e42-cfa2-718a985e0ce4",
+    "ts": "2026-12-09T17:12:20.026Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "2515d610-de32-40ae-dd17-d023dd43a769",
+    "ts": "2026-12-09T17:11:54.071Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Lafontaine",
+    "title": "Coeur de loup (1989)"
+  },
+  {
+    "id": "778b935b-f166-bd70-ce68-b79c7d14925a",
+    "ts": "2026-12-09T17:11:14.290Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Lapointe",
+    "title": "Les menteries (1980)"
+  },
+  {
     "id": "370cbc51-3160-b903-f9ca-b61899572b1f",
     "ts": "2026-12-09T17:09:56.760Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "4bff240f-9321-af51-95ef-b7b352832584",
-    "ts": "2026-12-08T21:33:37.324Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "All Right"
-  },
-  {
-    "id": "33d679e6-78dc-6fbb-3479-eb3977dbca20",
-    "ts": "2026-12-08T21:33:16.244Z",
-    "ch": "attitudefranco",
-    "artists": "Les Charbonniers de l'Enfer",
-    "title": "La pointe du jour"
-  },
-  {
-    "id": "47dfd6b3-2a73-d674-d5ca-622e175ef55f",
-    "ts": "2026-12-08T21:32:53.719Z",
-    "ch": "influencefranco",
-    "artists": "Zagata & Rymz",
-    "title": "Legendes"
   }
 ]
