@@ -1,5 +1,33 @@
 [
   {
+    "id": "f3b7e318-b82f-86c9-dd01-b87396e357b1",
+    "ts": "2026-12-09T13:58:09.046Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Punch-Out"
+  },
+  {
+    "id": "12da15c3-671e-0afb-5c5b-353e300a22ce",
+    "ts": "2026-12-09T13:56:26.756Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Les neons du last call"
+  },
+  {
+    "id": "a28ba7df-0874-6fc3-225d-2487cede516e",
+    "ts": "2026-12-09T13:55:52.850Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "7a305080-de5c-ba50-18cf-8a6024165f6f",
+    "ts": "2026-12-09T13:55:11.323Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
     "id": "9ea8284e-34c8-c3bf-84d6-b1b9427a4384",
     "ts": "2026-12-09T13:52:33.067Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro Feat. Ariane Moffatt",
     "title": "Quitter la ville"
-  },
-  {
-    "id": "f2178217-1b99-42c1-36d9-41234e9e1365",
-    "ts": "2026-12-08T18:18:24.717Z",
-    "ch": "attitudefranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
-  },
-  {
-    "id": "cd1018f0-bbea-9ee1-7c51-e210f7959a28",
-    "ts": "2026-12-08T18:16:53.665Z",
-    "ch": "influencefranco",
-    "artists": "THA DUNDUNZ INFAMOUS",
-    "title": "Navette"
-  },
-  {
-    "id": "96cce9fc-bbec-80ea-7145-e27d24f1abe8",
-    "ts": "2026-12-08T18:16:05.953Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "98f61115-c071-c189-c4c9-5ee1d35c823e",
-    "ts": "2026-12-08T18:14:49.555Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Sauvez Mon Ame (1990)"
   }
 ]
