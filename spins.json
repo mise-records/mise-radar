@@ -1,5 +1,47 @@
 [
   {
+    "id": "c596e76b-d902-8a7d-e569-2ea8e399da89",
+    "ts": "2026-12-09T09:29:49.054Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "ffb5da4b-4490-88f2-bdab-3828d9f5f3da",
+    "ts": "2026-12-09T09:29:16.420Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Coppee",
+    "title": "Demain il fera beau"
+  },
+  {
+    "id": "36a0baa9-67cc-70c6-1bab-9a06928035d2",
+    "ts": "2026-12-09T09:27:48.691Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "89539584-184c-82d9-baf7-61ecf660fa3e",
+    "ts": "2026-12-09T09:26:47.092Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "54dcd3da-9e73-07f0-b899-b207325e2f4d",
+    "ts": "2026-12-09T09:25:36.015Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
+  },
+  {
+    "id": "35a83080-6aff-8ea4-85d6-ade56d03deaa",
+    "ts": "2026-12-09T09:24:18.444Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "de6c7bf4-63d3-2706-240b-51d5f461e9ec",
     "ts": "2026-12-09T09:23:44.570Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Roy",
     "title": "Âmes soeurs"
-  },
-  {
-    "id": "c3dfbe4d-eeb9-3b0a-ecb5-bab0bfc67efe",
-    "ts": "2026-12-08T13:51:19.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "fe525186-2981-070c-dcd6-ec968f2d41fc",
-    "ts": "2026-12-08T13:49:49.327Z",
-    "ch": "attitudefranco",
-    "artists": "Francine Raymond",
-    "title": "Pense a moi (1993)"
-  },
-  {
-    "id": "330652fa-7ddf-7f87-8879-c9a38d11ee8e",
-    "ts": "2026-12-08T13:48:21.815Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "be9604d3-2be1-3d85-7497-bade454b2295",
-    "ts": "2026-12-08T13:47:24.398Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "Le mauvais temps"
-  },
-  {
-    "id": "c67cc6ad-50be-ac00-03f3-451f50a21339",
-    "ts": "2026-12-08T13:45:31.269Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "e1f4da76-a0c8-4ac7-710d-0bc506dfb268",
-    "ts": "2026-12-08T13:45:11.922Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
