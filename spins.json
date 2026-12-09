@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d804adf-83df-91c9-d92d-24d1e7be69af",
+    "ts": "2026-12-09T09:52:33.887Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "fac3a882-2e15-2512-bacc-2e98bfe7cde2",
+    "ts": "2026-12-09T09:52:31.775Z",
+    "ch": "influencefranco",
+    "artists": "N NAO",
+    "title": "Fleuron"
+  },
+  {
+    "id": "682b12b6-172c-339a-b1fc-beb87f3d6f43",
+    "ts": "2026-12-09T09:51:18.788Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
     "id": "a8d98bbc-97fa-c2d5-0338-2d4328ffed99",
     "ts": "2026-12-09T09:49:51.019Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renaud",
     "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "75421de1-1849-6821-0939-25525127d82f",
-    "ts": "2026-12-08T14:13:11.624Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "261c0809-b554-f139-f990-82904c279aae",
-    "ts": "2026-12-08T14:12:45.825Z",
-    "ch": "lestubesfranco",
-    "artists": "Claire Lepage",
-    "title": "L'amour est la (1970)"
-  },
-  {
-    "id": "c0b9da0f-a2db-3cd8-692a-3638ba3b3e18",
-    "ts": "2026-12-08T14:11:49.481Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Fuego (feat. Souldia)"
   }
 ]
