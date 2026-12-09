@@ -1,5 +1,47 @@
 [
   {
+    "id": "f699e570-3966-d753-9e9d-38e59e4477cd",
+    "ts": "2026-12-09T22:08:32.095Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "20c280f0-6e60-0e03-d78f-793f3ac1bf7f",
+    "ts": "2026-12-09T22:07:56.370Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "f82908dc-8352-d439-d40a-28e20cdace18",
+    "ts": "2026-12-09T22:07:50.728Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "aa9c1b64-116d-89b6-2b20-83cfe4851142",
+    "ts": "2026-12-09T22:04:56.413Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Clio",
+    "title": "Noel Aura Gagne Son Pari (avec Guillaume Tondreau)"
+  },
+  {
+    "id": "f3dfa162-13a4-ba91-9d6a-8a8d4bb5223e",
+    "ts": "2026-12-09T22:04:33.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Indila",
+    "title": "Derniere danse (2013)"
+  },
+  {
+    "id": "d4997bc0-4cd9-136b-e69b-a318824087e6",
+    "ts": "2026-12-09T22:04:03.897Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
     "id": "d832ed0a-917e-ec12-3847-66fa059d6259",
     "ts": "2026-12-09T22:02:01.519Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "cd47982e-b187-797c-c8f5-8796b8eb3a3f",
-    "ts": "2026-12-09T03:24:30.701Z",
-    "ch": "influencefranco",
-    "artists": "SINZA",
-    "title": "Mon bébé"
-  },
-  {
-    "id": "0719fcca-ce57-5cc8-0819-6cde4755b5b6",
-    "ts": "2026-12-09T03:22:30.394Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "54ca2dea-da97-e232-f686-efc4ae39d837",
-    "ts": "2026-12-09T03:21:55.713Z",
-    "ch": "influencefranco",
-    "artists": "Q052 feat. Sensei H",
-    "title": "Headlines"
-  },
-  {
-    "id": "5290840b-60f1-82ff-63fa-060b552d3aa8",
-    "ts": "2026-12-09T03:21:41.869Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "bcc4cda8-38ce-a34e-8d02-0edfe2543209",
-    "ts": "2026-12-09T03:19:47.218Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Confession"
-  },
-  {
-    "id": "d7bb157b-a928-8d54-b680-a82e0f62091b",
-    "ts": "2026-12-09T03:19:25.937Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
   }
 ]
