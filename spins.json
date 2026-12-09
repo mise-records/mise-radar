@@ -1,5 +1,47 @@
 [
   {
+    "id": "53c41908-5282-37ee-365e-4bb21401dc15",
+    "ts": "2026-12-09T20:34:19.751Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
+    "id": "3c169993-13a3-9e3b-7cff-dc9661360a76",
+    "ts": "2026-12-09T20:33:19.784Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "d0036caf-2cd8-cf68-996c-0eb177d67b75",
+    "ts": "2026-12-09T20:33:18.426Z",
+    "ch": "attitudefranco",
+    "artists": "de Melissa Ouimet",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "31b74e12-3389-bf40-8775-657cd28798f5",
+    "ts": "2026-12-09T20:32:24.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "8c16cd81-9905-ea2d-4bd1-1b61c33dd171",
+    "ts": "2026-12-09T20:29:41.163Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
+    "title": "100 raccourcis"
+  },
+  {
+    "id": "18a70df2-890a-f113-188b-8ba2ee938544",
+    "ts": "2026-12-09T20:29:33.384Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "2bc8c86a-c901-0781-a8c4-15dec42a3855",
     "ts": "2026-12-09T20:27:11.339Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Julie (1993)"
-  },
-  {
-    "id": "34897d44-7268-333d-391a-b480ce30c474",
-    "ts": "2026-12-09T01:26:39.360Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "Pas fait en chocolat (2007)"
-  },
-  {
-    "id": "aefdcb6a-37eb-d98f-c924-348594e42418",
-    "ts": "2026-12-09T01:26:01.052Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Burn out"
-  },
-  {
-    "id": "a6c5216d-3249-94b7-e659-4bba4396d593",
-    "ts": "2026-12-09T01:22:52.899Z",
-    "ch": "influencefranco",
-    "artists": "Tristan Guay",
-    "title": "Prévu d'avance"
-  },
-  {
-    "id": "d2f4fbfd-fd3f-47a8-e4b4-d1dd8493edcb",
-    "ts": "2026-12-09T01:22:41.569Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "1131f322-4ad4-754f-ce8e-fb1fc74233fd",
-    "ts": "2026-12-09T01:20:29.640Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "9390c20a-a9e8-a9ed-e7ea-17c274af0e64",
-    "ts": "2026-12-09T01:20:24.821Z",
-    "ch": "influencefranco",
-    "artists": "Passion Poire",
-    "title": "Passion Poire"
   }
 ]
