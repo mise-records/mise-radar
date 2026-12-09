@@ -1,5 +1,47 @@
 [
   {
+    "id": "159ae3a4-da7c-8784-4e44-ee81e0f200fc",
+    "ts": "2026-12-09T14:45:19.051Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "13e81de0-6f14-e1b7-6c9b-cc8df3a32368",
+    "ts": "2026-12-09T14:45:04.092Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Pas d'chilling (feat. Skandal) (1998)"
+  },
+  {
+    "id": "798d738b-f520-def1-5d94-5c9df0c6fa75",
+    "ts": "2026-12-09T14:44:58.878Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Boulanger",
+    "title": "On a tous besoin... (1973)"
+  },
+  {
+    "id": "5c5bf47e-4062-4fe2-b373-c10e4fd5dda1",
+    "ts": "2026-12-09T14:42:46.762Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "6987b7b0-4fae-a3cd-48fd-12f9e58a57f3",
+    "ts": "2026-12-09T14:40:56.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "12b0eb11-b9ef-e445-2dc2-5f7e348286bb",
+    "ts": "2026-12-09T14:39:48.137Z",
+    "ch": "attitudefranco",
+    "artists": "Charlotte Brousseau",
+    "title": "Les rêves que j'ai"
+  },
+  {
     "id": "b9a78c83-5c60-2512-ccd3-0cb71e3c13ab",
     "ts": "2026-12-09T14:39:06.352Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "6183defe-6bd9-71b3-35f7-18fe7c43addd",
-    "ts": "2026-12-08T19:11:48.688Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "b1b81022-dd00-d71e-626a-24977cbc9acc",
-    "ts": "2026-12-08T19:11:15.602Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Seulement qu'une aventure (1985)"
-  },
-  {
-    "id": "43d43d36-5c4c-75d6-90b9-68e022cfc30f",
-    "ts": "2026-12-08T19:09:25.768Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "19dddf8e-66aa-e10b-125d-f2a8848a9c72",
-    "ts": "2026-12-08T19:08:29.445Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "ed3808f8-b80b-0869-d0cc-1e8d293b9484",
-    "ts": "2026-12-08T19:07:45.977Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "f947b41b-8221-6a51-87ad-89d9bf3369be",
-    "ts": "2026-12-08T19:06:22.184Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
   }
 ]
