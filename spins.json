@@ -1,5 +1,40 @@
 [
   {
+    "id": "65dacb0a-0d88-3125-c513-0ec1205509aa",
+    "ts": "2026-12-09T13:29:08.979Z",
+    "ch": "attitudefranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "67f7efa6-c25b-6e22-3b47-256b48680aa5",
+    "ts": "2026-12-09T13:27:39.487Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "a08224f1-0573-9329-9898-a1c79f4d7e21",
+    "ts": "2026-12-09T13:27:25.671Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Te quitter (2001)"
+  },
+  {
+    "id": "3c800058-37a9-dd2b-99fc-5f8b9b883887",
+    "ts": "2026-12-09T13:26:02.234Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Antoine",
+    "title": "Mine d'or"
+  },
+  {
+    "id": "c3bfec31-ab3a-7403-83f1-5be86f80c223",
+    "ts": "2026-12-09T13:25:17.619Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
     "id": "5a36e935-aa2e-71e3-4a74-88e0d878f8b4",
     "ts": "2026-12-09T13:24:29.057Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Éric Dion",
     "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "0dd653a6-8627-739c-1c09-2e8e7a998c0c",
-    "ts": "2026-12-08T17:54:00.307Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage; Virginie B; Nectar Palace",
-    "title": "Nos Corps"
-  },
-  {
-    "id": "f04776bf-406a-4e9b-8c1b-b6c124b6e17b",
-    "ts": "2026-12-08T17:53:42.926Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "J'espère encore que quelque part..."
-  },
-  {
-    "id": "0fb88458-416c-6a9c-377a-383f43d80465",
-    "ts": "2026-12-08T17:51:06.632Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "c788a9c9-9501-f029-12a4-7f804339f1c8",
-    "ts": "2026-12-08T17:50:59.959Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "c5b1ac5a-cd75-43c1-dcd5-c9e91734fe0c",
-    "ts": "2026-12-08T17:50:31.503Z",
-    "ch": "attitudefranco",
-    "artists": "Les Passagers",
-    "title": "Coca cola"
   }
 ]
