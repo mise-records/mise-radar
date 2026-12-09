@@ -1,5 +1,26 @@
 [
   {
+    "id": "6ef5683f-4b42-3b75-81fd-dad9edd1af8b",
+    "ts": "2026-12-09T13:08:13.709Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Schembri",
+    "title": "Elle danse"
+  },
+  {
+    "id": "a225a6f0-63b6-e093-2ebc-d9ed89b03309",
+    "ts": "2026-12-09T13:06:15.118Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "cb7bb607-380f-3298-abb8-e9da1d6b2339",
+    "ts": "2026-12-09T13:05:52.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
     "id": "3dd25715-3b25-85f4-b815-d99808465a62",
     "ts": "2026-12-09T13:04:56.826Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Encore Malade",
     "title": "Claudia"
-  },
-  {
-    "id": "c5888ee8-2278-b77a-b1ce-74193f83a385",
-    "ts": "2026-12-08T17:32:12.701Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "4c052f41-8f8d-b77a-a8b4-356e4847e4b4",
-    "ts": "2026-12-08T17:31:58.702Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "3bf441e0-7782-8fb2-1e7d-bd50411ba897",
-    "ts": "2026-12-08T17:30:56.316Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
   }
 ]
