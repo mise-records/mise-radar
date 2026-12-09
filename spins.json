@@ -1,5 +1,47 @@
 [
   {
+    "id": "694d420a-b5f0-7a5b-e434-dfff5c5419f1",
+    "ts": "2026-12-09T19:04:16.269Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "8d11ce89-6646-451b-e736-2a8e7723f534",
+    "ts": "2026-12-09T19:02:46.048Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Ne plus jamais te revoir"
+  },
+  {
+    "id": "a95bcf06-a7b0-b5fc-5c76-f033d5ac3d9f",
+    "ts": "2026-12-09T19:02:36.255Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "3020b203-c2ea-49ff-c3b9-c738cf51a20a",
+    "ts": "2026-12-09T19:00:08.721Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "d225c46e-9945-ec1c-90c0-c1b0a70021c2",
+    "ts": "2026-12-09T18:59:38.535Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "88a5fda1-3c6d-c7b5-3bee-09db9c45167a",
+    "ts": "2026-12-09T18:59:21.160Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
     "id": "a13c15ac-e4bd-c359-105a-6dcd2448ae8b",
     "ts": "2026-12-09T18:57:01.378Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "120e rue",
     "title": "Derniere fois!"
-  },
-  {
-    "id": "4ee63467-a31a-da76-d6e8-1d824164737c",
-    "ts": "2026-12-08T23:27:01.446Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "1e04ab1a-4080-633a-e230-4b422cb0fff3",
-    "ts": "2026-12-08T23:25:18.561Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "c6ccc108-4803-5117-b829-f9308c5c229f",
-    "ts": "2026-12-08T23:25:07.153Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Umami"
-  },
-  {
-    "id": "daa0479f-e173-69f7-b722-cc44ddecacd7",
-    "ts": "2026-12-08T23:24:12.184Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "4b8708d6-2712-57dd-56fd-593fc961f09d",
-    "ts": "2026-12-08T23:22:35.915Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "c4185cd9-8e37-d5ce-5c05-9dc138896038",
-    "ts": "2026-12-08T23:20:59.751Z",
-    "ch": "influencefranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Pourquoi faire aujourd'hui"
   }
 ]
