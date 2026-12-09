@@ -1,5 +1,26 @@
 [
   {
+    "id": "cafe5bb2-e0dc-223a-cc48-ee73931c136a",
+    "ts": "2026-12-09T22:53:33.620Z",
+    "ch": "influencefranco",
+    "artists": "Élage Diouf",
+    "title": "Tolouway"
+  },
+  {
+    "id": "9b652115-fefd-0dd4-ac8d-89c6e2e41016",
+    "ts": "2026-12-09T22:50:54.220Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Fou fou fou mon minou"
+  },
+  {
+    "id": "dca03297-33a8-5a31-bddc-f90366e07e15",
+    "ts": "2026-12-09T22:50:44.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
     "id": "4451dc43-1a46-f6c4-3112-bb27b93692e5",
     "ts": "2026-12-09T22:49:19.811Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "3cbd2fbe-71be-feee-217d-30b088d01d05",
-    "ts": "2026-12-09T04:04:16.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "f9a2a9d4-9723-5aea-f720-9c6ea7ae2a75",
-    "ts": "2026-12-09T04:03:48.384Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "ba21bc1a-6b29-e487-6a69-98e7386a7f90",
-    "ts": "2026-12-09T04:03:35.545Z",
-    "ch": "influencefranco",
-    "artists": "3 Heures prod, Ya Cetidon, Shreez",
-    "title": "Ronneda"
   }
 ]
