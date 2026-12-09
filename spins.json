@@ -1,5 +1,33 @@
 [
   {
+    "id": "af982f74-39d7-33df-4125-f5556eb905a9",
+    "ts": "2026-12-09T16:13:31.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain",
+    "title": "Les gentils, les mechants"
+  },
+  {
+    "id": "3bc9178c-bb68-ccd6-3d05-891c3b3d6c1f",
+    "ts": "2026-12-09T16:12:48.803Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "357d2936-0b5b-cc55-14ec-5e00126fea41",
+    "ts": "2026-12-09T16:11:59.210Z",
+    "ch": "attitudefranco",
+    "artists": "Kéö",
+    "title": "Monopoly"
+  },
+  {
+    "id": "5d066205-ef7a-6412-76ca-ebef5cdbd5da",
+    "ts": "2026-12-09T16:10:06.918Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
     "id": "d0b967ee-a450-07a7-ea92-ee61a6f7c25f",
     "ts": "2026-12-09T16:09:57.319Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Édouard Tremblay-Grenier",
     "title": "Fan de toi"
-  },
-  {
-    "id": "fc58e516-2dc4-2e4e-7399-914da7026d63",
-    "ts": "2026-12-08T20:38:56.898Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "e3a37957-3ad3-dfbf-e12f-c1488ce29b32",
-    "ts": "2026-12-08T20:37:28.234Z",
-    "ch": "lestubesfranco",
-    "artists": "Hôtel Morphée",
-    "title": "Dernier jour"
-  },
-  {
-    "id": "f1aa4e33-7479-1ada-481c-408eb4b9548a",
-    "ts": "2026-12-08T20:36:18.713Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "71665f5f-8b19-c84f-6a6d-0ba8b7cf5f8d",
-    "ts": "2026-12-08T20:35:58.822Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
   }
 ]
