@@ -1,5 +1,33 @@
 [
   {
+    "id": "5e2a3a89-d95a-d10c-1f42-31b0381e4412",
+    "ts": "2026-12-09T15:37:58.612Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "a9a57101-84b7-7dd4-3d44-82c2a7b7a541",
+    "ts": "2026-12-09T15:36:47.101Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "edbe2013-e971-ab28-0152-b9faa1fe2be8",
+    "ts": "2026-12-09T15:35:55.957Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
+    "id": "b78e70c6-4633-dfec-8195-493949a1811f",
+    "ts": "2026-12-09T15:35:41.297Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
     "id": "7d98b956-4c08-b9e9-183c-f572c9d25318",
     "ts": "2026-12-09T15:33:15.386Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "cbf742f2-2fdc-340e-e82c-8fd80889301b",
-    "ts": "2026-12-08T20:02:10.413Z",
-    "ch": "influencefranco",
-    "artists": "Amarante",
-    "title": "Noel c'est nous"
-  },
-  {
-    "id": "1a0f7d8a-cc45-4c60-a433-69855e6e6889",
-    "ts": "2026-12-08T20:00:15.527Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "bf47c544-662a-7ba2-cec2-44f6f644dbfe",
-    "ts": "2026-12-08T20:00:04.545Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "76d1c789-da5a-4a5b-0ffc-76dbb91581fa",
-    "ts": "2026-12-08T19:57:59.245Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "St-Han Quinzou (ft. P Tit Belliveau)"
   }
 ]
