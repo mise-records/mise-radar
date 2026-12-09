@@ -1,5 +1,40 @@
 [
   {
+    "id": "cba3f2d5-c28f-46ab-1f89-e76b43da8a94",
+    "ts": "2026-12-09T12:04:06.630Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "a7e50060-f056-b0e4-f0e7-5b2329bc97b6",
+    "ts": "2026-12-09T12:03:37.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "a401d24e-0038-8bc5-9c31-20e04ef7a98a",
+    "ts": "2026-12-09T12:01:51.180Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "12086397-71cb-45c1-7e61-2e096c411030",
+    "ts": "2026-12-09T12:00:58.006Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "e8e23d0d-9aa9-4f1a-4c52-4e76e28babc2",
+    "ts": "2026-12-09T12:00:01.425Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
     "id": "ed4e5bd0-8e5f-37d1-0c44-e2f564199a32",
     "ts": "2026-12-09T11:58:04.979Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "1977"
-  },
-  {
-    "id": "d42b917f-ff75-f852-ee2a-4e829cc1dd35",
-    "ts": "2026-12-08T16:29:29.985Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "dc29bd21-0d45-b241-08f5-4d3ae0b41147",
-    "ts": "2026-12-08T16:28:58.463Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "36d92be1-0817-24cd-7a8d-2905699cbb61",
-    "ts": "2026-12-08T16:25:56.622Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La Catherine"
-  },
-  {
-    "id": "758939c4-38b9-8128-0fa7-d3cff389e986",
-    "ts": "2026-12-08T16:25:46.015Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "681257f8-c23f-f6d0-1932-6c2d57c0b0f2",
-    "ts": "2026-12-08T16:24:55.225Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
   }
 ]
