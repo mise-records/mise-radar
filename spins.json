@@ -1,5 +1,33 @@
 [
   {
+    "id": "75f0d98a-eec3-88b2-6339-236fa8192128",
+    "ts": "2026-12-09T00:35:20.867Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
+    "id": "f2be1d7e-5091-7484-f5d8-75f23d56a339",
+    "ts": "2026-12-09T00:33:45.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "319017c3-95c5-3182-4c94-c236643c4e9e",
+    "ts": "2026-12-09T00:32:22.483Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "1d7732a0-849e-c817-2ea7-9c79cebd0a62",
+    "ts": "2026-12-09T00:29:39.692Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "c955445f-ce94-55d2-961a-9a1af910a08a",
     "ts": "2026-12-09T00:29:22.274Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ruffneck",
     "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "b7197c69-0696-a2c1-4d3d-31a300b12a4d",
-    "ts": "2026-12-08T05:37:25.491Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "CAPITAINE, ON A UN PROBLEME. (SOS Suicide Jeunesse 1-800-595-5580)"
-  },
-  {
-    "id": "7bbf5321-65bf-0764-3c04-49758468cb95",
-    "ts": "2026-12-08T05:34:30.415Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "d9474f47-56dc-4fcc-f94e-4d949c25b3aa",
-    "ts": "2026-12-08T05:34:05.386Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "f0663eda-65c3-6be4-f7f2-abd2a6974eac",
-    "ts": "2026-12-08T05:33:32.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
   }
 ]
