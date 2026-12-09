@@ -1,5 +1,54 @@
 [
   {
+    "id": "2a8b1033-89c2-364e-fa41-d38d074b58cc",
+    "ts": "2026-12-09T16:21:42.227Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "e77dc22d-38ab-88cf-6b1c-4bfc4f16be40",
+    "ts": "2026-12-09T16:20:31.199Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "Le Feu"
+  },
+  {
+    "id": "49c81eef-c3a4-8b5b-71a8-0a06c3c6a475",
+    "ts": "2026-12-09T16:20:28.226Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
+    "id": "1550db60-b076-769a-735b-6ca0ea7c45a2",
+    "ts": "2026-12-09T16:19:06.760Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "6d3c6dee-8255-8aad-1c93-7fa812c6e94d",
+    "ts": "2026-12-09T16:17:46.892Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "528871d1-ad64-6bd6-f649-aec4a28e9bcf",
+    "ts": "2026-12-09T16:15:25.941Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "ca0f8f0e-aa12-b140-9b60-458e90b563b5",
+    "ts": "2026-12-09T16:14:45.348Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
     "id": "af982f74-39d7-33df-4125-f5556eb905a9",
     "ts": "2026-12-09T16:13:31.041Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "df7ad283-bc11-8b21-0c9a-8cd7cccdb2e3",
-    "ts": "2026-12-08T20:46:10.090Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "df695621-65a3-8300-c59d-382a47acdd52",
-    "ts": "2026-12-08T20:44:29.571Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "069a4d76-4e7a-6d59-f1a3-fdf069583990",
-    "ts": "2026-12-08T20:43:34.772Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "3ecfc2cb-424d-423d-fadd-e69b865146cf",
-    "ts": "2026-12-08T20:43:18.467Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Dolbeau"
-  },
-  {
-    "id": "13acbd5d-eaf8-8d5f-78bc-365f7b1ec213",
-    "ts": "2026-12-08T20:41:57.632Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Elaine Thibert",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "78729050-5002-0eeb-c60a-a90a044ed52c",
-    "ts": "2026-12-08T20:40:30.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "29d58dd9-bcd6-32cd-9dda-b95b48e920c4",
-    "ts": "2026-12-08T20:39:40.883Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
   }
 ]
