@@ -1,5 +1,33 @@
 [
   {
+    "id": "4dad8338-af8e-534a-8ba2-d4ee25714629",
+    "ts": "2026-12-09T17:43:12.059Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5058feb3-6bcc-f700-edcf-a62af0a367eb",
+    "ts": "2026-12-09T17:42:36.857Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
+    "id": "92c47ed3-8d1b-6130-1bec-96821d011f41",
+    "ts": "2026-12-09T17:41:18.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "5db6c0cd-a885-d4af-bba2-cfeab028fee4",
+    "ts": "2026-12-09T17:40:13.615Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Noel Encore"
+  },
+  {
     "id": "7b50bf43-29fa-4874-1d1b-29b942fe0b35",
     "ts": "2026-12-09T17:39:30.807Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "29072135-0891-9e13-1c7c-145f7eba9ced",
-    "ts": "2026-12-08T22:05:21.322Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "3c604d6b-1415-d67d-d462-421026eee8ae",
-    "ts": "2026-12-08T22:03:58.626Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "09e50ef3-4b40-719b-0bba-7301edbbf812",
-    "ts": "2026-12-08T22:03:32.727Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Petit Papa Noel (1996)"
-  },
-  {
-    "id": "d7c7ede8-ab82-866e-7a49-3fa50b59bf35",
-    "ts": "2026-12-08T22:02:24.321Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
   }
 ]
