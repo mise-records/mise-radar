@@ -1,5 +1,33 @@
 [
   {
+    "id": "4a4ea903-91ac-bcde-580a-e72313791e1d",
+    "ts": "2026-12-09T12:18:17.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "22649670-2a3d-73d5-de1b-bc4b0bc8074c",
+    "ts": "2026-12-09T12:17:45.314Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "aaf5daff-2d9b-3516-81d6-6f670531b493",
+    "ts": "2026-12-09T12:17:40.877Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "8b072507-2152-9f13-a0b1-fb99b64823e2",
+    "ts": "2026-12-09T12:14:51.261Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
     "id": "21b70432-945f-b415-5902-57c2f3dddb0e",
     "ts": "2026-12-09T12:14:38.072Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "1a3cddc8-8205-56b7-42c0-76f227c75945",
-    "ts": "2026-12-08T16:43:42.246Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "1fa6b387-288f-4c6a-6b10-e38b6b6b2a25",
-    "ts": "2026-12-08T16:41:31.378Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "c8ad1549-0779-f7be-e7f7-3054fb50cc96",
-    "ts": "2026-12-08T16:41:29.146Z",
-    "ch": "attitudefranco",
-    "artists": "Vanille",
-    "title": "As-tu vu le père Noël?"
-  },
-  {
-    "id": "b2452d38-6df0-2240-236e-eb70884dc61e",
-    "ts": "2026-12-08T16:40:13.550Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
