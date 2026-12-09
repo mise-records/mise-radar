@@ -1,5 +1,26 @@
 [
   {
+    "id": "fd8c4062-6d00-6a4e-3fb3-f66c3fedb9f4",
+    "ts": "2026-12-09T10:12:33.338Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "9731668b-6c9b-7d5b-fcdb-fc65e7a672f7",
+    "ts": "2026-12-09T10:12:31.970Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "Caroline"
+  },
+  {
+    "id": "1852c57f-2299-eb30-e41a-1e3f0bacb774",
+    "ts": "2026-12-09T10:10:56.417Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
     "id": "9af39f61-8a47-97e3-bff8-81e92cba64d1",
     "ts": "2026-12-09T10:08:53.296Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Huriel",
     "title": "Fermer mes yeux"
-  },
-  {
-    "id": "cdc987b2-9a8b-a66f-7a10-9181473efe5a",
-    "ts": "2026-12-08T14:33:00.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "b5444262-3162-7cf6-64e0-f0490146978a",
-    "ts": "2026-12-08T14:31:58.556Z",
-    "ch": "influencefranco",
-    "artists": "Colossale",
-    "title": "Seul dans le bois"
-  },
-  {
-    "id": "04b328be-ff70-daae-a5f2-f70a3b4152e4",
-    "ts": "2026-12-08T14:31:35.115Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Hymne pour ceux qui ne s'excusent pas"
   }
 ]
