@@ -1,5 +1,26 @@
 [
   {
+    "id": "889fe14c-2661-ed3f-2178-dde35bbb3a74",
+    "ts": "2026-12-09T15:11:22.763Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "1e5e500a-b01f-d298-8509-5d6ea161aeee",
+    "ts": "2026-12-09T15:11:16.527Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
+    "id": "a8f7e4ed-6e0f-fc57-e2ff-96872a91de94",
+    "ts": "2026-12-09T15:09:55.092Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
     "id": "36511f35-3642-0017-e8b7-6688492b11cd",
     "ts": "2026-12-09T15:08:50.547Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamakazi",
     "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "ce7cbb5c-4157-6438-ba9f-36107f3638a1",
-    "ts": "2026-12-08T19:36:43.309Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
-  },
-  {
-    "id": "b1d877b5-5903-3a5b-700f-184efe25337d",
-    "ts": "2026-12-08T19:35:49.980Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "9f810b06-5489-f0e8-f805-96f8b9c16f79",
-    "ts": "2026-12-08T19:35:44.759Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
   }
 ]
