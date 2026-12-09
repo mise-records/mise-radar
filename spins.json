@@ -1,5 +1,54 @@
 [
   {
+    "id": "bbede589-44f4-776f-2fa8-93681619cd22",
+    "ts": "2026-12-09T06:55:06.419Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin",
+    "title": "Dans la foule"
+  },
+  {
+    "id": "319ff50b-ced5-4d90-d196-19ec53eaac7f",
+    "ts": "2026-12-09T06:53:33.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "635331f4-0c4d-4fcd-9be1-6c1e77fa1457",
+    "ts": "2026-12-09T06:53:08.465Z",
+    "ch": "attitudefranco",
+    "artists": "Remi Chasse",
+    "title": "Phenomene Pheromonal"
+  },
+  {
+    "id": "e8bdf076-b1f0-92a6-4739-0fd86fcce582",
+    "ts": "2026-12-09T06:52:36.052Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Le temps"
+  },
+  {
+    "id": "754dccb9-8b59-5b52-9dca-fe71149107d1",
+    "ts": "2026-12-09T06:50:20.969Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Un peu plus fort (2010)"
+  },
+  {
+    "id": "83ad7cbb-e67a-fb7d-0f50-ff24c3c06b2c",
+    "ts": "2026-12-09T06:50:02.895Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "729efcc2-2bc3-a9ff-cd53-dc5bcace1677",
+    "ts": "2026-12-09T06:49:51.426Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
     "id": "b5e0fb53-4b72-7ae5-a09f-d8c5d8474880",
     "ts": "2026-12-09T06:47:43.942Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "299a6abe-ba5f-f6f5-439e-e8e7edd691c1",
-    "ts": "2026-12-08T11:21:26.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai rencontre l'homme de ma vie"
-  },
-  {
-    "id": "3f2e5862-8bf1-6815-2dbe-ce0a665f7150",
-    "ts": "2026-12-08T11:20:12.231Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "3654661e-a8a1-f4b5-a4b5-d40c5f163cea",
-    "ts": "2026-12-08T11:19:43.814Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate"
-  },
-  {
-    "id": "e1dca76a-7bce-68e5-6ecc-87963ebe0b98",
-    "ts": "2026-12-08T11:17:54.293Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
-  },
-  {
-    "id": "49ece89c-0aa2-b802-ae76-fe07e1febc83",
-    "ts": "2026-12-08T11:16:09.291Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "77ca3b06-3379-4579-46ee-0dedf6c57a7f",
-    "ts": "2026-12-08T11:15:55.904Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "b6879638-824e-11ee-d879-de1c1b31e769",
-    "ts": "2026-12-08T11:13:47.314Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
   }
 ]
