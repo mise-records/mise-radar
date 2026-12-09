@@ -1,5 +1,26 @@
 [
   {
+    "id": "d447e9ac-ae0d-0f8a-6945-a4ea95696291",
+    "ts": "2026-12-09T17:21:46.337Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "d2287e6f-df51-d6fe-6fff-06fe7e7caa19",
+    "ts": "2026-12-09T17:21:43.623Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "9a400455-d3fb-9002-76bc-2ec7511e6697",
+    "ts": "2026-12-09T17:20:38.169Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "291b572b-9d7a-cbd3-a329-59446e24268d",
     "ts": "2026-12-09T17:19:00.516Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "d19ad7f0-51b6-856d-ca9e-f0fec970eed4",
-    "ts": "2026-12-08T21:44:25.469Z",
-    "ch": "influencefranco",
-    "artists": "Audrey Gagnon & Mike Lee",
-    "title": "Noel Chez Moi Noel Chez Toi"
-  },
-  {
-    "id": "1940a3a8-6648-4b1b-d988-a58ec6b28b4d",
-    "ts": "2026-12-08T21:43:15.755Z",
-    "ch": "attitudefranco",
-    "artists": "Juste Robert, Ariane Roy",
-    "title": "Cap-Pele"
-  },
-  {
-    "id": "718918e9-0987-8651-d7da-54f1858c88a5",
-    "ts": "2026-12-08T21:43:07.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
   }
 ]
