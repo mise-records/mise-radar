@@ -1,5 +1,47 @@
 [
   {
+    "id": "b35042dd-c535-b225-61dd-882f51a52676",
+    "ts": "2026-12-09T23:49:46.594Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "f500514b-ef0e-b9d8-b214-ed123a21956d",
+    "ts": "2026-12-09T23:49:10.969Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "fe845982-5007-8379-22f9-b90d13ea090a",
+    "ts": "2026-12-09T23:48:48.510Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Le bonheur"
+  },
+  {
+    "id": "fbf65e80-c354-a1d8-0d33-457c14ac36dd",
+    "ts": "2026-12-09T23:46:44.171Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "8969d4a1-2db0-5b70-d8ae-cb65f7b9b415",
+    "ts": "2026-12-09T23:45:07.258Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "a9195564-27dc-1b0f-868f-b36e33a55557",
+    "ts": "2026-12-09T23:45:04.398Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Magouilleux"
+  },
+  {
     "id": "020a2e68-ec7e-be87-c481-d1ae3384e8f0",
     "ts": "2026-12-09T23:42:29.253Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Le reel facile"
-  },
-  {
-    "id": "344e3516-c3de-ac22-715f-8f3c0502919e",
-    "ts": "2026-12-09T05:00:33.427Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "41c093b4-f2f4-21e9-84e6-287297779e53",
-    "ts": "2026-12-09T05:00:03.231Z",
-    "ch": "attitudefranco",
-    "artists": "Thrash La Reine",
-    "title": "Derrière Le Masque"
-  },
-  {
-    "id": "6bf8446e-0af8-72e7-71fe-fb35e80e5393",
-    "ts": "2026-12-09T04:59:17.869Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "5761effb-4583-26ea-c11a-6b97dd867ef7",
-    "ts": "2026-12-09T04:58:16.440Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "d7ea8a9d-d7fd-ce79-0b6c-7c7f9cb56375",
-    "ts": "2026-12-09T04:56:51.427Z",
-    "ch": "attitudefranco",
-    "artists": "Oui Merci",
-    "title": "Voiture de course"
-  },
-  {
-    "id": "220329ad-5e51-b817-ef11-7a4686de7923",
-    "ts": "2026-12-09T04:55:50.261Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "PAWN SHOP ft Brown Family & Sarah MK"
   }
 ]
