@@ -1,5 +1,26 @@
 [
   {
+    "id": "9b45ebe3-c416-8662-1cf7-352909aa78d4",
+    "ts": "2026-12-09T23:13:09.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "072eaba5-6353-0b87-ca2b-eeab60f08fec",
+    "ts": "2026-12-09T23:11:45.680Z",
+    "ch": "attitudefranco",
+    "artists": "Sylvain Cossette",
+    "title": "J'ai besoin (1999)"
+  },
+  {
+    "id": "c46009b4-53bf-8512-ed79-e5ae956a91d2",
+    "ts": "2026-12-09T23:11:27.285Z",
+    "ch": "influencefranco",
+    "artists": "Khaled",
+    "title": "C'est la vie (2012)"
+  },
+  {
     "id": "440c9380-f41e-7b0d-3562-40baddc52a05",
     "ts": "2026-12-09T23:09:25.321Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Olivier Faubert",
     "title": "Sang d'août"
-  },
-  {
-    "id": "b6a515c0-0fbc-b3af-2d36-5b9845f2a3d4",
-    "ts": "2026-12-09T04:24:03.468Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Univers Parallele"
-  },
-  {
-    "id": "ca488dbe-b133-796b-4222-84ce6c904a23",
-    "ts": "2026-12-09T04:23:27.532Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "825c8fb7-1c56-1181-3944-0b89683b1b75",
-    "ts": "2026-12-09T04:21:32.661Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
   }
 ]
