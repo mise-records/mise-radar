@@ -1,5 +1,26 @@
 [
   {
+    "id": "d40a9f31-1055-2c29-5220-6b651d796961",
+    "ts": "2026-12-09T15:41:43.182Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel dans ton lit"
+  },
+  {
+    "id": "8f25c655-c1c4-2b9c-b064-31c2dcdedf41",
+    "ts": "2026-12-09T15:41:21.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "2d767ab9-8bdc-c965-e167-41386dedf1d1",
+    "ts": "2026-12-09T15:40:09.049Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
     "id": "5e2a3a89-d95a-d10c-1f42-31b0381e4412",
     "ts": "2026-12-09T15:37:58.612Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Amylie",
     "title": "Les filles (2012)"
-  },
-  {
-    "id": "8a9e5f1c-a9e7-5146-8b35-c7b3a87a69fb",
-    "ts": "2026-12-08T20:05:31.075Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "e6916274-ab55-d39d-01d9-ea23b6abde1e",
-    "ts": "2026-12-08T20:04:43.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeine",
-    "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "f7b07da9-225b-7945-3131-bf6f339fe3fb",
-    "ts": "2026-12-08T20:02:27.065Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
