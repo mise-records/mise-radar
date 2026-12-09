@@ -1,5 +1,26 @@
 [
   {
+    "id": "bb30787d-c475-8959-fc6b-2b345cad74e6",
+    "ts": "2026-12-09T14:27:46.782Z",
+    "ch": "influencefranco",
+    "artists": "Angele & Justice",
+    "title": "What You Want"
+  },
+  {
+    "id": "69191e70-02aa-a247-6add-96c0576d5998",
+    "ts": "2026-12-09T14:26:55.869Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
+    "title": "La riviere de Cassis"
+  },
+  {
+    "id": "57f4d86e-7105-e46a-ee09-2eac2e45147a",
+    "ts": "2026-12-09T14:26:22.520Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
     "id": "15d0823a-b8a5-1726-06c6-2634ddb1a598",
     "ts": "2026-12-09T14:24:49.019Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Romie",
     "title": "Recommencer"
-  },
-  {
-    "id": "0436e923-cdf9-c220-40e5-163636b5b683",
-    "ts": "2026-12-08T18:53:16.509Z",
-    "ch": "lestubesfranco",
-    "artists": "Groovy Aardvark",
-    "title": "Derangeant (1996)"
-  },
-  {
-    "id": "316cdf9d-d1ea-5d18-c67d-c41967dd16ae",
-    "ts": "2026-12-08T18:52:52.126Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "d8d80d06-7396-5f96-2c1a-8cf076a7ab29",
-    "ts": "2026-12-08T18:50:46.431Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
   }
 ]
