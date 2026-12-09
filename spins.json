@@ -1,5 +1,40 @@
 [
   {
+    "id": "21b70432-945f-b415-5902-57c2f3dddb0e",
+    "ts": "2026-12-09T12:14:38.072Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Cocciante et Fabienne Thibault",
+    "title": "Question de feeling (1986)"
+  },
+  {
+    "id": "77ae4ac2-7879-6bec-b5cf-51c9a7112d2c",
+    "ts": "2026-12-09T12:13:57.652Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "c004f79f-e49e-b47c-f751-655cc797e349",
+    "ts": "2026-12-09T12:11:18.745Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
+    "id": "364e0335-cb6c-2aca-69e7-7eed99bce7e8",
+    "ts": "2026-12-09T12:10:51.051Z",
+    "ch": "influencefranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "71b60dc9-e3a5-2d45-7aa7-9bb3fc83c0f0",
+    "ts": "2026-12-09T12:10:30.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
     "id": "eb891c99-968c-4d94-8c58-78a0c0e06d7e",
     "ts": "2026-12-09T12:08:10.506Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "f5a08d30-4646-178b-5b32-338045b32784",
-    "ts": "2026-12-08T16:39:17.706Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "fa261ce9-b649-14eb-6f0b-2ff4c7949aa6",
-    "ts": "2026-12-08T16:38:50.581Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "954807a8-b9f3-24f8-da10-3ba3973d3a56",
-    "ts": "2026-12-08T16:38:04.403Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "f7b16d42-d2b4-86ff-98e1-f094ad2f174e",
-    "ts": "2026-12-08T16:37:09.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "95444114-99f2-0fce-d3c1-839bb49159c3",
-    "ts": "2026-12-08T16:35:10.540Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
   }
 ]
