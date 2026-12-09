@@ -1,5 +1,26 @@
 [
   {
+    "id": "2bc8c86a-c901-0781-a8c4-15dec42a3855",
+    "ts": "2026-12-09T20:27:11.339Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "3aef5718-2251-6997-c430-37448616b03e",
+    "ts": "2026-12-09T20:26:49.438Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Cote passager (feat. Souldia)"
+  },
+  {
+    "id": "0b94f842-4e42-abbf-7fb7-22073c7a8537",
+    "ts": "2026-12-09T20:26:36.839Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
     "id": "d350094b-d06f-4c79-234d-33f4ae8a9056",
     "ts": "2026-12-09T20:23:55.436Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Passion Poire",
     "title": "Passion Poire"
-  },
-  {
-    "id": "cc4554b4-b543-c276-10ba-e29e7649ea68",
-    "ts": "2026-12-09T01:17:58.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "af499f78-0e75-1d99-ce1e-adc02988c891",
-    "ts": "2026-12-09T01:17:23.018Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "f58d61d1-c812-1d84-5350-3383bcd9d124",
-    "ts": "2026-12-09T01:14:57.018Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
   }
 ]
