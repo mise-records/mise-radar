@@ -1,5 +1,26 @@
 [
   {
+    "id": "020a2e68-ec7e-be87-c481-d1ae3384e8f0",
+    "ts": "2026-12-09T23:42:29.253Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "88f1b580-8fda-c2b6-cf48-f90625c1af22",
+    "ts": "2026-12-09T23:42:09.332Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "366e18cf-d42a-87a1-0f45-cb33e85ce72e",
+    "ts": "2026-12-09T23:41:20.846Z",
+    "ch": "attitudefranco",
+    "artists": "Minuit Phosphene",
+    "title": "Reveille-moi"
+  },
+  {
     "id": "bfd76e4e-3bd5-d826-4510-bd6f412a99af",
     "ts": "2026-12-09T23:39:45.424Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KNLO",
     "title": "PAWN SHOP ft Brown Family & Sarah MK"
-  },
-  {
-    "id": "a55d618a-039e-c462-547f-8b84a7273c92",
-    "ts": "2026-12-09T04:55:46.752Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "6e9a2390-1c2d-d483-1555-a1d6ad402d5d",
-    "ts": "2026-12-09T04:52:48.937Z",
-    "ch": "attitudefranco",
-    "artists": "Argile",
-    "title": "Anesthésie"
-  },
-  {
-    "id": "41d8f6fb-7ace-8052-f883-6db9ac4d396b",
-    "ts": "2026-12-09T04:52:12.560Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
