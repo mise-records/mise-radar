@@ -1,5 +1,26 @@
 [
   {
+    "id": "9ea8284e-34c8-c3bf-84d6-b1b9427a4384",
+    "ts": "2026-12-09T13:52:33.067Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "464336b1-04fd-20de-d849-3dbaa95cbf42",
+    "ts": "2026-12-09T13:51:59.688Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "Cours toujours"
+  },
+  {
+    "id": "57110531-6e25-79fe-0e8b-b8f442827ea6",
+    "ts": "2026-12-09T13:51:34.141Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "53e498be-56cf-ecf7-b2a0-91dab60a5726",
     "ts": "2026-12-09T13:48:29.055Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luc De Larochelliere",
     "title": "Sauvez Mon Ame (1990)"
-  },
-  {
-    "id": "2b6e76e6-6e30-ef31-3e83-3f6ae52d5df7",
-    "ts": "2026-12-08T18:14:04.542Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "dff1c2c9-d4fc-6b6f-b934-cd0794dd00b6",
-    "ts": "2026-12-08T18:12:58.679Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "b604c457-4089-5e81-5b9a-03b14eb6cbde",
-    "ts": "2026-12-08T18:11:51.044Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
   }
 ]
