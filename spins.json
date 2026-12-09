@@ -1,5 +1,54 @@
 [
   {
+    "id": "be23886e-b820-75da-448b-36ccea5c2a14",
+    "ts": "2026-12-09T04:24:19.365Z",
+    "ch": "attitudefranco",
+    "artists": "Olivier Faubert",
+    "title": "Sang d'août"
+  },
+  {
+    "id": "b6a515c0-0fbc-b3af-2d36-5b9845f2a3d4",
+    "ts": "2026-12-09T04:24:03.468Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon",
+    "title": "Univers Parallele"
+  },
+  {
+    "id": "ca488dbe-b133-796b-4222-84ce6c904a23",
+    "ts": "2026-12-09T04:23:27.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "825c8fb7-1c56-1181-3944-0b89683b1b75",
+    "ts": "2026-12-09T04:21:32.661Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "e127da58-0cb6-3e8f-e0cc-9eafb50e2fca",
+    "ts": "2026-12-09T04:20:46.002Z",
+    "ch": "attitudefranco",
+    "artists": "Axlaustade",
+    "title": "Oui no na"
+  },
+  {
+    "id": "95062ee8-d820-0718-073d-06add38c35f6",
+    "ts": "2026-12-09T04:20:44.377Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "b2c76d17-3d0c-8463-962e-db4ead35cc24",
+    "ts": "2026-12-09T04:19:00.724Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Ciel (avec Alicia Moffet)"
+  },
+  {
     "id": "44657d2c-da0a-935a-0363-ab261ac22877",
     "ts": "2026-12-09T04:17:21.713Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Sang d'encre (1996)"
-  },
-  {
-    "id": "22fd78f0-4731-4bda-c5c3-5a524c37ee71",
-    "ts": "2026-12-08T08:52:11.198Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "f178a078-c3ae-8b35-4bf8-9a5070c5c273",
-    "ts": "2026-12-08T08:50:46.046Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "e22a42f3-a75e-2f6c-a398-37c7486a323e",
-    "ts": "2026-12-08T08:49:30.145Z",
-    "ch": "lestubesfranco",
-    "artists": "Melissa Ouimet",
-    "title": "Amours jetables"
-  },
-  {
-    "id": "a2250f54-01b4-3451-228e-fc4741473eeb",
-    "ts": "2026-12-08T08:48:38.120Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "c67eca71-61a6-3ca5-5914-04ceaaf40e4a",
-    "ts": "2026-12-08T08:46:45.318Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "499688bd-ba42-61a6-08d4-b877ce3a763e",
-    "ts": "2026-12-08T08:45:29.935Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "01e8b307-4d89-e103-0938-641c8ec2d3ff",
-    "ts": "2026-12-08T08:45:11.402Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
   }
 ]
