@@ -1,5 +1,40 @@
 [
   {
+    "id": "78d949e8-839a-0e03-c375-8bf420b8e4ab",
+    "ts": "2026-12-09T13:13:20.681Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "4fa40299-2bb8-32e5-7ad5-12a3102d70a9",
+    "ts": "2026-12-09T13:13:19.931Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "a5dc15bd-7be6-0ac3-07e6-299448cf22fa",
+    "ts": "2026-12-09T13:12:11.401Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "516d1103-e3e2-40d6-2ff1-e869d013d48d",
+    "ts": "2026-12-09T13:10:00.879Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "d0d0272e-dc48-4936-4f55-9f6d85b63f88",
+    "ts": "2026-12-09T13:09:46.041Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
     "id": "6ef5683f-4b42-3b75-81fd-dad9edd1af8b",
     "ts": "2026-12-09T13:08:13.709Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kingdom Street",
     "title": "Pour Noel"
-  },
-  {
-    "id": "d17f907d-69af-68d5-e546-69f6b9400a1b",
-    "ts": "2026-12-08T17:38:01.624Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "c56739be-2c91-82a4-5b77-fe1284e70c8e",
-    "ts": "2026-12-08T17:36:31.850Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "8a89eef1-6640-5a07-92b5-c7c4805c2623",
-    "ts": "2026-12-08T17:35:44.364Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "310515e7-f898-c951-6877-9df406643d7a",
-    "ts": "2026-12-08T17:34:25.150Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "abf92bb8-eab5-7b5f-d033-bd15055aa7c2",
-    "ts": "2026-12-08T17:33:49.103Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
   }
 ]
