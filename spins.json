@@ -1,5 +1,26 @@
 [
   {
+    "id": "c722094e-e5c7-70e6-2815-4ff11460b5fa",
+    "ts": "2026-12-09T17:03:50.459Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "1ad8bbe2-e10d-4510-0294-320aec5e93d7",
+    "ts": "2026-12-09T17:01:42.418Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "cf56c38e-352c-be0b-b4f1-053d80c6a7f5",
+    "ts": "2026-12-09T17:00:39.578Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
     "id": "96a07033-9eb2-c997-0c9a-ce149e3fd995",
     "ts": "2026-12-09T16:59:58.694Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Yannick",
     "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "caae7307-44a3-4102-8c17-01a86113dd31",
-    "ts": "2026-12-08T21:26:28.857Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "e0aa6f4e-1501-3816-a879-a5c9c3b56055",
-    "ts": "2026-12-08T21:24:01.357Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
-  },
-  {
-    "id": "4b792360-9d0b-64fb-38e7-4fcec53c5c8b",
-    "ts": "2026-12-08T21:23:35.476Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si Tu Comprends Pas Maintenant..."
   }
 ]
