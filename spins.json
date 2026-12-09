@@ -1,5 +1,47 @@
 [
   {
+    "id": "a8d98bbc-97fa-c2d5-0338-2d4328ffed99",
+    "ts": "2026-12-09T09:49:51.019Z",
+    "ch": "influencefranco",
+    "artists": "IRMA",
+    "title": "Le noir dans les yeux"
+  },
+  {
+    "id": "228ed6c0-45c8-8526-8515-5a92554787be",
+    "ts": "2026-12-09T09:49:09.513Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "coucou, comment ca va?"
+  },
+  {
+    "id": "9639ce6f-9b87-5c79-7c5f-60db544267ce",
+    "ts": "2026-12-09T09:47:09.333Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "c5f23641-9ae1-e2f7-ab93-1acc9d8a22da",
+    "ts": "2026-12-09T09:46:32.867Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "6c8fce47-2a09-29a3-e550-3b34f6b6a89e",
+    "ts": "2026-12-09T09:46:11.467Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "d4b3a025-1a1a-c871-56e6-44aea3ab1883",
+    "ts": "2026-12-09T09:44:29.037Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
     "id": "c923ef10-fee7-04f3-d76f-082703482701",
     "ts": "2026-12-09T09:43:02.903Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Fuego (feat. Souldia)"
-  },
-  {
-    "id": "edfb68d1-bb95-dc64-56b9-8da8ed0ed843",
-    "ts": "2026-12-08T14:09:56.819Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
-  },
-  {
-    "id": "1181eea7-0e7a-bb3f-7c4b-38ac76cd42b2",
-    "ts": "2026-12-08T14:08:54.093Z",
-    "ch": "influencefranco",
-    "artists": "Orange Lessard",
-    "title": "Un jour sur deux"
-  },
-  {
-    "id": "1e3d42e5-096e-af63-018a-8aa89bf47fd6",
-    "ts": "2026-12-08T14:08:29.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "3c7a6df8-897d-3a2f-9b38-8cd1a4f8fd3c",
-    "ts": "2026-12-08T14:06:48.635Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "b7c62bb4-7740-7b44-bf6b-31630e198d73",
-    "ts": "2026-12-08T14:06:07.622Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Copines"
-  },
-  {
-    "id": "73e46e4c-555f-900c-6b1f-b6fdda3f36fe",
-    "ts": "2026-12-08T14:05:30.497Z",
-    "ch": "lestubesfranco",
-    "artists": "TIBZ",
-    "title": "Nation"
   }
 ]
