@@ -1,5 +1,26 @@
 [
   {
+    "id": "d8ca9835-3146-bf41-b7a5-660ab86fc07a",
+    "ts": "2026-12-09T06:57:44.411Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Je cours plus vite que toi"
+  },
+  {
+    "id": "0720262d-b60d-c69c-6c42-086e872ae2de",
+    "ts": "2026-12-09T06:57:13.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Bull's Eye (2012)"
+  },
+  {
+    "id": "a4861b2c-c857-8684-891d-e4522ea5a133",
+    "ts": "2026-12-09T06:55:55.832Z",
+    "ch": "attitudefranco",
+    "artists": "Saints Martyrs",
+    "title": "Minotaure (avec L-A Cassidy )"
+  },
+  {
     "id": "bbede589-44f4-776f-2fa8-93681619cd22",
     "ts": "2026-12-09T06:55:06.419Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lou-adriane Cassidy",
     "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "ae51a266-194f-e1d9-d0f4-e42083ac7f95",
-    "ts": "2026-12-08T11:24:23.447Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La marche (2005)"
-  },
-  {
-    "id": "b14fc789-3bd7-e1d4-846e-bf4a8e3fb6bb",
-    "ts": "2026-12-08T11:23:16.144Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "f4490d31-b02b-34be-f12c-b2eb2f21bfe3",
-    "ts": "2026-12-08T11:22:18.450Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
   }
 ]
