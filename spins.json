@@ -1,5 +1,26 @@
 [
   {
+    "id": "0719fcca-ce57-5cc8-0819-6cde4755b5b6",
+    "ts": "2026-12-09T03:22:30.394Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
+    "id": "54ca2dea-da97-e232-f686-efc4ae39d837",
+    "ts": "2026-12-09T03:21:55.713Z",
+    "ch": "influencefranco",
+    "artists": "Q052 feat. Sensei H",
+    "title": "Headlines"
+  },
+  {
+    "id": "5290840b-60f1-82ff-63fa-060b552d3aa8",
+    "ts": "2026-12-09T03:21:41.869Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "La fuite (2005)"
+  },
+  {
     "id": "bcc4cda8-38ce-a34e-8d02-0edfe2543209",
     "ts": "2026-12-09T03:19:47.218Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Ghir hak"
-  },
-  {
-    "id": "c02c10e5-5c2e-e0bd-02e5-a164fb67474e",
-    "ts": "2026-12-08T07:46:08.034Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Ce soir je danse"
-  },
-  {
-    "id": "00b28235-16f1-ccf1-483f-c713a4c81b2d",
-    "ts": "2026-12-08T07:45:46.972Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "c22f5a8d-38ec-f0ec-ec8c-886eb544c76c",
-    "ts": "2026-12-08T07:45:33.391Z",
-    "ch": "attitudefranco",
-    "artists": "Daran",
-    "title": "JE N'AI JAMAIS VU PERSONNE"
   }
 ]
