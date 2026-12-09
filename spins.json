@@ -1,5 +1,47 @@
 [
   {
+    "id": "122fcbfc-f087-2b72-19fb-29cce3c14844",
+    "ts": "2026-12-09T21:49:31.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "bbdc5903-82d6-37fe-16d0-ff51fb231336",
+    "ts": "2026-12-09T21:47:30.096Z",
+    "ch": "attitudefranco",
+    "artists": "Jérôme 50",
+    "title": "Plainte de bruit"
+  },
+  {
+    "id": "262f069b-dd40-76d2-4714-59c50a4cac21",
+    "ts": "2026-12-09T21:46:56.368Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "e18026bd-5c55-c7ad-f7d7-9953be38e9b8",
+    "ts": "2026-12-09T21:46:06.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "La fuite (2005)"
+  },
+  {
+    "id": "5fb74284-59f9-f135-b856-c1480cce5221",
+    "ts": "2026-12-09T21:44:42.420Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
+    "id": "e85b8a13-0b99-c4a0-9a7f-93ab31254331",
+    "ts": "2026-12-09T21:43:28.946Z",
+    "ch": "influencefranco",
+    "artists": "Andrean Lindsay et Luc Delarochellière",
+    "title": "Toi pour mon Noël"
+  },
+  {
     "id": "78996412-01b5-25d0-f017-49a948a62ea0",
     "ts": "2026-12-09T21:42:39.030Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Tizzo & Le Ice",
     "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "b52d1ca3-ed26-31e1-8a4a-e0aaa2f7dcd7",
-    "ts": "2026-12-09T03:05:12.598Z",
-    "ch": "attitudefranco",
-    "artists": "Nick Neo",
-    "title": "La reponse"
-  },
-  {
-    "id": "3ba4a115-0e4c-1216-d0f1-dd0e8e0384db",
-    "ts": "2026-12-09T03:04:58.471Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "387573a4-5f81-e27c-ae2a-148aa5c344fa",
-    "ts": "2026-12-09T03:03:39.329Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "J'fonce (Feat. Shreez)"
-  },
-  {
-    "id": "cac8d1ba-4f17-2dc2-2a2f-0090b6d7094f",
-    "ts": "2026-12-09T03:02:34.521Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "0d74d894-8950-45c3-81b3-041cca10b471",
-    "ts": "2026-12-09T03:01:03.611Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Paradoxale (1988)"
-  },
-  {
-    "id": "0baf5e2c-871e-06fd-9519-68fb7e9b0ead",
-    "ts": "2026-12-09T03:01:00.453Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Gold",
-    "title": "Maison De Dicks"
   }
 ]
