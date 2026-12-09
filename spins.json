@@ -1,5 +1,47 @@
 [
   {
+    "id": "68c397e7-58dc-06e0-0d0d-515c9cb77db3",
+    "ts": "2026-12-09T16:49:23.461Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "656a4e0d-8f3d-7fcb-5227-1f3aa24a30f4",
+    "ts": "2026-12-09T16:49:19.461Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "bfba2903-e4f8-aa89-6e70-dfc4aa575b96",
+    "ts": "2026-12-09T16:48:08.445Z",
+    "ch": "lestubesfranco",
+    "artists": "AutChose",
+    "title": "Le freak de Montreal (1975)"
+  },
+  {
+    "id": "49c79e00-b144-dbe5-3e99-7cff0f1d3531",
+    "ts": "2026-12-09T16:46:02.246Z",
+    "ch": "attitudefranco",
+    "artists": "Zachary Richard",
+    "title": "Ca fait chaud"
+  },
+  {
+    "id": "a3e41f50-540b-314d-1048-80975189e6a3",
+    "ts": "2026-12-09T16:45:16.473Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "a661b1c6-8e21-ee1c-5fd9-ed64d184d847",
+    "ts": "2026-12-09T16:44:39.481Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
     "id": "3ae20243-d3e0-5608-97b1-231f2072a77e",
     "ts": "2026-12-09T16:42:58.961Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "fca075ab-1b66-7538-0ba7-f87ad265d6e3",
-    "ts": "2026-12-08T21:12:23.975Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "39188779-a19b-c73a-2846-25e6c97196fb",
-    "ts": "2026-12-08T21:11:56.787Z",
-    "ch": "attitudefranco",
-    "artists": "Olivier Couture",
-    "title": "On peut tu s'taire (feat. Maheja)"
-  },
-  {
-    "id": "6782be44-2ed5-ff06-9f11-1953a704ce12",
-    "ts": "2026-12-08T21:10:00.842Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "4c27df58-3ead-de2f-896e-341f1fe26549",
-    "ts": "2026-12-08T21:08:46.737Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "f56c82b7-d569-45db-1be9-b8d0d9eef935",
-    "ts": "2026-12-08T21:08:42.313Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "dc9a2513-9a1f-b060-cab0-fdfbe21d7cf3",
-    "ts": "2026-12-08T21:06:29.910Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
   }
 ]
