@@ -1,5 +1,26 @@
 [
   {
+    "id": "a13c15ac-e4bd-c359-105a-6dcd2448ae8b",
+    "ts": "2026-12-09T18:57:01.378Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Rainbow"
+  },
+  {
+    "id": "797c3a51-9cc3-7c5b-da72-f1afb60f00a9",
+    "ts": "2026-12-09T18:56:21.698Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "58fd359b-7b14-78c4-1ec1-dbeca3a8c497",
+    "ts": "2026-12-09T18:56:07.137Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
     "id": "ae48199c-c9ce-656a-7807-bb4187a26b0f",
     "ts": "2026-12-09T18:53:36.799Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lisa LeBlanc",
     "title": "Pourquoi faire aujourd'hui"
-  },
-  {
-    "id": "b94b87ff-ea51-57a5-0f9a-8289cad49ee0",
-    "ts": "2026-12-08T23:19:43.009Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "f5c60ad4-ad4f-baa2-b6c2-398c03e730ff",
-    "ts": "2026-12-08T23:18:42.304Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Un jour dans notre vie (1993)"
-  },
-  {
-    "id": "871b02c2-68cf-a662-dcb2-9eca9cc49333",
-    "ts": "2026-12-08T23:18:14.906Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
   }
 ]
