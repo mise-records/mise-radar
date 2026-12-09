@@ -1,5 +1,26 @@
 [
   {
+    "id": "d91be35f-1deb-a9c8-5211-495a9b722c48",
+    "ts": "2026-12-09T07:42:53.579Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "La journee va etre chaude"
+  },
+  {
+    "id": "5bb9a715-bb82-e6bb-f03e-9ed4d4a28fcd",
+    "ts": "2026-12-09T07:40:42.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "601fb83c-a9dc-f38c-1d43-afad13822859",
+    "ts": "2026-12-09T07:39:53.312Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "b1593fd2-f8fc-fe31-931d-d81cacc5b7fd",
     "ts": "2026-12-09T07:38:43.965Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emmanuel Dubelman & Catherine Laurin",
     "title": "J'pense Sahel"
-  },
-  {
-    "id": "d8813d11-1c44-e533-e82b-2da7a0ff96ba",
-    "ts": "2026-12-08T12:10:07.590Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
-  },
-  {
-    "id": "8c3d059c-38b1-fb03-793c-c722a4964be8",
-    "ts": "2026-12-08T12:08:08.630Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "8e531d43-ba5e-6266-745c-4ea9bf1e1a5c",
-    "ts": "2026-12-08T12:07:41.411Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
   }
 ]
