@@ -1,5 +1,33 @@
 [
   {
+    "id": "9ac5b5e5-b788-8399-b7c9-d10b2d981d05",
+    "ts": "2026-12-09T22:33:09.516Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "6a2e5c7a-c5ba-1133-e362-e527a374b657",
+    "ts": "2026-12-09T22:33:02.755Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "La vallee des reputations (2002)"
+  },
+  {
+    "id": "5c190934-adac-7a15-a994-8c79c27109a0",
+    "ts": "2026-12-09T22:32:55.227Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "L'étrange route des amoureux"
+  },
+  {
+    "id": "87fa7532-0c2d-50ff-8ddb-36984ebfeddc",
+    "ts": "2026-12-09T22:30:47.207Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
     "id": "43e1d082-99e9-1a97-3144-9e20b9adbaf5",
     "ts": "2026-12-09T22:28:33.718Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nectar Palace",
     "title": "Lunettes roses"
-  },
-  {
-    "id": "20b4fec3-b1ca-48cb-2008-76768906bc23",
-    "ts": "2026-12-09T03:47:59.797Z",
-    "ch": "influencefranco",
-    "artists": "Nomadic Massive",
-    "title": "Quoi te dire"
-  },
-  {
-    "id": "7ebeae3d-299c-a962-0df4-6494b6758b84",
-    "ts": "2026-12-09T03:47:20.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
-  },
-  {
-    "id": "73b4383b-99df-6e82-9f10-efd8492afebb",
-    "ts": "2026-12-09T03:45:26.150Z",
-    "ch": "influencefranco",
-    "artists": "Blvker",
-    "title": "POUR LA VIE"
-  },
-  {
-    "id": "9cc83a31-0ac0-7b77-b198-7fbe630347db",
-    "ts": "2026-12-09T03:45:03.075Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-Anne",
-    "title": "Instant zero"
   }
 ]
