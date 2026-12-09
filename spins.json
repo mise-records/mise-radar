@@ -1,5 +1,26 @@
 [
   {
+    "id": "32e5f7eb-364c-57d3-ef06-3724dc1d3823",
+    "ts": "2026-12-09T06:02:00.283Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "5ebfb4d8-f1db-fdcc-48f8-99b4ff505240",
+    "ts": "2026-12-09T06:00:55.774Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
+    "id": "79d95502-3c4b-650c-98a3-9d41b73c4300",
+    "ts": "2026-12-09T06:00:42.619Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
     "id": "473838f1-e6bb-5631-82bf-50bd308712a7",
     "ts": "2026-12-09T05:58:18.503Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "8bffdf26-535a-02b5-c338-41e6ea49152a",
-    "ts": "2026-12-08T10:30:08.824Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "9d66e054-48c3-7578-fef8-8e497f2a6ec1",
-    "ts": "2026-12-08T10:30:02.774Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "43ad6522-16b0-c042-7397-78a207697509",
-    "ts": "2026-12-08T10:28:50.420Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
   }
 ]
