@@ -1,5 +1,26 @@
 [
   {
+    "id": "e091aa98-1bcd-dce8-d2a2-8541ac858205",
+    "ts": "2026-12-09T09:02:57.384Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "302d9430-d163-7e15-272a-fec1b84b81a3",
+    "ts": "2026-12-09T09:02:07.031Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "2d1a8624-6aa0-30d7-6ce9-31564c083263",
+    "ts": "2026-12-09T09:01:36.031Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "1336240b-d6a6-a668-07bf-6820e662ced8",
     "ts": "2026-12-09T08:59:21.893Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grenades",
     "title": "Simulation"
-  },
-  {
-    "id": "4acdb74b-e741-ac31-fc91-45180e26e578",
-    "ts": "2026-12-08T13:26:23.224Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "0cbc59aa-14e2-c62c-59f7-3324b7e98047",
-    "ts": "2026-12-08T13:26:05.078Z",
-    "ch": "influencefranco",
-    "artists": "Jeycee",
-    "title": "RAR"
-  },
-  {
-    "id": "ae3482ce-9899-876f-db6b-8d6637316b8f",
-    "ts": "2026-12-08T13:23:51.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Cowgirl (Feat. Mitsou)"
   }
 ]
