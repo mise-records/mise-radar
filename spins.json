@@ -1,5 +1,26 @@
 [
   {
+    "id": "c923ef10-fee7-04f3-d76f-082703482701",
+    "ts": "2026-12-09T09:43:02.903Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "36249683-d3cb-7042-713f-6eee5122fa19",
+    "ts": "2026-12-09T09:42:53.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "59b61087-14bc-9d7e-d5f3-06734324632c",
+    "ts": "2026-12-09T09:41:34.252Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
     "id": "32937c96-426e-e382-02a7-e000e7660263",
     "ts": "2026-12-09T09:40:02.908Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "TIBZ",
     "title": "Nation"
-  },
-  {
-    "id": "128ae122-de97-101e-ebfc-db909c2fd34b",
-    "ts": "2026-12-08T14:02:51.388Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "b54bd164-7df9-42ab-17ed-1da590d2ebe2",
-    "ts": "2026-12-08T14:02:51.244Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "41812fef-5995-2bf8-5eb4-616d39e05b90",
-    "ts": "2026-12-08T14:02:21.792Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
