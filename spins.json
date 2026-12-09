@@ -1,5 +1,26 @@
 [
   {
+    "id": "94d0120d-8b85-2640-aa05-144a768f3fce",
+    "ts": "2026-12-09T00:58:02.363Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Tes Yeux (1982)"
+  },
+  {
+    "id": "e02a874d-b4bd-5d2b-8444-1df9940fc5db",
+    "ts": "2026-12-09T00:56:46.177Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "def75003-6960-a209-145d-51ed1de7cf9d",
+    "ts": "2026-12-09T00:53:46.431Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "R.U.E"
+  },
+  {
     "id": "ebd7f287-c8c0-dcc1-788a-4a3df2805b8c",
     "ts": "2026-12-09T00:52:49.927Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chârogne",
     "title": "Toune d'amour"
-  },
-  {
-    "id": "fb1ba131-db1a-3466-97f8-95b9cc11cc56",
-    "ts": "2026-12-08T05:51:57.826Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "841d675f-7d54-b447-6116-f725cdc8bcc3",
-    "ts": "2026-12-08T05:50:04.024Z",
-    "ch": "influencefranco",
-    "artists": "Laurie",
-    "title": "Enfant terrible"
-  },
-  {
-    "id": "8a2fe5c2-0d50-f4c2-5e6c-da9c62309407",
-    "ts": "2026-12-08T05:49:08.398Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
   }
 ]
