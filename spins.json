@@ -1,5 +1,40 @@
 [
   {
+    "id": "59b0e900-2cf1-8d4d-283d-a261e64e105c",
+    "ts": "2026-12-09T09:59:23.099Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Vilain"
+  },
+  {
+    "id": "5a12fb3d-a910-c781-bddd-50248883e351",
+    "ts": "2026-12-09T09:57:43.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "13d01156-0f7a-950b-efe0-1dfe47825c2a",
+    "ts": "2026-12-09T09:56:55.145Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
+    "id": "cb5be5de-f286-9eb7-778b-03215b35f6e1",
+    "ts": "2026-12-09T09:56:10.706Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Nouveau niveau (feat. Lost)"
+  },
+  {
+    "id": "13b05684-3d44-16a0-63ac-fd74206d035b",
+    "ts": "2026-12-09T09:54:26.248Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
     "id": "6d804adf-83df-91c9-d92d-24d1e7be69af",
     "ts": "2026-12-09T09:52:33.887Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fanny Bloom",
     "title": "Piscine (2014)"
-  },
-  {
-    "id": "81a1aacf-1509-0d95-0e11-9d326f2ddc08",
-    "ts": "2026-12-08T14:18:51.555Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "8512bdc2-8c2c-a5c0-28bb-296e00112626",
-    "ts": "2026-12-08T14:17:41.590Z",
-    "ch": "lestubesfranco",
-    "artists": "Tex Lecor",
-    "title": "La theiere"
-  },
-  {
-    "id": "8160d0d5-d6e7-5d8c-f41e-7ea68c3713b7",
-    "ts": "2026-12-08T14:16:46.067Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "La lune d'automne (1992)"
-  },
-  {
-    "id": "c2d87fff-444f-ac55-4ce7-33b57148928d",
-    "ts": "2026-12-08T14:16:04.729Z",
-    "ch": "influencefranco",
-    "artists": "Hurch",
-    "title": "Balloon"
-  },
-  {
-    "id": "c6d3926a-652e-2f40-a1b7-beac2e013488",
-    "ts": "2026-12-08T14:15:16.042Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
   }
 ]
