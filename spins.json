@@ -1,5 +1,19 @@
 [
   {
+    "id": "7243260b-e69a-cfe0-b938-a59e7654414d",
+    "ts": "2026-12-09T01:12:30.554Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "Dans ma tête"
+  },
+  {
+    "id": "82915fef-3c78-3e0e-65aa-0a2010baa1f3",
+    "ts": "2026-12-09T01:11:38.625Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
     "id": "84dbdac4-47f4-8812-464b-609b44c163c9",
     "ts": "2026-12-09T01:08:33.213Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Serge Gainsbourg",
     "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "6c925f7b-8221-93a2-4ed0-ae7b1b96a672",
-    "ts": "2026-12-08T06:00:58.467Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "49aeb787-a43e-387c-e903-cf744c100656",
-    "ts": "2026-12-08T05:58:47.898Z",
-    "ch": "attitudefranco",
-    "artists": "Helene Barbier",
-    "title": "La peur"
   }
 ]
