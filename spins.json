@@ -1,5 +1,40 @@
 [
   {
+    "id": "c5ce01ce-b6e5-09d0-990f-61128f7098a5",
+    "ts": "2026-12-09T03:48:46.036Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Lunettes roses"
+  },
+  {
+    "id": "20b4fec3-b1ca-48cb-2008-76768906bc23",
+    "ts": "2026-12-09T03:47:59.797Z",
+    "ch": "influencefranco",
+    "artists": "Nomadic Massive",
+    "title": "Quoi te dire"
+  },
+  {
+    "id": "7ebeae3d-299c-a962-0df4-6494b6758b84",
+    "ts": "2026-12-09T03:47:20.552Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
+    "id": "73b4383b-99df-6e82-9f10-efd8492afebb",
+    "ts": "2026-12-09T03:45:26.150Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "9cc83a31-0ac0-7b77-b198-7fbe630347db",
+    "ts": "2026-12-09T03:45:03.075Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-Anne",
+    "title": "Instant zero"
+  },
+  {
     "id": "16d85579-093f-4e2a-c286-79a4c0db9de1",
     "ts": "2026-12-09T03:44:22.616Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "e1adfd94-4833-438e-2748-ed50f77da134",
-    "ts": "2026-12-08T08:14:43.819Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
-  },
-  {
-    "id": "30de4ca6-c6a5-85ea-dd24-35e4d1f3df1e",
-    "ts": "2026-12-08T08:13:10.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "On es ne nu"
-  },
-  {
-    "id": "3db6ad47-2faf-7d1b-d3a0-a4199a727690",
-    "ts": "2026-12-08T08:11:18.136Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "L'age du Bronze"
-  },
-  {
-    "id": "bf187eaa-8d15-dec0-fdec-a38fd91d6d61",
-    "ts": "2026-12-08T08:11:05.013Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sous le soleil"
-  },
-  {
-    "id": "b865c0b5-c002-191e-037e-a53f03c8278f",
-    "ts": "2026-12-08T08:10:00.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
   }
 ]
