@@ -1,5 +1,33 @@
 [
   {
+    "id": "2891f806-35a0-687a-985b-1bf3787115a2",
+    "ts": "2026-12-09T17:54:01.118Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "fb07cffb-9135-4c19-d227-04ae7c917dfa",
+    "ts": "2026-12-09T17:53:27.670Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
+    "id": "a2819427-e712-8b89-2ec7-42242561b277",
+    "ts": "2026-12-09T17:52:14.527Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "a67a4fd6-89f4-49bb-f785-ee7de37a0372",
+    "ts": "2026-12-09T17:50:45.715Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "f9656cae-aa03-3362-fd2b-e1d684d7a3af",
     "ts": "2026-12-09T17:49:16.300Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "8d1ff5fe-8465-52b4-66f5-b0a5d61a2133",
-    "ts": "2026-12-08T22:14:45.453Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "c23249f9-5e0d-17a1-c85a-90d591389b8e",
-    "ts": "2026-12-08T22:14:24.612Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "C'est moi (2009)"
-  },
-  {
-    "id": "a35befdf-8e13-ed7d-daa0-3336da420eab",
-    "ts": "2026-12-08T22:12:20.265Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Hors du temps"
-  },
-  {
-    "id": "ee9f66e1-1f59-d5d9-70b6-3bbec1d67f93",
-    "ts": "2026-12-08T22:10:42.142Z",
-    "ch": "influencefranco",
-    "artists": "Aiza",
-    "title": "Kite"
   }
 ]
