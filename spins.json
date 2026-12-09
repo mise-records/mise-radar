@@ -1,5 +1,26 @@
 [
   {
+    "id": "0e17b421-9759-2ee2-e748-8e41df261026",
+    "ts": "2026-12-09T01:28:57.709Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "34897d44-7268-333d-391a-b480ce30c474",
+    "ts": "2026-12-09T01:26:39.360Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "Pas fait en chocolat (2007)"
+  },
+  {
+    "id": "aefdcb6a-37eb-d98f-c924-348594e42418",
+    "ts": "2026-12-09T01:26:01.052Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Burn out"
+  },
+  {
     "id": "a6c5216d-3249-94b7-e659-4bba4396d593",
     "ts": "2026-12-09T01:22:52.899Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Toune d'automne (2002)"
-  },
-  {
-    "id": "a699dec2-707e-b01d-fadc-801fcc5e0f06",
-    "ts": "2026-12-08T06:12:06.759Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Elle tient debout"
-  },
-  {
-    "id": "5abd47a6-2d6c-ffe1-e959-b28b3840fa84",
-    "ts": "2026-12-08T06:11:46.784Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Vasectomia"
-  },
-  {
-    "id": "f599d4ed-077b-8c41-6269-d08cc88f1849",
-    "ts": "2026-12-08T06:10:32.042Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
   }
 ]
