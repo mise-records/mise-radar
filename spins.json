@@ -1,5 +1,26 @@
 [
   {
+    "id": "fab4aead-121c-5d6c-5e77-8b5ae55c375a",
+    "ts": "2026-12-09T15:06:49.510Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "537c57dd-540a-5aee-3aa9-1cb9b8cecd4d",
+    "ts": "2026-12-09T15:06:13.680Z",
+    "ch": "influencefranco",
+    "artists": "Jace",
+    "title": "Noel dans l'pickup"
+  },
+  {
+    "id": "2d7fee6c-0e06-3d6c-5ac7-9f64fc253713",
+    "ts": "2026-12-09T15:05:59.399Z",
+    "ch": "attitudefranco",
+    "artists": "Cat Dio",
+    "title": "Reves si reels"
+  },
+  {
     "id": "b1fc4ad1-9b08-6ec0-11a2-6d9e518e399b",
     "ts": "2026-12-09T15:02:13.411Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Comme un million de gens (1966)"
-  },
-  {
-    "id": "b8c1e8b4-c5f5-c7ff-fc92-7610c8529df0",
-    "ts": "2026-12-08T19:33:18.415Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "cc6b01c4-5563-0021-926d-9ace8735d486",
-    "ts": "2026-12-08T19:32:45.796Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "c0c62799-e751-b69d-5a07-46d19b02d226",
-    "ts": "2026-12-08T19:32:16.860Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
   }
 ]
