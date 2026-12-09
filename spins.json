@@ -1,5 +1,47 @@
 [
   {
+    "id": "fea44976-bb82-3804-90b3-394003caa3c1",
+    "ts": "2026-12-09T06:34:18.067Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "47e50d67-d70a-83c2-7bea-4810bcd7b3ef",
+    "ts": "2026-12-09T06:34:08.759Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "5c9864b0-2f6d-b487-ff4f-96c876c8693d",
+    "ts": "2026-12-09T06:33:19.929Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "f70c1c49-20d0-5789-860d-145583991442",
+    "ts": "2026-12-09T06:31:21.930Z",
+    "ch": "attitudefranco",
+    "artists": "Fuudge",
+    "title": "Mourir j’aime trop ca"
+  },
+  {
+    "id": "90ee6179-7303-44a2-09cb-44916a4fe675",
+    "ts": "2026-12-09T06:30:29.877Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "3ea1bd89-6e62-dd7c-ab6e-2f7f1fc10ba3",
+    "ts": "2026-12-09T06:29:48.221Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
     "id": "d54620e6-3d80-6acf-f5a7-9f70e38ece4e",
     "ts": "2026-12-09T06:27:55.840Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Melanie Venditti",
     "title": "Les contradictions"
-  },
-  {
-    "id": "9a1d4a7a-1ed7-b353-6901-627c72c65008",
-    "ts": "2026-12-08T10:59:58.946Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "809c6435-ec56-3f6c-dd8a-09d22522a877",
-    "ts": "2026-12-08T10:59:37.159Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Noel a l'annee longue"
-  },
-  {
-    "id": "e124d0f1-0b47-64b8-90a1-915fa010afef",
-    "ts": "2026-12-08T10:59:24.371Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "eff78194-4744-5360-45b8-51bb76444c36",
-    "ts": "2026-12-08T10:56:51.364Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "a499d9cd-461e-2083-2a1f-0fdfb46ab4dc",
-    "ts": "2026-12-08T10:55:44.278Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "897ea255-688f-cb70-0fce-5b2d89dca0bf",
-    "ts": "2026-12-08T10:55:41.299Z",
-    "ch": "lestubesfranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
