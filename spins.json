@@ -1,5 +1,33 @@
 [
   {
+    "id": "8195abd2-8901-e788-3c7c-452de997795b",
+    "ts": "2026-12-09T09:19:24.368Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "8bc79115-5f2a-f379-8b57-6b6316f45d21",
+    "ts": "2026-12-09T09:17:41.085Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Rastafarwest (1995)"
+  },
+  {
+    "id": "4fe41afd-ba43-b50c-c1b7-8e4e5d4557ee",
+    "ts": "2026-12-09T09:17:04.063Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "45c8da5e-d239-365e-ffd5-bc5d78055da3",
+    "ts": "2026-12-09T09:16:04.125Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Neige (feat. Ehla)"
+  },
+  {
     "id": "9b57b499-f617-39de-8364-0b1cfef6afb0",
     "ts": "2026-12-09T09:13:11.400Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "b45e6d56-57b4-2d0b-1c6c-9b57d51d24e1",
-    "ts": "2026-12-08T13:39:39.838Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "172e4033-f94e-c620-ff23-8e73201fb124",
-    "ts": "2026-12-08T13:38:39.100Z",
-    "ch": "attitudefranco",
-    "artists": "Noël s'invite chez vous (Holiday)",
-    "title": "Noël s'invite chez vous"
-  },
-  {
-    "id": "999baa04-eb60-636e-400c-75aa4db70c97",
-    "ts": "2026-12-08T13:38:11.818Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "c8675e9f-f17d-4dfd-77c4-522cf2090e6f",
-    "ts": "2026-12-08T13:36:56.673Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
   }
 ]
