@@ -1,5 +1,26 @@
 [
   {
+    "id": "974f556f-ce37-782d-e113-689a43e31530",
+    "ts": "2026-12-09T08:22:42.653Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
+    "id": "b1d6b63a-b45c-9904-4a9d-d5c9337d5a7b",
+    "ts": "2026-12-09T08:22:03.234Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Vol a l'etalage"
+  },
+  {
+    "id": "9f7256f4-4a8b-6981-f311-1f78e5564339",
+    "ts": "2026-12-09T08:21:01.788Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Les coeurs sur la plage"
+  },
+  {
     "id": "98c6b148-77ed-2fe4-7a62-291e20b3b965",
     "ts": "2026-12-09T08:19:05.189Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Leveillee",
     "title": "Frederic (1961)"
-  },
-  {
-    "id": "29924689-ab18-11e0-3078-9dd560f5b178",
-    "ts": "2026-12-08T12:49:02.616Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "c5807863-e783-52c5-a3ed-c62b45ae9889",
-    "ts": "2026-12-08T12:47:48.296Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Porc epic"
-  },
-  {
-    "id": "9d2d5b7a-0130-5c4d-4454-a3dc043676c6",
-    "ts": "2026-12-08T12:46:23.689Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
   }
 ]
