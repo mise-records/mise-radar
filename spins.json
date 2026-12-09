@@ -1,5 +1,47 @@
 [
   {
+    "id": "15751a77-f95c-c8f7-7bd8-f52e07075dfd",
+    "ts": "2026-12-09T04:13:41.246Z",
+    "ch": "attitudefranco",
+    "artists": "Janvier l'été",
+    "title": "Les disparus"
+  },
+  {
+    "id": "12344415-f395-ff68-3519-a468e1c7546a",
+    "ts": "2026-12-09T04:13:22.783Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
+    "id": "101cbf65-cbbf-d6a8-d80d-6cb8974a1d02",
+    "ts": "2026-12-09T04:13:21.454Z",
+    "ch": "influencefranco",
+    "artists": "Veda",
+    "title": "Trop jeune"
+  },
+  {
+    "id": "5643c8d8-4a61-e8f0-f2d4-911369d13c96",
+    "ts": "2026-12-09T04:10:07.953Z",
+    "ch": "attitudefranco",
+    "artists": "Ellemetue",
+    "title": "J'aime ta photo"
+  },
+  {
+    "id": "dfa0b404-71c7-3087-4bba-1d24d87441fb",
+    "ts": "2026-12-09T04:09:50.532Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "0bb63a25-eb70-ab95-c0f4-8ac7cf15f48d",
+    "ts": "2026-12-09T04:09:44.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
     "id": "fb61a596-097c-f3c2-69ae-96bb47f7db43",
     "ts": "2026-12-09T04:07:34.596Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marco Calliari",
     "title": "GRAND BISON (feat. Beatrice Deer & Paul Cargnello)"
-  },
-  {
-    "id": "dad5ca57-8940-cd83-9bf7-fddba55a3fe0",
-    "ts": "2026-12-08T08:40:02.313Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "68c01481-24d3-350e-c4d2-29c7d6f94421",
-    "ts": "2026-12-08T08:39:09.256Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "2a9be0b8-b041-b5a9-1a02-8971a0942d54",
-    "ts": "2026-12-08T08:38:16.704Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "2aa69f59-6d31-f722-cf36-c26073e6f2cf",
-    "ts": "2026-12-08T08:37:13.988Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "7adfc9f9-463a-cff5-bfff-ec07d514538f",
-    "ts": "2026-12-08T08:34:17.270Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "f26f8bdf-ff0a-12ae-f51c-7e12a5761511",
-    "ts": "2026-12-08T08:34:05.425Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
