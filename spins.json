@@ -1,5 +1,47 @@
 [
   {
+    "id": "a6d05fb7-1a4c-73f1-9559-7233156a248e",
+    "ts": "2026-12-09T13:44:44.462Z",
+    "ch": "attitudefranco",
+    "artists": "Yves Marchand",
+    "title": "Mon costume de Peter Pan"
+  },
+  {
+    "id": "2ea7fe61-dc00-b5ae-3656-f3a6d7bc91aa",
+    "ts": "2026-12-09T13:44:43.045Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "12c7dcf0-d6fc-e73f-4be0-b93b7764e793",
+    "ts": "2026-12-09T13:42:00.981Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "6124ecf9-c23e-23fb-dfce-a4a58b6ea588",
+    "ts": "2026-12-09T13:39:53.603Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
+    "id": "f850ca9c-1719-8065-6c8b-32b94d318bab",
+    "ts": "2026-12-09T13:39:49.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "09fa7e99-0f83-1b9c-f058-2ab47363662d",
+    "ts": "2026-12-09T13:39:31.288Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
     "id": "9b24afea-2634-6af0-b897-80b66a86cb1a",
     "ts": "2026-12-09T13:35:51.773Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Montréal XO"
-  },
-  {
-    "id": "5703c09f-4809-f764-9717-ac7cf1b2fbd5",
-    "ts": "2026-12-08T18:07:38.459Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "89727a86-aec1-03d5-77d8-134b95924c82",
-    "ts": "2026-12-08T18:05:34.706Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Ma vie a l'heure (2002)"
-  },
-  {
-    "id": "99ff8f80-c548-ea0d-4cf4-a7c475d75981",
-    "ts": "2026-12-08T18:05:32.962Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "20e33c85-b127-ea11-1195-f09e42ef109a",
-    "ts": "2026-12-08T18:04:59.241Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "37b201f8-2bd7-f972-aa07-99ca3524b607",
-    "ts": "2026-12-08T18:03:02.370Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "c4adea2f-06df-8ce5-b3aa-a93b07221817",
-    "ts": "2026-12-08T18:02:15.116Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
   }
 ]
