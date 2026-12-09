@@ -1,5 +1,26 @@
 [
   {
+    "id": "d832ed0a-917e-ec12-3847-66fa059d6259",
+    "ts": "2026-12-09T22:02:01.519Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "34f1dbe8-e80a-d473-1350-2329d86fc9b4",
+    "ts": "2026-12-09T22:00:51.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "a5445e15-0a51-b308-1bbd-b1ff065efb76",
+    "ts": "2026-12-09T21:59:46.407Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "maison-chalet II"
+  },
+  {
     "id": "660c60dc-d8f2-0295-91bc-ecccf0521c68",
     "ts": "2026-12-09T21:59:18.154Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Ghir hak"
-  },
-  {
-    "id": "8ff0399d-bd04-d11e-4a1f-e11c7cee3602",
-    "ts": "2026-12-09T03:19:16.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "60b355d9-9684-8ea8-2ebc-36f2f7d0c365",
-    "ts": "2026-12-09T03:16:53.940Z",
-    "ch": "influencefranco",
-    "artists": "Lamar, Lito",
-    "title": "Fantaisie"
-  },
-  {
-    "id": "6abdc4e0-d766-d557-81d4-14e86d717a37",
-    "ts": "2026-12-09T03:16:45.261Z",
-    "ch": "attitudefranco",
-    "artists": "pol",
-    "title": "mélodie (take 3)"
   }
 ]
