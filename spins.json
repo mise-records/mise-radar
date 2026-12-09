@@ -1,5 +1,33 @@
 [
   {
+    "id": "10567100-af71-53b8-e2bf-6e4a0f6106e0",
+    "ts": "2026-12-09T19:08:22.067Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "abc2a53a-5aa4-bde6-b81f-1354269c1d51",
+    "ts": "2026-12-09T19:07:53.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain",
+    "title": "Les gentils, les mechants"
+  },
+  {
+    "id": "602b2364-5242-4630-6153-3754fe7a2500",
+    "ts": "2026-12-09T19:06:14.880Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
+    "id": "6896a8dc-aebf-c939-12d2-03742e7edb8d",
+    "ts": "2026-12-09T19:05:24.361Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "694d420a-b5f0-7a5b-e434-dfff5c5419f1",
     "ts": "2026-12-09T19:04:16.269Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Octobre",
     "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "f0716b75-ecfd-11f8-f1cb-84b94d692802",
-    "ts": "2026-12-08T23:31:09.793Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "Martin de la Chasse-Galerie"
-  },
-  {
-    "id": "029a49e1-8ed8-3b0b-0b15-53dbce85e67f",
-    "ts": "2026-12-08T23:30:00.261Z",
-    "ch": "influencefranco",
-    "artists": "hrshie",
-    "title": "phenix"
-  },
-  {
-    "id": "0deebc00-0e90-66f8-cc45-5db7d7ffd5dc",
-    "ts": "2026-12-08T23:29:02.813Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "ada34c38-cc12-5870-a94f-08619c7b6205",
-    "ts": "2026-12-08T23:27:56.548Z",
-    "ch": "attitudefranco",
-    "artists": "120e rue",
-    "title": "Derniere fois!"
   }
 ]
