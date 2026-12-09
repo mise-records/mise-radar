@@ -1,5 +1,33 @@
 [
   {
+    "id": "6bc7b9eb-1c11-8c06-caae-a51c0c5547e5",
+    "ts": "2026-12-09T05:18:53.381Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Les Temps Sont Durs"
+  },
+  {
+    "id": "ab6a1a59-b90f-606c-5781-75cf235c4f3b",
+    "ts": "2026-12-09T05:17:51.306Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
+    "id": "610907f8-2a41-8219-5ab2-ad0bc9eefd13",
+    "ts": "2026-12-09T05:16:52.336Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Juster",
+    "title": "Vive les roses (1974)"
+  },
+  {
+    "id": "63988f17-b531-31d7-1458-6f741f6fbfe2",
+    "ts": "2026-12-09T05:15:45.887Z",
+    "ch": "attitudefranco",
+    "artists": "Maison hantee",
+    "title": "La reine de Babylone"
+  },
+  {
     "id": "18ea00fa-082b-1e5e-b01c-e641abe96a5d",
     "ts": "2026-12-09T05:13:17.348Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi feat. Jay Scott",
     "title": "Copilote"
-  },
-  {
-    "id": "b8f05724-9d4a-3852-1a6f-f315d145d69b",
-    "ts": "2026-12-08T09:45:39.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "b7fa9975-3dae-a519-19dc-9eb05ff0ced3",
-    "ts": "2026-12-08T09:45:04.651Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "2d6c8424-3ffc-0a9c-2ccd-f16e0fabd88d",
-    "ts": "2026-12-08T09:43:24.723Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bllom",
-    "title": "Sammy Sammy (2014)"
-  },
-  {
-    "id": "f6f3e95a-8d7b-f40c-bd3d-33297e8a557e",
-    "ts": "2026-12-08T09:42:22.393Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
   }
 ]
