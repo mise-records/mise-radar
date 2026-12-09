@@ -1,5 +1,40 @@
 [
   {
+    "id": "7d907e54-d194-1f4c-4e3f-ac03299bd117",
+    "ts": "2026-12-09T12:44:00.469Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "dc2bfc51-67e1-af6a-6979-210d55cd263e",
+    "ts": "2026-12-09T12:41:51.568Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "Elle m'a dit (2003)"
+  },
+  {
+    "id": "19acafa4-af4f-89e2-7dbb-e157852d68a0",
+    "ts": "2026-12-09T12:40:26.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "afb2ebd5-8c71-e8ea-b112-89c79f57f5ec",
+    "ts": "2026-12-09T12:39:54.780Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "958a513b-d590-19c9-980b-7606eff4f6f6",
+    "ts": "2026-12-09T12:39:17.220Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
     "id": "4fd0209a-5238-30a1-f494-dee2fb816a5c",
     "ts": "2026-12-09T12:37:25.220Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "4b075c42-7fc3-4ec6-0781-bab7945cae68",
-    "ts": "2026-12-08T17:06:59.912Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "8a9f89ae-8b58-7a5b-4fcc-56d24bbf0efa",
-    "ts": "2026-12-08T17:05:44.038Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "902e7d8f-d3f6-5c86-c8a6-d3682a1ec114",
-    "ts": "2026-12-08T17:05:40.720Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "a178ed5f-2e71-8345-ada7-48263cef36aa",
-    "ts": "2026-12-08T17:02:53.036Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "ab6fdfde-2a99-03fa-a4cc-6a493d0af08b",
-    "ts": "2026-12-08T17:01:48.382Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
   }
 ]
