@@ -1,5 +1,26 @@
 [
   {
+    "id": "786d24cf-1fa2-52a6-d523-3914f137f80c",
+    "ts": "2026-12-09T00:14:03.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "b27c9220-8e9d-2f1c-ce52-248c43b31a14",
+    "ts": "2026-12-09T00:12:12.210Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
+    "id": "bff9c0fe-8a3e-a39d-be8a-2aec7747ce16",
+    "ts": "2026-12-09T00:10:04.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
     "id": "9140442c-3030-0b61-f072-efaaf1ed6258",
     "ts": "2026-12-09T00:06:50.070Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Fugain & le Big Bazar",
     "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "ce720d7f-b229-d3e6-c87e-bde7fdd93a28",
-    "ts": "2026-12-08T05:23:01.050Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Beaucoup de plaisir"
-  },
-  {
-    "id": "6965ec40-5613-66e7-0200-99106c1a31c8",
-    "ts": "2026-12-08T05:21:55.080Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Basse Couture"
-  },
-  {
-    "id": "b56afe57-cd05-8065-ec96-e744196f7beb",
-    "ts": "2026-12-08T05:20:39.340Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
   }
 ]
