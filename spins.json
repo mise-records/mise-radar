@@ -1,5 +1,47 @@
 [
   {
+    "id": "82297128-a884-0ecc-e9cd-f4c8af930e52",
+    "ts": "2026-12-09T15:29:24.207Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "ce1892da-8e83-5e7c-fba1-272e4a68455b",
+    "ts": "2026-12-09T15:28:56.499Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "0e93b7b3-b66a-0b56-5611-a75fc587ba18",
+    "ts": "2026-12-09T15:28:31.211Z",
+    "ch": "attitudefranco",
+    "artists": "Roxane Bruneau",
+    "title": "J'te retiens pas"
+  },
+  {
+    "id": "8bbe9268-e875-86a1-98da-332ee785739c",
+    "ts": "2026-12-09T15:26:22.446Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "32e95a71-4f06-fcc6-510b-533bb65577a7",
+    "ts": "2026-12-09T15:26:22.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "0c6d452e-5721-16c8-1c01-2d313b02097a",
+    "ts": "2026-12-09T15:24:20.460Z",
+    "ch": "attitudefranco",
+    "artists": "Maten, Ninan, Ivan Boivin-Flamand, Bryan André et Scott-Pien Picard",
+    "title": "Katak"
+  },
+  {
     "id": "5cc34fd3-ad3f-2b9b-83c0-4e3fdaa92caa",
     "ts": "2026-12-09T15:23:10.403Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "MONSTRE"
-  },
-  {
-    "id": "bcc94f7b-1d3a-bbf4-40c4-e30b7be8d198",
-    "ts": "2026-12-08T19:54:10.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "596a5e02-84ff-118f-04a7-9fc432644463",
-    "ts": "2026-12-08T19:52:59.800Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "68f4ac62-6bb9-bc6f-f1b4-7c7e787965cf",
-    "ts": "2026-12-08T19:52:53.600Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "dffbe793-4743-5810-7971-444829dc2011",
-    "ts": "2026-12-08T19:51:55.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "8e48b89f-9fe3-82aa-a440-750017b5a5e1",
-    "ts": "2026-12-08T19:49:30.197Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "555e5fe3-d11e-a207-a504-8743123cb24b",
-    "ts": "2026-12-08T19:49:08.281Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
