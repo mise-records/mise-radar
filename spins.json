@@ -1,5 +1,19 @@
 [
   {
+    "id": "aa549e95-b6af-349f-4d23-f1c95da129f3",
+    "ts": "2026-12-09T22:22:19.012Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
+    "id": "0c8167db-f4d1-22f0-3948-4748318837b4",
+    "ts": "2026-12-09T22:22:15.538Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
     "id": "75caa478-c992-e710-20b4-1b26eeb9d80a",
     "ts": "2026-12-09T22:18:33.068Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "1f87942b-f086-9577-acde-ef9b38c3c3f4",
-    "ts": "2026-12-09T03:36:14.484Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Nonchalante"
-  },
-  {
-    "id": "71ddf109-044d-b7a2-69d3-e557f19e6fde",
-    "ts": "2026-12-09T03:35:59.968Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Si on allait"
   }
 ]
