@@ -1,5 +1,33 @@
 [
   {
+    "id": "b763accc-86d4-ba2a-ecee-54a80049df76",
+    "ts": "2026-12-09T16:03:22.522Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "0c7097cb-4d42-312d-e2fa-78a8c5da222c",
+    "ts": "2026-12-09T16:03:07.982Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "517099a3-ff51-d749-73a6-93f41a8cb7ed",
+    "ts": "2026-12-09T16:01:30.848Z",
+    "ch": "influencefranco",
+    "artists": "Zola",
+    "title": "Amber"
+  },
+  {
+    "id": "f5b1ba94-1d73-ff78-6ba5-3e10d563ca76",
+    "ts": "2026-12-09T15:59:56.979Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "322b40f1-6167-afcb-db17-37f7ac4b4bb8",
     "ts": "2026-12-09T15:58:52.852Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Joseph Edgar",
     "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "929dfc92-5e13-4d01-7c1c-55fab9e2e07c",
-    "ts": "2026-12-08T20:27:46.266Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
-  },
-  {
-    "id": "f33b5e90-94ff-458b-1e02-cb1d6f1643f3",
-    "ts": "2026-12-08T20:27:01.206Z",
-    "ch": "lestubesfranco",
-    "artists": "Micky Milan",
-    "title": "Quand Tu Danses (1982)"
-  },
-  {
-    "id": "741b4a92-47ea-e506-6e9c-c3bdbe5e5350",
-    "ts": "2026-12-08T20:26:03.209Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
-  },
-  {
-    "id": "64bbeded-d018-0515-96d4-1fb61a0e2391",
-    "ts": "2026-12-08T20:24:00.796Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
   }
 ]
