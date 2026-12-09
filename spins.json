@@ -1,5 +1,33 @@
 [
   {
+    "id": "ed458436-4266-687a-07d2-2e62660d03e8",
+    "ts": "2026-12-09T12:48:17.026Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Bardot et Serge Gainsbourg",
+    "title": "Je t'aime moi non plus (1969)"
+  },
+  {
+    "id": "f14c5bf2-2fbf-1f16-bdfc-f2c80cbcacc8",
+    "ts": "2026-12-09T12:47:57.766Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "c16eca0d-7b3c-4118-d59d-52a6c70d8783",
+    "ts": "2026-12-09T12:46:19.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "f18bb4f4-e553-ce57-b678-f4077c7d9527",
+    "ts": "2026-12-09T12:45:18.571Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
     "id": "7d907e54-d194-1f4c-4e3f-ac03299bd117",
     "ts": "2026-12-09T12:44:00.469Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "be6f0048-c81b-dabd-ec94-406d7b143b3c",
-    "ts": "2026-12-08T17:12:07.867Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "eb9adc7c-c62f-3574-1f2a-4cfc875c80f9",
-    "ts": "2026-12-08T17:09:38.380Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "58c35e1d-7794-58ce-187e-066a77129f45",
-    "ts": "2026-12-08T17:09:23.461Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "2e948f6c-5f5c-ff9d-eab5-ea1849f6def1",
-    "ts": "2026-12-08T17:08:39.289Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
   }
 ]
