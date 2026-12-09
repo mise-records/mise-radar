@@ -1,5 +1,47 @@
 [
   {
+    "id": "25e1ef3b-af8f-dd23-1b64-8cb232679cee",
+    "ts": "2026-12-09T18:24:00.263Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "a6ddee41-aeda-3d83-4aea-0b9ce3cb1f5f",
+    "ts": "2026-12-09T18:23:30.615Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "16e97c83-2ba1-c2dd-6baa-862ef0cc9e8a",
+    "ts": "2026-12-09T18:22:29.929Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "f4279893-618f-c971-836e-5915e5a3c91f",
+    "ts": "2026-12-09T18:21:14.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "f46a6dc2-480f-d152-3fa7-39fd4e0465b9",
+    "ts": "2026-12-09T18:19:48.903Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "fe1bac7c-58ad-6632-4d04-dbc6331ca33b",
+    "ts": "2026-12-09T18:19:23.883Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
     "id": "d2a0ed9f-e3a7-a849-3d72-3c6f680b1c9d",
     "ts": "2026-12-09T18:18:22.262Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TeddyBear",
     "title": "Chaussures Roses"
-  },
-  {
-    "id": "b44328a5-392b-3bfd-142a-11422101d2a0",
-    "ts": "2026-12-08T22:45:38.067Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "e2aa6c1e-67aa-dbd1-edfe-d66a9b478fdd",
-    "ts": "2026-12-08T22:44:28.729Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "23fda652-367d-758c-0b64-ba0814274c2a",
-    "ts": "2026-12-08T22:44:06.835Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "36a40425-75e6-1dfa-ab4f-ca75ccef8be5",
-    "ts": "2026-12-08T22:42:01.695Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "dfc36071-2fec-25a8-6999-ded3de99366f",
-    "ts": "2026-12-08T22:41:24.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "3a6bd9cb-227f-67e1-59b1-c1ba38bdeb71",
-    "ts": "2026-12-08T22:40:16.920Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
   }
 ]
