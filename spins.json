@@ -1,5 +1,47 @@
 [
   {
+    "id": "0c73335b-d7e1-630c-3e71-cb6352268b8f",
+    "ts": "2026-12-09T11:10:17.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Demain l'hiver (1967)"
+  },
+  {
+    "id": "b6f4f965-fc0a-6d10-aca1-06caa0bba695",
+    "ts": "2026-12-09T11:10:13.121Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "67ab24bb-2eda-e164-103b-e541d34b3dfe",
+    "ts": "2026-12-09T11:07:50.782Z",
+    "ch": "influencefranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "45cbe6bd-619c-6d80-eb08-9f5f3ce15736",
+    "ts": "2026-12-09T11:07:06.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "88509a77-5f29-c890-f7d2-1cdce9ca8d0f",
+    "ts": "2026-12-09T11:07:00.206Z",
+    "ch": "attitudefranco",
+    "artists": "Violette & Jordan",
+    "title": "On partira"
+  },
+  {
+    "id": "6d284852-2474-796e-d0e4-d8c9f3bdd862",
+    "ts": "2026-12-09T11:05:36.353Z",
+    "ch": "influencefranco",
+    "artists": "Inouï & Juan Talo Naranjo",
+    "title": "Marianne (feat. Mike Clay & Juan Talo)"
+  },
+  {
     "id": "c369d5e6-8e9c-fedc-0807-414a548a0f5d",
     "ts": "2026-12-09T11:03:18.405Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bel And Quinn",
     "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "d5a8b0b0-f191-59ac-4826-fc30e7d5036e",
-    "ts": "2026-12-08T15:33:31.900Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Boogat",
-    "title": "Grounded (feat. Dumis9ne I)"
-  },
-  {
-    "id": "8bf9b042-19b3-38bf-1010-3de1d607111d",
-    "ts": "2026-12-08T15:32:48.459Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "48H"
-  },
-  {
-    "id": "4184d96c-5447-ba78-373f-27585eb5dc7e",
-    "ts": "2026-12-08T15:30:55.954Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo & Shreez",
-    "title": "Chill?"
-  },
-  {
-    "id": "ade9e2cd-6234-a9eb-785a-be6b9656e86d",
-    "ts": "2026-12-08T15:29:57.801Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Histoires Sans Paroles"
-  },
-  {
-    "id": "16759a4d-c4ce-dc66-cc90-949ca5a26f66",
-    "ts": "2026-12-08T15:29:48.453Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "a56ddca5-20cc-4205-5889-3c2f298d8b5a",
-    "ts": "2026-12-08T15:28:06.353Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
   }
 ]
