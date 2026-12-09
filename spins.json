@@ -1,5 +1,33 @@
 [
   {
+    "id": "be8f31a6-522f-c519-cc94-4227598fc7f8",
+    "ts": "2026-12-09T01:48:06.668Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
+    "id": "91ce4126-f02d-5e06-6b32-fba6ed469920",
+    "ts": "2026-12-09T01:47:02.038Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "d072f801-fd42-5e08-e23c-ee7e07ac41f0",
+    "ts": "2026-12-09T01:45:06.293Z",
+    "ch": "influencefranco",
+    "artists": "Veronique Bilodeau",
+    "title": "Ecran"
+  },
+  {
+    "id": "572f4d37-ea2d-e2fa-754b-ccc210294619",
+    "ts": "2026-12-09T01:44:31.929Z",
+    "ch": "attitudefranco",
+    "artists": "LNH P2",
+    "title": "VGK 3 MTL 2"
+  },
+  {
     "id": "655c7b34-800c-bad9-82e7-434416016b6d",
     "ts": "2026-12-09T01:43:37.961Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "Touchee-Coulee (R.E.)"
-  },
-  {
-    "id": "f388c6e5-b892-314e-46ce-aefef9bf6aab",
-    "ts": "2026-12-08T06:25:43.267Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La reine (2004)"
-  },
-  {
-    "id": "691d20df-d14e-0572-9e85-afd42170f684",
-    "ts": "2026-12-08T06:25:32.578Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "83cdd266-6439-9e6e-03a0-0dd496e5bb58",
-    "ts": "2026-12-08T06:25:08.031Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "713ef517-b76e-8248-364b-ab8e340351e3",
-    "ts": "2026-12-08T06:24:38.661Z",
-    "ch": "attitudefranco",
-    "artists": "Enfants Sauvages",
-    "title": "Teleroman Banlieue"
   }
 ]
