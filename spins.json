@@ -1,5 +1,19 @@
 [
   {
+    "id": "17a3d6ba-525d-bbc1-e1d9-3546959cb077",
+    "ts": "2026-12-09T07:17:22.393Z",
+    "ch": "influencefranco",
+    "artists": "Original Gros Bonnet",
+    "title": "Les ondes"
+  },
+  {
+    "id": "0213c862-2033-0240-8a6a-49dfcda91800",
+    "ts": "2026-12-09T07:16:07.003Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
     "id": "38429aba-7bc9-6ef6-ddbc-7952467ba6da",
     "ts": "2026-12-09T07:15:13.887Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "5b6e2061-bd12-3f4a-1b3d-7c97745afbaa",
-    "ts": "2026-12-08T11:44:08.415Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "f66aec8a-1d95-0066-547b-431d279160ec",
-    "ts": "2026-12-08T11:44:01.037Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
