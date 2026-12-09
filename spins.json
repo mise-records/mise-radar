@@ -1,5 +1,26 @@
 [
   {
+    "id": "64776a64-dba1-40be-45b1-05cc35b3e5f0",
+    "ts": "2026-12-09T08:12:54.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "9a9400d7-700c-5ceb-e793-3561a28c6a78",
+    "ts": "2026-12-09T08:12:22.372Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "La Jungle Du Capital"
+  },
+  {
+    "id": "f764f16c-50ea-5393-9b91-c9009e7e1fe1",
+    "ts": "2026-12-09T08:10:42.482Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
     "id": "bfb4b2f4-2fc5-2dd5-4b53-cef50e7ff1c2",
     "ts": "2026-12-09T08:07:58.695Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Jean Cormier",
     "title": "Montréal -40 (Live)"
-  },
-  {
-    "id": "ee42da27-c249-076c-9acb-f8a981fb1eea",
-    "ts": "2026-12-08T12:39:21.787Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "649e2bd3-af17-2ea9-af4a-c79ac4a101d9",
-    "ts": "2026-12-08T12:38:04.532Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "cc13569b-ff8c-b78c-89ec-2bb37d09e478",
-    "ts": "2026-12-08T12:37:57.303Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
