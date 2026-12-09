@@ -1,5 +1,26 @@
 [
   {
+    "id": "1aeaeb95-da9f-7190-c4a3-60697bc4b8af",
+    "ts": "2026-12-09T21:02:55.212Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "47fd98b9-c3b0-62a3-80ad-0f9ddb1c4ae5",
+    "ts": "2026-12-09T21:02:23.645Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "cac2932b-13cc-2b7f-2584-029c620d9e7d",
+    "ts": "2026-12-09T21:01:33.236Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "2b6d23fd-b0da-a54d-bf18-4cc81977b7c3",
     "ts": "2026-12-09T20:58:12.555Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Ginette (1974)"
-  },
-  {
-    "id": "82a7d713-42d9-588e-74fd-7c4231b9197a",
-    "ts": "2026-12-09T02:10:51.738Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle Glasow",
-    "title": "Mirage"
-  },
-  {
-    "id": "454fa157-662e-78b7-85d9-e2232336ab3e",
-    "ts": "2026-12-09T02:07:34.125Z",
-    "ch": "influencefranco",
-    "artists": "K.Maro",
-    "title": "Rêver mieux"
-  },
-  {
-    "id": "a7ba8cf9-3c0f-caaf-4cd7-a75fc974db39",
-    "ts": "2026-12-09T02:06:35.511Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
