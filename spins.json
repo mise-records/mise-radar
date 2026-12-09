@@ -1,5 +1,33 @@
 [
   {
+    "id": "b9a78c83-5c60-2512-ccd3-0cb71e3c13ab",
+    "ts": "2026-12-09T14:39:06.352Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "f2fc88cc-c281-7ae0-ebc6-d1a1b0b1279f",
+    "ts": "2026-12-09T14:38:00.223Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "feb91327-7838-10fa-3932-a24d654e1fba",
+    "ts": "2026-12-09T14:35:46.266Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "c3d62e0f-5894-65de-395b-ca7d52fafb79",
+    "ts": "2026-12-09T14:35:27.771Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca & Dix-Iple Deca",
+    "title": "So Petty (feat. D-Baby)"
+  },
+  {
     "id": "ecffea6c-cfcf-1c9e-9cc2-4642e05021e8",
     "ts": "2026-12-09T14:34:17.625Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "SUNNY SHINE",
     "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "3d5b75aa-da5c-831e-f355-e5c83b8d5264",
-    "ts": "2026-12-08T19:05:28.259Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "7680965d-597e-983b-45e2-aedd19012734",
-    "ts": "2026-12-08T19:04:17.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "9fca7d8e-52d8-32ff-ae73-4dc820c32296",
-    "ts": "2026-12-08T19:02:17.686Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "0f4706af-1d60-1c1f-08a3-e1c8396bb443",
-    "ts": "2026-12-08T19:01:38.467Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
   }
 ]
