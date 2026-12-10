@@ -1,5 +1,47 @@
 [
   {
+    "id": "b6a493fb-d0dc-a66d-4420-7fe80677879e",
+    "ts": "2026-12-10T09:33:49.211Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "e98f1dee-bbbe-9d22-a2d0-b18cc65f2883",
+    "ts": "2026-12-10T09:32:14.667Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Robert",
+    "title": "Noel comme je le vois (version revisitee)"
+  },
+  {
+    "id": "0b3d3821-6589-4709-6c1b-b8ce1bcfe68b",
+    "ts": "2026-12-10T09:32:11.979Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "7fb2df5a-e920-39d4-744c-957cf6900df7",
+    "ts": "2026-12-10T09:31:16.974Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "a4e0fc33-eb46-6c8c-52c5-f5de4543c3ac",
+    "ts": "2026-12-10T09:29:44.968Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "790b2052-b8b8-6b9e-bc20-5588177992ae",
+    "ts": "2026-12-10T09:29:02.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
     "id": "3716daae-605d-6c4e-64e3-e56ba55a13e3",
     "ts": "2026-12-10T09:28:31.225Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jacques Boulanger",
     "title": "On a tous besoin... (1973)"
-  },
-  {
-    "id": "5c5bf47e-4062-4fe2-b373-c10e4fd5dda1",
-    "ts": "2026-12-09T14:42:46.762Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Katrine Sansregret",
-    "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "6987b7b0-4fae-a3cd-48fd-12f9e58a57f3",
-    "ts": "2026-12-09T14:40:56.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "12b0eb11-b9ef-e445-2dc2-5f7e348286bb",
-    "ts": "2026-12-09T14:39:48.137Z",
-    "ch": "attitudefranco",
-    "artists": "Charlotte Brousseau",
-    "title": "Les rêves que j'ai"
-  },
-  {
-    "id": "b9a78c83-5c60-2512-ccd3-0cb71e3c13ab",
-    "ts": "2026-12-09T14:39:06.352Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "f2fc88cc-c281-7ae0-ebc6-d1a1b0b1279f",
-    "ts": "2026-12-09T14:38:00.223Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "feb91327-7838-10fa-3932-a24d654e1fba",
-    "ts": "2026-12-09T14:35:46.266Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
   }
 ]
