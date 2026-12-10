@@ -1,5 +1,26 @@
 [
   {
+    "id": "d052ea1a-e341-3ce8-23a5-b933898cd4ef",
+    "ts": "2026-12-10T19:42:31.953Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "2b6912ea-1076-a4e7-8fda-782de3004ef9",
+    "ts": "2026-12-10T19:41:59.468Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
+    "id": "3f00598b-98e8-518e-358e-0fcb39428982",
+    "ts": "2026-12-10T19:40:50.995Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
     "id": "e39e5e29-d4f2-1830-834e-d027a99dd75a",
     "ts": "2026-12-10T19:39:23.968Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "65c1f6e1-e71b-ed08-f196-a3dee0f98970",
-    "ts": "2026-12-10T00:54:42.113Z",
-    "ch": "influencefranco",
-    "artists": "Jayleen Mc Carty",
-    "title": "Être adulte c'est l'ghetto"
-  },
-  {
-    "id": "4c142708-a7f3-c1eb-c9af-e4791f03b292",
-    "ts": "2026-12-10T00:54:30.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
-  },
-  {
-    "id": "93724efa-1169-e70a-e3b7-0aa25399c050",
-    "ts": "2026-12-10T00:53:54.766Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
   }
 ]
