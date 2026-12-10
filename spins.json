@@ -1,5 +1,40 @@
 [
   {
+    "id": "77b1b0cd-4427-bf25-55d6-11528f40cae5",
+    "ts": "2026-12-10T16:04:37.569Z",
+    "ch": "influencefranco",
+    "artists": "Jace",
+    "title": "Noel dans l'pickup"
+  },
+  {
+    "id": "19da55dd-37cb-309f-842a-bae10bb00cc9",
+    "ts": "2026-12-10T16:02:08.561Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "e934aafc-802a-e49d-7dc8-c4d121da69ef",
+    "ts": "2026-12-10T16:01:43.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "0fc7e3dc-5274-c2f9-f137-6d630ac3a3b0",
+    "ts": "2026-12-10T16:01:34.289Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "d507158e-5d10-46ae-debd-ac3f7b5721db",
+    "ts": "2026-12-10T15:59:08.338Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "c387226f-aa2b-67e1-dd7f-3a7c49c7de39",
     "ts": "2026-12-10T15:58:42.079Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Galaxie",
     "title": "MDMA"
-  },
-  {
-    "id": "dbcccb0f-3a64-ee98-d026-82b11d5124e6",
-    "ts": "2026-12-09T21:14:06.617Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Y'a d'la haine (1993)"
-  },
-  {
-    "id": "27944797-1031-bf9b-3124-dca9859e24b4",
-    "ts": "2026-12-09T21:13:42.162Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "5ecee5fc-bb9d-26f4-6ecc-3189deeadd1e",
-    "ts": "2026-12-09T21:12:42.855Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "9c5e7475-a242-a23a-da22-48f23e99e33d",
-    "ts": "2026-12-09T21:10:55.947Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "95e04b31-c0bd-974c-7965-7c22dd2cc176",
-    "ts": "2026-12-09T21:10:37.244Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
   }
 ]
