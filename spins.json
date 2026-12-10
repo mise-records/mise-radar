@@ -1,5 +1,40 @@
 [
   {
+    "id": "32fb30a1-60d2-b34a-d6c5-12ed1e99ec4e",
+    "ts": "2026-12-10T10:34:17.506Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "10551e21-50dd-e710-d209-9fda14b980ba",
+    "ts": "2026-12-10T10:33:28.425Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilbert Becaud",
+    "title": "L'orange (1964)"
+  },
+  {
+    "id": "4accd0df-dab2-0c94-641a-c9804f7e401a",
+    "ts": "2026-12-10T10:31:15.229Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Monte Mes Gardes (2007)"
+  },
+  {
+    "id": "b0f4ace8-1f54-1dc6-345f-6b7f3e045b02",
+    "ts": "2026-12-10T10:30:24.145Z",
+    "ch": "attitudefranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "e8cff04a-4c6b-b475-e8bd-f8f03cb2ba96",
+    "ts": "2026-12-10T10:29:59.909Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
     "id": "1e117b95-553d-0e33-1473-8441c412c2d7",
     "ts": "2026-12-10T10:28:46.602Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Quand? (2000)"
-  },
-  {
-    "id": "e67839f7-65cf-c814-ab39-72b0e395deef",
-    "ts": "2026-12-09T15:43:56.337Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "d40a9f31-1055-2c29-5220-6b651d796961",
-    "ts": "2026-12-09T15:41:43.182Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "8f25c655-c1c4-2b9c-b064-31c2dcdedf41",
-    "ts": "2026-12-09T15:41:21.809Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "2d767ab9-8bdc-c965-e167-41386dedf1d1",
-    "ts": "2026-12-09T15:40:09.049Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "5e2a3a89-d95a-d10c-1f42-31b0381e4412",
-    "ts": "2026-12-09T15:37:58.612Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
   }
 ]
