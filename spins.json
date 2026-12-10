@@ -1,5 +1,40 @@
 [
   {
+    "id": "1576dbc9-a236-9d45-52aa-c021abea193d",
+    "ts": "2026-12-10T05:39:27.214Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
+    "id": "38e249d4-1557-ff10-8953-fda683defbee",
+    "ts": "2026-12-10T05:39:14.030Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "db529509-5294-bcf4-e3fd-5a20b0b25bcc",
+    "ts": "2026-12-10T05:36:37.866Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Paquette",
+    "title": "Bleu et blanc (1976)"
+  },
+  {
+    "id": "3de04254-b505-12f6-6ae4-bb00da9f11f8",
+    "ts": "2026-12-10T05:35:33.819Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "1421840f-3089-a89e-9a7b-70451233c043",
+    "ts": "2026-12-10T05:35:21.997Z",
+    "ch": "attitudefranco",
+    "artists": "Reanimator",
+    "title": "L'appel du vide"
+  },
+  {
     "id": "42774101-85d5-c158-124b-3d533fdca840",
     "ts": "2026-12-10T05:33:23.104Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lea Nova",
     "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "460bf013-4b43-7a14-f9cd-b1a1e2644954",
-    "ts": "2026-12-09T10:44:49.984Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Domino"
-  },
-  {
-    "id": "37de8f5c-f892-127a-1c75-0aaacc3c6926",
-    "ts": "2026-12-09T10:44:25.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "8962e971-4dcc-e436-daeb-e08cffbe6504",
-    "ts": "2026-12-09T10:42:06.116Z",
-    "ch": "influencefranco",
-    "artists": "marguerite",
-    "title": "les filles, les meufs"
-  },
-  {
-    "id": "23001d08-6529-6a01-ee4d-40cc131628f5",
-    "ts": "2026-12-09T10:40:27.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "90ad57c7-8c32-9194-85a8-b8ab2c9eae4e",
-    "ts": "2026-12-09T10:40:09.037Z",
-    "ch": "attitudefranco",
-    "artists": "Les Lunatiques",
-    "title": "F*ck that shit"
   }
 ]
