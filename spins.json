@@ -1,5 +1,47 @@
 [
   {
+    "id": "ee0965bd-1e42-e9ad-0f2f-eac6721b6d7f",
+    "ts": "2026-12-10T17:44:42.825Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "425d96dc-cab7-0880-d486-3a9046aa654a",
+    "ts": "2026-12-10T17:44:27.545Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "b85d268a-50f4-9ed7-2e98-488243728447",
+    "ts": "2026-12-10T17:44:24.172Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "d1544c4b-d870-2b9d-2797-97e9af6852e2",
+    "ts": "2026-12-10T17:41:12.511Z",
+    "ch": "attitudefranco",
+    "artists": "VioleTT Pi",
+    "title": "Jeûner (feat. Klô Pelgag)"
+  },
+  {
+    "id": "69a126cc-0016-03b0-bc22-d7af58867494",
+    "ts": "2026-12-10T17:40:43.964Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "e4f0ec58-e257-6bb5-64f3-8939774d9542",
+    "ts": "2026-12-10T17:40:10.242Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
     "id": "cd52d256-20e3-be75-1888-6def160d9971",
     "ts": "2026-12-10T17:38:28.967Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de pirate",
     "title": "Golden Baby (2012)"
-  },
-  {
-    "id": "5932a5d7-ae68-5e74-d308-dc14e8cb20c0",
-    "ts": "2026-12-09T22:57:12.750Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Léo (rentre à la maison)"
-  },
-  {
-    "id": "2124f333-8c6f-5968-35b5-d0eb170ec4f0",
-    "ts": "2026-12-09T22:55:27.044Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "9e9e9233-63c3-b0ae-f571-3056c753d1ed",
-    "ts": "2026-12-09T22:54:04.255Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "cafe5bb2-e0dc-223a-cc48-ee73931c136a",
-    "ts": "2026-12-09T22:53:33.620Z",
-    "ch": "influencefranco",
-    "artists": "Élage Diouf",
-    "title": "Tolouway"
-  },
-  {
-    "id": "9b652115-fefd-0dd4-ac8d-89c6e2e41016",
-    "ts": "2026-12-09T22:50:54.220Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Fou fou fou mon minou"
-  },
-  {
-    "id": "dca03297-33a8-5a31-bddc-f90366e07e15",
-    "ts": "2026-12-09T22:50:44.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
   }
 ]
