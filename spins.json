@@ -1,5 +1,47 @@
 [
   {
+    "id": "95d858f0-e72b-4b4c-0f0f-17117c895081",
+    "ts": "2026-12-10T08:44:07.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "ccee9512-b6c1-cb1b-4c6a-15f0cdbec86c",
+    "ts": "2026-12-10T08:43:52.249Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "05ff94cf-ca38-8c5e-8cd6-f129f54c6d5e",
+    "ts": "2026-12-10T08:43:16.539Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Normal / anormal"
+  },
+  {
+    "id": "0496ae9f-c346-cd76-1d8e-9eaa5d426a86",
+    "ts": "2026-12-10T08:41:08.781Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Un ange gardien (1974)"
+  },
+  {
+    "id": "c8c5f4af-fbfd-1abc-d156-a66eece99434",
+    "ts": "2026-12-10T08:40:03.138Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "097749fa-d0c1-eb25-efbd-66ecbf2e2efd",
+    "ts": "2026-12-10T08:39:00.728Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
     "id": "66a7889e-324e-a547-3409-7701311eb6ea",
     "ts": "2026-12-10T08:37:59.570Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Weedon",
     "title": "Les neons du last call"
-  },
-  {
-    "id": "a28ba7df-0874-6fc3-225d-2487cede516e",
-    "ts": "2026-12-09T13:55:52.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "7a305080-de5c-ba50-18cf-8a6024165f6f",
-    "ts": "2026-12-09T13:55:11.323Z",
-    "ch": "influencefranco",
-    "artists": "Cath Darbouze et Rose Adam",
-    "title": "Soulagée"
-  },
-  {
-    "id": "9ea8284e-34c8-c3bf-84d6-b1b9427a4384",
-    "ts": "2026-12-09T13:52:33.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "464336b1-04fd-20de-d849-3dbaa95cbf42",
-    "ts": "2026-12-09T13:51:59.688Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "57110531-6e25-79fe-0e8b-b8f442827ea6",
-    "ts": "2026-12-09T13:51:34.141Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "53e498be-56cf-ecf7-b2a0-91dab60a5726",
-    "ts": "2026-12-09T13:48:29.055Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie-Jade",
-    "title": "vous"
   }
 ]
