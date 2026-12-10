@@ -1,5 +1,33 @@
 [
   {
+    "id": "672d0dab-7dff-92a5-e4ef-d0c8f4442e30",
+    "ts": "2026-12-10T10:14:22.759Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
+    "id": "cce5ac1a-4e2f-9a91-e2e3-2be04fbf2325",
+    "ts": "2026-12-10T10:13:30.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "b07c6b50-bf13-640c-6b48-1cf9cd128267",
+    "ts": "2026-12-10T10:11:39.872Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "cd714989-dd3c-d27b-6e53-3f31de6f8a58",
+    "ts": "2026-12-10T10:11:35.637Z",
+    "ch": "attitudefranco",
+    "artists": "Vidjay Rangaya",
+    "title": "Deja demain"
+  },
+  {
     "id": "99ffeeb6-6f2d-bb61-1cbe-313acbe36274",
     "ts": "2026-12-10T10:09:04.516Z",
     "ch": "lestubesfranco",
@@ -12,6 +40,13 @@
     "ch": "attitudefranco",
     "artists": "Vanessa Paradis",
     "title": "Divine idylle"
+  },
+  {
+    "id": "5d075449-42a2-5258-e095-d197190c5f59",
+    "ts": "2026-12-10T10:08:45.833Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
   },
   {
     "id": "65f87a4d-c2f1-bc5c-a6f1-1d6c21e91eb9",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maten, Ninan, Ivan Boivin-Flamand, Bryan André et Scott-Pien Picard",
     "title": "Katak"
-  },
-  {
-    "id": "5cc34fd3-ad3f-2b9b-83c0-4e3fdaa92caa",
-    "ts": "2026-12-09T15:23:10.403Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "ae7e31b4-0770-6c17-157f-657433c14418",
-    "ts": "2026-12-09T15:22:36.941Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "9fd2e41c-1802-df43-ffb9-dd1fbf518765",
-    "ts": "2026-12-09T15:20:40.565Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "52d2a1e8-74bf-808a-758e-cce033815d5f",
-    "ts": "2026-12-09T15:20:30.640Z",
-    "ch": "attitudefranco",
-    "artists": "Mantisse",
-    "title": "Le nom d'un chien"
-  },
-  {
-    "id": "ecea10b0-5688-7900-0445-f1066ab3fbd5",
-    "ts": "2026-12-09T15:18:22.851Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "A toutes les fois (1974)"
   }
 ]
