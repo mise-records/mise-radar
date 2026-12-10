@@ -1,5 +1,47 @@
 [
   {
+    "id": "5743c073-9566-fd42-75da-fa7c6a5c1971",
+    "ts": "2026-12-10T21:09:16.454Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "b777cecb-bf66-ac31-705d-1fa6d3d55eb9",
+    "ts": "2026-12-10T21:08:40.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "b7889471-c0b1-bcc2-1b94-a0f49bc188cc",
+    "ts": "2026-12-10T21:08:37.914Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "437949ca-8ec8-d178-ba61-0c619f414141",
+    "ts": "2026-12-10T21:06:18.726Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "3eed7d36-cccc-3eba-9995-8bd95257ee54",
+    "ts": "2026-12-10T21:05:50.821Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "1f156178-3d54-2d16-8687-95013a43561e",
+    "ts": "2026-12-10T21:05:19.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
     "id": "9bba1817-86a9-f4e4-80de-8c96d6d4c18c",
     "ts": "2026-12-10T21:04:17.637Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallieres",
     "title": "Je n'ai pas cesse"
-  },
-  {
-    "id": "0d94c0b2-5989-9e2c-70ac-2196ec504091",
-    "ts": "2026-12-10T02:23:36.254Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "J't'ecoeuree"
-  },
-  {
-    "id": "c3398142-9429-c228-d759-7c7292c94e76",
-    "ts": "2026-12-10T02:23:19.507Z",
-    "ch": "influencefranco",
-    "artists": "Maze",
-    "title": "YO Y YA (feat. Gabriella Olivo)"
-  },
-  {
-    "id": "3fd8c890-53a0-a8c3-e5c1-272a88f5fbda",
-    "ts": "2026-12-10T02:23:01.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "J'lache pas (1981)"
-  },
-  {
-    "id": "0a63203a-8006-405c-a7d2-525aa1e3ba24",
-    "ts": "2026-12-10T02:20:32.966Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "9251e3bf-394e-99f5-8aae-4cdf4e9684e7",
-    "ts": "2026-12-10T02:20:29.315Z",
-    "ch": "influencefranco",
-    "artists": "Orange Cuervo",
-    "title": "Burnout"
-  },
-  {
-    "id": "d7ea3baf-8bdb-c6e6-c210-1a56950d958e",
-    "ts": "2026-12-10T02:20:15.981Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
   }
 ]
