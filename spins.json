@@ -1,5 +1,33 @@
 [
   {
+    "id": "eab7382e-db90-4642-110a-4bb5715c9fb4",
+    "ts": "2026-12-10T21:17:06.615Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "13090fcb-e8b3-249e-2934-f5f7ab9ebafb",
+    "ts": "2026-12-10T21:16:43.629Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "75024edb-babb-dd04-e26f-a56bb686be0f",
+    "ts": "2026-12-10T21:15:18.278Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "2a4ca2cf-eb7a-3227-1256-d2569e5a9c54",
+    "ts": "2026-12-10T21:14:38.407Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "4c5f2eef-04ce-a82d-38b0-d79e286dccb6",
     "ts": "2026-12-10T21:12:44.589Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karim Ouellet",
     "title": "L'amour (2012)"
-  },
-  {
-    "id": "99e2fe35-e6bb-8c53-7e2a-86e292ddc971",
-    "ts": "2026-12-10T02:33:00.439Z",
-    "ch": "influencefranco",
-    "artists": "Eva Rosa",
-    "title": "Missile"
-  },
-  {
-    "id": "67ca6717-a12e-6f21-a71a-a4f0718c6892",
-    "ts": "2026-12-10T02:32:37.248Z",
-    "ch": "attitudefranco",
-    "artists": "Alice Bro",
-    "title": "Six-pack"
-  },
-  {
-    "id": "5b70ca31-6920-5033-faac-263734df33a3",
-    "ts": "2026-12-10T02:30:32.072Z",
-    "ch": "influencefranco",
-    "artists": "Sissi",
-    "title": "La nuit sera longue"
-  },
-  {
-    "id": "38e4aaca-8094-ac70-afd8-4fa26d492d09",
-    "ts": "2026-12-10T02:29:17.003Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
   }
 ]
