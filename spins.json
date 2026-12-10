@@ -1,5 +1,26 @@
 [
   {
+    "id": "1fa02066-639b-e02b-b138-029d93e6b1d9",
+    "ts": "2026-12-10T15:36:44.205Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "2c26ba9a-bc8c-8c36-c354-091b508fff01",
+    "ts": "2026-12-10T15:36:37.394Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "94e64c7c-ccee-9a42-d24d-feb1847fd4c6",
+    "ts": "2026-12-10T15:36:16.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
     "id": "2682f70f-ab17-9389-03f8-4ec7fa611ac1",
     "ts": "2026-12-10T15:34:23.118Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Colin Leo",
     "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "6a3317d1-0b8a-423d-9d61-5c6b779314e4",
-    "ts": "2026-12-09T20:48:45.707Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "40dc5814-64ed-c179-387d-13326321dc16",
-    "ts": "2026-12-09T20:48:09.794Z",
-    "ch": "attitudefranco",
-    "artists": "Keith Kouna",
-    "title": "Oublie ça (2008)"
-  },
-  {
-    "id": "d53124a5-5e16-1115-f761-ee31dec75241",
-    "ts": "2026-12-09T20:46:44.152Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
   }
 ]
