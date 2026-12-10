@@ -1,5 +1,26 @@
 [
   {
+    "id": "1ebb0e9b-f5f6-58b1-2cf4-f897fa7a6fba",
+    "ts": "2026-12-10T08:52:20.559Z",
+    "ch": "influencefranco",
+    "artists": "Clay and Friends",
+    "title": "Cardin (ft. Marilyne Leonard)"
+  },
+  {
+    "id": "15f7c55f-5782-fbee-57f9-d33769af4b00",
+    "ts": "2026-12-10T08:50:15.399Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "28c254e0-bb74-a9a0-e8de-22a1a368504a",
+    "ts": "2026-12-10T08:50:13.940Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
     "id": "611a126f-7925-5000-6e11-d2eaa17366f5",
     "ts": "2026-12-10T08:47:34.263Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marianne Gavin",
     "title": "San Jose pour Noel"
-  },
-  {
-    "id": "53875fff-cdcd-9b8e-cd76-b8761f976a42",
-    "ts": "2026-12-09T14:01:11.070Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "9fa3115f-a640-c167-4f37-0b53c6ecc302",
-    "ts": "2026-12-09T14:00:26.177Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "0b6cdf42-b078-d940-890d-2ad7c46b1255",
-    "ts": "2026-12-09T14:00:07.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
   }
 ]
