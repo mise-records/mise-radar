@@ -1,5 +1,40 @@
 [
   {
+    "id": "e9be7619-7440-99fe-6b3f-472c96846319",
+    "ts": "2026-12-10T10:03:52.614Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "17d18f07-7944-2b08-cdc7-9c149eade21f",
+    "ts": "2026-12-10T10:03:40.434Z",
+    "ch": "influencefranco",
+    "artists": "Gabriella Olivo",
+    "title": "Cruise Control"
+  },
+  {
+    "id": "4672f1ac-283d-a16a-2517-e9fcc0662704",
+    "ts": "2026-12-10T10:02:50.038Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Comment j'pourrais te l'dire (2000)"
+  },
+  {
+    "id": "17c6a0b7-d790-33da-3fbe-d721321c5899",
+    "ts": "2026-12-10T10:01:11.847Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "c8636599-a4ab-a89b-356d-d05e5996fb20",
+    "ts": "2026-12-10T10:01:10.656Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
     "id": "2bc7242b-2ee6-a087-8607-5b5ec0895284",
     "ts": "2026-12-10T09:58:59.567Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zebulon",
     "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "889fe14c-2661-ed3f-2178-dde35bbb3a74",
-    "ts": "2026-12-09T15:11:22.763Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "1e5e500a-b01f-d298-8509-5d6ea161aeee",
-    "ts": "2026-12-09T15:11:16.527Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Je danse dans ma tete (1991)"
-  },
-  {
-    "id": "a8f7e4ed-6e0f-fc57-e2ff-96872a91de94",
-    "ts": "2026-12-09T15:09:55.092Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
-  },
-  {
-    "id": "36511f35-3642-0017-e8b7-6688492b11cd",
-    "ts": "2026-12-09T15:08:50.547Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "fab4aead-121c-5d6c-5e77-8b5ae55c375a",
-    "ts": "2026-12-09T15:06:49.510Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
