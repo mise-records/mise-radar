@@ -1,5 +1,40 @@
 [
   {
+    "id": "a508d762-26c2-10ed-bb50-2d929500e61c",
+    "ts": "2026-12-10T00:09:31.649Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "8b25c09e-009d-59bf-6715-9b5d8da47246",
+    "ts": "2026-12-10T00:08:09.154Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Comme je suis (2000)"
+  },
+  {
+    "id": "4d9713ab-51ba-196a-ada4-d29f1a4467cd",
+    "ts": "2026-12-10T00:07:25.531Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "aaf70b44-a712-9f23-573a-690631cbbf72",
+    "ts": "2026-12-10T00:06:09.145Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "ee724b0e-a246-79c8-1219-1eeea3af0c41",
+    "ts": "2026-12-10T00:05:37.297Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
     "id": "556cc6cb-3e5c-d8ab-025e-2a89886ec628",
     "ts": "2026-12-10T00:03:38.786Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gabrielle DesTroismaisons",
     "title": "Et Cetera (2000)"
-  },
-  {
-    "id": "df7ec84b-78e9-ed3a-cf11-faf75a085ea6",
-    "ts": "2026-12-09T05:19:08.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "6bc7b9eb-1c11-8c06-caae-a51c0c5547e5",
-    "ts": "2026-12-09T05:18:53.381Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Les Temps Sont Durs"
-  },
-  {
-    "id": "ab6a1a59-b90f-606c-5781-75cf235c4f3b",
-    "ts": "2026-12-09T05:17:51.306Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "610907f8-2a41-8219-5ab2-ad0bc9eefd13",
-    "ts": "2026-12-09T05:16:52.336Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Juster",
-    "title": "Vive les roses (1974)"
-  },
-  {
-    "id": "63988f17-b531-31d7-1458-6f741f6fbfe2",
-    "ts": "2026-12-09T05:15:45.887Z",
-    "ch": "attitudefranco",
-    "artists": "Maison hantee",
-    "title": "La reine de Babylone"
   }
 ]
