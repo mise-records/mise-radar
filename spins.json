@@ -1,5 +1,19 @@
 [
   {
+    "id": "93724efa-1169-e70a-e3b7-0aa25399c050",
+    "ts": "2026-12-10T00:53:54.766Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
+    "id": "a0ad89da-61ee-d68e-d975-bab889668f46",
+    "ts": "2026-12-10T00:51:15.831Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "d9c6fd5b-4168-039b-4ad4-8d30b9d26e75",
     "ts": "2026-12-10T00:50:24.361Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Faute des Autres",
     "title": "Debatis"
-  },
-  {
-    "id": "473838f1-e6bb-5631-82bf-50bd308712a7",
-    "ts": "2026-12-09T05:58:18.503Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "71eebf42-728b-4673-1079-d7be83d7004c",
-    "ts": "2026-12-09T05:57:55.852Z",
-    "ch": "attitudefranco",
-    "artists": "St-Jean 68",
-    "title": "Hurler comme des loups"
   }
 ]
