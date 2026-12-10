@@ -1,5 +1,26 @@
 [
   {
+    "id": "518bb86a-e55d-05c6-0b3b-6f054e93073d",
+    "ts": "2026-12-10T19:57:29.437Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "23ff8fa5-5a65-73f7-adc5-65aad5633cc0",
+    "ts": "2026-12-10T19:57:04.465Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "fb60d0a2-bb72-f0eb-bee1-e10f4607c3c4",
+    "ts": "2026-12-10T19:54:30.902Z",
+    "ch": "influencefranco",
+    "artists": "Indochine",
+    "title": "Canary Bay (1985)"
+  },
+  {
     "id": "d096afb4-2a03-a11c-c2d5-fcb6598a4186",
     "ts": "2026-12-10T19:53:44.939Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "d5ce9f6a-16e8-9510-cd6e-8adf152d827a",
-    "ts": "2026-12-10T01:06:38.263Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "8663098f-b2dd-b7aa-1b25-e8e951032888",
-    "ts": "2026-12-10T01:06:32.821Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Heaven Sent"
-  },
-  {
-    "id": "4e62792f-2fe7-4704-25b4-0a3743cbb184",
-    "ts": "2026-12-10T01:05:30.200Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
   }
 ]
