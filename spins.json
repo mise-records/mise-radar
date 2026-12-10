@@ -1,5 +1,40 @@
 [
   {
+    "id": "6d435af1-e859-076c-6c85-3c8feddefcd4",
+    "ts": "2026-12-10T06:39:33.745Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "aef3c345-3507-55d2-dc81-4bb49b954e00",
+    "ts": "2026-12-10T06:39:27.543Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Vive le Quebec"
+  },
+  {
+    "id": "43091b32-039c-f5ad-11bb-488e5a08869b",
+    "ts": "2026-12-10T06:36:48.667Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "de009712-c0aa-a9fb-226c-a3bc6a9d8d7b",
+    "ts": "2026-12-10T06:36:42.429Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "784e762f-3b32-07f7-2286-fc1a49729a6a",
+    "ts": "2026-12-10T06:36:38.596Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
     "id": "47b6d8ec-9a3b-88bb-f95f-41ec68c875ff",
     "ts": "2026-12-10T06:33:41.164Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Soeurs Boulay",
     "title": "Antigone"
-  },
-  {
-    "id": "2002dd50-a198-d341-4b2c-dd8bada06ffa",
-    "ts": "2026-12-09T11:45:29.634Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "5444ee94-8dad-7be4-2f1c-fe53dbb145b6",
-    "ts": "2026-12-09T11:43:56.965Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "610e7b09-3126-f88c-f46a-7317b6fcd2da",
-    "ts": "2026-12-09T11:42:33.761Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "4deb1a51-9124-3aec-f70d-f8a38ed09b9b",
-    "ts": "2026-12-09T11:41:26.900Z",
-    "ch": "attitudefranco",
-    "artists": "MARIE NEIGES",
-    "title": "Maintenant"
-  },
-  {
-    "id": "e0a48fed-c031-405d-5432-65388102b765",
-    "ts": "2026-12-09T11:40:14.954Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
   }
 ]
