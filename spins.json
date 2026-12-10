@@ -1,5 +1,40 @@
 [
   {
+    "id": "cec8f666-3030-62c2-506a-0706132c55bc",
+    "ts": "2026-12-10T08:02:34.440Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "80daafef-0442-6060-d24f-29fac4cfa156",
+    "ts": "2026-12-10T08:02:29.839Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "49a10de7-3000-5bf8-3496-06cd9abb94ca",
+    "ts": "2026-12-10T08:00:39.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "87418499-d23e-6441-a819-bf38af5af939",
+    "ts": "2026-12-10T07:59:59.863Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "e8b354f8-4ff5-26fa-f5da-30a50721266a",
+    "ts": "2026-12-10T07:58:37.081Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Baert",
+    "title": "Version de toi"
+  },
+  {
     "id": "27915504-cf27-ff15-db95-4eba3bcc17e9",
     "ts": "2026-12-10T07:57:37.548Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "4fa40299-2bb8-32e5-7ad5-12a3102d70a9",
-    "ts": "2026-12-09T13:13:19.931Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "a5dc15bd-7be6-0ac3-07e6-299448cf22fa",
-    "ts": "2026-12-09T13:12:11.401Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
-  },
-  {
-    "id": "516d1103-e3e2-40d6-2ff1-e869d013d48d",
-    "ts": "2026-12-09T13:10:00.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "d0d0272e-dc48-4936-4f55-9f6d85b63f88",
-    "ts": "2026-12-09T13:09:46.041Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "6ef5683f-4b42-3b75-81fd-dad9edd1af8b",
-    "ts": "2026-12-09T13:08:13.709Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Schembri",
-    "title": "Elle danse"
   }
 ]
