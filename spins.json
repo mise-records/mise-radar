@@ -1,5 +1,47 @@
 [
   {
+    "id": "622b64a8-d3a5-2df0-65c1-c874f4983a7d",
+    "ts": "2026-12-10T21:34:02.373Z",
+    "ch": "lestubesfranco",
+    "artists": "TIBZ",
+    "title": "Nation"
+  },
+  {
+    "id": "7abd1264-6909-2849-0e7e-dce212097abb",
+    "ts": "2026-12-10T21:33:07.555Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "407fdad7-6b1b-3fdc-d4d6-e17eab989d96",
+    "ts": "2026-12-10T21:32:23.342Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "8a2f0d84-daf1-75ce-436c-985f3ea6c6ad",
+    "ts": "2026-12-10T21:30:54.396Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Toctoctoc"
+  },
+  {
+    "id": "7dc8e983-5e93-a42c-b9d5-990f9259b614",
+    "ts": "2026-12-10T21:30:08.843Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "70c28bd4-f464-eff8-6a8d-4969387ae1a5",
+    "ts": "2026-12-10T21:28:54.470Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
     "id": "d6d4f596-5cbe-9e27-cc90-1545b61c96b0",
     "ts": "2026-12-10T21:28:22.120Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "67123f77-7e77-21a4-dd02-dc6ef905cc85",
-    "ts": "2026-12-10T02:49:36.169Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
-  },
-  {
-    "id": "96e487bc-2090-1f0d-b4a9-a2696f5ea7db",
-    "ts": "2026-12-10T02:47:22.534Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Zach Chico",
-    "title": "Ou on dansait autrefois"
-  },
-  {
-    "id": "d986c037-3907-6163-94a9-545a4080fe4a",
-    "ts": "2026-12-10T02:46:40.570Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "fd4de65b-4be9-d527-c68c-0d88f536af3d",
-    "ts": "2026-12-10T02:46:36.610Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "109a8dca-4238-507e-aef0-e32efb452e99",
-    "ts": "2026-12-10T02:43:42.273Z",
-    "ch": "influencefranco",
-    "artists": "Annie-Claude Deschenes",
-    "title": "Les manieres de table"
-  },
-  {
-    "id": "6bce75d7-e0e5-f92b-a409-9cdd0f2bcbe6",
-    "ts": "2026-12-10T02:43:22.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
