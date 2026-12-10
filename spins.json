@@ -1,5 +1,33 @@
 [
   {
+    "id": "e8022b76-3bd3-7e29-a6cd-5b73ce793c7d",
+    "ts": "2026-12-10T13:52:56.948Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "965f3ecc-2c38-c93a-8fed-8a69c1084643",
+    "ts": "2026-12-10T13:51:54.640Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "La plus belle chanson (1967)"
+  },
+  {
+    "id": "5b9f89f7-ae45-8157-d69b-85613a86265e",
+    "ts": "2026-12-10T13:51:08.565Z",
+    "ch": "attitudefranco",
+    "artists": "Niagara",
+    "title": "Pendant que les champs brulent"
+  },
+  {
+    "id": "2feddf79-099b-be04-8a8f-e19c2d2c6848",
+    "ts": "2026-12-10T13:50:54.698Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "47195ebe-8d74-aabc-cb5f-f92b3d79f80f",
     "ts": "2026-12-10T13:48:54.385Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jeffrey Piton",
     "title": "Ne plus jamais te revoir"
-  },
-  {
-    "id": "a95bcf06-a7b0-b5fc-5c76-f033d5ac3d9f",
-    "ts": "2026-12-09T19:02:36.255Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "3020b203-c2ea-49ff-c3b9-c738cf51a20a",
-    "ts": "2026-12-09T19:00:08.721Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "d225c46e-9945-ec1c-90c0-c1b0a70021c2",
-    "ts": "2026-12-09T18:59:38.535Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "88a5fda1-3c6d-c7b5-3bee-09db9c45167a",
-    "ts": "2026-12-09T18:59:21.160Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
   }
 ]
