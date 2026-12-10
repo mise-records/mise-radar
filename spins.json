@@ -1,5 +1,26 @@
 [
   {
+    "id": "611a126f-7925-5000-6e11-d2eaa17366f5",
+    "ts": "2026-12-10T08:47:34.263Z",
+    "ch": "influencefranco",
+    "artists": "Shreez",
+    "title": "Diamant"
+  },
+  {
+    "id": "50df944a-aa51-def3-d682-f0d7f0e9e3b1",
+    "ts": "2026-12-10T08:46:11.738Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "49728341-72cd-7001-54d4-3caee378e3da",
+    "ts": "2026-12-10T08:46:09.520Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le blues d'la metropole (ed. remixee) [1975]"
+  },
+  {
     "id": "95d858f0-e72b-4b4c-0f0f-17117c895081",
     "ts": "2026-12-10T08:44:07.888Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "a595f8b4-ae59-21fc-e88d-2ec514d1b605",
-    "ts": "2026-12-09T13:59:14.303Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "f3b7e318-b82f-86c9-dd01-b87396e357b1",
-    "ts": "2026-12-09T13:58:09.046Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Punch-Out"
-  },
-  {
-    "id": "12da15c3-671e-0afb-5c5b-353e300a22ce",
-    "ts": "2026-12-09T13:56:26.756Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Les neons du last call"
   }
 ]
