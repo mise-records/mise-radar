@@ -1,5 +1,47 @@
 [
   {
+    "id": "b6eb2482-ccde-1dc4-26b7-56bf987b7f56",
+    "ts": "2026-12-10T01:02:52.120Z",
+    "ch": "influencefranco",
+    "artists": "possibles",
+    "title": "accalmie"
+  },
+  {
+    "id": "2cdd8ce9-8860-127c-a04f-bccf3f84f571",
+    "ts": "2026-12-10T01:02:51.313Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "49bf844c-6ce9-1552-97df-09d37e0721b0",
+    "ts": "2026-12-10T01:01:36.829Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "15bfbdfc-6de6-4de5-0333-cc3031716dfa",
+    "ts": "2026-12-10T00:59:56.046Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "4d486176-4ed8-311e-7bea-c889f2539690",
+    "ts": "2026-12-10T00:59:40.638Z",
+    "ch": "influencefranco",
+    "artists": "Belgazou",
+    "title": "Talk about it (1982)"
+  },
+  {
+    "id": "f6c45b81-99bb-37b2-9dd8-e5f6e2390f60",
+    "ts": "2026-12-10T00:59:12.291Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Cocciante et Fabienne Thibault",
+    "title": "Question de feeling (1986)"
+  },
+  {
     "id": "ad7a108f-02d1-802d-c607-65842b5364cd",
     "ts": "2026-12-10T00:57:23.860Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "William Cloutier",
     "title": "S'aimer plus fort"
-  },
-  {
-    "id": "771c1ff6-e4a9-8c47-db13-35d7f3fffda8",
-    "ts": "2026-12-09T06:10:43.050Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Booster",
-    "title": "Le sergent recruteur/La 153/St-Tite Express"
-  },
-  {
-    "id": "f14d49a9-e107-f978-cb85-b2f945922a02",
-    "ts": "2026-12-09T06:09:59.014Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Next"
-  },
-  {
-    "id": "56986193-d419-49d7-23a6-ea9fa4587721",
-    "ts": "2026-12-09T06:08:20.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "3aadbb5d-6d68-f2a4-a2df-716655272e7f",
-    "ts": "2026-12-09T06:08:13.182Z",
-    "ch": "attitudefranco",
-    "artists": "Charogne",
-    "title": "Usine a bebes"
-  },
-  {
-    "id": "ebe45e84-9563-d8be-7153-2a51b8d5a828",
-    "ts": "2026-12-09T06:05:51.466Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "783a306e-9abe-2e74-9aaa-30d8db006bf3",
-    "ts": "2026-12-09T06:05:23.442Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Emmène-moi (2012)"
   }
 ]
