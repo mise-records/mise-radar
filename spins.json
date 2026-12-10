@@ -1,5 +1,26 @@
 [
   {
+    "id": "f9875b0e-257e-fec6-d314-b6b2de222d0d",
+    "ts": "2026-12-10T09:07:06.316Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Type"
+  },
+  {
+    "id": "63d70aa3-7120-fbc6-5f92-12e7657d0d52",
+    "ts": "2026-12-10T09:06:20.652Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "50554023-a6ac-a628-5534-358ce15953a3",
+    "ts": "2026-12-10T09:06:06.528Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
     "id": "3a79bb3a-07a3-6c54-a1dd-a4aef8277a8a",
     "ts": "2026-12-10T09:03:32.129Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "HarpeDiem",
     "title": "Comme ça"
-  },
-  {
-    "id": "bc297858-b039-b750-ea7c-26a350b5e3d6",
-    "ts": "2026-12-09T14:15:42.933Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc et Cedrik St-Onge",
-    "title": "L'amour ne dure pas toujours"
-  },
-  {
-    "id": "c4eaa66d-0a2a-23a7-6f47-8e4a86c4e3e7",
-    "ts": "2026-12-09T14:15:32.123Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "8a3a4a79-69d7-625d-79b0-1c24d56ff822",
-    "ts": "2026-12-09T14:14:58.578Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Zaybae"
   }
 ]
