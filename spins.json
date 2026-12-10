@@ -1,5 +1,47 @@
 [
   {
+    "id": "d3b4c595-db1e-fdae-e490-41d060f7bfb8",
+    "ts": "2026-12-10T07:09:33.157Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "ce75e472-080d-2bc7-1905-fa7c703a1f0b",
+    "ts": "2026-12-10T07:08:52.340Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "baefb19a-465e-15f1-f0fc-5752dfc8fb43",
+    "ts": "2026-12-10T07:07:43.244Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "976e2963-e209-2af2-47b9-8f12481b5895",
+    "ts": "2026-12-10T07:06:27.023Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "902ca3f1-4446-0f05-6ffb-2af6be6a3aa7",
+    "ts": "2026-12-10T07:06:09.583Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Replay"
+  },
+  {
+    "id": "4a5f8612-3a8e-1e2c-1059-6e300870f259",
+    "ts": "2026-12-10T07:04:25.852Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
     "id": "f53a60e3-2ed8-6eda-717f-82c9dd8e09d6",
     "ts": "2026-12-10T07:03:18.897Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "22649670-2a3d-73d5-de1b-bc4b0bc8074c",
-    "ts": "2026-12-09T12:17:45.314Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "aaf5daff-2d9b-3516-81d6-6f670531b493",
-    "ts": "2026-12-09T12:17:40.877Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "8b072507-2152-9f13-a0b1-fb99b64823e2",
-    "ts": "2026-12-09T12:14:51.261Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "21b70432-945f-b415-5902-57c2f3dddb0e",
-    "ts": "2026-12-09T12:14:38.072Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Cocciante et Fabienne Thibault",
-    "title": "Question de feeling (1986)"
-  },
-  {
-    "id": "77ae4ac2-7879-6bec-b5cf-51c9a7112d2c",
-    "ts": "2026-12-09T12:13:57.652Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "c004f79f-e49e-b47c-f751-655cc797e349",
-    "ts": "2026-12-09T12:11:18.745Z",
-    "ch": "attitudefranco",
-    "artists": "Aurélie",
-    "title": "Toi"
   }
 ]
