@@ -1,5 +1,26 @@
 [
   {
+    "id": "dbbb5f31-4e0a-c001-851a-18634afda6d4",
+    "ts": "2026-12-10T22:18:33.037Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "736abecf-81c8-bfe2-2538-77359fcb3fde",
+    "ts": "2026-12-10T22:16:01.081Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "Elle m'a dit (2003)"
+  },
+  {
+    "id": "1ef11e95-c08f-aa94-c7ad-9b4cb934fde5",
+    "ts": "2026-12-10T22:15:57.202Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Qc History X"
+  },
+  {
     "id": "250f9b25-ca88-7144-1dbc-b2fdfbada1b1",
     "ts": "2026-12-10T22:14:42.772Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Yannick",
     "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "48b70f76-115f-c214-653b-cea93498cf33",
-    "ts": "2026-12-10T03:30:12.045Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Free un tel"
-  },
-  {
-    "id": "b9378453-3f70-eb4e-1933-15a71c606b90",
-    "ts": "2026-12-10T03:29:46.730Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Le coup d'etat (2005)"
-  },
-  {
-    "id": "4a201e6b-f0eb-423e-0492-7d29c6a53fb2",
-    "ts": "2026-12-10T03:28:52.220Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
   }
 ]
