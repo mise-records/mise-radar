@@ -1,5 +1,40 @@
 [
   {
+    "id": "d4be8059-cda0-1557-2b91-0740e7b7a74e",
+    "ts": "2026-12-10T01:13:14.817Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Everyday"
+  },
+  {
+    "id": "2b0e963f-57a0-190f-1f84-826d0833ffac",
+    "ts": "2026-12-10T01:12:25.261Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "d970c8b5-1001-3268-85b3-3b5f052a5061",
+    "ts": "2026-12-10T01:12:12.886Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "d1d4597f-91b3-90cd-fa74-0ccc9cbe4fbd",
+    "ts": "2026-12-10T01:09:28.875Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "L'autre hemisphere"
+  },
+  {
+    "id": "2f878d41-97f4-4684-299f-e4aea049a113",
+    "ts": "2026-12-10T01:08:54.232Z",
+    "ch": "attitudefranco",
+    "artists": "Eric Charland",
+    "title": "Lyon"
+  },
+  {
     "id": "db3361b1-dd7b-011a-c449-51d803f621d8",
     "ts": "2026-12-10T01:07:59.408Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "d42a3e4c-9978-5210-b0b4-d3e909881fd1",
-    "ts": "2026-12-09T06:21:29.869Z",
-    "ch": "attitudefranco",
-    "artists": "Steel Bridges",
-    "title": "Pour jamais oublier"
-  },
-  {
-    "id": "b805fdcf-8222-a902-e200-ec8c9409297d",
-    "ts": "2026-12-09T06:21:16.513Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
-  },
-  {
-    "id": "3e23ee4e-1c0c-945a-c21b-ac07281d48e7",
-    "ts": "2026-12-09T06:19:16.945Z",
-    "ch": "influencefranco",
-    "artists": "Colin Léo",
-    "title": "Rideaux blancs"
-  },
-  {
-    "id": "104b4d18-92a8-4ee9-22f9-c97c63f1e74d",
-    "ts": "2026-12-09T06:17:57.215Z",
-    "ch": "attitudefranco",
-    "artists": "Cobra Barbara",
-    "title": "Les doigts dans les yeux"
-  },
-  {
-    "id": "423dcb97-288c-e343-d7ed-ecaf74efaf40",
-    "ts": "2026-12-09T06:17:21.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Ester",
-    "title": "Oui, je l'adore (1989)"
   }
 ]
