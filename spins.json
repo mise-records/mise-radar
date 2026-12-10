@@ -1,5 +1,26 @@
 [
   {
+    "id": "e09497ed-a895-5f13-5672-a848d294de3e",
+    "ts": "2026-12-10T22:47:02.525Z",
+    "ch": "influencefranco",
+    "artists": "Eleonore Lagace",
+    "title": "Elle s'en fout"
+  },
+  {
+    "id": "19f31aff-91a3-fd28-3e0c-450705795349",
+    "ts": "2026-12-10T22:46:46.563Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "23a2d576-5407-5aed-3091-e1a08a91c9d9",
+    "ts": "2026-12-10T22:46:21.994Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
     "id": "ce2b182a-8ca5-34d1-be05-4935190254c0",
     "ts": "2026-12-10T22:44:46.422Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Akawui",
     "title": "Montreal Tiohtia:ke (feat. Singing-Wind)"
-  },
-  {
-    "id": "5d845d9c-59c7-e7e1-84d0-a2f5c4a9866c",
-    "ts": "2026-12-10T04:00:36.742Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "896590ea-57aa-6eeb-f736-2f96bb497590",
-    "ts": "2026-12-10T03:59:13.399Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "9da425fc-f2dd-bb2c-3128-e5ccf6c1d462",
-    "ts": "2026-12-10T03:58:36.737Z",
-    "ch": "influencefranco",
-    "artists": "Monk.e",
-    "title": "Level Up"
   }
 ]
