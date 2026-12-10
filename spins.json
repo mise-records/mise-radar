@@ -1,5 +1,26 @@
 [
   {
+    "id": "f51f513f-8704-806e-2ee2-d486649379fc",
+    "ts": "2026-12-10T12:27:03.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "For me, for me, formidable (1964)"
+  },
+  {
+    "id": "4bb679f3-f97d-2dc5-fe43-3deb6cacfbf6",
+    "ts": "2026-12-10T12:25:35.616Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "f148babc-a743-1459-3df3-3e5a61cfc152",
+    "ts": "2026-12-10T12:24:31.273Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
     "id": "255a4f6a-1133-401d-331e-8df42b7cd363",
     "ts": "2026-12-10T12:23:41.266Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Statzz",
     "title": "Noel Encore"
-  },
-  {
-    "id": "7b50bf43-29fa-4874-1d1b-29b942fe0b35",
-    "ts": "2026-12-09T17:39:30.807Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "d3f4266b-1bcc-3c4e-8daa-5ac892f75629",
-    "ts": "2026-12-09T17:37:13.541Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "51dcb7e6-c797-56ae-6f70-55711f779427",
-    "ts": "2026-12-09T17:37:08.901Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
   }
 ]
