@@ -1,5 +1,33 @@
 [
   {
+    "id": "f06578a8-ecc0-2075-fd00-0b6920c004c9",
+    "ts": "2026-12-10T11:12:41.260Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Dufour",
+    "title": "People Pleaser"
+  },
+  {
+    "id": "8a4c5287-933b-17be-b3eb-a8d44edc8da0",
+    "ts": "2026-12-10T11:10:48.913Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Uber (feat. Tizzo)"
+  },
+  {
+    "id": "1f1abed9-5304-f4fc-eb8b-a2eb1e3bcd7e",
+    "ts": "2026-12-10T11:09:50.215Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
+    "id": "76c2d573-85a0-9fe4-fa7e-12cb931b9148",
+    "ts": "2026-12-10T11:09:45.086Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Destin (1995)"
+  },
+  {
     "id": "8e81919a-b8ad-9ff8-90e4-b74972e7c5a4",
     "ts": "2026-12-10T11:07:37.615Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Love Me Again"
-  },
-  {
-    "id": "afe91b47-5461-00bd-824e-2dcfac255666",
-    "ts": "2026-12-09T16:24:29.350Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Mes Revolutions (2009)"
-  },
-  {
-    "id": "1276180f-34b0-99d3-b3e7-fb1378b2b6a6",
-    "ts": "2026-12-09T16:24:13.873Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "2a8b1033-89c2-364e-fa41-d38d074b58cc",
-    "ts": "2026-12-09T16:21:42.227Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "e77dc22d-38ab-88cf-6b1c-4bfc4f16be40",
-    "ts": "2026-12-09T16:20:31.199Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Le Feu"
   }
 ]
