@@ -1,5 +1,26 @@
 [
   {
+    "id": "36b75adc-7ed0-2400-19d7-7c529ab45ef9",
+    "ts": "2026-12-10T21:37:13.257Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "1c1aefa6-4900-55a6-3086-373eb946c32b",
+    "ts": "2026-12-10T21:36:34.807Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel Brille Encore"
+  },
+  {
+    "id": "08e6d7cd-75ba-7355-13a3-1c2ee81e3831",
+    "ts": "2026-12-10T21:35:23.148Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "622b64a8-d3a5-2df0-65c1-c874f4983a7d",
     "ts": "2026-12-10T21:34:02.373Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki, Soran",
     "title": "Allez"
-  },
-  {
-    "id": "1070731b-2430-2a19-d7aa-b4844d27cc34",
-    "ts": "2026-12-10T02:52:57.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "a934c389-8a1d-c2b5-68b8-1922102b415f",
-    "ts": "2026-12-10T02:50:14.979Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bonbon",
-    "title": "Ma soeur a moi"
-  },
-  {
-    "id": "7f000686-37e0-6dbe-0e40-42db68ac37ac",
-    "ts": "2026-12-10T02:49:42.344Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
