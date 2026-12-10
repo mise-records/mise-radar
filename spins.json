@@ -1,5 +1,33 @@
 [
   {
+    "id": "bd147132-5c6f-10f5-2036-9518f78aa96b",
+    "ts": "2026-12-10T02:18:21.099Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain",
+    "title": "Les gentils, les mechants"
+  },
+  {
+    "id": "aeae47e5-aebe-113e-8d93-13259caec1cd",
+    "ts": "2026-12-10T02:17:16.587Z",
+    "ch": "influencefranco",
+    "artists": "Corneille, Aya Nakamura, Trinix",
+    "title": "Avec classe"
+  },
+  {
+    "id": "4860bdc2-c783-4ce6-3d0a-7e898b75e054",
+    "ts": "2026-12-10T02:15:07.296Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "4d47a705-58f2-22ae-68d3-7c7ff56b5337",
+    "ts": "2026-12-10T02:14:54.305Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin et Lysandre Nadeau",
+    "title": "Parenthese"
+  },
+  {
     "id": "96fc7e91-c19c-3d4d-2695-219a45778885",
     "ts": "2026-12-10T02:14:14.246Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Natasha Kanape",
     "title": "Atikuat"
-  },
-  {
-    "id": "723fe4eb-5298-dfd6-d6e3-d755fae69453",
-    "ts": "2026-12-09T07:22:40.683Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Laniel",
-    "title": "Bonbons et chocolats"
-  },
-  {
-    "id": "20a3b3be-cb00-89d2-2b90-c6f2068f8339",
-    "ts": "2026-12-09T07:20:39.542Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "a1b9bfdd-1828-8823-38d5-211a2578deca",
-    "ts": "2026-12-09T07:20:21.903Z",
-    "ch": "attitudefranco",
-    "artists": "Mykalle",
-    "title": "Lacrimosa (Mozart's Requiem)"
-  },
-  {
-    "id": "615bdfde-734b-4bc5-c2bb-7687a6cd4011",
-    "ts": "2026-12-09T07:19:57.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
