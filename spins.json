@@ -1,5 +1,26 @@
 [
   {
+    "id": "8bbafb90-a3ba-5b25-d2e7-75cd23c654aa",
+    "ts": "2026-12-10T08:16:49.294Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Brunet",
+    "title": "J'fais d'mon mieux"
+  },
+  {
+    "id": "06c5a253-7447-362f-f1c6-12cc72e56ff4",
+    "ts": "2026-12-10T08:16:31.008Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "6cfea340-a960-235a-4f86-cf87b69bbac4",
+    "ts": "2026-12-10T08:14:41.373Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
     "id": "578f4187-1f38-15a1-ffb9-a181bbd8d705",
     "ts": "2026-12-10T08:14:20.253Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Te quitter (2001)"
-  },
-  {
-    "id": "3c800058-37a9-dd2b-99fc-5f8b9b883887",
-    "ts": "2026-12-09T13:26:02.234Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Antoine",
-    "title": "Mine d'or"
-  },
-  {
-    "id": "c3bfec31-ab3a-7403-83f1-5be86f80c223",
-    "ts": "2026-12-09T13:25:17.619Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Le Stade"
-  },
-  {
-    "id": "5a36e935-aa2e-71e3-4a74-88e0d878f8b4",
-    "ts": "2026-12-09T13:24:29.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
   }
 ]
