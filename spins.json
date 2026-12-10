@@ -1,5 +1,26 @@
 [
   {
+    "id": "1fbc51d4-0dde-1174-b1d0-418ed674c75b",
+    "ts": "2026-12-10T15:48:30.693Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "37c61f28-5b18-13dc-6d80-79a812cc4830",
+    "ts": "2026-12-10T15:46:08.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Wampas",
+    "title": "Seul en Gaspesie"
+  },
+  {
+    "id": "d53ea250-2252-28d4-5520-df3bc6310b1c",
+    "ts": "2026-12-10T15:45:42.840Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
     "id": "4994a729-11a2-7499-538a-9b8aabfd1e2e",
     "ts": "2026-12-10T15:44:39.512Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Essiambre",
     "title": "Piscine !"
-  },
-  {
-    "id": "2b6d23fd-b0da-a54d-bf18-4cc81977b7c3",
-    "ts": "2026-12-09T20:58:12.555Z",
-    "ch": "attitudefranco",
-    "artists": "Ô Voleur!",
-    "title": "Prudence"
-  },
-  {
-    "id": "fbc28842-3b85-4fb6-ff13-3ef378be05bd",
-    "ts": "2026-12-09T20:58:09.908Z",
-    "ch": "influencefranco",
-    "artists": "Gustafson",
-    "title": "Full Sentimental"
-  },
-  {
-    "id": "ec3afebd-7cac-3271-2f5e-9d814dda9f0e",
-    "ts": "2026-12-09T20:56:35.044Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
   }
 ]
