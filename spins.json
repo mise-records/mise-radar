@@ -1,5 +1,33 @@
 [
   {
+    "id": "cfa6855c-1b1f-a07d-1651-a4028fdee0d5",
+    "ts": "2026-12-10T00:23:25.423Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "7235520a-5b76-c765-ec4e-887e68a2edb7",
+    "ts": "2026-12-10T00:23:23.628Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "1ee3e1e7-204a-b7b5-d5a1-8504edbc6142",
+    "ts": "2026-12-10T00:21:19.499Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "e386e3ea-f257-5e65-21e3-a9b0ce4174ed",
+    "ts": "2026-12-10T00:20:42.456Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
     "id": "8750f547-98e8-f631-09fd-9062026c9acb",
     "ts": "2026-12-10T00:18:37.723Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Poulin",
     "title": "Assez"
-  },
-  {
-    "id": "80aceaf2-641a-d698-8988-37bb83cc880f",
-    "ts": "2026-12-09T05:32:40.537Z",
-    "ch": "influencefranco",
-    "artists": "Leo Rafael",
-    "title": "Un ete au fond de mon coeur"
-  },
-  {
-    "id": "92a7db95-13e3-6d69-0203-751ed00aa354",
-    "ts": "2026-12-09T05:30:38.958Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "580d89ff-b7f1-156f-b7a3-efccb2d7dd14",
-    "ts": "2026-12-09T05:30:25.375Z",
-    "ch": "attitudefranco",
-    "artists": "Mardi Noir",
-    "title": "Je tire sur la lune"
-  },
-  {
-    "id": "b9c351d0-ed90-d1b8-a0e8-91a275c2bc4d",
-    "ts": "2026-12-09T05:29:58.992Z",
-    "ch": "influencefranco",
-    "artists": "Juste Shani",
-    "title": "La Vraie Vie (Freestyle des Flammes)"
   }
 ]
