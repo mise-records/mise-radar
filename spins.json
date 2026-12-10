@@ -1,5 +1,47 @@
 [
   {
+    "id": "1bd65999-a936-d5fa-9b7d-aa2f0cc29716",
+    "ts": "2026-12-10T13:44:13.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "c05a7ba8-d2ec-2e82-22d1-cf79c2afc372",
+    "ts": "2026-12-10T13:44:10.249Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "All Zay (feat. Koriass)"
+  },
+  {
+    "id": "ced69278-2a5c-f0ca-b296-5d958484ea61",
+    "ts": "2026-12-10T13:44:01.638Z",
+    "ch": "attitudefranco",
+    "artists": "Ima",
+    "title": "Je reprends tout"
+  },
+  {
+    "id": "f5cf2fc7-bfa9-8673-f9f4-7cb126a29e9a",
+    "ts": "2026-12-10T13:40:36.334Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
+    "id": "59998d68-c828-ce04-7603-1eb75289205a",
+    "ts": "2026-12-10T13:40:26.743Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "351ea542-4cb1-72ca-1865-1a846517c1d5",
+    "ts": "2026-12-10T13:40:15.668Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "7a81a461-c253-a248-9ee1-9b17fbb80f38",
     "ts": "2026-12-10T13:37:20.894Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gab Bouchard",
     "title": "Trou d'eau"
-  },
-  {
-    "id": "ae48199c-c9ce-656a-7807-bb4187a26b0f",
-    "ts": "2026-12-09T18:53:36.799Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "02af776e-4fc9-7130-19b9-5034402cf6b1",
-    "ts": "2026-12-09T18:53:32.855Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "6ecf36cf-16ee-1921-4e38-9a9a2af4e346",
-    "ts": "2026-12-09T18:52:44.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "d233e3fc-b2b0-5424-5444-a456c1ea5caf",
-    "ts": "2026-12-09T18:50:38.883Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "ce27eea2-11f1-f855-2311-14a3a89123b0",
-    "ts": "2026-12-09T18:49:55.656Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "07a411ff-ac46-f579-ab35-6a53c16405fc",
-    "ts": "2026-12-09T18:46:40.043Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il faut s'accorder"
   }
 ]
