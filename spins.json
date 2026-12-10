@@ -1,5 +1,33 @@
 [
   {
+    "id": "d6d4f596-5cbe-9e27-cc90-1545b61c96b0",
+    "ts": "2026-12-10T21:28:22.120Z",
+    "ch": "influencefranco",
+    "artists": "Amel Bent x Benny Adam",
+    "title": "Lossa"
+  },
+  {
+    "id": "83beedc0-5195-bfbd-430e-cb6fac20132a",
+    "ts": "2026-12-10T21:25:57.312Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "5c5e6ca2-f6fe-6511-1f0f-8f7ad293e156",
+    "ts": "2026-12-10T21:25:56.764Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "f3ce87de-e1d8-cff0-60a2-19dc7f3e76bf",
+    "ts": "2026-12-10T21:25:25.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Fiori",
+    "title": "Le monde est virtuel"
+  },
+  {
     "id": "66209f86-ff22-a5ab-dc4b-bc944ac959f0",
     "ts": "2026-12-10T21:23:42.994Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "b7f4f3f5-98e8-4374-b0fe-108be70c2ab7",
-    "ts": "2026-12-10T02:42:53.339Z",
-    "ch": "attitudefranco",
-    "artists": "oui merci",
-    "title": "Sans moi"
-  },
-  {
-    "id": "d8541b52-9e84-b031-2732-fac55ad13252",
-    "ts": "2026-12-10T02:40:49.178Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Tiens-moi fort"
-  },
-  {
-    "id": "8d29da00-5d38-faa9-4418-16d4f66266ae",
-    "ts": "2026-12-10T02:40:22.490Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "a095ed0f-93c0-28ab-19f9-115d38cb4bc3",
-    "ts": "2026-12-10T02:39:35.205Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
   }
 ]
