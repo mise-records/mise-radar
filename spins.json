@@ -1,5 +1,47 @@
 [
   {
+    "id": "92d8d366-27a8-39d3-528f-b8715aa8dd9a",
+    "ts": "2026-12-10T03:24:49.420Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "En berne (2002)"
+  },
+  {
+    "id": "0ac138c9-d79f-9218-ea5d-34f7b60b7066",
+    "ts": "2026-12-10T03:24:01.050Z",
+    "ch": "attitudefranco",
+    "artists": "Felix Dyotte & Clea Vincent",
+    "title": "Déplacement"
+  },
+  {
+    "id": "87e635d1-971c-93cd-746a-1699a228e25f",
+    "ts": "2026-12-10T03:23:55.319Z",
+    "ch": "influencefranco",
+    "artists": "Poirier",
+    "title": "Le monde est a nous feat. Imposs"
+  },
+  {
+    "id": "de41d68a-88ef-21fc-ce99-f871b8b0c17f",
+    "ts": "2026-12-10T03:21:20.823Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "2a21cf12-c1b8-b333-5b56-c2465b71a2da",
+    "ts": "2026-12-10T03:19:59.509Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "a172ada8-5c95-a45b-a40d-0b226054293a",
+    "ts": "2026-12-10T03:19:58.379Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
     "id": "554b3285-2eeb-88ae-be14-2653cdb8f793",
     "ts": "2026-12-10T03:19:16.763Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "56d25260-58bd-7a5f-b604-1ab59b38ed94",
-    "ts": "2026-12-09T08:32:59.472Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "5b9142b3-f80e-dfdd-cb0e-4b04a0d5e587",
-    "ts": "2026-12-09T08:32:42.652Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Minuit, chrétiens"
-  },
-  {
-    "id": "76e028b8-0068-d318-03f5-a5d0d83c3be6",
-    "ts": "2026-12-09T08:31:08.516Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "98e46146-30da-c90e-ab4d-9ea18ee81778",
-    "ts": "2026-12-09T08:30:18.815Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "f9635660-3551-86bf-d84b-ccdcd5500a94",
-    "ts": "2026-12-09T08:29:24.530Z",
-    "ch": "lestubesfranco",
-    "artists": "Images",
-    "title": "Les demons de minuit (1987)"
-  },
-  {
-    "id": "ad2f6b5f-f5be-558e-6f61-881f87923c29",
-    "ts": "2026-12-09T08:27:16.062Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
   }
 ]
