@@ -1,5 +1,33 @@
 [
   {
+    "id": "bdcf227c-9d97-3ed5-8771-7f8cd53f6fa5",
+    "ts": "2026-12-10T20:13:24.123Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "a671625f-c591-1fa8-49c1-f79024f4f09d",
+    "ts": "2026-12-10T20:13:21.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
+    "id": "f164f5c1-7939-29d8-d3a0-b3d74629390b",
+    "ts": "2026-12-10T20:12:41.618Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Six Pieds Sur Terre (1990)"
+  },
+  {
+    "id": "71e06fc0-0b5d-2805-1340-0cf8f3282699",
+    "ts": "2026-12-10T20:10:57.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "Coup de coeur (1988)"
+  },
+  {
     "id": "f121b93e-b6bf-5e2e-edf5-0361b748a75f",
     "ts": "2026-12-10T20:09:56.542Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Francis Bedard",
     "title": "Comme on veut"
-  },
-  {
-    "id": "f6508656-7e52-f3aa-eca0-7d0a1cd9961b",
-    "ts": "2026-12-10T01:22:34.566Z",
-    "ch": "attitudefranco",
-    "artists": "Alphonse Bisaillon",
-    "title": "l'avenir et moi"
-  },
-  {
-    "id": "16fbde48-1b01-bc87-24b2-111531ff4098",
-    "ts": "2026-12-10T01:20:51.486Z",
-    "ch": "influencefranco",
-    "artists": "Aaricia",
-    "title": "Tout va bien"
-  },
-  {
-    "id": "968d179b-8efe-ae50-436a-e664582c2afe",
-    "ts": "2026-12-10T01:20:08.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "0bfd8159-f149-7713-8ca8-1fa53441c3df",
-    "ts": "2026-12-10T01:19:00.884Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
