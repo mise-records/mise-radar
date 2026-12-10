@@ -1,5 +1,33 @@
 [
   {
+    "id": "962640e5-becb-980b-58ed-e4c70858ab0c",
+    "ts": "2026-12-10T06:13:18.970Z",
+    "ch": "attitudefranco",
+    "artists": "Guillaume Leclerc",
+    "title": "Neuf point cinq"
+  },
+  {
+    "id": "9e3f0c6d-64ad-9e5a-251b-28184d52f95e",
+    "ts": "2026-12-10T06:13:12.421Z",
+    "ch": "influencefranco",
+    "artists": "BB PUMA",
+    "title": "Intoxicated"
+  },
+  {
+    "id": "cf11e9b2-1312-560a-a6ad-38577810be90",
+    "ts": "2026-12-10T06:11:26.893Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "a6b066dd-120f-e021-d9f0-52bd27861935",
+    "ts": "2026-12-10T06:10:05.038Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "2d15f450-1aa2-b9d9-29a6-194ead88706b",
     "ts": "2026-12-10T06:09:17.838Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "THA DUNDUNZ INFAMOUS",
     "title": "Navette"
-  },
-  {
-    "id": "0efcd484-3acc-3466-4fa6-ae6166f49fda",
-    "ts": "2026-12-09T11:18:08.504Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "68b8ff0a-dbb2-3874-ab88-1b431b061a8b",
-    "ts": "2026-12-09T11:15:19.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "375b767b-059f-b857-ee3f-caae5b71c2ae",
-    "ts": "2026-12-09T11:14:37.127Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "d2200d0e-7807-db83-edab-892d67777476",
-    "ts": "2026-12-09T11:13:48.923Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Pour toi (1998)"
   }
 ]
