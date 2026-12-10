@@ -1,5 +1,47 @@
 [
   {
+    "id": "578f4187-1f38-15a1-ffb9-a181bbd8d705",
+    "ts": "2026-12-10T08:14:20.253Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "29675de3-4581-0769-37ae-3f070f2d2ad9",
+    "ts": "2026-12-10T08:13:38.511Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "f2f90cfa-1ba9-642f-5422-5b555cedb64a",
+    "ts": "2026-12-10T08:11:57.725Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "80735fe4-535c-a9a0-0585-21bf76c66eff",
+    "ts": "2026-12-10T08:10:50.427Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "This Is My Life"
+  },
+  {
+    "id": "418ff7c0-a443-011f-0f2d-11b06b9cb226",
+    "ts": "2026-12-10T08:10:45.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Comme j'ai toujours envie d'aimer"
+  },
+  {
+    "id": "6bec6bcb-c3a2-1ff2-882c-15da619f1918",
+    "ts": "2026-12-10T08:09:15.258Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Coup de foudre"
+  },
+  {
     "id": "62ca96cc-930b-29d2-c07c-318eece3bbd8",
     "ts": "2026-12-10T08:06:00.216Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sylvain Lelievre",
     "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "42e031be-9738-9ffd-2f66-3ae5b72bad30",
-    "ts": "2026-12-09T13:23:15.118Z",
-    "ch": "attitudefranco",
-    "artists": "Reney Ray",
-    "title": "Go Crazy"
-  },
-  {
-    "id": "fb892cfd-3813-e577-66ec-bbfe6d492bcf",
-    "ts": "2026-12-09T13:22:49.651Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "166aede8-e06c-c73b-87ad-3172b6cfc5c9",
-    "ts": "2026-12-09T13:21:06.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Ester",
-    "title": "Oui, je l'adore (1989)"
-  },
-  {
-    "id": "5cf3309e-02d7-6eff-3f0c-f87570b1007d",
-    "ts": "2026-12-09T13:20:19.057Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "1e1b4c51-b73e-03fb-5b20-8351a45cb45f",
-    "ts": "2026-12-09T13:19:06.071Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "76aeb963-5533-863d-098d-c57fdd33b8c8",
-    "ts": "2026-12-09T13:17:10.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
   }
 ]
