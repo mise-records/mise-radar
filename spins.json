@@ -1,5 +1,47 @@
 [
   {
+    "id": "609270a7-2743-9e32-83d2-6b9f6da2e0aa",
+    "ts": "2026-12-10T20:58:04.541Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "f1d309ae-a5e7-e229-6bc4-eae026b0b8ff",
+    "ts": "2026-12-10T20:57:37.091Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Transfusion"
+  },
+  {
+    "id": "8f07c298-c4cb-1e9c-f145-0ecbb331faa2",
+    "ts": "2026-12-10T20:57:21.912Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Madone"
+  },
+  {
+    "id": "07a86a33-d6e6-7178-a3f3-e88aae95efac",
+    "ts": "2026-12-10T20:55:00.883Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "315eb993-62f8-960f-8748-6332d6c3eba1",
+    "ts": "2026-12-10T20:54:49.948Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "1a2a5fad-1759-38ab-3c8c-607b8dca6670",
+    "ts": "2026-12-10T20:54:28.356Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
     "id": "c00d37fa-e3ef-51ce-1f66-c97381c98888",
     "ts": "2026-12-10T20:51:43.115Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claude Begin et Lysandre Nadeau",
     "title": "Parenthese"
-  },
-  {
-    "id": "96fc7e91-c19c-3d4d-2695-219a45778885",
-    "ts": "2026-12-10T02:14:14.246Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "J’arrive à la ville"
-  },
-  {
-    "id": "51f5401c-a000-41bc-9e13-0e9a52fc2932",
-    "ts": "2026-12-10T02:12:09.949Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Dommages"
-  },
-  {
-    "id": "029c2b28-ff2c-626f-d68e-1af622359db1",
-    "ts": "2026-12-10T02:10:44.214Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Piscine hors terre"
-  },
-  {
-    "id": "d6dbcf3b-f908-0f13-c30d-dab5a7928429",
-    "ts": "2026-12-10T02:08:56.517Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Pas Prevu"
-  },
-  {
-    "id": "05af0d6c-9939-cd4b-0eec-4a310e065140",
-    "ts": "2026-12-10T02:08:10.070Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "0b73442d-7647-0db2-5974-96660b2c66e7",
-    "ts": "2026-12-10T02:06:54.971Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
   }
 ]
