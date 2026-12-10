@@ -1,5 +1,47 @@
 [
   {
+    "id": "0660b67c-0f09-0d25-2d83-1ee9342c2d5b",
+    "ts": "2026-12-10T01:24:36.016Z",
+    "ch": "lestubesfranco",
+    "artists": "M",
+    "title": "Qui de nous deux"
+  },
+  {
+    "id": "b5bacaca-bb19-be0c-c5bb-11233f9fd8b4",
+    "ts": "2026-12-10T01:23:48.220Z",
+    "ch": "influencefranco",
+    "artists": "Francis Bedard",
+    "title": "Comme on veut"
+  },
+  {
+    "id": "f6508656-7e52-f3aa-eca0-7d0a1cd9961b",
+    "ts": "2026-12-10T01:22:34.566Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "16fbde48-1b01-bc87-24b2-111531ff4098",
+    "ts": "2026-12-10T01:20:51.486Z",
+    "ch": "influencefranco",
+    "artists": "Aaricia",
+    "title": "Tout va bien"
+  },
+  {
+    "id": "968d179b-8efe-ae50-436a-e664582c2afe",
+    "ts": "2026-12-10T01:20:08.097Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "0bfd8159-f149-7713-8ca8-1fa53441c3df",
+    "ts": "2026-12-10T01:19:00.884Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "6c3bd49b-4a52-118d-5218-cbde151f77fd",
     "ts": "2026-12-10T01:17:37.778Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Érika Zarya",
     "title": "When I'm Gone"
-  },
-  {
-    "id": "5c9864b0-2f6d-b487-ff4f-96c876c8693d",
-    "ts": "2026-12-09T06:33:19.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "f70c1c49-20d0-5789-860d-145583991442",
-    "ts": "2026-12-09T06:31:21.930Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "Mourir j’aime trop ca"
-  },
-  {
-    "id": "90ee6179-7303-44a2-09cb-44916a4fe675",
-    "ts": "2026-12-09T06:30:29.877Z",
-    "ch": "influencefranco",
-    "artists": "Marieme & Souldia",
-    "title": "Bruler les ponts"
-  },
-  {
-    "id": "3ea1bd89-6e62-dd7c-ab6e-2f7f1fc10ba3",
-    "ts": "2026-12-09T06:29:48.221Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "d54620e6-3d80-6acf-f5a7-9f70e38ece4e",
-    "ts": "2026-12-09T06:27:55.840Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "21d141fa-f99f-e790-a755-88a61bb1fe03",
-    "ts": "2026-12-09T06:27:35.689Z",
-    "ch": "attitudefranco",
-    "artists": "Le College d'ingenierie a l'oeil",
-    "title": "Un sequoia de l'Ohio"
   }
 ]
