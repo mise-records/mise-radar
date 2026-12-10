@@ -1,5 +1,33 @@
 [
   {
+    "id": "3196d69e-0d5f-fc31-f857-3e545c204857",
+    "ts": "2026-12-10T05:02:50.001Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
+    "id": "4e9d1d53-edd6-27e2-367a-674649f0d490",
+    "ts": "2026-12-10T05:02:46.051Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "96bdde1c-e0b6-9b05-7f89-95c4af16f112",
+    "ts": "2026-12-10T05:01:20.411Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "93850030-7c50-7790-c73d-13dbc907110b",
+    "ts": "2026-12-10T05:00:03.242Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Jusque-la"
+  },
+  {
     "id": "9c4773f9-bfae-d1f5-f9f2-39df2eeab73a",
     "ts": "2026-12-10T04:59:02.470Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "9af39f61-8a47-97e3-bff8-81e92cba64d1",
-    "ts": "2026-12-09T10:08:53.296Z",
-    "ch": "lestubesfranco",
-    "artists": "Kathleen",
-    "title": "Ou aller (1991)"
-  },
-  {
-    "id": "02db1c0c-54fe-7805-ef48-9d0b116ddd30",
-    "ts": "2026-12-09T10:08:11.891Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Calfeutrer les failles (2013)"
-  },
-  {
-    "id": "6e77125f-195a-572e-411d-029cf29d9eae",
-    "ts": "2026-12-09T10:07:00.628Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "b679e64c-9636-70c0-4bb7-5946ea57a803",
-    "ts": "2026-12-09T10:05:06.836Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Pres de toi (2009)"
   }
 ]
