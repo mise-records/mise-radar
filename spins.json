@@ -1,5 +1,47 @@
 [
   {
+    "id": "77f71eb0-bb26-3d3c-3508-21f2f6000b07",
+    "ts": "2026-12-10T09:44:39.792Z",
+    "ch": "influencefranco",
+    "artists": "Zagata & Rymz",
+    "title": "Legendes"
+  },
+  {
+    "id": "e4b2144c-5223-9c25-c226-9ae04311122d",
+    "ts": "2026-12-10T09:42:56.706Z",
+    "ch": "lestubesfranco",
+    "artists": "La Patere Rose",
+    "title": "Decapote (2010)"
+  },
+  {
+    "id": "f01d4635-73be-5bf2-8349-b34cc9fd9892",
+    "ts": "2026-12-10T09:41:58.110Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Hélie",
+    "title": "Tendresse et bienveillance"
+  },
+  {
+    "id": "51fb8c0d-d936-94c9-2e22-b08b695dc7f2",
+    "ts": "2026-12-10T09:41:04.889Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
+    "id": "a2ba8976-dee8-c65a-5871-457f537c1af7",
+    "ts": "2026-12-10T09:39:02.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
+    "id": "8c03a008-2567-27ae-cf2e-fa670f63098d",
+    "ts": "2026-12-10T09:38:51.394Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "73b727dd-f1a4-49a8-5a6a-f7b08f345cca",
     "ts": "2026-12-10T09:36:34.476Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rick Pagano",
     "title": "Revenir"
-  },
-  {
-    "id": "daf80a36-f294-63ea-910e-8c65e3779d8e",
-    "ts": "2026-12-09T14:52:07.674Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "bbf2fd2d-1b8b-22a7-9bac-9f60f5f539fd",
-    "ts": "2026-12-09T14:50:29.700Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "852c1336-71da-ebfc-ffef-221c0ac3ddae",
-    "ts": "2026-12-09T14:49:01.600Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "6222f668-823c-a37d-08b1-d8a4a8b13811",
-    "ts": "2026-12-09T14:48:33.894Z",
-    "ch": "attitudefranco",
-    "artists": "Barbara Pravi",
-    "title": "Où es-tu ? (Version alternative)"
-  },
-  {
-    "id": "0d484ee5-dde3-7bb1-6f9e-d8c16482a323",
-    "ts": "2026-12-09T14:47:29.735Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "159ae3a4-da7c-8784-4e44-ee81e0f200fc",
-    "ts": "2026-12-09T14:45:19.051Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
   }
 ]
