@@ -1,5 +1,40 @@
 [
   {
+    "id": "712f4aa2-b42a-7f02-d9c8-74fef4f68b71",
+    "ts": "2026-12-10T05:09:27.858Z",
+    "ch": "attitudefranco",
+    "artists": "StJean68",
+    "title": "STOIQUE"
+  },
+  {
+    "id": "98a30922-4787-139c-e425-22f4271e5d21",
+    "ts": "2026-12-10T05:08:52.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "243cfab1-6abd-a65b-bd7b-5cbfca11d5d3",
+    "ts": "2026-12-10T05:06:40.661Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Rien pour rien"
+  },
+  {
+    "id": "198e8b91-cd34-36a8-fc9e-5ea8633fa894",
+    "ts": "2026-12-10T05:05:54.776Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Oh Mon Cheri ( 2008)"
+  },
+  {
+    "id": "ce10601c-397d-4d44-8778-5f93879d1c91",
+    "ts": "2026-12-10T05:04:42.024Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
     "id": "3196d69e-0d5f-fc31-f857-3e545c204857",
     "ts": "2026-12-10T05:02:50.001Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "Amalgame (1999)"
-  },
-  {
-    "id": "b5582444-16b2-4d76-136f-3fb7a7892456",
-    "ts": "2026-12-09T10:15:12.287Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
-  },
-  {
-    "id": "66751c57-1beb-3767-96c8-99198a75d260",
-    "ts": "2026-12-09T10:14:39.449Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "fd8c4062-6d00-6a4e-3fb3-f66c3fedb9f4",
-    "ts": "2026-12-09T10:12:33.338Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "9731668b-6c9b-7d5b-fcdb-fc65e7a672f7",
-    "ts": "2026-12-09T10:12:31.970Z",
-    "ch": "attitudefranco",
-    "artists": "Mat Vezio",
-    "title": "Caroline"
-  },
-  {
-    "id": "1852c57f-2299-eb30-e41a-1e3f0bacb774",
-    "ts": "2026-12-09T10:10:56.417Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
