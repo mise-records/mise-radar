@@ -1,5 +1,26 @@
 [
   {
+    "id": "daddee0b-9fc4-baef-674f-8238f67b0ae5",
+    "ts": "2026-12-10T22:57:56.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "446f0ce5-e2d5-d2c3-6adb-d2f0b5f7ee31",
+    "ts": "2026-12-10T22:57:20.612Z",
+    "ch": "attitudefranco",
+    "artists": "Elo",
+    "title": "Mais n'oublie pas"
+  },
+  {
+    "id": "8d629d52-de79-9aa0-1b01-f6dd151714c8",
+    "ts": "2026-12-10T22:56:39.685Z",
+    "ch": "influencefranco",
+    "artists": "Gael Faye",
+    "title": "Respire"
+  },
+  {
     "id": "ede8b531-1aea-ba36-680d-c81a93bf2edc",
     "ts": "2026-12-10T22:53:53.560Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rouge Pompier",
     "title": "Vendredi"
-  },
-  {
-    "id": "55c74fc4-46dc-b242-2040-71c4533ae052",
-    "ts": "2026-12-10T04:11:36.348Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "5871778b-4ee9-3e42-b8a6-32858867dc72",
-    "ts": "2026-12-10T04:09:28.911Z",
-    "ch": "influencefranco",
-    "artists": "Marlogang",
-    "title": "Carree"
-  },
-  {
-    "id": "460b5fe3-83fe-5df8-8efe-552ed9336139",
-    "ts": "2026-12-10T04:09:08.920Z",
-    "ch": "attitudefranco",
-    "artists": "Baptiste Sartoria",
-    "title": "L'amour ose"
   }
 ]
