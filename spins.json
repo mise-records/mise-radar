@@ -1,5 +1,26 @@
 [
   {
+    "id": "ddbc13a5-2969-5b4b-4f4e-4012844471cf",
+    "ts": "2026-12-10T12:29:24.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Bamboula (2012)"
+  },
+  {
+    "id": "fdddcba1-26f3-6af5-885c-82fafa3d1bc2",
+    "ts": "2026-12-10T12:28:19.946Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "ec4a9fc1-d049-6703-c4b8-d76889702552",
+    "ts": "2026-12-10T12:27:59.006Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "f51f513f-8704-806e-2ee2-d486649379fc",
     "ts": "2026-12-10T12:27:03.129Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "5058feb3-6bcc-f700-edcf-a62af0a367eb",
-    "ts": "2026-12-09T17:42:36.857Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "92c47ed3-8d1b-6130-1bec-96821d011f41",
-    "ts": "2026-12-09T17:41:18.621Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "5db6c0cd-a885-d4af-bba2-cfeab028fee4",
-    "ts": "2026-12-09T17:40:13.615Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
   }
 ]
