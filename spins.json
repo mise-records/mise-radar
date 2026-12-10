@@ -1,5 +1,47 @@
 [
   {
+    "id": "b3a84366-1584-ae5a-7858-06edccb5b39f",
+    "ts": "2026-12-10T13:09:56.608Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Viens qu'on se fatigue"
+  },
+  {
+    "id": "3a1f8283-14ba-5739-e7aa-c4bf9c9b7b8d",
+    "ts": "2026-12-10T13:08:56.675Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "d9437b12-5549-98a6-e2b6-43266ebb80fa",
+    "ts": "2026-12-10T13:06:53.489Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "97f12328-4987-da96-2629-a4fe3e6e07a3",
+    "ts": "2026-12-10T13:05:53.080Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "556d182a-991a-9f36-bcfb-d5a1d234063e",
+    "ts": "2026-12-10T13:05:33.400Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "31903345-a774-4116-5c24-af508b1ad8b8",
+    "ts": "2026-12-10T13:04:08.151Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
     "id": "a71ba1d9-0c31-898e-2603-6ac7022b287d",
     "ts": "2026-12-10T13:02:07.929Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Le Gicko",
     "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "fe1bac7c-58ad-6632-4d04-dbc6331ca33b",
-    "ts": "2026-12-09T18:19:23.883Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
-  },
-  {
-    "id": "d2a0ed9f-e3a7-a849-3d72-3c6f680b1c9d",
-    "ts": "2026-12-09T18:18:22.262Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "3082fa4b-7138-dbab-3288-e714464acf09",
-    "ts": "2026-12-09T18:17:30.435Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "5030f433-6c8c-df04-ce41-da977a5335ea",
-    "ts": "2026-12-09T18:15:43.752Z",
-    "ch": "attitudefranco",
-    "artists": "Vermeil",
-    "title": "Cuticules"
-  },
-  {
-    "id": "98580d3f-9a29-8eb0-7f14-85871917fced",
-    "ts": "2026-12-09T18:14:23.021Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "8dd51a22-6f04-fff1-e159-5129fc663e53",
-    "ts": "2026-12-09T18:14:22.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
   }
 ]
