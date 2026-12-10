@@ -1,5 +1,26 @@
 [
   {
+    "id": "396e16bf-1537-c7f9-4d1b-2362d496798f",
+    "ts": "2026-12-10T04:33:09.984Z",
+    "ch": "attitudefranco",
+    "artists": "Armoire",
+    "title": "C'est de ma faute"
+  },
+  {
+    "id": "51ad36a8-16a5-e420-ca28-9251ad5d138a",
+    "ts": "2026-12-10T04:32:49.442Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "40206560-5642-6ba4-96ca-90f3742992d3",
+    "ts": "2026-12-10T04:32:21.690Z",
+    "ch": "influencefranco",
+    "artists": "Nomadic Massive",
+    "title": "Nou La"
+  },
+  {
     "id": "c114056e-253b-7311-9ddd-c0034f936310",
     "ts": "2026-12-10T04:29:27.925Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Nikki Yanofsky",
     "title": "Big Mouth (version Française)"
-  },
-  {
-    "id": "32937c96-426e-e382-02a7-e000e7660263",
-    "ts": "2026-12-09T09:40:02.908Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "320af69d-3a98-a42e-2ef4-179c75e050cb",
-    "ts": "2026-12-09T09:39:53.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "74a6b5dc-516a-81fe-866c-e76139284a01",
-    "ts": "2026-12-09T09:38:04.390Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
   }
 ]
