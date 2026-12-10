@@ -1,5 +1,33 @@
 [
   {
+    "id": "daf4a772-7fa1-8fb5-39b2-dd5cde2723b6",
+    "ts": "2026-12-10T11:02:05.868Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Copines"
+  },
+  {
+    "id": "58db72fa-07b4-6d44-6c0c-e7782627fbc9",
+    "ts": "2026-12-10T11:01:24.264Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "bad950e9-12cf-19d6-5f5c-c8b442dc81d4",
+    "ts": "2026-12-10T11:01:14.567Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "87368ae7-143c-596b-653b-360599f8fc4e",
+    "ts": "2026-12-10T10:59:58.811Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "aae405d0-4467-4918-ee6b-f9105c26a245",
     "ts": "2026-12-10T10:59:01.161Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Éric Dion",
     "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "af982f74-39d7-33df-4125-f5556eb905a9",
-    "ts": "2026-12-09T16:13:31.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain",
-    "title": "Les gentils, les mechants"
-  },
-  {
-    "id": "3bc9178c-bb68-ccd6-3d05-891c3b3d6c1f",
-    "ts": "2026-12-09T16:12:48.803Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "357d2936-0b5b-cc55-14ec-5e00126fea41",
-    "ts": "2026-12-09T16:11:59.210Z",
-    "ch": "attitudefranco",
-    "artists": "Kéö",
-    "title": "Monopoly"
-  },
-  {
-    "id": "5d066205-ef7a-6412-76ca-ebef5cdbd5da",
-    "ts": "2026-12-09T16:10:06.918Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
   }
 ]
