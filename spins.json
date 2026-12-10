@@ -1,5 +1,33 @@
 [
   {
+    "id": "5972f804-4e43-1815-ce6b-2257b67433c2",
+    "ts": "2026-12-10T05:12:57.711Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Aureole"
+  },
+  {
+    "id": "beb99a64-ed38-e46b-d04c-9e3062901a8d",
+    "ts": "2026-12-10T05:12:29.959Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Dion",
+    "title": "Psychanalyse"
+  },
+  {
+    "id": "0d3576c3-15c9-4428-820d-20da37155f35",
+    "ts": "2026-12-10T05:11:49.650Z",
+    "ch": "lestubesfranco",
+    "artists": "3 Gars su'l sofa",
+    "title": "Valérie Proulx"
+  },
+  {
+    "id": "e298b159-e46a-d681-c5bd-f1f117e5e055",
+    "ts": "2026-12-10T05:09:44.708Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "712f4aa2-b42a-7f02-d9c8-74fef4f68b71",
     "ts": "2026-12-10T05:09:27.858Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ariane Roy",
     "title": "Agneau"
-  },
-  {
-    "id": "61b37c2c-c8f6-97ce-d720-8ca9b200c9a8",
-    "ts": "2026-12-09T10:20:00.602Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "6c59ba73-d25f-fba6-56ad-a76edebd88e6",
-    "ts": "2026-12-09T10:18:03.363Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "1bcceec6-0750-5509-af32-341a3fd5a748",
-    "ts": "2026-12-09T10:16:59.576Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "34f1723f-4da6-be1d-669e-d647e8d91684",
-    "ts": "2026-12-09T10:15:37.543Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
   }
 ]
