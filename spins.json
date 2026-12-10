@@ -1,5 +1,40 @@
 [
   {
+    "id": "425a68c4-65ee-94b7-ab54-92b6826bdf92",
+    "ts": "2026-12-10T12:03:48.660Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "660cf6cb-0247-ffc9-066a-5e1196554dff",
+    "ts": "2026-12-10T12:03:06.476Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "ae5ac7ed-d3a2-bfa9-b954-2776ea953407",
+    "ts": "2026-12-10T12:01:25.186Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "22a9962c-67dc-a708-0af8-690930a6af3c",
+    "ts": "2026-12-10T12:00:47.249Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "dc2944bb-ee6f-ff4d-6867-ce82159d8840",
+    "ts": "2026-12-10T12:00:42.601Z",
+    "ch": "influencefranco",
+    "artists": "Les BB",
+    "title": "J'ai vu maman embrasser (1993)"
+  },
+  {
     "id": "dd0130fc-48fa-b9e7-6de4-60f7d2a01c09",
     "ts": "2026-12-10T11:57:44.575Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "8a8714d3-ec1b-80e4-c9eb-48be56de7af0",
-    "ts": "2026-12-09T17:18:11.149Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "303addf7-e718-b4ac-c356-b2e967f5904f",
-    "ts": "2026-12-09T17:15:33.124Z",
-    "ch": "attitudefranco",
-    "artists": "Raphael Butler",
-    "title": "Roadtrip"
-  },
-  {
-    "id": "3b67fb6e-7115-6087-cab4-1759d8e01e9a",
-    "ts": "2026-12-09T17:15:30.569Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "f25c2633-1375-5db9-f3b2-5465c0cfa12a",
-    "ts": "2026-12-09T17:14:54.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tirez Pas Sur L'Ambulance"
-  },
-  {
-    "id": "e7ce54be-8b5c-9e42-cfa2-718a985e0ce4",
-    "ts": "2026-12-09T17:12:20.026Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
   }
 ]
