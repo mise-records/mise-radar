@@ -1,5 +1,47 @@
 [
   {
+    "id": "f121b93e-b6bf-5e2e-edf5-0361b748a75f",
+    "ts": "2026-12-10T20:09:56.542Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "68d97794-c6d1-06f6-fea2-65cbdecff646",
+    "ts": "2026-12-10T20:07:51.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "9584e678-eb4c-4428-530a-8439e436f8b0",
+    "ts": "2026-12-10T20:07:29.223Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "aab19f3b-348f-8f25-805f-266e00565344",
+    "ts": "2026-12-10T20:07:19.586Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Betta Lemme",
+    "title": "Dance With the Sun (Ole Ole)"
+  },
+  {
+    "id": "2e91de0f-ba98-edc8-0398-161316db73ec",
+    "ts": "2026-12-10T20:04:32.561Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Tizzo & Le Ice",
+    "title": "Discontinué (feat. Peeda)"
+  },
+  {
+    "id": "41e19844-eef0-f907-2de4-8ac3b56f4be8",
+    "ts": "2026-12-10T20:04:22.498Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "f8577a01-d01b-e31c-bc8f-a1375a943a59",
     "ts": "2026-12-10T20:03:56.469Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "6c3bd49b-4a52-118d-5218-cbde151f77fd",
-    "ts": "2026-12-10T01:17:37.778Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pitou"
-  },
-  {
-    "id": "47da098e-ca16-b4da-2ea7-501aa5c99664",
-    "ts": "2026-12-10T01:16:12.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "af3231a7-fbc2-e1db-5033-65df82caf13b",
-    "ts": "2026-12-10T01:16:06.597Z",
-    "ch": "attitudefranco",
-    "artists": "Baie",
-    "title": "Awaille"
-  },
-  {
-    "id": "efc0bcde-06bf-c7bd-ab18-bbd433876327",
-    "ts": "2026-12-10T01:15:15.666Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Dans mon mind"
-  },
-  {
-    "id": "d4be8059-cda0-1557-2b91-0740e7b7a74e",
-    "ts": "2026-12-10T01:13:14.817Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Everyday"
-  },
-  {
-    "id": "2b0e963f-57a0-190f-1f84-826d0833ffac",
-    "ts": "2026-12-10T01:12:25.261Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
   }
 ]
