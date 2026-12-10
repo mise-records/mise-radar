@@ -1,5 +1,26 @@
 [
   {
+    "id": "fbb51351-c6e1-0c83-0a0b-b3d2c2d7120d",
+    "ts": "2026-12-10T13:13:55.837Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "5e6a353a-4e36-b6ae-733a-857a6c8f68a4",
+    "ts": "2026-12-10T13:12:37.665Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "f7d16611-0c43-84dc-4990-07e4cdfb96ef",
+    "ts": "2026-12-10T13:11:03.398Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
     "id": "b3a84366-1584-ae5a-7858-06edccb5b39f",
     "ts": "2026-12-10T13:09:56.608Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Encore Malade",
     "title": "Claudia"
-  },
-  {
-    "id": "16e97c83-2ba1-c2dd-6baa-862ef0cc9e8a",
-    "ts": "2026-12-09T18:22:29.929Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "f4279893-618f-c971-836e-5915e5a3c91f",
-    "ts": "2026-12-09T18:21:14.413Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "f46a6dc2-480f-d152-3fa7-39fd4e0465b9",
-    "ts": "2026-12-09T18:19:48.903Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
   }
 ]
