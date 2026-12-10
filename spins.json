@@ -1,5 +1,40 @@
 [
   {
+    "id": "f3685a61-7046-2a84-3892-43c7cf7d5c48",
+    "ts": "2026-12-10T18:38:43.210Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "63fd2e3d-09cf-bc1d-5266-60b65d0e4fab",
+    "ts": "2026-12-10T18:37:29.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
+    "id": "289d373f-5263-8cfa-f5c6-3ce3e171082a",
+    "ts": "2026-12-10T18:37:21.348Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Je m'en Christmas"
+  },
+  {
+    "id": "74863bf4-f89e-9b47-5495-5238a8817973",
+    "ts": "2026-12-10T18:35:13.689Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "b3e77596-4fb4-3b9f-19fd-9ca719cdd400",
+    "ts": "2026-12-10T18:34:41.487Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "J'ai la tete en gigue (1977)"
+  },
+  {
     "id": "7ff38c6c-3a5c-2910-dac5-d7498dc97e8d",
     "ts": "2026-12-10T18:32:17.485Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dumas",
     "title": "Le bonheur"
-  },
-  {
-    "id": "fbf65e80-c354-a1d8-0d33-457c14ac36dd",
-    "ts": "2026-12-09T23:46:44.171Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "8969d4a1-2db0-5b70-d8ae-cb65f7b9b415",
-    "ts": "2026-12-09T23:45:07.258Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "a9195564-27dc-1b0f-868f-b36e33a55557",
-    "ts": "2026-12-09T23:45:04.398Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Magouilleux"
-  },
-  {
-    "id": "020a2e68-ec7e-be87-c481-d1ae3384e8f0",
-    "ts": "2026-12-09T23:42:29.253Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "88f1b580-8fda-c2b6-cf48-f90625c1af22",
-    "ts": "2026-12-09T23:42:09.332Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
