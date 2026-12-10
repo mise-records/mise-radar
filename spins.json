@@ -1,5 +1,47 @@
 [
   {
+    "id": "d9e5835f-1d75-a737-1b4a-8c72fdb4607b",
+    "ts": "2026-12-10T10:44:27.008Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Umami"
+  },
+  {
+    "id": "acd98567-289a-caeb-8a22-c29b71b01677",
+    "ts": "2026-12-10T10:44:21.427Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "Homme Autonome (2009)"
+  },
+  {
+    "id": "ad0a8126-2bde-f5f0-fe8b-8daa1faf65fc",
+    "ts": "2026-12-10T10:43:44.115Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "On est toute pareils (feat. King Melrose, Marc Dupré)"
+  },
+  {
+    "id": "ece2fe0f-4572-a6fe-eae9-f56eb1e1c4db",
+    "ts": "2026-12-10T10:41:08.178Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
+    "id": "35354f94-c61a-57fb-d875-e0cf8dbd9b06",
+    "ts": "2026-12-10T10:40:45.861Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "34af200b-356a-ad79-f14c-be1c232ee045",
+    "ts": "2026-12-10T10:40:34.950Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
     "id": "203a004b-d0e0-049e-8037-7c982fd0ff63",
     "ts": "2026-12-10T10:38:46.750Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "4486d6a9-f3d4-20f3-f794-3334acdce9a7",
-    "ts": "2026-12-09T15:55:18.285Z",
-    "ch": "influencefranco",
-    "artists": "King Fali",
-    "title": "T'as Capté ? (feat. Shreez)"
-  },
-  {
-    "id": "89908624-2832-889f-addf-37e1a8bd1c36",
-    "ts": "2026-12-09T15:54:12.116Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "0fcd0040-9628-c48e-f90e-385f5284ac7e",
-    "ts": "2026-12-09T15:52:54.598Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "d98533db-007b-8222-0b3d-78b93b9ee61c",
-    "ts": "2026-12-09T15:50:49.269Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "310e8809-2b24-d9be-5e48-a5e111ae9c39",
-    "ts": "2026-12-09T15:50:40.864Z",
-    "ch": "attitudefranco",
-    "artists": "Orloge Simard",
-    "title": "Casino"
-  },
-  {
-    "id": "a5acede4-e6ea-ab47-5393-e825831b01c6",
-    "ts": "2026-12-09T15:49:09.273Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
