@@ -1,5 +1,33 @@
 [
   {
+    "id": "0c5039e3-a233-0411-e40a-5dc9bf04ac7f",
+    "ts": "2026-12-10T12:53:23.604Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "055ee8fe-e1e2-a30d-14e8-74f204c64d56",
+    "ts": "2026-12-10T12:53:17.100Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (CRi Remix) (2016)"
+  },
+  {
+    "id": "d8907a18-1c15-e810-50a8-e3c8a48277c9",
+    "ts": "2026-12-10T12:51:26.981Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "87756486-9ec0-f5f5-0e8e-37839bbfdb90",
+    "ts": "2026-12-10T12:50:24.328Z",
+    "ch": "attitudefranco",
+    "artists": "Major-Moran",
+    "title": "La coda"
+  },
+  {
     "id": "4323e2d1-f7ef-1852-56fb-10d70c3ae9d4",
     "ts": "2026-12-10T12:49:21.241Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "K'maro",
     "title": "Femme like u (2004)"
-  },
-  {
-    "id": "65036023-5c91-d166-60d0-cb05de92d37e",
-    "ts": "2026-12-09T18:06:11.238Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "e5c54aa7-bece-e53b-dcfe-581f6f760d43",
-    "ts": "2026-12-09T18:03:43.018Z",
-    "ch": "influencefranco",
-    "artists": "Kristine St-Pierre et Justin Lacroix",
-    "title": "Ma commande de Noel"
-  },
-  {
-    "id": "7225656f-fb54-3e05-5901-e550f4966fe4",
-    "ts": "2026-12-09T18:03:17.433Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "a290f0aa-d554-eacd-b929-26aa89e0fc52",
-    "ts": "2026-12-09T18:02:51.144Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
   }
 ]
