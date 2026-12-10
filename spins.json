@@ -1,5 +1,68 @@
 [
   {
+    "id": "06b169a8-6a8d-6a34-c7d7-b78f186b7543",
+    "ts": "2026-12-10T19:28:23.471Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca & Dix-Iple Deca",
+    "title": "So Petty (feat. D-Baby)"
+  },
+  {
+    "id": "c7869bb3-94c1-38e3-06e9-87644cf2ab2b",
+    "ts": "2026-12-10T19:28:19.226Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "b43ca432-e7bf-321d-a3d0-aca3e0b0f45d",
+    "ts": "2026-12-10T19:25:50.783Z",
+    "ch": "influencefranco",
+    "artists": "Après Tout",
+    "title": "On fera briller le ciel"
+  },
+  {
+    "id": "c8ad0aa5-1e3c-ea9c-1c68-e164e9ed4018",
+    "ts": "2026-12-10T19:25:27.996Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Domino"
+  },
+  {
+    "id": "94ef83bf-d7e3-8b4d-122d-43bc136aec98",
+    "ts": "2026-12-10T19:23:47.800Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "99af167f-b30c-45fb-159a-6937c068a6c5",
+    "ts": "2026-12-10T19:23:28.085Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
+    "id": "49b07e35-79e4-c3cc-e9a9-12b0ae0ec4af",
+    "ts": "2026-12-10T19:21:54.534Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "18aa850f-5bb6-a6d6-1126-3672a74d71bc",
+    "ts": "2026-12-10T19:20:48.960Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "bd4265d3-8069-353d-ca16-78dedce791bb",
+    "ts": "2026-12-10T19:20:36.794Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "449b6ca5-b238-960a-393e-867be1f988f3",
     "ts": "2026-12-10T19:19:26.345Z",
     "ch": "attitudefranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "03c53334-e46a-d756-ad7a-91dbe6e91674",
-    "ts": "2026-12-10T00:40:24.738Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "6ed3902c-4361-1d71-a02d-2ae3319531c2",
-    "ts": "2026-12-10T00:37:57.471Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "4a9fd772-179d-e9e5-617c-3a173de66e21",
-    "ts": "2026-12-10T00:37:15.427Z",
-    "ch": "attitudefranco",
-    "artists": "Jill Barber",
-    "title": "Vous etes mechant, M. Grinch"
-  },
-  {
-    "id": "0b80c0a1-a5b4-917c-5d1d-1d3792230bc7",
-    "ts": "2026-12-10T00:36:53.362Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "0d3b27cf-c4a8-f704-81b2-784419d5e80e",
-    "ts": "2026-12-10T00:34:54.968Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine Marin, Komedza & Ryan Payne",
-    "title": "Elegie"
-  },
-  {
-    "id": "ec10870b-dc86-fb15-5c32-82a02fbd8da8",
-    "ts": "2026-12-10T00:33:39.133Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
-  },
-  {
-    "id": "26215be0-5acf-e655-1785-8076ac49f357",
-    "ts": "2026-12-10T00:31:33.865Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "eb70cc32-3090-2766-33b9-6558822432c2",
-    "ts": "2026-12-10T00:30:47.786Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "1f854535-ba11-10f7-fc44-1dfd141acda6",
-    "ts": "2026-12-10T00:30:37.813Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
