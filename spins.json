@@ -1,5 +1,26 @@
 [
   {
+    "id": "cd52d256-20e3-be75-1888-6def160d9971",
+    "ts": "2026-12-10T17:38:28.967Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "30438016-1d69-c53b-2b19-50e904718bd4",
+    "ts": "2026-12-10T17:38:27.034Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "9e120063-d006-f101-8d1d-6666cefd8823",
+    "ts": "2026-12-10T17:36:38.535Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
     "id": "84a4df52-501d-d0c2-e788-1269a24ef733",
     "ts": "2026-12-10T17:34:45.901Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nino Ferrer",
     "title": "Le sud (1975)"
-  },
-  {
-    "id": "4451dc43-1a46-f6c4-3112-bb27b93692e5",
-    "ts": "2026-12-09T22:49:19.811Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "dd4be2ee-3eec-5cf7-9ab3-8c5e233cb41a",
-    "ts": "2026-12-09T22:47:47.635Z",
-    "ch": "attitudefranco",
-    "artists": "Nathalie Simard",
-    "title": "Marie-Noel"
-  },
-  {
-    "id": "505ae736-e566-a418-f427-0e60c83fec98",
-    "ts": "2026-12-09T22:47:39.073Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Ta douleur (2005)"
   }
 ]
