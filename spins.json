@@ -1,5 +1,26 @@
 [
   {
+    "id": "f53a60e3-2ed8-6eda-717f-82c9dd8e09d6",
+    "ts": "2026-12-10T07:03:18.897Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "ac1310c3-7484-3cb1-b4ef-9011d1971dc0",
+    "ts": "2026-12-10T07:02:05.774Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Avant de disparaître"
+  },
+  {
+    "id": "4e106036-2530-f6d2-3d81-b8885e34acdc",
+    "ts": "2026-12-10T07:01:40.714Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "1cca7cc0-ef7b-5c29-999e-bd0c9c3234e8",
     "ts": "2026-12-10T06:59:54.354Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Aurélie",
     "title": "Toi"
-  },
-  {
-    "id": "364e0335-cb6c-2aca-69e7-7eed99bce7e8",
-    "ts": "2026-12-09T12:10:51.051Z",
-    "ch": "influencefranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "71b60dc9-e3a5-2d45-7aa7-9bb3fc83c0f0",
-    "ts": "2026-12-09T12:10:30.403Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "eb891c99-968c-4d94-8c58-78a0c0e06d7e",
-    "ts": "2026-12-09T12:08:10.506Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
   }
 ]
