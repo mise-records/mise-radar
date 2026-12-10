@@ -1,5 +1,19 @@
 [
   {
+    "id": "36dba645-e4a5-9c39-5de9-3ebf4f1e3a40",
+    "ts": "2026-12-10T17:50:19.984Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "b2d589eb-fc02-0b3f-96e0-ef2025d94772",
+    "ts": "2026-12-10T17:49:48.748Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
     "id": "d263a91d-b891-33c9-07d3-1b6e3a00a985",
     "ts": "2026-12-10T17:48:35.201Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Melissa Ouimet",
     "title": "Noel dans la tete"
-  },
-  {
-    "id": "f0858dbd-56f4-ef34-59cc-9fbf5a5538fb",
-    "ts": "2026-12-09T23:00:28.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "2644e62d-77bc-7635-0116-3609059062f9",
-    "ts": "2026-12-09T22:59:58.141Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
   }
 ]
