@@ -1,5 +1,33 @@
 [
   {
+    "id": "1613be95-c94e-5a40-eb64-2699d8462037",
+    "ts": "2026-12-10T19:13:20.380Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "85fab71a-aa38-35a6-b172-bbef65fa80c0",
+    "ts": "2026-12-10T19:12:50.483Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "43c2d858-e670-62ca-3a23-d98d1a344d51",
+    "ts": "2026-12-10T19:11:43.504Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "La vie est laide (1998)"
+  },
+  {
+    "id": "83a4d864-f5a2-fe2a-4888-94edccd71191",
+    "ts": "2026-12-10T19:09:53.488Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
     "id": "79f8e968-8aa5-633e-b923-1a502a642f46",
     "ts": "2026-12-10T19:09:20.170Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme & Souldia",
     "title": "Bruler les ponts"
-  },
-  {
-    "id": "cfa6855c-1b1f-a07d-1651-a4028fdee0d5",
-    "ts": "2026-12-10T00:23:25.423Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "7235520a-5b76-c765-ec4e-887e68a2edb7",
-    "ts": "2026-12-10T00:23:23.628Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "1ee3e1e7-204a-b7b5-d5a1-8504edbc6142",
-    "ts": "2026-12-10T00:21:19.499Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "e386e3ea-f257-5e65-21e3-a9b0ce4174ed",
-    "ts": "2026-12-10T00:20:42.456Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "J'en sais rien"
   }
 ]
