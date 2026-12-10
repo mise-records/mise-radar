@@ -1,5 +1,26 @@
 [
   {
+    "id": "e2dfa65d-ead0-1c6c-7d5e-752b91b00ad6",
+    "ts": "2026-12-10T14:11:23.167Z",
+    "ch": "attitudefranco",
+    "artists": "Flot",
+    "title": "Fuir"
+  },
+  {
+    "id": "4cf71a7f-b764-560c-34c2-5e12e27d0eca",
+    "ts": "2026-12-10T14:11:04.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "ccb26900-3487-d9ee-d54f-5a5c52f7b5dc",
+    "ts": "2026-12-10T14:10:28.090Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "ff0810b9-f2f7-140d-9f70-d5140241e942",
     "ts": "2026-12-10T14:07:56.403Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chats Sauvages",
     "title": "Marjo a propos de"
-  },
-  {
-    "id": "19075018-12d1-4f73-0b0b-0b1f92cea823",
-    "ts": "2026-12-09T19:22:00.046Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "c247d0f0-5c31-50b8-d06f-14e373679dc1",
-    "ts": "2026-12-09T19:21:26.245Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "8848915c-96af-4f73-4f89-b2fd0fece5d2",
-    "ts": "2026-12-09T19:19:58.451Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
   }
 ]
