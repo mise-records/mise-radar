@@ -1,5 +1,47 @@
 [
   {
+    "id": "2d15f450-1aa2-b9d9-29a6-194ead88706b",
+    "ts": "2026-12-10T06:09:17.838Z",
+    "ch": "attitudefranco",
+    "artists": "Nuage Flou",
+    "title": "La vie des rois"
+  },
+  {
+    "id": "1c923f2d-4467-8976-3b2d-b9ff88ad6d32",
+    "ts": "2026-12-10T06:08:39.469Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "209ba685-33a3-2b95-1368-f517a0e81833",
+    "ts": "2026-12-10T06:06:37.025Z",
+    "ch": "influencefranco",
+    "artists": "BéLi",
+    "title": "eyez on it"
+  },
+  {
+    "id": "440dd826-347a-0404-f86d-0568d6774201",
+    "ts": "2026-12-10T06:06:11.944Z",
+    "ch": "attitudefranco",
+    "artists": "Saltwater Hank",
+    "title": "Xga P Isgu"
+  },
+  {
+    "id": "9e925187-fc10-2420-6e85-64b84b58d9c5",
+    "ts": "2026-12-10T06:04:49.137Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "1c30116b-7fce-c812-4600-eeef96eafaff",
+    "ts": "2026-12-10T06:04:12.449Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Ou je m'en vais"
+  },
+  {
     "id": "47cd9285-e333-4edc-949f-beb4ecc22d6d",
     "ts": "2026-12-10T06:03:37.906Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Jalbert",
     "title": "Pour toi (1998)"
-  },
-  {
-    "id": "3d5ed0d6-2ac8-8bca-7c84-b1294c09dede",
-    "ts": "2026-12-09T11:12:21.417Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "51fde5e8-b4e7-fac7-c0a7-72ae7a27a5c5",
-    "ts": "2026-12-09T11:11:23.883Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "0c73335b-d7e1-630c-3e71-cb6352268b8f",
-    "ts": "2026-12-09T11:10:17.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Demain l'hiver (1967)"
-  },
-  {
-    "id": "b6f4f965-fc0a-6d10-aca1-06caa0bba695",
-    "ts": "2026-12-09T11:10:13.121Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "67ab24bb-2eda-e164-103b-e541d34b3dfe",
-    "ts": "2026-12-09T11:07:50.782Z",
-    "ch": "influencefranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "45cbe6bd-619c-6d80-eb08-9f5f3ce15736",
-    "ts": "2026-12-09T11:07:06.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
   }
 ]
