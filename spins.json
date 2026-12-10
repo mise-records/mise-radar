@@ -1,5 +1,33 @@
 [
   {
+    "id": "d096afb4-2a03-a11c-c2d5-fcb6598a4186",
+    "ts": "2026-12-10T19:53:44.939Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Ton equilibre"
+  },
+  {
+    "id": "7812b91b-1e1e-5616-e68e-699a600bca2a",
+    "ts": "2026-12-10T19:53:16.172Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "d4614bfe-d90c-fde3-eb30-277afe5320e3",
+    "ts": "2026-12-10T19:51:23.399Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "06580a69-2a50-9625-a530-a51f99cf4990",
+    "ts": "2026-12-10T19:50:07.087Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
     "id": "e9fc0b3c-9577-63d7-011a-e03fd30d85c2",
     "ts": "2026-12-10T19:49:13.094Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence St-Martin",
     "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "c052a4f2-6c7b-51ad-1f65-216fa0a0e30e",
-    "ts": "2026-12-10T01:05:26.659Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "b6eb2482-ccde-1dc4-26b7-56bf987b7f56",
-    "ts": "2026-12-10T01:02:52.120Z",
-    "ch": "influencefranco",
-    "artists": "possibles",
-    "title": "accalmie"
-  },
-  {
-    "id": "2cdd8ce9-8860-127c-a04f-bccf3f84f571",
-    "ts": "2026-12-10T01:02:51.313Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
-  },
-  {
-    "id": "49bf844c-6ce9-1552-97df-09d37e0721b0",
-    "ts": "2026-12-10T01:01:36.829Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
   }
 ]
