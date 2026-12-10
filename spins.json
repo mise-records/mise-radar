@@ -1,5 +1,33 @@
 [
   {
+    "id": "14880213-e2d2-bc35-52f1-4f8e729e0587",
+    "ts": "2026-12-10T16:28:26.633Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "9258567e-afb6-2d55-8803-2e367895616c",
+    "ts": "2026-12-10T16:28:18.513Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "54a341f1-ccfe-9d4d-81aa-ba82d7e33ceb",
+    "ts": "2026-12-10T16:27:11.139Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "a82819d7-6a48-fe8f-b9e5-f7e11a342ed0",
+    "ts": "2026-12-10T16:25:10.048Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
     "id": "ff170a6a-be3c-17fe-899a-1336fb6b5edd",
     "ts": "2026-12-10T16:24:30.905Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Soeurs Boulay",
     "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "18710185-8e28-bc01-c13a-7d68cdba1960",
-    "ts": "2026-12-09T21:37:42.904Z",
-    "ch": "attitudefranco",
-    "artists": "Le Diable A Cinq",
-    "title": "Sur le bord d'la Petite Nation"
-  },
-  {
-    "id": "41697f27-bf8b-a62c-1d4b-827311888e23",
-    "ts": "2026-12-09T21:37:29.778Z",
-    "ch": "influencefranco",
-    "artists": "Mirani Coelho",
-    "title": "Caramel salé"
-  },
-  {
-    "id": "fab3b601-12b6-f75c-b2c6-3542a4830469",
-    "ts": "2026-12-09T21:35:52.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "faa5cfcb-3da2-21f0-7a99-09d5a2d83e33",
-    "ts": "2026-12-09T21:35:04.326Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
   }
 ]
