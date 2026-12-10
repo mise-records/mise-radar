@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d82e55e-24aa-3eb5-b717-13932f80f791",
+    "ts": "2026-12-10T16:58:16.599Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "40151b9c-2e97-e8d6-d836-294c68248c2a",
+    "ts": "2026-12-10T16:56:16.998Z",
+    "ch": "influencefranco",
+    "artists": "Mario McFly",
+    "title": "Sans retour"
+  },
+  {
+    "id": "46f9b8cb-f9c1-f89a-1737-9cc443784514",
+    "ts": "2026-12-10T16:55:41.907Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
     "id": "14c413a4-b271-6ead-de9a-464fe7d5d8f5",
     "ts": "2026-12-10T16:55:03.174Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Valerie Clio",
     "title": "Noel Aura Gagne Son Pari (avec Guillaume Tondreau)"
-  },
-  {
-    "id": "f3dfa162-13a4-ba91-9d6a-8a8d4bb5223e",
-    "ts": "2026-12-09T22:04:33.807Z",
-    "ch": "lestubesfranco",
-    "artists": "Indila",
-    "title": "Derniere danse (2013)"
-  },
-  {
-    "id": "d4997bc0-4cd9-136b-e69b-a318824087e6",
-    "ts": "2026-12-09T22:04:03.897Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "d832ed0a-917e-ec12-3847-66fa059d6259",
-    "ts": "2026-12-09T22:02:01.519Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
