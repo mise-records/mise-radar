@@ -1,5 +1,40 @@
 [
   {
+    "id": "fd31ceb9-d069-c059-0c10-f1a01490b76a",
+    "ts": "2026-12-10T22:04:40.481Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "2ae82387-c01c-64ca-254e-de43fe4c91a7",
+    "ts": "2026-12-10T22:04:03.455Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "31b9e62f-5981-31f4-37bd-268fd4799c7b",
+    "ts": "2026-12-10T22:01:25.662Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "9b5f116f-4eea-478f-6630-7e3acaa7b27b",
+    "ts": "2026-12-10T22:01:07.868Z",
+    "ch": "influencefranco",
+    "artists": "Etienne Drapeau",
+    "title": "Le Pere Noel Existe Vraiment"
+  },
+  {
+    "id": "9aec0283-709f-2dcd-7adb-4948d3b1fd22",
+    "ts": "2026-12-10T21:59:32.786Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
     "id": "e517dc0d-25c4-8fd8-e99e-898fd8227271",
     "ts": "2026-12-10T21:58:21.243Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Salimo",
     "title": "NO STORY"
-  },
-  {
-    "id": "e453cfe9-0d8f-32e8-f044-8c7a93e30acb",
-    "ts": "2026-12-10T03:16:58.795Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Rocky IV"
-  },
-  {
-    "id": "427c5561-761f-e492-8368-043c2b38e519",
-    "ts": "2026-12-10T03:16:03.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "23f3e9ee-b547-1130-122f-54ff70cf9883",
-    "ts": "2026-12-10T03:15:10.121Z",
-    "ch": "attitudefranco",
-    "artists": "Johny Couteau",
-    "title": "Autoparc 74"
-  },
-  {
-    "id": "b79406d9-e6ce-ad66-a36e-5f2f9dd33dee",
-    "ts": "2026-12-10T03:14:20.489Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "44673825-0132-522a-87ad-d0734dd8d8e2",
-    "ts": "2026-12-10T03:13:14.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
