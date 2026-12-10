@@ -1,5 +1,47 @@
 [
   {
+    "id": "ede8b531-1aea-ba36-680d-c81a93bf2edc",
+    "ts": "2026-12-10T22:53:53.560Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "ca8a77e7-279b-c5e2-21d2-5902db09e5b6",
+    "ts": "2026-12-10T22:53:38.779Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Bull's Eye (2012)"
+  },
+  {
+    "id": "04e72108-ae9e-131d-638c-5d3804b8f175",
+    "ts": "2026-12-10T22:52:54.253Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "d28b7205-1daf-1388-3929-05e991612c66",
+    "ts": "2026-12-10T22:51:03.545Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "C'EST CHAUD (+HOT)"
+  },
+  {
+    "id": "56952c43-a993-f0d0-2f89-a00b14dbf660",
+    "ts": "2026-12-10T22:50:22.984Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "31f5eb20-4da0-1e7f-c487-2aec576a6c56",
+    "ts": "2026-12-10T22:50:03.246Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "e09497ed-a895-5f13-5672-a848d294de3e",
     "ts": "2026-12-10T22:47:02.525Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Baptiste Sartoria",
     "title": "L'amour ose"
-  },
-  {
-    "id": "69223953-b1b1-909a-f6d2-16454b33e91a",
-    "ts": "2026-12-10T04:07:18.340Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Ma priere (1996)"
-  },
-  {
-    "id": "965850c5-a494-52b7-d10a-def483743819",
-    "ts": "2026-12-10T04:05:54.865Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "27653f07-641c-4ab7-2d2f-3c69723ac1b3",
-    "ts": "2026-12-10T04:05:09.293Z",
-    "ch": "influencefranco",
-    "artists": "Buzzy Bwoy",
-    "title": "J'souhaite juste"
-  },
-  {
-    "id": "877aebb2-85ab-39a2-f033-c7119b2bcf56",
-    "ts": "2026-12-10T04:03:20.329Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "65d5da31-c260-5bb4-49cb-8cd8631b9a16",
-    "ts": "2026-12-10T04:02:51.240Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "73e62dc8-1f4c-dba8-7b24-49c685c4758c",
-    "ts": "2026-12-10T04:01:39.892Z",
-    "ch": "influencefranco",
-    "artists": "Akawui",
-    "title": "Montreal Tiohtia:ke (feat. Singing-Wind)"
   }
 ]
