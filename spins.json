@@ -1,5 +1,33 @@
 [
   {
+    "id": "14c413a4-b271-6ead-de9a-464fe7d5d8f5",
+    "ts": "2026-12-10T16:55:03.174Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "728d7584-92a4-d0e3-d4ff-90b8abfa6def",
+    "ts": "2026-12-10T16:52:32.677Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "6ef9e901-a524-cf1c-b108-bc58871764a7",
+    "ts": "2026-12-10T16:52:04.778Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Tu m'connais trop bien"
+  },
+  {
+    "id": "5cc7e93e-5977-fa44-4854-275139aa4da2",
+    "ts": "2026-12-10T16:50:39.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Le temps de m'y faire (1996)"
+  },
+  {
     "id": "884b9d2a-c643-e93e-331f-22fa400e31aa",
     "ts": "2026-12-10T16:49:01.608Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "34f1dbe8-e80a-d473-1350-2329d86fc9b4",
-    "ts": "2026-12-09T22:00:51.386Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "a5445e15-0a51-b308-1bbd-b1ff065efb76",
-    "ts": "2026-12-09T21:59:46.407Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "maison-chalet II"
-  },
-  {
-    "id": "660c60dc-d8f2-0295-91bc-ecccf0521c68",
-    "ts": "2026-12-09T21:59:18.154Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "J'essaie d'oublier"
-  },
-  {
-    "id": "846d2e7d-91af-aa37-532a-515a11a1cb2e",
-    "ts": "2026-12-09T21:57:28.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
   }
 ]
