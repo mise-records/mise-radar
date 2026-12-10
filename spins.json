@@ -1,5 +1,47 @@
 [
   {
+    "id": "03504fe1-1335-fcdf-64fe-378b4bcb1549",
+    "ts": "2026-12-10T18:49:40.533Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "1276b2a7-ce7d-da42-163c-db6836d92120",
+    "ts": "2026-12-10T18:48:36.464Z",
+    "ch": "attitudefranco",
+    "artists": "Baume",
+    "title": "Rouge amer"
+  },
+  {
+    "id": "4d5d867d-0eed-aba5-ef11-b630c911babc",
+    "ts": "2026-12-10T18:48:03.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "fa10934b-2105-0f38-c8f0-25bfe3fe8ff3",
+    "ts": "2026-12-10T18:47:02.257Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "9277adfe-80b0-25a3-bfff-e1c2b33ad165",
+    "ts": "2026-12-10T18:45:41.598Z",
+    "ch": "attitudefranco",
+    "artists": "Mel et Marie",
+    "title": "J'serai toujours la"
+  },
+  {
+    "id": "b430ada1-bd02-3484-4930-bdefb21f3e11",
+    "ts": "2026-12-10T18:44:49.716Z",
+    "ch": "lestubesfranco",
+    "artists": "2Freres",
+    "title": "Sous le meme toit"
+  },
+  {
     "id": "3b4397f6-448c-ed01-6d10-db7830845044",
     "ts": "2026-12-10T18:43:35.569Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "GreenWoodz",
     "title": "Désolé pour ça"
-  },
-  {
-    "id": "25c213d4-6c4c-fdbc-1577-47e86977c49e",
-    "ts": "2026-12-09T23:58:57.360Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "926c529b-02ab-de7c-ad4f-74b33503ce75",
-    "ts": "2026-12-09T23:56:38.558Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Souffle Sur Moi"
-  },
-  {
-    "id": "ddb05192-1e70-ddde-3470-8221b42abc3d",
-    "ts": "2026-12-09T23:56:05.024Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "aca516ca-ecd3-985a-e109-f51425dbcd85",
-    "ts": "2026-12-09T23:55:00.519Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "ae420c19-7cb9-ad2e-dcfc-81de30f84a2a",
-    "ts": "2026-12-09T23:53:19.917Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
-  },
-  {
-    "id": "a865b9b4-3482-ba86-652b-f2c0ff35d81a",
-    "ts": "2026-12-09T23:52:59.936Z",
-    "ch": "influencefranco",
-    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
-    "title": "100 raccourcis"
   }
 ]
