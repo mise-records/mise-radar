@@ -1,5 +1,26 @@
 [
   {
+    "id": "4f8771c5-9303-f349-8a2c-d3ff0bfc9353",
+    "ts": "2026-12-10T04:23:21.200Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "04388de2-0397-bfad-108c-53cee12634ff",
+    "ts": "2026-12-10T04:22:33.801Z",
+    "ch": "influencefranco",
+    "artists": "Lartiste, Benny Adam, Maestro, Ayoub Anbaoui, Sofiah Marik",
+    "title": "Gendarmia"
+  },
+  {
+    "id": "204064f2-bba6-5c28-247a-781f0d2bb05d",
+    "ts": "2026-12-10T04:22:03.577Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "A l'avenir"
+  },
+  {
     "id": "44340447-0f7a-0a1e-cdb0-e5c851ac18ca",
     "ts": "2026-12-10T04:19:18.970Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Madiba King",
     "title": "Je R'viendrai D'main"
-  },
-  {
-    "id": "c596e76b-d902-8a7d-e569-2ea8e399da89",
-    "ts": "2026-12-09T09:29:49.054Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "ffb5da4b-4490-88f2-bdab-3828d9f5f3da",
-    "ts": "2026-12-09T09:29:16.420Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Coppee",
-    "title": "Demain il fera beau"
-  },
-  {
-    "id": "36a0baa9-67cc-70c6-1bab-9a06928035d2",
-    "ts": "2026-12-09T09:27:48.691Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
