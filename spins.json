@@ -1,5 +1,40 @@
 [
   {
+    "id": "ff170a6a-be3c-17fe-899a-1336fb6b5edd",
+    "ts": "2026-12-10T16:24:30.905Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "a0f091d4-c346-72cf-112a-e295d835c23a",
+    "ts": "2026-12-10T16:22:50.020Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "3fe4c1c2-749e-dad2-ed6e-7bbe0b6010a7",
+    "ts": "2026-12-10T16:21:33.119Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "05834e01-e657-948b-feb9-af41f416f3cd",
+    "ts": "2026-12-10T16:21:02.520Z",
+    "ch": "attitudefranco",
+    "artists": "Gaston Mandeville (1989)",
+    "title": "Ou sont passes les vrais rebelles"
+  },
+  {
+    "id": "85f63469-830a-0c8b-b2a0-4ff230c08312",
+    "ts": "2026-12-10T16:19:06.179Z",
+    "ch": "lestubesfranco",
+    "artists": "Anne Anderssen",
+    "title": "Romeo et Julianne (1974)"
+  },
+  {
     "id": "55ffa30d-93ce-a3f8-5a97-e5ca48023e07",
     "ts": "2026-12-10T16:17:57.899Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Noel mille feux"
-  },
-  {
-    "id": "8bca701d-5461-8450-7472-8da12d0f168f",
-    "ts": "2026-12-09T21:34:10.815Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "b1b62c73-a8a0-1111-e726-7aa931b7d967",
-    "ts": "2026-12-09T21:33:34.001Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "13815738-5ecd-43ef-6f09-cefa87ab9141",
-    "ts": "2026-12-09T21:31:48.313Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
-  },
-  {
-    "id": "f72a7509-5389-8823-9974-d960f1b43f98",
-    "ts": "2026-12-09T21:30:36.603Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "0a67cea7-80f5-2a54-95e2-942e9c9d7f02",
-    "ts": "2026-12-09T21:28:03.437Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
   }
 ]
