@@ -1,5 +1,40 @@
 [
   {
+    "id": "1e01fe96-b8cb-b958-43f1-e9e0f8aa84f5",
+    "ts": "2026-12-10T09:54:52.947Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si Tu Comprends Pas Maintenant..."
+  },
+  {
+    "id": "6d3b143a-c2ac-7139-1cee-8775b37995db",
+    "ts": "2026-12-10T09:54:19.072Z",
+    "ch": "influencefranco",
+    "artists": "BéLi",
+    "title": "G4ME0VER"
+  },
+  {
+    "id": "71cdcf54-ddbc-d75d-abd6-46dd6cd0cd62",
+    "ts": "2026-12-10T09:52:10.172Z",
+    "ch": "influencefranco",
+    "artists": "Laurie",
+    "title": "Tu reviendras"
+  },
+  {
+    "id": "e4d57229-04db-8cb2-d691-6331547ad4f6",
+    "ts": "2026-12-10T09:51:55.348Z",
+    "ch": "lestubesfranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "55e2c0a4-4cf7-1245-0ee7-065399369b4c",
+    "ts": "2026-12-10T09:50:44.438Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
     "id": "a8fcc2d6-9862-f887-3ed3-840cae03ff22",
     "ts": "2026-12-10T09:48:46.297Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "59671313-0458-7308-13eb-ae06a5a83f2b",
-    "ts": "2026-12-09T15:01:48.360Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "ee9ff70f-81e7-d85b-7b5f-683a9f2bb60e",
-    "ts": "2026-12-09T14:59:44.844Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "58446d20-13f4-8bfe-c714-d80602ae93c3",
-    "ts": "2026-12-09T14:58:21.986Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
-  },
-  {
-    "id": "7cb78b5c-57cf-ea8b-f9a8-b80f4177df1d",
-    "ts": "2026-12-09T14:58:01.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "2a37e166-f031-1ccd-5442-3ed4d5b605c8",
-    "ts": "2026-12-09T14:57:12.128Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "No Pain, No Game (feat. Souldia)"
   }
 ]
