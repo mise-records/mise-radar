@@ -1,5 +1,40 @@
 [
   {
+    "id": "f7bec559-1152-10cf-1dc5-58dc16cc67ab",
+    "ts": "2026-12-10T11:18:28.479Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Mon chum Remi"
+  },
+  {
+    "id": "39ec3d43-3eec-7f52-4501-795723e1a70a",
+    "ts": "2026-12-10T11:17:10.308Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "6001201a-f2da-7ca1-a498-ba639f04c112",
+    "ts": "2026-12-10T11:15:42.567Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "86cbb6bb-39a7-423d-29ab-e4113158a500",
+    "ts": "2026-12-10T11:14:01.511Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "90d6a0f5-e78d-d880-908f-e20fee3d5365",
+    "ts": "2026-12-10T11:13:50.151Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
     "id": "f06578a8-ecc0-2075-fd00-0b6920c004c9",
     "ts": "2026-12-10T11:12:41.260Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay, Marvin & The Shynerz",
     "title": "Ba ba bakshot"
-  },
-  {
-    "id": "afd6131b-3863-f7dc-e6a6-31c062439fbd",
-    "ts": "2026-12-09T16:30:52.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
-  },
-  {
-    "id": "05313aad-17e6-dbc6-4fa2-c561560871a9",
-    "ts": "2026-12-09T16:28:27.546Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "e9c69180-b4a8-ed9b-110e-7f299a3032d5",
-    "ts": "2026-12-09T16:28:24.720Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le Chat du Cafe des Artistes (1970)"
-  },
-  {
-    "id": "f639ee6c-4f1b-4e82-d019-25273f42ebcb",
-    "ts": "2026-12-09T16:28:23.207Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "4083b4b1-b35b-cfe6-10b7-b2f0d0e43a87",
-    "ts": "2026-12-09T16:24:55.165Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
   }
 ]
