@@ -1,5 +1,33 @@
 [
   {
+    "id": "3716daae-605d-6c4e-64e3-e56ba55a13e3",
+    "ts": "2026-12-10T09:28:31.225Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "0fe1f0b5-3c08-01ff-1637-f6e2a65ea137",
+    "ts": "2026-12-10T09:26:19.355Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "228edee5-c804-75e2-fb7e-ada51f42e697",
+    "ts": "2026-12-10T09:25:46.373Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Kalash",
+    "title": "Alpha"
+  },
+  {
+    "id": "ef3cfac8-3911-5864-2865-5d3ad5de902a",
+    "ts": "2026-12-10T09:25:06.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
     "id": "808f08f3-9834-3b0f-f4d8-1fa231e040db",
     "ts": "2026-12-10T09:22:17.961Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Groovy Aardvark",
     "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "c3d62e0f-5894-65de-395b-ca7d52fafb79",
-    "ts": "2026-12-09T14:35:27.771Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "ecffea6c-cfcf-1c9e-9cc2-4642e05021e8",
-    "ts": "2026-12-09T14:34:17.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "d860d659-8f4a-aa4c-cbf1-e7e7c53e9025",
-    "ts": "2026-12-09T14:33:26.042Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
-  },
-  {
-    "id": "cb822bd2-f140-929e-341b-b6f28f4ba722",
-    "ts": "2026-12-09T14:32:44.230Z",
-    "ch": "attitudefranco",
-    "artists": "FEMMES DE TÊTES ET DE CŒURS",
-    "title": "METSHETIEK"
   }
 ]
