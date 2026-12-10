@@ -1,5 +1,33 @@
 [
   {
+    "id": "96fc7e91-c19c-3d4d-2695-219a45778885",
+    "ts": "2026-12-10T02:14:14.246Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "J’arrive à la ville"
+  },
+  {
+    "id": "51f5401c-a000-41bc-9e13-0e9a52fc2932",
+    "ts": "2026-12-10T02:12:09.949Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Dommages"
+  },
+  {
+    "id": "029c2b28-ff2c-626f-d68e-1af622359db1",
+    "ts": "2026-12-10T02:10:44.214Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Piscine hors terre"
+  },
+  {
+    "id": "d6dbcf3b-f908-0f13-c30d-dab5a7928429",
+    "ts": "2026-12-10T02:08:56.517Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Pas Prevu"
+  },
+  {
     "id": "05af0d6c-9939-cd4b-0eec-4a310e065140",
     "ts": "2026-12-10T02:08:10.070Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Le Parc Belmont (1979)"
-  },
-  {
-    "id": "17a3d6ba-525d-bbc1-e1d9-3546959cb077",
-    "ts": "2026-12-09T07:17:22.393Z",
-    "ch": "influencefranco",
-    "artists": "Original Gros Bonnet",
-    "title": "Les ondes"
-  },
-  {
-    "id": "0213c862-2033-0240-8a6a-49dfcda91800",
-    "ts": "2026-12-09T07:16:07.003Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "38429aba-7bc9-6ef6-ddbc-7952467ba6da",
-    "ts": "2026-12-09T07:15:13.887Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "5936766c-4d44-024e-856c-e0658608e3c0",
-    "ts": "2026-12-09T07:13:37.456Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "La Décroissance"
   }
 ]
