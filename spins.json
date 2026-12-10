@@ -1,5 +1,47 @@
 [
   {
+    "id": "acd6c272-8f1e-e104-1e6d-d1f50867fa02",
+    "ts": "2026-12-10T15:14:30.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "ad6c9357-6134-6b7c-276d-8878218030c1",
+    "ts": "2026-12-10T15:13:54.285Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "47409cda-f122-63e1-6ade-5361af3b2667",
+    "ts": "2026-12-10T15:11:23.175Z",
+    "ch": "attitudefranco",
+    "artists": "Forêt Marine",
+    "title": "Je construis mon château"
+  },
+  {
+    "id": "0535a0a6-610b-0cd7-23a6-b0e43fa04c5b",
+    "ts": "2026-12-10T15:11:10.388Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Breastfeeders",
+    "title": "Betty-Lou (2009)"
+  },
+  {
+    "id": "713e9a3f-b39d-e9e8-085a-2beda042d793",
+    "ts": "2026-12-10T15:10:50.401Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "d3108cd3-cc9a-6b10-917d-96e7bf423ea8",
+    "ts": "2026-12-10T15:09:19.126Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
     "id": "ffd502bf-e329-4b45-6ee3-b30a2a82cf34",
     "ts": "2026-12-10T15:07:54.364Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "0b94f842-4e42-abbf-7fb7-22073c7a8537",
-    "ts": "2026-12-09T20:26:36.839Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "d350094b-d06f-4c79-234d-33f4ae8a9056",
-    "ts": "2026-12-09T20:23:55.436Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "c324635f-105d-ed2a-0f30-24b7b5805933",
-    "ts": "2026-12-09T20:22:53.219Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "e33ff60b-38dc-0b6d-3b9b-c5ea5191aab4",
-    "ts": "2026-12-09T20:20:52.206Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
-  },
-  {
-    "id": "22fd5606-11b5-b887-10d2-35eb828b686e",
-    "ts": "2026-12-09T20:20:17.373Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "630714ec-6835-5b7e-fa42-8f7e1c832390",
-    "ts": "2026-12-09T20:20:08.675Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
   }
 ]
