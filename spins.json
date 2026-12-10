@@ -1,5 +1,47 @@
 [
   {
+    "id": "0e7db94a-77db-cfec-4d44-5d5809c597a7",
+    "ts": "2026-12-10T15:04:29.584Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
+    "id": "5e5fdae6-ef29-4b5f-d256-34b8819ed8ca",
+    "ts": "2026-12-10T15:04:16.750Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "cdfacc27-cbc8-50ba-4bda-47e2b03f6dd7",
+    "ts": "2026-12-10T15:03:55.535Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "ad93243d-0751-5237-e943-b7a9b712439f",
+    "ts": "2026-12-10T15:01:01.502Z",
+    "ch": "influencefranco",
+    "artists": "Nibi704",
+    "title": "WAIT A MIN"
+  },
+  {
+    "id": "5bd3a62c-0958-d5f1-831e-38f1f9a6e4fe",
+    "ts": "2026-12-10T15:00:45.856Z",
+    "ch": "attitudefranco",
+    "artists": "Paige Barlow",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "3a478463-b52c-386e-0c3c-18bac10927d9",
+    "ts": "2026-12-10T14:59:49.075Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
     "id": "d342eed7-d39c-8be2-3666-48709091dbbe",
     "ts": "2026-12-10T14:57:53.989Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "IRDENS EXANTUS",
     "title": "Fete"
-  },
-  {
-    "id": "8601e1cf-ab62-7f64-861c-f6d1ce1cbb3b",
-    "ts": "2026-12-09T20:15:48.061Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "390e1fdb-65c6-c9c9-a824-54bea5d6fdab",
-    "ts": "2026-12-09T20:13:41.248Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "33d49770-c31d-1b4d-ee89-15961d02259c",
-    "ts": "2026-12-09T20:12:15.528Z",
-    "ch": "attitudefranco",
-    "artists": "Joli Jolie",
-    "title": "Oh capriccio"
-  },
-  {
-    "id": "c5b3a46b-fff5-2238-4896-eb7898852c31",
-    "ts": "2026-12-09T20:11:56.570Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "b928eab5-1adc-a523-90f2-297480e78a6a",
-    "ts": "2026-12-09T20:10:39.483Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "135df502-b5dc-27f5-bca3-13777c054fde",
-    "ts": "2026-12-09T20:09:48.459Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
   }
 ]
