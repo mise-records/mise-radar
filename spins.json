@@ -1,5 +1,40 @@
 [
   {
+    "id": "352be2c5-e765-8516-9896-88105a726e18",
+    "ts": "2026-12-10T01:33:27.353Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Salut, ça va, je t'aime"
+  },
+  {
+    "id": "b4a7f123-057e-247e-c802-ff8fe95db7e0",
+    "ts": "2026-12-10T01:32:12.127Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "860dc73f-e5d3-1dd0-8a5d-19889088d189",
+    "ts": "2026-12-10T01:32:08.929Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "fb1aa858-05da-58b6-aa3c-34d31f7b59e1",
+    "ts": "2026-12-10T01:29:45.902Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau & Michael Buble",
+    "title": "Home (V.F.)"
+  },
+  {
+    "id": "6583bec6-134e-ac16-69ad-08f20acfdd3f",
+    "ts": "2026-12-10T01:29:39.893Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Scott",
+    "title": "Woodstock"
+  },
+  {
     "id": "e6a107d4-2328-62b6-1ea7-2a82999617bf",
     "ts": "2026-12-10T01:28:10.397Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "169d8332-3f1a-72d3-9090-13e5f88a1396",
-    "ts": "2026-12-09T06:42:44.792Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "0081e576-1d60-7246-42ff-3ae6122c5ce8",
-    "ts": "2026-12-09T06:41:09.222Z",
-    "ch": "attitudefranco",
-    "artists": "Bolduc tout croche",
-    "title": "Année de repêchage (Alt)"
-  },
-  {
-    "id": "34606e2f-474c-04b0-ba3f-7c63d9db9d28",
-    "ts": "2026-12-09T06:39:29.469Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "80f2a3ae-06f6-091c-3312-8e4c946707c1",
-    "ts": "2026-12-09T06:38:04.090Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "9ef724c1-7f52-7d16-d729-fab59f854680",
-    "ts": "2026-12-09T06:37:35.151Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Nightclub (Live chez Moune)"
   }
 ]
