@@ -1,5 +1,26 @@
 [
   {
+    "id": "97d2b667-7e01-7c16-fa6f-4dc877076a9b",
+    "ts": "2026-12-10T06:53:39.699Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Jaloux"
+  },
+  {
+    "id": "6f086e0e-1b7c-4b73-7a7f-61090f7cbbd6",
+    "ts": "2026-12-10T06:51:51.273Z",
+    "ch": "attitudefranco",
+    "artists": "Lagora",
+    "title": "Entropie"
+  },
+  {
+    "id": "6f3c9735-4609-11db-6f39-3a36b2422b4d",
+    "ts": "2026-12-10T06:50:57.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
     "id": "7f565a08-659f-782a-77f4-ed158471a608",
     "ts": "2026-12-10T06:49:37.279Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Noel est arrive"
-  },
-  {
-    "id": "e8e23d0d-9aa9-4f1a-4c52-4e76e28babc2",
-    "ts": "2026-12-09T12:00:01.425Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "ed4e5bd0-8e5f-37d1-0c44-e2f564199a32",
-    "ts": "2026-12-09T11:58:04.979Z",
-    "ch": "influencefranco",
-    "artists": "Bobby One",
-    "title": "Pas/Assez"
-  },
-  {
-    "id": "61203108-1c84-be3c-8fea-43145e63b98e",
-    "ts": "2026-12-09T11:57:09.144Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
   }
 ]
