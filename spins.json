@@ -1,5 +1,33 @@
 [
   {
+    "id": "7ff38c6c-3a5c-2910-dac5-d7498dc97e8d",
+    "ts": "2026-12-10T18:32:17.485Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "115ea840-438c-536d-1df6-cd6e60a2ffe3",
+    "ts": "2026-12-10T18:31:50.160Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "10b1c2d9-cd50-55d4-603d-f8ba73b80f8e",
+    "ts": "2026-12-10T18:29:59.615Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "3511696f-b9bd-71d0-e445-060cef4eb97d",
+    "ts": "2026-12-10T18:29:42.807Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
     "id": "039e5678-1938-ef7e-b992-447dae72aba5",
     "ts": "2026-12-10T18:27:54.370Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "366e18cf-d42a-87a1-0f45-cb33e85ce72e",
-    "ts": "2026-12-09T23:41:20.846Z",
-    "ch": "attitudefranco",
-    "artists": "Minuit Phosphene",
-    "title": "Reveille-moi"
-  },
-  {
-    "id": "bfd76e4e-3bd5-d826-4510-bd6f412a99af",
-    "ts": "2026-12-09T23:39:45.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "3644e6fc-de3d-6431-a968-7254768ce99b",
-    "ts": "2026-12-09T23:39:27.608Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bouche et FAB",
-    "title": "Noel sous les cocottiers"
-  },
-  {
-    "id": "ff82f104-512c-9759-8b2b-76b41adf0b64",
-    "ts": "2026-12-09T23:38:15.482Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
