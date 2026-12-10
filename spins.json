@@ -1,5 +1,61 @@
 [
   {
+    "id": "00048a76-0fed-5d9b-b34a-0309bf83a4a1",
+    "ts": "2026-12-10T02:33:03.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "99e2fe35-e6bb-8c53-7e2a-86e292ddc971",
+    "ts": "2026-12-10T02:33:00.439Z",
+    "ch": "influencefranco",
+    "artists": "Eva Rosa",
+    "title": "Missile"
+  },
+  {
+    "id": "67ca6717-a12e-6f21-a71a-a4f0718c6892",
+    "ts": "2026-12-10T02:32:37.248Z",
+    "ch": "attitudefranco",
+    "artists": "Alice Bro",
+    "title": "Six-pack"
+  },
+  {
+    "id": "5b70ca31-6920-5033-faac-263734df33a3",
+    "ts": "2026-12-10T02:30:32.072Z",
+    "ch": "influencefranco",
+    "artists": "Sissi",
+    "title": "La nuit sera longue"
+  },
+  {
+    "id": "38e4aaca-8094-ac70-afd8-4fa26d492d09",
+    "ts": "2026-12-10T02:29:17.003Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "aacbd932-78de-bdf8-420b-031fcfd2f1c5",
+    "ts": "2026-12-10T02:27:37.673Z",
+    "ch": "lestubesfranco",
+    "artists": "Lara Fabian",
+    "title": "Humana (1996)"
+  },
+  {
+    "id": "55197583-2691-7b14-9064-e486ed17efa3",
+    "ts": "2026-12-10T02:27:07.028Z",
+    "ch": "influencefranco",
+    "artists": "Amay Laoni",
+    "title": "L'heritiere"
+  },
+  {
+    "id": "8321eb7e-7b60-3231-ad60-439ab5c6ae00",
+    "ts": "2026-12-10T02:25:55.049Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Je n'ai pas cesse"
+  },
+  {
     "id": "0d94c0b2-5989-9e2c-70ac-2196ec504091",
     "ts": "2026-12-10T02:23:36.254Z",
     "ch": "attitudefranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "b1593fd2-f8fc-fe31-931d-d81cacc5b7fd",
-    "ts": "2026-12-09T07:38:43.965Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "41752946-5d37-be9d-4a25-d1eec078f2e9",
-    "ts": "2026-12-09T07:37:16.177Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "a312636d-44c8-2092-ba4d-a4dae6065a01",
-    "ts": "2026-12-09T07:35:54.948Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "fdf17005-de84-594a-2409-98ea01e45220",
-    "ts": "2026-12-09T07:35:46.334Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "9b99f552-d26d-ecbb-126b-4785a9189673",
-    "ts": "2026-12-09T07:33:17.668Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sous-sol"
-  },
-  {
-    "id": "61e60a32-b501-b2a2-0769-eec3c4dad5a2",
-    "ts": "2026-12-09T07:33:13.448Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "ea433e04-33f0-e167-3468-88e0ecc1dba4",
-    "ts": "2026-12-09T07:32:50.568Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "967f96d6-f85c-4b09-1124-a82b7654e834",
-    "ts": "2026-12-09T07:30:54.299Z",
-    "ch": "influencefranco",
-    "artists": "Jeycee",
-    "title": "RAR"
   }
 ]
