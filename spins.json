@@ -1,5 +1,26 @@
 [
   {
+    "id": "62ca96cc-930b-29d2-c07c-318eece3bbd8",
+    "ts": "2026-12-10T08:06:00.216Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "4a413979-9d79-43be-36d6-dfd9734a649d",
+    "ts": "2026-12-10T08:05:55.995Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Le temps passe (2003)"
+  },
+  {
+    "id": "56c99f4c-62f4-0a0b-6563-ac6ba48e0a28",
+    "ts": "2026-12-10T08:05:45.162Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
     "id": "cec8f666-3030-62c2-506a-0706132c55bc",
     "ts": "2026-12-10T08:02:34.440Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Bobepine (1975)"
-  },
-  {
-    "id": "267ad299-e872-39cd-10cf-3cbb8dbbeab7",
-    "ts": "2026-12-09T13:16:48.304Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "6ee752c9-1ad5-cae3-7d8a-e7e0cc4aff52",
-    "ts": "2026-12-09T13:15:41.973Z",
-    "ch": "attitudefranco",
-    "artists": "Mara Tremblay",
-    "title": "Le teint de Linda (1999)"
-  },
-  {
-    "id": "78d949e8-839a-0e03-c375-8bf420b8e4ab",
-    "ts": "2026-12-09T13:13:20.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
