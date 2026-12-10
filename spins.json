@@ -1,5 +1,47 @@
 [
   {
+    "id": "7f565a08-659f-782a-77f4-ed158471a608",
+    "ts": "2026-12-10T06:49:37.279Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Ton coeur qui bat"
+  },
+  {
+    "id": "0cc34e7c-cf84-900b-98f5-4aaf865032f5",
+    "ts": "2026-12-10T06:48:38.329Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Appelby",
+    "title": "Immobile"
+  },
+  {
+    "id": "638a7ba7-a16e-a7bc-ff85-a01252d88f3d",
+    "ts": "2026-12-10T06:47:10.063Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "34dec34b-661d-84db-c362-6beb00f217e8",
+    "ts": "2026-12-10T06:46:09.462Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
+    "id": "b12796ff-e8dc-af57-69b3-6d26dba010b6",
+    "ts": "2026-12-10T06:45:02.475Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "77"
+  },
+  {
+    "id": "feec5c5b-6e14-f3b0-63dd-4f3f78d3b84b",
+    "ts": "2026-12-10T06:44:11.528Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
     "id": "a2f9d553-f50c-453d-e0bc-22b4af7a44c8",
     "ts": "2026-12-10T06:42:15.300Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LAVANDE",
     "title": "fantôme"
-  },
-  {
-    "id": "ef769c55-71c4-3bf9-81aa-55ae6e40c88e",
-    "ts": "2026-12-09T11:55:26.778Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "36820ed2-1cf8-e90e-949f-b0679ae95118",
-    "ts": "2026-12-09T11:54:57.600Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "37ed1376-ba3b-b393-9e9a-0812ff9e72cb",
-    "ts": "2026-12-09T11:52:52.634Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
-  },
-  {
-    "id": "30c1ca43-563d-0cfb-1bd6-8716424e136f",
-    "ts": "2026-12-09T11:52:03.220Z",
-    "ch": "influencefranco",
-    "artists": "Rosie Valland",
-    "title": "Attiser le dilemme"
-  },
-  {
-    "id": "8f78fa8a-8fd9-5a15-015b-4bf5c694e2bc",
-    "ts": "2026-12-09T11:51:53.295Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Pour une histoire d'un soir (1987)"
-  },
-  {
-    "id": "26ae8c18-abae-4988-2ab3-2e40d93ae631",
-    "ts": "2026-12-09T11:48:46.515Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Rock and roll sur ton chemin"
   }
 ]
