@@ -1,5 +1,40 @@
 [
   {
+    "id": "ffca5874-da51-2b0a-5f62-4b36f4bce692",
+    "ts": "2026-12-10T15:23:52.597Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
+    "id": "3a212f87-09f9-0555-4a39-843a03ca806f",
+    "ts": "2026-12-10T15:23:44.877Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Le delire"
+  },
+  {
+    "id": "ab4ec73a-16e3-9b41-7d88-9d0f8a3728cf",
+    "ts": "2026-12-10T15:23:17.466Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "12344037-d3e6-2be3-2b1a-4e7f98fc592c",
+    "ts": "2026-12-10T15:20:40.471Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "9f6801b8-c69d-a72d-fae9-9a6d05dd8866",
+    "ts": "2026-12-10T15:20:22.739Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
     "id": "3d7d0ec1-39fe-4ed7-82a4-3dace5313f73",
     "ts": "2026-12-10T15:18:26.692Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Soleil Secret",
     "title": "Saison des feux"
-  },
-  {
-    "id": "a001399e-eebd-986b-7c5f-380c6111aff4",
-    "ts": "2026-12-09T20:35:50.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "53c41908-5282-37ee-365e-4bb21401dc15",
-    "ts": "2026-12-09T20:34:19.751Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "3c169993-13a3-9e3b-7cff-dc9661360a76",
-    "ts": "2026-12-09T20:33:19.784Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "d0036caf-2cd8-cf68-996c-0eb177d67b75",
-    "ts": "2026-12-09T20:33:18.426Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "31b74e12-3389-bf40-8775-657cd28798f5",
-    "ts": "2026-12-09T20:32:24.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
   }
 ]
