@@ -1,5 +1,26 @@
 [
   {
+    "id": "4a201e6b-f0eb-423e-0492-7d29c6a53fb2",
+    "ts": "2026-12-10T03:28:52.220Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "944bf4e1-7645-0323-38ae-52f257cfa036",
+    "ts": "2026-12-10T03:27:12.774Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
+    "id": "2873ba1c-0191-0077-abdd-e5c1f8e85df7",
+    "ts": "2026-12-10T03:27:05.271Z",
+    "ch": "influencefranco",
+    "artists": "Veda",
+    "title": "Trop jeune"
+  },
+  {
     "id": "92d8d366-27a8-39d3-528f-b8715aa8dd9a",
     "ts": "2026-12-10T03:24:49.420Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jimmy Hunt",
     "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "aecb1532-8538-ee96-5f44-a4ccea4c05bc",
-    "ts": "2026-12-09T08:36:23.144Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "06feba5d-0335-6f0d-c73a-b83a202e48a9",
-    "ts": "2026-12-09T08:35:37.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "6630e37d-4940-503e-3547-3dd55c60f306",
-    "ts": "2026-12-09T08:33:44.233Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
