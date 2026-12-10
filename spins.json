@@ -1,5 +1,47 @@
 [
   {
+    "id": "109a8dca-4238-507e-aef0-e32efb452e99",
+    "ts": "2026-12-10T02:43:42.273Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "6bce75d7-e0e5-f92b-a409-9cdd0f2bcbe6",
+    "ts": "2026-12-10T02:43:22.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "b7f4f3f5-98e8-4374-b0fe-108be70c2ab7",
+    "ts": "2026-12-10T02:42:53.339Z",
+    "ch": "attitudefranco",
+    "artists": "oui merci",
+    "title": "Sans moi"
+  },
+  {
+    "id": "d8541b52-9e84-b031-2732-fac55ad13252",
+    "ts": "2026-12-10T02:40:49.178Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Tiens-moi fort"
+  },
+  {
+    "id": "8d29da00-5d38-faa9-4418-16d4f66266ae",
+    "ts": "2026-12-10T02:40:22.490Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "a095ed0f-93c0-28ab-19f9-115d38cb4bc3",
+    "ts": "2026-12-10T02:39:35.205Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "04ba71e4-beec-bc04-9620-37e222b38cc0",
     "ts": "2026-12-10T02:38:19.080Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Myriam Dufour",
     "title": "People Pleaser"
-  },
-  {
-    "id": "82362cb9-d7b9-0bb1-0475-aa972c0c3cb8",
-    "ts": "2026-12-09T07:50:29.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "165ddb0e-6be3-b2d2-21d6-73351eae6780",
-    "ts": "2026-12-09T07:50:15.449Z",
-    "ch": "influencefranco",
-    "artists": "GEN1US, Imposs, Haven",
-    "title": "Tout me ramene a nous"
-  },
-  {
-    "id": "1627681b-75d5-40dc-a035-58be7926e799",
-    "ts": "2026-12-09T07:47:27.507Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "08c20f50-93eb-7038-d136-1ee07a98c0f1",
-    "ts": "2026-12-09T07:47:00.134Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "61eb11d0-9dc3-82d7-2f15-9035caa71585",
-    "ts": "2026-12-09T07:46:13.948Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "a716b90f-9e73-c39b-b6d6-4ff81d92bcd0",
-    "ts": "2026-12-09T07:44:31.538Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
   }
 ]
