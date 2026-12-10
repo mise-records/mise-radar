@@ -1,5 +1,26 @@
 [
   {
+    "id": "b6f17f34-a471-2cc0-b7e8-210ad6c9acd4",
+    "ts": "2026-12-10T03:37:38.203Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
+    "id": "e0e3f71d-972a-3b08-9142-a78b05a98c4c",
+    "ts": "2026-12-10T03:37:05.890Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "a91e28c1-aff3-4f06-c463-64ca997c7749",
+    "ts": "2026-12-10T03:35:30.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
     "id": "c42edcb3-9bfd-3707-4e68-d1b3671daace",
     "ts": "2026-12-10T03:34:17.294Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fuso",
     "title": "Coffee (feat. Dub Silence et Adamo)"
-  },
-  {
-    "id": "011a730c-fb20-1ba3-44b3-a4db872d32a5",
-    "ts": "2026-12-09T08:46:20.386Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "2212b09f-bafd-d184-4220-a66dbb115a27",
-    "ts": "2026-12-09T08:45:13.152Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les maisons toutes pareilles"
-  },
-  {
-    "id": "ad8e574a-5787-b3ca-0ff3-100fff5b4801",
-    "ts": "2026-12-09T08:43:56.244Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
   }
 ]
