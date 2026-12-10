@@ -1,5 +1,33 @@
 [
   {
+    "id": "a8fcc2d6-9862-f887-3ed3-840cae03ff22",
+    "ts": "2026-12-10T09:48:46.297Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Youri (2006)"
+  },
+  {
+    "id": "9e3726db-5ef9-425e-0e84-52924a2a3075",
+    "ts": "2026-12-10T09:48:17.723Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "8d61f010-901a-c2f1-5019-41618db0bf5b",
+    "ts": "2026-12-10T09:45:54.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "1deb52a6-735a-49ad-6253-1ea31d42d79b",
+    "ts": "2026-12-10T09:45:18.854Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
     "id": "77f71eb0-bb26-3d3c-3508-21f2f6000b07",
     "ts": "2026-12-10T09:44:39.792Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "France D'Amour",
     "title": "No Pain, No Game (feat. Souldia)"
-  },
-  {
-    "id": "a88dd3ad-d5f8-ee52-fe4a-14842dbd2506",
-    "ts": "2026-12-09T14:54:59.258Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "d864ddcb-c371-ceec-4b4b-9496fbb4e949",
-    "ts": "2026-12-09T14:54:46.944Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "a95106ba-62d0-210b-b0f7-f3768cdef1f7",
-    "ts": "2026-12-09T14:53:42.305Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "e58d939a-868b-b950-0963-825bd56788a9",
-    "ts": "2026-12-09T14:52:13.996Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "Revenir"
   }
 ]
