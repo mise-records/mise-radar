@@ -1,5 +1,19 @@
 [
   {
+    "id": "6751bf43-64b3-946e-6c7a-829bcaff285c",
+    "ts": "2026-12-10T00:11:45.416Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "56d259e7-dd0d-1f19-177e-fedd8f59d3a5",
+    "ts": "2026-12-10T00:10:56.464Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "a508d762-26c2-10ed-bb50-2d929500e61c",
     "ts": "2026-12-10T00:09:31.649Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chocolat",
     "title": "Rock & roll pour toi"
-  },
-  {
-    "id": "e19478c5-2ddb-e7d9-f171-0d0810b7fcd5",
-    "ts": "2026-12-09T05:21:41.939Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "4a9a2974-1a44-6e15-ada4-bad46d159d46",
-    "ts": "2026-12-09T05:21:15.168Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
   }
 ]
