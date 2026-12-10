@@ -1,5 +1,33 @@
 [
   {
+    "id": "f8577a01-d01b-e31c-bc8f-a1375a943a59",
+    "ts": "2026-12-10T20:03:56.469Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
+    "id": "326a6e39-ab57-4060-5db3-bf6d100f4f5e",
+    "ts": "2026-12-10T20:01:37.081Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "538cc39d-87bf-99b2-808c-ac50eacef0e0",
+    "ts": "2026-12-10T20:01:02.254Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "cc86010c-f12a-4113-e1dd-15aceb7c09d0",
+    "ts": "2026-12-10T20:00:24.882Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Il neige (feat. Marc Papillon)"
+  },
+  {
     "id": "518bb86a-e55d-05c6-0b3b-6f054e93073d",
     "ts": "2026-12-10T19:57:29.437Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "d970c8b5-1001-3268-85b3-3b5f052a5061",
-    "ts": "2026-12-10T01:12:12.886Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "d1d4597f-91b3-90cd-fa74-0ccc9cbe4fbd",
-    "ts": "2026-12-10T01:09:28.875Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "L'autre hemisphere"
-  },
-  {
-    "id": "2f878d41-97f4-4684-299f-e4aea049a113",
-    "ts": "2026-12-10T01:08:54.232Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Charland",
-    "title": "Lyon"
-  },
-  {
-    "id": "db3361b1-dd7b-011a-c449-51d803f621d8",
-    "ts": "2026-12-10T01:07:59.408Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
   }
 ]
