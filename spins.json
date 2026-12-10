@@ -1,5 +1,40 @@
 [
   {
+    "id": "5d887bb7-eab8-ed06-1f3b-7b04ea82e6da",
+    "ts": "2026-12-10T01:54:11.118Z",
+    "ch": "influencefranco",
+    "artists": "Signee florence",
+    "title": "High"
+  },
+  {
+    "id": "21ef5ab1-e8a6-e211-ce78-4416f8561c26",
+    "ts": "2026-12-10T01:52:42.710Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "6e26bffe-bb0b-3436-a907-4cae945ead96",
+    "ts": "2026-12-10T01:51:08.314Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Nuit Magique"
+  },
+  {
+    "id": "bfd5ce3e-93c5-a976-2844-d2184946f99e",
+    "ts": "2026-12-10T01:50:59.635Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Irresponsable (2000)"
+  },
+  {
+    "id": "a4a644f8-b189-92e6-565f-0318dead3171",
+    "ts": "2026-12-10T01:50:20.082Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
     "id": "48194009-c8b1-7930-8954-e973f4b9c26f",
     "ts": "2026-12-10T01:48:20.249Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Atach Tatuq Feat. Dee",
     "title": "Australie"
-  },
-  {
-    "id": "f3b0c855-864c-99c5-9ff2-0e9986f9ae96",
-    "ts": "2026-12-09T07:00:39.209Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "d8ca9835-3146-bf41-b7a5-660ab86fc07a",
-    "ts": "2026-12-09T06:57:44.411Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Je cours plus vite que toi"
-  },
-  {
-    "id": "0720262d-b60d-c69c-6c42-086e872ae2de",
-    "ts": "2026-12-09T06:57:13.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "a4861b2c-c857-8684-891d-e4522ea5a133",
-    "ts": "2026-12-09T06:55:55.832Z",
-    "ch": "attitudefranco",
-    "artists": "Saints Martyrs",
-    "title": "Minotaure (avec L-A Cassidy )"
-  },
-  {
-    "id": "bbede589-44f4-776f-2fa8-93681619cd22",
-    "ts": "2026-12-09T06:55:06.419Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin",
-    "title": "Dans la foule"
   }
 ]
