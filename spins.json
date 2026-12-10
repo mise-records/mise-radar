@@ -1,5 +1,40 @@
 [
   {
+    "id": "9df6b003-9cf1-14e9-5816-468d0e883404",
+    "ts": "2026-12-10T11:53:24.734Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
+    "id": "bb8240f0-882e-8bae-e2f2-515436de7037",
+    "ts": "2026-12-10T11:53:24.409Z",
+    "ch": "influencefranco",
+    "artists": "Levitation Beats, Shotto Guapo",
+    "title": "Orage"
+  },
+  {
+    "id": "5db9ccf3-db65-eef1-1145-c2b55973073f",
+    "ts": "2026-12-10T11:50:09.239Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Dis tout sans rien dire (2002)"
+  },
+  {
+    "id": "f5c363a1-030d-d090-c3f4-10dce89de5f1",
+    "ts": "2026-12-10T11:50:04.312Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "f2937e0c-2100-c560-e87a-4d61157f89f7",
+    "ts": "2026-12-10T11:49:35.024Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
     "id": "d9d4261b-0f9a-7396-d26c-6622bea43aa0",
     "ts": "2026-12-10T11:47:03.298Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "d16fcab4-cb52-d84f-d715-dda055e45c4a",
-    "ts": "2026-12-09T17:07:48.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "57d55f7d-eb07-548c-4037-c3b35aecf471",
-    "ts": "2026-12-09T17:06:17.018Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "34fb2097-2929-2051-1abf-ba040d757f0d",
-    "ts": "2026-12-09T17:06:13.999Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "c722094e-e5c7-70e6-2815-4ff11460b5fa",
-    "ts": "2026-12-09T17:03:50.459Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "1ad8bbe2-e10d-4510-0294-320aec5e93d7",
-    "ts": "2026-12-09T17:01:42.418Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
   }
 ]
