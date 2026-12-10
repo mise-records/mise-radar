@@ -1,5 +1,33 @@
 [
   {
+    "id": "8340a3d5-5234-972c-76f0-de151ba8fecb",
+    "ts": "2026-12-10T18:13:26.535Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "1908566f-f45f-9c03-0782-69fe86aedb8e",
+    "ts": "2026-12-10T18:11:41.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "d4cb45e8-c61f-1b05-fb9f-e480d1231ce5",
+    "ts": "2026-12-10T18:10:59.906Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "e3f81619-38de-90d3-33ff-68967d0cea21",
+    "ts": "2026-12-10T18:09:57.812Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
     "id": "63fc2e45-cc8b-2edf-3f94-590acbe6376f",
     "ts": "2026-12-10T18:08:10.248Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "MADRiiNA",
     "title": "TRANKiiLA"
-  },
-  {
-    "id": "7d129f4f-844d-edb0-b71b-19e97069fbf4",
-    "ts": "2026-12-09T23:21:57.740Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
-  },
-  {
-    "id": "bd7e01b3-8d24-79a0-bbbe-ce2b6afc6401",
-    "ts": "2026-12-09T23:21:08.867Z",
-    "ch": "lestubesfranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "fb9a969b-c825-1039-acd3-d26c57168f99",
-    "ts": "2026-12-09T23:18:53.435Z",
-    "ch": "attitudefranco",
-    "artists": "Claudia Bouvette, Sophia Bel",
-    "title": "First Date (Version francaise)"
-  },
-  {
-    "id": "264b1863-8e7b-593b-eac5-80153cb77056",
-    "ts": "2026-12-09T23:17:56.872Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Revolte vers (feat. Dan Fiyah Beats)"
   }
 ]
