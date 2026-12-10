@@ -1,5 +1,33 @@
 [
   {
+    "id": "1e117b95-553d-0e33-1473-8441c412c2d7",
+    "ts": "2026-12-10T10:28:46.602Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "cfb6c464-beaf-35fe-8dfb-0a1f3d744cc1",
+    "ts": "2026-12-10T10:26:21.335Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "28bd28aa-a23d-827c-beeb-333a941dd248",
+    "ts": "2026-12-10T10:25:56.939Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "9fb05bfd-428a-3b61-f005-1ca4ab08384f",
+    "ts": "2026-12-10T10:25:52.518Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Porte disparu (2009)"
+  },
+  {
     "id": "d70362e3-5a82-558a-82f6-bfdb032e14e0",
     "ts": "2026-12-10T10:24:00.317Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jules & Naomi",
     "title": "Karma"
-  },
-  {
-    "id": "a9a57101-84b7-7dd4-3d44-82c2a7b7a541",
-    "ts": "2026-12-09T15:36:47.101Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "edbe2013-e971-ab28-0152-b9faa1fe2be8",
-    "ts": "2026-12-09T15:35:55.957Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
-  },
-  {
-    "id": "b78e70c6-4633-dfec-8195-493949a1811f",
-    "ts": "2026-12-09T15:35:41.297Z",
-    "ch": "attitudefranco",
-    "artists": "Yan Riverin",
-    "title": "Nikaui (Nipaiamianan)"
-  },
-  {
-    "id": "7d98b956-4c08-b9e9-183c-f572c9d25318",
-    "ts": "2026-12-09T15:33:15.386Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
   }
 ]
