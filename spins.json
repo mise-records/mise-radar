@@ -1,5 +1,47 @@
 [
   {
+    "id": "2682f70f-ab17-9389-03f8-4ec7fa611ac1",
+    "ts": "2026-12-10T15:34:23.118Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "243e7588-af0c-d493-5707-c94d08b7095e",
+    "ts": "2026-12-10T15:34:12.425Z",
+    "ch": "attitudefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "4d6fa1c1-ebed-d924-0322-25d9c899b36b",
+    "ts": "2026-12-10T15:32:57.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
+    "id": "5d11c16e-ce16-d991-f718-d8be3208bdae",
+    "ts": "2026-12-10T15:30:45.632Z",
+    "ch": "attitudefranco",
+    "artists": "Scooter Gas",
+    "title": "Ricardo"
+  },
+  {
+    "id": "17559974-6381-986a-5d94-68ac456182c3",
+    "ts": "2026-12-10T15:30:20.519Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
+    "id": "7a013376-8477-26b9-09c5-ad971ffbffbc",
+    "ts": "2026-12-10T15:30:09.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
     "id": "d665ec83-fe9b-21da-396b-d71f2e892527",
     "ts": "2026-12-10T15:27:25.694Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dany Aube",
     "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "32afcbaa-0b25-af5f-effb-5f30005503c3",
-    "ts": "2026-12-09T20:46:12.557Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "09683f33-bcf5-4a8b-24eb-5f6a7d9ee913",
-    "ts": "2026-12-09T20:44:47.790Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Niquay",
-    "title": "Waratanak"
-  },
-  {
-    "id": "e11d9503-6958-ea12-c088-888f0bdbe477",
-    "ts": "2026-12-09T20:43:30.472Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Classe Noisette (feat. Katrine Sansregret & Phil Rxcket)"
-  },
-  {
-    "id": "fa503c80-c92d-5302-93d6-a9f54d96a788",
-    "ts": "2026-12-09T20:43:12.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "61b20104-63b1-7550-928c-8ae01f85dbd1",
-    "ts": "2026-12-09T20:41:54.675Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "1a42dc63-0c66-cf1c-68a8-4606d37c25b2",
-    "ts": "2026-12-09T20:40:55.325Z",
-    "ch": "influencefranco",
-    "artists": "goodgoodgood, Zach Chico, benjamiin",
-    "title": "goodgoodgood"
   }
 ]
