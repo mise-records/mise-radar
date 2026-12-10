@@ -1,5 +1,47 @@
 [
   {
+    "id": "3375e724-3c3c-a96e-dfd2-4c3150d49e2b",
+    "ts": "2026-12-10T18:05:03.688Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "4fa09acc-d585-98c4-53da-fc95c5f34684",
+    "ts": "2026-12-10T18:04:16.335Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "6c50e7d4-00e3-2e8a-639e-1afbd2a98e80",
+    "ts": "2026-12-10T18:02:36.007Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
+    "id": "61613933-10ea-9759-f4d3-fd90fb8f90e9",
+    "ts": "2026-12-10T18:01:55.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "b2ccb268-d634-b27d-7df9-940c7c3de7f0",
+    "ts": "2026-12-10T18:01:21.157Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
+    "id": "06ca46d6-7882-e0ac-5517-82c71a06dd72",
+    "ts": "2026-12-10T18:00:13.099Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
     "id": "6568bb7f-074f-e4b3-3edb-45a28d28fc1a",
     "ts": "2026-12-10T17:57:06.603Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "9b45ebe3-c416-8662-1cf7-352909aa78d4",
-    "ts": "2026-12-09T23:13:09.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "La Manic (1966)"
-  },
-  {
-    "id": "072eaba5-6353-0b87-ca2b-eeab60f08fec",
-    "ts": "2026-12-09T23:11:45.680Z",
-    "ch": "attitudefranco",
-    "artists": "Sylvain Cossette",
-    "title": "J'ai besoin (1999)"
-  },
-  {
-    "id": "c46009b4-53bf-8512-ed79-e5ae956a91d2",
-    "ts": "2026-12-09T23:11:27.285Z",
-    "ch": "influencefranco",
-    "artists": "Khaled",
-    "title": "C'est la vie (2012)"
-  },
-  {
-    "id": "440c9380-f41e-7b0d-3562-40baddc52a05",
-    "ts": "2026-12-09T23:09:25.321Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "3d8954d4-4f64-046f-4b90-7ad9c0e4946d",
-    "ts": "2026-12-09T23:09:11.706Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "9520ef51-2a7b-08e5-0d9a-5852cdf4f86d",
-    "ts": "2026-12-09T23:08:40.760Z",
-    "ch": "influencefranco",
-    "artists": "Jean L'Ocean",
-    "title": "Ensemble (ft Janie Lapierre Wazy Vargas)"
   }
 ]
