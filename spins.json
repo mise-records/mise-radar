@@ -1,5 +1,33 @@
 [
   {
+    "id": "d9d4261b-0f9a-7396-d26c-6622bea43aa0",
+    "ts": "2026-12-10T11:47:03.298Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "d45c78d6-6cbb-d8de-9d0b-498de70d1e01",
+    "ts": "2026-12-10T11:46:29.127Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
+    "id": "f1ecac9a-0c9b-4f2e-6378-e99257df5268",
+    "ts": "2026-12-10T11:45:29.901Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "aa95bc27-e362-e0c8-786c-bec6c51da7c2",
+    "ts": "2026-12-10T11:43:51.100Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "a5a1d9ed-8808-a06d-4fa1-3710a78cb007",
     "ts": "2026-12-10T11:42:25.507Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "David Campana",
     "title": "Souhait"
-  },
-  {
-    "id": "cf56c38e-352c-be0b-b4f1-053d80c6a7f5",
-    "ts": "2026-12-09T17:00:39.578Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "96a07033-9eb2-c997-0c9a-ce149e3fd995",
-    "ts": "2026-12-09T16:59:58.694Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "97d3b05f-8a9c-b471-70f1-ef5ece03b7c7",
-    "ts": "2026-12-09T16:56:47.885Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "69bc25a6-5d6c-69e7-f10b-31b6b215e489",
-    "ts": "2026-12-09T16:56:39.545Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Rouler en août"
   }
 ]
