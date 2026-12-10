@@ -1,5 +1,40 @@
 [
   {
+    "id": "717d9ed2-8e28-3498-b66c-7718ff9e7a26",
+    "ts": "2026-12-10T07:14:14.875Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leclerc",
+    "title": "Tangerine"
+  },
+  {
+    "id": "bc3ad200-0143-d26a-a28b-3de4164a4c79",
+    "ts": "2026-12-10T07:13:49.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "a21b315b-3b05-3565-c519-1797c04d46ea",
+    "ts": "2026-12-10T07:12:23.271Z",
+    "ch": "influencefranco",
+    "artists": "Pomme",
+    "title": "seule dans la foule"
+  },
+  {
+    "id": "8902ff18-df6a-f693-bd31-5e7dacc9a50f",
+    "ts": "2026-12-10T07:11:36.786Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "d13fe2e8-6967-bf6d-11f0-9a5258698682",
+    "ts": "2026-12-10T07:11:30.447Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "d3b4c595-db1e-fdae-e490-41d060f7bfb8",
     "ts": "2026-12-10T07:09:33.157Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Disiz & theodora",
     "title": "melodrama"
-  },
-  {
-    "id": "9d4d93a0-a731-6e0e-ae90-5e731e550456",
-    "ts": "2026-12-09T12:24:39.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "a18252be-a786-a7a2-68b7-df8f1bf40501",
-    "ts": "2026-12-09T12:21:43.325Z",
-    "ch": "attitudefranco",
-    "artists": "Mahéja",
-    "title": "Eau saline"
-  },
-  {
-    "id": "19628d4e-34a4-262b-62e4-2e884a9122f9",
-    "ts": "2026-12-09T12:21:35.489Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "dd0908c5-4adc-fab1-c2ad-0f96fc802dc4",
-    "ts": "2026-12-09T12:21:32.016Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "4a4ea903-91ac-bcde-580a-e72313791e1d",
-    "ts": "2026-12-09T12:18:17.094Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
