@@ -1,5 +1,33 @@
 [
   {
+    "id": "7cff511c-0a9f-ec10-6392-a1ee6705e4d9",
+    "ts": "2026-12-10T09:18:40.781Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "17ac6cf5-00ae-c80f-8fbe-553b49b6fbf0",
+    "ts": "2026-12-10T09:18:12.869Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "a738d54d-1e4b-1037-3f40-cdea34645f34",
+    "ts": "2026-12-10T09:15:52.097Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "0603a404-b000-4cb8-4d9c-4a43708e5092",
+    "ts": "2026-12-10T09:15:16.899Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo, Ramon Chicharron",
+    "title": "Apres la pluie"
+  },
+  {
     "id": "d0cb141a-5524-93f9-07ea-a0788d416861",
     "ts": "2026-12-10T09:14:11.707Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Angele & Justice",
     "title": "What You Want"
-  },
-  {
-    "id": "69191e70-02aa-a247-6add-96c0576d5998",
-    "ts": "2026-12-09T14:26:55.869Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
-    "title": "La riviere de Cassis"
-  },
-  {
-    "id": "57f4d86e-7105-e46a-ee09-2eac2e45147a",
-    "ts": "2026-12-09T14:26:22.520Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "15d0823a-b8a5-1726-06c6-2634ddb1a598",
-    "ts": "2026-12-09T14:24:49.019Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
-  },
-  {
-    "id": "1801d28a-b4c4-9a61-588c-e2e720eb6aa3",
-    "ts": "2026-12-09T14:24:43.253Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
