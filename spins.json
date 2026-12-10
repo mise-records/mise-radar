@@ -1,5 +1,19 @@
 [
   {
+    "id": "d986c037-3907-6163-94a9-545a4080fe4a",
+    "ts": "2026-12-10T02:46:40.570Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "fd4de65b-4be9-d527-c68c-0d88f536af3d",
+    "ts": "2026-12-10T02:46:36.610Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "109a8dca-4238-507e-aef0-e32efb452e99",
     "ts": "2026-12-10T02:43:42.273Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Evelyne Brochu",
     "title": "Une autre vie"
-  },
-  {
-    "id": "3c8dd507-803c-df53-55ca-4e5094a70f13",
-    "ts": "2026-12-09T07:53:35.140Z",
-    "ch": "influencefranco",
-    "artists": "Lisa Leblanc",
-    "title": "Gossip"
-  },
-  {
-    "id": "16fac35b-3394-5cec-8e8f-39c7a9cd2733",
-    "ts": "2026-12-09T07:50:50.736Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
   }
 ]
