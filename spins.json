@@ -1,5 +1,33 @@
 [
   {
+    "id": "04ba71e4-beec-bc04-9620-37e222b38cc0",
+    "ts": "2026-12-10T02:38:19.080Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
+    "id": "675da20a-bd5c-ab75-7381-c2a213bbc982",
+    "ts": "2026-12-10T02:36:32.038Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
+    "id": "3a8b7ca6-238a-8053-79c9-5516a2dcb1f5",
+    "ts": "2026-12-10T02:36:25.590Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "f2279996-daa9-6732-3f1f-48ebbc6c3612",
+    "ts": "2026-12-10T02:35:51.326Z",
+    "ch": "influencefranco",
+    "artists": "Phono",
+    "title": "Point De Mire (feat. Joly)"
+  },
+  {
     "id": "00048a76-0fed-5d9b-b34a-0309bf83a4a1",
     "ts": "2026-12-10T02:33:03.132Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Yihou"
-  },
-  {
-    "id": "7ddb8c8b-6ea9-3843-6365-9a84c59d7331",
-    "ts": "2026-12-09T07:44:16.553Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "d91be35f-1deb-a9c8-5211-495a9b722c48",
-    "ts": "2026-12-09T07:42:53.579Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "La journee va etre chaude"
-  },
-  {
-    "id": "5bb9a715-bb82-e6bb-f03e-9ed4d4a28fcd",
-    "ts": "2026-12-09T07:40:42.392Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "601fb83c-a9dc-f38c-1d43-afad13822859",
-    "ts": "2026-12-09T07:39:53.312Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
