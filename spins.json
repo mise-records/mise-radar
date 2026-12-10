@@ -1,5 +1,26 @@
 [
   {
+    "id": "e230c305-1758-a833-9b32-3b2e4c400db3",
+    "ts": "2026-12-10T19:02:13.869Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "9fd6c7bd-fb48-77d5-96df-c8e49482c7b7",
+    "ts": "2026-12-10T19:01:06.921Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "b75ac52f-3c99-7899-0f18-35fa8a09f2a9",
+    "ts": "2026-12-10T19:01:03.338Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
     "id": "3514a04f-86df-ff9f-63ad-a67571c6e4d8",
     "ts": "2026-12-10T18:58:33.237Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Colin Leo",
     "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "6751bf43-64b3-946e-6c7a-829bcaff285c",
-    "ts": "2026-12-10T00:11:45.416Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "56d259e7-dd0d-1f19-177e-fedd8f59d3a5",
-    "ts": "2026-12-10T00:10:56.464Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "a508d762-26c2-10ed-bb50-2d929500e61c",
-    "ts": "2026-12-10T00:09:31.649Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
   }
 ]
