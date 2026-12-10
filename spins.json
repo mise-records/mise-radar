@@ -1,5 +1,33 @@
 [
   {
+    "id": "7ae940ed-cae6-c905-bb27-fc4acefbcff1",
+    "ts": "2026-12-10T01:42:39.164Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
+    "id": "4bbf155f-601f-adeb-8a8b-fa21ddc36e4a",
+    "ts": "2026-12-10T01:41:08.964Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "3d5bd5d9-ac39-a005-0d67-a2c906dec19a",
+    "ts": "2026-12-10T01:40:43.368Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "c6336449-4a85-61c1-c61c-d3f9017ec200",
+    "ts": "2026-12-10T01:39:41.465Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Ronds"
+  },
+  {
     "id": "944f5f3e-dd44-2d0a-5d86-59b8ad3396f1",
     "ts": "2026-12-10T01:38:02.610Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vulgaires Machins",
     "title": "Un peu plus fort (2010)"
-  },
-  {
-    "id": "83ad7cbb-e67a-fb7d-0f50-ff24c3c06b2c",
-    "ts": "2026-12-09T06:50:02.895Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "729efcc2-2bc3-a9ff-cd53-dc5bcace1677",
-    "ts": "2026-12-09T06:49:51.426Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "b5e0fb53-4b72-7ae5-a09f-d8c5d8474880",
-    "ts": "2026-12-09T06:47:43.942Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "17899753-5da8-2aea-4d37-b8bd41e6aada",
-    "ts": "2026-12-09T06:47:23.812Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Le vice et le culte"
   }
 ]
