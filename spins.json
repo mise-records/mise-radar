@@ -1,5 +1,26 @@
 [
   {
+    "id": "4c7fa0a5-686e-858f-8fa2-0a6c1c7bd100",
+    "ts": "2026-12-10T06:21:43.936Z",
+    "ch": "influencefranco",
+    "artists": "Knlo & DJ Manifest",
+    "title": "TOI"
+  },
+  {
+    "id": "2ac6fae5-7747-9cce-f39f-4c5528df68cc",
+    "ts": "2026-12-10T06:21:41.698Z",
+    "ch": "attitudefranco",
+    "artists": "Canular",
+    "title": "Limonade"
+  },
+  {
+    "id": "26c572b3-12f4-2aa7-31cd-2e6f59ba9186",
+    "ts": "2026-12-10T06:20:54.847Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
     "id": "20543032-4a1b-fa77-778c-b215f8e81488",
     "ts": "2026-12-10T06:18:57.241Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tizzo & Shreez",
     "title": "Chill?"
-  },
-  {
-    "id": "2427de3a-4a0c-14f5-c55a-5f40f93595a8",
-    "ts": "2026-12-09T11:26:30.601Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Limousine"
-  },
-  {
-    "id": "a58598d7-60db-0501-1b2e-134246e9f573",
-    "ts": "2026-12-09T11:26:16.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "090a89f4-c14a-0a9f-4398-9f1b3713f1cb",
-    "ts": "2026-12-09T11:23:14.911Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
   }
 ]
