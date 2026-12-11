@@ -1,5 +1,19 @@
 [
   {
+    "id": "49b867a6-119c-71a0-2326-614f882265ae",
+    "ts": "2026-12-11T19:31:31.917Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "6363975b-a2d9-f438-76e2-8d9b5c953f2c",
+    "ts": "2026-12-11T19:30:37.724Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
     "id": "b3378ad7-e763-74de-a4f2-6cd1736d68f5",
     "ts": "2026-12-11T19:29:30.299Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kamilou",
     "title": "Paranormal"
-  },
-  {
-    "id": "16757fb3-47c1-e850-fbdd-8e14f7412273",
-    "ts": "2026-12-11T00:41:33.808Z",
-    "ch": "attitudefranco",
-    "artists": "Will Verreault",
-    "title": "Feu de foret"
-  },
-  {
-    "id": "71415262-51bc-2ec3-5226-3c7d705f93bd",
-    "ts": "2026-12-11T00:39:18.569Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
