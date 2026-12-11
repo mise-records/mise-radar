@@ -1,5 +1,47 @@
 [
   {
+    "id": "c0abdcd1-6899-39d6-a3e8-349c5fe625a1",
+    "ts": "2026-12-11T13:44:50.676Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
+    "id": "9fd67927-18e1-e011-a607-f9fca0764b05",
+    "ts": "2026-12-11T13:44:33.806Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "614505ac-f86f-f422-2e3b-6be42fb731b0",
+    "ts": "2026-12-11T13:41:49.461Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
+    "id": "58dd0a3e-e615-c07c-5f4b-c492fb471fab",
+    "ts": "2026-12-11T13:40:52.667Z",
+    "ch": "attitudefranco",
+    "artists": "Okoume",
+    "title": "Le bruit des origines (1997)"
+  },
+  {
+    "id": "7c024847-9322-f277-bf2c-a00884c3cc9f",
+    "ts": "2026-12-11T13:40:42.624Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "9dc0a30d-96a8-4aca-7f35-f0a2fe7cc36e",
+    "ts": "2026-12-11T13:39:44.412Z",
+    "ch": "influencefranco",
+    "artists": "Tifloccon",
+    "title": "ti claude"
+  },
+  {
     "id": "b52e6368-88bd-f701-1405-5a642cb87c48",
     "ts": "2026-12-11T13:37:24.742Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Etienne Dufresne",
     "title": "Rien"
-  },
-  {
-    "id": "f3c78c5f-8693-3782-a129-c38360d82c04",
-    "ts": "2026-12-10T18:51:42.102Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "03504fe1-1335-fcdf-64fe-378b4bcb1549",
-    "ts": "2026-12-10T18:49:40.533Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "1276b2a7-ce7d-da42-163c-db6836d92120",
-    "ts": "2026-12-10T18:48:36.464Z",
-    "ch": "attitudefranco",
-    "artists": "Baume",
-    "title": "Rouge amer"
-  },
-  {
-    "id": "4d5d867d-0eed-aba5-ef11-b630c911babc",
-    "ts": "2026-12-10T18:48:03.845Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "fa10934b-2105-0f38-c8f0-25bfe3fe8ff3",
-    "ts": "2026-12-10T18:47:02.257Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "9277adfe-80b0-25a3-bfff-e1c2b33ad165",
-    "ts": "2026-12-10T18:45:41.598Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
   }
 ]
