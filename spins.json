@@ -1,5 +1,40 @@
 [
   {
+    "id": "ae88f32b-f7a2-6904-6e29-07accf3a1596",
+    "ts": "2026-12-11T08:59:08.217Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "Sur Le Plancher"
+  },
+  {
+    "id": "9256cdf8-1bd5-b309-c51a-5ce2369d90a8",
+    "ts": "2026-12-11T08:58:18.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "80288da5-1f70-3160-48ae-fe41fd9a6420",
+    "ts": "2026-12-11T08:56:06.222Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "043088f5-36af-5590-7912-1a5f6ea010f2",
+    "ts": "2026-12-11T08:55:30.496Z",
+    "ch": "influencefranco",
+    "artists": "Sabrina Sabotage",
+    "title": "Dans mes DMs"
+  },
+  {
+    "id": "ead89482-06e4-8126-582b-cad89f8baeb8",
+    "ts": "2026-12-11T08:55:09.349Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Différent comme toi"
+  },
+  {
     "id": "2a90f07d-d7d5-86f1-b16a-ccbbdc9e8424",
     "ts": "2026-12-11T08:53:18.797Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet",
     "title": "Un beau grand bateau"
-  },
-  {
-    "id": "ccb26900-3487-d9ee-d54f-5a5c52f7b5dc",
-    "ts": "2026-12-10T14:10:28.090Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "ff0810b9-f2f7-140d-9f70-d5140241e942",
-    "ts": "2026-12-10T14:07:56.403Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "ccac3e83-455b-1b5a-bfdf-05d145047f90",
-    "ts": "2026-12-10T14:07:42.794Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "a651ca78-6a8e-b991-c693-4092eb4c15ea",
-    "ts": "2026-12-10T14:06:36.728Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Mon Joe (1978)"
-  },
-  {
-    "id": "c80df2f4-6293-628d-ad9c-7dd9b6167c74",
-    "ts": "2026-12-10T14:05:14.645Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
   }
 ]
