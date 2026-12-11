@@ -1,5 +1,40 @@
 [
   {
+    "id": "c2a05755-079a-0073-3922-c58f3a816e81",
+    "ts": "2026-12-11T23:04:01.384Z",
+    "ch": "influencefranco",
+    "artists": "Gab Paquet",
+    "title": "Aujourd'hui, il est ne"
+  },
+  {
+    "id": "6150847d-0611-70f5-8727-f4efe1681b8a",
+    "ts": "2026-12-11T23:02:58.275Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "a4991bdd-52d5-ee7d-9f80-dff5b91a971e",
+    "ts": "2026-12-11T23:01:44.925Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "5a5b049d-48ab-ecb5-95f3-cc7cfb823a2f",
+    "ts": "2026-12-11T23:00:33.808Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "eaeca1d4-717d-13c7-2d82-eab6483c60e6",
+    "ts": "2026-12-11T22:59:05.807Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
     "id": "a569bd14-91de-ae7f-fc9e-cbdd8592f525",
     "ts": "2026-12-11T22:57:38.865Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Hier encore (1964)"
-  },
-  {
-    "id": "3d9a3c4a-343b-d9cc-4bd1-7c28196bdc27",
-    "ts": "2026-12-11T04:08:42.329Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "b4c87942-44df-575a-4d0d-53f80a99d707",
-    "ts": "2026-12-11T04:07:28.281Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "7e66aa15-7fc4-4b1f-2805-bb640dcbfb00",
-    "ts": "2026-12-11T04:05:31.613Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "40e1535c-824f-1244-ed48-e548cd509eeb",
-    "ts": "2026-12-11T04:05:18.876Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
-  },
-  {
-    "id": "1c6f9d5d-8e1f-4664-b77a-0a0e0b6cde48",
-    "ts": "2026-12-11T04:04:00.337Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Concentration"
   }
 ]
