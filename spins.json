@@ -1,5 +1,47 @@
 [
   {
+    "id": "30ab67e5-1c24-ce79-89f3-efc0b11b41d1",
+    "ts": "2026-12-11T10:59:57.959Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "261f08ec-79a4-93f7-d010-092f2fa1c445",
+    "ts": "2026-12-11T10:59:15.439Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "d93caf83-3d0b-9012-d37d-e44aa75a843a",
+    "ts": "2026-12-11T10:57:46.761Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "4c0e981d-4819-635e-50ee-b71863b972ac",
+    "ts": "2026-12-11T10:56:46.069Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Rien ne m'etonne"
+  },
+  {
+    "id": "0c2a6aac-61f2-2294-f2df-eec8f02d98b6",
+    "ts": "2026-12-11T10:55:38.953Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "e7ad3e00-aaca-e2d9-3c1f-d90186a8e735",
+    "ts": "2026-12-11T10:54:29.161Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
     "id": "3279e771-afb5-1d5b-3eec-42857488fc4a",
     "ts": "2026-12-11T10:54:21.552Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "35bc5f16-d83b-ea67-7cb6-1ba8c5d157ce",
-    "ts": "2026-12-10T16:09:54.241Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
-  },
-  {
-    "id": "dd6c536e-f180-0dce-5dd2-c0ef66f20c4a",
-    "ts": "2026-12-10T16:09:40.274Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "d3d63e74-23c5-719e-90d1-eb80359c0fff",
-    "ts": "2026-12-10T16:09:19.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "4a1a6aa1-fcc0-1344-eb09-e046e8a83ed2",
-    "ts": "2026-12-10T16:07:14.286Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "9a764ca1-fba0-9441-585d-bc282d62338a",
-    "ts": "2026-12-10T16:06:27.362Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "493a29d1-4b30-e93c-8e57-b19b46a5ba90",
-    "ts": "2026-12-10T16:06:05.581Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
   }
 ]
