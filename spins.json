@@ -1,5 +1,26 @@
 [
   {
+    "id": "923ff136-b3b8-527f-2201-9451d087b6f0",
+    "ts": "2026-12-11T12:17:38.989Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "a8ce3668-49ba-cf8a-08a4-188bd48d4da6",
+    "ts": "2026-12-11T12:16:49.210Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "56ae1662-8c4a-b4fc-eec9-c6a4bcf86df7",
+    "ts": "2026-12-11T12:16:04.034Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
     "id": "f65b2764-57f5-bed7-ce2e-33a71c84860b",
     "ts": "2026-12-11T12:13:04.910Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lou-adriane Cassidy",
     "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "2999a4e5-cdf7-e519-65f5-aa1b1fce441d",
-    "ts": "2026-12-10T17:24:27.321Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "13e591ba-9d90-3eeb-b55b-09de0398f513",
-    "ts": "2026-12-10T17:23:43.994Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "45821bac-357f-ca61-ad90-96b1c403cfb0",
-    "ts": "2026-12-10T17:21:41.698Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Je cours après Marie (2014)"
   }
 ]
