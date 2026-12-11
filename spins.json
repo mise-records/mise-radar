@@ -1,5 +1,47 @@
 [
   {
+    "id": "7b4c1089-b16c-eb1d-3b69-a3f422b773d8",
+    "ts": "2026-12-11T06:53:11.060Z",
+    "ch": "attitudefranco",
+    "artists": "Le Clan de la Savate",
+    "title": "Mauvais chien"
+  },
+  {
+    "id": "dfc92442-c507-cf28-50c2-9e5dff152dcc",
+    "ts": "2026-12-11T06:52:11.489Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "65c62a8f-5886-0238-b117-4190cab85f2a",
+    "ts": "2026-12-11T06:52:07.072Z",
+    "ch": "influencefranco",
+    "artists": "Mayfly",
+    "title": "Ma peau brule"
+  },
+  {
+    "id": "aa3422c7-cea7-4820-8869-6fbab5ca27c8",
+    "ts": "2026-12-11T06:51:09.578Z",
+    "ch": "attitudefranco",
+    "artists": "Pust",
+    "title": "La faute de la boite"
+  },
+  {
+    "id": "5b8f038a-4049-643f-9307-14aacba223fe",
+    "ts": "2026-12-11T06:49:34.880Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "f06d3ce7-5035-518e-8a71-5c0ce98ae9a9",
+    "ts": "2026-12-11T06:49:17.788Z",
+    "ch": "influencefranco",
+    "artists": "Daria Colonna",
+    "title": "Les valises"
+  },
+  {
     "id": "c89ae2bd-fe4c-a20f-0458-cfa93f434fe4",
     "ts": "2026-12-11T06:47:14.707Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lea Nova",
     "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "ad4861b9-cb9e-f1d1-bede-9b32945d3d13",
-    "ts": "2026-12-10T12:04:04.563Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "425a68c4-65ee-94b7-ab54-92b6826bdf92",
-    "ts": "2026-12-10T12:03:48.660Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "660cf6cb-0247-ffc9-066a-5e1196554dff",
-    "ts": "2026-12-10T12:03:06.476Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
-  },
-  {
-    "id": "ae5ac7ed-d3a2-bfa9-b954-2776ea953407",
-    "ts": "2026-12-10T12:01:25.186Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "22a9962c-67dc-a708-0af8-690930a6af3c",
-    "ts": "2026-12-10T12:00:47.249Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "dc2944bb-ee6f-ff4d-6867-ce82159d8840",
-    "ts": "2026-12-10T12:00:42.601Z",
-    "ch": "influencefranco",
-    "artists": "Les BB",
-    "title": "J'ai vu maman embrasser (1993)"
   }
 ]
