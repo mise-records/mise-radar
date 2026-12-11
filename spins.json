@@ -1,5 +1,26 @@
 [
   {
+    "id": "7d0a309d-f25a-a0d0-22a4-6b61d6271392",
+    "ts": "2026-12-11T08:01:52.002Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "24d183f6-2a4b-948c-3026-28d3f6d62c2c",
+    "ts": "2026-12-11T08:01:33.240Z",
+    "ch": "influencefranco",
+    "artists": "Salimo",
+    "title": "Porte"
+  },
+  {
+    "id": "e53eef74-71de-66a7-8f3b-2b056bc983d5",
+    "ts": "2026-12-11T08:01:05.520Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
     "id": "bbdbfbde-b998-27fe-a590-7f567bf3a366",
     "ts": "2026-12-11T07:59:24.458Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Bebe requin (1967)"
-  },
-  {
-    "id": "c9c45cc5-f996-b87b-bc56-22e27fac7853",
-    "ts": "2026-12-10T13:14:52.719Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "fbb51351-c6e1-0c83-0a0b-b3d2c2d7120d",
-    "ts": "2026-12-10T13:13:55.837Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "5e6a353a-4e36-b6ae-733a-857a6c8f68a4",
-    "ts": "2026-12-10T13:12:37.665Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
   }
 ]
