@@ -1,5 +1,19 @@
 [
   {
+    "id": "b874a627-b16e-6bbd-6747-489da52e0c5c",
+    "ts": "2026-12-11T05:18:17.414Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "2c06a6e6-37c1-e391-a5c9-1388cecec479",
+    "ts": "2026-12-11T05:17:05.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Les cactus"
+  },
+  {
     "id": "2884479c-8912-5412-2ea1-dbe44830d03d",
     "ts": "2026-12-11T05:14:38.242Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "RATATA"
-  },
-  {
-    "id": "cfb6c464-beaf-35fe-8dfb-0a1f3d744cc1",
-    "ts": "2026-12-10T10:26:21.335Z",
-    "ch": "influencefranco",
-    "artists": "Cath Darbouze et Rose Adam",
-    "title": "Soulagée"
-  },
-  {
-    "id": "28bd28aa-a23d-827c-beeb-333a941dd248",
-    "ts": "2026-12-10T10:25:56.939Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
   }
 ]
