@@ -1,5 +1,33 @@
 [
   {
+    "id": "412f993b-fd91-52a9-bb2e-4d3bc58ea35a",
+    "ts": "2026-12-11T17:03:18.407Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha Schneider",
+    "title": "L'Ocean des Amoureux"
+  },
+  {
+    "id": "4daa6703-f42c-2cf4-08d0-ba2a36370efc",
+    "ts": "2026-12-11T17:03:16.181Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "22e240ed-6c8f-8da0-4ab5-03b38ba6340e",
+    "ts": "2026-12-11T17:03:05.087Z",
+    "ch": "attitudefranco",
+    "artists": "Audrey Gagnon & Mike Lee",
+    "title": "Noel Chez Moi Noel Chez Toi"
+  },
+  {
+    "id": "a1cb6fb9-1572-7e78-f971-e8dba67a9510",
+    "ts": "2026-12-11T17:01:01.473Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Hymne a la beaute du monde (1979)"
+  },
+  {
     "id": "dd355d29-72a5-c2ee-c10f-8490e2e167ea",
     "ts": "2026-12-11T17:00:12.442Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "La fin du show"
-  },
-  {
-    "id": "8400ee9a-521a-a688-a77e-d52beb0bf48c",
-    "ts": "2026-12-10T22:12:48.777Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "248395b5-b51a-3b78-c92c-6d1ec6c5f0c6",
-    "ts": "2026-12-10T22:11:42.052Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "Encore et encore"
-  },
-  {
-    "id": "e476d36c-3593-cea9-aa44-59bf28da4339",
-    "ts": "2026-12-10T22:11:00.659Z",
-    "ch": "lestubesfranco",
-    "artists": "Daran Et Les Chaises",
-    "title": "Dormir dehors (1994)"
-  },
-  {
-    "id": "d54b5a5d-99b4-df9f-4860-bc81463db6fc",
-    "ts": "2026-12-10T22:09:44.843Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
   }
 ]
