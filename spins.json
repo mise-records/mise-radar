@@ -1,5 +1,40 @@
 [
   {
+    "id": "45bc5976-5e43-4527-073a-01e2ea9ce380",
+    "ts": "2026-12-11T02:49:28.703Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Houston"
+  },
+  {
+    "id": "a11a4fa9-5cde-edf5-a5d2-ee2d0754dd0c",
+    "ts": "2026-12-11T02:49:19.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "0fcc8e94-1313-2d1b-2a5a-a4b122cd0eec",
+    "ts": "2026-12-11T02:47:43.426Z",
+    "ch": "attitudefranco",
+    "artists": "Clodelle",
+    "title": "Fous de nous deux"
+  },
+  {
+    "id": "6d81f615-adcc-f8ff-45be-43c3f2ed6382",
+    "ts": "2026-12-11T02:46:34.489Z",
+    "ch": "influencefranco",
+    "artists": "Nicky D Soundz",
+    "title": "Il faudra danser"
+  },
+  {
+    "id": "ba3867c4-446a-81c2-c938-509b92bddc73",
+    "ts": "2026-12-11T02:46:30.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
     "id": "efe3a7bb-ad91-6a97-2c32-0d34c19494ac",
     "ts": "2026-12-11T02:44:01.272Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jean Leloup",
     "title": "1990 (1990)"
-  },
-  {
-    "id": "cec8f666-3030-62c2-506a-0706132c55bc",
-    "ts": "2026-12-10T08:02:34.440Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "80daafef-0442-6060-d24f-29fac4cfa156",
-    "ts": "2026-12-10T08:02:29.839Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "49a10de7-3000-5bf8-3496-06cd9abb94ca",
-    "ts": "2026-12-10T08:00:39.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "87418499-d23e-6441-a819-bf38af5af939",
-    "ts": "2026-12-10T07:59:59.863Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "e8b354f8-4ff5-26fa-f5da-30a50721266a",
-    "ts": "2026-12-10T07:58:37.081Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Baert",
-    "title": "Version de toi"
   }
 ]
