@@ -1,5 +1,26 @@
 [
   {
+    "id": "80782d78-d1c0-d421-f4a9-34a334717636",
+    "ts": "2026-12-11T09:43:03.304Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "52b99481-82fd-2b28-15f3-6426ac85a38d",
+    "ts": "2026-12-11T09:41:55.743Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
+    "id": "0a136fb7-5cf2-c296-7b79-510336268126",
+    "ts": "2026-12-11T09:41:02.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
     "id": "d2632fe4-6f40-570d-d874-69e7e0d20769",
     "ts": "2026-12-11T09:39:05.795Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur De Pirate",
     "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "ead98f78-ad58-8658-6094-83e1d3f579e9",
-    "ts": "2026-12-10T14:55:02.193Z",
-    "ch": "influencefranco",
-    "artists": "Naomi, Marie-Mai",
-    "title": "Pleurer sur le dancefloor"
-  },
-  {
-    "id": "19966490-9818-c9b0-d914-daa3f6eb8e39",
-    "ts": "2026-12-10T14:54:12.679Z",
-    "ch": "attitudefranco",
-    "artists": "Eileen",
-    "title": "Ces bottes sont faites pour marcher (1966)"
-  },
-  {
-    "id": "728a0d5d-fd69-fcbe-cdda-4261aa994525",
-    "ts": "2026-12-10T14:53:14.226Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
   }
 ]
