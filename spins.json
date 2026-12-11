@@ -1,5 +1,26 @@
 [
   {
+    "id": "b45f8659-44ef-34b3-c79d-9292a2976c46",
+    "ts": "2026-12-11T12:48:09.253Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "ebe0c675-2bfc-4109-cd71-8aa269a23f10",
+    "ts": "2026-12-11T12:47:26.515Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Rivard",
+    "title": "Le gout de l'eau (1992)"
+  },
+  {
+    "id": "67236787-8248-c7c6-a380-16e921455998",
+    "ts": "2026-12-11T12:46:04.935Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
     "id": "6263aded-09b6-d2a6-fe84-3689f1241c2d",
     "ts": "2026-12-11T12:44:39.385Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "cc114387-db4f-3d64-f0f8-0a6fbf3d8958",
-    "ts": "2026-12-10T17:56:28.182Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "43907dea-6027-8fa5-6cfc-ec84dd694842",
-    "ts": "2026-12-10T17:55:42.131Z",
-    "ch": "attitudefranco",
-    "artists": "Oli Féra",
-    "title": "Pick-up truck"
-  },
-  {
-    "id": "e17d228c-e075-4f41-40d4-1f6c5509fa03",
-    "ts": "2026-12-10T17:53:46.756Z",
-    "ch": "influencefranco",
-    "artists": "Queen Ka",
-    "title": "Ca commence (Poeme de Catherine Cote)"
   }
 ]
