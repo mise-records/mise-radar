@@ -1,5 +1,33 @@
 [
   {
+    "id": "6a2d8ea8-20bb-76d4-0ed7-4fc86981878b",
+    "ts": "2026-12-11T13:23:54.599Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Pookie"
+  },
+  {
+    "id": "61cb1702-5288-590e-cc24-499c2e42cae3",
+    "ts": "2026-12-11T13:23:01.382Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "351e33c3-a3a5-7dfe-2d48-16294aad859c",
+    "ts": "2026-12-11T13:22:26.635Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres Petra",
+    "title": "Mes Chums De Boys"
+  },
+  {
+    "id": "e131b362-cb99-c0e2-c065-bd5dcb1a8a55",
+    "ts": "2026-12-11T13:19:47.996Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
     "id": "078702e9-1ae3-cca6-bb95-ba55033d3941",
     "ts": "2026-12-11T13:15:17.711Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "10b1c2d9-cd50-55d4-603d-f8ba73b80f8e",
-    "ts": "2026-12-10T18:29:59.615Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "3511696f-b9bd-71d0-e445-060cef4eb97d",
-    "ts": "2026-12-10T18:29:42.807Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "039e5678-1938-ef7e-b992-447dae72aba5",
-    "ts": "2026-12-10T18:27:54.370Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "d64c5f21-b642-50c1-066b-d17ee40866ec",
-    "ts": "2026-12-10T18:27:32.816Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Frenette",
-    "title": "À notre bonheur"
   }
 ]
