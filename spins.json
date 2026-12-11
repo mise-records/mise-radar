@@ -1,5 +1,54 @@
 [
   {
+    "id": "1edb9d2d-3aa9-bce9-6a56-3391dbf1ed3d",
+    "ts": "2026-12-11T01:39:18.097Z",
+    "ch": "attitudefranco",
+    "artists": "Dan Moisan",
+    "title": "Un autre Noel"
+  },
+  {
+    "id": "c9b776a8-68ef-1c16-9bfe-86ab10f7469c",
+    "ts": "2026-12-11T01:39:02.439Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "8080a013-f6c3-b2c8-5119-98f60c610969",
+    "ts": "2026-12-11T01:39:00.106Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Rassure-moi"
+  },
+  {
+    "id": "b28a332a-6008-d072-227e-459685b19eff",
+    "ts": "2026-12-11T01:36:58.048Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Laisse tomber"
+  },
+  {
+    "id": "fb02d676-8280-7361-c4a2-b652336d1537",
+    "ts": "2026-12-11T01:36:10.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "583a2d5a-91be-a3af-9b91-65075e3f7e6e",
+    "ts": "2026-12-11T01:35:46.816Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "07a28ed3-8e40-d410-bc57-eae1b6a4da16",
+    "ts": "2026-12-11T01:35:02.878Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Un peu de nous (feat. Zach Chico)"
+  },
+  {
     "id": "e57b84f6-58dc-b9f0-4d0f-356bf6104e14",
     "ts": "2026-12-11T01:32:41.810Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chantal Renaud",
     "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "9817b2b1-6148-dbda-d26c-61eace311896",
-    "ts": "2026-12-10T06:54:50.309Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Golden Age"
-  },
-  {
-    "id": "97d2b667-7e01-7c16-fa6f-4dc877076a9b",
-    "ts": "2026-12-10T06:53:39.699Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Jaloux"
-  },
-  {
-    "id": "6f086e0e-1b7c-4b73-7a7f-61090f7cbbd6",
-    "ts": "2026-12-10T06:51:51.273Z",
-    "ch": "attitudefranco",
-    "artists": "Lagora",
-    "title": "Entropie"
-  },
-  {
-    "id": "6f3c9735-4609-11db-6f39-3a36b2422b4d",
-    "ts": "2026-12-10T06:50:57.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "7f565a08-659f-782a-77f4-ed158471a608",
-    "ts": "2026-12-10T06:49:37.279Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Ton coeur qui bat"
-  },
-  {
-    "id": "0cc34e7c-cf84-900b-98f5-4aaf865032f5",
-    "ts": "2026-12-10T06:48:38.329Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Appelby",
-    "title": "Immobile"
-  },
-  {
-    "id": "638a7ba7-a16e-a7bc-ff85-a01252d88f3d",
-    "ts": "2026-12-10T06:47:10.063Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
   }
 ]
