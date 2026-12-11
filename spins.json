@@ -1,5 +1,33 @@
 [
   {
+    "id": "c163d803-7fef-7a2c-85c8-86a20926b0c0",
+    "ts": "2026-12-11T21:23:57.778Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "3637a1a1-ba7c-d8f2-b839-0508e236a433",
+    "ts": "2026-12-11T21:23:06.100Z",
+    "ch": "attitudefranco",
+    "artists": "Fuudge",
+    "title": "J'aimerais ben ca aimer ca (mais j'aime pas ca)"
+  },
+  {
+    "id": "9be42546-cea2-b46f-7386-6986e1fb310d",
+    "ts": "2026-12-11T21:21:47.279Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Betta Lemme",
+    "title": "Dance With the Sun (Ole Ole)"
+  },
+  {
+    "id": "ca4d4338-9db8-6244-4d70-feb982de0210",
+    "ts": "2026-12-11T21:21:24.881Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
     "id": "d1422d7d-ee73-370a-1f5c-db5597cd3a60",
     "ts": "2026-12-11T21:19:23.687Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lauriane Morel",
     "title": "Entre l'epave et le fond"
-  },
-  {
-    "id": "8a528fe5-ddf4-6b12-25ea-8e2250362570",
-    "ts": "2026-12-11T02:31:20.687Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage",
-    "title": "MINI CLUB"
-  },
-  {
-    "id": "046f9c52-ac3b-a962-618b-a4710e763b0a",
-    "ts": "2026-12-11T02:30:55.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
-  },
-  {
-    "id": "ed536260-13bf-37a8-dd6a-4b0d5f90ba3f",
-    "ts": "2026-12-11T02:30:16.591Z",
-    "ch": "attitudefranco",
-    "artists": "Julien Clerc",
-    "title": "Coeur de rocker (1982)"
-  },
-  {
-    "id": "379290a1-6e3a-7061-cdc5-164158200bc9",
-    "ts": "2026-12-11T02:28:07.815Z",
-    "ch": "influencefranco",
-    "artists": "Éléa",
-    "title": "Bientôt"
   }
 ]
