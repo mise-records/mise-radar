@@ -1,5 +1,33 @@
 [
   {
+    "id": "b56d2c38-0d8e-5099-e442-54091c3e6ac8",
+    "ts": "2026-12-11T08:42:29.150Z",
+    "ch": "attitudefranco",
+    "artists": "Celeste Levis",
+    "title": "Chante Noel"
+  },
+  {
+    "id": "b5bad777-2909-6b37-5ba2-7668a5daed77",
+    "ts": "2026-12-11T08:42:00.716Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Bun Dem"
+  },
+  {
+    "id": "45747d57-16c8-ac56-1ee2-97132f9b2fa1",
+    "ts": "2026-12-11T08:40:56.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "4e67a71f-111a-5252-e084-a3f67371b850",
+    "ts": "2026-12-11T08:40:20.450Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
     "id": "136d54d1-8092-7659-20f8-e3cacef83739",
     "ts": "2026-12-11T08:39:08.646Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Granjeu & SeinsSucrer",
     "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "aae83193-2f8b-1c75-151b-400806114b3c",
-    "ts": "2026-12-10T13:55:01.596Z",
-    "ch": "attitudefranco",
-    "artists": "Ludovick Bourgeois",
-    "title": "Jamais s'oublier"
-  },
-  {
-    "id": "5baa8c4a-7072-52c6-9d94-6f89c14306c5",
-    "ts": "2026-12-10T13:54:21.099Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "e8022b76-3bd3-7e29-a6cd-5b73ce793c7d",
-    "ts": "2026-12-10T13:52:56.948Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "965f3ecc-2c38-c93a-8fed-8a69c1084643",
-    "ts": "2026-12-10T13:51:54.640Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacqueline Taieb",
-    "title": "La plus belle chanson (1967)"
   }
 ]
