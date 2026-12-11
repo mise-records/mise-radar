@@ -1,5 +1,19 @@
 [
   {
+    "id": "56205baf-896a-ab20-b4fc-dc998ee97dd9",
+    "ts": "2026-12-11T21:41:33.031Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "5eb68c02-6001-e969-6188-4b8f6d9e7722",
+    "ts": "2026-12-11T21:40:46.150Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "75b8c1bf-c9ee-35a6-acb9-c983b6b4feae",
     "ts": "2026-12-11T21:40:03.937Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres",
     "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "0fcc8e94-1313-2d1b-2a5a-a4b122cd0eec",
-    "ts": "2026-12-11T02:47:43.426Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Fous de nous deux"
-  },
-  {
-    "id": "6d81f615-adcc-f8ff-45be-43c3f2ed6382",
-    "ts": "2026-12-11T02:46:34.489Z",
-    "ch": "influencefranco",
-    "artists": "Nicky D Soundz",
-    "title": "Il faudra danser"
   }
 ]
