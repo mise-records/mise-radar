@@ -1,5 +1,40 @@
 [
   {
+    "id": "38d5db42-68d9-073c-bf0e-7f285ff91188",
+    "ts": "2026-12-11T03:59:34.807Z",
+    "ch": "influencefranco",
+    "artists": "Bevy",
+    "title": "Diamants"
+  },
+  {
+    "id": "76485238-169a-30f6-f672-53a4d4341581",
+    "ts": "2026-12-11T03:59:32.979Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "7df8ed60-6818-a28d-ca61-5909ae2b2eef",
+    "ts": "2026-12-11T03:56:58.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "fd2efb24-08f1-66d0-8e85-642c5fe78e25",
+    "ts": "2026-12-11T03:56:29.683Z",
+    "ch": "attitudefranco",
+    "artists": "Mickey 3d",
+    "title": "Rien ne vaut demain"
+  },
+  {
+    "id": "f58f0df7-1363-48c9-a197-f9e6e614d3ee",
+    "ts": "2026-12-11T03:56:05.634Z",
+    "ch": "influencefranco",
+    "artists": "Meryem Saci",
+    "title": "Les ailes"
+  },
+  {
     "id": "e8587755-5118-2157-4767-a055b9892366",
     "ts": "2026-12-11T03:53:34.837Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarcass",
     "title": "Laisser tout derriere"
-  },
-  {
-    "id": "3a1f450c-7549-90e3-4f90-009c8a542cf3",
-    "ts": "2026-12-10T09:12:19.342Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "f239ebaa-da98-eca3-7ff4-fe85b28e2494",
-    "ts": "2026-12-10T09:12:07.094Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "6bbb9bac-fc87-b84e-9f98-52ebacd8f908",
-    "ts": "2026-12-10T09:10:13.064Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "a8fa8de5-4b80-f491-2b15-e59546f2fd7f",
-    "ts": "2026-12-10T09:09:23.067Z",
-    "ch": "attitudefranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
-  },
-  {
-    "id": "54070bbb-b685-4644-d719-91c5b307165a",
-    "ts": "2026-12-10T09:09:15.443Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
   }
 ]
