@@ -1,5 +1,26 @@
 [
   {
+    "id": "890b5423-370b-e52d-fa34-f4788e8baf80",
+    "ts": "2026-12-11T11:45:34.795Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
+    "id": "d65a5e31-c78a-26eb-d647-81079e38ff78",
+    "ts": "2026-12-11T11:45:18.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Marrakech"
+  },
+  {
+    "id": "876f2b1c-f9eb-9197-0067-be16f8f125af",
+    "ts": "2026-12-11T11:44:48.957Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Flynn",
+    "title": "Tadoussac"
+  },
+  {
     "id": "b5da4ff2-be40-7945-08bb-3e19ce9ef2ac",
     "ts": "2026-12-11T11:42:01.951Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mario McFly",
     "title": "Sans retour"
-  },
-  {
-    "id": "46f9b8cb-f9c1-f89a-1737-9cc443784514",
-    "ts": "2026-12-10T16:55:41.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "14c413a4-b271-6ead-de9a-464fe7d5d8f5",
-    "ts": "2026-12-10T16:55:03.174Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "728d7584-92a4-d0e3-d4ff-90b8abfa6def",
-    "ts": "2026-12-10T16:52:32.677Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
   }
 ]
