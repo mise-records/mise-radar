@@ -1,5 +1,47 @@
 [
   {
+    "id": "5547c627-412b-4538-5ed8-42c6fd952ff5",
+    "ts": "2026-12-11T22:30:22.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "5f53ec10-38c0-addf-c88f-b28780e8f6f7",
+    "ts": "2026-12-11T22:28:53.241Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
+    "id": "2d5eff34-b683-9e02-36eb-522412582562",
+    "ts": "2026-12-11T22:28:08.844Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "89b5020b-80aa-8c96-de3e-f48ac65aa67a",
+    "ts": "2026-12-11T22:24:58.947Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
+    "id": "d00ac05f-6768-13c9-c55d-40857f54e3d7",
+    "ts": "2026-12-11T22:24:51.097Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "3c295c21-d861-2913-6093-c7f439245e5a",
+    "ts": "2026-12-11T22:24:47.770Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "016c8ae1-2e81-1ef6-5ee4-d443c2039ea4",
     "ts": "2026-12-11T22:22:33.946Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stephen Faulkner",
     "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "33a77d6b-39a5-bb17-237f-e5ff1c280f4b",
-    "ts": "2026-12-11T03:37:36.276Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "324f49b1-ffa9-08ee-7485-f87d443799c5",
-    "ts": "2026-12-11T03:36:37.656Z",
-    "ch": "influencefranco",
-    "artists": "Supreme NTM",
-    "title": "Ma Benz (Ft. Lord Kossity) (1998)"
-  },
-  {
-    "id": "f97f6bb1-3ea1-3cac-1084-209b95894a28",
-    "ts": "2026-12-11T03:33:56.479Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "dec79ff2-0609-190e-dc94-4ce5eb16df8a",
-    "ts": "2026-12-11T03:32:47.338Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lacas",
-    "title": "Apres l'hiver"
-  },
-  {
-    "id": "30dc4fbb-a190-aa1b-6196-ca3dd6ff0ee0",
-    "ts": "2026-12-11T03:31:46.042Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "La censure pour l'echafaud (2000)"
-  },
-  {
-    "id": "b0a0b461-1fbc-dc92-3925-16dd9f108dc5",
-    "ts": "2026-12-11T03:30:26.617Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
   }
 ]
