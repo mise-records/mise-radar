@@ -1,5 +1,40 @@
 [
   {
+    "id": "734e15a3-296a-42e5-b25b-e151161ebeb0",
+    "ts": "2026-12-11T15:04:08.728Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "f5ff6a41-a4e8-0615-90ec-947a99493bf6",
+    "ts": "2026-12-11T15:02:57.558Z",
+    "ch": "influencefranco",
+    "artists": "Bigflo et Oli",
+    "title": "Karma"
+  },
+  {
+    "id": "a58d965a-00f3-70f1-fcfd-a2b019b9d0ca",
+    "ts": "2026-12-11T15:02:38.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reve a Rio (1974)"
+  },
+  {
+    "id": "c1b47d77-b8a5-8390-148e-5121e4391b91",
+    "ts": "2026-12-11T15:00:18.831Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "0ce87fbd-3317-e49b-4e92-e7ae881606fe",
+    "ts": "2026-12-11T15:00:16.921Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
     "id": "f2430c4c-9017-491d-b23d-bf5393a82c2e",
     "ts": "2026-12-11T14:58:59.587Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JENNIFER-LEE",
     "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "a671625f-c591-1fa8-49c1-f79024f4f09d",
-    "ts": "2026-12-10T20:13:21.504Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "f164f5c1-7939-29d8-d3a0-b3d74629390b",
-    "ts": "2026-12-10T20:12:41.618Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Six Pieds Sur Terre (1990)"
-  },
-  {
-    "id": "71e06fc0-0b5d-2805-1340-0cf8f3282699",
-    "ts": "2026-12-10T20:10:57.855Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "Coup de coeur (1988)"
-  },
-  {
-    "id": "f121b93e-b6bf-5e2e-edf5-0361b748a75f",
-    "ts": "2026-12-10T20:09:56.542Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "68d97794-c6d1-06f6-fea2-65cbdecff646",
-    "ts": "2026-12-10T20:07:51.130Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
