@@ -1,5 +1,40 @@
 [
   {
+    "id": "512def16-541e-b2f1-3136-7b3c7c5549d2",
+    "ts": "2026-12-11T00:15:17.625Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "204bb89e-dddb-ea20-9d00-2677866d98b4",
+    "ts": "2026-12-11T00:15:08.676Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Super bien!"
+  },
+  {
+    "id": "2fc49970-8349-d438-33a8-6e58131dcc76",
+    "ts": "2026-12-11T00:13:03.225Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Je Suis Arrivee"
+  },
+  {
+    "id": "4e9b9f49-32d3-9f6f-0d6e-b41011692103",
+    "ts": "2026-12-11T00:12:26.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "89f3cf45-4aff-1cd9-e0e5-a4d4ddd5f107",
+    "ts": "2026-12-11T00:10:01.239Z",
+    "ch": "attitudefranco",
+    "artists": "Kinkead",
+    "title": "Atomic Suzie"
+  },
+  {
     "id": "b304b88e-41e0-283f-74cc-167343638e5e",
     "ts": "2026-12-11T00:09:01.618Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "64d6e14c-42ec-453d-ea2d-e8b71fd92b00",
-    "ts": "2026-12-10T05:31:52.949Z",
-    "ch": "attitudefranco",
-    "artists": "Grimskunk",
-    "title": "Le gouvernement songe (1996)"
-  },
-  {
-    "id": "3e071ef0-d196-51da-3340-98160c837dfe",
-    "ts": "2026-12-10T05:30:32.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "35133902-515f-81b7-cd3e-9693c5227ca2",
-    "ts": "2026-12-10T05:30:11.038Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "37b2ca66-d8a8-2c12-d1e2-b98fd48134fc",
-    "ts": "2026-12-10T05:28:31.175Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "La bataille"
-  },
-  {
-    "id": "681c647a-16dd-dd86-5d0a-a073239633aa",
-    "ts": "2026-12-10T05:27:12.006Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
   }
 ]
