@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d71bd25-f106-7063-9569-4eab76d6daed",
+    "ts": "2026-12-11T23:17:40.563Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "03a43a7f-d7d5-5a4f-93d1-3cd0acbeafa7",
+    "ts": "2026-12-11T23:15:11.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "56809d96-7aa4-d73e-19f9-49efb18b688b",
+    "ts": "2026-12-11T23:14:59.887Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Je pense a toi"
+  },
+  {
     "id": "666a6581-9dbb-ee8f-5990-caa31a889dee",
     "ts": "2026-12-11T23:13:51.782Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dj Horg, Peach Gyal, Sensei H, Natty Soyha, , MCM, J.Kyll etc.",
     "title": "Royale Cypher"
-  },
-  {
-    "id": "60095dc4-7a71-8290-114a-7655c72392c3",
-    "ts": "2026-12-11T04:20:21.489Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "e23ddee2-ab13-a6ed-6b36-64ce2c92074b",
-    "ts": "2026-12-11T04:20:01.070Z",
-    "ch": "attitudefranco",
-    "artists": "Claudie Letourneau",
-    "title": "La neige tombe"
-  },
-  {
-    "id": "1d0842e3-5fc4-eb8c-ffb3-98b4ff998c51",
-    "ts": "2026-12-11T04:17:33.162Z",
-    "ch": "influencefranco",
-    "artists": "Ivoo",
-    "title": "Charnel"
   }
 ]
