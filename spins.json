@@ -1,5 +1,40 @@
 [
   {
+    "id": "6b6c03f8-7c15-438b-725a-3559a65f39aa",
+    "ts": "2026-12-11T08:29:33.383Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
+    "id": "7f7bab03-0796-3728-4882-04d0e6fa8f19",
+    "ts": "2026-12-11T08:27:56.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Zaz",
+    "title": "De couleurs vives"
+  },
+  {
+    "id": "523c311c-af0c-4861-75bd-c1fc70e13a7f",
+    "ts": "2026-12-11T08:27:29.273Z",
+    "ch": "influencefranco",
+    "artists": "Miro",
+    "title": "Beau dimanche"
+  },
+  {
+    "id": "48d193f9-1bca-6b67-b9da-fb010d5eef60",
+    "ts": "2026-12-11T08:25:08.484Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
+    "id": "264134c0-1e65-9b22-d77f-9f8c862a37ed",
+    "ts": "2026-12-11T08:24:38.727Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
     "id": "a64a4ba0-9058-bcc0-ce92-908c482d8a5e",
     "ts": "2026-12-11T08:22:35.966Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Bowie",
     "title": "'Héros' (1977)"
-  },
-  {
-    "id": "59998d68-c828-ce04-7603-1eb75289205a",
-    "ts": "2026-12-10T13:40:26.743Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "351ea542-4cb1-72ca-1865-1a846517c1d5",
-    "ts": "2026-12-10T13:40:15.668Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "7a81a461-c253-a248-9ee1-9b17fbb80f38",
-    "ts": "2026-12-10T13:37:20.894Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "f51cd490-e298-e961-ac7d-6c658ae4c086",
-    "ts": "2026-12-10T13:36:49.956Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "L'acouphene (2010)"
-  },
-  {
-    "id": "0c7f27f3-2393-58b0-3a58-4a75156ae7f5",
-    "ts": "2026-12-10T13:36:00.507Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
