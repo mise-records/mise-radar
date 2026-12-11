@@ -1,5 +1,33 @@
 [
   {
+    "id": "08098da6-2101-b61f-b415-89a116f42624",
+    "ts": "2026-12-11T18:24:46.152Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate"
+  },
+  {
+    "id": "7ffb0d08-e9b8-1aab-5301-6b0d6f4662de",
+    "ts": "2026-12-11T18:22:29.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "816615de-97a9-9b4f-1bc3-b4d5db51ce91",
+    "ts": "2026-12-11T18:22:25.023Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "37e24cc6-d2ee-e054-57af-f4370d58595a",
+    "ts": "2026-12-11T18:22:00.577Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "99dd6c53-134c-e9ed-f952-6028fcdeb27c",
     "ts": "2026-12-11T18:18:49.823Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Valaire et Fanny Bloom",
     "title": "Noël en famille (Feat. Luis Clavis)"
-  },
-  {
-    "id": "cee9b3c5-0b03-8fab-4624-3baaa4d4b4f2",
-    "ts": "2026-12-10T23:36:57.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "b839c968-6d59-425d-0b77-b2fdbf209229",
-    "ts": "2026-12-10T23:36:12.413Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "405740a9-2f1b-4a51-5c10-82935df155e5",
-    "ts": "2026-12-10T23:33:58.831Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "8409eaaf-f098-b5a4-bcf5-dea75ad8b751",
-    "ts": "2026-12-10T23:33:31.691Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
   }
 ]
