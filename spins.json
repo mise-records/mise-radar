@@ -1,5 +1,19 @@
 [
   {
+    "id": "c893add8-c70b-c3fc-f7d2-3e9fe951c63f",
+    "ts": "2026-12-11T02:11:36.421Z",
+    "ch": "attitudefranco",
+    "artists": "Coeur de pirate",
+    "title": "Danse et danse (2012)"
+  },
+  {
+    "id": "a6300694-838f-6ada-b753-5f797f69838d",
+    "ts": "2026-12-11T02:10:44.336Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Hyperboi"
+  },
+  {
     "id": "107ada6d-069a-46a7-7058-7f12d4b05316",
     "ts": "2026-12-11T02:08:23.247Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Mai",
     "title": "Mentir (2007)"
-  },
-  {
-    "id": "22ced084-5d16-e235-8ae8-f45108b0ff76",
-    "ts": "2026-12-10T07:25:24.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "2f2ccb58-c32c-65d8-7299-258381cd0ac4",
-    "ts": "2026-12-10T07:24:53.616Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Les etoiles"
   }
 ]
