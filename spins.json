@@ -1,5 +1,47 @@
 [
   {
+    "id": "107ada6d-069a-46a7-7058-7f12d4b05316",
+    "ts": "2026-12-11T02:08:23.247Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "45c46307-eca6-a6b5-0c9c-4fde19ac1f89",
+    "ts": "2026-12-11T02:07:38.577Z",
+    "ch": "influencefranco",
+    "artists": "Matthiew mak Laurence",
+    "title": "Mes racines"
+  },
+  {
+    "id": "39e9c346-a267-caa4-dd4f-98889c89ef1d",
+    "ts": "2026-12-11T02:07:31.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
+    "id": "44cb8872-b192-1a1c-406e-8d2099bc5db4",
+    "ts": "2026-12-11T02:05:20.921Z",
+    "ch": "attitudefranco",
+    "artists": "Nathalie Simard",
+    "title": "Mon Noel"
+  },
+  {
+    "id": "d5ee31b3-a783-a798-dc73-cee09fc2dbb0",
+    "ts": "2026-12-11T02:05:14.918Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "af61ccc4-e9c1-6db4-0a34-51d30cd75524",
+    "ts": "2026-12-11T02:04:45.551Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Body"
+  },
+  {
     "id": "63b4aadb-2075-99d0-b6f0-8846f9fa8d2f",
     "ts": "2026-12-11T02:02:28.163Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eli Rose",
     "title": "Les etoiles"
-  },
-  {
-    "id": "b31d320b-b307-d9f8-0dab-a74be90fcaa7",
-    "ts": "2026-12-10T07:23:11.531Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "d72ea2f8-12f1-3723-c029-84fb0b6a4ddc",
-    "ts": "2026-12-10T07:22:43.201Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Martel",
-    "title": "Nos jeux d'enfants"
-  },
-  {
-    "id": "aa02a43a-8bd8-b0d9-234b-1a5bc1624679",
-    "ts": "2026-12-10T07:21:09.104Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "d5477d91-1afa-f57c-e922-59dc6e4f1f2d",
-    "ts": "2026-12-10T07:20:09.406Z",
-    "ch": "attitudefranco",
-    "artists": "Phil Murray",
-    "title": "On reviendra de loin"
-  },
-  {
-    "id": "e366f2eb-9c8e-40f8-0e66-9e05062e925c",
-    "ts": "2026-12-10T07:20:02.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Cherry Chérie",
-    "title": "J'entends la bête (2015)"
-  },
-  {
-    "id": "c154fafb-23b7-ebdf-a777-c4cb2058e7ca",
-    "ts": "2026-12-10T07:17:01.511Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
   }
 ]
