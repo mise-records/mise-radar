@@ -1,5 +1,26 @@
 [
   {
+    "id": "1c6f9d5d-8e1f-4664-b77a-0a0e0b6cde48",
+    "ts": "2026-12-11T04:04:00.337Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Nuit",
+    "title": "Concentration"
+  },
+  {
+    "id": "928a565d-ca78-cac4-8a50-cdcfce4d3746",
+    "ts": "2026-12-11T04:02:29.881Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Mon Zion"
+  },
+  {
+    "id": "ea3cef9b-785e-8fc5-f6a2-fc90201c139d",
+    "ts": "2026-12-11T04:00:26.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
     "id": "38d5db42-68d9-073c-bf0e-7f285ff91188",
     "ts": "2026-12-11T03:59:34.807Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords, Coeur de Pirate",
     "title": "Toujours les vacances"
-  },
-  {
-    "id": "0603a404-b000-4cb8-4d9c-4a43708e5092",
-    "ts": "2026-12-10T09:15:16.899Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo, Ramon Chicharron",
-    "title": "Apres la pluie"
-  },
-  {
-    "id": "d0cb141a-5524-93f9-07ea-a0788d416861",
-    "ts": "2026-12-10T09:14:11.707Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "68986035-bb9e-ecaf-5dc5-6dfd09e9b2b9",
-    "ts": "2026-12-10T09:12:26.443Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Laisser tout derriere"
   }
 ]
