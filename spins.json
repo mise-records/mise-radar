@@ -1,5 +1,47 @@
 [
   {
+    "id": "6a2174ab-d75e-0a22-1f49-1af57a12148f",
+    "ts": "2026-12-11T05:33:46.267Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "eca54380-f775-583e-b10b-10169fa72aee",
+    "ts": "2026-12-11T05:33:44.433Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "be2a2ae3-249a-af61-609d-b02dcad46acd",
+    "ts": "2026-12-11T05:32:30.639Z",
+    "ch": "attitudefranco",
+    "artists": "Ultramarine",
+    "title": "Abyssal"
+  },
+  {
+    "id": "084dc207-b95b-fdc3-1f14-e0a2fc661334",
+    "ts": "2026-12-11T05:30:30.763Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "0b023986-d1d7-0909-c6bf-6a2cb98ddad0",
+    "ts": "2026-12-11T05:29:34.034Z",
+    "ch": "attitudefranco",
+    "artists": "Anatole",
+    "title": "Aspic"
+  },
+  {
+    "id": "1f0a5167-4a46-83b1-7b58-40cfbdbf839b",
+    "ts": "2026-12-11T05:29:33.144Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
     "id": "bba3da7b-d757-ac98-47ad-2072743c7c0e",
     "ts": "2026-12-11T05:27:40.057Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Damien Robitaille",
     "title": "Homme Autonome (2009)"
-  },
-  {
-    "id": "ad0a8126-2bde-f5f0-fe8b-8daa1faf65fc",
-    "ts": "2026-12-10T10:43:44.115Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "On est toute pareils (feat. King Melrose, Marc Dupré)"
-  },
-  {
-    "id": "ece2fe0f-4572-a6fe-eae9-f56eb1e1c4db",
-    "ts": "2026-12-10T10:41:08.178Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo & Shreez",
-    "title": "Chill?"
-  },
-  {
-    "id": "35354f94-c61a-57fb-d875-e0cf8dbd9b06",
-    "ts": "2026-12-10T10:40:45.861Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "34af200b-356a-ad79-f14c-be1c232ee045",
-    "ts": "2026-12-10T10:40:34.950Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "203a004b-d0e0-049e-8037-7c982fd0ff63",
-    "ts": "2026-12-10T10:38:46.750Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "f5d0f135-ff00-cb9e-c1cc-bd8786c939e4",
-    "ts": "2026-12-10T10:38:28.226Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
   }
 ]
