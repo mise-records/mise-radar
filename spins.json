@@ -1,5 +1,26 @@
 [
   {
+    "id": "6e1fd534-8946-ba08-86ee-dc630fbf4499",
+    "ts": "2026-12-11T01:22:43.619Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "11h11 (le Chemin Mene Ici)"
+  },
+  {
+    "id": "db322f3a-9c17-a2dd-2e49-1acdbb41aba0",
+    "ts": "2026-12-11T01:21:29.169Z",
+    "ch": "influencefranco",
+    "artists": "SAM & Allen B",
+    "title": "Idiot"
+  },
+  {
+    "id": "62f3b7c6-8996-c572-5127-d0aaf6c707d1",
+    "ts": "2026-12-11T01:20:43.841Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "On ne change pas (1998)"
+  },
+  {
     "id": "e468bf21-04c8-6530-4a02-acbf3bfbc07b",
     "ts": "2026-12-11T01:17:51.685Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bad Skin",
     "title": "Vive le Quebec"
-  },
-  {
-    "id": "43091b32-039c-f5ad-11bb-488e5a08869b",
-    "ts": "2026-12-10T06:36:48.667Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "de009712-c0aa-a9fb-226c-a3bc6a9d8d7b",
-    "ts": "2026-12-10T06:36:42.429Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "784e762f-3b32-07f7-2286-fc1a49729a6a",
-    "ts": "2026-12-10T06:36:38.596Z",
-    "ch": "attitudefranco",
-    "artists": "Reine De France",
-    "title": "Les annees 10"
   }
 ]
