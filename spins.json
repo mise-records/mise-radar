@@ -1,5 +1,33 @@
 [
   {
+    "id": "5f1ca469-e066-76d1-628d-ff58b0139cbe",
+    "ts": "2026-12-11T13:58:51.092Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "7d00e84b-0a89-a0a5-180e-eb850789778c",
+    "ts": "2026-12-11T13:58:26.637Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "ac988170-5155-c1ad-4569-0bdb163ba189",
+    "ts": "2026-12-11T13:57:21.176Z",
+    "ch": "attitudefranco",
+    "artists": "La Grosse Équipe",
+    "title": "Ma Yaris"
+  },
+  {
+    "id": "faa16c22-8fd4-fab6-d802-181d29a11449",
+    "ts": "2026-12-11T13:56:34.984Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "3bdd0d1c-95b0-fc64-41f9-b4200c6d231e",
     "ts": "2026-12-11T13:54:57.674Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "52070d0f-ff9e-8875-860f-a11688d4b2ea",
-    "ts": "2026-12-10T19:04:32.284Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "e230c305-1758-a833-9b32-3b2e4c400db3",
-    "ts": "2026-12-10T19:02:13.869Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "9fd6c7bd-fb48-77d5-96df-c8e49482c7b7",
-    "ts": "2026-12-10T19:01:06.921Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "b75ac52f-3c99-7899-0f18-35fa8a09f2a9",
-    "ts": "2026-12-10T19:01:03.338Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott",
-    "title": "Noel chez nous"
   }
 ]
