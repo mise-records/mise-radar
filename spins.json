@@ -1,5 +1,33 @@
 [
   {
+    "id": "a02731d5-f894-e417-574d-524b7c9e4869",
+    "ts": "2026-12-11T05:38:26.180Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Calme le jeu"
+  },
+  {
+    "id": "c30a9ec6-c835-d83c-4999-491ba328da3d",
+    "ts": "2026-12-11T05:36:48.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "2db72e62-cfa0-e906-be6a-c00272a9e237",
+    "ts": "2026-12-11T05:36:28.219Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
+    "id": "28ef13eb-452d-06c4-cff5-90d831805f57",
+    "ts": "2026-12-11T05:35:41.523Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "6a2174ab-d75e-0a22-1f49-1af57a12148f",
     "ts": "2026-12-11T05:33:46.267Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "b43e1143-cb87-bc73-0caa-3f7118c09380",
-    "ts": "2026-12-10T10:47:14.059Z",
-    "ch": "attitudefranco",
-    "artists": "Lumiere",
-    "title": "Fiou"
-  },
-  {
-    "id": "48982da6-c09f-d5c7-2237-8aa63e224cfe",
-    "ts": "2026-12-10T10:46:27.980Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "d9e5835f-1d75-a737-1b4a-8c72fdb4607b",
-    "ts": "2026-12-10T10:44:27.008Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Umami"
-  },
-  {
-    "id": "acd98567-289a-caeb-8a22-c29b71b01677",
-    "ts": "2026-12-10T10:44:21.427Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "Homme Autonome (2009)"
   }
 ]
