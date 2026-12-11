@@ -1,5 +1,26 @@
 [
   {
+    "id": "a8ecd0ab-2e01-bfda-f23b-07566abfd66c",
+    "ts": "2026-12-11T03:23:46.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "594b5a7c-e139-1e94-1600-ddff385ad8ba",
+    "ts": "2026-12-11T03:23:18.014Z",
+    "ch": "attitudefranco",
+    "artists": "Ponteix",
+    "title": "Le Feeling (feat. Marco Ema)"
+  },
+  {
+    "id": "a7663dda-441f-13ee-cbe8-fa6eb58ee35a",
+    "ts": "2026-12-11T03:20:59.688Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Webster",
+    "title": "Gogo Gadget"
+  },
+  {
     "id": "aa0a9f2b-28ee-e8a1-d1ff-7f5607f76b27",
     "ts": "2026-12-11T03:20:02.181Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamakazi",
     "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "566fde38-1b22-f2f0-1d98-49054cfba5c0",
-    "ts": "2026-12-10T08:36:38.865Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "08b234b9-ed68-723e-329f-dd9ec06e22d8",
-    "ts": "2026-12-10T08:36:27.841Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "501f2aa5-5327-9975-2204-bbb16077d53a",
-    "ts": "2026-12-10T08:36:12.407Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
   }
 ]
