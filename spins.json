@@ -1,5 +1,33 @@
 [
   {
+    "id": "a64a4ba0-9058-bcc0-ce92-908c482d8a5e",
+    "ts": "2026-12-11T08:22:35.966Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "b1a51a74-6ed0-c913-a82f-cde1aef5b687",
+    "ts": "2026-12-11T08:22:33.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "2c864c44-d4f6-99de-96e1-674d1ab2481a",
+    "ts": "2026-12-11T08:21:15.035Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Defonce"
+  },
+  {
+    "id": "1bbfa9bc-5475-b5eb-c335-92b814a93677",
+    "ts": "2026-12-11T08:20:02.209Z",
+    "ch": "attitudefranco",
+    "artists": "Aliocha Schneider",
+    "title": "Julia"
+  },
+  {
     "id": "b02d3d59-ad22-d581-a31d-cf168a55606d",
     "ts": "2026-12-11T08:19:15.695Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maryse Letarte",
     "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "610c8b36-9347-8967-46db-c4ab13e511f6",
-    "ts": "2026-12-10T13:35:01.971Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "f7b13b08-948c-4129-0442-2fc4d9b05bb1",
-    "ts": "2026-12-10T13:34:20.737Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "590fbd98-897f-161c-23f5-830e6ab164b5",
-    "ts": "2026-12-10T13:32:43.473Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "f3a637a6-ed6a-58c6-9e3e-b3e606e23640",
-    "ts": "2026-12-10T13:32:31.814Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
-    "title": "Vendredi"
   }
 ]
