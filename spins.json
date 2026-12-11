@@ -1,5 +1,47 @@
 [
   {
+    "id": "1932fbe7-92ff-e4ca-dc8b-d9deaf69d727",
+    "ts": "2026-12-11T17:54:35.599Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "7274c87c-05d5-dce8-dabc-026da4383208",
+    "ts": "2026-12-11T17:54:29.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "eaa70f96-166e-d9c3-7f98-03c476864cc7",
+    "ts": "2026-12-11T17:53:54.521Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Un peu de magie"
+  },
+  {
+    "id": "9078a053-5679-7e4f-7ee3-8650cc1fd5fe",
+    "ts": "2026-12-11T17:51:27.551Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
+  },
+  {
+    "id": "2e8ed0f5-b70f-4aa3-a940-6c6337290060",
+    "ts": "2026-12-11T17:50:51.629Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "c84be0f6-ea32-3657-fc5f-dc1173202339",
+    "ts": "2026-12-11T17:50:43.787Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
     "id": "b448e612-2288-f96c-ae8b-db2ce7c2b55f",
     "ts": "2026-12-11T17:48:50.545Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "af3e6991-7fb1-5250-93e6-c868ab06186b",
-    "ts": "2026-12-10T23:06:58.600Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "4b4d5662-3f40-09af-a236-c854993f4793",
-    "ts": "2026-12-10T23:06:45.025Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "67463d7a-23fc-4e9f-918e-ba0415263427",
-    "ts": "2026-12-10T23:04:53.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Edith Butler",
-    "title": "Paquetville (1980)"
-  },
-  {
-    "id": "b43526b3-b8cb-062c-380b-edaaaca4aca0",
-    "ts": "2026-12-10T23:03:38.091Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "4b5d1269-a5b7-8348-48e8-c17654549798",
-    "ts": "2026-12-10T23:03:27.659Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "a4662e89-37ec-62ae-559d-187c4bba02c5",
-    "ts": "2026-12-10T23:01:14.563Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
   }
 ]
