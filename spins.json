@@ -1,5 +1,33 @@
 [
   {
+    "id": "e3e41c4f-b281-5466-2dc8-6c145b4ec9bc",
+    "ts": "2026-12-11T01:12:27.388Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
+    "id": "18bbcfc1-2bee-3524-eec6-c7a3c87dc977",
+    "ts": "2026-12-11T01:12:08.798Z",
+    "ch": "influencefranco",
+    "artists": "Rieau, Ketsmy",
+    "title": "Ansanm"
+  },
+  {
+    "id": "98879c1c-32fd-6e03-7a15-ab0f44a06231",
+    "ts": "2026-12-11T01:11:20.056Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "bb6833de-8bd9-659d-ce03-03b8cbf8c1a4",
+    "ts": "2026-12-11T01:09:39.856Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Monnaie"
+  },
+  {
     "id": "26d00cd5-3b32-376e-3390-2efb528f1efb",
     "ts": "2026-12-11T01:07:57.343Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Berurier Noir",
     "title": "Vive le feu (1985)"
-  },
-  {
-    "id": "2deac1b3-c44d-4ec0-5e8a-bfa6a63ac273",
-    "ts": "2026-12-10T06:28:20.930Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Ce qu'il reste de nous"
-  },
-  {
-    "id": "eaf70054-5090-22f7-2d5f-b3adba9078ec",
-    "ts": "2026-12-10T06:27:51.424Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "0aa22bcb-7b30-cad2-80e8-25a7a5dfb02c",
-    "ts": "2026-12-10T06:26:20.407Z",
-    "ch": "attitudefranco",
-    "artists": "Mademoizelle Philippe",
-    "title": "Rien"
-  },
-  {
-    "id": "901a1956-ecd9-a6a9-185e-f1317094c9c1",
-    "ts": "2026-12-10T06:25:12.208Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
