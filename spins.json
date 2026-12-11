@@ -1,5 +1,40 @@
 [
   {
+    "id": "2d90688c-ff86-c5b7-f5b4-6c0ac0e101a4",
+    "ts": "2026-12-11T00:45:25.939Z",
+    "ch": "attitudefranco",
+    "artists": "Monastere",
+    "title": "Good News"
+  },
+  {
+    "id": "2fb6aa59-de82-5f38-fd38-444db78dee88",
+    "ts": "2026-12-11T00:44:49.281Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "5f025534-99c3-93b7-432c-a3e09dbe51c2",
+    "ts": "2026-12-11T00:42:48.018Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "5e27bf56-57f4-40a7-d943-3a12e8ca5de7",
+    "ts": "2026-12-11T00:41:48.416Z",
+    "ch": "influencefranco",
+    "artists": "Kamilou",
+    "title": "Paranormal"
+  },
+  {
+    "id": "16757fb3-47c1-e850-fbdd-8e14f7412273",
+    "ts": "2026-12-11T00:41:33.808Z",
+    "ch": "attitudefranco",
+    "artists": "Will Verreault",
+    "title": "Feu de foret"
+  },
+  {
     "id": "71415262-51bc-2ec3-5226-3c7d705f93bd",
     "ts": "2026-12-11T00:39:18.569Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "1c30116b-7fce-c812-4600-eeef96eafaff",
-    "ts": "2026-12-10T06:04:12.449Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Ou je m'en vais"
-  },
-  {
-    "id": "47cd9285-e333-4edc-949f-beb4ecc22d6d",
-    "ts": "2026-12-10T06:03:37.906Z",
-    "ch": "attitudefranco",
-    "artists": "Valery Vaughn",
-    "title": "QUATRE CLOCHES"
-  },
-  {
-    "id": "a7a5c190-211e-201b-c997-b2513c6e58c1",
-    "ts": "2026-12-10T06:00:16.863Z",
-    "ch": "attitudefranco",
-    "artists": "Max Planck",
-    "title": "Son audible"
-  },
-  {
-    "id": "e440815c-2036-edf5-c3f4-991395fa87fc",
-    "ts": "2026-12-10T06:00:14.198Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "82de22bb-8e18-9968-17ab-1d093db590be",
-    "ts": "2026-12-10T05:59:45.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
