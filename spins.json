@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a845591-6bd6-bdb1-209e-9158b098548b",
+    "ts": "2026-12-11T17:37:19.401Z",
+    "ch": "attitudefranco",
+    "artists": "Elliot Maginot",
+    "title": "Marie-Noël"
+  },
+  {
+    "id": "90131b3d-312d-1184-d275-195fd4473b9e",
+    "ts": "2026-12-11T17:36:43.792Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott, Raccoon",
+    "title": "Moi Qu'on Regarde"
+  },
+  {
+    "id": "2b3860a5-411f-65e6-72c3-12c945ea19a3",
+    "ts": "2026-12-11T17:35:11.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
     "id": "5c6c6271-fb03-9a8c-6234-74c15e1f1c83",
     "ts": "2026-12-11T17:33:48.697Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "31f5eb20-4da0-1e7f-c487-2aec576a6c56",
-    "ts": "2026-12-10T22:50:03.246Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
-  },
-  {
-    "id": "e09497ed-a895-5f13-5672-a848d294de3e",
-    "ts": "2026-12-10T22:47:02.525Z",
-    "ch": "influencefranco",
-    "artists": "Eleonore Lagace",
-    "title": "Elle s'en fout"
-  },
-  {
-    "id": "19f31aff-91a3-fd28-3e0c-450705795349",
-    "ts": "2026-12-10T22:46:46.563Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
