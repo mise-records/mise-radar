@@ -1,5 +1,33 @@
 [
   {
+    "id": "a64da9ab-b46f-7191-4211-505805166f50",
+    "ts": "2026-12-11T07:09:00.233Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Sauvage"
+  },
+  {
+    "id": "7bd3cb02-75ee-0938-fbed-e4da1f16ee37",
+    "ts": "2026-12-11T07:07:28.332Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "f9ab5a15-2ff1-ad9e-d773-c295212863c6",
+    "ts": "2026-12-11T07:07:27.770Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "Les détours"
+  },
+  {
+    "id": "62b3aef9-3fb9-9d09-b13b-1d45beefd2f0",
+    "ts": "2026-12-11T07:05:42.139Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
     "id": "b1a3d51a-834f-01a0-29b9-e0e229604a58",
     "ts": "2026-12-11T07:03:47.638Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "Si jamais on me cherche"
-  },
-  {
-    "id": "6eee00f5-e608-b0f0-4bc7-5fcab9c4848d",
-    "ts": "2026-12-10T12:19:19.322Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "195a7f70-f1f7-aff3-ebc4-9cd5b3e4d5f7",
-    "ts": "2026-12-10T12:17:52.916Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "ec4dcc30-4696-a715-e3f8-4153c89820e4",
-    "ts": "2026-12-10T12:17:31.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Boogat feat. Radio Radio",
-    "title": "Wow"
-  },
-  {
-    "id": "ca1495c4-e2df-543c-f15d-26aa46a59549",
-    "ts": "2026-12-10T12:15:43.821Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
   }
 ]
