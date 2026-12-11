@@ -1,5 +1,47 @@
 [
   {
+    "id": "2d02362c-ce07-20ef-a05f-9df51e54efa6",
+    "ts": "2026-12-11T10:40:07.201Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Si tu reviens"
+  },
+  {
+    "id": "c6d28642-051f-fcfe-3c7e-f0ee696043e5",
+    "ts": "2026-12-11T10:39:19.764Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
+    "id": "ab61f30c-c520-eaeb-9782-17836e11ae55",
+    "ts": "2026-12-11T10:38:26.266Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "4b2206de-0b68-04e0-a097-3b5265c11180",
+    "ts": "2026-12-11T10:36:55.235Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "b5fc9123-04ba-52d1-8746-7e86c58d1f4f",
+    "ts": "2026-12-11T10:35:57.911Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "b79fc7d4-1a01-2433-8c22-a059579459ed",
+    "ts": "2026-12-11T10:35:46.020Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
     "id": "836f69be-be68-9a01-4d42-04c3cd3df149",
     "ts": "2026-12-11T10:33:49.159Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ingrid St-Pierre",
     "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "1fbc51d4-0dde-1174-b1d0-418ed674c75b",
-    "ts": "2026-12-10T15:48:30.693Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "37c61f28-5b18-13dc-6d80-79a812cc4830",
-    "ts": "2026-12-10T15:46:08.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Wampas",
-    "title": "Seul en Gaspesie"
-  },
-  {
-    "id": "d53ea250-2252-28d4-5520-df3bc6310b1c",
-    "ts": "2026-12-10T15:45:42.840Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "4994a729-11a2-7499-538a-9b8aabfd1e2e",
-    "ts": "2026-12-10T15:44:39.512Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "e4cb13bd-9ef0-4472-e0cd-f27c909ae044",
-    "ts": "2026-12-10T15:42:48.478Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Delpech",
-    "title": "Pour un flirt (1971)"
-  },
-  {
-    "id": "b3a69d5c-63f4-997a-9dd8-a1eb172ae305",
-    "ts": "2026-12-10T15:42:40.854Z",
-    "ch": "attitudefranco",
-    "artists": "Noël s'invite chez vous (Holiday)",
-    "title": "Noël s'invite chez vous"
   }
 ]
