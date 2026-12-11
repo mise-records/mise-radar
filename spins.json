@@ -1,5 +1,40 @@
 [
   {
+    "id": "3c695fe5-e59e-6a0f-9794-bae3876e32d9",
+    "ts": "2026-12-11T15:48:46.040Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "7aba68d6-e004-18f5-b42f-adf77a10f7b1",
+    "ts": "2026-12-11T15:47:28.648Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "Le mauvais temps"
+  },
+  {
+    "id": "d102adc2-0703-3675-a1bc-f701ab0769d6",
+    "ts": "2026-12-11T15:47:16.285Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "7505151b-e09a-764a-be60-68f201551ec0",
+    "ts": "2026-12-11T15:46:04.213Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "ee5ddcc6-aa9c-3ede-9b40-9b5878cd35ef",
+    "ts": "2026-12-11T15:43:54.113Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
     "id": "0b414a3f-52a8-4093-6941-5f853d97f178",
     "ts": "2026-12-11T15:43:30.392Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "f1d309ae-a5e7-e229-6bc4-eae026b0b8ff",
-    "ts": "2026-12-10T20:57:37.091Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
-  },
-  {
-    "id": "8f07c298-c4cb-1e9c-f145-0ecbb331faa2",
-    "ts": "2026-12-10T20:57:21.912Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Madone"
-  },
-  {
-    "id": "07a86a33-d6e6-7178-a3f3-e88aae95efac",
-    "ts": "2026-12-10T20:55:00.883Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "315eb993-62f8-960f-8748-6332d6c3eba1",
-    "ts": "2026-12-10T20:54:49.948Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "1a2a5fad-1759-38ab-3c8c-607b8dca6670",
-    "ts": "2026-12-10T20:54:28.356Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
   }
 ]
