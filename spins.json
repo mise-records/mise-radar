@@ -1,5 +1,47 @@
 [
   {
+    "id": "aa0b5641-487f-d187-40aa-181647d0315e",
+    "ts": "2026-12-11T08:49:05.538Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Dufour",
+    "title": "People Pleaser"
+  },
+  {
+    "id": "171751a9-3dc1-7120-ac31-94f5164171ce",
+    "ts": "2026-12-11T08:49:02.848Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "69e66ceb-dd0c-b932-baf1-d63caa3bb19a",
+    "ts": "2026-12-11T08:48:55.183Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "c1c166ee-f3d4-7860-252e-d3eb0807e93d",
+    "ts": "2026-12-11T08:45:51.604Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Scøtt",
+    "title": "Buzzé (Punk Rock) (feat. Son garage band)"
+  },
+  {
+    "id": "9ee217f5-bcae-3813-3c60-600e47d2dd90",
+    "ts": "2026-12-11T08:45:26.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "725c93ff-aa85-11e8-f360-92183fd003ea",
+    "ts": "2026-12-11T08:45:07.579Z",
+    "ch": "influencefranco",
+    "artists": "JORDANN",
+    "title": "Dehors"
+  },
+  {
     "id": "b56d2c38-0d8e-5099-e442-54091c3e6ac8",
     "ts": "2026-12-11T08:42:29.150Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Melissa Bedard",
     "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "6f4b3e9b-57e1-89e6-055c-2cbacf822018",
-    "ts": "2026-12-10T14:01:32.074Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "8958cd42-54d7-ad68-5b0b-fc38971e0ec1",
-    "ts": "2026-12-10T14:01:30.843Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "d2051af7-fb8f-5e07-30f9-7d2c86449589",
-    "ts": "2026-12-10T13:59:25.904Z",
-    "ch": "influencefranco",
-    "artists": "Domeno, Eli Rose",
-    "title": "Gratte-Ciel"
-  },
-  {
-    "id": "e7ca6905-a64f-8eb5-fba4-a88ffd1d0e6b",
-    "ts": "2026-12-10T13:58:33.789Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "29083710-457b-f124-23af-bb05ccd860fd",
-    "ts": "2026-12-10T13:58:33.708Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Un peu de magie"
-  },
-  {
-    "id": "022eaae7-6c7b-3ec1-999c-197d0c080958",
-    "ts": "2026-12-10T13:56:19.570Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
