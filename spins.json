@@ -1,5 +1,26 @@
 [
   {
+    "id": "1d022eaa-06e4-8305-a6bb-f890848b973f",
+    "ts": "2026-12-11T07:26:41.586Z",
+    "ch": "attitudefranco",
+    "artists": "Mykalle",
+    "title": "Lacrimosa (Mozart's Requiem)"
+  },
+  {
+    "id": "b0558798-35e3-8460-fa29-32e3fa18e4d1",
+    "ts": "2026-12-11T07:25:46.595Z",
+    "ch": "influencefranco",
+    "artists": "Bibi Club",
+    "title": "La Nuit"
+  },
+  {
+    "id": "e3811d94-d014-7746-08e0-c0651a54c8f2",
+    "ts": "2026-12-11T07:25:45.141Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
     "id": "7d344a1a-4e38-c87c-9487-0aa21373f458",
     "ts": "2026-12-11T07:23:17.994Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mc12",
     "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "686d5fe3-f9e4-0548-77a9-b55806d1e152",
-    "ts": "2026-12-10T12:35:32.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "270bd9fb-d945-c7b8-e9ad-fba838383d4e",
-    "ts": "2026-12-10T12:33:39.100Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "8b5e12c9-4f86-7ab1-a69e-915fd917067c",
-    "ts": "2026-12-10T12:32:34.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
   }
 ]
