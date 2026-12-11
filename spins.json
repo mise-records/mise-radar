@@ -1,5 +1,47 @@
 [
   {
+    "id": "6263aded-09b6-d2a6-fe84-3689f1241c2d",
+    "ts": "2026-12-11T12:44:39.385Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
+    "id": "00d2fb4b-e336-4f4a-dd64-22c58071d739",
+    "ts": "2026-12-11T12:44:33.109Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "d9934523-6475-795c-fa38-14286cdcdb56",
+    "ts": "2026-12-11T12:43:04.980Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "71b54e82-c879-0e4a-40c7-acd7153954b1",
+    "ts": "2026-12-11T12:41:48.966Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
+    "id": "affffbc3-e1ce-37e8-1424-87b161a6a38f",
+    "ts": "2026-12-11T12:40:36.568Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "0ac16003-d4d3-f33c-fa14-5dbc70d686bc",
+    "ts": "2026-12-11T12:39:37.198Z",
+    "ch": "lestubesfranco",
+    "artists": "Philippe B",
+    "title": "Calorifère"
+  },
+  {
     "id": "c4da92f4-b98a-a78b-4922-6c8d4e609f71",
     "ts": "2026-12-11T12:38:08.309Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Ka",
     "title": "Ca commence (Poeme de Catherine Cote)"
-  },
-  {
-    "id": "b1571bed-ff79-0254-2ab1-cc58c98c4f70",
-    "ts": "2026-12-10T17:53:44.995Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "36dba645-e4a5-9c39-5de9-3ebf4f1e3a40",
-    "ts": "2026-12-10T17:50:19.984Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "b2d589eb-fc02-0b3f-96e0-ef2025d94772",
-    "ts": "2026-12-10T17:49:48.748Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "d263a91d-b891-33c9-07d3-1b6e3a00a985",
-    "ts": "2026-12-10T17:48:35.201Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "39a0aac6-68d6-4bdb-17dc-08cdc26cf578",
-    "ts": "2026-12-10T17:46:42.794Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "ee0965bd-1e42-e9ad-0f2f-eac6721b6d7f",
-    "ts": "2026-12-10T17:44:42.825Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
   }
 ]
