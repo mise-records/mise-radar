@@ -1,5 +1,75 @@
 [
   {
+    "id": "a3323a59-4123-356f-9698-a27a70549e50",
+    "ts": "2026-12-11T16:23:52.772Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "4d3f74ae-a373-238f-b47a-bc6b2214ed49",
+    "ts": "2026-12-11T16:23:44.057Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "35d02270-38ba-4ec0-0c6f-3d43da3dedc1",
+    "ts": "2026-12-11T16:20:44.053Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "aebce363-9b3a-7c0b-2524-be9f71bc544e",
+    "ts": "2026-12-11T16:20:21.013Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "Mes Revolutions (2009)"
+  },
+  {
+    "id": "2cb9e12c-10fd-5898-774c-32e85b791ec0",
+    "ts": "2026-12-11T16:20:19.352Z",
+    "ch": "influencefranco",
+    "artists": "Georgio & Coeur de Pirate",
+    "title": "Concept flou"
+  },
+  {
+    "id": "6f406e44-8fd7-2703-8367-e58918e461e8",
+    "ts": "2026-12-11T16:18:14.970Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "9be0ff4c-d75f-c961-7717-15b38c9f438d",
+    "ts": "2026-12-11T16:17:39.435Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "6d7406dd-25eb-26e6-f826-e425df27c628",
+    "ts": "2026-12-11T16:16:24.383Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "On Fait C'qu'on Aime (2002)"
+  },
+  {
+    "id": "a0e51edf-3c51-5cd4-61a0-5498c2906069",
+    "ts": "2026-12-11T16:14:55.947Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "8f640f3c-3c34-14aa-b98d-a235d8924adb",
+    "ts": "2026-12-11T16:14:28.651Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
     "id": "7381c22f-c5fe-6e2b-c1dc-5c1fca1f0399",
     "ts": "2026-12-11T16:11:56.705Z",
     "ch": "lestubesfranco",
@@ -6928,75 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Colin Leo",
     "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "407fdad7-6b1b-3fdc-d4d6-e17eab989d96",
-    "ts": "2026-12-10T21:32:23.342Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "8a2f0d84-daf1-75ce-436c-985f3ea6c6ad",
-    "ts": "2026-12-10T21:30:54.396Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Toctoctoc"
-  },
-  {
-    "id": "7dc8e983-5e93-a42c-b9d5-990f9259b614",
-    "ts": "2026-12-10T21:30:08.843Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "70c28bd4-f464-eff8-6a8d-4969387ae1a5",
-    "ts": "2026-12-10T21:28:54.470Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Soeurs"
-  },
-  {
-    "id": "d6d4f596-5cbe-9e27-cc90-1545b61c96b0",
-    "ts": "2026-12-10T21:28:22.120Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "83beedc0-5195-bfbd-430e-cb6fac20132a",
-    "ts": "2026-12-10T21:25:57.312Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "5c5e6ca2-f6fe-6511-1f0f-8f7ad293e156",
-    "ts": "2026-12-10T21:25:56.764Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "f3ce87de-e1d8-cff0-60a2-19dc7f3e76bf",
-    "ts": "2026-12-10T21:25:25.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Fiori",
-    "title": "Le monde est virtuel"
-  },
-  {
-    "id": "66209f86-ff22-a5ab-dc4b-bc944ac959f0",
-    "ts": "2026-12-10T21:23:42.994Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "97eb47a3-b8f6-9989-91b0-e970b8b58b57",
-    "ts": "2026-12-10T21:23:06.778Z",
-    "ch": "influencefranco",
-    "artists": "Burna Boy & Stromae",
-    "title": "Pardon"
   }
 ]
