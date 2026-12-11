@@ -1,5 +1,19 @@
 [
   {
+    "id": "078702e9-1ae3-cca6-bb95-ba55033d3941",
+    "ts": "2026-12-11T13:15:17.711Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "87dbbb0d-20ff-2923-b150-bffec01fbaf7",
+    "ts": "2026-12-11T13:15:14.000Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
     "id": "d0d365b6-0876-df1e-1375-9296b3f820c5",
     "ts": "2026-12-11T13:14:43.604Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Guillaume Frenette",
     "title": "À notre bonheur"
-  },
-  {
-    "id": "7d1ca895-8861-93b0-5a76-f13a43ea8f02",
-    "ts": "2026-12-10T18:27:14.471Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "d2c44f08-512b-c336-fd9e-5fd460bf9c25",
-    "ts": "2026-12-10T18:24:24.622Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
   }
 ]
