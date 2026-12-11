@@ -1,5 +1,33 @@
 [
   {
+    "id": "c5a52ea1-3719-2def-0f94-73fd747ccacc",
+    "ts": "2026-12-11T18:15:04.870Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Bois",
+    "title": "Coquille vide"
+  },
+  {
+    "id": "fd70f2c9-4144-176f-2415-5e803635a73a",
+    "ts": "2026-12-11T18:12:54.442Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "9a59a4ab-8c67-d466-fcec-f1c766151832",
+    "ts": "2026-12-11T18:12:00.800Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Formidable (2013)"
+  },
+  {
+    "id": "84b024e2-0ac3-802f-0376-16ece2b0b9b7",
+    "ts": "2026-12-11T18:10:37.275Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
     "id": "b4406b53-95e9-05e2-3431-becb2a060974",
     "ts": "2026-12-11T18:08:58.488Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallieres",
     "title": "Le temps passe (2003)"
-  },
-  {
-    "id": "fe8e87aa-b611-3431-5f81-bf234b966ec9",
-    "ts": "2026-12-10T23:26:06.644Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "36cf19ca-6dd9-bdcf-e04a-814754b739cb",
-    "ts": "2026-12-10T23:25:48.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "cf0a5da1-0570-4914-d8a9-03df39330aae",
-    "ts": "2026-12-10T23:25:14.906Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
-  },
-  {
-    "id": "746b1a13-a6a6-2255-fa10-28334e9b3a11",
-    "ts": "2026-12-10T23:22:27.780Z",
-    "ch": "influencefranco",
-    "artists": "Marieme & Souldia",
-    "title": "Bruler les ponts"
   }
 ]
