@@ -1,5 +1,40 @@
 [
   {
+    "id": "bf8bf2b6-919d-46c2-b203-e18fed7dbd00",
+    "ts": "2026-12-11T00:23:50.753Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "a8cff6d0-8248-5566-3a26-5563afb74e08",
+    "ts": "2026-12-11T00:23:18.384Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "21128238-5c58-9340-09e8-81fa8b4dfff6",
+    "ts": "2026-12-11T00:22:32.929Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "23712f14-e737-5485-a654-9a4c4150be0d",
+    "ts": "2026-12-11T00:21:06.756Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Hana"
+  },
+  {
+    "id": "59f1b9b8-fa97-be7f-4621-34a1fa194b59",
+    "ts": "2026-12-11T00:20:47.856Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "c738cba0-d4e5-941d-7fbc-da7895cad10b",
     "ts": "2026-12-11T00:18:36.208Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "247ef6a5-e349-0b88-02a1-3c50aaf8485c",
-    "ts": "2026-12-10T05:41:55.642Z",
-    "ch": "attitudefranco",
-    "artists": "pataugeoire",
-    "title": "CQTND"
-  },
-  {
-    "id": "1576dbc9-a236-9d45-52aa-c021abea193d",
-    "ts": "2026-12-10T05:39:27.214Z",
-    "ch": "attitudefranco",
-    "artists": "Charogne",
-    "title": "Usine a bebes"
-  },
-  {
-    "id": "38e249d4-1557-ff10-8953-fda683defbee",
-    "ts": "2026-12-10T05:39:14.030Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "db529509-5294-bcf4-e3fd-5a20b0b25bcc",
-    "ts": "2026-12-10T05:36:37.866Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Paquette",
-    "title": "Bleu et blanc (1976)"
-  },
-  {
-    "id": "3de04254-b505-12f6-6ae4-bb00da9f11f8",
-    "ts": "2026-12-10T05:35:33.819Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
   }
 ]
