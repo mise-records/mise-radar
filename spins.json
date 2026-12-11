@@ -1,5 +1,40 @@
 [
   {
+    "id": "b3378ad7-e763-74de-a4f2-6cd1736d68f5",
+    "ts": "2026-12-11T19:29:30.299Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "00ee37b8-8343-e0d1-7b67-d79f65c8635d",
+    "ts": "2026-12-11T19:27:35.308Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "22ab8d4a-3c16-bf1e-be23-c52ad0999f97",
+    "ts": "2026-12-11T19:26:18.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "89b3600e-d341-7b8a-7861-58c10c5544bc",
+    "ts": "2026-12-11T19:25:10.410Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
+    "id": "caf1eb52-7d31-a7fd-efcb-164a1ce73788",
+    "ts": "2026-12-11T19:23:59.251Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
     "id": "b7398695-d1e2-aa6f-3046-d880e1e72702",
     "ts": "2026-12-11T19:22:58.738Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Lendemain"
-  },
-  {
-    "id": "f0e0236a-3f56-d1af-3d5f-92122510986c",
-    "ts": "2026-12-11T00:39:08.705Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "0afa06c9-8425-33ea-3c25-9ceb3a375672",
-    "ts": "2026-12-11T00:37:25.128Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "cbecb0be-e09d-b5c8-9381-8779b62ba640",
-    "ts": "2026-12-11T00:35:48.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "f791b7cf-487a-be06-6af4-67ebfaf5cbd8",
-    "ts": "2026-12-11T00:35:46.108Z",
-    "ch": "influencefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Tout premier Noël"
-  },
-  {
-    "id": "356cc342-1cfc-4700-f63e-2012b16d63c1",
-    "ts": "2026-12-11T00:34:23.152Z",
-    "ch": "attitudefranco",
-    "artists": "The Changing Ideas",
-    "title": "Mon Moment Prefere Des Fetes"
   }
 ]
