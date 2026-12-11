@@ -1,5 +1,40 @@
 [
   {
+    "id": "9de1b660-0946-516f-dfe2-ef989da61efc",
+    "ts": "2026-12-11T10:19:01.075Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "34d259da-85f4-98a7-69a6-adf3f988d415",
+    "ts": "2026-12-11T10:17:18.691Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
+    "id": "79a7f5ab-0bcc-1d6c-9335-e1453ec3e83d",
+    "ts": "2026-12-11T10:17:09.523Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "ec51dabe-d57b-a41e-6771-6d8a2c453330",
+    "ts": "2026-12-11T10:16:34.938Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "a6db374c-2bef-a203-4406-9170f38aed68",
+    "ts": "2026-12-11T10:15:07.757Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "3a1c2db5-0ac4-9475-2c83-6d7dd92a6613",
     "ts": "2026-12-11T10:13:42.584Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Léa"
-  },
-  {
-    "id": "c97f87d8-f896-d4da-c230-8f3e680c3c54",
-    "ts": "2026-12-10T15:27:16.799Z",
-    "ch": "attitudefranco",
-    "artists": "Jenny Salgado",
-    "title": "Artiste"
-  },
-  {
-    "id": "0db1c46d-fef3-c2f6-18e7-2e28b38913f6",
-    "ts": "2026-12-10T15:26:31.109Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
-  },
-  {
-    "id": "ffca5874-da51-2b0a-5f62-4b36f4bce692",
-    "ts": "2026-12-10T15:23:52.597Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "3a212f87-09f9-0555-4a39-843a03ca806f",
-    "ts": "2026-12-10T15:23:44.877Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Le delire"
-  },
-  {
-    "id": "ab4ec73a-16e3-9b41-7d88-9d0f8a3728cf",
-    "ts": "2026-12-10T15:23:17.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
   }
 ]
