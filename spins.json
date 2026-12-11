@@ -1,5 +1,26 @@
 [
   {
+    "id": "c738cba0-d4e5-941d-7fbc-da7895cad10b",
+    "ts": "2026-12-11T00:18:36.208Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Derniere fois!"
+  },
+  {
+    "id": "dfd99566-b696-9594-3416-697eb42c03ad",
+    "ts": "2026-12-11T00:18:22.229Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
+    "id": "5cc561a4-2e74-0ad0-e9c7-465a4f13f591",
+    "ts": "2026-12-11T00:17:22.833Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Les Amants (1993)"
+  },
+  {
     "id": "512def16-541e-b2f1-3136-7b3c7c5549d2",
     "ts": "2026-12-11T00:15:17.625Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dubmatique",
     "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "1421840f-3089-a89e-9a7b-70451233c043",
-    "ts": "2026-12-10T05:35:21.997Z",
-    "ch": "attitudefranco",
-    "artists": "Reanimator",
-    "title": "L'appel du vide"
-  },
-  {
-    "id": "42774101-85d5-c158-124b-3d533fdca840",
-    "ts": "2026-12-10T05:33:23.104Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "3a26594f-d04e-539d-aa4e-6b0d25e0b4b1",
-    "ts": "2026-12-10T05:32:53.863Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
   }
 ]
