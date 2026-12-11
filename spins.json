@@ -1,5 +1,40 @@
 [
   {
+    "id": "f65b2764-57f5-bed7-ce2e-33a71c84860b",
+    "ts": "2026-12-11T12:13:04.910Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Tout simplement jaloux (1994)"
+  },
+  {
+    "id": "24a54e8f-8553-58a1-ad3f-a69cd44e811d",
+    "ts": "2026-12-11T12:12:52.501Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "a3e91fd3-70b2-4de8-632c-0dcacbc23afb",
+    "ts": "2026-12-11T12:12:46.750Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "24e08c38-bcde-fd1e-fd54-518913f974d2",
+    "ts": "2026-12-11T12:10:22.064Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "4a106be1-68ca-56d7-813f-2727830f8297",
+    "ts": "2026-12-11T12:09:41.987Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
     "id": "f09d261d-d449-01ec-be41-c8f515992024",
     "ts": "2026-12-11T12:08:20.965Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "Je cours après Marie (2014)"
-  },
-  {
-    "id": "fa7c013d-b4a7-c3a7-d675-4b16c9676921",
-    "ts": "2026-12-10T17:21:26.355Z",
-    "ch": "influencefranco",
-    "artists": "THA DUNDUNZ INFAMOUS",
-    "title": "Navette"
-  },
-  {
-    "id": "20884d77-50ad-b3ee-511b-627ef394d924",
-    "ts": "2026-12-10T17:21:10.968Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
-  },
-  {
-    "id": "9d7433b0-dc0b-a95a-1bef-622410b4417d",
-    "ts": "2026-12-10T17:18:13.462Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "7d08272b-e3c2-3231-dbe3-50e7208dabe6",
-    "ts": "2026-12-10T17:17:59.562Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "c88613fc-16b0-9d9f-5b7f-24ee5b890ab5",
-    "ts": "2026-12-10T17:17:28.107Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
