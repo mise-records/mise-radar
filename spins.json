@@ -1,5 +1,26 @@
 [
   {
+    "id": "2bb64069-a684-dca3-4504-b478170f6d59",
+    "ts": "2026-12-11T03:01:49.514Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "98180d30-b261-c3b6-adcf-f746f33681c5",
+    "ts": "2026-12-11T03:01:40.931Z",
+    "ch": "influencefranco",
+    "artists": "Movezerbe",
+    "title": "Le Loop"
+  },
+  {
+    "id": "cd39737c-db81-3200-e9db-0fe5154a7e4a",
+    "ts": "2026-12-11T03:00:19.755Z",
+    "ch": "attitudefranco",
+    "artists": "Sébastien Tellier & COLORS",
+    "title": "Parfum Diamant - A COLORS SHOW"
+  },
+  {
     "id": "6ad79976-da11-81ae-1a42-f1f5b7acca75",
     "ts": "2026-12-11T02:59:39.406Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Brunet",
     "title": "J'fais d'mon mieux"
-  },
-  {
-    "id": "06c5a253-7447-362f-f1c6-12cc72e56ff4",
-    "ts": "2026-12-10T08:16:31.008Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "6cfea340-a960-235a-4f86-cf87b69bbac4",
-    "ts": "2026-12-10T08:14:41.373Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "578f4187-1f38-15a1-ffb9-a181bbd8d705",
-    "ts": "2026-12-10T08:14:20.253Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
   }
 ]
