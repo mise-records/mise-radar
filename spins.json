@@ -1,5 +1,33 @@
 [
   {
+    "id": "0e399250-e63e-e543-4e98-8000f170c229",
+    "ts": "2026-12-11T14:18:58.291Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
+    "id": "6c954251-7721-b301-a0a4-12257207ed5e",
+    "ts": "2026-12-11T14:18:10.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "1a98f8eb-71c4-1476-db95-cc1e2bc8e103",
+    "ts": "2026-12-11T14:16:20.421Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "8699ddb2-5593-964a-d072-68c27adee5af",
+    "ts": "2026-12-11T14:15:36.938Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
     "id": "e08ea533-094d-1f4f-d225-5c091f6b250f",
     "ts": "2026-12-11T14:14:07.439Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet",
     "title": "Angela (1988)"
-  },
-  {
-    "id": "99af167f-b30c-45fb-159a-6937c068a6c5",
-    "ts": "2026-12-10T19:23:28.085Z",
-    "ch": "influencefranco",
-    "artists": "Stromae, Pomme",
-    "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "49b07e35-79e4-c3cc-e9a9-12b0ae0ec4af",
-    "ts": "2026-12-10T19:21:54.534Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "18aa850f-5bb6-a6d6-1126-3672a74d71bc",
-    "ts": "2026-12-10T19:20:48.960Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "bd4265d3-8069-353d-ca16-78dedce791bb",
-    "ts": "2026-12-10T19:20:36.794Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
   }
 ]
