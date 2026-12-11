@@ -1,5 +1,40 @@
 [
   {
+    "id": "e23ddee2-ab13-a6ed-6b36-64ce2c92074b",
+    "ts": "2026-12-11T04:20:01.070Z",
+    "ch": "attitudefranco",
+    "artists": "Claudie Letourneau",
+    "title": "La neige tombe"
+  },
+  {
+    "id": "1d0842e3-5fc4-eb8c-ffb3-98b4ff998c51",
+    "ts": "2026-12-11T04:17:33.162Z",
+    "ch": "influencefranco",
+    "artists": "Ivoo",
+    "title": "Charnel"
+  },
+  {
+    "id": "85e4142f-4a7a-f7dc-0e7e-7c7452f6e487",
+    "ts": "2026-12-11T04:17:06.165Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Lunettes roses"
+  },
+  {
+    "id": "bac97e62-9870-a62b-a0d8-79340a04a7ad",
+    "ts": "2026-12-11T04:16:59.217Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "0905777a-896a-c504-9e67-5dacec4989a5",
+    "ts": "2026-12-11T04:14:38.276Z",
+    "ch": "attitudefranco",
+    "artists": "Barrdo",
+    "title": "4900$"
+  },
+  {
     "id": "f08095e3-cf94-2985-824d-8d0cf73f9eed",
     "ts": "2026-12-11T04:14:09.760Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "7fb2df5a-e920-39d4-744c-957cf6900df7",
-    "ts": "2026-12-10T09:31:16.974Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "a4e0fc33-eb46-6c8c-52c5-f5de4543c3ac",
-    "ts": "2026-12-10T09:29:44.968Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "790b2052-b8b8-6b9e-bc20-5588177992ae",
-    "ts": "2026-12-10T09:29:02.136Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "3716daae-605d-6c4e-64e3-e56ba55a13e3",
-    "ts": "2026-12-10T09:28:31.225Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "0fe1f0b5-3c08-01ff-1637-f6e2a65ea137",
-    "ts": "2026-12-10T09:26:19.355Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
   }
 ]
