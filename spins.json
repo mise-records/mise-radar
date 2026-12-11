@@ -1,5 +1,40 @@
 [
   {
+    "id": "e468bf21-04c8-6530-4a02-acbf3bfbc07b",
+    "ts": "2026-12-11T01:17:51.685Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "309efd6f-50b7-ece3-5801-5589bfdbf337",
+    "ts": "2026-12-11T01:16:58.423Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "cf34ff91-242d-6d40-1308-de75ee38693c",
+    "ts": "2026-12-11T01:16:25.448Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "J’arrive à la ville"
+  },
+  {
+    "id": "355d96ab-97b8-aac7-9a09-fe1ea25a4aa2",
+    "ts": "2026-12-11T01:14:49.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Me, Mom & Morgentaler",
+    "title": "Anarchie (1993)"
+  },
+  {
+    "id": "90fad96e-2f77-2836-467c-e1d67b11fe11",
+    "ts": "2026-12-11T01:14:31.865Z",
+    "ch": "influencefranco",
+    "artists": "Blynk",
+    "title": "Sans voix"
+  },
+  {
     "id": "e3e41c4f-b281-5466-2dc8-6c145b4ec9bc",
     "ts": "2026-12-11T01:12:27.388Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Reine De France",
     "title": "Les annees 10"
-  },
-  {
-    "id": "47b6d8ec-9a3b-88bb-f95f-41ec68c875ff",
-    "ts": "2026-12-10T06:33:41.164Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "ab190197-ff57-e72e-aedb-4c7c187c5785",
-    "ts": "2026-12-10T06:32:57.504Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Phenomenal"
-  },
-  {
-    "id": "58283ca7-2a1b-3a5b-1625-3e99ef24db6a",
-    "ts": "2026-12-10T06:31:56.642Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "0893ea09-8d3b-08ca-1134-373a47292a31",
-    "ts": "2026-12-10T06:30:29.870Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "0433f476-4572-d3b0-754e-7f4a10e6e0f8",
-    "ts": "2026-12-10T06:28:43.964Z",
-    "ch": "attitudefranco",
-    "artists": "Berurier Noir",
-    "title": "Vive le feu (1985)"
   }
 ]
