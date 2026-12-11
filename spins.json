@@ -1,5 +1,47 @@
 [
   {
+    "id": "23f9c3fc-fbe4-cfbc-5605-5a8a05c82704",
+    "ts": "2026-12-11T03:29:19.065Z",
+    "ch": "attitudefranco",
+    "artists": "Rosie Valland",
+    "title": "Synchro"
+  },
+  {
+    "id": "d9fe06a1-2e9c-762e-06e9-e105deb85d5a",
+    "ts": "2026-12-11T03:29:14.555Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "POW-WOW (feat. DJ Horg)"
+  },
+  {
+    "id": "53bb8c72-5354-ffb6-3a65-c62f49fb24ea",
+    "ts": "2026-12-11T03:27:36.332Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
+    "id": "e1c36482-6fcb-9654-1aaf-8f0589714281",
+    "ts": "2026-12-11T03:26:57.927Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Oh Gawd"
+  },
+  {
+    "id": "6bf52c99-323e-82e6-be3f-bd1603f1e24c",
+    "ts": "2026-12-11T03:26:07.351Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "88cc1671-755c-fea5-c454-21372b027fdb",
+    "ts": "2026-12-11T03:24:58.117Z",
+    "ch": "influencefranco",
+    "artists": "Sam Faye",
+    "title": "Plusss"
+  },
+  {
     "id": "a8ecd0ab-2e01-bfda-f23b-07566abfd66c",
     "ts": "2026-12-11T03:23:46.770Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gab Bouchard",
     "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "ccee9512-b6c1-cb1b-4c6a-15f0cdbec86c",
-    "ts": "2026-12-10T08:43:52.249Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bllom",
-    "title": "Sammy Sammy (2014)"
-  },
-  {
-    "id": "05ff94cf-ca38-8c5e-8cd6-f129f54c6d5e",
-    "ts": "2026-12-10T08:43:16.539Z",
-    "ch": "attitudefranco",
-    "artists": "Oktoplut",
-    "title": "Normal / anormal"
-  },
-  {
-    "id": "0496ae9f-c346-cd76-1d8e-9eaa5d426a86",
-    "ts": "2026-12-10T08:41:08.781Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Un ange gardien (1974)"
-  },
-  {
-    "id": "c8c5f4af-fbfd-1abc-d156-a66eece99434",
-    "ts": "2026-12-10T08:40:03.138Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "097749fa-d0c1-eb25-efbd-66ecbf2e2efd",
-    "ts": "2026-12-10T08:39:00.728Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "66a7889e-324e-a547-3409-7701311eb6ea",
-    "ts": "2026-12-10T08:37:59.570Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
