@@ -1,5 +1,26 @@
 [
   {
+    "id": "015ab63a-8cf2-ef00-f47e-94d5a8ed8042",
+    "ts": "2026-12-11T17:18:14.434Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Rastafarwest (1995)"
+  },
+  {
+    "id": "ece4fad5-e7ca-8be2-b146-705e92175dfa",
+    "ts": "2026-12-11T17:17:25.594Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "0b5ee8e3-5319-08a7-1390-c19d98edc510",
+    "ts": "2026-12-11T17:17:14.202Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
     "id": "910e25c5-8f35-9ea6-0da4-87e62362c17f",
     "ts": "2026-12-11T17:14:47.451Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "MONSTRE"
-  },
-  {
-    "id": "e9c44957-8040-0365-50fe-806c006cbabe",
-    "ts": "2026-12-10T22:29:42.405Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Reste (2009)"
-  },
-  {
-    "id": "86fa89b2-e764-324c-5a98-87cd1ab29d57",
-    "ts": "2026-12-10T22:27:54.449Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "66c66d60-b273-c906-9a68-d07baa0a03b2",
-    "ts": "2026-12-10T22:26:41.507Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
   }
 ]
