@@ -1,5 +1,26 @@
 [
   {
+    "id": "8a528fe5-ddf4-6b12-25ea-8e2250362570",
+    "ts": "2026-12-11T02:31:20.687Z",
+    "ch": "influencefranco",
+    "artists": "Super Plage",
+    "title": "MINI CLUB"
+  },
+  {
+    "id": "046f9c52-ac3b-a962-618b-a4710e763b0a",
+    "ts": "2026-12-11T02:30:55.082Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
+    "id": "ed536260-13bf-37a8-dd6a-4b0d5f90ba3f",
+    "ts": "2026-12-11T02:30:16.591Z",
+    "ch": "attitudefranco",
+    "artists": "Julien Clerc",
+    "title": "Coeur de rocker (1982)"
+  },
+  {
     "id": "379290a1-6e3a-7061-cdc5-164158200bc9",
     "ts": "2026-12-11T02:28:07.815Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Jamais Jamais"
-  },
-  {
-    "id": "769c7827-6d5f-24c2-05a4-009af2bab9fd",
-    "ts": "2026-12-10T07:46:01.154Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "ccc9a054-84ea-31d8-2cfb-12451df36e54",
-    "ts": "2026-12-10T07:44:57.536Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Eh Oh!"
-  },
-  {
-    "id": "c6503591-30c8-a194-190d-29407b63177a",
-    "ts": "2026-12-10T07:43:36.429Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
   }
 ]
