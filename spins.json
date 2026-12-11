@@ -1,5 +1,26 @@
 [
   {
+    "id": "94db35af-aa66-32d9-8dfd-4cb22d818294",
+    "ts": "2026-12-11T12:03:40.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "14a10da5-9cb0-8740-1ada-8df90bca9a1a",
+    "ts": "2026-12-11T12:03:17.929Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "e1569228-6285-b9c0-9eff-bc393a1cb3cd",
+    "ts": "2026-12-11T12:02:18.685Z",
+    "ch": "influencefranco",
+    "artists": "Angele",
+    "title": "Amour, haine & danger"
+  },
+  {
     "id": "be883137-0a31-4adb-8bc7-21b7da51b472",
     "ts": "2026-12-11T12:00:17.642Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marc Dupre",
     "title": "Une raison d'exister"
-  },
-  {
-    "id": "98c365b1-500a-81a8-9062-455485995c4f",
-    "ts": "2026-12-10T17:10:29.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "90280518-46a4-7501-83f7-392a8ed2fca9",
-    "ts": "2026-12-10T17:09:59.142Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "73e0f49e-61d8-53a8-213f-b38f6cec311b",
-    "ts": "2026-12-10T17:07:56.476Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Reverbere (2008)"
   }
 ]
