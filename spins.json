@@ -1,5 +1,47 @@
 [
   {
+    "id": "1736fedb-645f-8f9a-925e-20eb39c9e5f0",
+    "ts": "2026-12-11T14:24:45.388Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Il y rêve encore"
+  },
+  {
+    "id": "2bcd5e46-3606-76e0-c494-022aeca1f924",
+    "ts": "2026-12-11T14:24:11.261Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "c50e6882-31c6-0f64-7f77-6cc4d12d8657",
+    "ts": "2026-12-11T14:24:11.220Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "89ee01e6-db4c-6d19-70f8-4c9801682abe",
+    "ts": "2026-12-11T14:22:07.697Z",
+    "ch": "attitudefranco",
+    "artists": "Manon Lisa",
+    "title": "Seules Ensemble (Mistral Gagnant)"
+  },
+  {
+    "id": "4c88c324-422b-0c87-967a-52b45692738b",
+    "ts": "2026-12-11T14:21:14.395Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le droit de chialer (1992)"
+  },
+  {
+    "id": "640148af-0f9a-c56d-785a-b5d57ded3234",
+    "ts": "2026-12-11T14:19:37.124Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
     "id": "0e399250-e63e-e543-4e98-8000f170c229",
     "ts": "2026-12-11T14:18:58.291Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gazoline",
     "title": "Ces gens qui dansent (2014)"
-  },
-  {
-    "id": "1fe1b4d5-c12e-0be2-a90f-c2f2a4dd17f7",
-    "ts": "2026-12-10T19:30:02.934Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "06b169a8-6a8d-6a34-c7d7-b78f186b7543",
-    "ts": "2026-12-10T19:28:23.471Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "c7869bb3-94c1-38e3-06e9-87644cf2ab2b",
-    "ts": "2026-12-10T19:28:19.226Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "b43ca432-e7bf-321d-a3d0-aca3e0b0f45d",
-    "ts": "2026-12-10T19:25:50.783Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "c8ad0aa5-1e3c-ea9c-1c68-e164e9ed4018",
-    "ts": "2026-12-10T19:25:27.996Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Domino"
-  },
-  {
-    "id": "94ef83bf-d7e3-8b4d-122d-43bc136aec98",
-    "ts": "2026-12-10T19:23:47.800Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Angela (1988)"
   }
 ]
