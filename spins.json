@@ -1,5 +1,12 @@
 [
   {
+    "id": "910e25c5-8f35-9ea6-0da4-87e62362c17f",
+    "ts": "2026-12-11T17:14:47.451Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
     "id": "51e7dbb7-e9f1-3e11-9e15-8ffecf6be42b",
     "ts": "2026-12-11T17:14:17.049Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "1990 (1990)"
-  },
-  {
-    "id": "5a73420c-2ad0-d448-78d0-16eb4d8351e6",
-    "ts": "2026-12-10T22:25:27.066Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Merci Ben!"
   }
 ]
