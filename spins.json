@@ -1,5 +1,26 @@
 [
   {
+    "id": "9d1e8466-f73b-6851-9825-f58fd8f58408",
+    "ts": "2026-12-11T01:03:26.643Z",
+    "ch": "influencefranco",
+    "artists": "Élodie Orsei",
+    "title": "On va loin"
+  },
+  {
+    "id": "e748683c-ec05-a9a8-4ef3-e9b09ee31f4b",
+    "ts": "2026-12-11T01:01:22.202Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "4c92370a-ecc2-3a43-c48b-0a14b2fa50b3",
+    "ts": "2026-12-11T01:00:37.200Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
     "id": "47687810-9136-68a4-0bcd-a85bcd295eb3",
     "ts": "2026-12-11T00:59:09.766Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Canular",
     "title": "Limonade"
-  },
-  {
-    "id": "26c572b3-12f4-2aa7-31cd-2e6f59ba9186",
-    "ts": "2026-12-10T06:20:54.847Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "20543032-4a1b-fa77-778c-b215f8e81488",
-    "ts": "2026-12-10T06:18:57.241Z",
-    "ch": "attitudefranco",
-    "artists": "Aleas",
-    "title": "Chialeuse"
-  },
-  {
-    "id": "345680d1-924b-eb7a-f5bc-f059f93a6e3c",
-    "ts": "2026-12-10T06:18:31.373Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
