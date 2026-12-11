@@ -1,5 +1,26 @@
 [
   {
+    "id": "7b82f295-8548-45ee-3825-f433eb08adeb",
+    "ts": "2026-12-11T14:03:57.640Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "496fec6e-1bb0-f4d3-6885-48fc1f3b70f4",
+    "ts": "2026-12-11T14:03:22.872Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "d78f595e-29bf-67ae-f141-7864be063fa4",
+    "ts": "2026-12-11T14:01:43.515Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
     "id": "8a6955e9-7f67-b928-2820-019a59f1246c",
     "ts": "2026-12-11T14:01:12.094Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les B.B.",
     "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "79cd0acf-f0ac-1714-3100-ce80b610fdb6",
-    "ts": "2026-12-10T19:07:24.214Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Calfeutrer les failles (2013)"
-  },
-  {
-    "id": "35ab510d-cdee-ecb2-6d3c-4b29b39e96da",
-    "ts": "2026-12-10T19:07:11.212Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "043e2335-9066-1155-0c87-81f6867a4e75",
-    "ts": "2026-12-10T19:06:00.962Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Le gout de l'eau (1992)"
   }
 ]
