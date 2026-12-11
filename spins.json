@@ -1,5 +1,26 @@
 [
   {
+    "id": "b52e6368-88bd-f701-1405-5a642cb87c48",
+    "ts": "2026-12-11T13:37:24.742Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Tinayre",
+    "title": "Au royaume du bonhomme hiver"
+  },
+  {
+    "id": "fdfe34ee-6f8f-2f47-8cb9-d3e7fd2f9681",
+    "ts": "2026-12-11T13:37:09.716Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "b51cd5ce-ef77-f438-8f3f-59c63f811305",
+    "ts": "2026-12-11T13:35:16.193Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
     "id": "7990b90b-2a57-982f-a952-23e22e6e058f",
     "ts": "2026-12-11T13:34:41.886Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mel et Marie",
     "title": "J'serai toujours la"
-  },
-  {
-    "id": "b430ada1-bd02-3484-4930-bdefb21f3e11",
-    "ts": "2026-12-10T18:44:49.716Z",
-    "ch": "lestubesfranco",
-    "artists": "2Freres",
-    "title": "Sous le meme toit"
-  },
-  {
-    "id": "3b4397f6-448c-ed01-6d10-db7830845044",
-    "ts": "2026-12-10T18:43:35.569Z",
-    "ch": "attitudefranco",
-    "artists": "Jade Lessard",
-    "title": "J'veux pas être ici"
-  },
-  {
-    "id": "bdcf6fad-8105-7b0c-87e2-e7a6d37330b4",
-    "ts": "2026-12-10T18:43:07.527Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
