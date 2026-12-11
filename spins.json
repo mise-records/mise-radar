@@ -1,5 +1,47 @@
 [
   {
+    "id": "644b57ba-102a-b3b1-9724-d2b1bb071cd3",
+    "ts": "2026-12-11T20:59:22.804Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "4e488f8f-a0d0-10b7-c9e6-9c3c7bcd2f05",
+    "ts": "2026-12-11T20:58:43.700Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "70d90052-54b9-7b88-5285-2d4e231eff1a",
+    "ts": "2026-12-11T20:57:09.042Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "f57b6b9b-aa74-9ff2-c581-09a401928711",
+    "ts": "2026-12-11T20:55:06.499Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "34591dfc-6a84-dbcd-ed7e-bb7967cde083",
+    "ts": "2026-12-11T20:54:57.576Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
+    "id": "581ac0e1-d251-b131-f891-1bffe73db7a1",
+    "ts": "2026-12-11T20:54:11.106Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
     "id": "0a033647-c98d-605a-7273-8034efa3bff8",
     "ts": "2026-12-11T20:51:47.647Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "45c46307-eca6-a6b5-0c9c-4fde19ac1f89",
-    "ts": "2026-12-11T02:07:38.577Z",
-    "ch": "influencefranco",
-    "artists": "Matthiew mak Laurence",
-    "title": "Mes racines"
-  },
-  {
-    "id": "39e9c346-a267-caa4-dd4f-98889c89ef1d",
-    "ts": "2026-12-11T02:07:31.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "44cb8872-b192-1a1c-406e-8d2099bc5db4",
-    "ts": "2026-12-11T02:05:20.921Z",
-    "ch": "attitudefranco",
-    "artists": "Nathalie Simard",
-    "title": "Mon Noel"
-  },
-  {
-    "id": "d5ee31b3-a783-a798-dc73-cee09fc2dbb0",
-    "ts": "2026-12-11T02:05:14.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
-  },
-  {
-    "id": "af61ccc4-e9c1-6db4-0a34-51d30cd75524",
-    "ts": "2026-12-11T02:04:45.551Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Body"
-  },
-  {
-    "id": "63b4aadb-2075-99d0-b6f0-8846f9fa8d2f",
-    "ts": "2026-12-11T02:02:28.163Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
   }
 ]
