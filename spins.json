@@ -1,5 +1,40 @@
 [
   {
+    "id": "f7fd7680-7a93-ab54-4877-13f13ea9c7d7",
+    "ts": "2026-12-11T13:03:57.034Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "La Ou Tu Iras"
+  },
+  {
+    "id": "b0692ba6-83d8-c5ea-72b5-02f2911fb6a4",
+    "ts": "2026-12-11T13:02:21.885Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "7ed71ad4-bc82-b298-e622-ede13a58b536",
+    "ts": "2026-12-11T13:02:20.233Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "b04f62f8-b856-f2d3-7987-91cf9d5d3fa1",
+    "ts": "2026-12-11T13:00:50.790Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "dea64115-c02d-13a5-9278-afd9e30b60e9",
+    "ts": "2026-12-11T13:00:20.466Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
     "id": "93bc5be9-356c-37b4-f7d4-ad3a674adca0",
     "ts": "2026-12-11T12:58:12.960Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "8340a3d5-5234-972c-76f0-de151ba8fecb",
-    "ts": "2026-12-10T18:13:26.535Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "1908566f-f45f-9c03-0782-69fe86aedb8e",
-    "ts": "2026-12-10T18:11:41.992Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "d4cb45e8-c61f-1b05-fb9f-e480d1231ce5",
-    "ts": "2026-12-10T18:10:59.906Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "e3f81619-38de-90d3-33ff-68967d0cea21",
-    "ts": "2026-12-10T18:09:57.812Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "63fc2e45-cc8b-2edf-3f94-590acbe6376f",
-    "ts": "2026-12-10T18:08:10.248Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Lutins",
-    "title": "Loin de moi (1967)"
   }
 ]
