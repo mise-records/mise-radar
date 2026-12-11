@@ -1,5 +1,26 @@
 [
   {
+    "id": "a0e3a19f-3228-cf70-e1e6-1769f56488ad",
+    "ts": "2026-12-11T14:38:42.554Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "7c380054-6c37-206b-9bf8-8f38aed7350b",
+    "ts": "2026-12-11T14:38:17.060Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "61c1b4a7-0cd3-ef3f-3c3a-5465e8aaeb81",
+    "ts": "2026-12-11T14:37:06.173Z",
+    "ch": "attitudefranco",
+    "artists": "Noël s'invite chez vous (Holiday)",
+    "title": "Noël s'invite chez vous"
+  },
+  {
     "id": "d28f6af6-80e0-913e-f2c2-89c65e218923",
     "ts": "2026-12-11T14:35:03.814Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Groovy Aardvark",
     "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "b2967361-16ba-3fce-61d5-197b12356c67",
-    "ts": "2026-12-10T19:44:44.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Kashtin",
-    "title": "Tipatshimun (1989)"
-  },
-  {
-    "id": "80fbd6c4-65ed-90a9-6a16-011d177190d0",
-    "ts": "2026-12-10T19:44:22.026Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "d052ea1a-e341-3ce8-23a5-b933898cd4ef",
-    "ts": "2026-12-10T19:42:31.953Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
