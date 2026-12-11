@@ -1,5 +1,54 @@
 [
   {
+    "id": "315dc8c1-4b3a-16dd-9ea3-940464dd6fe8",
+    "ts": "2026-12-11T15:38:22.083Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Les chemins de verre (2010)"
+  },
+  {
+    "id": "6540026c-af50-3d65-8297-8dcb36df3835",
+    "ts": "2026-12-11T15:38:18.037Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "7566906c-6697-a15f-3762-c64f5beb9422",
+    "ts": "2026-12-11T15:37:57.034Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "91717c43-9c22-5c73-1fab-1f23504de636",
+    "ts": "2026-12-11T15:37:02.044Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "5bc0caaa-b86c-eee7-2cb9-1224e107ec82",
+    "ts": "2026-12-11T15:36:13.152Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "58adcf18-0f61-6a73-5440-30f2fd38202b",
+    "ts": "2026-12-11T15:34:20.517Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Ariane Roy",
+    "title": "Champagne rubis"
+  },
+  {
+    "id": "f64e9008-5b72-f149-57c7-777231c2998c",
+    "ts": "2026-12-11T15:34:14.793Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
     "id": "ba97ae6e-68ac-09a3-d588-63c0b1ecdf4f",
     "ts": "2026-12-11T15:31:32.917Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TeddyBear",
     "title": "Chaussures Roses"
-  },
-  {
-    "id": "24f06be2-1e8b-5ad4-318c-a0a71fbbccee",
-    "ts": "2026-12-10T20:48:06.956Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "5b9f3400-985e-959f-1db2-0865042d498d",
-    "ts": "2026-12-10T20:45:36.483Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "73b2695f-9265-a984-002e-9e4203aa77bd",
-    "ts": "2026-12-10T20:45:20.678Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "78f201d8-b1b3-77e4-78dc-c4e4d0371fcf",
-    "ts": "2026-12-10T20:43:10.945Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "eeecf43c-57e0-dfff-b134-c1a2367ba6c9",
-    "ts": "2026-12-10T20:42:23.529Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "91a81133-16b3-a159-3fbd-c302768a92f0",
-    "ts": "2026-12-10T20:41:37.097Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "a5194408-f56f-a35e-984d-cfd25195de15",
-    "ts": "2026-12-10T20:39:33.518Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
