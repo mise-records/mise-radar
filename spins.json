@@ -1,5 +1,33 @@
 [
   {
+    "id": "e08ea533-094d-1f4f-d225-5c091f6b250f",
+    "ts": "2026-12-11T14:14:07.439Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "679fc68b-29a6-a43f-2e45-ab23472de7fe",
+    "ts": "2026-12-11T14:12:49.494Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "afb667f5-568d-9f40-6915-a0ae012e2924",
+    "ts": "2026-12-11T14:11:39.847Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "05c4aa57-ff16-20f6-de44-6d9487f5e2a5",
+    "ts": "2026-12-11T14:11:34.231Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "43205ecb-6d37-1d2d-1fa9-8078ee80819e",
     "ts": "2026-12-11T14:09:04.348Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "449b6ca5-b238-960a-393e-867be1f988f3",
-    "ts": "2026-12-10T19:19:26.345Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "1d351424-2559-6cc7-6a0a-3c1a558c3cbb",
-    "ts": "2026-12-10T19:17:08.739Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "0873a664-cbbc-d1cc-6ff7-a5a43158077b",
-    "ts": "2026-12-10T19:17:04.272Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "1cd9584b-4d0b-15e4-9de4-daf54e9558d9",
-    "ts": "2026-12-10T19:15:45.793Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
   }
 ]
