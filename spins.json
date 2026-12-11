@@ -1,5 +1,40 @@
 [
   {
+    "id": "b02d3d59-ad22-d581-a31d-cf168a55606d",
+    "ts": "2026-12-11T08:19:15.695Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Jo Therio",
+    "title": "Comme de la musique (1995)"
+  },
+  {
+    "id": "fcf75312-b7e2-c927-9183-0198599bab5d",
+    "ts": "2026-12-11T08:17:43.403Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "SEPTEMBRE"
+  },
+  {
+    "id": "ea1ea77e-d6b4-2728-a815-7adf20438c18",
+    "ts": "2026-12-11T08:15:27.322Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "160bf295-ac23-5200-7aa2-2ce62a26d0c0",
+    "ts": "2026-12-11T08:15:04.204Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "e2c3dbbb-5d28-c6cc-e70d-8c0024b47981",
+    "ts": "2026-12-11T08:13:25.240Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
     "id": "12160dae-fb4b-96d4-5789-0e07e5819cd5",
     "ts": "2026-12-11T08:11:53.184Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
     "title": "Vendredi"
-  },
-  {
-    "id": "2bf56a8f-fd9e-9949-0917-f2e40d0e0b2c",
-    "ts": "2026-12-10T13:30:11.788Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "fbf9ef3a-1473-7c1c-b3a0-4cf8b12b0bb3",
-    "ts": "2026-12-10T13:29:56.606Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lachance",
-    "title": "Cargo"
-  },
-  {
-    "id": "bfc80bac-3eb1-b93d-28f1-6652e0704192",
-    "ts": "2026-12-10T13:29:39.800Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "4be44c4f-d3a7-904e-4928-e1cb438ca356",
-    "ts": "2026-12-10T13:26:58.903Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
-  },
-  {
-    "id": "e6c69fa8-28b2-a085-c7c2-e0f41de61e42",
-    "ts": "2026-12-10T13:26:28.224Z",
-    "ch": "attitudefranco",
-    "artists": "La Fonte",
-    "title": "Laissez-moi dormir"
   }
 ]
