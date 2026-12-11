@@ -1,5 +1,47 @@
 [
   {
+    "id": "551cfeea-738d-7304-b445-8697fdc1ec6e",
+    "ts": "2026-12-11T06:34:41.724Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "0e87d5d2-fcdb-e596-4c25-862ed554751d",
+    "ts": "2026-12-11T06:33:31.879Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "63233745-1eba-b371-53b9-2df5da8e6a1a",
+    "ts": "2026-12-11T06:32:18.919Z",
+    "ch": "attitudefranco",
+    "artists": "Mudie",
+    "title": "Dolly Parton"
+  },
+  {
+    "id": "061cfcd3-dfcc-e3bf-fc8f-d27b6d906d8d",
+    "ts": "2026-12-11T06:31:05.452Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Comme je suis (2000)"
+  },
+  {
+    "id": "efffc065-de17-66d1-5d25-3eabfc032867",
+    "ts": "2026-12-11T06:30:13.430Z",
+    "ch": "attitudefranco",
+    "artists": "Les Marmottes Aplaties",
+    "title": "Detruire (1999)"
+  },
+  {
+    "id": "1d3853da-5636-06f7-adc2-e323d62bea82",
+    "ts": "2026-12-11T06:29:57.648Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "89e023fa-444c-993a-8513-15c6b5b3fec9",
     "ts": "2026-12-11T06:27:38.429Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TeddyBear",
     "title": "Chaussures Roses"
-  },
-  {
-    "id": "a5a1d9ed-8808-a06d-4fa1-3710a78cb007",
-    "ts": "2026-12-10T11:42:25.507Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Willie"
-  },
-  {
-    "id": "1a04a2a7-8acd-7ea7-9c36-3b163b885dd5",
-    "ts": "2026-12-10T11:41:46.453Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
-  },
-  {
-    "id": "b79c7543-d568-11b6-8d7f-16f01d2e037d",
-    "ts": "2026-12-10T11:39:42.680Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "60cb2e08-3e53-dec0-b7a0-a4436ff98246",
-    "ts": "2026-12-10T11:39:32.571Z",
-    "ch": "attitudefranco",
-    "artists": "Romie Lacasse",
-    "title": "J'ai vu maman embrasser le Père Noël"
-  },
-  {
-    "id": "f472b939-b989-cd1d-a3d6-7e6770ad3dcb",
-    "ts": "2026-12-10T11:37:47.234Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Six Pieds Sur Terre (1990)"
-  },
-  {
-    "id": "24a495c0-01c1-6c14-b9b0-83aac84526fc",
-    "ts": "2026-12-10T11:36:14.137Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
