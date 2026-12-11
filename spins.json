@@ -1,5 +1,26 @@
 [
   {
+    "id": "9edf06f7-46df-2517-fc5d-a07ffcebd47b",
+    "ts": "2026-12-11T10:43:27.394Z",
+    "ch": "attitudefranco",
+    "artists": "marguerite",
+    "title": "les avions"
+  },
+  {
+    "id": "e1c29be3-f2a6-0461-7e68-989f53a7203f",
+    "ts": "2026-12-11T10:41:59.330Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "ff1bec70-2c06-9534-90a7-cd6ee37ba2fa",
+    "ts": "2026-12-11T10:41:57.528Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
     "id": "2d02362c-ce07-20ef-a05f-9df51e54efa6",
     "ts": "2026-12-11T10:40:07.201Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fiori-Seguin",
     "title": "Viens danser (1978)"
-  },
-  {
-    "id": "c24f1010-0e04-63dc-b87e-f1055828767d",
-    "ts": "2026-12-10T15:51:24.278Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "3d20556e-f6b5-59f1-b89b-de7326777c7d",
-    "ts": "2026-12-10T15:50:29.087Z",
-    "ch": "attitudefranco",
-    "artists": "Gagné",
-    "title": "Pluvier Kildir"
-  },
-  {
-    "id": "35062e62-db48-8bac-aa02-846a37de12c2",
-    "ts": "2026-12-10T15:49:16.968Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
   }
 ]
