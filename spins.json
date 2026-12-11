@@ -1,5 +1,26 @@
 [
   {
+    "id": "86cfb20c-6771-95c7-5bed-8a12288112df",
+    "ts": "2026-12-11T01:53:10.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "d58c4104-0d0c-5d11-75b8-45d8044ef17c",
+    "ts": "2026-12-11T01:52:21.435Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Il y a tant a faire (2016)"
+  },
+  {
+    "id": "48a910fd-e679-22ab-2629-34cca7bf2100",
+    "ts": "2026-12-11T01:50:40.585Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang",
+    "title": "Premiere Classe"
+  },
+  {
     "id": "5f60fef9-9772-5eea-3b7e-60174175ccf7",
     "ts": "2026-12-11T01:48:54.840Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Imposs",
     "title": "KET"
-  },
-  {
-    "id": "baefb19a-465e-15f1-f0fc-5752dfc8fb43",
-    "ts": "2026-12-10T07:07:43.244Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "976e2963-e209-2af2-47b9-8f12481b5895",
-    "ts": "2026-12-10T07:06:27.023Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "902ca3f1-4446-0f05-6ffb-2af6be6a3aa7",
-    "ts": "2026-12-10T07:06:09.583Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Replay"
   }
 ]
