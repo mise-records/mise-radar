@@ -1,5 +1,19 @@
 [
   {
+    "id": "a70daf03-0fda-297b-03f9-9c75aaf2893e",
+    "ts": "2026-12-11T03:12:14.405Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "18d45ffb-2b52-c421-166e-ced273681a3a",
+    "ts": "2026-12-11T03:10:45.855Z",
+    "ch": "attitudefranco",
+    "artists": "Murmure",
+    "title": "Exagere"
+  },
+  {
     "id": "d4142286-ec34-cb83-dcb0-403de839cb98",
     "ts": "2026-12-11T03:09:51.428Z",
     "ch": "lestubesfranco",
@@ -12,6 +26,13 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
+  },
+  {
+    "id": "ffadd9c4-8bc0-4163-2faa-fb8d9ce60969",
+    "ts": "2026-12-11T03:08:08.758Z",
+    "ch": "attitudefranco",
+    "artists": "Yoa & Asfar Shamsi",
+    "title": "Ma mere va me tuer"
   },
   {
     "id": "43bb0f18-f63c-6b84-78a6-505f41cc3a94",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamilou",
     "title": "Mrs Worldwide"
-  },
-  {
-    "id": "9cd87dfd-1463-1375-8480-6b946996a1a6",
-    "ts": "2026-12-10T08:26:51.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "7a3bd767-5a25-a38a-f390-a3983fd6caec",
-    "ts": "2026-12-10T08:25:09.421Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Et si"
-  },
-  {
-    "id": "8f069204-0c6e-85d7-28e9-0e20fbdee937",
-    "ts": "2026-12-10T08:24:10.765Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
   }
 ]
