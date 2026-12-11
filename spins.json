@@ -1,5 +1,26 @@
 [
   {
+    "id": "e1dad08e-0c92-ff1e-9c03-72b7eb93cb05",
+    "ts": "2026-12-11T23:47:24.016Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "195a8da7-deb3-cc03-2252-8a85e921aa44",
+    "ts": "2026-12-11T23:46:05.497Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "d95bda1b-4f8e-db4c-b95f-8cce9a1e99db",
+    "ts": "2026-12-11T23:45:44.924Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
     "id": "0554b285-c93e-6dfc-d61d-cc1cf4eaf674",
     "ts": "2026-12-11T23:44:48.679Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "29f8fc5a-a09b-8e80-c3c1-8f039e4a63c1",
-    "ts": "2026-12-11T04:50:49.461Z",
-    "ch": "attitudefranco",
-    "artists": "RIVE NORD",
-    "title": "Idées météores"
-  },
-  {
-    "id": "2fd9c89e-e36c-dbf2-82a1-24ee1feb62b8",
-    "ts": "2026-12-11T04:49:54.734Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "0c3d9054-418c-37a9-6da9-4fb12c19ea8b",
-    "ts": "2026-12-11T04:47:58.572Z",
-    "ch": "influencefranco",
-    "artists": "Kelzk & Bouff",
-    "title": "Tsunami Baby (feat. Massiv3 & Fistoon)"
   }
 ]
