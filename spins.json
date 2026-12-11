@@ -1,5 +1,40 @@
 [
   {
+    "id": "543fca06-b561-d898-2d58-7dd71c980a3e",
+    "ts": "2026-12-11T05:44:08.243Z",
+    "ch": "attitudefranco",
+    "artists": "Conifère",
+    "title": "Faits d'armes en chants"
+  },
+  {
+    "id": "ebb0ba6c-5e1f-c1e0-d66b-0ab0f886ccb4",
+    "ts": "2026-12-11T05:44:07.379Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "83b714f1-8626-6b05-f240-deb8f6b390dd",
+    "ts": "2026-12-11T05:42:08.115Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "6a534485-f217-c8c8-b699-54e1b792cb06",
+    "ts": "2026-12-11T05:41:18.567Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
+    "id": "df10a8e0-bda1-c1f8-d52d-d63d006d0d99",
+    "ts": "2026-12-11T05:40:02.310Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "a02731d5-f894-e417-574d-524b7c9e4869",
     "ts": "2026-12-11T05:38:26.180Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "cfe02ed9-b3ef-9397-c75b-16adb6b2e63b",
-    "ts": "2026-12-10T10:53:06.946Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "c42608a7-61a6-a862-3f42-33408c4f6982",
-    "ts": "2026-12-10T10:52:19.915Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "d3f94292-8f2b-8e03-707c-d228f0841c24",
-    "ts": "2026-12-10T10:50:06.235Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La vie a 2 (1999)"
-  },
-  {
-    "id": "dd8a5e3e-1314-97b4-d472-b86f9209bd6a",
-    "ts": "2026-12-10T10:49:46.573Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "557abff3-17e9-4198-ce27-79690af8805f",
-    "ts": "2026-12-10T10:48:18.063Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
   }
 ]
