@@ -1,5 +1,47 @@
 [
   {
+    "id": "19feb04b-a3c1-ee27-3ad6-04d3c59c3af9",
+    "ts": "2026-12-11T06:44:53.279Z",
+    "ch": "attitudefranco",
+    "artists": "Interdit les chiens",
+    "title": "ABC No Rio"
+  },
+  {
+    "id": "c6e32a8b-4ef6-cf41-b299-2d20dfa05c9d",
+    "ts": "2026-12-11T06:43:41.968Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "d32895dc-9f7f-0a92-3966-f5dad6ef84c4",
+    "ts": "2026-12-11T06:42:35.350Z",
+    "ch": "attitudefranco",
+    "artists": "Rose Fargo",
+    "title": "Willy Wonka"
+  },
+  {
+    "id": "6c05f334-9374-07da-4099-f7323ba629e0",
+    "ts": "2026-12-11T06:42:25.746Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "7d954370-d0e9-03f4-6e9a-a742ca6d2e07",
+    "ts": "2026-12-11T06:40:19.334Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
+    "id": "14402442-f38b-e65f-1c01-18ce85e775c1",
+    "ts": "2026-12-11T06:39:27.631Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "5abe5f5c-e9e3-6fd0-642d-3f58107b88ac",
     "ts": "2026-12-11T06:39:07.926Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naïma Frank",
     "title": "Peau blanche"
-  },
-  {
-    "id": "518380aa-308e-9eee-ccee-1b20755f2019",
-    "ts": "2026-12-10T11:53:56.452Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Compter les corps (2006)"
-  },
-  {
-    "id": "9df6b003-9cf1-14e9-5816-468d0e883404",
-    "ts": "2026-12-10T11:53:24.734Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "bb8240f0-882e-8bae-e2f2-515436de7037",
-    "ts": "2026-12-10T11:53:24.409Z",
-    "ch": "influencefranco",
-    "artists": "Levitation Beats, Shotto Guapo",
-    "title": "Orage"
-  },
-  {
-    "id": "5db9ccf3-db65-eef1-1145-c2b55973073f",
-    "ts": "2026-12-10T11:50:09.239Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Dis tout sans rien dire (2002)"
-  },
-  {
-    "id": "f5c363a1-030d-d090-c3f4-10dce89de5f1",
-    "ts": "2026-12-10T11:50:04.312Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "f2937e0c-2100-c560-e87a-4d61157f89f7",
-    "ts": "2026-12-10T11:49:35.024Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
   }
 ]
