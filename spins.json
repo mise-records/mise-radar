@@ -1,5 +1,26 @@
 [
   {
+    "id": "f43704a4-fd4d-a8e3-621b-4d72142f3ef4",
+    "ts": "2026-12-11T07:47:35.480Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "cc67570c-b451-e233-e3c6-4cda3b36bc26",
+    "ts": "2026-12-11T07:47:32.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "21ddd9fb-893b-f533-33a3-3a0284150c46",
+    "ts": "2026-12-11T07:46:31.750Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
     "id": "ebdb21e6-8b7e-3036-ecfe-11942832ef42",
     "ts": "2026-12-11T07:45:22.006Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "82b741c6-014d-0bbb-30fd-cb0889941dd2",
-    "ts": "2026-12-10T12:57:49.059Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "dd40c80d-b429-c9f6-8543-01311b77b21f",
-    "ts": "2026-12-10T12:57:24.339Z",
-    "ch": "attitudefranco",
-    "artists": "Mario McFly",
-    "title": "Temps mort"
-  },
-  {
-    "id": "004f7a82-c669-ff23-0dd5-2c38e7b9a471",
-    "ts": "2026-12-10T12:54:56.373Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
   }
 ]
