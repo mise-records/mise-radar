@@ -1,5 +1,33 @@
 [
   {
+    "id": "7ad09dc4-3844-2a6c-3668-45aa4fe25e1a",
+    "ts": "2026-12-11T06:02:45.591Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
+    "id": "3f277317-8603-d18b-1669-0d5497d12449",
+    "ts": "2026-12-11T06:01:16.060Z",
+    "ch": "attitudefranco",
+    "artists": "Renard Blanc",
+    "title": "Mon corps m'hait"
+  },
+  {
+    "id": "c0522917-b7f3-fb20-c3a3-2aaa35c4227f",
+    "ts": "2026-12-11T06:00:09.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "La lune d'automne (1992)"
+  },
+  {
+    "id": "541f6ab3-fbca-2c14-62fe-4f927f433e42",
+    "ts": "2026-12-11T05:59:10.780Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck & DJ Manifest",
+    "title": "Seulement au mic (2024 Remastered)"
+  },
+  {
     "id": "af18b3b7-5354-af68-3e38-92b7e0ac730a",
     "ts": "2026-12-11T05:58:36.023Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ivytide",
     "title": "Detours"
-  },
-  {
-    "id": "76c2d573-85a0-9fe4-fa7e-12cb931b9148",
-    "ts": "2026-12-10T11:09:45.086Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Destin (1995)"
-  },
-  {
-    "id": "8e81919a-b8ad-9ff8-90e4-b74972e7c5a4",
-    "ts": "2026-12-10T11:07:37.615Z",
-    "ch": "influencefranco",
-    "artists": "Nibi704",
-    "title": "Pas la peine"
-  },
-  {
-    "id": "63f78498-c465-4577-6eb6-34539a2d14c6",
-    "ts": "2026-12-10T11:06:41.519Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "f141b2ee-ac16-7d9f-c5b4-62a85035ed60",
-    "ts": "2026-12-10T11:05:22.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
   }
 ]
