@@ -1,5 +1,26 @@
 [
   {
+    "id": "be883137-0a31-4adb-8bc7-21b7da51b472",
+    "ts": "2026-12-11T12:00:17.642Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "6149d6ef-fa14-7b70-6892-8bdbfa405948",
+    "ts": "2026-12-11T11:59:33.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "5f8234c4-69ad-76c6-b2f2-6137d184e381",
+    "ts": "2026-12-11T11:59:33.420Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "d01ea4c3-7ecc-c4d4-3bbd-fdd374db56f1",
     "ts": "2026-12-11T11:57:07.988Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Reverbere (2008)"
-  },
-  {
-    "id": "166fc733-38dd-ac78-d95b-ee17ed90c9c3",
-    "ts": "2026-12-10T17:07:27.738Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "06aa902d-9ddb-871e-2b9e-00f7506cf362",
-    "ts": "2026-12-10T17:06:37.798Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "b7361404-9b4c-59c3-d639-6820a8b73320",
-    "ts": "2026-12-10T17:05:07.316Z",
-    "ch": "lestubesfranco",
-    "artists": "Villeray",
-    "title": "Dans les annes 70 (1993)"
   }
 ]
