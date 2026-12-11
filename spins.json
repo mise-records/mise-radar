@@ -1,5 +1,26 @@
 [
   {
+    "id": "03f4e12e-a61b-f9b7-ac76-39b445bbb3ee",
+    "ts": "2026-12-11T08:36:12.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "051689a2-c448-9139-8140-487840f083ff",
+    "ts": "2026-12-11T08:36:06.371Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "6ada6a7b-a10b-17b4-423f-aa4d6586f134",
+    "ts": "2026-12-11T08:35:45.239Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "510863ce-fec2-e4b4-8afc-9031c2853d01",
     "ts": "2026-12-11T08:33:13.684Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "47195ebe-8d74-aabc-cb5f-f92b3d79f80f",
-    "ts": "2026-12-10T13:48:54.385Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "5b7fbcf7-2da8-0212-a05a-5b29f71889a0",
-    "ts": "2026-12-10T13:48:00.558Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "bbbc23f6-2281-8ace-a3f5-30a6fbe3adee",
-    "ts": "2026-12-10T13:47:05.194Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Arseneau",
-    "title": "Guerir les murs"
   }
 ]
