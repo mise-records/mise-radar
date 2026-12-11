@@ -1,5 +1,40 @@
 [
   {
+    "id": "b1a3d51a-834f-01a0-29b9-e0e229604a58",
+    "ts": "2026-12-11T07:03:47.638Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "13de6619-f762-dab4-e7ae-1bc033ce46b8",
+    "ts": "2026-12-11T07:02:54.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "6b8e35f3-9c43-bd82-87a1-08c7799efbc1",
+    "ts": "2026-12-11T07:01:36.689Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "c30a2cab-839b-49d3-c3a9-493b721f7629",
+    "ts": "2026-12-11T07:01:35.341Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "b06b0ed7-e486-3a2a-9cf6-7370c3ce3da9",
+    "ts": "2026-12-11T07:00:12.037Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Bebe requin (1967)"
+  },
+  {
     "id": "c0efc544-1b7c-403f-3b33-a2492ae179eb",
     "ts": "2026-12-11T06:58:17.744Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian Feat. Shauit",
     "title": "Les nomades (2007)"
-  },
-  {
-    "id": "d3901b0e-24c4-26e7-045b-672396c01081",
-    "ts": "2026-12-10T12:14:12.163Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "d95cc0e1-0626-98c2-ab87-1586aa8e7426",
-    "ts": "2026-12-10T12:12:53.130Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "ac1efd69-f71b-9a69-f0e2-3ab1850054ae",
-    "ts": "2026-12-10T12:12:33.289Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "5d3f4e4c-01b8-d3ce-1c65-80a32e6d1a99",
-    "ts": "2026-12-10T12:10:53.530Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "c65048be-25c8-0c7c-b310-aaed684b9cf6",
-    "ts": "2026-12-10T12:09:46.484Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
   }
 ]
