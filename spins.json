@@ -1,5 +1,33 @@
 [
   {
+    "id": "1d55c77c-99c7-70f0-d543-57dcf57e0c4c",
+    "ts": "2026-12-11T20:23:04.876Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "072d77e2-8d05-a726-f8eb-32566a54bf1a",
+    "ts": "2026-12-11T20:22:18.773Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "f5b3a756-9cc6-bede-a331-1a7bc678b92f",
+    "ts": "2026-12-11T20:21:08.291Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Et si tu n'existais pas (1975)"
+  },
+  {
+    "id": "d82a854d-f703-fb60-f34b-21027cf1369b",
+    "ts": "2026-12-11T20:19:53.557Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
     "id": "2ea1f141-02ac-a99c-4e5f-b10dcf59054b",
     "ts": "2026-12-11T20:19:10.979Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Towo",
     "title": "Laisse tomber"
-  },
-  {
-    "id": "fb02d676-8280-7361-c4a2-b652336d1537",
-    "ts": "2026-12-11T01:36:10.413Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "583a2d5a-91be-a3af-9b91-65075e3f7e6e",
-    "ts": "2026-12-11T01:35:46.816Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "07a28ed3-8e40-d410-bc57-eae1b6a4da16",
-    "ts": "2026-12-11T01:35:02.878Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Un peu de nous (feat. Zach Chico)"
-  },
-  {
-    "id": "e57b84f6-58dc-b9f0-4d0f-356bf6104e14",
-    "ts": "2026-12-11T01:32:41.810Z",
-    "ch": "influencefranco",
-    "artists": "Mikalya, Izzy-S",
-    "title": "Wonder Woman"
   }
 ]
