@@ -1,10 +1,52 @@
 [
   {
+    "id": "3bdd0d1c-95b0-fc64-41f9-b4200c6d231e",
+    "ts": "2026-12-11T13:54:57.674Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "8e89822a-e7dc-3d90-7f22-cf423bc92c5f",
+    "ts": "2026-12-11T13:53:28.794Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "17e2a7af-f8c4-3499-66c2-e448bffbd400",
+    "ts": "2026-12-11T13:53:11.127Z",
+    "ch": "attitudefranco",
+    "artists": "Thick Glasses",
+    "title": "Voyage, voyage"
+  },
+  {
+    "id": "31e1c1fc-c7b7-b05b-a738-329c08dea600",
+    "ts": "2026-12-11T13:51:30.362Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Je combats le spleen (2000)"
+  },
+  {
+    "id": "11f65b11-c05f-ae3d-5894-5ecc43a34c2d",
+    "ts": "2026-12-11T13:49:45.939Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Gaye"
+  },
+  {
     "id": "ee0996bc-10c5-267b-21cb-8b39d27bd2e7",
     "ts": "2026-12-11T13:47:59.998Z",
     "ch": "lestubesfranco",
     "artists": "Lisa LeBlanc",
     "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "59949d5b-c000-53ba-803c-23c19f754ff8",
+    "ts": "2026-12-11T13:47:50.512Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis Perdu (2002)"
   },
   {
     "id": "54da82aa-9123-21e7-9c48-0988f7ac9eb5",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott",
     "title": "Noel chez nous"
-  },
-  {
-    "id": "3514a04f-86df-ff9f-63ad-a67571c6e4d8",
-    "ts": "2026-12-10T18:58:33.237Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
-  },
-  {
-    "id": "aff04e30-c164-2e5e-6963-b113fae1061b",
-    "ts": "2026-12-10T18:58:05.986Z",
-    "ch": "lestubesfranco",
-    "artists": "Thiefaine",
-    "title": "La vierge au Dodge 51"
-  },
-  {
-    "id": "b08681cf-2548-844d-914b-af689719351c",
-    "ts": "2026-12-10T18:57:31.362Z",
-    "ch": "influencefranco",
-    "artists": "Caracol",
-    "title": "Moto (ft. Ragers) (Real Mind Rmx)"
-  },
-  {
-    "id": "c3e9e3c5-e82b-efd5-29e0-359ef0c673a5",
-    "ts": "2026-12-10T18:55:22.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "ff7829f9-a22c-8a6b-b8e9-c75322683c24",
-    "ts": "2026-12-10T18:54:58.634Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "2c5f8231-87e9-b37f-0ad4-9705765bd80b",
-    "ts": "2026-12-10T18:54:23.977Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
