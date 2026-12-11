@@ -1,5 +1,26 @@
 [
   {
+    "id": "efe3a7bb-ad91-6a97-2c32-0d34c19494ac",
+    "ts": "2026-12-11T02:44:01.272Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "d317a038-2cf0-145a-975d-540efce13f05",
+    "ts": "2026-12-11T02:43:54.025Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "e1a9785e-db2a-6580-9a67-316d70035d2f",
+    "ts": "2026-12-11T02:41:49.859Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
     "id": "4ae660f0-2d62-3234-e682-4936c1a7a9e8",
     "ts": "2026-12-11T02:39:43.715Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Baert",
     "title": "Version de toi"
-  },
-  {
-    "id": "27915504-cf27-ff15-db95-4eba3bcc17e9",
-    "ts": "2026-12-10T07:57:37.548Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "cacb8cb6-bb02-757a-6e73-6f10d598ecd3",
-    "ts": "2026-12-10T07:57:04.438Z",
-    "ch": "attitudefranco",
-    "artists": "Olivier Bergeron & Rick Pagano",
-    "title": "Avant de partir"
-  },
-  {
-    "id": "78f49289-bba3-de95-31ad-5340fdf8ff57",
-    "ts": "2026-12-10T07:55:56.714Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "ONE LOVE"
   }
 ]
