@@ -1,5 +1,26 @@
 [
   {
+    "id": "e85d6e14-03be-13dd-6655-1cc58f60b2d9",
+    "ts": "2026-12-11T05:08:17.976Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "9da30933-dd6a-394d-fe6f-db817ccf9138",
+    "ts": "2026-12-11T05:05:47.029Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Gorille"
+  },
+  {
+    "id": "52c1c01f-52c7-2aca-b83c-0ae7f72dd99d",
+    "ts": "2026-12-11T05:04:56.122Z",
+    "ch": "attitudefranco",
+    "artists": "Alantar",
+    "title": "Velours vulgaire"
+  },
+  {
     "id": "c8a2578c-628c-c11d-7b0c-c519fbe17af7",
     "ts": "2026-12-11T05:04:06.564Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "b3511489-8073-724d-7662-c8fcfaf12665",
-    "ts": "2026-12-10T10:18:39.653Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "c9e09934-d36c-39c6-2338-9e079a71066d",
-    "ts": "2026-12-10T10:17:01.210Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "2a377f83-1abd-fa62-6453-2b0dbb94390e",
-    "ts": "2026-12-10T10:15:21.838Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
   }
 ]
