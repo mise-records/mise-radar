@@ -1,5 +1,47 @@
 [
   {
+    "id": "a66e8e9c-5975-4bb4-bbf8-a92f671a7be8",
+    "ts": "2026-12-11T19:55:35.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "25b91641-f0b3-715a-1cfb-8d770451e790",
+    "ts": "2026-12-11T19:55:22.213Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
+    "id": "df6b787c-2355-8789-d780-d5c20a003f8f",
+    "ts": "2026-12-11T19:53:35.752Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "0ef7bd7b-3aa9-5f67-f3a5-a9a7f0ea59bd",
+    "ts": "2026-12-11T19:52:43.230Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "86f83336-2e02-e520-19a7-1f4bee591da9",
+    "ts": "2026-12-11T19:51:50.291Z",
+    "ch": "attitudefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "30a37a0b-dab5-f97e-5ce0-b584d09ecca5",
+    "ts": "2026-12-11T19:50:03.922Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
     "id": "4cd27797-8efb-57e2-ba20-7d0f0c8d9794",
     "ts": "2026-12-11T19:48:44.391Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "7a739c43-ca7a-eb8d-0318-0d6912c69147",
-    "ts": "2026-12-11T01:04:06.172Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "9d1e8466-f73b-6851-9825-f58fd8f58408",
-    "ts": "2026-12-11T01:03:26.643Z",
-    "ch": "influencefranco",
-    "artists": "Élodie Orsei",
-    "title": "On va loin"
-  },
-  {
-    "id": "e748683c-ec05-a9a8-4ef3-e9b09ee31f4b",
-    "ts": "2026-12-11T01:01:22.202Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "4c92370a-ecc2-3a43-c48b-0a14b2fa50b3",
-    "ts": "2026-12-11T01:00:37.200Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "47687810-9136-68a4-0bcd-a85bcd295eb3",
-    "ts": "2026-12-11T00:59:09.766Z",
-    "ch": "influencefranco",
-    "artists": "Jerome Miniere",
-    "title": "Complainte d'un produit de l'imagination (2004)"
-  },
-  {
-    "id": "195b0e95-1a53-4a52-43a8-23088b131db7",
-    "ts": "2026-12-11T00:57:49.189Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
   }
 ]
