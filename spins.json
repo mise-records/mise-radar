@@ -1,5 +1,26 @@
 [
   {
+    "id": "b448e612-2288-f96c-ae8b-db2ce7c2b55f",
+    "ts": "2026-12-11T17:48:50.545Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "7c5fa62f-d171-06d4-9e65-cbcb05418618",
+    "ts": "2026-12-11T17:48:13.383Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
+    "id": "6363649f-0d35-9ae0-afbd-f22558f0230e",
+    "ts": "2026-12-11T17:47:55.481Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Umami"
+  },
+  {
     "id": "b16ae99e-709f-1da9-60f1-600d9220d376",
     "ts": "2026-12-11T17:45:00.775Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "3e48e615-2c71-0b55-7e03-6c806fb05b7a",
-    "ts": "2026-12-10T23:00:44.313Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "e5f438e5-42b1-dd68-ddba-bc6d46ad56d1",
-    "ts": "2026-12-10T23:00:18.806Z",
-    "ch": "influencefranco",
-    "artists": "Audrey Gagnon",
-    "title": "Medley Noel"
-  },
-  {
-    "id": "88536355-cb3e-b77b-22aa-475ae14f4ffd",
-    "ts": "2026-12-10T22:59:58.805Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
