@@ -1,5 +1,40 @@
 [
   {
+    "id": "5cee75b9-8b63-b7d8-2c81-5882506972a8",
+    "ts": "2026-12-11T22:14:19.436Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "61aea998-ad5d-6347-c35f-5b4e07bf5b87",
+    "ts": "2026-12-11T22:13:39.084Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "6a3c1c76-609a-ea9e-8231-ddc813240e5e",
+    "ts": "2026-12-11T22:11:10.989Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "3a1b4189-063f-222e-2821-0718bf997e85",
+    "ts": "2026-12-11T22:10:52.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "641c1c53-47b8-a81a-a5d4-7d60e12b1bb1",
+    "ts": "2026-12-11T22:10:32.270Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "a6635992-23b9-91a6-1fea-3570a2e4559f",
     "ts": "2026-12-11T22:08:38.786Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pauline Julien",
     "title": "La Manic (1966)"
-  },
-  {
-    "id": "594b5a7c-e139-1e94-1600-ddff385ad8ba",
-    "ts": "2026-12-11T03:23:18.014Z",
-    "ch": "attitudefranco",
-    "artists": "Ponteix",
-    "title": "Le Feeling (feat. Marco Ema)"
-  },
-  {
-    "id": "a7663dda-441f-13ee-cbe8-fa6eb58ee35a",
-    "ts": "2026-12-11T03:20:59.688Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Webster",
-    "title": "Gogo Gadget"
-  },
-  {
-    "id": "aa0a9f2b-28ee-e8a1-d1ff-7f5607f76b27",
-    "ts": "2026-12-11T03:20:02.181Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "d7ea8232-47c8-02e2-c7b2-f60bb51d99d7",
-    "ts": "2026-12-11T03:19:20.923Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "c547d53c-e26b-bb94-d93e-b6f12f90c874",
-    "ts": "2026-12-11T03:18:00.504Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Fermer les yeux"
   }
 ]
