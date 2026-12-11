@@ -1,5 +1,33 @@
 [
   {
+    "id": "e78698fc-c2fd-04b6-a181-473bf8675260",
+    "ts": "2026-12-11T17:07:09.376Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "4909b1b9-4cb8-0e64-8ec3-1746639cb98f",
+    "ts": "2026-12-11T17:06:35.280Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Minuit, chrétiens"
+  },
+  {
+    "id": "60a8f994-f8a8-0ab1-d444-3f6ee59973ca",
+    "ts": "2026-12-11T17:06:25.065Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "82a4fba3-1ca5-b094-54c9-6ca81cb4d123",
+    "ts": "2026-12-11T17:05:56.332Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
     "id": "412f993b-fd91-52a9-bb2e-4d3bc58ea35a",
     "ts": "2026-12-11T17:03:18.407Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chenier",
     "title": "Dans les cendres"
-  },
-  {
-    "id": "dbbb5f31-4e0a-c001-851a-18634afda6d4",
-    "ts": "2026-12-10T22:18:33.037Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "736abecf-81c8-bfe2-2538-77359fcb3fde",
-    "ts": "2026-12-10T22:16:01.081Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "Elle m'a dit (2003)"
-  },
-  {
-    "id": "1ef11e95-c08f-aa94-c7ad-9b4cb934fde5",
-    "ts": "2026-12-10T22:15:57.202Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "250f9b25-ca88-7144-1dbc-b2fdfbada1b1",
-    "ts": "2026-12-10T22:14:42.772Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
