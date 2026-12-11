@@ -1,5 +1,33 @@
 [
   {
+    "id": "b304b88e-41e0-283f-74cc-167343638e5e",
+    "ts": "2026-12-11T00:09:01.618Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "93d7e926-e615-34bc-f9ce-94c604d8c5f2",
+    "ts": "2026-12-11T00:08:52.266Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
+    "id": "d76444d8-c4b2-17eb-4ff0-840f48711e15",
+    "ts": "2026-12-11T00:06:48.076Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "920d66d4-a924-afde-f374-3000caa4f10d",
+    "ts": "2026-12-11T00:05:09.385Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Sensualite (1993)"
+  },
+  {
     "id": "22b33392-4d45-d2b2-d568-b6ed606284a3",
     "ts": "2026-12-11T00:04:28.023Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Zarra",
     "title": "Evidemment"
-  },
-  {
-    "id": "31f6cc37-bfe2-081e-b0e7-b697d53c3694",
-    "ts": "2026-12-10T05:26:54.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "67efdc3e-3040-dbf1-4a72-a2c8bdb54baa",
-    "ts": "2026-12-10T05:24:46.874Z",
-    "ch": "attitudefranco",
-    "artists": "Mange La Machine",
-    "title": "Menteur"
-  },
-  {
-    "id": "45724074-9d1f-9dda-1d33-a2ea26f3c864",
-    "ts": "2026-12-10T05:23:41.340Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "8bf6f5bb-7a4c-e68e-48bc-f77fd5332a7e",
-    "ts": "2026-12-10T05:22:58.205Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
