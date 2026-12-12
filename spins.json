@@ -1,5 +1,47 @@
 [
   {
+    "id": "179f14d2-194d-f99e-7853-9bb1379bd187",
+    "ts": "2026-12-12T20:19:49.439Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "0cdd0e76-8f09-2d96-d2b0-c1d70a4fff21",
+    "ts": "2026-12-12T20:18:43.837Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Alys en cinemascope (1980)"
+  },
+  {
+    "id": "50bd6456-74c8-aa04-140e-8898fcbd5f2f",
+    "ts": "2026-12-12T20:17:28.840Z",
+    "ch": "influencefranco",
+    "artists": "Rowjay",
+    "title": "Kung Fu Margiela 2"
+  },
+  {
+    "id": "abc5d637-2db2-5cc0-766c-b2f9f6e864c4",
+    "ts": "2026-12-12T20:16:13.375Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "11fb582f-791f-ebe7-781c-fa9eeeb6688c",
+    "ts": "2026-12-12T20:15:14.884Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "f2591b5e-6d27-4e5d-59a7-2b3711e9e04b",
+    "ts": "2026-12-12T20:14:15.597Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "7219e36a-9f17-efbe-e728-b82ed185ef56",
     "ts": "2026-12-12T20:13:30.548Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chiens Dog",
     "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "af3f0b81-d6f3-1104-7825-5a296c338faa",
-    "ts": "2026-12-12T01:40:26.047Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "680a0d71-1434-e241-928a-ffc9d8fb0e33",
-    "ts": "2026-12-12T01:40:23.221Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "C'est la vie"
-  },
-  {
-    "id": "f937e58a-f2e6-80d7-b687-7eb2cfa2e655",
-    "ts": "2026-12-12T01:39:22.258Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Tout premier Noël"
-  },
-  {
-    "id": "f155b0b1-7f62-1a77-7812-4387530312a0",
-    "ts": "2026-12-12T01:37:45.045Z",
-    "ch": "influencefranco",
-    "artists": "Jeffrey Piton",
-    "title": "Avant que la nuit tombe"
-  },
-  {
-    "id": "fd4ea0fb-334c-1af0-3c2f-670f16f7d7b2",
-    "ts": "2026-12-12T01:36:40.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "3215420b-3f6c-0621-ac96-45c082772997",
-    "ts": "2026-12-12T01:36:10.544Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
   }
 ]
