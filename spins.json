@@ -1,5 +1,40 @@
 [
   {
+    "id": "4f164fae-0c21-db50-2eaf-5b1f20b375d2",
+    "ts": "2026-12-12T01:04:59.195Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "485e392d-3748-d329-0c42-21545940525f",
+    "ts": "2026-12-12T01:04:33.664Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Un jour dans notre vie (1993)"
+  },
+  {
+    "id": "f6c4d361-721b-1966-5f33-6b6e4eb08a51",
+    "ts": "2026-12-12T01:02:39.627Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbé",
+    "title": "Eczéma"
+  },
+  {
+    "id": "38e91ff9-5672-2dc3-0807-b0b2ee97278a",
+    "ts": "2026-12-12T01:01:42.258Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur",
+    "title": "L'amour le jour"
+  },
+  {
+    "id": "8e61dc22-26aa-b86d-e3ec-7fc56c517b1d",
+    "ts": "2026-12-12T01:00:00.578Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
     "id": "c006209a-5e21-9265-e702-e7430ce9acef",
     "ts": "2026-12-12T00:58:55.036Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "VioleTT Pi",
     "title": "Produit dérivé"
-  },
-  {
-    "id": "8c0a8c73-d2e9-76b8-caf5-99f55ad31e91",
-    "ts": "2026-12-11T06:09:18.261Z",
-    "ch": "attitudefranco",
-    "artists": "VNGNCE",
-    "title": "DÉSARMÉ"
-  },
-  {
-    "id": "b88718a4-0f7f-2e99-98bc-38a120382b3d",
-    "ts": "2026-12-11T06:08:57.888Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "af22999c-692b-7feb-6802-6bedaee0e998",
-    "ts": "2026-12-11T06:08:26.224Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Plattsburgh Drive-In Blues (1969)"
-  },
-  {
-    "id": "7b50e54c-877e-2228-fce0-c039d80e2fb5",
-    "ts": "2026-12-11T06:05:57.234Z",
-    "ch": "influencefranco",
-    "artists": "Qualité Motel",
-    "title": "On n'oublie pas (feat. Muzion)"
-  },
-  {
-    "id": "fde8809b-bb72-21b9-27ed-006b56785f6d",
-    "ts": "2026-12-11T06:05:37.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
