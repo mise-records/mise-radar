@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7423cfa-f599-dea0-1cea-a76b93da7d0a",
+    "ts": "2026-12-12T06:06:57.527Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Down"
+  },
+  {
+    "id": "f089fe4c-a42a-53d2-8c81-f2340216e9b3",
+    "ts": "2026-12-12T06:06:46.459Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
+    "id": "d6b3f6d8-c022-2a3c-a979-f1858c15a011",
+    "ts": "2026-12-12T06:06:03.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
     "id": "7b5f78b7-309f-3f5e-12fb-a699a8a01a2d",
     "ts": "2026-12-12T06:03:31.831Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "78aeaeae-0534-a06e-dcb5-45cbd4337778",
-    "ts": "2026-12-11T11:18:05.537Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "9b2079b7-7644-dda9-b31c-ba26acf438ba",
-    "ts": "2026-12-11T11:16:36.537Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "c8fccb2b-ad6c-eaf6-97a2-81a2dffc1ac7",
-    "ts": "2026-12-11T11:15:17.221Z",
-    "ch": "attitudefranco",
-    "artists": "Gilles Vigneault",
-    "title": "Pendant Que (1963)"
   }
 ]
