@@ -1,5 +1,33 @@
 [
   {
+    "id": "19e4f932-3320-b0c3-8dae-177d53bde8b2",
+    "ts": "2026-12-12T19:03:05.325Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "a51dd767-95fe-64ec-5fe8-21df43167955",
+    "ts": "2026-12-12T19:02:49.509Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "93691c02-924c-5a48-caaa-5e5b2f888e48",
+    "ts": "2026-12-12T19:01:52.277Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "c1f41fc3-64a2-3276-3ea8-8e31b2741ba0",
+    "ts": "2026-12-12T19:00:38.854Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
     "id": "4ee2c855-a360-73a6-4964-b4c9e1b373c0",
     "ts": "2026-12-12T18:59:12.025Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Hipshot",
     "title": "Encore et encore"
-  },
-  {
-    "id": "619929a0-4079-5f3e-6e96-73c39cfcef83",
-    "ts": "2026-12-12T00:29:14.347Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "0ef163e6-cbb8-f8de-a615-a2ac8fc523a4",
-    "ts": "2026-12-12T00:25:18.468Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "c5aa578b-93ae-5fef-1bd5-16e6dfdb430a",
-    "ts": "2026-12-12T00:24:58.128Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "2e5622f9-7607-25e6-6bc9-1de7fa2cbf98",
-    "ts": "2026-12-12T00:24:50.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
