@@ -1,5 +1,33 @@
 [
   {
+    "id": "666df1cb-1dc1-c786-8713-a03878d89fa2",
+    "ts": "2026-12-12T09:03:10.037Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "5d973fc6-8ff9-03be-57e6-23293b040444",
+    "ts": "2026-12-12T09:02:43.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Le metronome (2004)"
+  },
+  {
+    "id": "8d2af00b-7f58-83aa-4a49-bef0c957e974",
+    "ts": "2026-12-12T09:02:19.627Z",
+    "ch": "influencefranco",
+    "artists": "Anggun",
+    "title": "La Neige au Sahara (1997)"
+  },
+  {
+    "id": "69901ccb-40cd-a4a5-7beb-42040570ccc5",
+    "ts": "2026-12-12T09:00:30.455Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Signe (avec Statzz)"
+  },
+  {
     "id": "e8c2da1e-2e56-f6f2-1c06-48167316f87c",
     "ts": "2026-12-12T08:59:06.101Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cath Darbouze et Rose Adam",
     "title": "Soulagée"
-  },
-  {
-    "id": "c50e6882-31c6-0f64-7f77-6cc4d12d8657",
-    "ts": "2026-12-11T14:24:11.220Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "89ee01e6-db4c-6d19-70f8-4c9801682abe",
-    "ts": "2026-12-11T14:22:07.697Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "4c88c324-422b-0c87-967a-52b45692738b",
-    "ts": "2026-12-11T14:21:14.395Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le droit de chialer (1992)"
-  },
-  {
-    "id": "640148af-0f9a-c56d-785a-b5d57ded3234",
-    "ts": "2026-12-11T14:19:37.124Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
   }
 ]
