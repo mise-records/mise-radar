@@ -1,5 +1,26 @@
 [
   {
+    "id": "893bf946-7118-0abb-14c5-08884217acef",
+    "ts": "2026-12-12T21:07:13.287Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "f7b998c3-70da-db84-b54c-c48756e86512",
+    "ts": "2026-12-12T21:06:00.387Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "f777444d-639e-aaef-1715-3f86cc8d5002",
+    "ts": "2026-12-12T21:05:48.455Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
     "id": "dcbf624b-b3ed-128f-c50d-b63abbd93c63",
     "ts": "2026-12-12T21:03:36.179Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "59d236b5-bae0-9036-06d0-d77d5ffbeee4",
-    "ts": "2026-12-12T02:28:50.759Z",
-    "ch": "influencefranco",
-    "artists": "Petipe",
-    "title": "Oulala"
-  },
-  {
-    "id": "10f61237-9aeb-3eba-afa8-883f656a2eb4",
-    "ts": "2026-12-12T02:27:06.388Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "eb3ec23e-6a51-89e2-fd3b-4829a177fb64",
-    "ts": "2026-12-12T02:27:06.075Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Les comediens (1962)"
   }
 ]
