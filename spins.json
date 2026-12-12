@@ -1,5 +1,47 @@
 [
   {
+    "id": "9b60b94e-2894-76ab-7ddf-7e6a31a2115d",
+    "ts": "2026-12-12T02:38:43.628Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Libre"
+  },
+  {
+    "id": "ecc8f31e-9ae2-4449-12cb-d504cbdb51ab",
+    "ts": "2026-12-12T02:37:33.588Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "35f15ca4-d688-e328-7b6a-d93eaab2a353",
+    "ts": "2026-12-12T02:37:00.066Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "5c909ac0-87c8-8331-e645-a7a4baac043e",
+    "ts": "2026-12-12T02:34:51.658Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
+    "id": "32ac2269-058b-6bb0-ae53-e497d4f307ef",
+    "ts": "2026-12-12T02:34:21.453Z",
+    "ch": "attitudefranco",
+    "artists": "Hugues Aufray",
+    "title": "Celine (1966)"
+  },
+  {
+    "id": "630d20fe-8677-d1dd-ec66-cf5040f358d1",
+    "ts": "2026-12-12T02:33:40.872Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
     "id": "6bc8631b-7188-27e5-b471-2ab8159558fc",
     "ts": "2026-12-12T02:32:03.563Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gabrielle DesTroismaisons",
     "title": "Et Cetera (2000)"
-  },
-  {
-    "id": "cc67570c-b451-e233-e3c6-4cda3b36bc26",
-    "ts": "2026-12-11T07:47:32.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "21ddd9fb-893b-f533-33a3-3a0284150c46",
-    "ts": "2026-12-11T07:46:31.750Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "ebdb21e6-8b7e-3036-ecfe-11942832ef42",
-    "ts": "2026-12-11T07:45:22.006Z",
-    "ch": "attitudefranco",
-    "artists": "Chats Sauvages",
-    "title": "Marjo a propos de"
-  },
-  {
-    "id": "51470980-4808-6c95-12e2-d57c8c1633e1",
-    "ts": "2026-12-11T07:43:34.414Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "1b8302c1-04c1-fcf5-6bc9-0cbb8917ab4b",
-    "ts": "2026-12-11T07:43:07.385Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "9e590efe-4d0f-08bf-321d-08c70281e50e",
-    "ts": "2026-12-11T07:42:12.061Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe & Voyou",
-    "title": "Fallait pas nous inviter"
   }
 ]
