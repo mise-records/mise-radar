@@ -1,5 +1,19 @@
 [
   {
+    "id": "6a488e12-cc3c-e191-5025-92485e6754e3",
+    "ts": "2026-12-12T03:46:47.609Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "3032b33f-b774-61e6-dbe8-7c235a5fdc5a",
+    "ts": "2026-12-12T03:44:57.522Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Rock and roll sur ton chemin"
+  },
+  {
     "id": "4a955c2e-59e4-aa8f-d15d-8c7e59de7ef4",
     "ts": "2026-12-12T03:43:50.075Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les Louanges",
     "title": "Pigeons"
-  },
-  {
-    "id": "da7c3cb7-035d-7d8e-29e4-818a90cc7b39",
-    "ts": "2026-12-11T08:52:08.033Z",
-    "ch": "attitudefranco",
-    "artists": "Animal Skin",
-    "title": "Chacals"
-  },
-  {
-    "id": "aa0b5641-487f-d187-40aa-181647d0315e",
-    "ts": "2026-12-11T08:49:05.538Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
   }
 ]
