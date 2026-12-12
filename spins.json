@@ -1,5 +1,40 @@
 [
   {
+    "id": "bb0facfb-47bb-65a7-fcd7-92de741b6901",
+    "ts": "2026-12-12T12:29:45.008Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "e5136fbc-2847-b9a1-687d-d905c9b242c9",
+    "ts": "2026-12-12T12:28:26.188Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "0748bea4-5b34-1e7b-ece7-f9df48ab33da",
+    "ts": "2026-12-12T12:27:34.518Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "34b4097b-8910-d787-b7b8-b1e0ec5438a8",
+    "ts": "2026-12-12T12:25:23.714Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Marche seul (1990)"
+  },
+  {
+    "id": "e5e99bc7-411e-00e3-5378-02815cfe98b7",
+    "ts": "2026-12-12T12:24:51.173Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
     "id": "712211fd-d8e6-ede5-bc4f-d322b01833b4",
     "ts": "2026-12-12T12:23:20.849Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lou-Adriane Cassidy",
     "title": "Chanson pour Odile"
-  },
-  {
-    "id": "2d7cfce2-299c-73e0-a249-f0a8f0f82ac9",
-    "ts": "2026-12-11T17:43:12.604Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
-  },
-  {
-    "id": "59ee731a-4bdf-5fcc-e6e1-171914fc1d35",
-    "ts": "2026-12-11T17:43:01.825Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "c4ba3313-8ce2-483f-dce7-83742683bbf2",
-    "ts": "2026-12-11T17:42:02.375Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "666c7c76-0692-27be-32ba-307ae6e1356b",
-    "ts": "2026-12-11T17:39:59.289Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "aec4a027-a4ff-f20f-73b6-8abdcc3e2bb4",
-    "ts": "2026-12-11T17:39:22.328Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Diva"
   }
 ]
