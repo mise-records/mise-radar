@@ -1,5 +1,33 @@
 [
   {
+    "id": "e37147e2-f3f0-26f9-ede6-4b29f708b6ed",
+    "ts": "2026-12-12T05:03:47.957Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
+    "id": "eae15342-57ea-ffda-ffd4-1466526323c2",
+    "ts": "2026-12-12T05:02:08.147Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Les doigts dans les yeux"
+  },
+  {
+    "id": "10aa440e-25ce-f88e-5cea-8238f33e6450",
+    "ts": "2026-12-12T05:01:35.650Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1980)"
+  },
+  {
+    "id": "f59af0fa-e64a-f4e2-90b6-e0d502be7174",
+    "ts": "2026-12-12T05:00:50.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lalonde",
+    "title": "Attention la vie est courte (1970)"
+  },
+  {
     "id": "6588e01d-4626-8b9d-27ec-87f3dca6561d",
     "ts": "2026-12-12T05:00:03.507Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Te quitter (2001)"
-  },
-  {
-    "id": "e2e42162-385e-0092-1ba6-26b85d6f9b12",
-    "ts": "2026-12-11T10:11:45.238Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "cd04ab14-7e20-038a-7f31-0bb381311ad8",
-    "ts": "2026-12-11T10:10:39.100Z",
-    "ch": "influencefranco",
-    "artists": "Cœur de pirate",
-    "title": "Laisse-moi pleurer (r.e)"
-  },
-  {
-    "id": "a0bb4150-46b8-2ea9-11c3-0dfe7e144b2a",
-    "ts": "2026-12-11T10:10:24.346Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "8f6c5f6a-8008-5ae7-0ece-5eea43272f6e",
-    "ts": "2026-12-11T10:07:41.097Z",
-    "ch": "attitudefranco",
-    "artists": "Francbâtards",
-    "title": "B.Y.O.B."
   }
 ]
