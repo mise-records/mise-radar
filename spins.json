@@ -1,5 +1,47 @@
 [
   {
+    "id": "2023fbe6-3218-4437-194a-8781f18b1f1c",
+    "ts": "2026-12-12T00:14:35.211Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "1ee9b3a2-80ee-5d9d-512a-6ea34567ba00",
+    "ts": "2026-12-12T00:14:30.640Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "22ff660b-d749-e28d-eb61-8ab551e13f84",
+    "ts": "2026-12-12T00:13:35.247Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Et la regarder (1995)"
+  },
+  {
+    "id": "d37df165-48fd-a8f0-8444-9d13468173ea",
+    "ts": "2026-12-12T00:12:02.502Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "La Décroissance"
+  },
+  {
+    "id": "c0582547-b849-da32-fb2b-cb8462f310db",
+    "ts": "2026-12-12T00:10:27.663Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "dd31c635-18b2-cd91-fce5-b229fd11fe4f",
+    "ts": "2026-12-12T00:09:35.047Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
     "id": "d8f660e9-c5b1-307a-a5b2-e1485e7f90e7",
     "ts": "2026-12-12T00:07:30.751Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Princesses",
     "title": "Ras-le-bol"
-  },
-  {
-    "id": "a2f699d6-0a2f-ad14-5b26-0ec4c533e9a6",
-    "ts": "2026-12-11T05:20:19.683Z",
-    "ch": "influencefranco",
-    "artists": "Disskidz",
-    "title": "Vagabond"
-  },
-  {
-    "id": "da0120e5-1415-68d8-1f2d-27b570fa0488",
-    "ts": "2026-12-11T05:19:45.220Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "fc18fed0-d1d6-520f-898e-c61ae88d4284",
-    "ts": "2026-12-11T05:19:42.087Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Y'a des matins (1990)"
-  },
-  {
-    "id": "b874a627-b16e-6bbd-6747-489da52e0c5c",
-    "ts": "2026-12-11T05:18:17.414Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "2c06a6e6-37c1-e391-a5c9-1388cecec479",
-    "ts": "2026-12-11T05:17:05.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Les cactus"
-  },
-  {
-    "id": "2884479c-8912-5412-2ea1-dbe44830d03d",
-    "ts": "2026-12-11T05:14:38.242Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ou aller (1991)"
   }
 ]
