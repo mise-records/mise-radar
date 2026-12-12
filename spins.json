@@ -1,5 +1,47 @@
 [
   {
+    "id": "7cf0aa7c-d516-8864-3e84-292932ebabcd",
+    "ts": "2026-12-12T07:04:14.627Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "c4646e45-9f64-a062-ac2d-238c026a1c6b",
+    "ts": "2026-12-12T07:03:36.138Z",
+    "ch": "influencefranco",
+    "artists": "Tyler Rich & Marie-Mai",
+    "title": "Thinkin' We're In Love (VF)"
+  },
+  {
+    "id": "54746f2b-b823-1309-604c-cd84f5f6f7b8",
+    "ts": "2026-12-12T07:02:23.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "d41c3573-b863-0380-37d2-6e903edbc820",
+    "ts": "2026-12-12T07:00:30.355Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "40b31207-219b-1fa3-8861-fb29863e3710",
+    "ts": "2026-12-12T06:59:44.998Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "eee01703-c447-72c4-5d3b-2609714cc128",
+    "ts": "2026-12-12T06:58:53.444Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
     "id": "1447a03e-8e03-7db1-2505-577091c3d1bf",
     "ts": "2026-12-12T06:57:13.340Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King",
     "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "923ff136-b3b8-527f-2201-9451d087b6f0",
-    "ts": "2026-12-11T12:17:38.989Z",
-    "ch": "attitudefranco",
-    "artists": "Sophie Grenier",
-    "title": "Fermer les yeux"
-  },
-  {
-    "id": "a8ce3668-49ba-cf8a-08a4-188bd48d4da6",
-    "ts": "2026-12-11T12:16:49.210Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "56ae1662-8c4a-b4fc-eec9-c6a4bcf86df7",
-    "ts": "2026-12-11T12:16:04.034Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "f65b2764-57f5-bed7-ce2e-33a71c84860b",
-    "ts": "2026-12-11T12:13:04.910Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Tout simplement jaloux (1994)"
-  },
-  {
-    "id": "24a54e8f-8553-58a1-ad3f-a69cd44e811d",
-    "ts": "2026-12-11T12:12:52.501Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "a3e91fd3-70b2-4de8-632c-0dcacbc23afb",
-    "ts": "2026-12-11T12:12:46.750Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
