@@ -1,5 +1,47 @@
 [
   {
+    "id": "1594b3d5-6f24-05bc-0c54-41dd72e07386",
+    "ts": "2026-12-12T18:49:41.321Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "537afa51-74e0-ad17-1dad-fe1043f9bef4",
+    "ts": "2026-12-12T18:48:12.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "ec81f44a-ff0e-d345-2f62-ddfae35519ad",
+    "ts": "2026-12-12T18:47:52.373Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "dd077a0e-0dc8-52f7-4699-e5efdbc7a770",
+    "ts": "2026-12-12T18:46:49.530Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "86b8026a-5919-2f96-0875-9728bd569f60",
+    "ts": "2026-12-12T18:45:27.004Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "e4f77212-bc45-ddd5-2f15-6bd012a24783",
+    "ts": "2026-12-12T18:44:50.117Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "La journee va etre chaude"
+  },
+  {
     "id": "64cf489c-131a-7288-08b7-a577746ff0df",
     "ts": "2026-12-12T18:43:14.400Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Delphine",
     "title": "TDPM"
-  },
-  {
-    "id": "1ee9b3a2-80ee-5d9d-512a-6ea34567ba00",
-    "ts": "2026-12-12T00:14:30.640Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "22ff660b-d749-e28d-eb61-8ab551e13f84",
-    "ts": "2026-12-12T00:13:35.247Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Et la regarder (1995)"
-  },
-  {
-    "id": "d37df165-48fd-a8f0-8444-9d13468173ea",
-    "ts": "2026-12-12T00:12:02.502Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "La Décroissance"
-  },
-  {
-    "id": "c0582547-b849-da32-fb2b-cb8462f310db",
-    "ts": "2026-12-12T00:10:27.663Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "dd31c635-18b2-cd91-fce5-b229fd11fe4f",
-    "ts": "2026-12-12T00:09:35.047Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "d8f660e9-c5b1-307a-a5b2-e1485e7f90e7",
-    "ts": "2026-12-12T00:07:30.751Z",
-    "ch": "influencefranco",
-    "artists": "Joe Rocca",
-    "title": "Focus"
   }
 ]
