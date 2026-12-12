@@ -1,5 +1,26 @@
 [
   {
+    "id": "06bfd1a2-11e8-38c4-acd1-fdb4cc4eece5",
+    "ts": "2026-12-12T22:02:11.521Z",
+    "ch": "influencefranco",
+    "artists": "Charlene Blanchette",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "d62833ee-d197-9ab0-d208-a089caeaa4df",
+    "ts": "2026-12-12T22:02:05.782Z",
+    "ch": "attitudefranco",
+    "artists": "Nicole Martin",
+    "title": "Glory Glory Alleluia"
+  },
+  {
+    "id": "c56a0328-744b-f80a-419d-0717ce76b1a6",
+    "ts": "2026-12-12T22:01:51.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
     "id": "a7fa2e41-8099-44e8-485b-8297300ed086",
     "ts": "2026-12-12T21:58:41.013Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "4e741ff9-6c69-5a84-a84e-21d8c852bcc8",
-    "ts": "2026-12-12T03:22:19.066Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "8feb4864-05c0-f276-bfac-e8091ccff69e",
-    "ts": "2026-12-12T03:22:12.551Z",
-    "ch": "attitudefranco",
-    "artists": "Enomis",
-    "title": "Insomniaque (feat. Shema)"
-  },
-  {
-    "id": "78ab0d9e-a2a6-88bf-60ce-1d8da811f91a",
-    "ts": "2026-12-12T03:21:23.435Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
   }
 ]
