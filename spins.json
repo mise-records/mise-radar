@@ -1,5 +1,47 @@
 [
   {
+    "id": "3f47b167-588c-15b1-b765-639e81e55610",
+    "ts": "2026-12-12T00:34:43.762Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "ac57ef8e-b710-431b-8111-a29010c148ad",
+    "ts": "2026-12-12T00:34:34.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
+    "id": "a1bc6d5e-3b8a-23a3-33ec-9af4ccba74dd",
+    "ts": "2026-12-12T00:32:33.321Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "234f6eec-858d-c73c-9401-350108e3884d",
+    "ts": "2026-12-12T00:30:57.156Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "da85ee7c-e788-5c26-9fcd-6dc1d1bc5db3",
+    "ts": "2026-12-12T00:29:39.706Z",
+    "ch": "attitudefranco",
+    "artists": "Hipshot",
+    "title": "Encore et encore"
+  },
+  {
+    "id": "619929a0-4079-5f3e-6e96-73c39cfcef83",
+    "ts": "2026-12-12T00:29:14.347Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Hedoniste"
+  },
+  {
     "id": "0ef163e6-cbb8-f8de-a615-a2ac8fc523a4",
     "ts": "2026-12-12T00:25:18.468Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Reine De France",
     "title": "Les annees 10"
-  },
-  {
-    "id": "df10a8e0-bda1-c1f8-d52d-d63d006d0d99",
-    "ts": "2026-12-11T05:40:02.310Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "a02731d5-f894-e417-574d-524b7c9e4869",
-    "ts": "2026-12-11T05:38:26.180Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Calme le jeu"
-  },
-  {
-    "id": "c30a9ec6-c835-d83c-4999-491ba328da3d",
-    "ts": "2026-12-11T05:36:48.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "2db72e62-cfa0-e906-be6a-c00272a9e237",
-    "ts": "2026-12-11T05:36:28.219Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "28ef13eb-452d-06c4-cff5-90d831805f57",
-    "ts": "2026-12-11T05:35:41.523Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
-  },
-  {
-    "id": "6a2174ab-d75e-0a22-1f49-1af57a12148f",
-    "ts": "2026-12-11T05:33:46.267Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
   }
 ]
