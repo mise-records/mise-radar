@@ -1,5 +1,33 @@
 [
   {
+    "id": "082d208a-4687-18f0-4822-e8a99b1e2c8b",
+    "ts": "2026-12-12T06:28:25.171Z",
+    "ch": "attitudefranco",
+    "artists": "Band De Garage",
+    "title": "La chevre (2006)"
+  },
+  {
+    "id": "474e9fbd-40fc-8937-2443-099456f381ab",
+    "ts": "2026-12-12T06:26:53.661Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "ab093519-3f6d-e5d0-1cd2-ac1721bfeb61",
+    "ts": "2026-12-12T06:26:29.909Z",
+    "ch": "attitudefranco",
+    "artists": "Nushu",
+    "title": "Mon Triolet"
+  },
+  {
+    "id": "57b9b06c-0b6b-13a4-f71b-fcac44fc8228",
+    "ts": "2026-12-12T06:26:22.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
     "id": "c77961b1-61fa-6a7a-ace4-70f3878015a3",
     "ts": "2026-12-12T06:24:15.681Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mylene Farmer",
     "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "e21951af-40a0-6c49-1d3c-b65f0e49fd8b",
-    "ts": "2026-12-11T11:39:57.109Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "0e0d817a-c174-54b6-d3ae-a4f17cdf6128",
-    "ts": "2026-12-11T11:39:36.613Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "c62ca9d9-bee9-b727-d93f-90ee5afde18e",
-    "ts": "2026-12-11T11:38:35.021Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "bba3cc87-773d-0b80-749a-69c2cebf8d6e",
-    "ts": "2026-12-11T11:36:06.850Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
   }
 ]
