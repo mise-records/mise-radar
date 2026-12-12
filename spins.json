@@ -1,5 +1,19 @@
 [
   {
+    "id": "8671cdc7-2340-b838-ffdc-0d7c88d3b1af",
+    "ts": "2026-12-12T10:10:17.999Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "194c26d3-93cf-cacf-6ca7-355192076ed7",
+    "ts": "2026-12-12T10:10:17.847Z",
+    "ch": "attitudefranco",
+    "artists": "Raffy",
+    "title": "Prendre le temps (feat. Rioux)"
+  },
+  {
     "id": "69eeaec5-a422-4d96-8a2e-3e41812ce84f",
     "ts": "2026-12-12T10:07:47.577Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "Le columbarium (2004)"
-  },
-  {
-    "id": "89f6da2d-52fb-9135-e45c-324141b7ad01",
-    "ts": "2026-12-11T15:25:47.888Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "8169d84a-e4e6-a3dc-ce30-89c92dd17cc4",
-    "ts": "2026-12-11T15:24:36.274Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
