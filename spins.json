@@ -1,5 +1,33 @@
 [
   {
+    "id": "248707ef-afb0-d659-72ee-db46beda6eb1",
+    "ts": "2026-12-12T16:38:31.547Z",
+    "ch": "attitudefranco",
+    "artists": "Nathalie Simard",
+    "title": "Marie-Noel"
+  },
+  {
+    "id": "f4586e99-cd25-1f5f-912e-26c3be5fc180",
+    "ts": "2026-12-12T16:37:30.095Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "41669b4c-29ec-3d3d-2fac-84ce0be4c82a",
+    "ts": "2026-12-12T16:37:13.706Z",
+    "ch": "lestubesfranco",
+    "artists": "Amylie",
+    "title": "Les filles (2012)"
+  },
+  {
+    "id": "e4acfbd0-36f3-eb4b-431d-2d7a83421c36",
+    "ts": "2026-12-12T16:36:20.189Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
     "id": "349d1190-661d-6ddd-7241-bf701fc06fed",
     "ts": "2026-12-12T16:35:07.254Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "LYXE",
     "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "7e031c66-b9d4-bda0-b21f-d58a02ecc215",
-    "ts": "2026-12-11T22:00:12.719Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "coucou, comment ca va?"
-  },
-  {
-    "id": "6796672b-7fa6-83c0-713d-1300cb8d6aac",
-    "ts": "2026-12-11T21:59:03.865Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "7584ecf0-26e7-900f-98dc-94886816f665",
-    "ts": "2026-12-11T21:57:10.266Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Le grand rendez-vous"
-  },
-  {
-    "id": "2040ca44-8c35-6cb5-2392-0bc14e62141b",
-    "ts": "2026-12-11T21:56:55.475Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rats D'swompe",
-    "title": "Petit Cadeau"
   }
 ]
