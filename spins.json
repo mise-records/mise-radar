@@ -1,5 +1,40 @@
 [
   {
+    "id": "c006209a-5e21-9265-e702-e7430ce9acef",
+    "ts": "2026-12-12T00:58:55.036Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "Le Feu"
+  },
+  {
+    "id": "a5c0b21e-68af-9dc3-3a55-7c62b03bb997",
+    "ts": "2026-12-12T00:58:32.405Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "0744ba9a-6eba-6b32-4698-27386f4c94fe",
+    "ts": "2026-12-12T00:55:56.367Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "f4db2ac5-6b91-2b53-d827-f5726955be36",
+    "ts": "2026-12-12T00:55:38.681Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "3279b28b-594d-ab31-b360-59c383ed714f",
+    "ts": "2026-12-12T00:55:16.021Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Grand Frere (feat. Jay Scott)"
+  },
+  {
     "id": "c7b0ea15-ce83-a881-3995-5c5ffa337ad3",
     "ts": "2026-12-12T00:53:17.453Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "66e19450-3649-b87a-6f85-9c379b5523f0",
-    "ts": "2026-12-11T06:05:35.249Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute des Autres",
-    "title": "Le Cortège des Fugitives"
-  },
-  {
-    "id": "7ad09dc4-3844-2a6c-3668-45aa4fe25e1a",
-    "ts": "2026-12-11T06:02:45.591Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "3f277317-8603-d18b-1669-0d5497d12449",
-    "ts": "2026-12-11T06:01:16.060Z",
-    "ch": "attitudefranco",
-    "artists": "Renard Blanc",
-    "title": "Mon corps m'hait"
-  },
-  {
-    "id": "c0522917-b7f3-fb20-c3a3-2aaa35c4227f",
-    "ts": "2026-12-11T06:00:09.126Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "La lune d'automne (1992)"
-  },
-  {
-    "id": "541f6ab3-fbca-2c14-62fe-4f927f433e42",
-    "ts": "2026-12-11T05:59:10.780Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
   }
 ]
