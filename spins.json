@@ -1,5 +1,40 @@
 [
   {
+    "id": "a4ac7d2c-0056-7622-342b-fc03f9f37cfc",
+    "ts": "2026-12-12T19:08:25.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "07e2f54d-2040-f5a2-1041-eef876fd9078",
+    "ts": "2026-12-12T19:08:09.254Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "ed5b1271-65fb-5273-959a-282556f4f801",
+    "ts": "2026-12-12T19:06:57.011Z",
+    "ch": "influencefranco",
+    "artists": "Corynne Charby",
+    "title": "Boule de flipper (1986)"
+  },
+  {
+    "id": "5ffe1a2f-c4af-a5e9-4a98-3eff4cebc5cf",
+    "ts": "2026-12-12T19:05:28.387Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "6fb0d6d5-880b-0d57-cb0e-f574fb7fc0ba",
+    "ts": "2026-12-12T19:04:24.635Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
     "id": "19e4f932-3320-b0c3-8dae-177d53bde8b2",
     "ts": "2026-12-12T19:03:05.325Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Natasha St-Pier",
     "title": "Vive le vent"
-  },
-  {
-    "id": "3f47b167-588c-15b1-b765-639e81e55610",
-    "ts": "2026-12-12T00:34:43.762Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "ac57ef8e-b710-431b-8111-a29010c148ad",
-    "ts": "2026-12-12T00:34:34.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "a1bc6d5e-3b8a-23a3-33ec-9af4ccba74dd",
-    "ts": "2026-12-12T00:32:33.321Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "234f6eec-858d-c73c-9401-350108e3884d",
-    "ts": "2026-12-12T00:30:57.156Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "da85ee7c-e788-5c26-9fcd-6dc1d1bc5db3",
-    "ts": "2026-12-12T00:29:39.706Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "Encore et encore"
   }
 ]
