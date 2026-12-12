@@ -1,5 +1,26 @@
 [
   {
+    "id": "ce1e0fd8-9e51-04b8-a7ce-78b5676cdfd4",
+    "ts": "2026-12-12T07:07:20.489Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Touchee-Coulee (R.E.)"
+  },
+  {
+    "id": "d4e747ef-3118-f86b-f868-76737e7a0cf9",
+    "ts": "2026-12-12T07:07:02.954Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "5c34ec1d-49f2-e8d2-4011-2288e2fb5f17",
+    "ts": "2026-12-12T07:05:45.230Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Sans Toi (2003)"
+  },
+  {
     "id": "7cf0aa7c-d516-8864-3e84-292932ebabcd",
     "ts": "2026-12-12T07:04:14.627Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marlow",
     "title": "Trappe à Rats"
-  },
-  {
-    "id": "1b98cd6d-bbfd-129b-5881-cfb190e0ee9c",
-    "ts": "2026-12-11T12:21:20.481Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Dyotte, Vanille",
-    "title": "Mon hirondelle"
-  },
-  {
-    "id": "0c9267dc-c713-02bd-72e5-e38d170f5acd",
-    "ts": "2026-12-11T12:20:12.394Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Harmonie du soir a Chateauguay"
-  },
-  {
-    "id": "6f16e66d-7d09-c203-9f87-1532639618b3",
-    "ts": "2026-12-11T12:19:38.786Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
   }
 ]
