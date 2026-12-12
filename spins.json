@@ -1,5 +1,33 @@
 [
   {
+    "id": "6e626c06-a38f-9a55-0ecc-cb89a9674d92",
+    "ts": "2026-12-12T05:34:12.234Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "2f9ec949-814d-1d17-dc46-6036257805cd",
+    "ts": "2026-12-12T05:31:26.653Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Tizzo & Le Ice",
+    "title": "Discontinué (feat. Peeda)"
+  },
+  {
+    "id": "d94b8b5e-ee48-17e2-db6c-3c6aba2630c6",
+    "ts": "2026-12-12T05:31:00.857Z",
+    "ch": "attitudefranco",
+    "artists": "Fokyoushima",
+    "title": "Comment ca coute"
+  },
+  {
+    "id": "b342db56-bc06-3dbd-50cf-4f0d55d0ea4b",
+    "ts": "2026-12-12T05:30:49.123Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
     "id": "afc0ba18-9a40-28dd-2b36-b10dfd11858e",
     "ts": "2026-12-12T05:28:20.776Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "marguerite",
     "title": "les avions"
-  },
-  {
-    "id": "e1c29be3-f2a6-0461-7e68-989f53a7203f",
-    "ts": "2026-12-11T10:41:59.330Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "ff1bec70-2c06-9534-90a7-cd6ee37ba2fa",
-    "ts": "2026-12-11T10:41:57.528Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "2d02362c-ce07-20ef-a05f-9df51e54efa6",
-    "ts": "2026-12-11T10:40:07.201Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Si tu reviens"
-  },
-  {
-    "id": "c6d28642-051f-fcfe-3c7e-f0ee696043e5",
-    "ts": "2026-12-11T10:39:19.764Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
   }
 ]
