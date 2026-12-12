@@ -1,5 +1,47 @@
 [
   {
+    "id": "9007a290-9e46-7238-57e7-84ce1f8a0f1e",
+    "ts": "2026-12-12T04:48:53.392Z",
+    "ch": "attitudefranco",
+    "artists": "Armoire",
+    "title": "C'est de ma faute"
+  },
+  {
+    "id": "295ac9c2-37af-3c45-572c-ff5ac755f8d3",
+    "ts": "2026-12-12T04:48:31.335Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "bdedf862-c11e-d682-3988-1261e106adb3",
+    "ts": "2026-12-12T04:47:52.482Z",
+    "ch": "influencefranco",
+    "artists": "Lartiste, Benny Adam, Nej, khadija taayalt",
+    "title": "HADAK ZINE"
+  },
+  {
+    "id": "c49b24fa-f16d-0203-86f6-5e5f0ad4bb58",
+    "ts": "2026-12-12T04:46:07.985Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Hawaienne (2004)"
+  },
+  {
+    "id": "f31debbe-7d2d-b477-c8be-0950381d90c8",
+    "ts": "2026-12-12T04:45:35.209Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Des feux pour voir"
+  },
+  {
+    "id": "9eadf597-db98-3451-9d41-101671c1c6f7",
+    "ts": "2026-12-12T04:44:14.081Z",
+    "ch": "influencefranco",
+    "artists": "Complys",
+    "title": "Bin oui m'man"
+  },
+  {
     "id": "1f183a73-d7e6-0465-8190-eb84afa60186",
     "ts": "2026-12-12T04:41:36.144Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Statzz & Erika Rollin",
     "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "f13ca3d5-487e-e25a-ccc7-75e647e1e3be",
-    "ts": "2026-12-11T09:53:21.964Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Baiser sale (2004)"
-  },
-  {
-    "id": "6c3d5fdb-5afb-4834-528e-f345c6f8285e",
-    "ts": "2026-12-11T09:53:09.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
-  },
-  {
-    "id": "28ca3b3f-a4c8-838f-a4a0-5713cc67ce44",
-    "ts": "2026-12-11T09:51:42.385Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "90b53eaf-f10b-af82-47d9-fe16f07eb9c0",
-    "ts": "2026-12-11T09:50:05.867Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "36f639c5-104b-04e9-e748-fc9024988ca0",
-    "ts": "2026-12-11T09:49:50.587Z",
-    "ch": "lestubesfranco",
-    "artists": "Corneille",
-    "title": "Nouveau Monde"
-  },
-  {
-    "id": "a6b1faf0-2015-4a65-61f9-6ae6667dd3de",
-    "ts": "2026-12-11T09:48:24.946Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
   }
 ]
