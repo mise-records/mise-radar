@@ -1,5 +1,26 @@
 [
   {
+    "id": "3cccac9d-0504-a332-cf21-b045a099ce5f",
+    "ts": "2026-12-12T03:53:02.367Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca",
+    "title": "Ranceuse"
+  },
+  {
+    "id": "071c6994-93ee-cca5-1a68-13c7a7401dda",
+    "ts": "2026-12-12T03:51:55.487Z",
+    "ch": "attitudefranco",
+    "artists": "Jason Bajada",
+    "title": "Pékin (les amitiés)"
+  },
+  {
+    "id": "980b3553-9de6-950d-8315-54aa817613bd",
+    "ts": "2026-12-12T03:50:36.381Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
     "id": "e5ff461f-93eb-2ffe-9dda-553c0cd38886",
     "ts": "2026-12-12T03:48:46.398Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "80288da5-1f70-3160-48ae-fe41fd9a6420",
-    "ts": "2026-12-11T08:56:06.222Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "043088f5-36af-5590-7912-1a5f6ea010f2",
-    "ts": "2026-12-11T08:55:30.496Z",
-    "ch": "influencefranco",
-    "artists": "Sabrina Sabotage",
-    "title": "Dans mes DMs"
-  },
-  {
-    "id": "ead89482-06e4-8126-582b-cad89f8baeb8",
-    "ts": "2026-12-11T08:55:09.349Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Différent comme toi"
   }
 ]
