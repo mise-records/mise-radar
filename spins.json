@@ -1,5 +1,26 @@
 [
   {
+    "id": "24dab0f5-8c2b-0657-1c00-f22e030d5fdb",
+    "ts": "2026-12-12T22:46:26.339Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "285f493b-e86d-260c-5874-574d2b84b7ae",
+    "ts": "2026-12-12T22:45:55.750Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "96f411fd-64ae-131d-41ff-de2bfba35292",
+    "ts": "2026-12-12T22:45:16.892Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
     "id": "087b6bd8-eee6-ad20-2a10-bd9adbfe0c01",
     "ts": "2026-12-12T22:43:26.205Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Loic Lafrance",
     "title": "400 CROIX"
-  },
-  {
-    "id": "75251619-416f-9c43-2528-99607253f1ce",
-    "ts": "2026-12-12T04:07:55.604Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "073222b0-b093-b754-dfe4-58a4983908e5",
-    "ts": "2026-12-12T04:06:06.259Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo",
-    "title": "PLP"
-  },
-  {
-    "id": "74f5d2a2-7d1d-6090-13ef-308747e9f816",
-    "ts": "2026-12-12T04:05:11.418Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
   }
 ]
