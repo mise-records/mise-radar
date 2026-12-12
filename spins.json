@@ -1,5 +1,47 @@
 [
   {
+    "id": "e82da65a-44ce-8a7f-d29f-ad88771b87a5",
+    "ts": "2026-12-12T04:09:26.612Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "4258230a-f54b-6d5c-492c-7ee433178278",
+    "ts": "2026-12-12T04:08:03.430Z",
+    "ch": "attitudefranco",
+    "artists": "Loic Lafrance",
+    "title": "400 CROIX"
+  },
+  {
+    "id": "75251619-416f-9c43-2528-99607253f1ce",
+    "ts": "2026-12-12T04:07:55.604Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "073222b0-b093-b754-dfe4-58a4983908e5",
+    "ts": "2026-12-12T04:06:06.259Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo",
+    "title": "PLP"
+  },
+  {
+    "id": "74f5d2a2-7d1d-6090-13ef-308747e9f816",
+    "ts": "2026-12-12T04:05:11.418Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "30d13d5c-cd4c-3420-45af-4a109df72898",
+    "ts": "2026-12-12T04:04:51.556Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "2c9f5af2-eebc-d37d-93d1-0bec3996e9a8",
     "ts": "2026-12-12T04:03:17.069Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "5f324232-9cf6-cd1c-9577-c00894a9011e",
-    "ts": "2026-12-11T09:11:53.638Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "À l'exterieur"
-  },
-  {
-    "id": "643aa92b-8ff6-dfe9-4749-af69206a0e96",
-    "ts": "2026-12-11T09:11:29.049Z",
-    "ch": "attitudefranco",
-    "artists": "Signee florence",
-    "title": "Donne-moi"
-  },
-  {
-    "id": "f35fe0a3-6b5a-c1de-e800-5f94ee131e27",
-    "ts": "2026-12-11T09:10:49.860Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "89f8c648-e4f5-9047-3546-d309c43fc6ca",
-    "ts": "2026-12-11T09:09:08.752Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'pas stresse"
-  },
-  {
-    "id": "885beccc-5a48-e96e-44e8-38766b292787",
-    "ts": "2026-12-11T09:07:51.176Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "8e0074de-62b4-3fae-b394-5e70d6972be6",
-    "ts": "2026-12-11T09:06:46.792Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Chinatown Blues (1988)"
   }
 ]
