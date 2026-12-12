@@ -1,5 +1,33 @@
 [
   {
+    "id": "529dac01-6143-2444-26d3-2e8c4c092643",
+    "ts": "2026-12-12T11:53:50.986Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Mourir Demain"
+  },
+  {
+    "id": "e633c00b-9d1e-c5bb-4b30-404faf67f062",
+    "ts": "2026-12-12T11:53:32.366Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "308c0f95-2e88-faf4-c043-e2fb1f799524",
+    "ts": "2026-12-12T11:51:57.082Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
+    "id": "7ef51e23-01fb-1a62-1990-c549fe5544eb",
+    "ts": "2026-12-12T11:50:54.450Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Cages"
+  },
+  {
     "id": "74273e75-1a33-a152-7006-a3386b64d309",
     "ts": "2026-12-12T11:49:29.277Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "J'ai mal a l'amour (1998)"
-  },
-  {
-    "id": "ae28a00f-21fa-2f15-a37a-0fd06b6af5e6",
-    "ts": "2026-12-11T17:10:31.978Z",
-    "ch": "influencefranco",
-    "artists": "Clara Luciani",
-    "title": "Coeur"
-  },
-  {
-    "id": "e78698fc-c2fd-04b6-a181-473bf8675260",
-    "ts": "2026-12-11T17:07:09.376Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "4909b1b9-4cb8-0e64-8ec3-1746639cb98f",
-    "ts": "2026-12-11T17:06:35.280Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Minuit, chrétiens"
-  },
-  {
-    "id": "60a8f994-f8a8-0ab1-d444-3f6ee59973ca",
-    "ts": "2026-12-11T17:06:25.065Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
   }
 ]
