@@ -1,5 +1,40 @@
 [
   {
+    "id": "285ae62f-372d-87ec-64d5-73e2e5ec647a",
+    "ts": "2026-12-12T02:19:30.846Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
+    "id": "9461aea9-b985-6282-8e70-81791aedcd1a",
+    "ts": "2026-12-12T02:17:15.284Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "c3f984ff-9d0e-ab13-fc7c-1000ccc25aa1",
+    "ts": "2026-12-12T02:16:32.785Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "fe4d7696-7898-0296-5591-fdb9bf6f7219",
+    "ts": "2026-12-12T02:15:02.834Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "a8216ff3-d3be-3b8b-7d8e-f5fbc4f1630e",
+    "ts": "2026-12-12T02:13:34.580Z",
+    "ch": "influencefranco",
+    "artists": "Rick Pagano",
+    "title": "Comment t'oublier"
+  },
+  {
     "id": "1bb99e37-8884-7aae-86df-f948fc5f569c",
     "ts": "2026-12-12T02:12:58.577Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mykalle",
     "title": "Lacrimosa (Mozart's Requiem)"
-  },
-  {
-    "id": "b0558798-35e3-8460-fa29-32e3fa18e4d1",
-    "ts": "2026-12-11T07:25:46.595Z",
-    "ch": "influencefranco",
-    "artists": "Bibi Club",
-    "title": "La Nuit"
-  },
-  {
-    "id": "e3811d94-d014-7746-08e0-c0651a54c8f2",
-    "ts": "2026-12-11T07:25:45.141Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "7d344a1a-4e38-c87c-9487-0aa21373f458",
-    "ts": "2026-12-11T07:23:17.994Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "9fc7d272-af0f-5d56-f258-354375935832",
-    "ts": "2026-12-11T07:22:34.142Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "556c2522-dd68-4af5-7676-43d8bbb77ea4",
-    "ts": "2026-12-11T07:21:35.992Z",
-    "ch": "lestubesfranco",
-    "artists": "Bran Van 3000",
-    "title": "Forest (1998)"
   }
 ]
