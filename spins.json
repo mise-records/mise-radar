@@ -1,5 +1,33 @@
 [
   {
+    "id": "7219e36a-9f17-efbe-e728-b82ed185ef56",
+    "ts": "2026-12-12T20:13:30.548Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Coup de foudre"
+  },
+  {
+    "id": "70a5cb85-9bbd-874f-adfb-fac1d0b061f6",
+    "ts": "2026-12-12T20:11:29.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "b5abcc0e-85f7-aed7-3299-19f5570d6cb9",
+    "ts": "2026-12-12T20:10:58.304Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "e2dac60b-79a1-9515-c6c1-8e5f8cb3c4f1",
+    "ts": "2026-12-12T20:10:32.302Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
     "id": "c3b539c4-c4ce-0275-36ee-b06d439f758a",
     "ts": "2026-12-12T20:07:29.486Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "060a7679-bcdb-0718-5f37-8ca398a82847",
-    "ts": "2026-12-12T01:35:08.049Z",
-    "ch": "influencefranco",
-    "artists": "Jonathan Guilbault",
-    "title": "Je tombe"
-  },
-  {
-    "id": "44bd0014-3793-8d3b-7c8a-63cf6ecdfe82",
-    "ts": "2026-12-12T01:34:57.180Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "47846c0d-bb01-aacf-10b5-8acd947075fb",
-    "ts": "2026-12-12T01:33:50.989Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "dabb89d5-4c0a-427e-1e59-589e0d220919",
-    "ts": "2026-12-12T01:32:38.953Z",
-    "ch": "influencefranco",
-    "artists": "Lea Morgane",
-    "title": "Jungle Urbaine"
   }
 ]
