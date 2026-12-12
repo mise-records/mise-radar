@@ -1,5 +1,33 @@
 [
   {
+    "id": "91f27170-7152-cd1e-f1ce-809be61befa3",
+    "ts": "2026-12-12T10:33:38.927Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "7a31d3b5-ae85-276c-a833-da74840d89d7",
+    "ts": "2026-12-12T10:33:14.126Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel et je m'en fous"
+  },
+  {
+    "id": "216c03a7-6757-03bc-1650-03291ac9aba2",
+    "ts": "2026-12-12T10:31:30.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Ben L'Oncle Soul",
+    "title": "Petite soeur (2010)"
+  },
+  {
+    "id": "97cd4ebd-9b6f-7341-5d44-c28c18a1c63d",
+    "ts": "2026-12-12T10:30:08.051Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
     "id": "c1a7eb06-2a61-8e3b-ca1f-c530a671aa8e",
     "ts": "2026-12-12T10:29:39.272Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Philippe B",
     "title": "La comete (2005)"
-  },
-  {
-    "id": "3c695fe5-e59e-6a0f-9794-bae3876e32d9",
-    "ts": "2026-12-11T15:48:46.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "7aba68d6-e004-18f5-b42f-adf77a10f7b1",
-    "ts": "2026-12-11T15:47:28.648Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "Le mauvais temps"
-  },
-  {
-    "id": "d102adc2-0703-3675-a1bc-f701ab0769d6",
-    "ts": "2026-12-11T15:47:16.285Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "7505151b-e09a-764a-be60-68f201551ec0",
-    "ts": "2026-12-11T15:46:04.213Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
   }
 ]
