@@ -1,5 +1,26 @@
 [
   {
+    "id": "4e741ff9-6c69-5a84-a84e-21d8c852bcc8",
+    "ts": "2026-12-12T03:22:19.066Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "8feb4864-05c0-f276-bfac-e8091ccff69e",
+    "ts": "2026-12-12T03:22:12.551Z",
+    "ch": "attitudefranco",
+    "artists": "Enomis",
+    "title": "Insomniaque (feat. Shema)"
+  },
+  {
+    "id": "78ab0d9e-a2a6-88bf-60ce-1d8da811f91a",
+    "ts": "2026-12-12T03:21:23.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Candy"
+  },
+  {
     "id": "8fb856dd-d04f-f2c9-b6d6-e7bb72c6361a",
     "ts": "2026-12-12T03:18:39.876Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "b25c1a19-88c6-708a-a363-bce1d4d9f315",
-    "ts": "2026-12-11T08:29:56.140Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
-  },
-  {
-    "id": "6b6c03f8-7c15-438b-725a-3559a65f39aa",
-    "ts": "2026-12-11T08:29:33.383Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "7f7bab03-0796-3728-4882-04d0e6fa8f19",
-    "ts": "2026-12-11T08:27:56.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Zaz",
-    "title": "De couleurs vives"
   }
 ]
