@@ -1,5 +1,26 @@
 [
   {
+    "id": "c2b5f5f4-ae3b-b081-4885-236f607d6b71",
+    "ts": "2026-12-12T02:57:52.633Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
+    "id": "5fa5d067-38d2-f213-0038-8c2e50315c9a",
+    "ts": "2026-12-12T02:56:42.725Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "b8656d8c-bc60-77e8-c9ec-64da0abf8007",
+    "ts": "2026-12-12T02:55:07.038Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Point de mire"
+  },
+  {
     "id": "bcf1cf2e-5ee5-f417-594a-affe7c45f3f3",
     "ts": "2026-12-12T02:53:36.813Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Slater et Fils",
     "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "93ba4d9a-7fca-1c3a-71ce-0dcb37cc7aae",
-    "ts": "2026-12-11T08:04:39.368Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Mexico (2005)"
-  },
-  {
-    "id": "41474e76-7167-4320-c412-cc64a29e4117",
-    "ts": "2026-12-11T08:04:33.243Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "7d0a309d-f25a-a0d0-22a4-6b61d6271392",
-    "ts": "2026-12-11T08:01:52.002Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
   }
 ]
