@@ -1,5 +1,47 @@
 [
   {
+    "id": "05bf094e-5fea-3454-e7b1-ea9e6b515cdc",
+    "ts": "2026-12-12T19:50:03.264Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "b7343c19-62da-c190-f584-bf8cc0c33b29",
+    "ts": "2026-12-12T19:49:34.422Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "f88e28c2-62ec-8099-04a0-4ada9c9aa820",
+    "ts": "2026-12-12T19:48:29.508Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "3d0408d6-03e1-f655-9599-4375153fd288",
+    "ts": "2026-12-12T19:46:36.676Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "abd421cb-582d-cef2-4b92-43cbdef8f1a5",
+    "ts": "2026-12-12T19:45:15.969Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
+  },
+  {
+    "id": "a14a47d7-d02d-917f-c278-0c23e2af8e3d",
+    "ts": "2026-12-12T19:44:47.916Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
     "id": "e1e0fb12-8fce-ad45-d0c5-7942aa7120dd",
     "ts": "2026-12-12T19:42:33.918Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "94684720-696c-a8f1-91fe-9806e10262c2",
-    "ts": "2026-12-12T01:13:31.997Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
-  },
-  {
-    "id": "db3cebcd-f5f2-2425-3004-163ee301f517",
-    "ts": "2026-12-12T01:12:13.905Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "ad09f401-6741-eb24-7e19-5812ce193c1b",
-    "ts": "2026-12-12T01:11:28.886Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Comme des cons"
-  },
-  {
-    "id": "c77e9d40-20ae-4413-c764-03dd3079152a",
-    "ts": "2026-12-12T01:10:03.590Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "ef1bcb3b-e1f6-6dec-6ea8-efdb3e3966fa",
-    "ts": "2026-12-12T01:08:40.364Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Sans Toi (2003)"
-  },
-  {
-    "id": "9bf5c158-bb8c-7ac9-6dc5-be62829fe553",
-    "ts": "2026-12-12T01:08:31.592Z",
-    "ch": "influencefranco",
-    "artists": "LeFLOFRANCO",
-    "title": "Encore & Encore"
   }
 ]
