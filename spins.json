@@ -1,5 +1,26 @@
 [
   {
+    "id": "65ebb703-c4e0-5191-7cee-8b1c7dbd5767",
+    "ts": "2026-12-12T03:33:13.727Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Deux autres bieres (1978)"
+  },
+  {
+    "id": "c3999485-3b2b-775f-4987-0796e144d433",
+    "ts": "2026-12-12T03:30:30.145Z",
+    "ch": "influencefranco",
+    "artists": "Irdens Exantus",
+    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
+  },
+  {
+    "id": "3726fcbf-d7cc-d0fa-d0b8-bec96765f280",
+    "ts": "2026-12-12T03:30:14.122Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
     "id": "d2b8750c-3d13-7658-6aa9-595dbd1b060b",
     "ts": "2026-12-12T03:28:29.460Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "avec Bermuda",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "fd8a4702-02f0-a89c-c9ae-f66efe7fbea7",
-    "ts": "2026-12-11T08:38:29.779Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "03f4e12e-a61b-f9b7-ac76-39b445bbb3ee",
-    "ts": "2026-12-11T08:36:12.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "051689a2-c448-9139-8140-487840f083ff",
-    "ts": "2026-12-11T08:36:06.371Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
   }
 ]
