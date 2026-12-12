@@ -1,5 +1,47 @@
 [
   {
+    "id": "c1a7eb06-2a61-8e3b-ca1f-c530a671aa8e",
+    "ts": "2026-12-12T10:29:39.272Z",
+    "ch": "attitudefranco",
+    "artists": "Nicole Martin",
+    "title": "Glory Glory Alleluia"
+  },
+  {
+    "id": "90db4e1c-7458-6519-6125-164c67cf418c",
+    "ts": "2026-12-12T10:28:03.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
+    "id": "a15be691-3ce6-422d-d60e-44f91208c590",
+    "ts": "2026-12-12T10:27:30.031Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "AFROKEB"
+  },
+  {
+    "id": "e36b08f8-6aa5-c27f-be27-3a2708d7e466",
+    "ts": "2026-12-12T10:26:10.939Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "9736a134-8223-9249-13f0-4d35e02faea2",
+    "ts": "2026-12-12T10:25:39.830Z",
+    "ch": "influencefranco",
+    "artists": "Justin Roy",
+    "title": "Ce soir"
+  },
+  {
+    "id": "89414e8b-02b4-513d-98da-2fe85c31aa35",
+    "ts": "2026-12-12T10:24:22.079Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
     "id": "0ffcd505-2975-79e4-0722-4f37c832f76e",
     "ts": "2026-12-12T10:21:55.801Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Véronique Sanson",
     "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "ee5ddcc6-aa9c-3ede-9b40-9b5878cd35ef",
-    "ts": "2026-12-11T15:43:54.113Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "0b414a3f-52a8-4093-6941-5f853d97f178",
-    "ts": "2026-12-11T15:43:30.392Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "21b264e4-ec36-d55b-4858-e10551c010dc",
-    "ts": "2026-12-11T15:41:54.874Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "3b6ae57d-bbb1-1b5a-a658-f767b4d4e43e",
-    "ts": "2026-12-11T15:40:42.556Z",
-    "ch": "attitudefranco",
-    "artists": "Romie Lacasse",
-    "title": "J'ai vu maman embrasser le Père Noël"
-  },
-  {
-    "id": "2051eb10-9ddd-7103-7f9d-18fd1ff3c848",
-    "ts": "2026-12-11T15:40:15.532Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "315dc8c1-4b3a-16dd-9ea3-940464dd6fe8",
-    "ts": "2026-12-11T15:38:22.083Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Les chemins de verre (2010)"
   }
 ]
