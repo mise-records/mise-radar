@@ -1,5 +1,19 @@
 [
   {
+    "id": "e5ff461f-93eb-2ffe-9dda-553c0cd38886",
+    "ts": "2026-12-12T03:48:46.398Z",
+    "ch": "influencefranco",
+    "artists": "Webster, Marieme",
+    "title": "Retour a LLand"
+  },
+  {
+    "id": "270c2bf4-6ff3-3e69-58c3-dcec80aed45b",
+    "ts": "2026-12-12T03:48:42.894Z",
+    "ch": "attitudefranco",
+    "artists": "Météo",
+    "title": "Ta Langue Au Chat"
+  },
+  {
     "id": "6a488e12-cc3c-e191-5025-92485e6754e3",
     "ts": "2026-12-12T03:46:47.609Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "France D'Amour",
     "title": "Différent comme toi"
-  },
-  {
-    "id": "2a90f07d-d7d5-86f1-b16a-ccbbdc9e8424",
-    "ts": "2026-12-11T08:53:18.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "66548d2a-1fb9-35bb-b50e-68ffcbc24f6d",
-    "ts": "2026-12-11T08:52:42.891Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
   }
 ]
