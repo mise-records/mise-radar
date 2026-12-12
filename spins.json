@@ -1,5 +1,40 @@
 [
   {
+    "id": "443d512e-218b-adfb-4b5f-754552c8e903",
+    "ts": "2026-12-12T23:34:40.607Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "8e2423f8-db78-4219-c4da-188f2c7cc860",
+    "ts": "2026-12-12T23:34:39.524Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "e4e3502c-ada6-aad6-3cd3-8ecdf4ae0d17",
+    "ts": "2026-12-12T23:32:37.967Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "3ca1c15a-79ed-0efe-9056-5e808f3a08c6",
+    "ts": "2026-12-12T23:31:24.934Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
+    "id": "49665600-8eef-8817-51e5-4d7b9fc60c39",
+    "ts": "2026-12-12T23:29:56.171Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Sang d'encre (1996)"
+  },
+  {
     "id": "5d5322e5-7b18-4bb6-f9fa-161ecada5821",
     "ts": "2026-12-12T23:28:59.447Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "0da03d63-1b5d-c982-3a39-63ba677b99ca",
-    "ts": "2026-12-12T04:55:40.481Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Quand la route est longue (ft. Fouki)"
-  },
-  {
-    "id": "415c26aa-1860-6964-48b6-07d748cbb21b",
-    "ts": "2026-12-12T04:55:39.189Z",
-    "ch": "attitudefranco",
-    "artists": "FICTION",
-    "title": "Bateau"
-  },
-  {
-    "id": "93b1b44a-41cf-0bd7-bd42-a20f2bba4ec0",
-    "ts": "2026-12-12T04:54:56.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "ba141e1f-aa85-e277-15a2-d3011e389aaf",
-    "ts": "2026-12-12T04:52:45.333Z",
-    "ch": "attitudefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "5f06b74d-e842-23a5-44ac-f17ec7a0b422",
-    "ts": "2026-12-12T04:51:57.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "Révolver"
   }
 ]
