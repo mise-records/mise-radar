@@ -1,5 +1,26 @@
 [
   {
+    "id": "576daf40-ec62-cfcd-b9ca-a9e7622262cf",
+    "ts": "2026-12-12T12:52:13.159Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "b2f6ec45-d1df-97aa-c370-3b3b7268f438",
+    "ts": "2026-12-12T12:51:52.043Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "0e38b5ad-0e35-f582-43f5-45e01f276f14",
+    "ts": "2026-12-12T12:51:45.896Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Rouler en août"
+  },
+  {
     "id": "3ec88424-045e-ba3a-59ee-a99da7b70d3a",
     "ts": "2026-12-12T12:49:34.189Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "0e1087f0-3a8d-cbbc-8dbe-e1aaa97f0bc6",
-    "ts": "2026-12-11T18:06:21.047Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
-  },
-  {
-    "id": "5c7c56d1-11e0-7e14-e499-3cbf1801c493",
-    "ts": "2026-12-11T18:05:51.663Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "f7504ea3-bf61-00a1-eab0-212a755211bc",
-    "ts": "2026-12-11T18:03:55.392Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
   }
 ]
