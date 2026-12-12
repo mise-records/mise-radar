@@ -1,5 +1,40 @@
 [
   {
+    "id": "d8d69f25-0352-6290-89a3-eb48c1d3f320",
+    "ts": "2026-12-12T21:12:14.443Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
+    "id": "9e60c166-e225-1369-f0d7-83746e422078",
+    "ts": "2026-12-12T21:11:39.160Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "f2e40fb0-7a3b-aa7e-ea8a-3d787dc29674",
+    "ts": "2026-12-12T21:11:23.248Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
+    "id": "07f9a817-2d65-cb2f-d5c0-2c70430bb1a0",
+    "ts": "2026-12-12T21:09:13.678Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "d4017133-821c-e93f-865b-8a79075bb00f",
+    "ts": "2026-12-12T21:08:49.652Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
     "id": "893bf946-7118-0abb-14c5-08884217acef",
     "ts": "2026-12-12T21:07:13.287Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Melodie Jade",
     "title": "Dissonante"
-  },
-  {
-    "id": "32ac2269-058b-6bb0-ae53-e497d4f307ef",
-    "ts": "2026-12-12T02:34:21.453Z",
-    "ch": "attitudefranco",
-    "artists": "Hugues Aufray",
-    "title": "Celine (1966)"
-  },
-  {
-    "id": "630d20fe-8677-d1dd-ec66-cf5040f358d1",
-    "ts": "2026-12-12T02:33:40.872Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "6bc8631b-7188-27e5-b471-2ab8159558fc",
-    "ts": "2026-12-12T02:32:03.563Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "L'insouciance des derniers jours d'ete"
-  },
-  {
-    "id": "1b05bbbd-2c3e-8575-5298-240aea1c9838",
-    "ts": "2026-12-12T02:31:11.729Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "8258ec59-ebb1-8467-f4dc-c9746fab905d",
-    "ts": "2026-12-12T02:29:23.034Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
   }
 ]
