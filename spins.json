@@ -1,5 +1,26 @@
 [
   {
+    "id": "289b1d8f-672b-e4c2-679e-1a11ca181c55",
+    "ts": "2026-12-12T15:17:51.416Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "5bb8db71-3b86-7f47-3920-cc4132fbcbce",
+    "ts": "2026-12-12T15:17:00.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Maladie d'amour (1982)"
+  },
+  {
+    "id": "99ac7b6a-86f0-d868-9c73-550b7c0a91f5",
+    "ts": "2026-12-12T15:16:47.853Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
     "id": "3b316409-0b5a-5344-2c81-66dd2d7ba1a1",
     "ts": "2026-12-12T15:14:35.882Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "f8aca055-79c7-5342-dedc-9ae3216a84c3",
-    "ts": "2026-12-11T20:35:36.331Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "4163dbbd-8d3d-4f43-4775-cd6ecb0a0ec3",
-    "ts": "2026-12-11T20:33:38.929Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "4074439e-d3a7-7faf-8b38-89d9c7ff4b70",
-    "ts": "2026-12-11T20:33:21.387Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
   }
 ]
