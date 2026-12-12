@@ -1,5 +1,19 @@
 [
   {
+    "id": "6bc8631b-7188-27e5-b471-2ab8159558fc",
+    "ts": "2026-12-12T02:32:03.563Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "L'insouciance des derniers jours d'ete"
+  },
+  {
+    "id": "1b05bbbd-2c3e-8575-5298-240aea1c9838",
+    "ts": "2026-12-12T02:31:11.729Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
     "id": "8258ec59-ebb1-8467-f4dc-c9746fab905d",
     "ts": "2026-12-12T02:29:23.034Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe & Voyou",
     "title": "Fallait pas nous inviter"
-  },
-  {
-    "id": "ac7466d4-8904-895d-fd6f-6b044a7dce97",
-    "ts": "2026-12-11T07:39:54.702Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Ce qu'il reste de nous"
-  },
-  {
-    "id": "a1551506-34cf-d85a-119c-d35a40caed0f",
-    "ts": "2026-12-11T07:39:22.435Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
   }
 ]
