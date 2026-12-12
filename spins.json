@@ -1,5 +1,40 @@
 [
   {
+    "id": "e29feaba-c887-6889-94ec-772e1264346e",
+    "ts": "2026-12-12T03:03:13.914Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "e02d112f-5ccc-7b5b-4b2d-7f2d71aaf978",
+    "ts": "2026-12-12T03:02:45.403Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Chercheur D'art (interlude)"
+  },
+  {
+    "id": "6471039c-4b7d-6b6b-9ed5-95264f14cb2a",
+    "ts": "2026-12-12T03:00:43.313Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "c3832d2c-7866-489b-6f7a-ffb15d4cec04",
+    "ts": "2026-12-12T03:00:19.578Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Deux coeurs (av. Halo Maud)"
+  },
+  {
+    "id": "a9237f72-d186-ca6e-bc96-36c54346bf47",
+    "ts": "2026-12-12T02:59:50.167Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, KNLO",
+    "title": "Smoothie aux bleuets"
+  },
+  {
     "id": "c2b5f5f4-ae3b-b081-4885-236f607d6b71",
     "ts": "2026-12-12T02:57:52.633Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lou-Adriane Cassidy",
     "title": "J'espère encore que quelque part..."
-  },
-  {
-    "id": "a4267918-8599-50ba-5d8c-494114ef451a",
-    "ts": "2026-12-11T08:10:57.167Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "ed907460-b8fa-5f10-d5fc-90dc9839e4ac",
-    "ts": "2026-12-11T08:08:24.423Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "489e4403-fc6f-c3da-2146-13a017696723",
-    "ts": "2026-12-11T08:08:13.715Z",
-    "ch": "attitudefranco",
-    "artists": "Les Chiens",
-    "title": "Le blues des lendemains"
-  },
-  {
-    "id": "c8b779d3-cbca-df15-438a-f590fcb07ef1",
-    "ts": "2026-12-11T08:08:05.991Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "1b09ac64-a3e6-e33e-9335-b790775af87e",
-    "ts": "2026-12-11T08:05:24.969Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
   }
 ]
