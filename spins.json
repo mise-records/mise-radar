@@ -1,5 +1,33 @@
 [
   {
+    "id": "4d975827-8acc-9df6-a54e-bf8f6d3b1d94",
+    "ts": "2026-12-12T01:48:35.363Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "0b11a874-84ce-a2e7-905a-be7ebb3788db",
+    "ts": "2026-12-12T01:47:34.560Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
+    "id": "0a87148d-792f-a0e7-55b6-fd8de9dbfa05",
+    "ts": "2026-12-12T01:47:04.237Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "8fb1b189-8c7e-03be-7d24-83f7abf1579f",
+    "ts": "2026-12-12T01:45:44.448Z",
+    "ch": "influencefranco",
+    "artists": "Moses Belanger",
+    "title": "A la mer (Ft. thais Sala)"
+  },
+  {
     "id": "5f57f0a6-1ec3-3d65-a0c4-48a989f8df30",
     "ts": "2026-12-12T01:43:18.861Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "65c62a8f-5886-0238-b117-4190cab85f2a",
-    "ts": "2026-12-11T06:52:07.072Z",
-    "ch": "influencefranco",
-    "artists": "Mayfly",
-    "title": "Ma peau brule"
-  },
-  {
-    "id": "aa3422c7-cea7-4820-8869-6fbab5ca27c8",
-    "ts": "2026-12-11T06:51:09.578Z",
-    "ch": "attitudefranco",
-    "artists": "Pust",
-    "title": "La faute de la boite"
-  },
-  {
-    "id": "5b8f038a-4049-643f-9307-14aacba223fe",
-    "ts": "2026-12-11T06:49:34.880Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "f06d3ce7-5035-518e-8a71-5c0ce98ae9a9",
-    "ts": "2026-12-11T06:49:17.788Z",
-    "ch": "influencefranco",
-    "artists": "Daria Colonna",
-    "title": "Les valises"
   }
 ]
