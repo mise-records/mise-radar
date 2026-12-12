@@ -1,5 +1,40 @@
 [
   {
+    "id": "e7a1d31f-10f9-6590-c083-68c309537e7f",
+    "ts": "2026-12-12T01:13:38.928Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "94684720-696c-a8f1-91fe-9806e10262c2",
+    "ts": "2026-12-12T01:13:31.997Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "db3cebcd-f5f2-2425-3004-163ee301f517",
+    "ts": "2026-12-12T01:12:13.905Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "ad09f401-6741-eb24-7e19-5812ce193c1b",
+    "ts": "2026-12-12T01:11:28.886Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Comme des cons"
+  },
+  {
+    "id": "c77e9d40-20ae-4413-c764-03dd3079152a",
+    "ts": "2026-12-12T01:10:03.590Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
     "id": "ef1bcb3b-e1f6-6dec-6ea8-efdb3e3966fa",
     "ts": "2026-12-12T01:08:40.364Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "693dfac0-1690-466c-1b5b-6fc3dee00475",
-    "ts": "2026-12-11T06:18:14.610Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "6bead329-9a0f-9643-bdc6-1a903781cc6e",
-    "ts": "2026-12-11T06:17:51.479Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "Mutation"
-  },
-  {
-    "id": "78dd209f-4d2d-8f88-1567-b3bd772720d6",
-    "ts": "2026-12-11T06:17:09.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Desormais (1969)"
-  },
-  {
-    "id": "b45ab157-ff49-aaf0-5bbb-5139a25e0b07",
-    "ts": "2026-12-11T06:15:08.226Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Plan a trois"
-  },
-  {
-    "id": "87c07c2f-e79a-6212-7210-fff94d5731c6",
-    "ts": "2026-12-11T06:14:12.477Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
   }
 ]
