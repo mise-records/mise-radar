@@ -1,5 +1,26 @@
 [
   {
+    "id": "17ae08b2-e01c-a18e-ffcd-fdefd8f1e459",
+    "ts": "2026-12-12T17:12:29.374Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "Caroline"
+  },
+  {
+    "id": "c7b0c4c6-ea32-ae77-10ae-2128335a0707",
+    "ts": "2026-12-12T17:10:55.021Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "e7511cf8-1306-d79d-43bb-99800e394d5b",
+    "ts": "2026-12-12T17:10:19.162Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Classels",
+    "title": "Et maintenant (1966)"
+  },
+  {
     "id": "c9ffd1c2-16ee-75b7-713d-9c84addb5fc4",
     "ts": "2026-12-12T17:08:51.061Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Joé Dwèt Filé & Burna Boy",
     "title": "4 Kampé II"
-  },
-  {
-    "id": "67c76fa0-7766-e50d-2fb1-9f6500ef1f78",
-    "ts": "2026-12-11T22:33:14.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "170e089f-66fb-657b-8a15-9e00287d4f25",
-    "ts": "2026-12-11T22:32:10.065Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "Je te rechaufferai (2009)"
-  },
-  {
-    "id": "98c27d8b-739e-8841-ec22-0b95dbf3c7e1",
-    "ts": "2026-12-11T22:31:51.884Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
   }
 ]
