@@ -1,5 +1,33 @@
 [
   {
+    "id": "8beb38de-467c-4014-1f1d-523b6c4dd3c4",
+    "ts": "2026-12-12T23:04:13.946Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "c3526168-bbc3-ff1a-0222-c8af18134d22",
+    "ts": "2026-12-12T23:03:23.396Z",
+    "ch": "attitudefranco",
+    "artists": "Juliette Crépeau",
+    "title": "Regarde Louis"
+  },
+  {
+    "id": "e5f57ab7-c3ba-541b-8ba2-f4a72532cde8",
+    "ts": "2026-12-12T23:01:10.236Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "a4a14ac9-9e9c-1750-40b9-4edca162e31f",
+    "ts": "2026-12-12T23:01:00.923Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Chamaille"
+  },
+  {
     "id": "ffb0dc30-05d8-344d-8270-bf94c1620964",
     "ts": "2026-12-12T22:59:58.353Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Austerlitz",
     "title": "L'aphélie"
-  },
-  {
-    "id": "ca890ec8-3b6c-ecf0-d6c9-93089d5b7950",
-    "ts": "2026-12-12T04:25:50.385Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "c473af6c-f71f-2b7f-fc60-6957a1e6c0ae",
-    "ts": "2026-12-12T04:25:38.748Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "31d65568-5e82-f5cb-e930-d25836648030",
-    "ts": "2026-12-12T04:23:41.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Te v'la (1969)"
-  },
-  {
-    "id": "6123df55-b245-9b11-23ad-740e30b159bb",
-    "ts": "2026-12-12T04:23:12.307Z",
-    "ch": "attitudefranco",
-    "artists": "Balcon sans princesse",
-    "title": "Nouvelles couleurs"
   }
 ]
