@@ -1,5 +1,26 @@
 [
   {
+    "id": "d111d015-b5a8-1007-d1ab-c6324531aebb",
+    "ts": "2026-12-12T10:02:27.031Z",
+    "ch": "influencefranco",
+    "artists": "Sunny",
+    "title": "Te Quiero"
+  },
+  {
+    "id": "0c7e23e8-afac-db97-d877-de466ecf33be",
+    "ts": "2026-12-12T10:01:40.649Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
+    "id": "3277ce70-98b6-8ed5-6adb-a82bdb4b93ee",
+    "ts": "2026-12-12T09:59:53.467Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "df9b4b25-f093-955c-72ee-c0259c028ca0",
     "ts": "2026-12-12T09:59:06.458Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Daniel Belanger",
     "title": "Fous n'importe ou (2001)"
-  },
-  {
-    "id": "5cec222a-e5dd-8931-33e9-87d41ca8af3e",
-    "ts": "2026-12-11T15:16:32.044Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "76953bbe-14bb-d604-336a-9f0bdda88a4c",
-    "ts": "2026-12-11T15:15:30.475Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Comment j'pourrais te l'dire (2000)"
-  },
-  {
-    "id": "137e5c9d-61df-f299-7082-45a504e356ad",
-    "ts": "2026-12-11T15:15:04.075Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
   }
 ]
