@@ -1,5 +1,47 @@
 [
   {
+    "id": "f9ff6c6a-e124-d21f-1c8b-66466f326a8d",
+    "ts": "2026-12-12T19:39:55.720Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "48812dc4-317a-2140-952c-c69c44f5b006",
+    "ts": "2026-12-12T19:39:30.845Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "3cb79770-663e-6b22-2cab-4136df12b18e",
+    "ts": "2026-12-12T19:39:20.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
+    "id": "a3a8fbc6-25a7-e5a7-5857-faac3d2b0990",
+    "ts": "2026-12-12T19:36:17.951Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna",
+    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
+  },
+  {
+    "id": "dfc3e17d-8ff0-24ae-8fb4-35babd37f749",
+    "ts": "2026-12-12T19:36:14.288Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "0d506c10-6563-2189-3bf3-8c9ff6c702ee",
+    "ts": "2026-12-12T19:35:33.746Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "972b7508-43b0-6f20-d7b3-b54912b5a18b",
     "ts": "2026-12-12T19:33:54.369Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jaymie",
     "title": "Ciel azur"
-  },
-  {
-    "id": "4f164fae-0c21-db50-2eaf-5b1f20b375d2",
-    "ts": "2026-12-12T01:04:59.195Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "485e392d-3748-d329-0c42-21545940525f",
-    "ts": "2026-12-12T01:04:33.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Un jour dans notre vie (1993)"
-  },
-  {
-    "id": "f6c4d361-721b-1966-5f33-6b6e4eb08a51",
-    "ts": "2026-12-12T01:02:39.627Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
-  },
-  {
-    "id": "38e91ff9-5672-2dc3-0807-b0b2ee97278a",
-    "ts": "2026-12-12T01:01:42.258Z",
-    "ch": "influencefranco",
-    "artists": "Le Couleur",
-    "title": "L'amour le jour"
-  },
-  {
-    "id": "8e61dc22-26aa-b86d-e3ec-7fc56c517b1d",
-    "ts": "2026-12-12T01:00:00.578Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "c006209a-5e21-9265-e702-e7430ce9acef",
-    "ts": "2026-12-12T00:58:55.036Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Le Feu"
   }
 ]
