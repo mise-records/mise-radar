@@ -1,5 +1,26 @@
 [
   {
+    "id": "eb1d9913-0fec-7460-54b2-0ade4212273c",
+    "ts": "2026-12-12T17:22:05.696Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "d56a42d6-84ed-07c3-10ae-859f2e7c9a42",
+    "ts": "2026-12-12T17:21:42.268Z",
+    "ch": "influencefranco",
+    "artists": "jgamalielz, Greezy",
+    "title": "Vaisseau"
+  },
+  {
+    "id": "b7423eb4-d5ff-b334-da88-1b8011deb95d",
+    "ts": "2026-12-12T17:20:03.173Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
     "id": "2b5bc0dd-b49a-05f5-ab14-f7bd6e3ec62b",
     "ts": "2026-12-12T17:19:02.882Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "d5d3f521-6d71-dd41-c38c-281375f9683b",
-    "ts": "2026-12-11T22:44:16.406Z",
-    "ch": "attitudefranco",
-    "artists": "Elia Laure",
-    "title": "Ca sent Noel"
-  },
-  {
-    "id": "e89efb2e-c882-bec2-b81a-b830e9ffddfb",
-    "ts": "2026-12-11T22:43:33.441Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "J'ai vu maman embrasser le Pere Noel"
-  },
-  {
-    "id": "53feb7f5-f306-a68b-18e0-82eb6ffa388e",
-    "ts": "2026-12-11T22:41:44.872Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
   }
 ]
