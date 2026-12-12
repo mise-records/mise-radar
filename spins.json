@@ -1,5 +1,47 @@
 [
   {
+    "id": "df9b4b25-f093-955c-72ee-c0259c028ca0",
+    "ts": "2026-12-12T09:59:06.458Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "48e7ca34-0f18-160f-223c-5553669d1b87",
+    "ts": "2026-12-12T09:58:09.596Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "000e6ace-92ef-6172-875c-3f83a5edc155",
+    "ts": "2026-12-12T09:57:08.269Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "cb578863-d358-35f2-d432-c025f78472aa",
+    "ts": "2026-12-12T09:55:39.175Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
+    "id": "378c322d-de9e-bdd5-f202-8858fd5906f6",
+    "ts": "2026-12-12T09:54:34.933Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "9505088e-c108-ee6f-3b58-0e5bee0b58b5",
+    "ts": "2026-12-12T09:54:23.168Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
     "id": "b8d6d48b-c115-5163-0320-858cb7f03b9f",
     "ts": "2026-12-12T09:53:20.676Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00 & lb66",
     "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "78426614-d4df-89ad-4858-e80360f2157c",
-    "ts": "2026-12-11T15:13:12.149Z",
-    "ch": "attitudefranco",
-    "artists": "Karelle Beaudoin",
-    "title": "MAYDAY"
-  },
-  {
-    "id": "73438653-c316-0978-59b0-bbd498fe3fb3",
-    "ts": "2026-12-11T15:12:26.260Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "c0f5ab33-34fe-fd53-b72c-bde1e4bd6397",
-    "ts": "2026-12-11T15:12:20.289Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "71f32217-e016-e3d4-31b9-caa7c7805ea2",
-    "ts": "2026-12-11T15:09:29.638Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "03f01290-0bb8-b938-bf0b-fae97aa71236",
-    "ts": "2026-12-11T15:09:13.125Z",
-    "ch": "influencefranco",
-    "artists": "Les BB",
-    "title": "J'ai vu maman embrasser (1993)"
-  },
-  {
-    "id": "8eb91e7f-9c74-7532-67c8-5d32c6ec07b9",
-    "ts": "2026-12-11T15:08:12.222Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
   }
 ]
