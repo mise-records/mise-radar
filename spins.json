@@ -1,5 +1,61 @@
 [
   {
+    "id": "9969fdab-9d41-7423-10c1-d7228446bb5a",
+    "ts": "2026-12-12T15:35:02.345Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "3f82d149-0dfd-cebb-086c-bfd49b63ce2f",
+    "ts": "2026-12-12T15:34:33.837Z",
+    "ch": "attitudefranco",
+    "artists": "Juste Robert",
+    "title": "Il fait toujours beau"
+  },
+  {
+    "id": "a0abf298-1b82-a4fc-1a9f-2f487d7db99c",
+    "ts": "2026-12-12T15:32:59.834Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "245028d3-00d5-f54c-77a0-d06afc83645b",
+    "ts": "2026-12-12T15:32:49.217Z",
+    "ch": "influencefranco",
+    "artists": "THA DUNDUNZ INFAMOUS",
+    "title": "Navette"
+  },
+  {
+    "id": "e456f9e5-a526-0a93-ab4d-6ff707f15fdb",
+    "ts": "2026-12-12T15:31:33.003Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
+    "id": "218e9657-4353-7385-e305-3b317146f8e6",
+    "ts": "2026-12-12T15:30:49.079Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "7 heures du matin (1967)"
+  },
+  {
+    "id": "ea54f535-7440-ce71-365c-a9a832468000",
+    "ts": "2026-12-12T15:29:50.453Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "98ca1099-84e1-f298-d647-0c6cf59e0811",
+    "ts": "2026-12-12T15:29:10.723Z",
+    "ch": "attitudefranco",
+    "artists": "Orloge Simard",
+    "title": "L'oiseau (Live)"
+  },
+  {
     "id": "fcff261e-1fb1-0828-136d-ce0d38a7445e",
     "ts": "2026-12-12T15:26:59.237Z",
     "ch": "influencefranco",
@@ -6942,61 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "0a033647-c98d-605a-7273-8034efa3bff8",
-    "ts": "2026-12-11T20:51:47.647Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "1ac59a7c-2d6e-5439-38c3-2582b0c296c8",
-    "ts": "2026-12-11T20:50:53.878Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
-  },
-  {
-    "id": "b980e502-5d77-58c7-0b23-333568e31454",
-    "ts": "2026-12-11T20:49:31.792Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "54f3c87a-4fb1-daf0-74fa-796e200262cd",
-    "ts": "2026-12-11T20:47:40.668Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "e3e14756-2a1d-6561-5bec-f5fb34fa9add",
-    "ts": "2026-12-11T20:46:49.253Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "b2dcb984-11e0-1526-e982-466d93161efa",
-    "ts": "2026-12-11T20:46:27.847Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "414ee375-c215-44a9-f850-774c110969b6",
-    "ts": "2026-12-11T20:43:18.184Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "4e5a6f5f-448c-5db6-c6ec-2aa27e384688",
-    "ts": "2026-12-11T20:43:07.861Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Cacher l'hiver"
   }
 ]
