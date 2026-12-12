@@ -1,5 +1,33 @@
 [
   {
+    "id": "b3b773bb-6e9d-99a5-09ab-199076eb6ef0",
+    "ts": "2026-12-12T18:23:03.885Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "708e5614-4804-3f86-acd5-28ed290eca88",
+    "ts": "2026-12-12T18:21:56.368Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "7b5ec61e-f211-fe0e-d5f5-91a0a93372d0",
+    "ts": "2026-12-12T18:21:31.873Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "48bfd1ff-3301-ae6c-1eca-8845e36646cd",
+    "ts": "2026-12-12T18:20:06.316Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
     "id": "fd65dcea-e793-1abc-2273-48f14df7549c",
     "ts": "2026-12-12T18:19:20.304Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "e1dad08e-0c92-ff1e-9c03-72b7eb93cb05",
-    "ts": "2026-12-11T23:47:24.016Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "195a8da7-deb3-cc03-2252-8a85e921aa44",
-    "ts": "2026-12-11T23:46:05.497Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "d95bda1b-4f8e-db4c-b95f-8cce9a1e99db",
-    "ts": "2026-12-11T23:45:44.924Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "0554b285-c93e-6dfc-d61d-cc1cf4eaf674",
-    "ts": "2026-12-11T23:44:48.679Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine Marin, Komedza & Ryan Payne",
-    "title": "Elegie"
   }
 ]
