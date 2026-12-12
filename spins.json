@@ -1,5 +1,33 @@
 [
   {
+    "id": "350c603c-a69c-42e8-3c78-a15e8050ed59",
+    "ts": "2026-12-12T08:08:47.548Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "7468eadb-16c1-e27d-3300-151ffea30861",
+    "ts": "2026-12-12T08:07:59.368Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "09bfd7b4-a29a-87cb-b69f-2c8dde709623",
+    "ts": "2026-12-12T08:07:18.095Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "b6bb3ffb-3f7d-dea2-5244-b1e81cb31f54",
+    "ts": "2026-12-12T08:05:49.834Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Next"
+  },
+  {
     "id": "e251fa32-ad79-ee1c-d9f9-2e241a915a03",
     "ts": "2026-12-12T08:03:31.250Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Charles",
     "title": "emo"
-  },
-  {
-    "id": "6a2d8ea8-20bb-76d4-0ed7-4fc86981878b",
-    "ts": "2026-12-11T13:23:54.599Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
-  },
-  {
-    "id": "61cb1702-5288-590e-cc24-499c2e42cae3",
-    "ts": "2026-12-11T13:23:01.382Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "351e33c3-a3a5-7dfe-2d48-16294aad859c",
-    "ts": "2026-12-11T13:22:26.635Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres Petra",
-    "title": "Mes Chums De Boys"
-  },
-  {
-    "id": "e131b362-cb99-c0e2-c065-bd5dcb1a8a55",
-    "ts": "2026-12-11T13:19:47.996Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
   }
 ]
