@@ -1,5 +1,47 @@
 [
   {
+    "id": "4a6a2277-ae17-4587-fe42-10d331082705",
+    "ts": "2026-12-12T07:34:25.881Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "ed5c0c16-d6a0-9af1-f44d-6e6b7e3109a9",
+    "ts": "2026-12-12T07:34:00.209Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "97bc90a8-4b93-cad5-23d5-4a08bef5f295",
+    "ts": "2026-12-12T07:32:39.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "87106de1-b750-ea46-544d-49531d5e4df3",
+    "ts": "2026-12-12T07:31:45.603Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "4dbb2783-cbbf-d236-108b-e02938d12ace",
+    "ts": "2026-12-12T07:31:31.382Z",
+    "ch": "influencefranco",
+    "artists": "Lisa Leblanc",
+    "title": "Veux-tu rentrer dans ma bubble"
+  },
+  {
+    "id": "6ea0118b-87ff-b897-9dd1-ce63d0e34656",
+    "ts": "2026-12-12T07:29:13.008Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
     "id": "80d3a2c0-2c68-8456-9d80-59435fbe56d4",
     "ts": "2026-12-12T07:28:36.397Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Call girl (1983)"
-  },
-  {
-    "id": "b45f8659-44ef-34b3-c79d-9292a2976c46",
-    "ts": "2026-12-11T12:48:09.253Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "ebe0c675-2bfc-4109-cd71-8aa269a23f10",
-    "ts": "2026-12-11T12:47:26.515Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "Le gout de l'eau (1992)"
-  },
-  {
-    "id": "67236787-8248-c7c6-a380-16e921455998",
-    "ts": "2026-12-11T12:46:04.935Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "6263aded-09b6-d2a6-fe84-3689f1241c2d",
-    "ts": "2026-12-11T12:44:39.385Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
-  },
-  {
-    "id": "00d2fb4b-e336-4f4a-dd64-22c58071d739",
-    "ts": "2026-12-11T12:44:33.109Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
-  },
-  {
-    "id": "d9934523-6475-795c-fa38-14286cdcdb56",
-    "ts": "2026-12-11T12:43:04.980Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
   }
 ]
