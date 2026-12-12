@@ -1,5 +1,47 @@
 [
   {
+    "id": "dd91aeed-8609-0bcd-9a1a-bf215ef4c751",
+    "ts": "2026-12-12T14:03:34.548Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
+    "id": "1a1918c9-a303-5b6c-a5d2-0256acdc2ab9",
+    "ts": "2026-12-12T14:02:27.928Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "70d7730d-31d7-0e1e-77fb-3e8702fcac4f",
+    "ts": "2026-12-12T14:01:29.704Z",
+    "ch": "influencefranco",
+    "artists": "Arpin Lépine",
+    "title": "Chance"
+  },
+  {
+    "id": "5bfe1ea8-627d-7f23-e39d-ccbb51695481",
+    "ts": "2026-12-12T14:01:16.109Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "e727593f-2690-b611-fd9d-94635a67d84d",
+    "ts": "2026-12-12T13:58:44.772Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "e8a12284-d366-16b6-1b93-de89af529bd6",
+    "ts": "2026-12-12T13:58:44.427Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "d808b9de-62ef-a7c1-3c91-d4128add1618",
     "ts": "2026-12-12T13:57:49.096Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sir Pathétik",
     "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "d2d104fc-1fa1-b54a-0d2d-65f7e447d88c",
-    "ts": "2026-12-11T19:19:37.246Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La vie comme une vue"
-  },
-  {
-    "id": "91a3faba-f7ac-991b-e976-f76993b063aa",
-    "ts": "2026-12-11T19:17:39.694Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "0d7f6892-2dcc-3945-4d3a-6a9780b23276",
-    "ts": "2026-12-11T19:16:18.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "3ea47670-733a-e746-613e-7218efb44ac7",
-    "ts": "2026-12-11T19:15:39.386Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Je fais de moi un homme (1996)"
-  },
-  {
-    "id": "57b07441-7760-4dfd-a34f-f4af54d266d4",
-    "ts": "2026-12-11T19:14:51.777Z",
-    "ch": "influencefranco",
-    "artists": "Nikki Yanofsky",
-    "title": "Big Mouth (version Française)"
-  },
-  {
-    "id": "7eb62d9b-f850-bb56-4ce5-2bd1b99bb6dc",
-    "ts": "2026-12-11T19:12:37.081Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
