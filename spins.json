@@ -1,5 +1,26 @@
 [
   {
+    "id": "6c2ef03a-bfb8-c259-9e3f-32be0dac309e",
+    "ts": "2026-12-12T05:22:48.929Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Ghir hak"
+  },
+  {
+    "id": "11e0cb75-55a8-bc70-43b3-cc54c13196c8",
+    "ts": "2026-12-12T05:20:43.914Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "cc065bc6-abc8-c10d-f76e-c2e1aa02d1e7",
+    "ts": "2026-12-12T05:20:29.409Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "La marge"
+  },
+  {
     "id": "da82cfd4-c39d-7574-b40e-a643ff81cc87",
     "ts": "2026-12-12T05:20:07.643Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emile Bilodeau",
     "title": "Ca va (2016)"
-  },
-  {
-    "id": "e02ab9f8-40cf-8d46-0027-43cb09e7f6a5",
-    "ts": "2026-12-11T10:32:48.717Z",
-    "ch": "attitudefranco",
-    "artists": "Lynda Lemay",
-    "title": "Reveillon en 20 temps sur 4 accords"
-  },
-  {
-    "id": "89afad65-925f-8dda-c0ef-b806d9298033",
-    "ts": "2026-12-11T10:31:04.195Z",
-    "ch": "influencefranco",
-    "artists": "Tove Lo & Stromae",
-    "title": "des fleurs x stromae"
-  },
-  {
-    "id": "31035899-8926-ff32-3a3e-a5951bd6d24d",
-    "ts": "2026-12-11T10:28:03.900Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
   }
 ]
