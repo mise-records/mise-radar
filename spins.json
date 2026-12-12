@@ -1,5 +1,40 @@
 [
   {
+    "id": "173a70cf-88b0-7027-7d4a-5364bf7f901d",
+    "ts": "2026-12-12T00:48:42.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "c6565dfe-65a9-a107-31f6-d6a1c56a0253",
+    "ts": "2026-12-12T00:48:25.337Z",
+    "ch": "influencefranco",
+    "artists": "Pierre Lapointe, Fishbach",
+    "title": "L'origine du mal"
+  },
+  {
+    "id": "b0a01eb3-a431-dc16-7229-8c3329fc81d8",
+    "ts": "2026-12-12T00:46:48.203Z",
+    "ch": "attitudefranco",
+    "artists": "Larynx",
+    "title": "Chu tellement jeune"
+  },
+  {
+    "id": "aec82d8a-4d13-2dd3-f0e8-77e8ce3145f6",
+    "ts": "2026-12-12T00:45:33.748Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "10e080a8-d0bc-8758-c4c9-cc70c0652734",
+    "ts": "2026-12-12T00:45:11.984Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
     "id": "2edf2ad8-4735-da94-b88e-f2ae3f032dad",
     "ts": "2026-12-12T00:43:44.899Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom",
     "title": "Danse (2014)"
-  },
-  {
-    "id": "a1e8ab86-249c-5fe7-1c2e-93a59b26f6d4",
-    "ts": "2026-12-11T05:54:08.676Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "8627f987-5849-8bff-d2f7-3cec28036899",
-    "ts": "2026-12-11T05:53:32.187Z",
-    "ch": "attitudefranco",
-    "artists": "Chyenex",
-    "title": "Gueule de bois"
-  },
-  {
-    "id": "c25a1707-6059-0762-738e-abb913fe1c20",
-    "ts": "2026-12-11T05:52:46.679Z",
-    "ch": "influencefranco",
-    "artists": "Catherine Jeanne-D'Arc",
-    "title": "Je ne veux pas"
-  },
-  {
-    "id": "c820d4f8-1af9-5e9e-2d1a-1c8849888634",
-    "ts": "2026-12-11T05:50:32.217Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Resistence"
-  },
-  {
-    "id": "cd4d2752-ed06-e84d-8319-30b34e508c58",
-    "ts": "2026-12-11T05:50:15.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Pendant que les champs brulent"
   }
 ]
