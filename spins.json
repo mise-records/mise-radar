@@ -1,5 +1,26 @@
 [
   {
+    "id": "06b7c283-f7e6-1b21-74b6-db1c78b19e60",
+    "ts": "2026-12-12T17:42:23.940Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
+    "id": "502ceab6-a7c5-fd0c-b634-c5dd21c4762b",
+    "ts": "2026-12-12T17:40:33.055Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "83b8c93d-9209-b2fb-bf42-7d01fab97cb0",
+    "ts": "2026-12-12T17:39:38.757Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
     "id": "cfb639eb-a4a0-eb61-3e85-5f5fed9444b5",
     "ts": "2026-12-12T17:39:34.672Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "c2a05755-079a-0073-3922-c58f3a816e81",
-    "ts": "2026-12-11T23:04:01.384Z",
-    "ch": "influencefranco",
-    "artists": "Gab Paquet",
-    "title": "Aujourd'hui, il est ne"
-  },
-  {
-    "id": "6150847d-0611-70f5-8727-f4efe1681b8a",
-    "ts": "2026-12-11T23:02:58.275Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "a4991bdd-52d5-ee7d-9f80-dff5b91a971e",
-    "ts": "2026-12-11T23:01:44.925Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
   }
 ]
