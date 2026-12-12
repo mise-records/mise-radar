@@ -1,5 +1,26 @@
 [
   {
+    "id": "4fa2bd2e-6bf3-41df-a128-810d75a3a33a",
+    "ts": "2026-12-12T06:38:12.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "c1bb11ed-ac8f-ba4a-285d-4e2f9c58d0a4",
+    "ts": "2026-12-12T06:36:09.213Z",
+    "ch": "attitudefranco",
+    "artists": "Service Conseil",
+    "title": "Royaume du roupillon"
+  },
+  {
+    "id": "f2c0a82b-6864-4110-b45b-fcb9ab806628",
+    "ts": "2026-12-12T06:35:20.045Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "83e9ed0f-d0a2-638e-9de0-fc41bd135167",
     "ts": "2026-12-12T06:34:16.502Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "d65d0987-17e7-29d7-df10-0ab1fe382d3e",
-    "ts": "2026-12-11T11:52:27.320Z",
-    "ch": "attitudefranco",
-    "artists": "Terez Montcalm",
-    "title": "J'attendrai"
-  },
-  {
-    "id": "ffd62be5-fc52-b5e0-b02f-0511ccedd9f0",
-    "ts": "2026-12-11T11:50:23.958Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "d25ed369-803f-c588-487d-295307285c7f",
-    "ts": "2026-12-11T11:49:22.095Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
   }
 ]
