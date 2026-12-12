@@ -1,5 +1,33 @@
 [
   {
+    "id": "3a16972a-6377-3a87-b920-6427d09d86a2",
+    "ts": "2026-12-12T21:47:53.911Z",
+    "ch": "attitudefranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "6b42f0ee-1b1d-8ded-6a34-cb6ae0ad39e0",
+    "ts": "2026-12-12T21:46:51.025Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "baa3caa4-e2af-efe8-6d36-3369a3dc9637",
+    "ts": "2026-12-12T21:46:29.533Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "6d605cf0-49c5-9483-18ac-a37c38220d37",
+    "ts": "2026-12-12T21:45:07.703Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Megastar"
+  },
+  {
     "id": "3dbc98f2-36be-4d36-bc1a-d3e276590c58",
     "ts": "2026-12-12T21:44:00.609Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "4b465027-4fbe-fc52-9754-6804bda21c80",
-    "ts": "2026-12-12T03:08:11.231Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "739db37d-ec3f-781a-515d-3ee3e947695f",
-    "ts": "2026-12-12T03:06:53.396Z",
-    "ch": "attitudefranco",
-    "artists": "Projet Jacob",
-    "title": "Pas la-bas"
-  },
-  {
-    "id": "db0959b7-d08b-f951-68a4-23683ef8520e",
-    "ts": "2026-12-12T03:05:22.298Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
-  },
-  {
-    "id": "4b8fb88b-39c0-3225-e51b-f9a99c9d733f",
-    "ts": "2026-12-12T03:05:13.476Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
   }
 ]
