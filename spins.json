@@ -1,5 +1,26 @@
 [
   {
+    "id": "bdb616af-244a-212d-b772-526c31de0034",
+    "ts": "2026-12-12T14:28:25.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
+  },
+  {
+    "id": "d985273a-a4c0-d233-9d7a-49f0a76b8885",
+    "ts": "2026-12-12T14:27:22.639Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
+    "id": "fa01dfaa-1592-1c00-a915-a35239a50ef7",
+    "ts": "2026-12-12T14:26:48.145Z",
+    "ch": "attitudefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good (Version Acoustique)"
+  },
+  {
     "id": "c371b5aa-6eb0-e1fd-d3fe-a062b1ffa839",
     "ts": "2026-12-12T14:23:35.449Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Brunet",
     "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "cc6eb895-a219-a717-26a0-c7e9e96c13d9",
-    "ts": "2026-12-11T19:45:15.662Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "dd815522-d3ae-6c2a-571c-c017cf504a80",
-    "ts": "2026-12-11T19:42:10.093Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Parfait Noel"
-  },
-  {
-    "id": "72cc2ece-188b-a4e9-400e-c35feea00981",
-    "ts": "2026-12-11T19:41:35.087Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
   }
 ]
