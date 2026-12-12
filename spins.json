@@ -1,5 +1,40 @@
 [
   {
+    "id": "e8c2da1e-2e56-f6f2-1c06-48167316f87c",
+    "ts": "2026-12-12T08:59:06.101Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "maison-chalet II"
+  },
+  {
+    "id": "8ae6d2b3-fac3-fefe-0047-9572852bcd8c",
+    "ts": "2026-12-12T08:58:27.936Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "b45a91ed-ef29-5865-b591-11dbeeb1c817",
+    "ts": "2026-12-12T08:57:28.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "6810cd8a-dc4a-96e7-0326-4fd55c472dd5",
+    "ts": "2026-12-12T08:57:14.879Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "8d0d224c-90ae-a371-9b57-c2ff568b2fa4",
+    "ts": "2026-12-12T08:56:09.636Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
     "id": "05401912-9e10-e90a-f3f9-b9971e292868",
     "ts": "2026-12-12T08:54:15.134Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kathleen",
     "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "0e399250-e63e-e543-4e98-8000f170c229",
-    "ts": "2026-12-11T14:18:58.291Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
-  },
-  {
-    "id": "6c954251-7721-b301-a0a4-12257207ed5e",
-    "ts": "2026-12-11T14:18:10.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "1a98f8eb-71c4-1476-db95-cc1e2bc8e103",
-    "ts": "2026-12-11T14:16:20.421Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "8699ddb2-5593-964a-d072-68c27adee5af",
-    "ts": "2026-12-11T14:15:36.938Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "e08ea533-094d-1f4f-d225-5c091f6b250f",
-    "ts": "2026-12-11T14:14:07.439Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
