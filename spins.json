@@ -1,5 +1,19 @@
 [
   {
+    "id": "1447a03e-8e03-7db1-2505-577091c3d1bf",
+    "ts": "2026-12-12T06:57:13.340Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc' Serge",
+    "title": "Vendeur de biere"
+  },
+  {
+    "id": "b57683aa-a64d-6ceb-5b16-5a100fef8696",
+    "ts": "2026-12-12T06:55:10.700Z",
+    "ch": "influencefranco",
+    "artists": "Imposs & Tina Leon",
+    "title": "Lumiere"
+  },
+  {
     "id": "4360d95c-aa4d-1738-403c-fea7e9068b9e",
     "ts": "2026-12-12T06:54:44.593Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Brigitte Boisjoli",
     "title": "Sans regret (2014)"
-  },
-  {
-    "id": "24e08c38-bcde-fd1e-fd54-518913f974d2",
-    "ts": "2026-12-11T12:10:22.064Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "4a106be1-68ca-56d7-813f-2727830f8297",
-    "ts": "2026-12-11T12:09:41.987Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
   }
 ]
