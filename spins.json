@@ -1,5 +1,19 @@
 [
   {
+    "id": "2cc03fa0-5012-0363-5de5-036471753e13",
+    "ts": "2026-12-12T10:42:21.928Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Emmène-moi (2012)"
+  },
+  {
+    "id": "c8aa7349-c0ac-cf20-6354-699d7507a4c2",
+    "ts": "2026-12-12T10:41:26.996Z",
+    "ch": "influencefranco",
+    "artists": "Petite Amie",
+    "title": "Elektro"
+  },
+  {
     "id": "640ea5fe-4ef6-9e10-b506-ccab8496c96f",
     "ts": "2026-12-12T10:39:48.843Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "f22356fd-4192-569d-c026-109437192fca",
-    "ts": "2026-12-11T15:58:19.776Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "4e00e646-093c-7a35-da39-fedf2b816750",
-    "ts": "2026-12-11T15:57:18.976Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
   }
 ]
