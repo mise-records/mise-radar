@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8d6d48b-c115-5163-0320-858cb7f03b9f",
+    "ts": "2026-12-12T09:53:20.676Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "31cccefd-f07a-f782-f899-b59b3a23841e",
+    "ts": "2026-12-12T09:50:37.001Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "45394714-4d76-e09d-ae1f-e21c00da7df6",
+    "ts": "2026-12-12T09:50:23.613Z",
+    "ch": "attitudefranco",
+    "artists": "Roch Voisine",
+    "title": "Darlin' (1990)"
+  },
+  {
+    "id": "88e4b8ae-6d94-6a5a-1843-2ba8b9a45c94",
+    "ts": "2026-12-12T09:50:10.164Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
     "id": "d32bf5f0-3265-2121-0edb-9b7e55e26c10",
     "ts": "2026-12-12T09:48:21.181Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres",
     "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "2b06a06a-38ed-0bf4-8d0a-0fcaa10e8fc1",
-    "ts": "2026-12-11T15:06:48.189Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "2fb1617e-073c-b226-e492-3eb573e58c56",
-    "ts": "2026-12-11T15:06:18.229Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "34235d3f-2456-8563-4e9c-44c88ad23e3a",
-    "ts": "2026-12-11T15:06:06.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "734e15a3-296a-42e5-b25b-e151161ebeb0",
-    "ts": "2026-12-11T15:04:08.728Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
   }
 ]
