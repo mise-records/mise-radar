@@ -1,5 +1,33 @@
 [
   {
+    "id": "8a33a7d4-c141-07c1-f3da-54c9aa5ea18b",
+    "ts": "2026-12-12T15:48:30.185Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "e0f65ce2-9743-dac5-a4ca-da3c1124d4aa",
+    "ts": "2026-12-12T15:48:29.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "f1d94f4f-4867-9dfb-57f6-9c172e5d5065",
+    "ts": "2026-12-12T15:46:55.597Z",
+    "ch": "attitudefranco",
+    "artists": "MARIE NEIGES",
+    "title": "Maintenant"
+  },
+  {
+    "id": "c8ddc067-56f6-a208-2f20-f30bc14c2b5d",
+    "ts": "2026-12-12T15:45:55.818Z",
+    "ch": "influencefranco",
+    "artists": "Jeycee",
+    "title": "RAR"
+  },
+  {
     "id": "49293948-cccb-17e9-6423-9383b21a6125",
     "ts": "2026-12-12T15:44:56.120Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlene et Julien Charbonneau",
     "title": "Noel dans tes bras"
-  },
-  {
-    "id": "7a10619d-4761-6313-b117-ded4e4683a5b",
-    "ts": "2026-12-11T21:07:00.368Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "f676448f-031b-b595-7060-ca6c3ab16d7f",
-    "ts": "2026-12-11T21:05:34.340Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Le monde tourne mal (1995)"
-  },
-  {
-    "id": "f6253c71-b010-2525-8b9b-631641b21bad",
-    "ts": "2026-12-11T21:05:04.077Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "02595719-67dd-5dbd-88b2-afcc3d9f05dc",
-    "ts": "2026-12-11T21:02:22.110Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
   }
 ]
