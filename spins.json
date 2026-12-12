@@ -1,5 +1,19 @@
 [
   {
+    "id": "0d13eb79-34ed-d2a7-65cb-2a8bd3034047",
+    "ts": "2026-12-12T09:21:00.486Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
+    "id": "91ef9114-0085-101b-29e7-8999d3e7b6bd",
+    "ts": "2026-12-12T09:20:42.406Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "6634438b-2702-6300-c20a-c56e6f25b5a1",
     "ts": "2026-12-12T09:18:16.233Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "7c380054-6c37-206b-9bf8-8f38aed7350b",
-    "ts": "2026-12-11T14:38:17.060Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "61c1b4a7-0cd3-ef3f-3c3a-5465e8aaeb81",
-    "ts": "2026-12-11T14:37:06.173Z",
-    "ch": "attitudefranco",
-    "artists": "Noël s'invite chez vous (Holiday)",
-    "title": "Noël s'invite chez vous"
   }
 ]
