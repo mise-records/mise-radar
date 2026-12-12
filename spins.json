@@ -1,5 +1,26 @@
 [
   {
+    "id": "fcff261e-1fb1-0828-136d-ce0d38a7445e",
+    "ts": "2026-12-12T15:26:59.237Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
+    "id": "fbfcf323-d55a-4ca2-3b0f-9491e5a08299",
+    "ts": "2026-12-12T15:26:10.979Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "0bfca885-459c-175e-59e7-e0f1b1bb7678",
+    "ts": "2026-12-12T15:25:00.627Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
     "id": "ef60bc9f-20c1-9153-25d1-eb6df89e4a88",
     "ts": "2026-12-12T15:23:54.074Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Cacher l'hiver"
-  },
-  {
-    "id": "5a84787e-494b-ea50-2733-f531adf9c1a7",
-    "ts": "2026-12-11T20:42:18.736Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "1343faf5-0a4e-6ab8-236d-1d9548700009",
-    "ts": "2026-12-11T20:40:33.714Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "8c7ca95f-3308-3c19-31b1-59a4960c483e",
-    "ts": "2026-12-11T20:39:20.332Z",
-    "ch": "attitudefranco",
-    "artists": "Les Handclaps",
-    "title": "Les souvenirs que j'ai"
   }
 ]
