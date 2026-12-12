@@ -1,5 +1,40 @@
 [
   {
+    "id": "3d34d409-6774-a710-76b2-702c245c67fd",
+    "ts": "2026-12-12T09:38:42.213Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "6b4f39ca-ab9a-be51-494a-7f97a7610d73",
+    "ts": "2026-12-12T09:37:02.738Z",
+    "ch": "attitudefranco",
+    "artists": "Alain-Francois",
+    "title": "C'est comme ca ca se passe"
+  },
+  {
+    "id": "18d4d986-ba54-e0c8-daa2-97a4a3f2a4eb",
+    "ts": "2026-12-12T09:36:20.314Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Ce qui me rend vivant"
+  },
+  {
+    "id": "1544edc9-9d25-cbf0-5693-0619dd87edab",
+    "ts": "2026-12-12T09:36:09.378Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "8786227a-6c25-9037-c958-c7897b094d8a",
+    "ts": "2026-12-12T09:33:54.637Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
     "id": "7db98a05-59a0-3e26-47a8-e4ec0c584740",
     "ts": "2026-12-12T09:33:09.589Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "2c08661d-fa7c-694d-bfcf-af01b53e0edf",
-    "ts": "2026-12-11T14:52:39.938Z",
-    "ch": "attitudefranco",
-    "artists": "Sebastien Lacombe",
-    "title": "Satan est en maillot"
-  },
-  {
-    "id": "d3e02c0e-9f15-e3e9-e6d7-459085e21b33",
-    "ts": "2026-12-11T14:52:28.289Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "5458baaa-4cca-41fe-9e04-d4a6f422aca0",
-    "ts": "2026-12-11T14:49:46.813Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "Amoureux solitaires (2004)"
-  },
-  {
-    "id": "30337980-0739-0ed1-490e-10994bdce6ba",
-    "ts": "2026-12-11T14:49:16.259Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "6fd8fca7-b394-cc32-a5dc-b8fb9bcc104d",
-    "ts": "2026-12-11T14:48:33.348Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Comme j'ai toujours envie d'aimer"
   }
 ]
