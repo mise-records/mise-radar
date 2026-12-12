@@ -1,5 +1,47 @@
 [
   {
+    "id": "640ea5fe-4ef6-9e10-b506-ccab8496c96f",
+    "ts": "2026-12-12T10:39:48.843Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "bb3f3d2e-7e62-84df-2c48-39c24826f777",
+    "ts": "2026-12-12T10:38:59.079Z",
+    "ch": "influencefranco",
+    "artists": "Amel Bent x Benny Adam",
+    "title": "Lossa"
+  },
+  {
+    "id": "65eb7571-a1ee-ab4d-81f4-55987d9ca02a",
+    "ts": "2026-12-12T10:38:03.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "217cc443-9000-75bd-7849-368345e8c508",
+    "ts": "2026-12-12T10:36:46.378Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "d310e441-0ffe-9491-60ea-db7402842e37",
+    "ts": "2026-12-12T10:35:57.866Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "7211e784-86e9-49a6-b0cd-fb86f211b051",
+    "ts": "2026-12-12T10:34:16.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
     "id": "91f27170-7152-cd1e-f1ce-809be61befa3",
     "ts": "2026-12-12T10:33:38.927Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "4c2a49f5-7051-c0cb-8b45-8f971c691873",
-    "ts": "2026-12-11T15:56:07.283Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "f3a64afc-136a-886b-37f3-1e2de69c0545",
-    "ts": "2026-12-11T15:54:36.849Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Pourquoi j'écris"
-  },
-  {
-    "id": "5f14645e-8761-0c3d-f605-156b1647c89c",
-    "ts": "2026-12-11T15:54:20.926Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "e8b18305-65d3-4a1d-c33c-e38973b3af09",
-    "ts": "2026-12-11T15:51:43.684Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Mon Joe (1978)"
-  },
-  {
-    "id": "7ec43f78-8bd1-977a-3461-ec04da5e3123",
-    "ts": "2026-12-11T15:50:46.858Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "83e95973-b554-a0a8-d2c8-5bf77df9e054",
-    "ts": "2026-12-11T15:50:04.280Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe B",
-    "title": "La comete (2005)"
   }
 ]
