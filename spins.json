@@ -1,5 +1,40 @@
 [
   {
+    "id": "c79870ba-7bef-a66f-ac0d-901bbdec5dd3",
+    "ts": "2026-12-12T03:38:50.261Z",
+    "ch": "influencefranco",
+    "artists": "Jo & Lazy",
+    "title": "Au Canada"
+  },
+  {
+    "id": "2142293b-dbf6-fac9-0328-f9b8d1ba86e0",
+    "ts": "2026-12-12T03:37:49.176Z",
+    "ch": "attitudefranco",
+    "artists": "jacob d'amour",
+    "title": "J'espere"
+  },
+  {
+    "id": "1473e15a-4fbe-b205-9190-51e4ca7e3e8f",
+    "ts": "2026-12-12T03:36:44.339Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "c5dfcc0c-d90d-dd0e-c70a-b4f98b34b2ea",
+    "ts": "2026-12-12T03:35:08.320Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "a306cc94-739d-c5f2-5324-26d0630c8e04",
+    "ts": "2026-12-12T03:34:05.105Z",
+    "ch": "attitudefranco",
+    "artists": "Gwenwed",
+    "title": "8mm"
+  },
+  {
     "id": "65ebb703-c4e0-5191-7cee-8b1c7dbd5767",
     "ts": "2026-12-12T03:33:13.727Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JORDANN",
     "title": "Dehors"
-  },
-  {
-    "id": "b56d2c38-0d8e-5099-e442-54091c3e6ac8",
-    "ts": "2026-12-11T08:42:29.150Z",
-    "ch": "attitudefranco",
-    "artists": "Celeste Levis",
-    "title": "Chante Noel"
-  },
-  {
-    "id": "b5bad777-2909-6b37-5ba2-7668a5daed77",
-    "ts": "2026-12-11T08:42:00.716Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Bun Dem"
-  },
-  {
-    "id": "45747d57-16c8-ac56-1ee2-97132f9b2fa1",
-    "ts": "2026-12-11T08:40:56.069Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "4e67a71f-111a-5252-e084-a3f67371b850",
-    "ts": "2026-12-11T08:40:20.450Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "136d54d1-8092-7659-20f8-e3cacef83739",
-    "ts": "2026-12-11T08:39:08.646Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
   }
 ]
