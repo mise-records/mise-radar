@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8a5b518-b0c9-ac85-02ea-0be8c48278bb",
+    "ts": "2026-12-12T15:04:54.331Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "1430c4ba-044d-ffc4-3417-0f9bc5df45a9",
+    "ts": "2026-12-12T15:03:21.331Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "3b1296f1-5851-ceaf-210c-973c74624511",
+    "ts": "2026-12-12T15:02:37.340Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "0db56108-92a4-cc02-c030-e5f7321ac6ee",
+    "ts": "2026-12-12T15:02:16.594Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
     "id": "737b8319-517d-42ee-341f-3dbefe49ab6a",
     "ts": "2026-12-12T15:00:02.479Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamilou",
     "title": "Mrs Worldwide"
-  },
-  {
-    "id": "f5b3a756-9cc6-bede-a331-1a7bc678b92f",
-    "ts": "2026-12-11T20:21:08.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Et si tu n'existais pas (1975)"
-  },
-  {
-    "id": "d82a854d-f703-fb60-f34b-21027cf1369b",
-    "ts": "2026-12-11T20:19:53.557Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "2ea1f141-02ac-a99c-4e5f-b10dcf59054b",
-    "ts": "2026-12-11T20:19:10.979Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "f771209e-a299-084b-13be-17e4b233525e",
-    "ts": "2026-12-11T20:18:25.134Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
   }
 ]
