@@ -1,5 +1,26 @@
 [
   {
+    "id": "e8ab5a45-9e95-1ee0-6b51-1a94e85dadff",
+    "ts": "2026-12-12T02:01:25.422Z",
+    "ch": "influencefranco",
+    "artists": "Tabi Yosha",
+    "title": "Vampire"
+  },
+  {
+    "id": "fa7a9d3c-7728-8025-5160-d0115bd00c13",
+    "ts": "2026-12-12T02:00:42.336Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "b96128c9-bb6b-f59f-4da3-c24ab4334389",
+    "ts": "2026-12-12T02:00:22.017Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
     "id": "80d8a84a-f96b-cc49-9ce1-213aa85f6c35",
     "ts": "2026-12-12T01:57:53.265Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandra Moreno",
     "title": "Les détours"
-  },
-  {
-    "id": "62b3aef9-3fb9-9d09-b13b-1d45beefd2f0",
-    "ts": "2026-12-11T07:05:42.139Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "b1a3d51a-834f-01a0-29b9-e0e229604a58",
-    "ts": "2026-12-11T07:03:47.638Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "13de6619-f762-dab4-e7ae-1bc033ce46b8",
-    "ts": "2026-12-11T07:02:54.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
   }
 ]
