@@ -1,5 +1,33 @@
 [
   {
+    "id": "a991b868-d6cc-27fd-0e44-263d41c2ee12",
+    "ts": "2026-12-12T05:44:04.944Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Juste comme ca"
+  },
+  {
+    "id": "3e689479-5247-cd78-fc6b-d3660cc8d4c7",
+    "ts": "2026-12-12T05:41:50.404Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "2aa3b84a-f782-dba4-1ece-e3b169907da4",
+    "ts": "2026-12-12T05:41:43.977Z",
+    "ch": "attitudefranco",
+    "artists": "Major Lee",
+    "title": "Les Guerriers Du Dimanche"
+  },
+  {
+    "id": "7076ba86-a9bf-58a8-3b2b-b4bcf1d02d63",
+    "ts": "2026-12-12T05:41:39.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
     "id": "d083e6fe-1f7f-3076-b50d-061a745f1467",
     "ts": "2026-12-12T05:39:27.668Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "f415c739-f1c0-8232-b7e1-297bdc17f4a1",
-    "ts": "2026-12-11T10:51:44.156Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "439a6853-a098-4b96-e259-10d3f9d6648e",
-    "ts": "2026-12-11T10:51:42.804Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Léo (rentre à la maison)"
-  },
-  {
-    "id": "7d9eaaba-938d-9a1a-17f6-ab47e3cb77ce",
-    "ts": "2026-12-11T10:49:58.414Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "d0fc531f-d138-08b9-3be3-1e92a653296e",
-    "ts": "2026-12-11T10:49:22.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
   }
 ]
