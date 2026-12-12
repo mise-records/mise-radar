@@ -1,5 +1,47 @@
 [
   {
+    "id": "bacf5069-eebd-fb5d-807d-55061fd3cc09",
+    "ts": "2026-12-12T15:54:01.940Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "966e3ab6-4b2f-417d-0321-a38da7896d7e",
+    "ts": "2026-12-12T15:53:24.926Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "e77a9d7e-d848-f423-2ce5-72ac55dff32a",
+    "ts": "2026-12-12T15:53:20.810Z",
+    "ch": "influencefranco",
+    "artists": "PETiTOM",
+    "title": "Où aller"
+  },
+  {
+    "id": "452644f9-f20a-f098-3ecb-d80e944b3ecb",
+    "ts": "2026-12-12T15:51:17.043Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "a8851bbf-c661-a87b-4bfc-3f81d6ae7754",
+    "ts": "2026-12-12T15:50:46.294Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "e0be23b9-20c1-5666-65a7-446cec2063ad",
+    "ts": "2026-12-12T15:50:22.241Z",
+    "ch": "attitudefranco",
+    "artists": "Les Hay Babies",
+    "title": "Entre le chien et le loup"
+  },
+  {
     "id": "8a33a7d4-c141-07c1-f3da-54c9aa5ea18b",
     "ts": "2026-12-12T15:48:30.185Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "NYMPHE"
-  },
-  {
-    "id": "ddfa84af-a13d-03c7-06f9-edb24da7f94f",
-    "ts": "2026-12-11T21:13:36.059Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "3810e2f4-23a9-b19e-c1b6-3501cc203d99",
-    "ts": "2026-12-11T21:12:57.198Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "3da0860e-4753-3ead-f377-50ba4950a290",
-    "ts": "2026-12-11T21:11:05.306Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "be1507a2-ca9a-6764-c82b-50cd07c56985",
-    "ts": "2026-12-11T21:10:12.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "97f82d02-c603-ad68-b07a-6d5df7d01558",
-    "ts": "2026-12-11T21:08:41.329Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
-  },
-  {
-    "id": "8c4f4319-bf12-67c3-7798-7286457283d4",
-    "ts": "2026-12-11T21:07:50.003Z",
-    "ch": "influencefranco",
-    "artists": "Charlene et Julien Charbonneau",
-    "title": "Noel dans tes bras"
   }
 ]
