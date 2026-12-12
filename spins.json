@@ -1,5 +1,33 @@
 [
   {
+    "id": "e47b84b3-f3e5-c9be-b607-d28e0b3791fd",
+    "ts": "2026-12-12T21:17:20.576Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "ad59d87e-c60e-7161-8ed9-f55b73023bf0",
+    "ts": "2026-12-12T21:17:20.382Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
+    "id": "bd0af9c1-a9a3-45ac-b03b-2d8a9bf9ac28",
+    "ts": "2026-12-12T21:16:02.774Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
+    "id": "92768bfc-0b5c-7675-396d-c2044f681b19",
+    "ts": "2026-12-12T21:14:48.501Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "d8d69f25-0352-6290-89a3-eb48c1d3f320",
     "ts": "2026-12-12T21:12:14.443Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Face-T, Sans Pression",
     "title": "Là d'où je viens"
-  },
-  {
-    "id": "9b60b94e-2894-76ab-7ddf-7e6a31a2115d",
-    "ts": "2026-12-12T02:38:43.628Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Libre"
-  },
-  {
-    "id": "ecc8f31e-9ae2-4449-12cb-d504cbdb51ab",
-    "ts": "2026-12-12T02:37:33.588Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "35f15ca4-d688-e328-7b6a-d93eaab2a353",
-    "ts": "2026-12-12T02:37:00.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "5c909ac0-87c8-8331-e645-a7a4baac043e",
-    "ts": "2026-12-12T02:34:51.658Z",
-    "ch": "influencefranco",
-    "artists": "Melodie Jade",
-    "title": "Dissonante"
   }
 ]
