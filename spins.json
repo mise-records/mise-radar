@@ -1,5 +1,26 @@
 [
   {
+    "id": "2d50612f-0d39-4482-186a-fa636bff7f7c",
+    "ts": "2026-12-12T15:38:03.741Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "Joyeux Noel a toi mon cœur"
+  },
+  {
+    "id": "cee7e269-0a09-01f8-ef5e-125f4121cfe6",
+    "ts": "2026-12-12T15:37:21.213Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
+    "id": "b3faebc7-6c5f-7055-9b05-446d721fe6ad",
+    "ts": "2026-12-12T15:37:08.656Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Félix",
+    "title": "Quand tu s'ras là"
+  },
+  {
     "id": "9969fdab-9d41-7423-10c1-d7228446bb5a",
     "ts": "2026-12-12T15:35:02.345Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "f57b6b9b-aa74-9ff2-c581-09a401928711",
-    "ts": "2026-12-11T20:55:06.499Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "34591dfc-6a84-dbcd-ed7e-bb7967cde083",
-    "ts": "2026-12-11T20:54:57.576Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
-  },
-  {
-    "id": "581ac0e1-d251-b131-f891-1bffe73db7a1",
-    "ts": "2026-12-11T20:54:11.106Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
