@@ -1,5 +1,26 @@
 [
   {
+    "id": "727ee415-67bd-d689-7a54-569446b15ee8",
+    "ts": "2026-12-12T22:28:28.824Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "La vie ne vaut d'etre vetue"
+  },
+  {
+    "id": "edeffffd-89a8-3a9d-09f6-a94721132660",
+    "ts": "2026-12-12T22:28:22.085Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "403f723b-7cae-64eb-4046-c1437b504d14",
+    "ts": "2026-12-12T22:27:56.688Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Bonjour bonsoir (1971)"
+  },
+  {
     "id": "bf39da95-e750-e12a-c5de-fd69a6e16496",
     "ts": "2026-12-12T22:24:56.134Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roch Voisine",
     "title": "Helene (1989)"
-  },
-  {
-    "id": "e5ff461f-93eb-2ffe-9dda-553c0cd38886",
-    "ts": "2026-12-12T03:48:46.398Z",
-    "ch": "influencefranco",
-    "artists": "Webster, Marieme",
-    "title": "Retour a LLand"
-  },
-  {
-    "id": "270c2bf4-6ff3-3e69-58c3-dcec80aed45b",
-    "ts": "2026-12-12T03:48:42.894Z",
-    "ch": "attitudefranco",
-    "artists": "Météo",
-    "title": "Ta Langue Au Chat"
-  },
-  {
-    "id": "6a488e12-cc3c-e191-5025-92485e6754e3",
-    "ts": "2026-12-12T03:46:47.609Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
   }
 ]
