@@ -1,5 +1,19 @@
 [
   {
+    "id": "d3a200fa-77c8-8ac2-2f85-719b582adbd6",
+    "ts": "2026-12-12T13:46:01.098Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
+    "id": "ce302b5f-1dd6-acb3-6873-e265018f32e1",
+    "ts": "2026-12-12T13:45:58.894Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
     "id": "a14106b8-c42d-49a2-4c0a-d35f23582c86",
     "ts": "2026-12-12T13:44:04.760Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nicole Martin",
     "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "19bc7e55-f81c-fb89-1515-6e07d7db7bc1",
-    "ts": "2026-12-11T19:01:20.768Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Toujours le meme (2005)"
-  },
-  {
-    "id": "c785462f-f611-ac8e-2ba7-d2948f3d5600",
-    "ts": "2026-12-11T19:00:09.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
