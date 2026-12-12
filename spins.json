@@ -1,5 +1,40 @@
 [
   {
+    "id": "fd65dcea-e793-1abc-2273-48f14df7549c",
+    "ts": "2026-12-12T18:19:20.304Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "fb11898f-4e16-2c08-84d1-28741d31de3e",
+    "ts": "2026-12-12T18:18:44.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "68a9bb5b-44cc-dd65-5d50-c3e5c94ede82",
+    "ts": "2026-12-12T18:16:12.815Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "La Jungle Du Capital"
+  },
+  {
+    "id": "9f8aadaa-4c5f-40ca-b88e-6911d231de0f",
+    "ts": "2026-12-12T18:15:41.172Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay, Marvin & The Shynerz",
+    "title": "Ba ba bakshot"
+  },
+  {
+    "id": "6f0a2577-04fc-38e2-24e0-8bb3ecfbc439",
+    "ts": "2026-12-12T18:15:01.200Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
     "id": "bad8c570-abeb-ccf3-51e4-4c06fe4c99f7",
     "ts": "2026-12-12T18:12:17.124Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sandrine Marin, Komedza & Ryan Payne",
     "title": "Elegie"
-  },
-  {
-    "id": "c947b03b-3917-4a09-3d14-3dbd9c269d17",
-    "ts": "2026-12-11T23:42:50.642Z",
-    "ch": "attitudefranco",
-    "artists": "Cesar Schmidt",
-    "title": "A chaque fois (PROBLEME)"
-  },
-  {
-    "id": "14ec8662-b49b-c7ff-df70-3fe06236718d",
-    "ts": "2026-12-11T23:41:52.375Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "8bf3625a-5efb-3836-ffa5-2d3c757b8c41",
-    "ts": "2026-12-11T23:40:55.009Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "c2b93542-f826-90e1-0090-3ae652943b4b",
-    "ts": "2026-12-11T23:39:36.309Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "58e70542-6593-c3ab-9e78-4bd7e2de1883",
-    "ts": "2026-12-11T23:39:16.278Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "C'est Noel (Naughty Christmas)"
   }
 ]
