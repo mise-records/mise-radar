@@ -1,5 +1,33 @@
 [
   {
+    "id": "c22cdca1-e10f-c032-d465-229813a9d1c1",
+    "ts": "2026-12-12T19:13:04.069Z",
+    "ch": "influencefranco",
+    "artists": "Koriass Feat. Sarahmée, Souldia",
+    "title": "Epitaphe"
+  },
+  {
+    "id": "6bf7f615-1496-061a-7b84-7831f15ea614",
+    "ts": "2026-12-12T19:12:18.671Z",
+    "ch": "lestubesfranco",
+    "artists": "Hugues Aufray",
+    "title": "Hasta Luego (1973)"
+  },
+  {
+    "id": "72049ad3-5c33-e75e-2163-f4bc5a4fe25a",
+    "ts": "2026-12-12T19:10:20.283Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "186a480b-5807-ac12-a810-45d4465c6ab1",
+    "ts": "2026-12-12T19:10:17.557Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
     "id": "a4ac7d2c-0056-7622-342b-fc03f9f37cfc",
     "ts": "2026-12-12T19:08:25.126Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Léa Morgane",
     "title": "Décoré d'un ruban"
-  },
-  {
-    "id": "cf9fcd71-38c2-1535-111a-5fee2d456d28",
-    "ts": "2026-12-12T00:39:40.777Z",
-    "ch": "lestubesfranco",
-    "artists": "Muriel Dacq",
-    "title": "Tropique (1985)"
-  },
-  {
-    "id": "a462f080-a1ad-66e1-4ce2-62f25b77b8e1",
-    "ts": "2026-12-12T00:38:19.620Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "baef8e91-1e81-0eb9-a1d5-3729ab2f2662",
-    "ts": "2026-12-12T00:38:10.386Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "f9065361-f6c2-7446-2798-627828702444",
-    "ts": "2026-12-12T00:35:44.984Z",
-    "ch": "influencefranco",
-    "artists": "Natasha St-Pier",
-    "title": "Vive le vent"
   }
 ]
