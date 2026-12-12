@@ -1,5 +1,40 @@
 [
   {
+    "id": "2803dcf1-3860-c294-7dc2-f7d0a816c524",
+    "ts": "2026-12-12T14:44:31.509Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "eb0eb74e-c187-aab2-8cfc-e3df5392e0da",
+    "ts": "2026-12-12T14:43:03.116Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
+    "id": "ebe63ae3-cfbb-91aa-ca6f-ee88d7bbfb3c",
+    "ts": "2026-12-12T14:42:08.962Z",
+    "ch": "attitudefranco",
+    "artists": "Jeannot Bournival",
+    "title": "Nos Fantômes"
+  },
+  {
+    "id": "8e0b310d-60c3-67a6-8496-db96d451247d",
+    "ts": "2026-12-12T14:41:20.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "a30c264f-b2b8-a74f-44aa-eb18932fcb42",
+    "ts": "2026-12-12T14:39:25.695Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
     "id": "907575aa-f58b-fa04-b883-d1c68ee32cd7",
     "ts": "2026-12-12T14:38:47.357Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mahé",
     "title": "Encore"
-  },
-  {
-    "id": "bea68258-a15c-bba8-1add-a3740660f4f6",
-    "ts": "2026-12-11T20:02:17.984Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "290fa72c-5081-9c3d-eb0c-225a5885f85a",
-    "ts": "2026-12-11T20:02:05.731Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Numba One (ft. Aiza)"
-  },
-  {
-    "id": "95c65080-917e-1600-6b8c-95a478ca8db1",
-    "ts": "2026-12-11T19:59:38.427Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "4839369c-fbc3-34d1-190e-58f29c78e5a7",
-    "ts": "2026-12-11T19:59:26.464Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "c1b037af-4ea7-a6c4-ceea-dc59ad63713f",
-    "ts": "2026-12-11T19:58:21.960Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
   }
 ]
