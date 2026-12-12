@@ -1,5 +1,33 @@
 [
   {
+    "id": "9989f501-a053-77e4-2153-5cd1c1f0968e",
+    "ts": "2026-12-12T11:12:44.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "c9cd7f4e-64e2-fbf9-8cf7-a017cf9cf148",
+    "ts": "2026-12-12T11:11:18.451Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
+    "id": "6722de64-e9dd-1ce6-4531-591c64ff884c",
+    "ts": "2026-12-12T11:10:50.913Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "39a45762-f562-b144-3bed-935b6f329549",
+    "ts": "2026-12-12T11:10:07.052Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Juster",
+    "title": "Vive les roses (1974)"
+  },
+  {
     "id": "9a04ed95-ffee-9d17-1215-184ce31814cd",
     "ts": "2026-12-12T11:08:27.770Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jano Bergeron",
     "title": "Recherche (1986)"
-  },
-  {
-    "id": "9a1de0ca-84a8-ded7-8ef5-2ddc4b15c1f6",
-    "ts": "2026-12-11T16:28:54.362Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "baea1aca-6329-cbd5-0a66-861c742662b5",
-    "ts": "2026-12-11T16:26:35.208Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "679b917d-2de2-1d8d-1135-396cdbfc7469",
-    "ts": "2026-12-11T16:26:02.997Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Leclerc",
-    "title": "Presence"
-  },
-  {
-    "id": "40159b37-66f0-647c-d204-71e9a1bd8b8a",
-    "ts": "2026-12-11T16:26:01.666Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
   }
 ]
