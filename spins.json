@@ -1,5 +1,47 @@
 [
   {
+    "id": "afdb2eae-1945-8485-d32e-fccaf3075958",
+    "ts": "2026-12-12T04:38:52.259Z",
+    "ch": "influencefranco",
+    "artists": "Colérik Man",
+    "title": "Move On"
+  },
+  {
+    "id": "3cc0e1e0-058e-7534-2939-62d65eb36dcc",
+    "ts": "2026-12-12T04:38:27.044Z",
+    "ch": "attitudefranco",
+    "artists": "Wizaard",
+    "title": "Alfa Romeo"
+  },
+  {
+    "id": "31865585-070b-f08f-8a50-123ac2e9c276",
+    "ts": "2026-12-12T04:38:09.075Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "929cbcfa-87b8-802a-0fa9-c0d661ce8faf",
+    "ts": "2026-12-12T04:35:41.475Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "f28c2d82-a905-3621-4ef9-c604efc90d70",
+    "ts": "2026-12-12T04:35:39.867Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "e29dc01b-d0e2-61b2-32b9-5ccae7dbd0d9",
+    "ts": "2026-12-12T04:35:09.718Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Piste01 (2011)"
+  },
+  {
     "id": "687fa0e0-74b8-0fb5-d81f-68c41f48cb2e",
     "ts": "2026-12-12T04:33:01.420Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Futon Zebre",
     "title": "La Raison"
-  },
-  {
-    "id": "80782d78-d1c0-d421-f4a9-34a334717636",
-    "ts": "2026-12-11T09:43:03.304Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "52b99481-82fd-2b28-15f3-6426ac85a38d",
-    "ts": "2026-12-11T09:41:55.743Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "0a136fb7-5cf2-c296-7b79-510336268126",
-    "ts": "2026-12-11T09:41:02.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "d2632fe4-6f40-570d-d874-69e7e0d20769",
-    "ts": "2026-12-11T09:39:05.795Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "f0b5e9b8-8edd-8779-d2f6-eed5c2f04649",
-    "ts": "2026-12-11T09:37:14.586Z",
-    "ch": "attitudefranco",
-    "artists": "hote",
-    "title": "les vagues"
-  },
-  {
-    "id": "5a9332f5-0135-9927-dfe3-f7f0b19819da",
-    "ts": "2026-12-11T09:37:13.420Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Beliveau",
-    "title": "Cover girl (1985)"
   }
 ]
