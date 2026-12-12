@@ -1,5 +1,26 @@
 [
   {
+    "id": "8fa54670-9bf2-ec53-7ba8-dc06b11d75bf",
+    "ts": "2026-12-12T02:41:21.443Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
+    "id": "eaa7baa9-4a68-295a-2fab-b24ef1157776",
+    "ts": "2026-12-12T02:41:21.149Z",
+    "ch": "attitudefranco",
+    "artists": "Déjà vu",
+    "title": "Darlin"
+  },
+  {
+    "id": "ae7a511c-72a7-357b-d288-27b8b87d9d2f",
+    "ts": "2026-12-12T02:41:08.474Z",
+    "ch": "influencefranco",
+    "artists": "Face-T, Sans Pression",
+    "title": "Là d'où je viens"
+  },
+  {
     "id": "9b60b94e-2894-76ab-7ddf-7e6a31a2115d",
     "ts": "2026-12-12T02:38:43.628Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "Light It Up (ft. Sarahmee & Shah Frank)"
-  },
-  {
-    "id": "fbaca415-1c88-9788-26b2-213776b800be",
-    "ts": "2026-12-11T07:50:54.666Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "3f30efac-f8f2-4c3b-7478-36671e48321b",
-    "ts": "2026-12-11T07:50:52.060Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "f43704a4-fd4d-a8e3-621b-4d72142f3ef4",
-    "ts": "2026-12-11T07:47:35.480Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
   }
 ]
