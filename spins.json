@@ -1,5 +1,40 @@
 [
   {
+    "id": "2c9007cb-6f94-9bd2-cbe5-d17df5dc06e8",
+    "ts": "2026-12-12T05:52:24.577Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "6d696b29-a343-1367-af60-7074861abc37",
+    "ts": "2026-12-12T05:51:43.177Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Rester dehors"
+  },
+  {
+    "id": "b5ab5074-58da-fa35-6784-4ec4ef355f77",
+    "ts": "2026-12-12T05:51:23.319Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vaslaw"
+  },
+  {
+    "id": "9977ca27-211b-13db-8f58-8a89e5a1b6cb",
+    "ts": "2026-12-12T05:49:20.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "800cfd07-94d1-66ff-8abc-c50463d697e2",
+    "ts": "2026-12-12T05:48:50.423Z",
+    "ch": "attitudefranco",
+    "artists": "Keith Kouna",
+    "title": "Marie"
+  },
+  {
     "id": "08101ba0-84b1-0675-f7b9-01fb0e5456bb",
     "ts": "2026-12-12T05:48:19.704Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "David Campana",
     "title": "Souhait"
-  },
-  {
-    "id": "6fbc0b59-3c6e-06fd-872d-b3f909d62abe",
-    "ts": "2026-12-11T11:00:30.079Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "30ab67e5-1c24-ce79-89f3-efc0b11b41d1",
-    "ts": "2026-12-11T10:59:57.959Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "261f08ec-79a4-93f7-d010-092f2fa1c445",
-    "ts": "2026-12-11T10:59:15.439Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "d93caf83-3d0b-9012-d37d-e44aa75a843a",
-    "ts": "2026-12-11T10:57:46.761Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "4c0e981d-4819-635e-50ee-b71863b972ac",
-    "ts": "2026-12-11T10:56:46.069Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Rien ne m'etonne"
   }
 ]
