@@ -1,5 +1,40 @@
 [
   {
+    "id": "cfdbd79b-ed8b-92d3-465b-5fcc532b8bd5",
+    "ts": "2026-12-12T16:04:23.569Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "fe362500-abb1-4f17-969d-0bbf77c25a8d",
+    "ts": "2026-12-12T16:04:15.228Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "80ca6b02-3d70-0e09-4dd7-dd339a1d22a9",
+    "ts": "2026-12-12T16:02:23.273Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "69aff95a-690f-0d12-b4cc-3bd14c2f2dff",
+    "ts": "2026-12-12T16:01:30.746Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "5c2e585a-dc84-78da-ebf1-3155be60f9bf",
+    "ts": "2026-12-12T16:01:06.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
     "id": "78a5a1df-2e10-6e4c-10d3-698c5ec5c0db",
     "ts": "2026-12-12T15:58:59.641Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "c163d803-7fef-7a2c-85c8-86a20926b0c0",
-    "ts": "2026-12-11T21:23:57.778Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "3637a1a1-ba7c-d8f2-b839-0508e236a433",
-    "ts": "2026-12-11T21:23:06.100Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "J'aimerais ben ca aimer ca (mais j'aime pas ca)"
-  },
-  {
-    "id": "9be42546-cea2-b46f-7386-6986e1fb310d",
-    "ts": "2026-12-11T21:21:47.279Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "ca4d4338-9db8-6244-4d70-feb982de0210",
-    "ts": "2026-12-11T21:21:24.881Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "d1422d7d-ee73-370a-1f5c-db5597cd3a60",
-    "ts": "2026-12-11T21:19:23.687Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de pirate",
-    "title": "Danse et danse (2012)"
   }
 ]
