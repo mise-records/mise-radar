@@ -1,5 +1,26 @@
 [
   {
+    "id": "d30aada5-cf3a-69dc-c2f3-8b9bfc5a05ba",
+    "ts": "2026-12-12T14:18:17.766Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
+    "id": "0c81e568-14f4-c95d-5762-f72a74542773",
+    "ts": "2026-12-12T14:17:10.980Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "472f42b1-5d7f-0461-7dc8-1141e903d79f",
+    "ts": "2026-12-12T14:16:12.316Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Sans Toi (2003)"
+  },
+  {
     "id": "06459295-6e03-100f-5615-3381555dfb11",
     "ts": "2026-12-12T14:14:17.916Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gabriel Fredette & Mahéja",
     "title": "À quoi ça sert"
-  },
-  {
-    "id": "396a348c-4694-8d0a-5b76-9c4a304ecc9b",
-    "ts": "2026-12-11T19:34:15.636Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "65991d39-b42a-f5d4-d566-a2deb0416c08",
-    "ts": "2026-12-11T19:33:42.437Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "49b867a6-119c-71a0-2326-614f882265ae",
-    "ts": "2026-12-11T19:31:31.917Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
