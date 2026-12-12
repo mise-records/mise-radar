@@ -1,5 +1,33 @@
 [
   {
+    "id": "6634438b-2702-6300-c20a-c56e6f25b5a1",
+    "ts": "2026-12-12T09:18:16.233Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "c8580d88-3be8-e295-02e9-849aff13af1d",
+    "ts": "2026-12-12T09:18:04.004Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "2d3383d4-025c-4115-d109-cceb1498803a",
+    "ts": "2026-12-12T09:17:58.700Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "58daac3e-a89f-f3ba-6ebf-7b55bba8ecdc",
+    "ts": "2026-12-12T09:15:42.767Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
     "id": "21203646-366e-2f70-e463-f04dfe7158d4",
     "ts": "2026-12-12T09:13:52.109Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noël s'invite chez vous (Holiday)",
     "title": "Noël s'invite chez vous"
-  },
-  {
-    "id": "d28f6af6-80e0-913e-f2c2-89c65e218923",
-    "ts": "2026-12-11T14:35:03.814Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
-  },
-  {
-    "id": "a69f0d90-6e39-e415-8e35-581c3e76b7f5",
-    "ts": "2026-12-11T14:34:54.575Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "9185def9-574c-1d99-aa4c-afa67925f4f7",
-    "ts": "2026-12-11T14:33:47.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Je joue de la guitare (1998)"
-  },
-  {
-    "id": "db2e34ae-774f-df63-3ecb-b41ccd65ea96",
-    "ts": "2026-12-11T14:33:41.151Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
