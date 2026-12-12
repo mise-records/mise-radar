@@ -1,5 +1,33 @@
 [
   {
+    "id": "b00b63ba-1782-37aa-22a6-4acd058ec628",
+    "ts": "2026-12-12T19:23:21.830Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "a88c9445-0ce9-02b4-538e-0f0ba5ba9083",
+    "ts": "2026-12-12T19:22:56.778Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
+    "id": "cd6ec872-608f-30b8-f5c7-5fba0f5ef39e",
+    "ts": "2026-12-12T19:20:33.814Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "e1d3c045-07bd-7de7-9183-2472740a9f99",
+    "ts": "2026-12-12T19:20:02.361Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
+  },
+  {
     "id": "da2d6948-2fe4-dd01-a560-03347f92cdb7",
     "ts": "2026-12-12T19:17:22.195Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mimi O'Bonsawin",
     "title": "Elle danse (Boogát remix)"
-  },
-  {
-    "id": "173a70cf-88b0-7027-7d4a-5364bf7f901d",
-    "ts": "2026-12-12T00:48:42.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "c6565dfe-65a9-a107-31f6-d6a1c56a0253",
-    "ts": "2026-12-12T00:48:25.337Z",
-    "ch": "influencefranco",
-    "artists": "Pierre Lapointe, Fishbach",
-    "title": "L'origine du mal"
-  },
-  {
-    "id": "b0a01eb3-a431-dc16-7229-8c3329fc81d8",
-    "ts": "2026-12-12T00:46:48.203Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
-  },
-  {
-    "id": "aec82d8a-4d13-2dd3-f0e8-77e8ce3145f6",
-    "ts": "2026-12-12T00:45:33.748Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
