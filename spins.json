@@ -1,5 +1,33 @@
 [
   {
+    "id": "f89bb7f7-5d87-c3d1-45db-61a0ea1b1cb7",
+    "ts": "2026-12-12T23:48:43.825Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "19c5ddaa-98ca-0d2c-4c0a-db545cbdad38",
+    "ts": "2026-12-12T23:48:03.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
+    "id": "05e76b8e-4b43-94b5-539f-0db00c1732fb",
+    "ts": "2026-12-12T23:46:31.105Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "b82fa394-94e4-4b7d-7e18-8572417795eb",
+    "ts": "2026-12-12T23:45:53.470Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Zoe sur la montagne"
+  },
+  {
     "id": "7db8e967-dd2f-ec7d-0b1d-81c890e9b56c",
     "ts": "2026-12-12T23:44:54.465Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jenny Salgado",
     "title": "Artiste"
-  },
-  {
-    "id": "c584fc4c-8a5a-3705-d1d2-e62baf46bc5e",
-    "ts": "2026-12-12T05:09:35.342Z",
-    "ch": "attitudefranco",
-    "artists": "PasMort",
-    "title": "Homme-rat"
-  },
-  {
-    "id": "e6fd4faf-4bd9-f7e4-0301-05e79b6181fa",
-    "ts": "2026-12-12T05:08:15.785Z",
-    "ch": "influencefranco",
-    "artists": "Greezy, Jgamalielz Official",
-    "title": "MOOD"
-  },
-  {
-    "id": "3e57f349-ea44-673f-c3b6-bbbd06b13638",
-    "ts": "2026-12-12T05:07:10.171Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Femme de reve (1973)"
-  },
-  {
-    "id": "4be1525a-0856-8f1e-dfd8-9cfe43dee220",
-    "ts": "2026-12-12T05:05:36.722Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
   }
 ]
