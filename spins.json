@@ -1,5 +1,33 @@
 [
   {
+    "id": "b4e884e2-eccc-bfff-cf54-8d6ae5ec694d",
+    "ts": "2026-12-12T08:18:24.018Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "0164649f-ae2e-98dd-48b3-10349844fa6a",
+    "ts": "2026-12-12T08:18:08.594Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "c42fd242-d02e-237e-1526-d1ed83b59242",
+    "ts": "2026-12-12T08:16:03.259Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Hors du temps"
+  },
+  {
+    "id": "17c68305-06ea-cf86-a57d-72cbb500e303",
+    "ts": "2026-12-12T08:15:05.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "C'est pas perdu (1988)"
+  },
+  {
     "id": "a0be81cf-808c-5acd-3569-560f7ab154dd",
     "ts": "2026-12-12T08:14:51.921Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "7990b90b-2a57-982f-a952-23e22e6e058f",
-    "ts": "2026-12-11T13:34:41.886Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "2efa37e4-58fd-165e-2f2e-1dcd6a65bef8",
-    "ts": "2026-12-11T13:34:04.711Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "1b35c723-6e8a-9ef6-43e9-ed335ca38347",
-    "ts": "2026-12-11T13:31:10.982Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur Petiquay",
-    "title": "Miro Kicikaw"
-  },
-  {
-    "id": "5776c7ee-015d-aff0-0198-1af7182a3e2c",
-    "ts": "2026-12-11T13:30:54.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
   }
 ]
