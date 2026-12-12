@@ -1,5 +1,68 @@
 [
   {
+    "id": "060a7679-bcdb-0718-5f37-8ca398a82847",
+    "ts": "2026-12-12T01:35:08.049Z",
+    "ch": "influencefranco",
+    "artists": "Jonathan Guilbault",
+    "title": "Je tombe"
+  },
+  {
+    "id": "44bd0014-3793-8d3b-7c8a-63cf6ecdfe82",
+    "ts": "2026-12-12T01:34:57.180Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "47846c0d-bb01-aacf-10b5-8acd947075fb",
+    "ts": "2026-12-12T01:33:50.989Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "dabb89d5-4c0a-427e-1e59-589e0d220919",
+    "ts": "2026-12-12T01:32:38.953Z",
+    "ch": "influencefranco",
+    "artists": "Lea Morgane",
+    "title": "Jungle Urbaine"
+  },
+  {
+    "id": "1eae328d-1834-1217-57d0-9ffd10d2be57",
+    "ts": "2026-12-12T01:31:16.283Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "0a78dd3b-f4a3-0674-1a83-7f5b38b26c0a",
+    "ts": "2026-12-12T01:30:09.825Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Feeling Good"
+  },
+  {
+    "id": "be68184f-63d3-ab77-e249-202a3ee7a6e7",
+    "ts": "2026-12-12T01:28:24.547Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "47e940fc-6d52-6bf8-00f2-df582ff0bdcb",
+    "ts": "2026-12-12T01:27:58.471Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "A la television"
+  },
+  {
+    "id": "a604e25e-0cb2-f5e7-6678-596beb482f74",
+    "ts": "2026-12-12T01:27:36.366Z",
+    "ch": "attitudefranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
     "id": "8887d5b4-d9c5-cf47-3a0f-cd962e800fdf",
     "ts": "2026-12-12T01:24:22.041Z",
     "ch": "attitudefranco",
@@ -6935,68 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Pour toi"
-  },
-  {
-    "id": "14402442-f38b-e65f-1c01-18ce85e775c1",
-    "ts": "2026-12-11T06:39:27.631Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "5abe5f5c-e9e3-6fd0-642d-3f58107b88ac",
-    "ts": "2026-12-11T06:39:07.926Z",
-    "ch": "attitudefranco",
-    "artists": "Mononc' Serge & Anonymus",
-    "title": "Redoubler"
-  },
-  {
-    "id": "8b356aa5-bbc3-c64b-2dcf-a3527778bb0b",
-    "ts": "2026-12-11T06:36:39.249Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "CAPITAINE, ON A UN PROBLEME. (SOS Suicide Jeunesse 1-800-595-5580)"
-  },
-  {
-    "id": "0398cd67-7461-a412-6822-43f9fbc838ad",
-    "ts": "2026-12-11T06:36:02.467Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "d80f8d71-eefe-7c54-d41f-392d35ad360c",
-    "ts": "2026-12-11T06:35:25.876Z",
-    "ch": "attitudefranco",
-    "artists": "Enfants Sauvages",
-    "title": "Peau"
-  },
-  {
-    "id": "551cfeea-738d-7304-b445-8697fdc1ec6e",
-    "ts": "2026-12-11T06:34:41.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "0e87d5d2-fcdb-e596-4c25-862ed554751d",
-    "ts": "2026-12-11T06:33:31.879Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "63233745-1eba-b371-53b9-2df5da8e6a1a",
-    "ts": "2026-12-11T06:32:18.919Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Dolly Parton"
-  },
-  {
-    "id": "061cfcd3-dfcc-e3bf-fc8f-d27b6d906d8d",
-    "ts": "2026-12-11T06:31:05.452Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Comme je suis (2000)"
   }
 ]
