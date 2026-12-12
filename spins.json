@@ -1,5 +1,33 @@
 [
   {
+    "id": "08101ba0-84b1-0675-f7b9-01fb0e5456bb",
+    "ts": "2026-12-12T05:48:19.704Z",
+    "ch": "influencefranco",
+    "artists": "Super Plage",
+    "title": "Pelicans (ft. Virginie B)"
+  },
+  {
+    "id": "697a0d02-2ea8-3f27-fd16-264ffa24cb5b",
+    "ts": "2026-12-12T05:46:19.174Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Coeur Rebelle"
+  },
+  {
+    "id": "9bcf4479-5e5b-c404-7223-967ecec1598a",
+    "ts": "2026-12-12T05:46:17.038Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "d33f082e-2973-6df0-42ec-dedf6590c6e4",
+    "ts": "2026-12-12T05:44:53.762Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
     "id": "a991b868-d6cc-27fd-0e44-263d41c2ee12",
     "ts": "2026-12-12T05:44:04.944Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Rien ne m'etonne"
-  },
-  {
-    "id": "0c2a6aac-61f2-2294-f2df-eec8f02d98b6",
-    "ts": "2026-12-11T10:55:38.953Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "e7ad3e00-aaca-e2d9-3c1f-d90186a8e735",
-    "ts": "2026-12-11T10:54:29.161Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "3279e771-afb5-1d5b-3eec-42857488fc4a",
-    "ts": "2026-12-11T10:54:21.552Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "cb508723-3e73-0ee6-57e5-a708ef208307",
-    "ts": "2026-12-11T10:51:53.172Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
   }
 ]
