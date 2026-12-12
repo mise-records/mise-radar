@@ -1,5 +1,47 @@
 [
   {
+    "id": "05401912-9e10-e90a-f3f9-b9971e292868",
+    "ts": "2026-12-12T08:54:15.134Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur",
+    "title": "Discolombo"
+  },
+  {
+    "id": "036c16d5-b362-8186-3c5a-65664fbf78c7",
+    "ts": "2026-12-12T08:53:41.690Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "52bdf1f3-327d-f243-f018-a3d73f9ec88c",
+    "ts": "2026-12-12T08:53:16.489Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "481aece8-c669-6c99-e795-9f7808d4e1e7",
+    "ts": "2026-12-12T08:51:09.551Z",
+    "ch": "influencefranco",
+    "artists": "Jo & Lazy",
+    "title": "Incendiaire (feat. Chloe Doyon)"
+  },
+  {
+    "id": "2320eba8-c243-6267-efb9-7272df601f12",
+    "ts": "2026-12-12T08:50:24.774Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "559a2ae0-f003-840c-ce6e-ede79c946dfd",
+    "ts": "2026-12-12T08:49:42.504Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
     "id": "37a14e5d-1421-9c8b-093a-13b8d3e98e7a",
     "ts": "2026-12-12T08:48:31.409Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "679fc68b-29a6-a43f-2e45-ab23472de7fe",
-    "ts": "2026-12-11T14:12:49.494Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "afb667f5-568d-9f40-6915-a0ae012e2924",
-    "ts": "2026-12-11T14:11:39.847Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "05c4aa57-ff16-20f6-de44-6d9487f5e2a5",
-    "ts": "2026-12-11T14:11:34.231Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "43205ecb-6d37-1d2d-1fa9-8078ee80819e",
-    "ts": "2026-12-11T14:09:04.348Z",
-    "ch": "influencefranco",
-    "artists": "Glass Tiger & Brigitte Boisjoli",
-    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
-  },
-  {
-    "id": "e637c8fb-32da-4304-de00-957d1db062fc",
-    "ts": "2026-12-11T14:08:44.741Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "8d60e0ca-9713-e25c-c857-afe6ebc617d9",
-    "ts": "2026-12-11T14:07:53.390Z",
-    "ch": "lestubesfranco",
-    "artists": "Adam Cohen",
-    "title": "Pleure Ophelie (1998)"
   }
 ]
