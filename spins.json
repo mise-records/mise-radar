@@ -1,5 +1,33 @@
 [
   {
+    "id": "f937e58a-f2e6-80d7-b687-7eb2cfa2e655",
+    "ts": "2026-12-12T01:39:22.258Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Tout premier Noël"
+  },
+  {
+    "id": "f155b0b1-7f62-1a77-7812-4387530312a0",
+    "ts": "2026-12-12T01:37:45.045Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Avant que la nuit tombe"
+  },
+  {
+    "id": "fd4ea0fb-334c-1af0-3c2f-670f16f7d7b2",
+    "ts": "2026-12-12T01:36:40.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "3215420b-3f6c-0621-ac96-45c082772997",
+    "ts": "2026-12-12T01:36:10.544Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
     "id": "060a7679-bcdb-0718-5f37-8ca398a82847",
     "ts": "2026-12-12T01:35:08.049Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Interdit les chiens",
     "title": "ABC No Rio"
-  },
-  {
-    "id": "c6e32a8b-4ef6-cf41-b299-2d20dfa05c9d",
-    "ts": "2026-12-11T06:43:41.968Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "d32895dc-9f7f-0a92-3966-f5dad6ef84c4",
-    "ts": "2026-12-11T06:42:35.350Z",
-    "ch": "attitudefranco",
-    "artists": "Rose Fargo",
-    "title": "Willy Wonka"
-  },
-  {
-    "id": "6c05f334-9374-07da-4099-f7323ba629e0",
-    "ts": "2026-12-11T06:42:25.746Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "7d954370-d0e9-03f4-6e9a-a742ca6d2e07",
-    "ts": "2026-12-11T06:40:19.334Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Pour toi"
   }
 ]
