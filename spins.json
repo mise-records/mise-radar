@@ -1,5 +1,33 @@
 [
   {
+    "id": "187c0415-7162-2840-2a24-3e6536d80ae9",
+    "ts": "2026-12-12T11:58:25.820Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "bf2d08cd-08ae-4de5-2400-8f3ae4b3e539",
+    "ts": "2026-12-12T11:58:16.423Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "236e494c-2643-c66c-520d-6720455997fc",
+    "ts": "2026-12-12T11:57:14.079Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "37de842b-3a01-96ff-ec13-6de237610c52",
+    "ts": "2026-12-12T11:54:56.102Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "F*ck You"
+  },
+  {
     "id": "529dac01-6143-2444-26d3-2e8c4c092643",
     "ts": "2026-12-12T11:53:50.986Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Bowie",
     "title": "'Héros' (1977)"
-  },
-  {
-    "id": "51e7dbb7-e9f1-3e11-9e15-8ffecf6be42b",
-    "ts": "2026-12-11T17:14:17.049Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Runaway"
-  },
-  {
-    "id": "0a26a207-b24f-0e5e-9a33-7ab2233a1388",
-    "ts": "2026-12-11T17:14:11.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "cfe8adc0-6752-de25-d650-7b2d87ba8670",
-    "ts": "2026-12-11T17:11:25.758Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "c544762c-a876-00f5-46ac-08d64579726b",
-    "ts": "2026-12-11T17:11:02.892Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "J'ai mal a l'amour (1998)"
   }
 ]
