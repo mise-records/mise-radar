@@ -1,5 +1,40 @@
 [
   {
+    "id": "d083e6fe-1f7f-3076-b50d-061a745f1467",
+    "ts": "2026-12-12T05:39:27.668Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute Des Autres",
+    "title": "Gaspé broue"
+  },
+  {
+    "id": "858a6f92-1f33-6ea4-62a7-299c4568f0da",
+    "ts": "2026-12-12T05:39:23.101Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "785e44fe-cedb-40e1-c566-37174b04ce9f",
+    "ts": "2026-12-12T05:38:19.046Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Une raison d'exister"
+  },
+  {
+    "id": "0479cd96-eb90-051a-4968-6fd1e9314d3f",
+    "ts": "2026-12-12T05:36:06.944Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "'tit Verrat (1985)"
+  },
+  {
+    "id": "3f35b837-0eed-982b-df81-2743d426e20e",
+    "ts": "2026-12-12T05:35:32.971Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "6e626c06-a38f-9a55-0ecc-cb89a9674d92",
     "ts": "2026-12-12T05:34:12.234Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "5717d2f4-061c-0cf4-fc4a-4a905d90f35e",
-    "ts": "2026-12-11T10:49:09.270Z",
-    "ch": "influencefranco",
-    "artists": "Rau_Ze",
-    "title": "Cinq minutes pile"
-  },
-  {
-    "id": "2cbd0969-2931-3f50-953f-6b62b0c70e22",
-    "ts": "2026-12-11T10:46:20.981Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "f9642c18-d4fd-31c4-cefa-c963b2bf69c2",
-    "ts": "2026-12-11T10:45:46.518Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "aea4d996-3f9c-45f9-ab71-a0b0d5c8cb4c",
-    "ts": "2026-12-11T10:44:54.236Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "9edf06f7-46df-2517-fc5d-a07ffcebd47b",
-    "ts": "2026-12-11T10:43:27.394Z",
-    "ch": "attitudefranco",
-    "artists": "marguerite",
-    "title": "les avions"
   }
 ]
