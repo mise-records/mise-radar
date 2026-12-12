@@ -1,5 +1,26 @@
 [
   {
+    "id": "718900bc-7fbc-428f-c3db-817b814a0d96",
+    "ts": "2026-12-12T14:58:40.721Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
+    "id": "1332260e-a95e-a782-882e-506550d20e89",
+    "ts": "2026-12-12T14:57:55.219Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "Fais attention (1989)"
+  },
+  {
+    "id": "7a3d5b55-4bc7-3908-9e99-1d5efddf26b0",
+    "ts": "2026-12-12T14:56:55.105Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "c49b8051-0b25-b502-b763-44814b87e0a2",
     "ts": "2026-12-12T14:54:41.150Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Alfa Rococo",
     "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "c5223de1-f740-a270-3210-423458cde6da",
-    "ts": "2026-12-11T20:16:04.545Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "f1800141-0bc4-8788-21ad-0229b1e6c836",
-    "ts": "2026-12-11T20:15:28.317Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "3b84fd55-cc6f-3771-bb1d-04c97d1bd6cb",
-    "ts": "2026-12-11T20:13:12.882Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
   }
 ]
