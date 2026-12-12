@@ -1,5 +1,33 @@
 [
   {
+    "id": "40acb542-ee7d-f8fe-7bb2-89813867f06b",
+    "ts": "2026-12-12T21:27:48.434Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
+    "id": "a96eadda-8331-6815-4441-bcc934a992eb",
+    "ts": "2026-12-12T21:27:39.608Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
+    "id": "087c687a-6763-8f70-199b-f7613e069f67",
+    "ts": "2026-12-12T21:27:13.864Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "b6b10971-dacf-2b5d-c08f-21aa5eb28161",
+    "ts": "2026-12-12T21:24:32.642Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
     "id": "2f1b4217-a128-3310-67c1-995b40b5129b",
     "ts": "2026-12-12T21:23:27.260Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Arielle Soucy",
     "title": "Trois anges"
-  },
-  {
-    "id": "051de869-5ff8-6b7a-32ec-2e967b5185bd",
-    "ts": "2026-12-12T02:48:48.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "d921c11e-ed52-d3c5-32e1-8f66aaba5699",
-    "ts": "2026-12-12T02:47:00.804Z",
-    "ch": "influencefranco",
-    "artists": "Malko",
-    "title": "Club Story"
-  },
-  {
-    "id": "5feeeee9-6b2f-49ed-edb1-11f404593bf2",
-    "ts": "2026-12-12T02:45:36.528Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "7d8eb33a-a645-3e9d-3029-4d9e74c8a3c9",
-    "ts": "2026-12-12T02:44:58.476Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
   }
 ]
