@@ -1,5 +1,40 @@
 [
   {
+    "id": "c2d1ab6e-efab-8f1b-c4ff-6aa10871f96b",
+    "ts": "2026-12-12T07:54:34.858Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "b50a3871-7414-8dc8-90a3-87c3172ed63c",
+    "ts": "2026-12-12T07:53:01.821Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
+    "id": "67970a08-dd0c-d844-83c5-b9689bf74dcc",
+    "ts": "2026-12-12T07:51:16.386Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Nouveau Monde"
+  },
+  {
+    "id": "8eae363f-7ba7-434e-d223-fc8a4f9af1e8",
+    "ts": "2026-12-12T07:51:10.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "535816e5-9a6c-27eb-69d9-a3061c2d9830",
+    "ts": "2026-12-12T07:50:02.015Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "8c3a51e4-6487-efed-55ff-e3106d631cb1",
     "ts": "2026-12-12T07:47:12.689Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Nous ne sommes pas des anges (1966)"
-  },
-  {
-    "id": "71de133d-952e-a70f-9fb3-b7111f8a1427",
-    "ts": "2026-12-11T13:08:41.382Z",
-    "ch": "attitudefranco",
-    "artists": "Rive Nord",
-    "title": "Le pacte"
-  },
-  {
-    "id": "297babcb-7331-f9c2-696f-facae6499a98",
-    "ts": "2026-12-11T13:07:27.031Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "9885c0d8-5ca4-5431-554d-7f7d77c300ba",
-    "ts": "2026-12-11T13:05:05.600Z",
-    "ch": "attitudefranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "31978e5e-5015-cb1e-223d-4d3624ec2289",
-    "ts": "2026-12-11T13:05:04.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "f7fd7680-7a93-ab54-4877-13f13ea9c7d7",
-    "ts": "2026-12-11T13:03:57.034Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "La Ou Tu Iras"
   }
 ]
