@@ -1,5 +1,47 @@
 [
   {
+    "id": "95a80143-3a76-18ed-374d-99e2d8860325",
+    "ts": "2026-12-12T16:45:16.545Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
+    "id": "a80322d7-10d9-bd14-5e61-623649a3a6b7",
+    "ts": "2026-12-12T16:44:00.974Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "b806f8c9-959d-2696-1d5c-bdee813c1bee",
+    "ts": "2026-12-12T16:43:02.946Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "20226658-d9ae-a6b2-8bfc-1eae11adfeec",
+    "ts": "2026-12-12T16:41:42.512Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "ba2731d7-bad5-fbba-d94e-ab6420fd6214",
+    "ts": "2026-12-12T16:41:35.523Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "95d2c7f0-3a23-c43c-6de2-e1d88f1b9be0",
+    "ts": "2026-12-12T16:40:01.491Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
     "id": "248707ef-afb0-d659-72ee-db46beda6eb1",
     "ts": "2026-12-12T16:38:31.547Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Florence K",
     "title": "Mon joyeux Noel"
-  },
-  {
-    "id": "e39db203-2be0-857a-f2b8-f5b4ac616baf",
-    "ts": "2026-12-11T22:05:49.655Z",
-    "ch": "influencefranco",
-    "artists": "Chloe Doyon",
-    "title": "Deja Noel"
-  },
-  {
-    "id": "7a00a0a2-a5a2-5c24-570d-cd10713647f9",
-    "ts": "2026-12-11T22:04:22.448Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Parle-Moi (2000)"
-  },
-  {
-    "id": "165d10d0-575a-9d75-6f8d-d9be9d238cde",
-    "ts": "2026-12-11T22:03:32.874Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "69019f27-503a-f63b-eb6a-ca33c836b36c",
-    "ts": "2026-12-11T22:02:45.987Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Shot Kalla"
-  },
-  {
-    "id": "31ccea8b-f2a4-e78a-7e2d-368675a16c8d",
-    "ts": "2026-12-11T22:01:44.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "a9267243-89e9-985b-92f1-0adf3c409c13",
-    "ts": "2026-12-11T22:00:16.590Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
   }
 ]
