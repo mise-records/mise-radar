@@ -1,5 +1,26 @@
 [
   {
+    "id": "d8f660e9-c5b1-307a-a5b2-e1485e7f90e7",
+    "ts": "2026-12-12T00:07:30.751Z",
+    "ch": "influencefranco",
+    "artists": "Joe Rocca",
+    "title": "Focus"
+  },
+  {
+    "id": "d9c0218b-dab3-8716-b929-5bc150e23a39",
+    "ts": "2026-12-12T00:06:58.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "ca0cc9e6-34f4-40e9-56ca-a256355206c8",
+    "ts": "2026-12-12T00:05:30.323Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
     "id": "caaf7c5c-9e38-c251-96dd-582bd232d49d",
     "ts": "2026-12-12T00:04:51.835Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kathleen",
     "title": "Ou aller (1991)"
-  },
-  {
-    "id": "a548ad3c-bcdb-b075-7c61-12861ba8fb5f",
-    "ts": "2026-12-11T05:13:18.338Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "71b360ef-9682-34d7-36a3-fbd10d519303",
-    "ts": "2026-12-11T05:11:50.028Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "9dbace5e-5a50-0892-fa11-38c94b4de31a",
-    "ts": "2026-12-11T05:11:33.530Z",
-    "ch": "attitudefranco",
-    "artists": "Rosegaze",
-    "title": "Rosegaze"
   }
 ]
