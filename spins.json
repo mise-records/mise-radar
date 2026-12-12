@@ -1,5 +1,47 @@
 [
   {
+    "id": "80d8a84a-f96b-cc49-9ce1-213aa85f6c35",
+    "ts": "2026-12-12T01:57:53.265Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "a130ff58-7c73-7849-9aa1-161dae8b02a1",
+    "ts": "2026-12-12T01:57:43.071Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Te quitter (2001)"
+  },
+  {
+    "id": "ea3575a0-438b-324b-bb7c-a0194aeef2f4",
+    "ts": "2026-12-12T01:57:12.403Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "ab05434a-f70e-06a5-a3dc-92123ada5751",
+    "ts": "2026-12-12T01:54:32.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "2b724998-545b-ec8f-8de7-27bf64586f81",
+    "ts": "2026-12-12T01:54:31.251Z",
+    "ch": "influencefranco",
+    "artists": "Antoine Gilbert",
+    "title": "Lonely"
+  },
+  {
+    "id": "7efc72ca-89e3-63ea-a11e-afaaa20bda82",
+    "ts": "2026-12-12T01:53:57.918Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
     "id": "f12f4a97-4cbd-6ee1-763c-dd180b91c292",
     "ts": "2026-12-12T01:51:29.890Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kathleen",
     "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "6b8e35f3-9c43-bd82-87a1-08c7799efbc1",
-    "ts": "2026-12-11T07:01:36.689Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "c30a2cab-839b-49d3-c3a9-493b721f7629",
-    "ts": "2026-12-11T07:01:35.341Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "b06b0ed7-e486-3a2a-9cf6-7370c3ce3da9",
-    "ts": "2026-12-11T07:00:12.037Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Bebe requin (1967)"
-  },
-  {
-    "id": "c0efc544-1b7c-403f-3b33-a2492ae179eb",
-    "ts": "2026-12-11T06:58:17.744Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "e070546b-ea6e-2f01-a077-9b859a857092",
-    "ts": "2026-12-11T06:56:07.417Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "0cc2b076-47eb-2d1b-edca-4bc68a75b7c4",
-    "ts": "2026-12-11T06:55:35.507Z",
-    "ch": "attitudefranco",
-    "artists": "Trop Belle",
-    "title": "Va Viens"
   }
 ]
