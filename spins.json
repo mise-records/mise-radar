@@ -1,5 +1,33 @@
 [
   {
+    "id": "3dbc98f2-36be-4d36-bc1a-d3e276590c58",
+    "ts": "2026-12-12T21:44:00.609Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Ce soir"
+  },
+  {
+    "id": "416fa8e5-793a-689f-8c3a-9dbfe4a62bec",
+    "ts": "2026-12-12T21:42:34.891Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
+    "id": "0eae1f98-a81f-3952-268e-7b362848af01",
+    "ts": "2026-12-12T21:41:14.073Z",
+    "ch": "attitudefranco",
+    "artists": "Le Rockonteur",
+    "title": "La Faisance"
+  },
+  {
+    "id": "56fd5da1-c3a2-92be-2a68-d69d572fa214",
+    "ts": "2026-12-12T21:39:43.492Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
     "id": "3afef791-8c00-42b5-517c-b743dadb769c",
     "ts": "2026-12-12T21:38:20.277Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "e29feaba-c887-6889-94ec-772e1264346e",
-    "ts": "2026-12-12T03:03:13.914Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "e02d112f-5ccc-7b5b-4b2d-7f2d71aaf978",
-    "ts": "2026-12-12T03:02:45.403Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Chercheur D'art (interlude)"
-  },
-  {
-    "id": "6471039c-4b7d-6b6b-9ed5-95264f14cb2a",
-    "ts": "2026-12-12T03:00:43.313Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "c3832d2c-7866-489b-6f7a-ffb15d4cec04",
-    "ts": "2026-12-12T03:00:19.578Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Deux coeurs (av. Halo Maud)"
   }
 ]
