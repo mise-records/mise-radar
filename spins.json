@@ -1,5 +1,40 @@
 [
   {
+    "id": "0720adb0-d08f-4ec2-a650-1ee80cb9d441",
+    "ts": "2026-12-12T23:23:57.571Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "169d6fcb-1deb-5935-83c8-ca793f6964d2",
+    "ts": "2026-12-12T23:23:37.567Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
+    "id": "8527a469-b9f8-cb35-af4d-44f6262b69e1",
+    "ts": "2026-12-12T23:22:01.663Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Mademoiselle"
+  },
+  {
+    "id": "92c86228-44b8-5044-3520-e1234452a577",
+    "ts": "2026-12-12T23:20:09.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "3e76931a-36ed-bb62-1cea-212504534ebb",
+    "ts": "2026-12-12T23:19:41.976Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
     "id": "f7392b17-749e-f4c7-e19e-9ada7b3457d3",
     "ts": "2026-12-12T23:18:59.429Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lartiste, Benny Adam, Nej, khadija taayalt",
     "title": "HADAK ZINE"
-  },
-  {
-    "id": "c49b24fa-f16d-0203-86f6-5e5f0ad4bb58",
-    "ts": "2026-12-12T04:46:07.985Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Hawaienne (2004)"
-  },
-  {
-    "id": "f31debbe-7d2d-b477-c8be-0950381d90c8",
-    "ts": "2026-12-12T04:45:35.209Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Des feux pour voir"
-  },
-  {
-    "id": "9eadf597-db98-3451-9d41-101671c1c6f7",
-    "ts": "2026-12-12T04:44:14.081Z",
-    "ch": "influencefranco",
-    "artists": "Complys",
-    "title": "Bin oui m'man"
-  },
-  {
-    "id": "1f183a73-d7e6-0465-8190-eb84afa60186",
-    "ts": "2026-12-12T04:41:36.144Z",
-    "ch": "influencefranco",
-    "artists": "CTR",
-    "title": "Santorini"
-  },
-  {
-    "id": "80e5aea7-1abc-ee3f-e1e3-53ad7a32392e",
-    "ts": "2026-12-12T04:41:28.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
   }
 ]
