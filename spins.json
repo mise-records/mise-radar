@@ -1,5 +1,47 @@
 [
   {
+    "id": "69eeaec5-a422-4d96-8a2e-3e41812ce84f",
+    "ts": "2026-12-12T10:07:47.577Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "2d66e980-0a8e-7543-6256-f2e0078bd3c2",
+    "ts": "2026-12-12T10:07:33.631Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
+    "id": "3929d53d-536f-e311-29cb-88e5f4159c60",
+    "ts": "2026-12-12T10:07:00.358Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "6deafcd5-0e14-b7cf-c7bc-5d04725698ff",
+    "ts": "2026-12-12T10:04:43.382Z",
+    "ch": "lestubesfranco",
+    "artists": "Salebarbes",
+    "title": "Good Lord"
+  },
+  {
+    "id": "dda8c1f5-69b2-9595-1075-1bbd25271037",
+    "ts": "2026-12-12T10:04:28.770Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "b4d6b758-37a1-c12b-9776-8593135a439f",
+    "ts": "2026-12-12T10:04:12.066Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "d111d015-b5a8-1007-d1ab-c6324531aebb",
     "ts": "2026-12-12T10:02:27.031Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "09b6a66a-b498-b3bf-d68f-680ffef9e31c",
-    "ts": "2026-12-11T15:22:59.739Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "e9149dc7-fe77-14d4-0397-97a9c1ae8847",
-    "ts": "2026-12-11T15:22:45.363Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "bb7aaf5f-bc75-72dc-7b81-051b36ea1ba9",
-    "ts": "2026-12-11T15:21:41.230Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "b33aba62-63f4-3599-d3f3-24b6227c36dd",
-    "ts": "2026-12-11T15:19:49.188Z",
-    "ch": "attitudefranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "b3e2155c-13a4-df89-e54e-48a99e82c32b",
-    "ts": "2026-12-11T15:19:12.757Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "f5ca2930-0768-7385-9801-80db330f3e47",
-    "ts": "2026-12-11T15:17:48.189Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Fous n'importe ou (2001)"
   }
 ]
