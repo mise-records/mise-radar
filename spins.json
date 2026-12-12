@@ -1,5 +1,33 @@
 [
   {
+    "id": "66e93743-0fbe-4bb6-10bf-f0f674603869",
+    "ts": "2026-12-12T02:22:58.421Z",
+    "ch": "influencefranco",
+    "artists": "Silo Black",
+    "title": "911"
+  },
+  {
+    "id": "bb91fc9e-bfad-fd82-b276-ced7ecc3f8f0",
+    "ts": "2026-12-12T02:22:29.640Z",
+    "ch": "attitudefranco",
+    "artists": "Joël Martel",
+    "title": "Ozéta"
+  },
+  {
+    "id": "c7019c94-cab9-100e-911e-8a0c69e92d14",
+    "ts": "2026-12-12T02:22:09.690Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Lettre a un cowboy (1990)"
+  },
+  {
+    "id": "676c5210-003f-d79d-e0b4-7c41bd26db81",
+    "ts": "2026-12-12T02:20:20.403Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "La femme que tu es"
+  },
+  {
     "id": "285ae62f-372d-87ec-64d5-73e2e5ec647a",
     "ts": "2026-12-12T02:19:30.846Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Trois Accords",
     "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "4b7dda03-d724-94f5-8a9c-8c12fadcc591",
-    "ts": "2026-12-11T07:30:40.787Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "07ae57d7-b07f-1b7c-3eab-d75d4c86519b",
-    "ts": "2026-12-11T07:29:43.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "d334d88d-7436-e55e-6356-bc3a6458ed72",
-    "ts": "2026-12-11T07:29:34.555Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "1d022eaa-06e4-8305-a6bb-f890848b973f",
-    "ts": "2026-12-11T07:26:41.586Z",
-    "ch": "attitudefranco",
-    "artists": "Mykalle",
-    "title": "Lacrimosa (Mozart's Requiem)"
   }
 ]
