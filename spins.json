@@ -1,5 +1,33 @@
 [
   {
+    "id": "ef60bc9f-20c1-9153-25d1-eb6df89e4a88",
+    "ts": "2026-12-12T15:23:54.074Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "f1e6fc23-c04d-0946-d9c4-d4786d0943b8",
+    "ts": "2026-12-12T15:22:31.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "4c7e0fdf-077d-616b-1059-0be61554ed7e",
+    "ts": "2026-12-12T15:21:06.748Z",
+    "ch": "influencefranco",
+    "artists": "Marlow",
+    "title": "Trappe à Rats"
+  },
+  {
+    "id": "ca8ae176-2e6d-1431-50c5-fda4c808c72c",
+    "ts": "2026-12-12T15:20:44.225Z",
+    "ch": "attitudefranco",
+    "artists": "Elton John et France Gall",
+    "title": "Donner pour donner (1980)"
+  },
+  {
     "id": "289b1d8f-672b-e4c2-679e-1a11ca181c55",
     "ts": "2026-12-12T15:17:51.416Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Handclaps",
     "title": "Les souvenirs que j'ai"
-  },
-  {
-    "id": "07b2d2e8-997a-c277-c3ad-a3d77023a7ee",
-    "ts": "2026-12-11T20:39:06.701Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "59dd5e53-178f-46e1-ca01-ab3e0207265d",
-    "ts": "2026-12-11T20:38:14.791Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "f7f6b69a-b762-a995-7c68-c20d4857b937",
-    "ts": "2026-12-11T20:36:59.192Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "cd1fa00a-bf8a-6dc0-9c70-5787bfbc123e",
-    "ts": "2026-12-11T20:35:53.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
   }
 ]
