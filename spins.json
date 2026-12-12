@@ -1,5 +1,40 @@
 [
   {
+    "id": "dc37e8ef-2d19-5448-6c12-626c31006325",
+    "ts": "2026-12-12T13:19:40.316Z",
+    "ch": "lestubesfranco",
+    "artists": "Toulouse",
+    "title": "Mont Royal (1981)"
+  },
+  {
+    "id": "bac4fcf1-d8ca-d917-82e4-930bc1f4e74b",
+    "ts": "2026-12-12T13:17:37.690Z",
+    "ch": "attitudefranco",
+    "artists": "Joël Vogt, romie",
+    "title": "Sous le meme Ciel"
+  },
+  {
+    "id": "c76f470b-9a75-a52b-67c9-92131fc9699d",
+    "ts": "2026-12-12T13:17:35.737Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "0347d529-7398-bcdd-3a15-35c7b5825df6",
+    "ts": "2026-12-12T13:14:56.603Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "29429487-b893-b075-49c1-8f3003a17cb7",
+    "ts": "2026-12-12T13:14:52.973Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
     "id": "251b06ed-8ae9-d0f0-0882-33c72e78cd0d",
     "ts": "2026-12-12T13:13:24.658Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Che_nous, D-Track & Boogat",
     "title": "Grounded (feat. Dumis9ne I)"
-  },
-  {
-    "id": "c733d097-881b-17ce-d714-59c503612224",
-    "ts": "2026-12-11T18:33:56.188Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "046ec729-ce60-dfcd-1d37-d162473fbb50",
-    "ts": "2026-12-11T18:31:34.115Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "1aa7aac3-6e06-04ca-a34d-baed361d4a5d",
-    "ts": "2026-12-11T18:31:05.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Andy (1986)"
-  },
-  {
-    "id": "aaed5cf5-80d5-3650-719a-bb23a3f1685f",
-    "ts": "2026-12-11T18:30:15.836Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "f6ffd830-d77e-69f0-53b6-bdee7e05620f",
-    "ts": "2026-12-11T18:27:53.011Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
   }
 ]
