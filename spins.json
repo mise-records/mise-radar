@@ -1,5 +1,33 @@
 [
   {
+    "id": "3c0b7405-71ba-78c0-970d-c25c1d22d30e",
+    "ts": "2026-12-12T15:08:47.173Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "2a9e690f-a52f-84cd-c322-3bf5d3421b94",
+    "ts": "2026-12-12T15:08:32.984Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "83fa9196-c207-f259-ff44-bc0faa6791a3",
+    "ts": "2026-12-12T15:06:44.884Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "b919fee1-baab-d0e5-53ea-5162743af99d",
+    "ts": "2026-12-12T15:06:08.246Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "b8a5b518-b0c9-ac85-02ea-0be8c48278bb",
     "ts": "2026-12-12T15:04:54.331Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Maky Lavender & David Campana",
     "title": "i was gone"
-  },
-  {
-    "id": "097a0177-9ebb-78c9-94d6-9fb357dd22bc",
-    "ts": "2026-12-11T20:25:04.341Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "La fin d'une époque"
-  },
-  {
-    "id": "8b265dc8-ff77-1e20-157a-790f50518982",
-    "ts": "2026-12-11T20:24:29.520Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "1d55c77c-99c7-70f0-d543-57dcf57e0c4c",
-    "ts": "2026-12-11T20:23:04.876Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "072d77e2-8d05-a726-f8eb-32566a54bf1a",
-    "ts": "2026-12-11T20:22:18.773Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
   }
 ]
