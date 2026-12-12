@@ -1,5 +1,40 @@
 [
   {
+    "id": "e251fa32-ad79-ee1c-d9f9-2e241a915a03",
+    "ts": "2026-12-12T08:03:31.250Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "97b0f157-52d9-4d02-3a25-2405345ab8c6",
+    "ts": "2026-12-12T08:03:14.977Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "d5a8cabe-017e-a407-d583-e594cc7ef0c3",
+    "ts": "2026-12-12T08:02:54.467Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "0ca5d4fe-fcb1-0284-ae62-cf12b5922323",
+    "ts": "2026-12-12T08:00:15.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "70298ee6-7011-72d9-83c8-52a727eebf83",
+    "ts": "2026-12-12T07:59:58.007Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "f5df304b-b36c-27c2-7eab-5741bc7888d2",
     "ts": "2026-12-12T07:58:56.755Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "DFresh Banger",
     "title": "Renaissance"
-  },
-  {
-    "id": "078702e9-1ae3-cca6-bb95-ba55033d3941",
-    "ts": "2026-12-11T13:15:17.711Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "87dbbb0d-20ff-2923-b150-bffec01fbaf7",
-    "ts": "2026-12-11T13:15:14.000Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "d0d365b6-0876-df1e-1375-9296b3f820c5",
-    "ts": "2026-12-11T13:14:43.604Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Ca fait du bien (1978)"
-  },
-  {
-    "id": "cf2805a0-3edd-dd2e-f97b-c46e25a1f054",
-    "ts": "2026-12-11T13:12:31.330Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "122c24da-0577-41f2-11f7-ad3063d7ff73",
-    "ts": "2026-12-11T13:12:00.727Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
   }
 ]
