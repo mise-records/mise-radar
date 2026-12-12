@@ -1,5 +1,33 @@
 [
   {
+    "id": "85aa6f99-caa9-2cf5-339c-cab257dd7d19",
+    "ts": "2026-12-12T06:17:49.712Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Les Olympiques"
+  },
+  {
+    "id": "faa8079a-ca09-2cea-e4f9-5ec856ebf160",
+    "ts": "2026-12-12T06:17:39.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "c2a238cf-9882-87f5-7f72-8b10d104e91a",
+    "ts": "2026-12-12T06:15:38.687Z",
+    "ch": "influencefranco",
+    "artists": "Zinera",
+    "title": "Mc Laren"
+  },
+  {
+    "id": "5900f315-843d-9e75-3d98-5c95e4b4ec42",
+    "ts": "2026-12-12T06:14:32.607Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "Drapeau noir"
+  },
+  {
     "id": "8dd55d5e-c6d4-f614-657e-cdd6d77ff8a6",
     "ts": "2026-12-12T06:13:32.789Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Olivier Bergeron & Rick Pagano",
     "title": "Avant de partir"
-  },
-  {
-    "id": "c70b7180-8e72-4190-4dd9-615f013e40f7",
-    "ts": "2026-12-11T11:28:55.218Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "f1e86d2a-def8-7054-c774-0a06412d1801",
-    "ts": "2026-12-11T11:25:56.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "74c33ff6-957f-9723-006e-9222cdce149c",
-    "ts": "2026-12-11T11:25:40.029Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "1c7c7f8b-d37f-c763-cbd0-a573c567100b",
-    "ts": "2026-12-11T11:25:30.541Z",
-    "ch": "attitudefranco",
-    "artists": "Carla Chanelle",
-    "title": "26.06"
   }
 ]
