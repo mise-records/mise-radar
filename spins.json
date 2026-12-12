@@ -1,5 +1,40 @@
 [
   {
+    "id": "4ee2c855-a360-73a6-4964-b4c9e1b373c0",
+    "ts": "2026-12-12T18:59:12.025Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "d783ed38-5ce8-685a-eab1-7b18721c0664",
+    "ts": "2026-12-12T18:59:00.447Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "8a437e27-14e2-dd97-a658-1eb9494c3f6c",
+    "ts": "2026-12-12T18:57:24.090Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "a2c30eb1-84a5-08e7-3047-0fb4d6927063",
+    "ts": "2026-12-12T18:56:25.271Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "0692e598-4ca6-86dc-f305-d38307622dbe",
+    "ts": "2026-12-12T18:56:05.463Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
     "id": "6c8706f0-be85-8f3b-d9d2-a494917adb5a",
     "ts": "2026-12-12T18:53:47.593Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Ayoye (1978)"
-  },
-  {
-    "id": "e4783270-cbfe-5117-631c-c03d321d0c28",
-    "ts": "2026-12-12T00:24:08.484Z",
-    "ch": "attitudefranco",
-    "artists": "Chats Sauvages",
-    "title": "Marjo a propos de"
-  },
-  {
-    "id": "8aa068f0-f8a7-cf1f-386d-a2a363f4fe76",
-    "ts": "2026-12-12T00:21:56.925Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "e430e0ae-108a-f46f-b6ec-6867882447c9",
-    "ts": "2026-12-12T00:21:12.968Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "807cb339-e19c-3e49-5389-79776989f4f2",
-    "ts": "2026-12-12T00:20:29.761Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
-  },
-  {
-    "id": "8f161b99-3796-e207-c986-177efd97135f",
-    "ts": "2026-12-12T00:19:24.098Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
   }
 ]
