@@ -1,5 +1,47 @@
 [
   {
+    "id": "06459295-6e03-100f-5615-3381555dfb11",
+    "ts": "2026-12-12T14:14:17.916Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
+    "id": "c8ec87cd-7074-3fd3-4843-85720d946d98",
+    "ts": "2026-12-12T14:14:13.116Z",
+    "ch": "attitudefranco",
+    "artists": "Thomas Fersen",
+    "title": "Au café de la paix (1995)"
+  },
+  {
+    "id": "0ed861cb-da36-ef72-b44b-a9ba5ab6420b",
+    "ts": "2026-12-12T14:12:58.502Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "35a30bc8-43aa-0a75-942f-d4cfd3959d1a",
+    "ts": "2026-12-12T14:11:25.881Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "997f905f-87a9-5415-d81b-7e99f745752e",
+    "ts": "2026-12-12T14:10:32.104Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "9b24376d-a9b1-6a9f-be58-3d0d86056913",
+    "ts": "2026-12-12T14:09:42.757Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Il y a tant a faire (2016)"
+  },
+  {
     "id": "c384857e-1635-f14d-5791-4b0479d3639c",
     "ts": "2026-12-12T14:08:38.189Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "6363975b-a2d9-f438-76e2-8d9b5c953f2c",
-    "ts": "2026-12-11T19:30:37.724Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "b3378ad7-e763-74de-a4f2-6cd1736d68f5",
-    "ts": "2026-12-11T19:29:30.299Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "00ee37b8-8343-e0d1-7b67-d79f65c8635d",
-    "ts": "2026-12-11T19:27:35.308Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "22ab8d4a-3c16-bf1e-be23-c52ad0999f97",
-    "ts": "2026-12-11T19:26:18.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "89b3600e-d341-7b8a-7861-58c10c5544bc",
-    "ts": "2026-12-11T19:25:10.410Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "caf1eb52-7d31-a7fd-efcb-164a1ce73788",
-    "ts": "2026-12-11T19:23:59.251Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
   }
 ]
