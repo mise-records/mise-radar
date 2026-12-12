@@ -1,5 +1,26 @@
 [
   {
+    "id": "1f183a73-d7e6-0465-8190-eb84afa60186",
+    "ts": "2026-12-12T04:41:36.144Z",
+    "ch": "influencefranco",
+    "artists": "CTR",
+    "title": "Santorini"
+  },
+  {
+    "id": "80e5aea7-1abc-ee3f-e1e3-53ad7a32392e",
+    "ts": "2026-12-12T04:41:28.858Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "e726f418-9585-b271-27bf-ddc5aa4f6780",
+    "ts": "2026-12-12T04:41:15.399Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
     "id": "afdb2eae-1945-8485-d32e-fccaf3075958",
     "ts": "2026-12-12T04:38:52.259Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Vol a l'etalage"
-  },
-  {
-    "id": "bb9387fe-9c4d-98f7-3eff-bcfd045c7af7",
-    "ts": "2026-12-11T09:46:46.396Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
-  },
-  {
-    "id": "ffd4120f-b4b9-1672-f838-79a74062aafd",
-    "ts": "2026-12-11T09:45:47.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "367739f4-b6b7-f1c4-69cd-e18a458a8278",
-    "ts": "2026-12-11T09:45:28.005Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
   }
 ]
