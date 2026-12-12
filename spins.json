@@ -1,5 +1,33 @@
 [
   {
+    "id": "6dc0b183-4d53-0b6d-d18d-e7b340b93b8f",
+    "ts": "2026-12-12T19:27:16.413Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "414d7f89-fd7d-3b1a-df49-81e5dc126074",
+    "ts": "2026-12-12T19:27:11.611Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "1d9b375d-d584-14f2-5b17-6bbd94117778",
+    "ts": "2026-12-12T19:26:25.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "f8dec759-53de-39f7-f890-10c0b2cde4b0",
+    "ts": "2026-12-12T19:24:16.450Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
     "id": "b00b63ba-1782-37aa-22a6-4acd058ec628",
     "ts": "2026-12-12T19:23:21.830Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia",
     "title": "Grand Frere (feat. Jay Scott)"
-  },
-  {
-    "id": "c7b0ea15-ce83-a881-3995-5c5ffa337ad3",
-    "ts": "2026-12-12T00:53:17.453Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "7f87d6af-3d09-1104-418f-f763beb12af0",
-    "ts": "2026-12-12T00:52:45.363Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "0e998a45-53a3-bfd0-c663-638b8c768a8a",
-    "ts": "2026-12-12T00:52:40.745Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "C'est comme ça"
-  },
-  {
-    "id": "d6077584-f63b-89cc-6d64-a49baadf5db1",
-    "ts": "2026-12-12T00:49:55.678Z",
-    "ch": "attitudefranco",
-    "artists": "Mimi O'Bonsawin",
-    "title": "Elle danse (Boogát remix)"
   }
 ]
