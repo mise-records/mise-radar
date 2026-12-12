@@ -1,5 +1,12 @@
 [
   {
+    "id": "737b8319-517d-42ee-341f-3dbefe49ab6a",
+    "ts": "2026-12-12T15:00:02.479Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "Bla bla bla"
+  },
+  {
     "id": "718900bc-7fbc-428f-c3db-817b814a0d96",
     "ts": "2026-12-12T14:58:40.721Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur De Pirate",
     "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "ad90f369-c35a-4763-eb5b-2379f02cf0dd",
-    "ts": "2026-12-11T20:16:43.900Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
   }
 ]
