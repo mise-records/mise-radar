@@ -1,5 +1,40 @@
 [
   {
+    "id": "86b63d24-d1ef-1251-8745-b78233af8986",
+    "ts": "2026-12-12T14:33:37.626Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "c89e0ac9-92fa-6f84-7cf0-333659c5364c",
+    "ts": "2026-12-12T14:33:03.975Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "1e730aab-798c-372b-a141-efaafb8f0b95",
+    "ts": "2026-12-12T14:32:07.786Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "e4bc6670-e4f6-8be9-431f-5c11be34e869",
+    "ts": "2026-12-12T14:30:28.902Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "ac77cdf9-1259-4daf-2751-168debbf6cac",
+    "ts": "2026-12-12T14:29:12.244Z",
+    "ch": "attitudefranco",
+    "artists": "Djou",
+    "title": "Immobile"
+  },
+  {
     "id": "bdb616af-244a-212d-b772-526c31de0034",
     "ts": "2026-12-12T14:28:25.435Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plastic Bertrand",
     "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "86f83336-2e02-e520-19a7-1f4bee591da9",
-    "ts": "2026-12-11T19:51:50.291Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "30a37a0b-dab5-f97e-5ce0-b584d09ecca5",
-    "ts": "2026-12-11T19:50:03.922Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "4cd27797-8efb-57e2-ba20-7d0f0c8d9794",
-    "ts": "2026-12-11T19:48:44.391Z",
-    "ch": "lestubesfranco",
-    "artists": "Accrophone",
-    "title": "Coin de paradis (2005)"
-  },
-  {
-    "id": "531c8bd9-814e-2da4-6049-de8eb0660857",
-    "ts": "2026-12-11T19:46:15.971Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "e06704a4-b069-b32f-cfb9-f6df2f30998b",
-    "ts": "2026-12-11T19:45:33.437Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
   }
 ]
