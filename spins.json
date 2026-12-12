@@ -1,5 +1,26 @@
 [
   {
+    "id": "712211fd-d8e6-ede5-bc4f-d322b01833b4",
+    "ts": "2026-12-12T12:23:20.849Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "c18e8da9-4799-992a-2dc2-f77aa4ce32fb",
+    "ts": "2026-12-12T12:22:14.336Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "ef421e2c-86d7-42d3-be30-fe61bbdcba07",
+    "ts": "2026-12-12T12:21:36.511Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Loin d'ici (2004)"
+  },
+  {
     "id": "22664988-1983-c0c4-ca1f-0464f385e825",
     "ts": "2026-12-12T12:20:12.860Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Zarra",
     "title": "Diva"
-  },
-  {
-    "id": "05a830e8-13b5-9bf9-5e2d-5ffbd21e7ac4",
-    "ts": "2026-12-11T17:39:01.844Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "5a845591-6bd6-bdb1-209e-9158b098548b",
-    "ts": "2026-12-11T17:37:19.401Z",
-    "ch": "attitudefranco",
-    "artists": "Elliot Maginot",
-    "title": "Marie-Noël"
-  },
-  {
-    "id": "90131b3d-312d-1184-d275-195fd4473b9e",
-    "ts": "2026-12-11T17:36:43.792Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott, Raccoon",
-    "title": "Moi Qu'on Regarde"
   }
 ]
