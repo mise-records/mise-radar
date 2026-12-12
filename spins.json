@@ -1,5 +1,26 @@
 [
   {
+    "id": "0ffcd505-2975-79e4-0722-4f37c832f76e",
+    "ts": "2026-12-12T10:21:55.801Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "d0f8b6cd-2117-3149-78e4-baa0f902a922",
+    "ts": "2026-12-12T10:21:32.572Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck & DJ Manifest",
+    "title": "Seulement au mic (2024 Remastered)"
+  },
+  {
+    "id": "9894aa68-a0eb-4b3d-add0-21e0ce0fee22",
+    "ts": "2026-12-12T10:21:24.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lalonde",
+    "title": "Attention la vie est courte (1970)"
+  },
+  {
     "id": "39777692-0191-f41c-6618-d51031fe9798",
     "ts": "2026-12-12T10:18:36.139Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Les chemins de verre (2010)"
-  },
-  {
-    "id": "6540026c-af50-3d65-8297-8dcb36df3835",
-    "ts": "2026-12-11T15:38:18.037Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "7566906c-6697-a15f-3762-c64f5beb9422",
-    "ts": "2026-12-11T15:37:57.034Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "91717c43-9c22-5c73-1fab-1f23504de636",
-    "ts": "2026-12-11T15:37:02.044Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
