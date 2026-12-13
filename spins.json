@@ -1,5 +1,12 @@
 [
   {
+    "id": "b43495e5-0cf8-1d8d-14a6-09a1e43bfb76",
+    "ts": "2026-12-13T00:25:20.621Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
     "id": "d0eff486-f157-0aa8-cb37-ee27989db819",
     "ts": "2026-12-13T00:23:00.330Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeGlobe",
     "title": "Juste comme ca"
-  },
-  {
-    "id": "3e689479-5247-cd78-fc6b-d3660cc8d4c7",
-    "ts": "2026-12-12T05:41:50.404Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
   }
 ]
