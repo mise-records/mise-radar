@@ -1,5 +1,33 @@
 [
   {
+    "id": "e1a9ae4d-52cc-b61d-d1a3-dfe0da015035",
+    "ts": "2026-12-13T05:48:18.715Z",
+    "ch": "attitudefranco",
+    "artists": "Les Ordures Ioniques",
+    "title": "Ma tribune"
+  },
+  {
+    "id": "c20c1a38-f9a5-d12a-7e99-68a4dd6cc287",
+    "ts": "2026-12-13T05:47:33.299Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "4ace8826-f31c-3949-6e41-db0da003de68",
+    "ts": "2026-12-13T05:45:52.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "e6b64705-b760-9730-81ae-9d88023e97ad",
+    "ts": "2026-12-13T05:45:42.028Z",
+    "ch": "attitudefranco",
+    "artists": "Madiba King",
+    "title": "Territoire"
+  },
+  {
     "id": "45b4e38b-8a70-f705-d462-c59ea23f9708",
     "ts": "2026-12-13T05:44:08.758Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Boule Noire",
     "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "be82e0ac-58fd-00b5-32ab-3a87481166da",
-    "ts": "2026-12-12T11:04:42.825Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "3bcfe864-a2f1-f4cc-3a8a-5f3a97abc887",
-    "ts": "2026-12-12T11:03:29.564Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "fa1d14ab-762b-cef9-3b2c-5810a8b282a5",
-    "ts": "2026-12-12T11:03:19.770Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "bcd25c40-78ee-6d40-d4c5-043d4b8185df",
-    "ts": "2026-12-12T11:01:25.071Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
   }
 ]
