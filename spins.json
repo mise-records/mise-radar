@@ -1,5 +1,40 @@
 [
   {
+    "id": "aa32f8f8-5b3e-d5b0-4223-37dcb0e82508",
+    "ts": "2026-12-13T13:33:19.417Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "1f83c0d8-c5bc-9ac8-609c-cc603e6c37b5",
+    "ts": "2026-12-13T13:33:17.210Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
+    "id": "41ee933b-4b70-cca5-a2e1-bd38bd1b37d5",
+    "ts": "2026-12-13T13:31:36.474Z",
+    "ch": "attitudefranco",
+    "artists": "Tire le coyote",
+    "title": "Dynastie"
+  },
+  {
+    "id": "12b8bbcd-40c1-dc52-2fee-579100e385d6",
+    "ts": "2026-12-13T13:30:59.689Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "The frog song (1976)"
+  },
+  {
+    "id": "9c02ec5b-abb5-6636-1184-0bdd2e9c0589",
+    "ts": "2026-12-13T13:30:22.473Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
     "id": "85c211b9-cce2-623a-d2a8-26791dbe6db3",
     "ts": "2026-12-13T13:28:46.478Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Blanc Dehors",
     "title": "Parachute"
-  },
-  {
-    "id": "8a437e27-14e2-dd97-a658-1eb9494c3f6c",
-    "ts": "2026-12-12T18:57:24.090Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "a2c30eb1-84a5-08e7-3047-0fb4d6927063",
-    "ts": "2026-12-12T18:56:25.271Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "0692e598-4ca6-86dc-f305-d38307622dbe",
-    "ts": "2026-12-12T18:56:05.463Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "6c8706f0-be85-8f3b-d9d2-a494917adb5a",
-    "ts": "2026-12-12T18:53:47.593Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "bca740a9-5d52-3345-002e-c1c146f2e4af",
-    "ts": "2026-12-12T18:52:54.668Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
   }
 ]
