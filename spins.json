@@ -1,5 +1,26 @@
 [
   {
+    "id": "090b8a98-fcbe-68fb-e162-f0dd34347600",
+    "ts": "2026-12-13T05:17:25.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "4382dc0e-db8d-40ee-8420-c5a9274f66dd",
+    "ts": "2026-12-13T05:16:51.615Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "9e9608f9-036c-7cff-2f78-60ffc0769aa2",
+    "ts": "2026-12-13T05:16:34.760Z",
+    "ch": "attitudefranco",
+    "artists": "La Quête",
+    "title": "Dans ton piège"
+  },
+  {
     "id": "906aa392-0a65-0585-d855-c2af73052026",
     "ts": "2026-12-13T05:14:17.098Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "91f27170-7152-cd1e-f1ce-809be61befa3",
-    "ts": "2026-12-12T10:33:38.927Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
-  },
-  {
-    "id": "7a31d3b5-ae85-276c-a833-da74840d89d7",
-    "ts": "2026-12-12T10:33:14.126Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel et je m'en fous"
-  },
-  {
-    "id": "216c03a7-6757-03bc-1650-03291ac9aba2",
-    "ts": "2026-12-12T10:31:30.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Ben L'Oncle Soul",
-    "title": "Petite soeur (2010)"
   }
 ]
