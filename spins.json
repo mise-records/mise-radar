@@ -1,5 +1,26 @@
 [
   {
+    "id": "64a448a5-bdc1-e2c5-8784-8c901dfe8162",
+    "ts": "2026-12-13T10:22:15.621Z",
+    "ch": "influencefranco",
+    "artists": "Noem",
+    "title": "SANS TOi"
+  },
+  {
+    "id": "044ddb48-cbf5-635b-69ce-c2b0b3376cb7",
+    "ts": "2026-12-13T10:21:16.470Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
+    "id": "3e9efbdc-bd85-b587-78c8-2571303d8593",
+    "ts": "2026-12-13T10:20:49.467Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "Le Feu"
+  },
+  {
     "id": "2a0ca4f7-9cb1-3392-af9c-d53bc393c8f8",
     "ts": "2026-12-13T10:18:16.821Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "MARIE NEIGES",
     "title": "Maintenant"
-  },
-  {
-    "id": "c8ddc067-56f6-a208-2f20-f30bc14c2b5d",
-    "ts": "2026-12-12T15:45:55.818Z",
-    "ch": "influencefranco",
-    "artists": "Jeycee",
-    "title": "RAR"
-  },
-  {
-    "id": "49293948-cccb-17e9-6423-9383b21a6125",
-    "ts": "2026-12-12T15:44:56.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Pour une histoire d'un soir (1987)"
-  },
-  {
-    "id": "0fef922f-5c5d-1401-ff8e-4793b1ddb434",
-    "ts": "2026-12-12T15:42:50.868Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "Mao Boy (Mix 2020) (2002)"
   }
 ]
