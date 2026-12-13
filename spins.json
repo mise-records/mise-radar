@@ -1,5 +1,33 @@
 [
   {
+    "id": "85c211b9-cce2-623a-d2a8-26791dbe6db3",
+    "ts": "2026-12-13T13:28:46.478Z",
+    "ch": "attitudefranco",
+    "artists": "Mitaine",
+    "title": "Béluga"
+  },
+  {
+    "id": "35229652-6220-e8f6-53d4-5bdd6b932402",
+    "ts": "2026-12-13T13:27:22.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "a2254533-b9cc-c57d-49bc-47dc8868e3b8",
+    "ts": "2026-12-13T13:26:53.292Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "61db5d4a-f5e3-7d6d-edfb-9c8bba8e3d7f",
+    "ts": "2026-12-13T13:25:53.091Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "On se demande"
+  },
+  {
     "id": "dcf525e8-e937-c0e6-f576-70c95db292df",
     "ts": "2026-12-13T13:23:21.978Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EL",
     "title": "Fais semblant"
-  },
-  {
-    "id": "d671069f-578d-ebff-f511-71c8c7b0e6e0",
-    "ts": "2026-12-12T18:51:50.063Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "7bdff314-888b-24ec-1db0-b5f9bfd5057d",
-    "ts": "2026-12-12T18:50:55.578Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "1594b3d5-6f24-05bc-0c54-41dd72e07386",
-    "ts": "2026-12-12T18:49:41.321Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "537afa51-74e0-ad17-1dad-fe1043f9bef4",
-    "ts": "2026-12-12T18:48:12.136Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
   }
 ]
