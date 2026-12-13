@@ -1,5 +1,33 @@
 [
   {
+    "id": "80861ad6-f21d-ca52-102d-61ee477deff3",
+    "ts": "2026-12-13T09:37:17.808Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Annick Lépine",
+    "title": "Noel Noel"
+  },
+  {
+    "id": "48e20af3-a1a4-368c-e0d9-a1a6fe69958a",
+    "ts": "2026-12-13T09:36:18.164Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "bb1fae32-b2d3-c69d-0474-07b4a9f0b029",
+    "ts": "2026-12-13T09:35:58.982Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "443cba0c-628d-7086-2bbd-73d22245b13c",
+    "ts": "2026-12-13T09:33:59.213Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
     "id": "f0878c0b-1b57-61c5-5d3d-f1947252b7f8",
     "ts": "2026-12-13T09:32:57.638Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "0db56108-92a4-cc02-c030-e5f7321ac6ee",
-    "ts": "2026-12-12T15:02:16.594Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "737b8319-517d-42ee-341f-3dbefe49ab6a",
-    "ts": "2026-12-12T15:00:02.479Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "Bla bla bla"
-  },
-  {
-    "id": "718900bc-7fbc-428f-c3db-817b814a0d96",
-    "ts": "2026-12-12T14:58:40.721Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "1332260e-a95e-a782-882e-506550d20e89",
-    "ts": "2026-12-12T14:57:55.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
   }
 ]
