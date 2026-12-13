@@ -1,5 +1,40 @@
 [
   {
+    "id": "7f51cdc0-ac15-c20f-6a56-5e4b1c26915e",
+    "ts": "2026-12-13T11:09:18.866Z",
+    "ch": "influencefranco",
+    "artists": "Clay & Friends",
+    "title": "Bouge ton thang"
+  },
+  {
+    "id": "cf950dff-e9ca-1560-e820-eacd2c5beacb",
+    "ts": "2026-12-13T11:08:08.308Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "aca6454c-8dec-ac17-f99c-d135e940834a",
+    "ts": "2026-12-13T11:07:52.269Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
+    "id": "4466bf40-b6a1-c786-3d59-6549a7c9b263",
+    "ts": "2026-12-13T11:06:04.419Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "365ad46f-e5c5-f4cd-855e-9892b5f23cd1",
+    "ts": "2026-12-13T11:04:55.614Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
     "id": "2d06384d-49b6-8320-0fe9-c80639df6805",
     "ts": "2026-12-13T11:03:53.228Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "8c81bb11-9d58-29b0-778c-9d501d5ad834",
-    "ts": "2026-12-12T16:32:00.710Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "17504809-02ad-d2da-1dc7-1cda812104af",
-    "ts": "2026-12-12T16:30:27.623Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
-  },
-  {
-    "id": "48e64eb1-6b5e-3d25-b414-68605c591782",
-    "ts": "2026-12-12T16:30:26.142Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "25ba0a57-6a59-6508-ad45-0bf141d51f70",
-    "ts": "2026-12-12T16:29:23.292Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les ferrofluides fleurs"
-  },
-  {
-    "id": "baa4ee09-545d-d029-9ceb-85363c20459d",
-    "ts": "2026-12-12T16:28:09.117Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
   }
 ]
