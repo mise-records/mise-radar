@@ -1,5 +1,40 @@
 [
   {
+    "id": "efb00704-164b-05d1-7be7-4997b4be8e76",
+    "ts": "2026-12-13T02:39:52.787Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
+    "id": "f1cd1b19-e27b-b205-5f95-e094c1b6cc26",
+    "ts": "2026-12-13T02:39:03.980Z",
+    "ch": "influencefranco",
+    "artists": "The River Sun",
+    "title": "Encore"
+  },
+  {
+    "id": "1d4d2d0e-2e21-12fa-1be9-2f89136354d0",
+    "ts": "2026-12-13T02:38:46.842Z",
+    "ch": "lestubesfranco",
+    "artists": "Camille",
+    "title": "Ta douleur (2005)"
+  },
+  {
+    "id": "4e5c1ef9-9447-5699-0943-2590c9a04569",
+    "ts": "2026-12-13T02:36:48.702Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "b2434f3c-6989-6b4e-d545-1beaa95d74f4",
+    "ts": "2026-12-13T02:34:43.512Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, Djely Tapa",
+    "title": "Wili"
+  },
+  {
     "id": "837e96a0-2790-8f19-d6de-52884f4e56fb",
     "ts": "2026-12-13T02:33:32.588Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "70298ee6-7011-72d9-83c8-52a727eebf83",
-    "ts": "2026-12-12T07:59:58.007Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "f5df304b-b36c-27c2-7eab-5741bc7888d2",
-    "ts": "2026-12-12T07:58:56.755Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "9fb81a4c-d024-f11b-3c06-743a5273eb00",
-    "ts": "2026-12-12T07:56:46.518Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
-  },
-  {
-    "id": "9a3ad6a5-ec31-e6bd-ecac-14862f8d27b4",
-    "ts": "2026-12-12T07:56:15.154Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "c2d1ab6e-efab-8f1b-c4ff-6aa10871f96b",
-    "ts": "2026-12-12T07:54:34.858Z",
-    "ch": "influencefranco",
-    "artists": "Bran Van 3000",
-    "title": "Forest (1998)"
   }
 ]
