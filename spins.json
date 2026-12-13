@@ -1,5 +1,47 @@
 [
   {
+    "id": "f9c9df7f-5786-d547-7477-273e50469190",
+    "ts": "2026-12-13T14:45:06.363Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
+    "id": "405f2691-9803-3ff7-0ac5-8d785d9caf4e",
+    "ts": "2026-12-13T14:44:44.749Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "72ac5059-46c3-1630-8260-5f75658e0334",
+    "ts": "2026-12-13T14:44:31.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "0e184ac4-b55e-773c-6e25-e011ee3e5350",
+    "ts": "2026-12-13T14:42:04.578Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "0a2002bb-4bb2-f119-5752-edcaec2e7dd1",
+    "ts": "2026-12-13T14:40:56.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
+    "id": "7d215937-884f-e0d5-1199-f00621f2b949",
+    "ts": "2026-12-13T14:40:36.199Z",
+    "ch": "attitudefranco",
+    "artists": "Ca Cloche De Noel",
+    "title": "Ton Retour Pour Noel"
+  },
+  {
     "id": "d2a0ecdd-2b3c-4dfa-f8b0-1477092fb31a",
     "ts": "2026-12-13T14:39:07.614Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sally Folk",
     "title": "Coup de foudre"
-  },
-  {
-    "id": "70a5cb85-9bbd-874f-adfb-fac1d0b061f6",
-    "ts": "2026-12-12T20:11:29.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "b5abcc0e-85f7-aed7-3299-19f5570d6cb9",
-    "ts": "2026-12-12T20:10:58.304Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "e2dac60b-79a1-9515-c6c1-8e5f8cb3c4f1",
-    "ts": "2026-12-12T20:10:32.302Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "c3b539c4-c4ce-0275-36ee-b06d439f758a",
-    "ts": "2026-12-12T20:07:29.486Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "ce54719e-b5d8-66d4-46f8-15a20299ab07",
-    "ts": "2026-12-12T20:07:28.698Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "cc0240c8-404e-e9b7-56b2-c3dddf0ce5c5",
-    "ts": "2026-12-12T20:07:19.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
   }
 ]
