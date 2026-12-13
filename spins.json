@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d393e1d-0a31-7cd8-778c-809d5f9eff92",
+    "ts": "2026-12-13T12:47:54.464Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "016314a4-6137-de15-5106-2ed35adc3a45",
+    "ts": "2026-12-13T12:47:06.189Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "040eb6a8-f5d6-30c6-b34c-e6fea976bfdf",
+    "ts": "2026-12-13T12:44:40.106Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
     "id": "28349352-d505-bfac-23c2-27005a7f1c06",
     "ts": "2026-12-13T12:43:44.433Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nino Ferrer",
     "title": "Le sud (1975)"
-  },
-  {
-    "id": "81105c13-fad1-93d6-8052-3057348e98de",
-    "ts": "2026-12-12T18:10:19.593Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "29001a02-3472-a1d8-2854-ffd193695bac",
-    "ts": "2026-12-12T18:08:14.556Z",
-    "ch": "attitudefranco",
-    "artists": "LNH",
-    "title": "MTL @ CBJ"
-  },
-  {
-    "id": "6151955a-8855-0037-8345-614f7ed394ec",
-    "ts": "2026-12-12T18:07:32.886Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
   }
 ]
