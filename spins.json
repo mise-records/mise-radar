@@ -1,5 +1,40 @@
 [
   {
+    "id": "68965b40-9e8d-0daf-846d-418cbd1370a1",
+    "ts": "2026-12-13T22:04:12.212Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "ce2a07ad-75ea-6642-54ad-83dfad9f51bd",
+    "ts": "2026-12-13T22:03:39.713Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "a36354a6-acc0-47c8-3901-a60493a75a7c",
+    "ts": "2026-12-13T22:01:15.298Z",
+    "ch": "lestubesfranco",
+    "artists": "Kaolin",
+    "title": "Partons vite (2006)"
+  },
+  {
+    "id": "86227f36-8620-718f-aff2-e7a94981476a",
+    "ts": "2026-12-13T22:01:06.415Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Tes Yeux Etincelles"
+  },
+  {
+    "id": "65af70d9-6049-982a-6b6e-a16bb8426d05",
+    "ts": "2026-12-13T22:01:00.528Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
     "id": "7fa161ae-afef-611d-54c6-fe368ce97f6a",
     "ts": "2026-12-13T21:57:45.945Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malajube",
     "title": "Le metronome (2004)"
-  },
-  {
-    "id": "f3b13eba-1c77-79fe-e381-f5d8bfb62cd1",
-    "ts": "2026-12-13T03:29:58.803Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "8dc39002-98a9-63c0-d809-f03e11b04743",
-    "ts": "2026-12-13T03:29:30.688Z",
-    "ch": "attitudefranco",
-    "artists": "Cobra Barbara",
-    "title": "Rien faire"
-  },
-  {
-    "id": "889acb0b-df56-b2d8-e4ac-25242ecece64",
-    "ts": "2026-12-13T03:29:15.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "f2a0addc-792a-6b4d-77a6-92ecdcdb6a0f",
-    "ts": "2026-12-13T03:26:30.963Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Capitaine"
-  },
-  {
-    "id": "090c79a3-e404-078c-7ef7-9af3a7ebe6d3",
-    "ts": "2026-12-13T03:26:09.457Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
   }
 ]
