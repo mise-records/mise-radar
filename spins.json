@@ -1,5 +1,47 @@
 [
   {
+    "id": "5f263001-8239-8fad-7e95-d5a0e38e46c6",
+    "ts": "2026-12-13T11:18:33.058Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Lit vert (1985)"
+  },
+  {
+    "id": "5ce3452d-6c3b-57d5-3665-266de8c43f6e",
+    "ts": "2026-12-13T11:17:55.017Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "9aee312b-4509-4af5-0592-284435baafc5",
+    "ts": "2026-12-13T11:17:32.400Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "d83befdd-02ef-c482-8504-797bda0d29b4",
+    "ts": "2026-12-13T11:15:25.165Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Lendemain"
+  },
+  {
+    "id": "d5ea7baa-1d7a-93ce-9f37-9d0e76c065ec",
+    "ts": "2026-12-13T11:15:20.523Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "d4d14670-d864-ef8f-53d4-afee5dfb00b0",
+    "ts": "2026-12-13T11:14:19.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
     "id": "71f2df2a-4faf-847f-6776-0561d28a7149",
     "ts": "2026-12-13T11:12:14.617Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Atach Tatuq Feat. Dee",
     "title": "Australie"
-  },
-  {
-    "id": "ba2731d7-bad5-fbba-d94e-ab6420fd6214",
-    "ts": "2026-12-12T16:41:35.523Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "95d2c7f0-3a23-c43c-6de2-e1d88f1b9be0",
-    "ts": "2026-12-12T16:40:01.491Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "248707ef-afb0-d659-72ee-db46beda6eb1",
-    "ts": "2026-12-12T16:38:31.547Z",
-    "ch": "attitudefranco",
-    "artists": "Nathalie Simard",
-    "title": "Marie-Noel"
-  },
-  {
-    "id": "f4586e99-cd25-1f5f-912e-26c3be5fc180",
-    "ts": "2026-12-12T16:37:30.095Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "41669b4c-29ec-3d3d-2fac-84ce0be4c82a",
-    "ts": "2026-12-12T16:37:13.706Z",
-    "ch": "lestubesfranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
-  },
-  {
-    "id": "e4acfbd0-36f3-eb4b-431d-2d7a83421c36",
-    "ts": "2026-12-12T16:36:20.189Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
   }
 ]
