@@ -1,5 +1,26 @@
 [
   {
+    "id": "12ac90d8-2be9-8adb-d3bb-0c858e0c8f34",
+    "ts": "2026-12-13T01:52:06.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "ab6ddc45-2077-6982-299e-28945f6bbd05",
+    "ts": "2026-12-13T01:51:53.186Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "LOVING YOU CAREFULLY (v.f.)"
+  },
+  {
+    "id": "5f3f17a5-236e-7ffd-4804-b5c01a3697a2",
+    "ts": "2026-12-13T01:51:26.977Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "b3d1cfbb-30ec-98b3-7e0c-77da97f172d4",
     "ts": "2026-12-13T01:49:39.510Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Lavoie",
     "title": "Tension attention (1984)"
-  },
-  {
-    "id": "9c2c6c24-61ef-b126-20d8-1eef2a8d857e",
-    "ts": "2026-12-12T07:09:47.680Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "1080ac98-3c21-7120-d0e8-3075a4839b9b",
-    "ts": "2026-12-12T07:09:18.772Z",
-    "ch": "lestubesfranco",
-    "artists": "Hubert Lenoir",
-    "title": "Fille de personne II (2018)"
-  },
-  {
-    "id": "ce1e0fd8-9e51-04b8-a7ce-78b5676cdfd4",
-    "ts": "2026-12-12T07:07:20.489Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Touchee-Coulee (R.E.)"
   }
 ]
