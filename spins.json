@@ -1,5 +1,26 @@
 [
   {
+    "id": "e0f68100-e096-016c-76f5-485e05b686c4",
+    "ts": "2026-12-13T10:32:27.345Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "4f717d0f-198a-ffe0-1ee5-0fec98a88b5d",
+    "ts": "2026-12-13T10:32:12.642Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Tomber a l'eau (2005)"
+  },
+  {
+    "id": "9745016f-2767-70a9-38f1-8ecfe3d3c62c",
+    "ts": "2026-12-13T10:31:22.472Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
     "id": "d07928c1-e4f6-c4c9-1bca-e26223e3e7e4",
     "ts": "2026-12-13T10:29:07.351Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "bacf5069-eebd-fb5d-807d-55061fd3cc09",
-    "ts": "2026-12-12T15:54:01.940Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "966e3ab6-4b2f-417d-0321-a38da7896d7e",
-    "ts": "2026-12-12T15:53:24.926Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "e77a9d7e-d848-f423-2ce5-72ac55dff32a",
-    "ts": "2026-12-12T15:53:20.810Z",
-    "ch": "influencefranco",
-    "artists": "PETiTOM",
-    "title": "Où aller"
   }
 ]
