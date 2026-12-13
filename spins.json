@@ -1,5 +1,26 @@
 [
   {
+    "id": "8f7bb4ab-44f3-7487-2d53-987132876997",
+    "ts": "2026-12-13T13:47:53.474Z",
+    "ch": "attitudefranco",
+    "artists": "Mel et Marie",
+    "title": "J'serai toujours la"
+  },
+  {
+    "id": "7cb265b3-fe2b-ef32-7afc-b96904cc7c0c",
+    "ts": "2026-12-13T13:46:56.077Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
+    "id": "2cb4ca5a-b0a7-9d61-adb2-4ef5fe5ffb1f",
+    "ts": "2026-12-13T13:46:45.021Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
     "id": "83d1a9ae-b5ff-a9ef-1eb6-4b61d2c382f1",
     "ts": "2026-12-13T13:44:52.459Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass Feat. Sarahmée, Souldia",
     "title": "Epitaphe"
-  },
-  {
-    "id": "6bf7f615-1496-061a-7b84-7831f15ea614",
-    "ts": "2026-12-12T19:12:18.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Hugues Aufray",
-    "title": "Hasta Luego (1973)"
-  },
-  {
-    "id": "72049ad3-5c33-e75e-2163-f4bc5a4fe25a",
-    "ts": "2026-12-12T19:10:20.283Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "186a480b-5807-ac12-a810-45d4465c6ab1",
-    "ts": "2026-12-12T19:10:17.557Z",
-    "ch": "influencefranco",
-    "artists": "STATZZ",
-    "title": "C'est ca qui est ca"
   }
 ]
