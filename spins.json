@@ -1,5 +1,33 @@
 [
   {
+    "id": "e7642f70-2616-eeb3-a852-119813f09112",
+    "ts": "2026-12-13T00:08:50.068Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "663658ef-af50-b040-ce76-725cef6729cc",
+    "ts": "2026-12-13T00:08:29.938Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "0150844e-51d9-a575-2255-ddbaa08a2070",
+    "ts": "2026-12-13T00:07:14.057Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "8bfa1b24-e366-df72-ed44-803f1c7f690f",
+    "ts": "2026-12-13T00:05:34.934Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "63ec795c-9cd1-68b9-dbb4-29d1b4528848",
     "ts": "2026-12-13T00:04:21.031Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Étienne Coppée",
     "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "afc0ba18-9a40-28dd-2b36-b10dfd11858e",
-    "ts": "2026-12-12T05:28:20.776Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "f46339f9-16f7-b1f1-9440-8191cc1eb075",
-    "ts": "2026-12-12T05:28:03.991Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "54e2f869-1ea7-a4dc-2f66-a7ae00ee755a",
-    "ts": "2026-12-12T05:27:31.385Z",
-    "ch": "attitudefranco",
-    "artists": "Exterio",
-    "title": "Whippet"
-  },
-  {
-    "id": "65a83199-dfa6-fc20-fc82-ff7e8fa6487c",
-    "ts": "2026-12-12T05:25:13.526Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
   }
 ]
