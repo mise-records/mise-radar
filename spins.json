@@ -1,5 +1,26 @@
 [
   {
+    "id": "97479f23-597f-70d4-081d-34d2c98e3ce5",
+    "ts": "2026-12-13T04:36:19.526Z",
+    "ch": "influencefranco",
+    "artists": "Racine",
+    "title": "La croisee des chemins"
+  },
+  {
+    "id": "6048e19a-a3f4-f3ca-714b-2e9c02433e33",
+    "ts": "2026-12-13T04:35:46.037Z",
+    "ch": "attitudefranco",
+    "artists": "BLEU REINE",
+    "title": "Cavalier Seul"
+  },
+  {
+    "id": "47fa462b-3215-b02f-8f5a-083e8ee9eb75",
+    "ts": "2026-12-13T04:35:15.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "ce984119-55f5-5375-0166-94597a629fc0",
     "ts": "2026-12-13T04:32:58.474Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Felix Leclerc",
     "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "cb578863-d358-35f2-d432-c025f78472aa",
-    "ts": "2026-12-12T09:55:39.175Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "378c322d-de9e-bdd5-f202-8858fd5906f6",
-    "ts": "2026-12-12T09:54:34.933Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "9505088e-c108-ee6f-3b58-0e5bee0b58b5",
-    "ts": "2026-12-12T09:54:23.168Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
   }
 ]
