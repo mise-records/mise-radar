@@ -1,5 +1,33 @@
 [
   {
+    "id": "92b531c9-d4bd-7661-bb93-a28a320d7045",
+    "ts": "2026-12-13T07:28:24.831Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "08b23537-47cf-18fb-a627-351df55e3755",
+    "ts": "2026-12-13T07:26:30.677Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "a19f8c98-560e-e4cd-9a1d-ec14b686a2fa",
+    "ts": "2026-12-13T07:26:00.714Z",
+    "ch": "influencefranco",
+    "artists": "Fleau Dicaprio",
+    "title": "Kess tu connais?"
+  },
+  {
+    "id": "bf546004-26dd-7310-ab5b-d655fb067ddc",
+    "ts": "2026-12-13T07:25:18.176Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "e726f120-5089-7da4-6399-b465c0cb035c",
     "ts": "2026-12-13T07:23:56.599Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "edab6546-ebf2-1941-86ea-5380a8e82727",
-    "ts": "2026-12-12T12:46:51.540Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "9217b9a9-6231-7617-ee73-f1fa1e070cb5",
-    "ts": "2026-12-12T12:46:29.279Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "add99968-b729-6428-2a62-35ca6d581eea",
-    "ts": "2026-12-12T12:43:56.257Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
-  },
-  {
-    "id": "f9ce820b-d231-faa7-a164-a67b740d2f3a",
-    "ts": "2026-12-12T12:43:28.736Z",
-    "ch": "attitudefranco",
-    "artists": "Helene Barbier",
-    "title": "Plastique Couch"
   }
 ]
