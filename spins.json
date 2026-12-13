@@ -1,5 +1,33 @@
 [
   {
+    "id": "837e96a0-2790-8f19-d6de-52884f4e56fb",
+    "ts": "2026-12-13T02:33:32.588Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "f8fcaadf-2240-2270-d923-ffaca0f72d4e",
+    "ts": "2026-12-13T02:33:32.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "ae7cf099-95c6-773b-e6f7-4de37a4c2a37",
+    "ts": "2026-12-13T02:31:43.668Z",
+    "ch": "influencefranco",
+    "artists": "MJE Cassettes",
+    "title": "Un mirage"
+  },
+  {
+    "id": "b18be1c8-0b9f-f514-3539-391c911a63a7",
+    "ts": "2026-12-13T02:30:52.252Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
     "id": "da4991e2-ccbf-35be-b75b-5452355950a0",
     "ts": "2026-12-13T02:29:29.059Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Bran Van 3000",
     "title": "Forest (1998)"
-  },
-  {
-    "id": "b50a3871-7414-8dc8-90a3-87c3172ed63c",
-    "ts": "2026-12-12T07:53:01.821Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "67970a08-dd0c-d844-83c5-b9689bf74dcc",
-    "ts": "2026-12-12T07:51:16.386Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Nouveau Monde"
-  },
-  {
-    "id": "8eae363f-7ba7-434e-d223-fc8a4f9af1e8",
-    "ts": "2026-12-12T07:51:10.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Andy (1986)"
-  },
-  {
-    "id": "535816e5-9a6c-27eb-69d9-a3061c2d9830",
-    "ts": "2026-12-12T07:50:02.015Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
   }
 ]
