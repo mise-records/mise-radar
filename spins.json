@@ -1,5 +1,33 @@
 [
   {
+    "id": "c1c05e12-3273-f256-493a-53611f5f3edd",
+    "ts": "2026-12-12T23:59:05.069Z",
+    "ch": "influencefranco",
+    "artists": "Valérie Clio",
+    "title": "Par million"
+  },
+  {
+    "id": "475185df-0264-e485-db6b-48a3a476c28d",
+    "ts": "2026-12-12T23:58:38.329Z",
+    "ch": "attitudefranco",
+    "artists": "Kabir Kouba",
+    "title": "Ahsonta (ft. Joanie Picard Legare)"
+  },
+  {
+    "id": "7bff50a7-9fbf-5394-4445-354ea7c431cc",
+    "ts": "2026-12-12T23:58:08.929Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Signe (avec Statzz)"
+  },
+  {
+    "id": "4a436c4d-7a56-54c3-2d05-b31c54006c8b",
+    "ts": "2026-12-12T23:55:48.901Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-pierre Arthur",
+    "title": "Miroir (feat. Mantisse)"
+  },
+  {
     "id": "047c78d0-3a73-c994-cf64-ff717eca9349",
     "ts": "2026-12-12T23:54:46.721Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Fievre",
     "title": "La marge"
-  },
-  {
-    "id": "da82cfd4-c39d-7574-b40e-a643ff81cc87",
-    "ts": "2026-12-12T05:20:07.643Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "Ça nous ressemble pas"
-  },
-  {
-    "id": "964722d0-1397-5a9a-0d61-9a2427bd5b78",
-    "ts": "2026-12-12T05:17:24.474Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Bouette"
-  },
-  {
-    "id": "66fb973c-9044-e6d1-c391-90f87fbde93f",
-    "ts": "2026-12-12T05:16:45.123Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "a479f0bc-0cd8-0579-042d-5a4d30ef7f92",
-    "ts": "2026-12-12T05:16:30.452Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
