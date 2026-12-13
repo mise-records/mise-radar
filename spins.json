@@ -1,5 +1,33 @@
 [
   {
+    "id": "d2d16c12-fadc-8fe8-7fe6-128f44182019",
+    "ts": "2026-12-13T20:23:31.861Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "a42933d7-a609-8dba-0edc-fd3f6b786d46",
+    "ts": "2026-12-13T20:23:12.928Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "7bf507bb-a0dc-fbe7-119e-f413931311a3",
+    "ts": "2026-12-13T20:21:26.622Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "f8e3120e-8bf3-1605-3d20-f9bf03a358b4",
+    "ts": "2026-12-13T20:20:12.396Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Rouler en août"
+  },
+  {
     "id": "f85fb4ba-04a6-a085-2178-77a22da2f392",
     "ts": "2026-12-13T20:17:39.191Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sissi",
     "title": "La nuit sera longue"
-  },
-  {
-    "id": "c3772866-c9fc-9d4d-cf8c-2677821c7f95",
-    "ts": "2026-12-13T01:54:12.898Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "12ac90d8-2be9-8adb-d3bb-0c858e0c8f34",
-    "ts": "2026-12-13T01:52:06.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "ab6ddc45-2077-6982-299e-28945f6bbd05",
-    "ts": "2026-12-13T01:51:53.186Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "LOVING YOU CAREFULLY (v.f.)"
-  },
-  {
-    "id": "5f3f17a5-236e-7ffd-4804-b5c01a3697a2",
-    "ts": "2026-12-13T01:51:26.977Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
   }
 ]
