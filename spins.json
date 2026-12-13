@@ -1,5 +1,26 @@
 [
   {
+    "id": "2bbf651e-5be3-4306-2569-49159ef828b6",
+    "ts": "2026-12-13T09:11:34.573Z",
+    "ch": "attitudefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "ad45246e-c7ed-72ec-b165-d8ee4a7d615f",
+    "ts": "2026-12-13T09:11:10.735Z",
+    "ch": "influencefranco",
+    "artists": "Charlene",
+    "title": "Fantomes"
+  },
+  {
+    "id": "cdb047ef-e74d-3b52-0a6b-bdd24cdf4a5a",
+    "ts": "2026-12-13T09:10:14.921Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "5e0c3ab5-d1bb-9c5f-8a0b-b24a85af1d4b",
     "ts": "2026-12-13T09:09:23.232Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bellerive",
     "title": "Decembre"
-  },
-  {
-    "id": "85611c3b-c645-33c8-fa52-1873d10f3d05",
-    "ts": "2026-12-12T14:35:12.991Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "86b63d24-d1ef-1251-8745-b78233af8986",
-    "ts": "2026-12-12T14:33:37.626Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "c89e0ac9-92fa-6f84-7cf0-333659c5364c",
-    "ts": "2026-12-12T14:33:03.975Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
   }
 ]
