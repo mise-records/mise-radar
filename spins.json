@@ -1,5 +1,33 @@
 [
   {
+    "id": "4a75d12e-e725-c6c1-1b41-aee0535138a2",
+    "ts": "2026-12-13T18:13:56.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "5aa75398-ca99-88db-317f-4c9829d329ea",
+    "ts": "2026-12-13T18:12:45.043Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
+    "id": "8955a412-7129-54ba-bc4b-75953bdd37ad",
+    "ts": "2026-12-13T18:12:00.174Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "4759f822-0791-d01b-dcdd-b7d178002326",
+    "ts": "2026-12-13T18:10:46.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
     "id": "3f8389f1-2b44-28a3-601b-9c5bb88dbf4b",
     "ts": "2026-12-13T18:09:36.748Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tove Lo & Stromae",
     "title": "des fleurs x stromae"
-  },
-  {
-    "id": "6f0e7712-0e32-4d3c-64de-5ed0c9ee3257",
-    "ts": "2026-12-12T23:40:49.174Z",
-    "ch": "attitudefranco",
-    "artists": "Charlie-Rose",
-    "title": "Echos"
-  },
-  {
-    "id": "591a8084-f9d2-dddc-3e89-4fffac045890",
-    "ts": "2026-12-12T23:40:42.938Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "f3803978-149d-99be-9bf1-4807429af539",
-    "ts": "2026-12-12T23:40:15.287Z",
-    "ch": "influencefranco",
-    "artists": "Rymz & Arpin Lepine",
-    "title": "Rien d'plus beau"
-  },
-  {
-    "id": "b54f2620-1a52-5b95-55e5-1b79bae83711",
-    "ts": "2026-12-12T23:37:08.542Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
