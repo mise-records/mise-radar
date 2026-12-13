@@ -1,5 +1,47 @@
 [
   {
+    "id": "6d48c5ef-cccc-7423-1c92-b551ed8c69b8",
+    "ts": "2026-12-13T23:49:33.475Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "a145b679-d4d0-ad16-67b3-3f7c0b49698a",
+    "ts": "2026-12-13T23:47:46.852Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "7cd226ff-1d00-36f6-0279-10a944b64472",
+    "ts": "2026-12-13T23:47:43.415Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "8167458b-36af-af8d-2939-6aea43113a26",
+    "ts": "2026-12-13T23:45:57.013Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "28aae207-0d37-c9c9-3f89-cb09c33a1b6c",
+    "ts": "2026-12-13T23:45:15.199Z",
+    "ch": "influencefranco",
+    "artists": "Les B.B.",
+    "title": "Voici le Père Noël"
+  },
+  {
+    "id": "707c3776-25b3-1950-91ee-784ecc9cbcd9",
+    "ts": "2026-12-13T23:43:46.812Z",
+    "ch": "attitudefranco",
+    "artists": "Sebastien Lacombe",
+    "title": "Satan est en maillot"
+  },
+  {
     "id": "07ba0aaf-bfdd-4f20-ac19-118b91386256",
     "ts": "2026-12-13T23:42:06.527Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Quête",
     "title": "Dans ton piège"
-  },
-  {
-    "id": "906aa392-0a65-0585-d855-c2af73052026",
-    "ts": "2026-12-13T05:14:17.098Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & L'Aube",
-    "title": "Pas de cob"
-  },
-  {
-    "id": "afa9bb4a-da96-2292-0a13-84f2fe2e3c0c",
-    "ts": "2026-12-13T05:13:30.350Z",
-    "ch": "attitudefranco",
-    "artists": "Remi Chasse",
-    "title": "Phenomene Pheromonal"
-  },
-  {
-    "id": "4f31bdd8-1b19-d7e5-70a1-a30130e019ea",
-    "ts": "2026-12-13T05:13:18.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "a5107223-e75b-c4ae-3333-bffafcb43ad5",
-    "ts": "2026-12-13T05:11:27.873Z",
-    "ch": "influencefranco",
-    "artists": "Täbi Yosha",
-    "title": "Red Flag [Version francaise]"
-  },
-  {
-    "id": "e93977c8-f5dc-7f71-8e3d-180ebca4fa03",
-    "ts": "2026-12-13T05:10:18.399Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Nightclub (Live chez Moune)"
-  },
-  {
-    "id": "88ca6c1a-a6c1-8ac7-48bf-48b8d1a635d8",
-    "ts": "2026-12-13T05:10:02.613Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Quitter ton ile (1982)"
   }
 ]
