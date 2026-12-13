@@ -1,5 +1,33 @@
 [
   {
+    "id": "d0eff486-f157-0aa8-cb37-ee27989db819",
+    "ts": "2026-12-13T00:23:00.330Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "1351a216-9a37-0080-9ee3-47f32a21215b",
+    "ts": "2026-12-13T00:22:36.828Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
+    "id": "1f76f301-6943-7904-8958-82ca4cd1cfc1",
+    "ts": "2026-12-13T00:21:39.781Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
+    "title": "100 raccourcis"
+  },
+  {
+    "id": "39bd2382-04bf-8c54-dc48-b851e8b47da1",
+    "ts": "2026-12-13T00:19:59.225Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Thomas",
+    "title": "PARATONNERRE"
+  },
+  {
     "id": "f0901ef7-1d9c-bc46-4122-b0bb1abeea96",
     "ts": "2026-12-13T00:19:03.935Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lous and The Yakuza",
     "title": "Dilemme"
-  },
-  {
-    "id": "2aa3b84a-f782-dba4-1ece-e3b169907da4",
-    "ts": "2026-12-12T05:41:43.977Z",
-    "ch": "attitudefranco",
-    "artists": "Major Lee",
-    "title": "Les Guerriers Du Dimanche"
-  },
-  {
-    "id": "7076ba86-a9bf-58a8-3b2b-b4bcf1d02d63",
-    "ts": "2026-12-12T05:41:39.201Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "d083e6fe-1f7f-3076-b50d-061a745f1467",
-    "ts": "2026-12-12T05:39:27.668Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute Des Autres",
-    "title": "Gaspé broue"
-  },
-  {
-    "id": "858a6f92-1f33-6ea4-62a7-299c4568f0da",
-    "ts": "2026-12-12T05:39:23.101Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
   }
 ]
