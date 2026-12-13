@@ -1,5 +1,33 @@
 [
   {
+    "id": "c4c9ec31-d869-2bf4-5716-cc63ae95158b",
+    "ts": "2026-12-13T05:28:39.931Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Barracuda"
+  },
+  {
+    "id": "5b3baadd-b445-8556-a95e-246af1700265",
+    "ts": "2026-12-13T05:28:10.973Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
+    "id": "54a45382-ba22-6ffe-8427-d1ce91552bbd",
+    "ts": "2026-12-13T05:25:59.557Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "da68b514-97ae-53a3-80ef-bfaff193e6eb",
+    "ts": "2026-12-13T05:25:14.708Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Hyppocrampe"
+  },
+  {
     "id": "12f429ad-d0ab-770b-1a47-071e6819a8b7",
     "ts": "2026-12-13T05:24:23.662Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "HarpeDiem",
     "title": "Comme ça"
-  },
-  {
-    "id": "56f7297f-e230-2f55-e692-511ff6dc7548",
-    "ts": "2026-12-12T10:44:01.144Z",
-    "ch": "attitudefranco",
-    "artists": "Bon Enfant",
-    "title": "Demande speciale"
-  },
-  {
-    "id": "2cc03fa0-5012-0363-5de5-036471753e13",
-    "ts": "2026-12-12T10:42:21.928Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Emmène-moi (2012)"
-  },
-  {
-    "id": "c8aa7349-c0ac-cf20-6354-699d7507a4c2",
-    "ts": "2026-12-12T10:41:26.996Z",
-    "ch": "influencefranco",
-    "artists": "Petite Amie",
-    "title": "Elektro"
-  },
-  {
-    "id": "640ea5fe-4ef6-9e10-b506-ccab8496c96f",
-    "ts": "2026-12-12T10:39:48.843Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
   }
 ]
