@@ -1,5 +1,40 @@
 [
   {
+    "id": "26e91dfd-c3b7-06bf-98cb-a304f05d8c32",
+    "ts": "2026-12-13T13:38:51.569Z",
+    "ch": "attitudefranco",
+    "artists": "Lauriane Morel",
+    "title": "Elegie Hivernale"
+  },
+  {
+    "id": "f07be143-d5c4-0863-c1a8-8c13bde4f4ba",
+    "ts": "2026-12-13T13:37:39.846Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "43d32825-c3ff-e04f-403e-5c3f537974e7",
+    "ts": "2026-12-13T13:36:37.805Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
+    "id": "0c191e9f-cdd3-5832-3493-998971293ed2",
+    "ts": "2026-12-13T13:35:20.038Z",
+    "ch": "influencefranco",
+    "artists": "Rowjay",
+    "title": "Kung Fu Margiela 2"
+  },
+  {
+    "id": "7209061d-077b-baf9-c7ce-573df8087464",
+    "ts": "2026-12-13T13:35:17.247Z",
+    "ch": "attitudefranco",
+    "artists": "Violette & Jordan",
+    "title": "On partira"
+  },
+  {
     "id": "aa32f8f8-5b3e-d5b0-4223-37dcb0e82508",
     "ts": "2026-12-13T13:33:19.417Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Essiambre",
     "title": "Piscine !"
-  },
-  {
-    "id": "a51dd767-95fe-64ec-5fe8-21df43167955",
-    "ts": "2026-12-12T19:02:49.509Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "93691c02-924c-5a48-caaa-5e5b2f888e48",
-    "ts": "2026-12-12T19:01:52.277Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "c1f41fc3-64a2-3276-3ea8-8e31b2741ba0",
-    "ts": "2026-12-12T19:00:38.854Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "4ee2c855-a360-73a6-4964-b4c9e1b373c0",
-    "ts": "2026-12-12T18:59:12.025Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "d783ed38-5ce8-685a-eab1-7b18721c0664",
-    "ts": "2026-12-12T18:59:00.447Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
   }
 ]
