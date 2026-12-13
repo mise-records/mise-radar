@@ -1,5 +1,26 @@
 [
   {
+    "id": "f0901ef7-1d9c-bc46-4122-b0bb1abeea96",
+    "ts": "2026-12-13T00:19:03.935Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Qc History X"
+  },
+  {
+    "id": "d4031045-6695-6b02-3324-db062b1a635f",
+    "ts": "2026-12-13T00:17:06.275Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "a8026007-d5c6-4cae-f4a6-e03a7d1372d1",
+    "ts": "2026-12-13T00:16:03.634Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Dufresne",
+    "title": "pauvre pomme"
+  },
+  {
     "id": "5c637a93-fe24-87df-c2ed-e5b40050a36c",
     "ts": "2026-12-13T00:14:47.977Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Hier encore (1964)"
-  },
-  {
-    "id": "785e44fe-cedb-40e1-c566-37174b04ce9f",
-    "ts": "2026-12-12T05:38:19.046Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "0479cd96-eb90-051a-4968-6fd1e9314d3f",
-    "ts": "2026-12-12T05:36:06.944Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "3f35b837-0eed-982b-df81-2743d426e20e",
-    "ts": "2026-12-12T05:35:32.971Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
   }
 ]
