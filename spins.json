@@ -1,10 +1,24 @@
 [
   {
+    "id": "cfde7294-f7e6-c608-203b-461d4b7950bc",
+    "ts": "2026-12-13T23:21:58.471Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
     "id": "3d81526f-f238-ba6d-32ba-ace17584bf06",
     "ts": "2026-12-13T23:19:22.808Z",
     "ch": "influencefranco",
     "artists": "Yvon Kreve",
     "title": "Le vet (2005)"
+  },
+  {
+    "id": "da3f9ccf-c2a3-59e0-29bf-91e1dbeb8ce9",
+    "ts": "2026-12-13T23:19:18.314Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
   },
   {
     "id": "b15c0d22-c5ce-faa3-5519-330e0d154d7f",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Ayoye (1978)"
-  },
-  {
-    "id": "c40f225e-9b9c-3e0e-3603-00ed8c042fce",
-    "ts": "2026-12-13T04:48:13.617Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "d82fb8e8-3914-96dd-de5f-cea2e6532dd5",
-    "ts": "2026-12-13T04:47:55.652Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "L'amour du troisieme couplet"
   }
 ]
