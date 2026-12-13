@@ -1,5 +1,33 @@
 [
   {
+    "id": "6a2de4c2-5282-2d1f-189b-d60b11171df2",
+    "ts": "2026-12-13T08:19:19.524Z",
+    "ch": "attitudefranco",
+    "artists": "Mykalle",
+    "title": "Lacrimosa (Mozart's Requiem)"
+  },
+  {
+    "id": "452cad2a-a534-0084-1f8d-94ad54e49e67",
+    "ts": "2026-12-13T08:18:54.556Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "dd96c8e4-ad0c-401a-0673-0adbcfb21477",
+    "ts": "2026-12-13T08:17:29.157Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "e43bbfa8-fe72-0dba-0812-80c7a074d8d2",
+    "ts": "2026-12-13T08:16:02.071Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
     "id": "aabadb69-8309-2d75-6993-50965eaf0dad",
     "ts": "2026-12-13T08:14:58.811Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Mai",
     "title": "Mentir (2007)"
-  },
-  {
-    "id": "4a2aeb48-14bf-367a-2eca-b6b333ef59f6",
-    "ts": "2026-12-12T13:38:31.823Z",
-    "ch": "influencefranco",
-    "artists": "Les BB",
-    "title": "J'ai vu maman embrasser (1993)"
-  },
-  {
-    "id": "33d1e6f9-a446-0e4c-eb52-54dfc9a5bd99",
-    "ts": "2026-12-12T13:36:48.766Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "6a965678-8ce5-524a-29fb-55f0ae6410b6",
-    "ts": "2026-12-12T13:35:16.480Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "01423547-7b85-a2b2-0ca1-a99a4b06da95",
-    "ts": "2026-12-12T13:35:03.955Z",
-    "ch": "attitudefranco",
-    "artists": "Ca Cloche De Noel",
-    "title": "Ton Retour Pour Noel"
   }
 ]
