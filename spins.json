@@ -1,5 +1,47 @@
 [
   {
+    "id": "f3b13eba-1c77-79fe-e381-f5d8bfb62cd1",
+    "ts": "2026-12-13T03:29:58.803Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "8dc39002-98a9-63c0-d809-f03e11b04743",
+    "ts": "2026-12-13T03:29:30.688Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Rien faire"
+  },
+  {
+    "id": "889acb0b-df56-b2d8-e4ac-25242ecece64",
+    "ts": "2026-12-13T03:29:15.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "f2a0addc-792a-6b4d-77a6-92ecdcdb6a0f",
+    "ts": "2026-12-13T03:26:30.963Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Capitaine"
+  },
+  {
+    "id": "090c79a3-e404-078c-7ef7-9af3a7ebe6d3",
+    "ts": "2026-12-13T03:26:09.457Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "e3fd9b79-6fa0-c316-05e2-5f539179d56f",
+    "ts": "2026-12-13T03:26:03.684Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Diaspo en Diapo"
+  },
+  {
     "id": "f00602cd-16f6-c233-753d-3794a44b3581",
     "ts": "2026-12-13T03:24:01.674Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Futon Zebre",
     "title": "La Raison"
-  },
-  {
-    "id": "481aece8-c669-6c99-e795-9f7808d4e1e7",
-    "ts": "2026-12-12T08:51:09.551Z",
-    "ch": "influencefranco",
-    "artists": "Jo & Lazy",
-    "title": "Incendiaire (feat. Chloe Doyon)"
-  },
-  {
-    "id": "2320eba8-c243-6267-efb9-7272df601f12",
-    "ts": "2026-12-12T08:50:24.774Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "559a2ae0-f003-840c-ce6e-ede79c946dfd",
-    "ts": "2026-12-12T08:49:42.504Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "37a14e5d-1421-9c8b-093a-13b8d3e98e7a",
-    "ts": "2026-12-12T08:48:31.409Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Whip It"
-  },
-  {
-    "id": "90044158-f0ab-083f-a94c-e59813dd31d8",
-    "ts": "2026-12-12T08:46:58.460Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Coup de foudre"
-  },
-  {
-    "id": "4b9c27fe-85ab-1481-7f8a-840ead283631",
-    "ts": "2026-12-12T08:46:06.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
