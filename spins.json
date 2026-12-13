@@ -1,5 +1,47 @@
 [
   {
+    "id": "83d1a9ae-b5ff-a9ef-1eb6-4b61d2c382f1",
+    "ts": "2026-12-13T13:44:52.459Z",
+    "ch": "attitudefranco",
+    "artists": "Jessica Charlie",
+    "title": "Nuages"
+  },
+  {
+    "id": "e12d0cdf-819d-ee01-fe64-2acfc3da5367",
+    "ts": "2026-12-13T13:44:06.892Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "d9890bfd-0a2b-89ed-b8a6-2ffa59f8fade",
+    "ts": "2026-12-13T13:42:21.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "23fdd50d-dd2e-dde3-6728-ab1c9ffc54d1",
+    "ts": "2026-12-13T13:41:52.845Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "A toi (35e anniversaire Remasterise) (1990)"
+  },
+  {
+    "id": "42065c22-626f-c84d-720a-814540d48729",
+    "ts": "2026-12-13T13:40:29.701Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "f48d3194-8453-2d80-ec71-c240c04a6074",
+    "ts": "2026-12-13T13:39:55.315Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
     "id": "26e91dfd-c3b7-06bf-98cb-a304f05d8c32",
     "ts": "2026-12-13T13:38:51.569Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "STATZZ",
     "title": "C'est ca qui est ca"
-  },
-  {
-    "id": "a4ac7d2c-0056-7622-342b-fc03f9f37cfc",
-    "ts": "2026-12-12T19:08:25.126Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "07e2f54d-2040-f5a2-1041-eef876fd9078",
-    "ts": "2026-12-12T19:08:09.254Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "ed5b1271-65fb-5273-959a-282556f4f801",
-    "ts": "2026-12-12T19:06:57.011Z",
-    "ch": "influencefranco",
-    "artists": "Corynne Charby",
-    "title": "Boule de flipper (1986)"
-  },
-  {
-    "id": "5ffe1a2f-c4af-a5e9-4a98-3eff4cebc5cf",
-    "ts": "2026-12-12T19:05:28.387Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "6fb0d6d5-880b-0d57-cb0e-f574fb7fc0ba",
-    "ts": "2026-12-12T19:04:24.635Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "19e4f932-3320-b0c3-8dae-177d53bde8b2",
-    "ts": "2026-12-12T19:03:05.325Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
