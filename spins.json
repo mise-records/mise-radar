@@ -1,5 +1,33 @@
 [
   {
+    "id": "dd2a16d2-818f-eb77-2909-5f9e4833adc9",
+    "ts": "2026-12-13T12:57:40.013Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "cfc06bfd-0007-1b1d-cbf8-560a564fc0e8",
+    "ts": "2026-12-13T12:56:55.297Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin & Zach Chico",
+    "title": "Good Time"
+  },
+  {
+    "id": "f1bc45be-6c30-4956-1e20-0f4467365373",
+    "ts": "2026-12-13T12:56:06.456Z",
+    "ch": "attitudefranco",
+    "artists": "Solipsisme",
+    "title": "Pareidolie"
+  },
+  {
+    "id": "0ff1d1a8-852d-4215-8681-25ea662f83b4",
+    "ts": "2026-12-13T12:54:38.719Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant XLV (1974)"
+  },
+  {
     "id": "4661b211-a587-cd8a-9dd5-717cbdcae5fb",
     "ts": "2026-12-13T12:53:47.804Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "48bfd1ff-3301-ae6c-1eca-8845e36646cd",
-    "ts": "2026-12-12T18:20:06.316Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "fd65dcea-e793-1abc-2273-48f14df7549c",
-    "ts": "2026-12-12T18:19:20.304Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "fb11898f-4e16-2c08-84d1-28741d31de3e",
-    "ts": "2026-12-12T18:18:44.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "68a9bb5b-44cc-dd65-5d50-c3e5c94ede82",
-    "ts": "2026-12-12T18:16:12.815Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "La Jungle Du Capital"
   }
 ]
