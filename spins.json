@@ -1,5 +1,40 @@
 [
   {
+    "id": "b1813ad5-5574-d5dc-44e4-8ab9c15a1976",
+    "ts": "2026-12-13T18:39:46.799Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "d9ffa20f-c5de-a749-4b5a-5fb0d86fad72",
+    "ts": "2026-12-13T18:39:18.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "65b3ae0c-1b24-33e7-0c22-538992b95f53",
+    "ts": "2026-12-13T18:37:26.112Z",
+    "ch": "influencefranco",
+    "artists": "Ms. Bella",
+    "title": "Neige & Noel"
+  },
+  {
+    "id": "cbdfbcc9-d1bf-eabe-aa76-9ff736caee75",
+    "ts": "2026-12-13T18:34:54.482Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "f437c9a8-3e46-a2e4-76eb-bb8dc329aa56",
+    "ts": "2026-12-13T18:34:32.656Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
     "id": "c7188d6e-6b4b-c202-c3d0-0e01eb2c1489",
     "ts": "2026-12-13T18:33:49.910Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "0150844e-51d9-a575-2255-ddbaa08a2070",
-    "ts": "2026-12-13T00:07:14.057Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "8bfa1b24-e366-df72-ed44-803f1c7f690f",
-    "ts": "2026-12-13T00:05:34.934Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "63ec795c-9cd1-68b9-dbb4-29d1b4528848",
-    "ts": "2026-12-13T00:04:21.031Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "e555b75d-6981-bb0d-99d6-4890412b8a4e",
-    "ts": "2026-12-13T00:03:53.386Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "add5e9be-9b15-da34-756a-c57e8ec26d04",
-    "ts": "2026-12-13T00:03:08.226Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
   }
 ]
