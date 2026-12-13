@@ -1,5 +1,26 @@
 [
   {
+    "id": "43974b8e-b68d-6faf-6051-042934868423",
+    "ts": "2026-12-13T11:33:09.149Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
+    "id": "d1f9186c-e725-4ea5-d3e8-e4a81f5f2e4b",
+    "ts": "2026-12-13T11:32:55.709Z",
+    "ch": "lestubesfranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "0f5ff899-38cb-72e9-a108-0a84ebcc2a28",
+    "ts": "2026-12-13T11:32:00.773Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
     "id": "858267fe-857e-3496-62bf-faea4a3a7965",
     "ts": "2026-12-13T11:29:53.929Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jace",
     "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "1db8ed13-f0ac-34d7-9218-8aa875f25d50",
-    "ts": "2026-12-12T16:57:41.799Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "dd1e481e-4ec9-fff1-66fc-cc8dca8ab520",
-    "ts": "2026-12-12T16:56:24.131Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "171d7641-af06-8987-fc2d-d7ecffe20985",
-    "ts": "2026-12-12T16:55:03.652Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
   }
 ]
