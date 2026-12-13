@@ -1,5 +1,40 @@
 [
   {
+    "id": "f445be7c-11b0-37f0-d706-d0696a8733c6",
+    "ts": "2026-12-13T10:39:38.596Z",
+    "ch": "attitudefranco",
+    "artists": "Glass Tiger, Andrea Lindsay",
+    "title": "Pour L'amour Du Monde"
+  },
+  {
+    "id": "4b25b977-f807-4965-00d1-5485a3746ac2",
+    "ts": "2026-12-13T10:37:45.148Z",
+    "ch": "influencefranco",
+    "artists": "Shreez x Peeda x Tizzo",
+    "title": "Pinata"
+  },
+  {
+    "id": "c0877a09-b4e5-e034-a131-ac68836d592e",
+    "ts": "2026-12-13T10:37:13.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "ecce3664-6c08-23d1-4783-4336d8eb4ce3",
+    "ts": "2026-12-13T10:36:59.238Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "bd1a94b0-f42f-4a01-850f-e4da5f99e350",
+    "ts": "2026-12-13T10:35:10.442Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
     "id": "e0f68100-e096-016c-76f5-485e05b686c4",
     "ts": "2026-12-13T10:32:27.345Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Damien Robitaille",
     "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "5c2e585a-dc84-78da-ebf1-3155be60f9bf",
-    "ts": "2026-12-12T16:01:06.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "78a5a1df-2e10-6e4c-10d3-698c5ec5c0db",
-    "ts": "2026-12-12T15:58:59.641Z",
-    "ch": "influencefranco",
-    "artists": "Pierre de Maere",
-    "title": "Enfant de"
-  },
-  {
-    "id": "60f70e93-d092-9ddb-c1f7-d9d8482f7d2f",
-    "ts": "2026-12-12T15:57:52.276Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "27d235eb-3368-68d2-c3d6-dcbd479bfc2f",
-    "ts": "2026-12-12T15:56:34.521Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
-  },
-  {
-    "id": "bb816733-fb1c-21db-6805-d67165f7ca66",
-    "ts": "2026-12-12T15:55:54.286Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
