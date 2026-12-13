@@ -1,5 +1,26 @@
 [
   {
+    "id": "bec97c36-e1da-ffcd-6e5b-ccb4dffae7f0",
+    "ts": "2026-12-13T20:26:07.213Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "638e3a43-e241-551b-ec9a-9a9abf46eddc",
+    "ts": "2026-12-13T20:25:43.769Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Niquay",
+    "title": "Nicto Kicko"
+  },
+  {
+    "id": "44c029f2-22b9-2add-9e92-9e63815519ff",
+    "ts": "2026-12-13T20:25:32.252Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "L'encre de tes yeux (1979)"
+  },
+  {
     "id": "d2d16c12-fadc-8fe8-7fe6-128f44182019",
     "ts": "2026-12-13T20:23:31.861Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lou-Adriane Cassidy",
     "title": "On n'arrête pas"
-  },
-  {
-    "id": "6b399f04-d42b-8efa-e619-34d1e7a3d053",
-    "ts": "2026-12-13T01:57:01.990Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Sur mon mind"
-  },
-  {
-    "id": "6df27ab6-ddbb-42a7-699e-24f6244d4e86",
-    "ts": "2026-12-13T01:55:28.752Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "513f657f-dad4-97a8-986e-b795693484f2",
-    "ts": "2026-12-13T01:54:41.953Z",
-    "ch": "influencefranco",
-    "artists": "Sissi",
-    "title": "La nuit sera longue"
   }
 ]
