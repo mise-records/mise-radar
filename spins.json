@@ -1,5 +1,47 @@
 [
   {
+    "id": "998d08b3-ef40-02b8-c10b-df4c3b0e7d44",
+    "ts": "2026-12-13T11:50:20.781Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
+    "id": "fa3d593e-f61b-4071-37d0-efef53ba0379",
+    "ts": "2026-12-13T11:48:53.651Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Fletcher",
+    "title": "À quoi on joue ?"
+  },
+  {
+    "id": "5863a5b0-63c1-3497-a886-a91e8abb82bd",
+    "ts": "2026-12-13T11:48:16.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "d8b8dac6-43f6-f4d7-0115-ce1e9ec67278",
+    "ts": "2026-12-13T11:47:07.428Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "f8adf22b-a2a4-1447-1ad6-fb77c9b831cb",
+    "ts": "2026-12-13T11:44:34.206Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "93205c04-128f-3e00-b85d-e6fe1dab30d5",
+    "ts": "2026-12-13T11:44:24.998Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "bce27b21-6613-877f-0f20-57e346de88d8",
     "ts": "2026-12-13T11:44:16.774Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Trans-X",
     "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "17ae08b2-e01c-a18e-ffcd-fdefd8f1e459",
-    "ts": "2026-12-12T17:12:29.374Z",
-    "ch": "attitudefranco",
-    "artists": "Mat Vezio",
-    "title": "Caroline"
-  },
-  {
-    "id": "c7b0c4c6-ea32-ae77-10ae-2128335a0707",
-    "ts": "2026-12-12T17:10:55.021Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "e7511cf8-1306-d79d-43bb-99800e394d5b",
-    "ts": "2026-12-12T17:10:19.162Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Classels",
-    "title": "Et maintenant (1966)"
-  },
-  {
-    "id": "c9ffd1c2-16ee-75b7-713d-9c84addb5fc4",
-    "ts": "2026-12-12T17:08:51.061Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "081dd0a9-9097-8b85-5ca3-bbfb95d6e36f",
-    "ts": "2026-12-12T17:08:16.295Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "805dcdef-1d65-d709-de34-0c0656755ece",
-    "ts": "2026-12-12T17:06:22.573Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
   }
 ]
