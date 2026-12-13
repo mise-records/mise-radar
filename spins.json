@@ -1,5 +1,40 @@
 [
   {
+    "id": "63ec795c-9cd1-68b9-dbb4-29d1b4528848",
+    "ts": "2026-12-13T00:04:21.031Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "e555b75d-6981-bb0d-99d6-4890412b8a4e",
+    "ts": "2026-12-13T00:03:53.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "add5e9be-9b15-da34-756a-c57e8ec26d04",
+    "ts": "2026-12-13T00:03:08.226Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "4c91b326-61c4-6134-6ff6-a3a7ea4c23b8",
+    "ts": "2026-12-13T00:01:55.794Z",
+    "ch": "influencefranco",
+    "artists": "Dual-IT",
+    "title": "Enweille"
+  },
+  {
+    "id": "501fad93-dd52-08bb-799d-430a39043c2f",
+    "ts": "2026-12-13T00:00:21.677Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "On es ne nu"
+  },
+  {
     "id": "c1c05e12-3273-f256-493a-53611f5f3edd",
     "ts": "2026-12-12T23:59:05.069Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "12f551da-5a6a-6386-a51a-3f9773aa40d5",
-    "ts": "2026-12-12T05:25:10.502Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Une derniere fois (1988)"
-  },
-  {
-    "id": "3e0c1ff2-11ae-1907-68d3-a462aa24f41c",
-    "ts": "2026-12-12T05:24:25.110Z",
-    "ch": "attitudefranco",
-    "artists": "Victime",
-    "title": "Fatigue"
-  },
-  {
-    "id": "6c2ef03a-bfb8-c259-9e3f-32be0dac309e",
-    "ts": "2026-12-12T05:22:48.929Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "11e0cb75-55a8-bc70-43b3-cc54c13196c8",
-    "ts": "2026-12-12T05:20:43.914Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "cc065bc6-abc8-c10d-f76e-c2e1aa02d1e7",
-    "ts": "2026-12-12T05:20:29.409Z",
-    "ch": "attitudefranco",
-    "artists": "La Fievre",
-    "title": "La marge"
   }
 ]
