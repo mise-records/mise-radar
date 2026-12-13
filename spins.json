@@ -1,5 +1,33 @@
 [
   {
+    "id": "54f14678-cfc7-e95f-d703-bc7ee3efe4d4",
+    "ts": "2026-12-13T19:34:01.630Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "4e19c2fe-8b39-848b-fc59-4c54124f5354",
+    "ts": "2026-12-13T19:32:00.990Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph",
+    "title": "Le Pere Nowell c't'un Quebecois"
+  },
+  {
+    "id": "aaf243e0-9763-fa35-5e3e-6bf0e2a796a1",
+    "ts": "2026-12-13T19:31:55.668Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "9d508885-7abe-c0aa-83cf-8be3128f6a68",
+    "ts": "2026-12-13T19:30:29.423Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & Boogat",
+    "title": "Grounded (feat. Dumis9ne I)"
+  },
+  {
     "id": "95c89efb-bbd8-93a2-3578-44f837ec1ced",
     "ts": "2026-12-13T19:29:18.473Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aiza",
     "title": "Kite"
-  },
-  {
-    "id": "49692b19-98e4-1556-c279-1e26e4785384",
-    "ts": "2026-12-13T01:01:51.492Z",
-    "ch": "attitudefranco",
-    "artists": "Les Deuxluxes",
-    "title": "La fille du Pere-Noel"
-  },
-  {
-    "id": "5fc3d420-72f9-ed4e-de5f-72b13ab3cf51",
-    "ts": "2026-12-13T01:01:39.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Denise Filiatrault",
-    "title": "Bleu ce ciel bleu"
-  },
-  {
-    "id": "e68d5f76-1d3a-75f9-9e4c-ef2ff5ca59a3",
-    "ts": "2026-12-13T01:00:16.288Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Lou"
-  },
-  {
-    "id": "8e4a8139-d2ef-fb94-831a-cf2a1d396d61",
-    "ts": "2026-12-13T00:59:01.048Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
   }
 ]
