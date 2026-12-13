@@ -1,5 +1,40 @@
 [
   {
+    "id": "71656883-47b6-1de2-dd11-7593088d7b63",
+    "ts": "2026-12-13T02:58:49.967Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Santorini"
+  },
+  {
+    "id": "3d263218-7679-4a8d-3c3b-0ea1b5f85e8b",
+    "ts": "2026-12-13T02:58:32.975Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "60298461-290d-6966-329a-b14309b3d40d",
+    "ts": "2026-12-13T02:56:43.666Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "Ovni"
+  },
+  {
+    "id": "0d9c8177-7bb2-345c-2611-d815b7782a9d",
+    "ts": "2026-12-13T02:56:15.749Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Tout pour plaire (radio edit)"
+  },
+  {
+    "id": "05de8cac-2b5c-c39f-bce1-577a353dfd34",
+    "ts": "2026-12-13T02:55:21.970Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "2a01dd93-48ad-58b0-af76-46eca36dfea3",
     "ts": "2026-12-13T02:53:34.884Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "b4e884e2-eccc-bfff-cf54-8d6ae5ec694d",
-    "ts": "2026-12-12T08:18:24.018Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "0164649f-ae2e-98dd-48b3-10349844fa6a",
-    "ts": "2026-12-12T08:18:08.594Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "c42fd242-d02e-237e-1526-d1ed83b59242",
-    "ts": "2026-12-12T08:16:03.259Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Hors du temps"
-  },
-  {
-    "id": "17c68305-06ea-cf86-a57d-72cbb500e303",
-    "ts": "2026-12-12T08:15:05.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "C'est pas perdu (1988)"
-  },
-  {
-    "id": "a0be81cf-808c-5acd-3569-560f7ab154dd",
-    "ts": "2026-12-12T08:14:51.921Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "L'amour, le danger"
   }
 ]
