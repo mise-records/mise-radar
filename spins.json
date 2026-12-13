@@ -1,5 +1,47 @@
 [
   {
+    "id": "a927d93b-e617-7226-e04a-987c4c315d0c",
+    "ts": "2026-12-13T17:29:53.170Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scøtt",
+    "title": "Buzzé"
+  },
+  {
+    "id": "f88da8a1-f850-fe85-8708-eedcf6aef86e",
+    "ts": "2026-12-13T17:27:15.608Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
+    "id": "0a7af91c-ab8b-4c0e-5ac0-1c0c056f0955",
+    "ts": "2026-12-13T17:27:03.154Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "9fa4e4cf-d3f5-7bd1-6765-c10b7c40badc",
+    "ts": "2026-12-13T17:26:32.112Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "2d47c973-6f59-57f8-852b-5ea79c5734ee",
+    "ts": "2026-12-13T17:24:15.338Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
+    "id": "f36ff10e-c86a-8107-14f4-c89c00310c8a",
+    "ts": "2026-12-13T17:24:01.594Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
     "id": "965923b9-056f-66fb-14d0-8f43ab321770",
     "ts": "2026-12-13T17:22:55.396Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fiori-Seguin",
     "title": "Viens danser (1978)"
-  },
-  {
-    "id": "c0c5a034-3647-11be-1cd5-ca2b01fb31e0",
-    "ts": "2026-12-12T22:58:44.191Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Le bon choix"
-  },
-  {
-    "id": "1ebef896-c809-6662-b091-7638b3bc1d75",
-    "ts": "2026-12-12T22:56:54.107Z",
-    "ch": "attitudefranco",
-    "artists": "Ti-Beat",
-    "title": "Parlez-moi de lui (feat. Marcie)"
-  },
-  {
-    "id": "7e5f6105-9e44-3c25-ef9e-717b99f8784b",
-    "ts": "2026-12-12T22:56:26.765Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "1bbacc6a-9fff-e585-4593-c42310c2491f",
-    "ts": "2026-12-12T22:55:19.483Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bonbon",
-    "title": "Ma soeur a moi"
-  },
-  {
-    "id": "6ef72685-427b-655c-986e-e6b7e58235ff",
-    "ts": "2026-12-12T22:54:05.700Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "d0ba98f0-838d-6976-8c1c-16da61c4f106",
-    "ts": "2026-12-12T22:52:51.056Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "Je veux jouer"
   }
 ]
