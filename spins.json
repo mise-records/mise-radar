@@ -1,5 +1,33 @@
 [
   {
+    "id": "74ffb7dc-f7a6-b7f3-85e1-30f5503263e2",
+    "ts": "2026-12-13T10:43:55.737Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "aaafe540-eaf7-b38b-7c5e-1a46b8b4dd03",
+    "ts": "2026-12-13T10:43:23.667Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "e743e598-23ca-1256-f0ad-c191fb5370d9",
+    "ts": "2026-12-13T10:41:15.571Z",
+    "ch": "influencefranco",
+    "artists": "Thea",
+    "title": "BBY ME LAISSE PAS"
+  },
+  {
+    "id": "ab97596f-826f-a4c6-498b-ceefe654fa82",
+    "ts": "2026-12-13T10:40:39.263Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "f445be7c-11b0-37f0-d706-d0696a8733c6",
     "ts": "2026-12-13T10:39:38.596Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Mon baby"
-  },
-  {
-    "id": "cfdbd79b-ed8b-92d3-465b-5fcc532b8bd5",
-    "ts": "2026-12-12T16:04:23.569Z",
-    "ch": "lestubesfranco",
-    "artists": "Gaston Mandeville",
-    "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "fe362500-abb1-4f17-969d-0bbf77c25a8d",
-    "ts": "2026-12-12T16:04:15.228Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "80ca6b02-3d70-0e09-4dd7-dd339a1d22a9",
-    "ts": "2026-12-12T16:02:23.273Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "69aff95a-690f-0d12-b4cc-3bd14c2f2dff",
-    "ts": "2026-12-12T16:01:30.746Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
   }
 ]
