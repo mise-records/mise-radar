@@ -1,5 +1,26 @@
 [
   {
+    "id": "6005a5d8-bd91-450a-d5af-f79f1cfac592",
+    "ts": "2026-12-13T15:17:28.631Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "L’ironie du sort"
+  },
+  {
+    "id": "e2d20d86-ef82-e764-d99f-8145b2ba808b",
+    "ts": "2026-12-13T15:17:13.763Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "8ed023ab-767c-3752-b707-2f1bfb5ec6b0",
+    "ts": "2026-12-13T15:16:06.339Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Cacher l'hiver"
+  },
+  {
     "id": "47609f11-c462-a96e-820e-f53ada048cda",
     "ts": "2026-12-13T15:13:50.378Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Hipshot",
     "title": "Encore et encore"
-  },
-  {
-    "id": "f6152fea-b532-cc19-622e-0795e9b5808a",
-    "ts": "2026-12-12T20:43:56.602Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "e320525f-bc06-9e04-af20-92aa6632ed61",
-    "ts": "2026-12-12T20:42:23.581Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "9d51df87-cf6c-1137-db7c-9494e113d61b",
-    "ts": "2026-12-12T20:41:41.750Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
   }
 ]
