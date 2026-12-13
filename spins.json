@@ -1,5 +1,33 @@
 [
   {
+    "id": "c91b9ece-d132-baba-8e93-f691178e45e9",
+    "ts": "2026-12-13T19:13:48.158Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
+    "id": "9db3eee1-2dbc-4d02-1507-a4785344c57b",
+    "ts": "2026-12-13T19:11:46.821Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "ede1af71-74ee-1339-4a7d-761bd4eb6e3d",
+    "ts": "2026-12-13T19:11:26.259Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "bc752399-9db4-ec97-ad77-0bfd131a4fd2",
+    "ts": "2026-12-13T19:10:22.545Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
     "id": "31852c1b-cc9e-30cb-b2f2-29c2f31bd3ba",
     "ts": "2026-12-13T19:09:35.427Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ludovick Bourgeois",
     "title": "Jamais s'oublier"
-  },
-  {
-    "id": "e0930e48-33b7-112f-d65a-9cfd88425eca",
-    "ts": "2026-12-13T00:42:04.737Z",
-    "ch": "attitudefranco",
-    "artists": "Fyore",
-    "title": "FYORE"
-  },
-  {
-    "id": "a1e9b4be-c588-2c13-0534-877d06366e5b",
-    "ts": "2026-12-13T00:41:20.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
-  },
-  {
-    "id": "fccbcfa1-b028-061a-5364-5cd838acbc34",
-    "ts": "2026-12-13T00:40:43.771Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "76d5745d-83d5-e453-2b3f-5e49d8dbe6f2",
-    "ts": "2026-12-13T00:38:55.063Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
