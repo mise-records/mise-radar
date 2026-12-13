@@ -1,5 +1,40 @@
 [
   {
+    "id": "8128a96f-2af1-8fba-6c17-325ed9e6041d",
+    "ts": "2026-12-13T09:48:14.513Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "L’amour et c’est tout"
+  },
+  {
+    "id": "b52ebaa8-f6ff-4e52-be09-d93d870117b5",
+    "ts": "2026-12-13T09:47:46.906Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Habite"
+  },
+  {
+    "id": "2ee337b1-6880-4e07-b868-b56819d479ba",
+    "ts": "2026-12-13T09:47:23.758Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
+    "id": "3b3d20bc-28ee-9ba9-88ad-cd71425b5f5a",
+    "ts": "2026-12-13T09:46:02.159Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "17f56c0d-3dd5-dfb5-7eaf-770a810e99f3",
+    "ts": "2026-12-13T09:44:48.608Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
     "id": "77f4bb88-9b09-2c0c-d1c4-cce00bb2d3b2",
     "ts": "2026-12-13T09:43:33.968Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "c05c4417-9c73-556c-7440-bc92493b7120",
-    "ts": "2026-12-12T15:12:39.953Z",
-    "ch": "attitudefranco",
-    "artists": "Flot",
-    "title": "Fuir"
-  },
-  {
-    "id": "e5faacc2-825e-e538-a95e-3fb5a0dcbf2a",
-    "ts": "2026-12-12T15:11:22.679Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "e99d3b5c-7120-7c5a-4ab7-aef75005a899",
-    "ts": "2026-12-12T15:10:47.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "3c0b7405-71ba-78c0-970d-c25c1d22d30e",
-    "ts": "2026-12-12T15:08:47.173Z",
-    "ch": "influencefranco",
-    "artists": "Cath Darbouze et Rose Adam",
-    "title": "Soulagée"
-  },
-  {
-    "id": "2a9e690f-a52f-84cd-c322-3bf5d3421b94",
-    "ts": "2026-12-12T15:08:32.984Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
