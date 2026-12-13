@@ -1,5 +1,33 @@
 [
   {
+    "id": "3f7a537a-50fe-bfb6-1046-7b8c73087b34",
+    "ts": "2026-12-13T01:03:10.663Z",
+    "ch": "influencefranco",
+    "artists": "Aiza",
+    "title": "Kite"
+  },
+  {
+    "id": "49692b19-98e4-1556-c279-1e26e4785384",
+    "ts": "2026-12-13T01:01:51.492Z",
+    "ch": "attitudefranco",
+    "artists": "Les Deuxluxes",
+    "title": "La fille du Pere-Noel"
+  },
+  {
+    "id": "5fc3d420-72f9-ed4e-de5f-72b13ab3cf51",
+    "ts": "2026-12-13T01:01:39.174Z",
+    "ch": "lestubesfranco",
+    "artists": "Denise Filiatrault",
+    "title": "Bleu ce ciel bleu"
+  },
+  {
+    "id": "e68d5f76-1d3a-75f9-9e4c-ef2ff5ca59a3",
+    "ts": "2026-12-13T01:00:16.288Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Lou"
+  },
+  {
     "id": "8e4a8139-d2ef-fb94-831a-cf2a1d396d61",
     "ts": "2026-12-13T00:59:01.048Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom",
     "title": "Piege a charme"
-  },
-  {
-    "id": "6e7358df-2ed8-0575-2d69-8208b7efe08b",
-    "ts": "2026-12-12T06:20:23.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "a4b4a8ed-035e-c3ed-fbef-4ac236caaef9",
-    "ts": "2026-12-12T06:20:12.961Z",
-    "ch": "attitudefranco",
-    "artists": "Slater & Fils",
-    "title": "Watatatow"
-  },
-  {
-    "id": "eeb1ec98-ad05-a582-9556-4c2a619f7b08",
-    "ts": "2026-12-12T06:18:37.045Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "85aa6f99-caa9-2cf5-339c-cab257dd7d19",
-    "ts": "2026-12-12T06:17:49.712Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Les Olympiques"
   }
 ]
