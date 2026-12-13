@@ -1,5 +1,61 @@
 [
   {
+    "id": "3d81526f-f238-ba6d-32ba-ace17584bf06",
+    "ts": "2026-12-13T23:19:22.808Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "b15c0d22-c5ce-faa3-5519-330e0d154d7f",
+    "ts": "2026-12-13T23:18:15.525Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "014883c4-3c71-ef3a-937d-8d0c818a073f",
+    "ts": "2026-12-13T23:16:29.443Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "S'il fallait (1995)"
+  },
+  {
+    "id": "69ea2cb6-208b-2cb1-2e46-320ad9f0a3fd",
+    "ts": "2026-12-13T23:15:20.929Z",
+    "ch": "attitudefranco",
+    "artists": "Axlaustade",
+    "title": "Oui no na"
+  },
+  {
+    "id": "db5f8d16-376d-5a6b-a21a-5833cffbc0dc",
+    "ts": "2026-12-13T23:15:11.855Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "ff0ff99a-7863-e989-fecb-bd9ab8053e66",
+    "ts": "2026-12-13T23:11:50.725Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
+    "id": "a9f94c51-aacb-e7ae-ffdb-bb6ed1196680",
+    "ts": "2026-12-13T23:11:06.095Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Faut que j'me pousse"
+  },
+  {
+    "id": "2936c5ea-1d18-a9a3-91bd-9f0bb5e8a56c",
+    "ts": "2026-12-13T23:10:07.871Z",
+    "ch": "influencefranco",
+    "artists": "Yseult",
+    "title": "Corps"
+  },
+  {
     "id": "20da4c94-3a29-17f0-5740-e6831aa5de6b",
     "ts": "2026-12-13T23:07:50.983Z",
     "ch": "influencefranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sensei H",
     "title": "L'amour du troisieme couplet"
-  },
-  {
-    "id": "689a2f9a-b04f-93a3-4154-32f73063978e",
-    "ts": "2026-12-13T04:44:52.778Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "4fcb932f-aec5-1760-493e-07d5049d227d",
-    "ts": "2026-12-13T04:43:54.935Z",
-    "ch": "influencefranco",
-    "artists": "IAM",
-    "title": "L'empire du cote obscur"
-  },
-  {
-    "id": "43339cc8-fe54-8ef8-062f-7f228554acc1",
-    "ts": "2026-12-13T04:43:24.909Z",
-    "ch": "attitudefranco",
-    "artists": "Salomé Leclerc",
-    "title": "Où on s'est trouvé"
-  },
-  {
-    "id": "10b67569-d416-66bc-78b4-fb954139b80e",
-    "ts": "2026-12-13T04:39:26.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "0aa9b820-59d0-b49d-faaf-ea234cb8ecad",
-    "ts": "2026-12-13T04:39:12.490Z",
-    "ch": "influencefranco",
-    "artists": "Irdens Exantus",
-    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
-  },
-  {
-    "id": "0d4a558c-cd29-a029-ad4b-9c06a60b7390",
-    "ts": "2026-12-13T04:39:05.052Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "97479f23-597f-70d4-081d-34d2c98e3ce5",
-    "ts": "2026-12-13T04:36:19.526Z",
-    "ch": "influencefranco",
-    "artists": "Racine",
-    "title": "La croisee des chemins"
-  },
-  {
-    "id": "6048e19a-a3f4-f3ca-714b-2e9c02433e33",
-    "ts": "2026-12-13T04:35:46.037Z",
-    "ch": "attitudefranco",
-    "artists": "BLEU REINE",
-    "title": "Cavalier Seul"
   }
 ]
