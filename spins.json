@@ -1,5 +1,33 @@
 [
   {
+    "id": "0cd2d8c4-6f31-65e2-67e1-ed9008a2fb65",
+    "ts": "2026-12-13T21:07:42.523Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Un homme sentimental"
+  },
+  {
+    "id": "53e58232-e730-608c-a826-aa25c3c04cfb",
+    "ts": "2026-12-13T21:07:02.815Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "3bb0e815-92f1-7ff6-d15d-d6157efebd0b",
+    "ts": "2026-12-13T21:06:10.053Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "2d93a6f6-8e73-25bd-9a8b-26443ef6391b",
+    "ts": "2026-12-13T21:04:51.917Z",
+    "ch": "influencefranco",
+    "artists": "Inouï & Juan Talo Naranjo",
+    "title": "Marianne (feat. Mike Clay & Juan Talo)"
+  },
+  {
     "id": "16e6d88b-4619-862b-2788-4f6e1e36d141",
     "ts": "2026-12-13T21:04:15.200Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "The River Sun",
     "title": "Encore"
-  },
-  {
-    "id": "1d4d2d0e-2e21-12fa-1be9-2f89136354d0",
-    "ts": "2026-12-13T02:38:46.842Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Ta douleur (2005)"
-  },
-  {
-    "id": "4e5c1ef9-9447-5699-0943-2590c9a04569",
-    "ts": "2026-12-13T02:36:48.702Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "b2434f3c-6989-6b4e-d545-1beaa95d74f4",
-    "ts": "2026-12-13T02:34:43.512Z",
-    "ch": "influencefranco",
-    "artists": "Poirier, Djely Tapa",
-    "title": "Wili"
-  },
-  {
-    "id": "837e96a0-2790-8f19-d6de-52884f4e56fb",
-    "ts": "2026-12-13T02:33:32.588Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Le sentier de neige"
   }
 ]
