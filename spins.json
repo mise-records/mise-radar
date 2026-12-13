@@ -1,5 +1,33 @@
 [
   {
+    "id": "9716b915-5773-72ca-4f17-9535141e7a95",
+    "ts": "2026-12-13T19:23:59.147Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "31a45613-b8a6-20bb-6e83-16dcaffdc75b",
+    "ts": "2026-12-13T19:23:25.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "e9845a9c-4e91-cc3a-f956-668e4f7c04f0",
+    "ts": "2026-12-13T19:21:22.330Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "e13accdc-2521-9b6f-285f-9702066fd05b",
+    "ts": "2026-12-13T19:21:03.182Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
     "id": "096c1a2f-c35c-93f2-d1cb-aef2933fe15c",
     "ts": "2026-12-13T19:19:13.862Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "DONALDA",
     "title": "C FOU"
-  },
-  {
-    "id": "2a36a774-613b-c0ac-018c-dcd8609ca178",
-    "ts": "2026-12-13T00:52:21.620Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "aadffcc5-ab1e-310f-e201-016246d8f085",
-    "ts": "2026-12-13T00:51:08.204Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "97fe0843-1e5c-934e-1bbd-2752f15b99c3",
-    "ts": "2026-12-13T00:50:35.369Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "KIA RIO"
-  },
-  {
-    "id": "a80d27ee-1404-ca00-7d3f-8289dec6c6d5",
-    "ts": "2026-12-13T00:49:11.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
   }
 ]
