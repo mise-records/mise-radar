@@ -1,5 +1,33 @@
 [
   {
+    "id": "d5bc27c9-420b-7747-084a-e3c11c752cc1",
+    "ts": "2026-12-13T13:04:29.748Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "e044b113-9c5c-4763-5ff1-25150b652dbe",
+    "ts": "2026-12-13T13:02:46.459Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "7b5e54fd-6cdb-620c-4686-fe9824c5c548",
+    "ts": "2026-12-13T13:02:00.410Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "ddc2170b-4292-c474-17b3-58956bb55523",
+    "ts": "2026-12-13T13:01:57.217Z",
+    "ch": "attitudefranco",
+    "artists": "Elo",
+    "title": "Mais n'oublie pas"
+  },
+  {
     "id": "104cdc77-3949-ea67-03eb-d20d9e96697f",
     "ts": "2026-12-13T13:00:15.621Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Romance"
-  },
-  {
-    "id": "d5485d77-8833-6a46-76be-390ac057324a",
-    "ts": "2026-12-12T18:28:56.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "53865507-ed58-0830-5145-f30cff4286d1",
-    "ts": "2026-12-12T18:26:43.935Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "aa152d82-3e1b-5058-f0a0-c9de950a7852",
-    "ts": "2026-12-12T18:25:41.850Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "f489ac5b-bea0-a207-0593-f4473bde8885",
-    "ts": "2026-12-12T18:25:36.993Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Bien Avec Toi (2010)"
   }
 ]
