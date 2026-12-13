@@ -1,5 +1,33 @@
 [
   {
+    "id": "e726f120-5089-7da4-6399-b465c0cb035c",
+    "ts": "2026-12-13T07:23:56.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "4b9581c1-b369-83cb-9178-256139dc797a",
+    "ts": "2026-12-13T07:22:50.960Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "88288e04-b184-f674-5f00-4bdcb0fcbc34",
+    "ts": "2026-12-13T07:22:12.572Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Niquay",
+    "title": "Nicto Kicko"
+  },
+  {
+    "id": "c414d617-137d-3bb1-7988-9f9e136be824",
+    "ts": "2026-12-13T07:19:38.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
     "id": "1d2da01f-a211-815a-577f-86a49e7ca8d4",
     "ts": "2026-12-13T07:18:46.451Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Helene Barbier",
     "title": "Plastique Couch"
-  },
-  {
-    "id": "736639c5-e5e4-9389-ab1e-68bc676df727",
-    "ts": "2026-12-12T12:42:22.311Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "a275cc43-23f6-0b11-33df-a28daba4f072",
-    "ts": "2026-12-12T12:39:54.873Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "583c779a-997e-9e0c-5390-3edde5ed0548",
-    "ts": "2026-12-12T12:39:47.694Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Feels (1997)"
-  },
-  {
-    "id": "4dc778c8-5c03-d053-9bf1-d1fcea8749e1",
-    "ts": "2026-12-12T12:39:23.055Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
   }
 ]
