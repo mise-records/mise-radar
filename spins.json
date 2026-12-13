@@ -1,5 +1,26 @@
 [
   {
+    "id": "61fa984b-7a8f-a513-f991-981fe1f769dd",
+    "ts": "2026-12-13T08:51:37.584Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Laniel",
+    "title": "Bonbons et chocolats"
+  },
+  {
+    "id": "5c176b64-a332-241b-b34a-e4830d88a63b",
+    "ts": "2026-12-13T08:51:03.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "6cb1505d-2d39-ab73-62e7-4f862057a2a2",
+    "ts": "2026-12-13T08:50:21.865Z",
+    "ch": "attitudefranco",
+    "artists": "Julien Clerc",
+    "title": "Coeur de rocker (1982)"
+  },
+  {
     "id": "796666ca-b159-06ae-3b9c-51a099841e21",
     "ts": "2026-12-13T08:49:07.067Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thomas Fersen",
     "title": "Au café de la paix (1995)"
-  },
-  {
-    "id": "0ed861cb-da36-ef72-b44b-a9ba5ab6420b",
-    "ts": "2026-12-12T14:12:58.502Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "35a30bc8-43aa-0a75-942f-d4cfd3959d1a",
-    "ts": "2026-12-12T14:11:25.881Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "997f905f-87a9-5415-d81b-7e99f745752e",
-    "ts": "2026-12-12T14:10:32.104Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
   }
 ]
