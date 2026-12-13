@@ -1,5 +1,47 @@
 [
   {
+    "id": "61bc9367-e529-f1d8-5b8a-ded1ef03f9ef",
+    "ts": "2026-12-13T15:34:57.502Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "ef9a4310-575a-1d3e-88fd-d4553db130e7",
+    "ts": "2026-12-13T15:33:45.862Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
+    "title": "Vendredi"
+  },
+  {
+    "id": "e0b3e45d-91f1-830e-cffb-a2d97eb216c3",
+    "ts": "2026-12-13T15:32:34.356Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
+    "id": "1e7e0d0f-d140-8d92-68a3-9f9bc38b2a7c",
+    "ts": "2026-12-13T15:32:09.535Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "5cdd0551-a5ec-e591-18a9-fd1216b25eb3",
+    "ts": "2026-12-13T15:31:11.995Z",
+    "ch": "attitudefranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
+    "id": "2bf707d9-6a24-c3f1-1469-f010f37e618a",
+    "ts": "2026-12-13T15:30:05.149Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "26ebfb64-9c65-fe60-4963-0bb75903d7a9",
     "ts": "2026-12-13T15:28:22.996Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Véronique Sanson",
     "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "95910414-7f9e-8e60-361b-a75937449907",
-    "ts": "2026-12-12T20:59:40.753Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "56b1b2c1-7000-beb7-1960-131ef391efac",
-    "ts": "2026-12-12T20:58:22.426Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski (feat. Les Louanges)",
-    "title": "J'aime quand on danse (tes mains sur mes hanches)"
-  },
-  {
-    "id": "6ffd7572-df3f-68c8-1617-a63173bd57f6",
-    "ts": "2026-12-12T20:57:52.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "eed803e5-63bc-0f4b-6eee-4de13704b1ca",
-    "ts": "2026-12-12T20:57:32.785Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "f6c06367-41fd-cb70-dcd3-19fcfb1dd0d2",
-    "ts": "2026-12-12T20:55:15.037Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "d20c596c-37d2-fcfc-e40d-a085c09c6878",
-    "ts": "2026-12-12T20:54:46.478Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
   }
 ]
