@@ -1,5 +1,33 @@
 [
   {
+    "id": "c9a55b13-007c-e898-27a5-186b54f4e215",
+    "ts": "2026-12-13T22:53:38.150Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "6655b4b3-61c3-6e01-82bc-73917ed43a51",
+    "ts": "2026-12-13T22:52:49.631Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "b32172ed-c716-0ad0-cfd3-b2b23a717555",
+    "ts": "2026-12-13T22:52:10.900Z",
+    "ch": "attitudefranco",
+    "artists": "Air, Francoise Hardy",
+    "title": "Jeanne (1998)"
+  },
+  {
+    "id": "b6091db4-55a3-29db-aae8-8b609f67191d",
+    "ts": "2026-12-13T22:50:48.965Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Basse Couture"
+  },
+  {
     "id": "70a03abc-24b2-8ead-ebc8-960f9991d580",
     "ts": "2026-12-13T22:48:40.282Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nectar Palace",
     "title": "Lunettes roses"
-  },
-  {
-    "id": "953bbe9a-4fe2-df05-cba7-0cefb6f923ac",
-    "ts": "2026-12-13T04:21:59.971Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Nonchalante"
-  },
-  {
-    "id": "d29a3193-11a9-8eff-ca2e-2d9d4f517d46",
-    "ts": "2026-12-13T04:18:50.378Z",
-    "ch": "attitudefranco",
-    "artists": "Andy Jon",
-    "title": "La plage"
-  },
-  {
-    "id": "08ece767-2ee7-295d-cbab-09d0d86a275a",
-    "ts": "2026-12-13T04:18:13.673Z",
-    "ch": "influencefranco",
-    "artists": "Monk.E, Moudjad, Grems, Mike Shaab",
-    "title": "Je suis"
-  },
-  {
-    "id": "563f1d40-efde-0027-40b6-4cbff3159700",
-    "ts": "2026-12-13T04:17:41.094Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
   }
 ]
