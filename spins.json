@@ -1,5 +1,26 @@
 [
   {
+    "id": "5e624b5e-cde3-45cb-10db-27d17c65f9e5",
+    "ts": "2026-12-13T19:46:28.170Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "fbbdc072-bf87-5e28-c92b-42f02fd70ebd",
+    "ts": "2026-12-13T19:46:16.703Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Oh Mon Cheri ( 2008)"
+  },
+  {
+    "id": "2afa3e2a-998a-da3c-3776-987b0eec032c",
+    "ts": "2026-12-13T19:45:11.886Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "Mao Boy (Mix 2020) (2002)"
+  },
+  {
     "id": "ff466fb4-9d17-6a45-d120-6d5e015dd1a5",
     "ts": "2026-12-13T19:44:26.080Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "J'pas stresse"
-  },
-  {
-    "id": "a0f09dff-a72d-db37-87b1-504ac7463444",
-    "ts": "2026-12-13T01:16:56.039Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Y'a d'la haine (1993)"
-  },
-  {
-    "id": "ea3aa957-87c3-0ba3-c3b6-1db9dec11138",
-    "ts": "2026-12-13T01:16:37.593Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Premonition"
-  },
-  {
-    "id": "261ce69d-4006-4560-2c4f-efe27992f3f4",
-    "ts": "2026-12-13T01:16:37.021Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Fantome"
   }
 ]
