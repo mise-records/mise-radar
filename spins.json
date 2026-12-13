@@ -1,5 +1,47 @@
 [
   {
+    "id": "abeb64cd-2370-5bbd-4ab6-803cc52626e1",
+    "ts": "2026-12-13T21:33:30.986Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "d2b650b3-24af-eb48-a92f-f1f190868705",
+    "ts": "2026-12-13T21:33:04.113Z",
+    "ch": "attitudefranco",
+    "artists": "Paul et Paul",
+    "title": "C'est Noel (1980)"
+  },
+  {
+    "id": "8bef2139-765c-1936-70af-3dfee01261e3",
+    "ts": "2026-12-13T21:32:26.706Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "26e4b2fa-f4b3-e213-2314-c8b746607d41",
+    "ts": "2026-12-13T21:30:26.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "bbfbb53e-0534-6d86-5171-a271cac1fe57",
+    "ts": "2026-12-13T21:30:05.619Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "8a7dd8af-e836-5d5b-a6f4-ebaa47340eb9",
+    "ts": "2026-12-13T21:29:15.602Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "fb26d1e7-e998-6357-ee90-16c715ba8fba",
     "ts": "2026-12-13T21:27:18.706Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sloan Lucas",
     "title": "Oh Gawd"
-  },
-  {
-    "id": "5fc66ed0-bf8e-3935-ef8f-668a227e717f",
-    "ts": "2026-12-13T03:03:55.081Z",
-    "ch": "attitudefranco",
-    "artists": "Will Verreault",
-    "title": "Feu de foret"
-  },
-  {
-    "id": "31413c90-f3ef-0195-e402-02e2b4cec7ca",
-    "ts": "2026-12-13T03:01:46.060Z",
-    "ch": "influencefranco",
-    "artists": "Lary Kidd",
-    "title": "La grande beaute"
-  },
-  {
-    "id": "a1698114-c208-f0c0-4c09-c9cd76740400",
-    "ts": "2026-12-13T03:01:16.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Kashtin",
-    "title": "Tipatshimun (1989)"
-  },
-  {
-    "id": "0992bd40-a5db-5ea6-74f8-f8bf586e1c3c",
-    "ts": "2026-12-13T03:00:19.448Z",
-    "ch": "attitudefranco",
-    "artists": "Bon Enfant",
-    "title": "Aujourd'hui"
-  },
-  {
-    "id": "71656883-47b6-1de2-dd11-7593088d7b63",
-    "ts": "2026-12-13T02:58:49.967Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Santorini"
-  },
-  {
-    "id": "3d263218-7679-4a8d-3c3b-0ea1b5f85e8b",
-    "ts": "2026-12-13T02:58:32.975Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
   }
 ]
