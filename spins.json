@@ -1,5 +1,26 @@
 [
   {
+    "id": "20da4c94-3a29-17f0-5740-e6831aa5de6b",
+    "ts": "2026-12-13T23:07:50.983Z",
+    "ch": "influencefranco",
+    "artists": "Jeycee",
+    "title": "RAR"
+  },
+  {
+    "id": "f8afa9da-0fcd-12c5-3714-d478f99f5c44",
+    "ts": "2026-12-13T23:07:21.627Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "43b6fe1a-8e44-4c80-0c22-7deca6e993f6",
+    "ts": "2026-12-13T23:07:12.575Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
     "id": "a6d1c1b8-6f62-d26f-2945-1d9372b0b4ad",
     "ts": "2026-12-13T23:05:12.326Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "BLEU REINE",
     "title": "Cavalier Seul"
-  },
-  {
-    "id": "47fa462b-3215-b02f-8f5a-083e8ee9eb75",
-    "ts": "2026-12-13T04:35:15.624Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "ce984119-55f5-5375-0166-94597a629fc0",
-    "ts": "2026-12-13T04:32:58.474Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "81ac7e3b-8e83-10ef-8213-eaa9c74b4cb8",
-    "ts": "2026-12-13T04:31:32.725Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Sensualite (1993)"
   }
 ]
