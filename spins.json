@@ -1,5 +1,47 @@
 [
   {
+    "id": "2eb511a4-ef6a-d334-95e7-e3e0296a3831",
+    "ts": "2026-12-13T22:34:55.694Z",
+    "ch": "attitudefranco",
+    "artists": "Genevieve Legault",
+    "title": "Toune De Noel"
+  },
+  {
+    "id": "524b136c-6fd3-bd98-ef65-0599d3f2e295",
+    "ts": "2026-12-13T22:34:48.022Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Comment j'pourrais te l'dire (2000)"
+  },
+  {
+    "id": "66723f4e-29db-6dee-e29d-a38f80780585",
+    "ts": "2026-12-13T22:32:42.301Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "05e1734c-2703-b3a5-c801-5f8555e37d08",
+    "ts": "2026-12-13T22:31:24.491Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "5c75f211-911c-36d6-063f-341869ccc6b9",
+    "ts": "2026-12-13T22:31:01.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "4cdd2834-13ec-8c99-4586-4f1b70788cf9",
+    "ts": "2026-12-13T22:29:24.094Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "2a472049-9a94-0650-7e42-5dc682a3d31f",
     "ts": "2026-12-13T22:26:41.822Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "L'hiver feat. Karim Ouellet"
-  },
-  {
-    "id": "ee2add2a-14bf-b1f8-b9a9-fd92257e688e",
-    "ts": "2026-12-13T04:00:53.897Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "440fef08-03a3-f308-c82f-0a6f672168e2",
-    "ts": "2026-12-13T03:59:02.134Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "4aa6919e-b946-b1e9-e5fd-d55a405bb5f8",
-    "ts": "2026-12-13T03:58:27.244Z",
-    "ch": "influencefranco",
-    "artists": "Imposs, Raccoon & Hilarious Riders",
-    "title": "GodSpeed"
-  },
-  {
-    "id": "50712c08-1dd3-4164-3ef1-29308cd6d39b",
-    "ts": "2026-12-13T03:57:17.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "6d174d36-5632-8ada-6c33-ac21a22e6ba8",
-    "ts": "2026-12-13T03:55:30.381Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Castera",
-    "title": "L'horloge"
-  },
-  {
-    "id": "7a6785c8-35b3-01c2-74de-80b970495010",
-    "ts": "2026-12-13T03:53:53.589Z",
-    "ch": "influencefranco",
-    "artists": "La Gamic",
-    "title": "Simple cite (1997)"
   }
 ]
