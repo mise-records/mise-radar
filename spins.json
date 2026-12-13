@@ -1,5 +1,47 @@
 [
   {
+    "id": "c70f9d88-a976-eb59-18fa-76ff9a83c8e1",
+    "ts": "2026-12-13T20:03:29.727Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "117d5022-ea53-af35-9f12-abd6d3046f29",
+    "ts": "2026-12-13T20:03:05.343Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "47e75ac9-6426-8df1-6954-4b6e0ee9eb69",
+    "ts": "2026-12-13T20:02:35.455Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Doudou"
+  },
+  {
+    "id": "659b1e1e-2ece-5ac3-b31a-da94af09686d",
+    "ts": "2026-12-13T19:59:49.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
+    "id": "4c6c8b99-4ee9-7868-b571-685faf64fb47",
+    "ts": "2026-12-13T19:59:38.376Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "305fe066-e3f6-30b5-cb33-0595cfc61c02",
+    "ts": "2026-12-13T19:59:17.662Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "9db233a0-5e70-e950-a0c6-d01b5eb42571",
     "ts": "2026-12-13T19:58:04.619Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay & Melodie-Jade Valiquette Claude",
     "title": "Tout le monde"
-  },
-  {
-    "id": "09e4a35d-7c97-794a-442b-6cdf968b51b6",
-    "ts": "2026-12-13T01:36:15.686Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "1a809c35-5037-dfbc-3dff-ba8f7fc726a0",
-    "ts": "2026-12-13T01:35:27.846Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "bf71ea16-4654-032a-efea-8ed75e9972b5",
-    "ts": "2026-12-13T01:33:14.276Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage",
-    "title": "POOL PARTY (feat. Virginie B)"
-  },
-  {
-    "id": "22e81a29-0ebd-e250-b4ba-e0fcfbd9cd78",
-    "ts": "2026-12-13T01:32:59.292Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandra Moreno",
-    "title": "11h11 (le Chemin Mene Ici)"
-  },
-  {
-    "id": "eed1f67f-afd5-d4b0-9dc8-90a1aa62446f",
-    "ts": "2026-12-13T01:32:05.284Z",
-    "ch": "lestubesfranco",
-    "artists": "Indila",
-    "title": "Derniere danse (2013)"
-  },
-  {
-    "id": "1a5ec64d-f919-bdad-f885-b25a7edf17f5",
-    "ts": "2026-12-13T01:30:42.039Z",
-    "ch": "influencefranco",
-    "artists": "Sarah",
-    "title": "Tu me manques"
   }
 ]
