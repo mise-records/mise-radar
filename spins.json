@@ -1,5 +1,47 @@
 [
   {
+    "id": "f8778f69-9583-e962-5724-3aa62683b749",
+    "ts": "2026-12-13T19:52:37.486Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "363c7aba-769f-8998-9c34-befc5cf0ff9f",
+    "ts": "2026-12-13T19:52:16.272Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "6234f508-76d3-82cb-ba25-c447adc0b50b",
+    "ts": "2026-12-13T19:51:57.311Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Punch-Out"
+  },
+  {
+    "id": "c2d6b58a-f4f6-5e40-e1cf-ebab97dbe3cf",
+    "ts": "2026-12-13T19:49:50.350Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Si jamais on me cherche"
+  },
+  {
+    "id": "568be5cd-111a-7fa2-96f8-9ff8f895afd9",
+    "ts": "2026-12-13T19:49:41.523Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
+    "id": "f7b88ed5-246d-34ad-58b5-2b13a1f10f41",
+    "ts": "2026-12-13T19:49:18.385Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
     "id": "5e624b5e-cde3-45cb-10db-27d17c65f9e5",
     "ts": "2026-12-13T19:46:28.170Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tristan Guay",
     "title": "Prévu d'avance"
-  },
-  {
-    "id": "324f7308-792b-4681-ea88-3aa02a2c037d",
-    "ts": "2026-12-13T01:24:59.738Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "cd733586-3051-4344-452f-1d17cbcf60b1",
-    "ts": "2026-12-13T01:23:50.046Z",
-    "ch": "attitudefranco",
-    "artists": "120e rue",
-    "title": "Derniere fois!"
-  },
-  {
-    "id": "37732ba6-385f-1c9c-2ec8-4b00508e26d3",
-    "ts": "2026-12-13T01:22:23.172Z",
-    "ch": "influencefranco",
-    "artists": "Sarah Justine",
-    "title": "Blanc et noir"
-  },
-  {
-    "id": "750a8008-e8b6-bc51-c051-5c5d9d01c9b2",
-    "ts": "2026-12-13T01:21:32.196Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "09ee0f7e-abf2-ade3-90dd-5868d0cebf88",
-    "ts": "2026-12-13T01:21:03.499Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "J'en sais rien"
-  },
-  {
-    "id": "c81c080f-5550-41a5-ba48-cbdc4a132a32",
-    "ts": "2026-12-13T01:19:29.347Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'pas stresse"
   }
 ]
