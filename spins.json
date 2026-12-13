@@ -1,5 +1,47 @@
 [
   {
+    "id": "6fe25353-cdb8-b884-65e7-71307a489e25",
+    "ts": "2026-12-13T06:04:52.596Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
+    "id": "2a248786-c1d8-bf3f-72e4-978b07f4e1ae",
+    "ts": "2026-12-13T06:04:45.450Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Zaybae"
+  },
+  {
+    "id": "5c9c8855-aea2-3b83-875f-d960f691b3b6",
+    "ts": "2026-12-13T06:02:09.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "33c06d13-2672-b0d9-b64c-5f1da408d9e7",
+    "ts": "2026-12-13T06:02:05.529Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Jusque-la"
+  },
+  {
+    "id": "6051e515-bfce-b63d-db11-34ad0b0490e1",
+    "ts": "2026-12-13T06:00:10.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Seguin",
+    "title": "A ce moment-la (1974)"
+  },
+  {
+    "id": "8a0ef203-d260-62f7-f7d8-ca8472e17a0c",
+    "ts": "2026-12-13T05:59:21.068Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
     "id": "cab90477-47e5-8da0-9b96-cbaf10fd2b01",
     "ts": "2026-12-13T05:58:09.878Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Edgar Bori",
     "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
-  },
-  {
-    "id": "d3414b57-b24a-dbd1-57b7-ff198b4c0cfc",
-    "ts": "2026-12-12T11:23:23.946Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "995d5f9f-ee93-32f4-5ee5-daca493a80e7",
-    "ts": "2026-12-12T11:22:08.934Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "43069362-9ce3-101b-e4cd-58badb627372",
-    "ts": "2026-12-12T11:18:57.365Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "f405c6f2-f8ed-2e77-cf9c-8e537454092b",
-    "ts": "2026-12-12T11:18:34.847Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "24750db5-2ea7-b684-7ccd-2af3bc5698b0",
-    "ts": "2026-12-12T11:18:29.919Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "42fcb975-96f1-d632-4d9b-b39cfa51d93f",
-    "ts": "2026-12-12T11:15:26.641Z",
-    "ch": "attitudefranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
   }
 ]
