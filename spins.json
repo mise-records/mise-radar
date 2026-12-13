@@ -1,5 +1,26 @@
 [
   {
+    "id": "3a2081f5-dc22-1c48-aee1-7e51eba6ac57",
+    "ts": "2026-12-13T18:44:03.666Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "4425b06f-64af-0eac-8547-715859c623c9",
+    "ts": "2026-12-13T18:42:48.962Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "6f11f828-7dfd-466e-ec0a-e83cd7c99052",
+    "ts": "2026-12-13T18:41:59.961Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Leduc",
+    "title": "Quand la seule arme qui nous reste est de ne plus mourir jamais"
+  },
+  {
     "id": "b1813ad5-5574-d5dc-44e4-8ab9c15a1976",
     "ts": "2026-12-13T18:39:46.799Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ciao Baby",
     "title": "Sophie Pelletier"
-  },
-  {
-    "id": "ffe6bdc4-40c2-9c6a-7f20-022718934a79",
-    "ts": "2026-12-13T00:10:17.690Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "e7642f70-2616-eeb3-a852-119813f09112",
-    "ts": "2026-12-13T00:08:50.068Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "663658ef-af50-b040-ce76-725cef6729cc",
-    "ts": "2026-12-13T00:08:29.938Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
