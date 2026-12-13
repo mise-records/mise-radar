@@ -1,5 +1,40 @@
 [
   {
+    "id": "8c6ddf20-f823-bada-2742-30eb73bcd46e",
+    "ts": "2026-12-13T21:24:18.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "917996c9-4f79-b565-178c-39021544efeb",
+    "ts": "2026-12-13T21:23:09.005Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "939d1852-9aeb-e509-ae95-2dd825cdf7d0",
+    "ts": "2026-12-13T21:21:35.314Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "0d943164-012d-306c-f0e9-b064d440ed32",
+    "ts": "2026-12-13T21:21:28.319Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
+    "id": "2b3fc1c2-0b60-c0e6-555e-9e1c92055062",
+    "ts": "2026-12-13T21:20:14.290Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
     "id": "ed2b47db-4e30-0902-79b2-eb1f229dbae6",
     "ts": "2026-12-13T21:18:20.915Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "2a01dd93-48ad-58b0-af76-46eca36dfea3",
-    "ts": "2026-12-13T02:53:34.884Z",
-    "ch": "influencefranco",
-    "artists": "Laurence St-Martin",
-    "title": "Après minuit"
-  },
-  {
-    "id": "d85a551d-db2a-8db4-bdf2-0cd6f4f49762",
-    "ts": "2026-12-13T02:52:06.129Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Francois Pauze",
-    "title": "Emmele dans ses ch'veux"
-  },
-  {
-    "id": "a6dedbe1-0e3d-6b7e-bc20-a331b4822f4c",
-    "ts": "2026-12-13T02:51:04.123Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
-  },
-  {
-    "id": "d5b8a851-fa56-1e8b-cf8c-7851de4ceeac",
-    "ts": "2026-12-13T02:50:33.489Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Blouin",
-    "title": "Le temps de la grippe"
-  },
-  {
-    "id": "9b9665dd-3b0b-7323-3e97-82f029eb026b",
-    "ts": "2026-12-13T02:49:02.562Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
   }
 ]
