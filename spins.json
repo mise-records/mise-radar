@@ -1,5 +1,26 @@
 [
   {
+    "id": "2a472049-9a94-0650-7e42-5dc682a3d31f",
+    "ts": "2026-12-13T22:26:41.822Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
+    "id": "cdcf3843-0e6f-203c-012b-433cc54f6323",
+    "ts": "2026-12-13T22:25:48.707Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "3f1a5d48-b549-c852-3a53-79f57a97d68e",
+    "ts": "2026-12-13T22:25:17.320Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
     "id": "3e15e00e-d5ee-98f5-aa7b-bc09c8c621f3",
     "ts": "2026-12-13T22:23:17.739Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Gamic",
     "title": "Simple cite (1997)"
-  },
-  {
-    "id": "11c35581-93f7-74de-8d3c-d4a2b8637b49",
-    "ts": "2026-12-13T03:53:30.403Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "93e79691-f8a3-5477-eee9-3c850526fe92",
-    "ts": "2026-12-13T03:52:00.188Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "1751f819-0122-5dac-e4b9-7df076dbbf4b",
-    "ts": "2026-12-13T03:50:50.115Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
