@@ -1,5 +1,47 @@
 [
   {
+    "id": "8e4a8139-d2ef-fb94-831a-cf2a1d396d61",
+    "ts": "2026-12-13T00:59:01.048Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "6b1374c9-2a22-6db5-d354-4d22cf19ec16",
+    "ts": "2026-12-13T00:57:58.841Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "d636a0c6-d7c2-4829-d38e-464b0790cfd4",
+    "ts": "2026-12-13T00:56:47.836Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Au coeur de ma ville"
+  },
+  {
+    "id": "b543e36c-840a-73de-2f77-363a59c826b3",
+    "ts": "2026-12-13T00:56:26.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
+    "id": "3900a875-943c-6c84-8f90-e2d707b8aef8",
+    "ts": "2026-12-13T00:54:45.177Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "6b03986b-bb13-5c35-3bb1-620e7ccdbe90",
+    "ts": "2026-12-13T00:53:50.772Z",
+    "ch": "influencefranco",
+    "artists": "DONALDA",
+    "title": "C FOU"
+  },
+  {
     "id": "2a36a774-613b-c0ac-018c-dcd8609ca178",
     "ts": "2026-12-13T00:52:21.620Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "DVTR",
     "title": "Les Olympiques"
-  },
-  {
-    "id": "faa8079a-ca09-2cea-e4f9-5ec856ebf160",
-    "ts": "2026-12-12T06:17:39.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "c2a238cf-9882-87f5-7f72-8b10d104e91a",
-    "ts": "2026-12-12T06:15:38.687Z",
-    "ch": "influencefranco",
-    "artists": "Zinera",
-    "title": "Mc Laren"
-  },
-  {
-    "id": "5900f315-843d-9e75-3d98-5c95e4b4ec42",
-    "ts": "2026-12-12T06:14:32.607Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "Drapeau noir"
-  },
-  {
-    "id": "8dd55d5e-c6d4-f614-657e-cdd6d77ff8a6",
-    "ts": "2026-12-12T06:13:32.789Z",
-    "ch": "lestubesfranco",
-    "artists": "Caiman Fu",
-    "title": "Fou (2012)"
-  },
-  {
-    "id": "cbf422f2-48a5-ad1d-b6af-750b193d72e1",
-    "ts": "2026-12-12T06:12:38.473Z",
-    "ch": "influencefranco",
-    "artists": "Laurie Darmon",
-    "title": "Creature"
-  },
-  {
-    "id": "09bcfce5-332e-74ac-7a1b-048a96338680",
-    "ts": "2026-12-12T06:10:22.148Z",
-    "ch": "attitudefranco",
-    "artists": "Thrash La Reine",
-    "title": "Derrière Le Masque"
   }
 ]
