@@ -1,5 +1,40 @@
 [
   {
+    "id": "0242038f-c8a8-4c47-1763-f57f53070259",
+    "ts": "2026-12-13T08:05:01.154Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "bc48ad15-c06d-9670-7a56-4b7dfb02bd8b",
+    "ts": "2026-12-13T08:03:27.570Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "53294fe4-84ff-51b6-2cb6-c643485f86a0",
+    "ts": "2026-12-13T08:02:19.248Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "e8ea6e16-0406-754c-8485-a092388153e3",
+    "ts": "2026-12-13T08:02:17.238Z",
+    "ch": "lestubesfranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "4d7917ed-3b66-3dc4-3867-ba1c372b3ea0",
+    "ts": "2026-12-13T07:59:36.439Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
     "id": "0e817304-c6ba-34aa-6dc0-f3432f7822b0",
     "ts": "2026-12-13T07:59:10.675Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "a8b07739-7ca8-805a-5e9d-d98c70bbce82",
-    "ts": "2026-12-12T13:23:55.254Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "986b3e39-65dd-fbab-d6fd-43066d718830",
-    "ts": "2026-12-12T13:21:33.995Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "e4f9dd2b-9455-13aa-234f-f2a9954c6b9d",
-    "ts": "2026-12-12T13:21:24.302Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "dc37e8ef-2d19-5448-6c12-626c31006325",
-    "ts": "2026-12-12T13:19:40.316Z",
-    "ch": "lestubesfranco",
-    "artists": "Toulouse",
-    "title": "Mont Royal (1981)"
-  },
-  {
-    "id": "bac4fcf1-d8ca-d917-82e4-930bc1f4e74b",
-    "ts": "2026-12-12T13:17:37.690Z",
-    "ch": "attitudefranco",
-    "artists": "Joël Vogt, romie",
-    "title": "Sous le meme Ciel"
   }
 ]
