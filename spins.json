@@ -1,5 +1,47 @@
 [
   {
+    "id": "74b21f97-b637-2e50-390c-7efd11ed68f8",
+    "ts": "2026-12-13T09:29:41.225Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "f0c81af2-464c-36b2-7eaa-8b997e7d510b",
+    "ts": "2026-12-13T09:28:16.252Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
+    "id": "81c63999-723d-1c46-e412-b062746ebebe",
+    "ts": "2026-12-13T09:27:06.298Z",
+    "ch": "attitudefranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "e86638c1-0237-e2c1-0120-2fecbb6bb99b",
+    "ts": "2026-12-13T09:26:02.345Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "f96967f0-7ec9-87b5-4424-ad428e83a64d",
+    "ts": "2026-12-13T09:23:55.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "9f1b8313-2c3e-abd7-20aa-c37a06f72177",
+    "ts": "2026-12-13T09:23:51.532Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
     "id": "19dc61fc-a8c0-43ac-1c88-ce955bcfa233",
     "ts": "2026-12-13T09:23:23.809Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "b3588822-bd8c-de49-3943-9b68c996f9f5",
-    "ts": "2026-12-12T14:52:30.099Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "b9f709cf-44d9-3511-b380-c25a4aedc75a",
-    "ts": "2026-12-12T14:51:18.927Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Revolution (la Chanson)"
-  },
-  {
-    "id": "c1892e29-e3c6-3603-a3b4-44765cd1dfb8",
-    "ts": "2026-12-12T14:50:08.780Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "651ccd9b-8542-c55c-5865-1c7c5b313af0",
-    "ts": "2026-12-12T14:48:59.747Z",
-    "ch": "lestubesfranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
-  },
-  {
-    "id": "862cd9f8-81bc-36d2-c775-2e94bc354897",
-    "ts": "2026-12-12T14:48:27.650Z",
-    "ch": "attitudefranco",
-    "artists": "Emilie Clepper",
-    "title": "La chanson du monde (2018)"
-  },
-  {
-    "id": "25b7e41a-3f4d-2107-9a0a-efc383810d3b",
-    "ts": "2026-12-12T14:46:11.281Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
