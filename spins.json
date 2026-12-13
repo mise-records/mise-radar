@@ -1,5 +1,26 @@
 [
   {
+    "id": "35f3f284-d8f0-73aa-ccf3-90e7ad190a29",
+    "ts": "2026-12-13T14:17:00.699Z",
+    "ch": "influencefranco",
+    "artists": "Corneille, Aya Nakamura, Trinix",
+    "title": "Avec classe"
+  },
+  {
+    "id": "6287f742-d8e9-40da-b1cc-fa0065adedff",
+    "ts": "2026-12-13T14:15:54.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
+    "id": "67cb4589-8d8d-4245-86cc-8141a943b329",
+    "ts": "2026-12-13T14:15:40.830Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
     "id": "b0029f53-4b42-30d1-8883-259b971ba08e",
     "ts": "2026-12-13T14:13:45.336Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louve",
     "title": "laplusbelle"
-  },
-  {
-    "id": "e1e0fb12-8fce-ad45-d0c5-7942aa7120dd",
-    "ts": "2026-12-12T19:42:33.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "L'espion (1988)"
-  },
-  {
-    "id": "d91baa27-f0fd-b88f-cfc2-aa8e5f4a08a2",
-    "ts": "2026-12-12T19:42:27.374Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "f9ff6c6a-e124-d21f-1c8b-66466f326a8d",
-    "ts": "2026-12-12T19:39:55.720Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
