@@ -1,5 +1,47 @@
 [
   {
+    "id": "da8b0769-0f1b-b4a6-d6db-3e0a14e60f20",
+    "ts": "2026-12-13T09:59:13.541Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Nouvelle vie"
+  },
+  {
+    "id": "ca2a52d6-ad4c-585c-7590-3c9eff71e09b",
+    "ts": "2026-12-13T09:57:30.960Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate"
+  },
+  {
+    "id": "134e7a36-2f83-4c9d-3d37-a8dab767182b",
+    "ts": "2026-12-13T09:57:12.329Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "90ded8e9-e81e-87d6-6559-a8d84e6a6807",
+    "ts": "2026-12-13T09:55:34.479Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "896c541e-851b-f15e-c35e-5818a17f99c5",
+    "ts": "2026-12-13T09:54:57.953Z",
+    "ch": "influencefranco",
+    "artists": "Nic Boulay",
+    "title": "Un peu plus longtemps (av. Caro Dupont)"
+  },
+  {
+    "id": "084bf4c0-d069-6ad1-789c-0f62df49de8a",
+    "ts": "2026-12-13T09:54:28.312Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
     "id": "409ba9d2-38a9-8d27-09a4-49c2ca31d555",
     "ts": "2026-12-13T09:52:21.117Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Jouer"
-  },
-  {
-    "id": "f1e6fc23-c04d-0946-d9c4-d4786d0943b8",
-    "ts": "2026-12-12T15:22:31.876Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "4c7e0fdf-077d-616b-1059-0be61554ed7e",
-    "ts": "2026-12-12T15:21:06.748Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "ca8ae176-2e6d-1431-50c5-fda4c808c72c",
-    "ts": "2026-12-12T15:20:44.225Z",
-    "ch": "attitudefranco",
-    "artists": "Elton John et France Gall",
-    "title": "Donner pour donner (1980)"
-  },
-  {
-    "id": "289b1d8f-672b-e4c2-679e-1a11ca181c55",
-    "ts": "2026-12-12T15:17:51.416Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "5bb8db71-3b86-7f47-3920-cc4132fbcbce",
-    "ts": "2026-12-12T15:17:00.049Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Maladie d'amour (1982)"
-  },
-  {
-    "id": "99ac7b6a-86f0-d868-9c73-550b7c0a91f5",
-    "ts": "2026-12-12T15:16:47.853Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
   }
 ]
