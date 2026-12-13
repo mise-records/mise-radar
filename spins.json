@@ -1,5 +1,26 @@
 [
   {
+    "id": "bce27b21-6613-877f-0f20-57e346de88d8",
+    "ts": "2026-12-13T11:44:16.774Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Arseneau",
+    "title": "Guerir les murs"
+  },
+  {
+    "id": "bd12c31d-3175-005e-cf77-30b8d0d0a06b",
+    "ts": "2026-12-13T11:41:41.216Z",
+    "ch": "attitudefranco",
+    "artists": "Ima",
+    "title": "Aime-moi"
+  },
+  {
+    "id": "34d97b83-e1ef-0a62-7756-58e8135a66d4",
+    "ts": "2026-12-13T11:40:41.417Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
     "id": "14f06c58-f5e0-2f72-728e-5c8c98f9498f",
     "ts": "2026-12-13T11:40:03.180Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bixi Boys",
     "title": "Le ciel"
-  },
-  {
-    "id": "bf40d594-914f-ee12-a482-ad6442e046b7",
-    "ts": "2026-12-12T17:05:49.014Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "4cbe7dfe-54bf-a19b-fdf4-9ffad7a08813",
-    "ts": "2026-12-12T17:04:45.363Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "67b25502-426c-f6db-e588-c3abbc432ff1",
-    "ts": "2026-12-12T17:03:38.706Z",
-    "ch": "attitudefranco",
-    "artists": "Florence K",
-    "title": "Mon joyeux Noel"
   }
 ]
