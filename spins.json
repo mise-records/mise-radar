@@ -1,5 +1,47 @@
 [
   {
+    "id": "31852c1b-cc9e-30cb-b2f2-29c2f31bd3ba",
+    "ts": "2026-12-13T19:09:35.427Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "c461a710-1b65-6640-33b5-b1df0a3256e5",
+    "ts": "2026-12-13T19:08:13.514Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "c370e3df-2965-e004-c4df-e7ed28054c1b",
+    "ts": "2026-12-13T19:08:00.037Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "1d9e9ac0-415d-dbe3-38a0-a769b822c185",
+    "ts": "2026-12-13T19:06:17.079Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
+    "id": "912321e1-d32c-ebbb-46f0-a717e670121e",
+    "ts": "2026-12-13T19:05:03.151Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "4f0c5b0f-9ecc-188a-9918-90d90db1066e",
+    "ts": "2026-12-13T19:04:27.673Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "65e41300-0d47-41f4-63ba-d939f6d7df02",
     "ts": "2026-12-13T19:02:46.148Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "e4e76683-7aad-70bc-763a-27f8320d7fe2",
-    "ts": "2026-12-13T00:38:13.631Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "3f0d0652-7da9-e105-f73a-88ed5de2b0a2",
-    "ts": "2026-12-13T00:38:06.384Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "cedbab04-11de-b6aa-7907-8dcdddb6c94e",
-    "ts": "2026-12-13T00:35:11.481Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "c8ab874f-3924-0698-5cc6-699f8f873ab4",
-    "ts": "2026-12-13T00:35:10.462Z",
-    "ch": "attitudefranco",
-    "artists": "Ian Kelly",
-    "title": "Noel sur Terre"
-  },
-  {
-    "id": "4c8a30b5-ee7f-f34f-3c1f-b1c9110a2412",
-    "ts": "2026-12-13T00:33:58.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "f644312c-8d8e-effb-1743-dfc81d239cf8",
-    "ts": "2026-12-13T00:31:52.007Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
   }
 ]
