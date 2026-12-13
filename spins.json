@@ -1,5 +1,26 @@
 [
   {
+    "id": "54a2f954-3c8d-df26-5055-219df704d193",
+    "ts": "2026-12-13T06:08:01.480Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Oh Mon Cheri ( 2008)"
+  },
+  {
+    "id": "cf6daf11-68b3-2579-73f4-8b526ccee727",
+    "ts": "2026-12-13T06:07:21.986Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sous le soleil"
+  },
+  {
+    "id": "d53dd3d6-b1b8-fcca-815e-35bf2587e2e6",
+    "ts": "2026-12-13T06:05:31.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
     "id": "6fe25353-cdb8-b884-65e7-71307a489e25",
     "ts": "2026-12-13T06:04:52.596Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "benjamiin",
     "title": "peu importe où"
-  },
-  {
-    "id": "66086565-0a68-07b5-214b-f778994adbf7",
-    "ts": "2026-12-12T11:26:41.057Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "bbd8b3e0-a60d-ca77-857e-e242f6675900",
-    "ts": "2026-12-12T11:24:43.079Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "8e2b85c7-aa8f-d4b3-b5fa-f83c5132d5f2",
-    "ts": "2026-12-12T11:23:33.603Z",
-    "ch": "attitudefranco",
-    "artists": "Edgar Bori",
-    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
   }
 ]
