@@ -1,5 +1,33 @@
 [
   {
+    "id": "459048d5-3f9b-0ee2-1230-9ec9d78b0bb7",
+    "ts": "2026-12-13T08:22:59.454Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "eab60016-54b9-cb61-9610-1fe870cbb879",
+    "ts": "2026-12-13T08:22:36.409Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "6776044b-cbb2-df03-390f-3ac54ce6893e",
+    "ts": "2026-12-13T08:21:46.712Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "00ec73b0-3b81-6b79-c07b-e6c2e36a30cb",
+    "ts": "2026-12-13T08:20:44.560Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "C'est la vie"
+  },
+  {
     "id": "6a2de4c2-5282-2d1f-189b-d60b11171df2",
     "ts": "2026-12-13T08:19:19.524Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Catherine Lara",
     "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "b563cae7-0700-46ea-f320-8c812e002fc8",
-    "ts": "2026-12-12T13:42:40.739Z",
-    "ch": "attitudefranco",
-    "artists": "Noëm",
-    "title": "QUAND JE ME NOiE"
-  },
-  {
-    "id": "b49efbba-91f4-819b-1e8e-83971c34b1ed",
-    "ts": "2026-12-12T13:41:43.052Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "72fc76b1-ecab-589b-231c-944428fc938d",
-    "ts": "2026-12-12T13:40:30.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "73685f68-9c4b-7763-9ca7-e1f7135c25e3",
-    "ts": "2026-12-12T13:38:53.487Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
   }
 ]
