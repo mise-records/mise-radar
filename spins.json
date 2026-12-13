@@ -1,5 +1,54 @@
 [
   {
+    "id": "4f973805-f95d-3de4-72ff-6214674639fa",
+    "ts": "2026-12-13T01:29:26.768Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Coppee",
+    "title": "Demain il fera beau"
+  },
+  {
+    "id": "c4fdbcdf-cca4-6ba6-3304-f9b2e7c717d4",
+    "ts": "2026-12-13T01:28:34.660Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Make it alright"
+  },
+  {
+    "id": "bedd0101-18e0-b953-7f4b-948872a4f044",
+    "ts": "2026-12-13T01:28:07.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "471ee91d-12ad-2331-4b46-a299e9f3a15d",
+    "ts": "2026-12-13T01:26:22.134Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Hana"
+  },
+  {
+    "id": "fd188b4d-ac0e-29ae-ec5e-b29cb0624b6a",
+    "ts": "2026-12-13T01:25:54.164Z",
+    "ch": "influencefranco",
+    "artists": "Tristan Guay",
+    "title": "Prévu d'avance"
+  },
+  {
+    "id": "324f7308-792b-4681-ea88-3aa02a2c037d",
+    "ts": "2026-12-13T01:24:59.738Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "cd733586-3051-4344-452f-1d17cbcf60b1",
+    "ts": "2026-12-13T01:23:50.046Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Derniere fois!"
+  },
+  {
     "id": "37732ba6-385f-1c9c-2ec8-4b00508e26d3",
     "ts": "2026-12-13T01:22:23.172Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fiori-Seguin",
     "title": "Viens danser (1978)"
-  },
-  {
-    "id": "4574d6fc-dd95-f81f-ce30-5ec3462a7b53",
-    "ts": "2026-12-12T06:42:48.755Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "17d819f5-b68b-c18e-7d6b-b5948744b900",
-    "ts": "2026-12-12T06:42:10.223Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "La bataille"
-  },
-  {
-    "id": "36c7aacd-09c6-a63f-5b1e-62dbb475149c",
-    "ts": "2026-12-12T06:41:29.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "f0de4f4d-6f91-acc0-2561-ba01d00936a2",
-    "ts": "2026-12-12T06:39:19.397Z",
-    "ch": "attitudefranco",
-    "artists": "Thick Glasses",
-    "title": "Mon accalmie"
-  },
-  {
-    "id": "0298b2de-3ee6-511b-8261-7f019db61b30",
-    "ts": "2026-12-12T06:39:11.374Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "4fa2bd2e-6bf3-41df-a128-810d75a3a33a",
-    "ts": "2026-12-12T06:38:12.341Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "c1bb11ed-ac8f-ba4a-285d-4e2f9c58d0a4",
-    "ts": "2026-12-12T06:36:09.213Z",
-    "ch": "attitudefranco",
-    "artists": "Service Conseil",
-    "title": "Royaume du roupillon"
   }
 ]
