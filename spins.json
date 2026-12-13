@@ -1,5 +1,33 @@
 [
   {
+    "id": "8bfbff89-1868-e6ea-6462-49b3755f9d3f",
+    "ts": "2026-12-13T05:04:32.277Z",
+    "ch": "attitudefranco",
+    "artists": "Brue",
+    "title": "Des nouveaux ami·e·s"
+  },
+  {
+    "id": "1f4fd1b6-a5a6-769a-1cfa-75e3a857e892",
+    "ts": "2026-12-13T05:01:37.665Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "b3ef800f-837f-0bdb-703f-4791bc903241",
+    "ts": "2026-12-13T05:01:35.665Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "30d90b87-2cb8-2962-f3a5-46587068adb9",
+    "ts": "2026-12-13T05:00:03.680Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
     "id": "20023907-9a14-eaf5-c59a-6a1aff672011",
     "ts": "2026-12-13T04:58:15.481Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lalonde",
     "title": "Attention la vie est courte (1970)"
-  },
-  {
-    "id": "39777692-0191-f41c-6618-d51031fe9798",
-    "ts": "2026-12-12T10:18:36.139Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "c246577b-42c7-66bd-31ad-f3f385f1512c",
-    "ts": "2026-12-12T10:18:21.887Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Maurice au bistro (2000)"
-  },
-  {
-    "id": "56806371-d48d-5365-adc7-677d2c8d5b6b",
-    "ts": "2026-12-12T10:17:31.452Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "601f7b8b-278f-3ece-3009-aafe5a48502f",
-    "ts": "2026-12-12T10:16:06.921Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
   }
 ]
