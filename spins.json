@@ -1,5 +1,33 @@
 [
   {
+    "id": "2a0b94d8-833c-9444-0c23-15e9aded7938",
+    "ts": "2026-12-13T12:38:03.201Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "a1935e88-1b60-8083-2c34-0079caf197d0",
+    "ts": "2026-12-13T12:36:16.832Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Kelly",
+    "title": "Rideau tombe"
+  },
+  {
+    "id": "50ebb0ea-a54f-45a4-ed06-0f3443e661b8",
+    "ts": "2026-12-13T12:35:39.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "ab46afd7-9445-e89e-7c6d-9db0fab9c8f5",
+    "ts": "2026-12-13T12:35:04.046Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
     "id": "e31d78a7-00eb-23a6-9c2b-3612fada3876",
     "ts": "2026-12-13T12:32:50.918Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "094bb9da-11d5-bec8-9ccb-2f2c55befb63",
-    "ts": "2026-12-12T18:01:45.705Z",
-    "ch": "influencefranco",
-    "artists": "Nicole Arrage",
-    "title": "Je t'attends pour Noel"
-  },
-  {
-    "id": "bdc951af-49f6-f70e-2066-fe9c5462a07d",
-    "ts": "2026-12-12T18:01:12.024Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "4ce12466-28f1-8661-df7a-a583a7e47e2b",
-    "ts": "2026-12-12T18:00:22.711Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "1c8d2cf9-6d1f-fd20-6019-55661d9f41d8",
-    "ts": "2026-12-12T17:58:26.563Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
   }
 ]
