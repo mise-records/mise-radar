@@ -1,5 +1,19 @@
 [
   {
+    "id": "409ba9d2-38a9-8d27-09a4-49c2ca31d555",
+    "ts": "2026-12-13T09:52:21.117Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Magnifique"
+  },
+  {
+    "id": "f468f341-37e3-e755-1e68-6f2527e43525",
+    "ts": "2026-12-13T09:51:43.847Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
     "id": "8128a96f-2af1-8fba-6c17-325ed9e6041d",
     "ts": "2026-12-13T09:48:14.513Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chaude Chaleur",
     "title": "Chambre noire"
-  },
-  {
-    "id": "3b316409-0b5a-5344-2c81-66dd2d7ba1a1",
-    "ts": "2026-12-12T15:14:35.882Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "7899d899-0014-760b-f2df-91fa6c31d411",
-    "ts": "2026-12-12T15:13:50.209Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
