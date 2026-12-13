@@ -1,10 +1,52 @@
 [
   {
+    "id": "17377805-1dfd-1ef8-0c0f-66920d84966d",
+    "ts": "2026-12-13T07:33:42.381Z",
+    "ch": "lestubesfranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
+    "id": "26736bff-6a28-520d-3f8d-644d8e1bf59f",
+    "ts": "2026-12-13T07:33:28.636Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "a6da2c60-e912-085d-e29a-f7c19b3f1835",
+    "ts": "2026-12-13T07:32:02.454Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
+    "id": "34bba71f-b14e-98b5-cd55-e268a4400153",
+    "ts": "2026-12-13T07:30:57.599Z",
+    "ch": "influencefranco",
+    "artists": "FDVM",
+    "title": "Tant pis pour elle (feat. Charlotte Cardin) (Remix)"
+  },
+  {
+    "id": "dc205aaf-2e6b-3936-2ae0-74364ce1f5c0",
+    "ts": "2026-12-13T07:30:17.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
     "id": "92b531c9-d4bd-7661-bb93-a28a320d7045",
     "ts": "2026-12-13T07:28:24.831Z",
     "ch": "attitudefranco",
     "artists": "Alphonse Bisaillon",
     "title": "l'avenir et moi"
+  },
+  {
+    "id": "0af2b84e-57f4-c419-e521-e0ec82339e83",
+    "ts": "2026-12-13T07:28:19.213Z",
+    "ch": "influencefranco",
+    "artists": "ORANGE O'",
+    "title": "Tous nos rêves sont morts"
   },
   {
     "id": "08b23537-47cf-18fb-a627-351df55e3755",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ced Auger X Buzzy Bwoy",
     "title": "M'man j'lache la run"
-  },
-  {
-    "id": "576daf40-ec62-cfcd-b9ca-a9e7622262cf",
-    "ts": "2026-12-12T12:52:13.159Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "b2f6ec45-d1df-97aa-c370-3b3b7268f438",
-    "ts": "2026-12-12T12:51:52.043Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "0e38b5ad-0e35-f582-43f5-45e01f276f14",
-    "ts": "2026-12-12T12:51:45.896Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Rouler en août"
-  },
-  {
-    "id": "3ec88424-045e-ba3a-59ee-a99da7b70d3a",
-    "ts": "2026-12-12T12:49:34.189Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "c46f546a-7b82-c0b6-371b-bf09d3f3c851",
-    "ts": "2026-12-12T12:48:59.948Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
-  },
-  {
-    "id": "9ae58245-912b-9bab-8330-d030a0a67127",
-    "ts": "2026-12-12T12:48:59.806Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
