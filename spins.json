@@ -1,5 +1,33 @@
 [
   {
+    "id": "8861f5a9-d2d3-b149-29eb-ca24613c1ca7",
+    "ts": "2026-12-13T22:39:04.137Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "8de74a7f-9359-51df-c3bf-00c3f0534c3b",
+    "ts": "2026-12-13T22:38:30.314Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "93f5abd0-1b60-0438-3ced-1ad908970b34",
+    "ts": "2026-12-13T22:37:35.431Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
+    "id": "ed8d8d28-b3a6-c496-96ff-c4450d0e037e",
+    "ts": "2026-12-13T22:36:09.548Z",
+    "ch": "influencefranco",
+    "artists": "Raffy & King Melrose",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
     "id": "2eb511a4-ef6a-d334-95e7-e3e0296a3831",
     "ts": "2026-12-13T22:34:55.694Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "5ef42f84-6b30-c5ce-c549-e2a374c4c607",
-    "ts": "2026-12-13T04:05:29.427Z",
-    "ch": "influencefranco",
-    "artists": "Less",
-    "title": "Chaque fois"
-  },
-  {
-    "id": "7b96f99e-32df-891d-78e9-b510d7cbc4a3",
-    "ts": "2026-12-13T04:05:09.824Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "e4f8ac87-7fb5-593b-b6de-3f36144805a6",
-    "ts": "2026-12-13T04:03:30.782Z",
-    "ch": "attitudefranco",
-    "artists": "Petite Amie",
-    "title": "M'effacer"
-  },
-  {
-    "id": "ed11850f-4bff-09a0-ae82-eaee8e8a4a6a",
-    "ts": "2026-12-13T04:02:11.504Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "L'hiver feat. Karim Ouellet"
   }
 ]
