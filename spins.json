@@ -1,5 +1,40 @@
 [
   {
+    "id": "036a13f7-fd9c-b09c-e2fe-94469863b21b",
+    "ts": "2026-12-13T16:53:00.399Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "2e88e79f-0b26-259d-3eed-9e0fa61cb4b5",
+    "ts": "2026-12-13T16:52:48.650Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
+    "id": "89dce201-4302-d401-3f21-a2e7b05aac1e",
+    "ts": "2026-12-13T16:50:08.814Z",
+    "ch": "influencefranco",
+    "artists": "Emmanuelle Querry",
+    "title": "Quatre coins"
+  },
+  {
+    "id": "7ed80762-5d17-91bc-5854-4ba16b779d63",
+    "ts": "2026-12-13T16:50:04.223Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "eb14cd28-83d9-7dc3-2d11-fa1eb82b103a",
+    "ts": "2026-12-13T16:49:45.244Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Marche seul (1990)"
+  },
+  {
     "id": "db110af3-d14c-4a08-ee90-02c566158a40",
     "ts": "2026-12-13T16:47:15.589Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "6e23324f-733c-169d-d9b1-fc0c94dc30f7",
-    "ts": "2026-12-12T22:22:09.158Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "4a2b49c3-a993-3e2c-1e7c-d59726cf82d5",
-    "ts": "2026-12-12T22:21:57.496Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
-  },
-  {
-    "id": "6fec017f-4021-f366-ea6e-26ead7ef6761",
-    "ts": "2026-12-12T22:18:38.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "bbf07da0-c2df-02fe-ddda-135c6a5e4354",
-    "ts": "2026-12-12T22:18:20.433Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Carmen",
-    "title": "Dans la peau (1989)"
-  },
-  {
-    "id": "278a56e6-58d7-7d85-20b3-31e7bb83a06a",
-    "ts": "2026-12-12T22:17:41.061Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
