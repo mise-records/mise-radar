@@ -1,5 +1,26 @@
 [
   {
+    "id": "f53e9aea-bbfb-f9bf-9bb3-1cbcd9885c15",
+    "ts": "2026-12-13T02:43:40.999Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "fcdb654b-75df-c989-61aa-4cdf96cadac4",
+    "ts": "2026-12-13T02:42:00.610Z",
+    "ch": "influencefranco",
+    "artists": "Chloé Doyon & Mc Grizz",
+    "title": "Rester"
+  },
+  {
+    "id": "efd8e0c8-92fb-3882-3d1a-f2d3bb2ee8b5",
+    "ts": "2026-12-13T02:42:00.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
     "id": "efb00704-164b-05d1-7be7-4997b4be8e76",
     "ts": "2026-12-13T02:39:52.787Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maryse Letarte",
     "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "97b0f157-52d9-4d02-3a25-2405345ab8c6",
-    "ts": "2026-12-12T08:03:14.977Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Pas le temps de jouer"
-  },
-  {
-    "id": "d5a8cabe-017e-a407-d583-e594cc7ef0c3",
-    "ts": "2026-12-12T08:02:54.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "0ca5d4fe-fcb1-0284-ae62-cf12b5922323",
-    "ts": "2026-12-12T08:00:15.080Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
   }
 ]
