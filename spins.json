@@ -1,5 +1,26 @@
 [
   {
+    "id": "965923b9-056f-66fb-14d0-8f43ab321770",
+    "ts": "2026-12-13T17:22:55.396Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Mademoiselle"
+  },
+  {
+    "id": "61c989be-e070-f5a3-3eec-02484ce7328c",
+    "ts": "2026-12-13T17:22:04.718Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "10ddc202-7f1f-827d-5f20-943a004fd051",
+    "ts": "2026-12-13T17:19:53.148Z",
+    "ch": "influencefranco",
+    "artists": "theodora",
+    "title": "Des mythos"
+  },
+  {
     "id": "8f5bf052-a97c-6c42-4d23-af616b27cebf",
     "ts": "2026-12-13T17:19:22.668Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Alexe",
     "title": "Je veux jouer"
-  },
-  {
-    "id": "5a35915b-f5dc-8570-da73-b96c5c19ed1e",
-    "ts": "2026-12-12T22:52:36.624Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "c896a224-b5e1-ffa1-cb7b-b6bf5302909f",
-    "ts": "2026-12-12T22:52:06.901Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "e8573c92-2b0a-eb15-93ff-e17a3e5702b1",
-    "ts": "2026-12-12T22:49:39.693Z",
-    "ch": "influencefranco",
-    "artists": "Mirani Coelho",
-    "title": "Caramel salé"
   }
 ]
