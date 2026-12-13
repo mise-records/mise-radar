@@ -1,5 +1,40 @@
 [
   {
+    "id": "dcf525e8-e937-c0e6-f576-70c95db292df",
+    "ts": "2026-12-13T13:23:21.978Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Valentina"
+  },
+  {
+    "id": "e5e3a7ce-0fea-b70a-473a-f321fdc50cf5",
+    "ts": "2026-12-13T13:23:09.237Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "3dee7eb7-1fa8-c300-9dbb-ec01c8a3ff67",
+    "ts": "2026-12-13T13:22:37.617Z",
+    "ch": "attitudefranco",
+    "artists": "DoMarier",
+    "title": "Helicoptere"
+  },
+  {
+    "id": "167f78b1-9b2b-4761-5da8-99df40c9b1f2",
+    "ts": "2026-12-13T13:21:09.101Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Betta Lemme",
+    "title": "Dance With the Sun (Ole Ole)"
+  },
+  {
+    "id": "50d1dc4a-50eb-17f3-acfc-94c9a1622626",
+    "ts": "2026-12-13T13:19:53.701Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
     "id": "62e1711e-2bb6-8d22-a890-86bf55ac4e53",
     "ts": "2026-12-13T13:18:38.294Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emile Bilodeau",
     "title": "Mauvais Temps"
-  },
-  {
-    "id": "ec81f44a-ff0e-d345-2f62-ddfae35519ad",
-    "ts": "2026-12-12T18:47:52.373Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "dd077a0e-0dc8-52f7-4699-e5efdbc7a770",
-    "ts": "2026-12-12T18:46:49.530Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "86b8026a-5919-2f96-0875-9728bd569f60",
-    "ts": "2026-12-12T18:45:27.004Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "e4f77212-bc45-ddd5-2f15-6bd012a24783",
-    "ts": "2026-12-12T18:44:50.117Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "La journee va etre chaude"
-  },
-  {
-    "id": "64cf489c-131a-7288-08b7-a577746ff0df",
-    "ts": "2026-12-12T18:43:14.400Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
   }
 ]
