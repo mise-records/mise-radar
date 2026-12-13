@@ -1,5 +1,40 @@
 [
   {
+    "id": "d29a3193-11a9-8eff-ca2e-2d9d4f517d46",
+    "ts": "2026-12-13T04:18:50.378Z",
+    "ch": "attitudefranco",
+    "artists": "Andy Jon",
+    "title": "La plage"
+  },
+  {
+    "id": "08ece767-2ee7-295d-cbab-09d0d86a275a",
+    "ts": "2026-12-13T04:18:13.673Z",
+    "ch": "influencefranco",
+    "artists": "Monk.E, Moudjad, Grems, Mike Shaab",
+    "title": "Je suis"
+  },
+  {
+    "id": "563f1d40-efde-0027-40b6-4cbff3159700",
+    "ts": "2026-12-13T04:17:41.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "8b0c3f54-5461-436c-c4bd-5505479a6b47",
+    "ts": "2026-12-13T04:15:55.982Z",
+    "ch": "attitudefranco",
+    "artists": "Rosemarie Gauthier, Kourage",
+    "title": "Chambre Noire"
+  },
+  {
+    "id": "45182dfb-dfcd-f10b-2ee6-18da2135252a",
+    "ts": "2026-12-13T04:15:06.867Z",
+    "ch": "influencefranco",
+    "artists": "Jamcrew",
+    "title": "Kraken"
+  },
+  {
     "id": "8bec1b2c-4468-8858-5195-6f78f81c6296",
     "ts": "2026-12-13T04:13:02.107Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "60e2723e-031f-c90d-5817-3ef6ad9f0a30",
-    "ts": "2026-12-12T09:39:39.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "3d34d409-6774-a710-76b2-702c245c67fd",
-    "ts": "2026-12-12T09:38:42.213Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "6b4f39ca-ab9a-be51-494a-7f97a7610d73",
-    "ts": "2026-12-12T09:37:02.738Z",
-    "ch": "attitudefranco",
-    "artists": "Alain-Francois",
-    "title": "C'est comme ca ca se passe"
-  },
-  {
-    "id": "18d4d986-ba54-e0c8-daa2-97a4a3f2a4eb",
-    "ts": "2026-12-12T09:36:20.314Z",
-    "ch": "influencefranco",
-    "artists": "Jeffrey Piton",
-    "title": "Ce qui me rend vivant"
-  },
-  {
-    "id": "1544edc9-9d25-cbf0-5693-0619dd87edab",
-    "ts": "2026-12-12T09:36:09.378Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
   }
 ]
