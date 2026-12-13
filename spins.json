@@ -1,5 +1,33 @@
 [
   {
+    "id": "aab2c9b7-396e-dd05-c2c0-be3aa132dd80",
+    "ts": "2026-12-13T08:43:14.796Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "ffdd5edb-33e5-c4f1-9b02-429235d8200f",
+    "ts": "2026-12-13T08:42:25.387Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "5026f365-2549-97ad-19e1-7db557c4b6a7",
+    "ts": "2026-12-13T08:41:16.198Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "93c03272-8845-2070-ade4-a18f57d8a1b2",
+    "ts": "2026-12-13T08:39:59.282Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
     "id": "2c36dd00-7471-0ec9-9c17-9b6f79cbf975",
     "ts": "2026-12-13T08:38:51.485Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mylene Farmer",
     "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "dd91aeed-8609-0bcd-9a1a-bf215ef4c751",
-    "ts": "2026-12-12T14:03:34.548Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "1a1918c9-a303-5b6c-a5d2-0256acdc2ab9",
-    "ts": "2026-12-12T14:02:27.928Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "70d7730d-31d7-0e1e-77fb-3e8702fcac4f",
-    "ts": "2026-12-12T14:01:29.704Z",
-    "ch": "influencefranco",
-    "artists": "Arpin Lépine",
-    "title": "Chance"
-  },
-  {
-    "id": "5bfe1ea8-627d-7f23-e39d-ccbb51695481",
-    "ts": "2026-12-12T14:01:16.109Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
   }
 ]
