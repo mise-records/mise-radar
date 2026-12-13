@@ -1,5 +1,47 @@
 [
   {
+    "id": "aabadb69-8309-2d75-6993-50965eaf0dad",
+    "ts": "2026-12-13T08:14:58.811Z",
+    "ch": "influencefranco",
+    "artists": "Miro (feat. Eli Rose)",
+    "title": "Ma Way"
+  },
+  {
+    "id": "8cf555c7-da5e-6dbe-d80c-98f1e3d6fad4",
+    "ts": "2026-12-13T08:14:28.689Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "93e6f598-93a0-4897-64e4-dc0bb9c8ee91",
+    "ts": "2026-12-13T08:13:39.412Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "De bord en bord"
+  },
+  {
+    "id": "d08b4eee-59d2-2abe-0922-7abda8cc7ae3",
+    "ts": "2026-12-13T08:11:50.417Z",
+    "ch": "influencefranco",
+    "artists": "Corneille & Vitaa",
+    "title": "Ensemble"
+  },
+  {
+    "id": "090fe596-57e4-6782-8790-66b91e9f1095",
+    "ts": "2026-12-13T08:10:47.737Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "54d89aa7-f819-af0f-00b3-0d5d85350763",
+    "ts": "2026-12-13T08:09:32.063Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
     "id": "a8af2cca-61ee-a4ab-03b8-1b8ea2679265",
     "ts": "2026-12-13T08:09:10.171Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ca Cloche De Noel",
     "title": "Ton Retour Pour Noel"
-  },
-  {
-    "id": "9c155b70-a2c1-e0cc-36f5-8e6d3f60c22a",
-    "ts": "2026-12-12T13:33:03.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "9f07ceab-145b-ac5c-fcac-e576e00d153c",
-    "ts": "2026-12-12T13:32:45.277Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "26c6ec47-5fe1-c048-9540-3edf71cf14bc",
-    "ts": "2026-12-12T13:32:25.695Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "121dd400-c843-7690-3535-88f1cdaf3a99",
-    "ts": "2026-12-12T13:30:33.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Ginette (1974)"
-  },
-  {
-    "id": "dc2ca5a2-2d9b-a881-5f26-9b074bc40feb",
-    "ts": "2026-12-12T13:29:40.845Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "50f6d322-50a8-33d1-0dfc-a7f0e52915b0",
-    "ts": "2026-12-12T13:28:53.245Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le Secret"
   }
 ]
