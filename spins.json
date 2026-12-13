@@ -1,5 +1,26 @@
 [
   {
+    "id": "188f8c91-2e88-5725-81be-1a187d87a6cf",
+    "ts": "2026-12-13T15:42:41.961Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "a164aab6-3729-0fe1-78a8-de0a86c30f7e",
+    "ts": "2026-12-13T15:42:07.871Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Isabelle (1990)"
+  },
+  {
+    "id": "0378fa1a-dc69-bd91-c278-209b83b2bc47",
+    "ts": "2026-12-13T15:40:23.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Ginette Reno",
+    "title": "Des croissants de soleil (1973)"
+  },
+  {
     "id": "776d1080-d6d4-969f-4e77-cb551af11d07",
     "ts": "2026-12-13T15:38:43.711Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "f7b998c3-70da-db84-b54c-c48756e86512",
-    "ts": "2026-12-12T21:06:00.387Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "f777444d-639e-aaef-1715-3f86cc8d5002",
-    "ts": "2026-12-12T21:05:48.455Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "dcbf624b-b3ed-128f-c50d-b63abbd93c63",
-    "ts": "2026-12-12T21:03:36.179Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
   }
 ]
