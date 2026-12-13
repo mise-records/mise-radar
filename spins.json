@@ -1,5 +1,40 @@
 [
   {
+    "id": "4fcb932f-aec5-1760-493e-07d5049d227d",
+    "ts": "2026-12-13T04:43:54.935Z",
+    "ch": "influencefranco",
+    "artists": "IAM",
+    "title": "L'empire du cote obscur"
+  },
+  {
+    "id": "43339cc8-fe54-8ef8-062f-7f228554acc1",
+    "ts": "2026-12-13T04:43:24.909Z",
+    "ch": "attitudefranco",
+    "artists": "Salomé Leclerc",
+    "title": "Où on s'est trouvé"
+  },
+  {
+    "id": "10b67569-d416-66bc-78b4-fb954139b80e",
+    "ts": "2026-12-13T04:39:26.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "0aa9b820-59d0-b49d-faaf-ea234cb8ecad",
+    "ts": "2026-12-13T04:39:12.490Z",
+    "ch": "influencefranco",
+    "artists": "Irdens Exantus",
+    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
+  },
+  {
+    "id": "0d4a558c-cd29-a029-ad4b-9c06a60b7390",
+    "ts": "2026-12-13T04:39:05.052Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
     "id": "97479f23-597f-70d4-081d-34d2c98e3ce5",
     "ts": "2026-12-13T04:36:19.526Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sunny",
     "title": "Te Quiero"
-  },
-  {
-    "id": "0c7e23e8-afac-db97-d877-de466ecf33be",
-    "ts": "2026-12-12T10:01:40.649Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "3277ce70-98b6-8ed5-6adb-a82bdb4b93ee",
-    "ts": "2026-12-12T09:59:53.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "df9b4b25-f093-955c-72ee-c0259c028ca0",
-    "ts": "2026-12-12T09:59:06.458Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "48e7ca34-0f18-160f-223c-5553669d1b87",
-    "ts": "2026-12-12T09:58:09.596Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "000e6ace-92ef-6172-875c-3f83a5edc155",
-    "ts": "2026-12-12T09:57:08.269Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
   }
 ]
