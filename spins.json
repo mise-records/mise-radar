@@ -1,5 +1,40 @@
 [
   {
+    "id": "bb76c67f-6370-d186-124a-c48e8c435356",
+    "ts": "2026-12-13T01:42:56.484Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "901a33cc-5e6d-8155-07be-d5706e527f16",
+    "ts": "2026-12-13T01:42:21.456Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Normal / anormal"
+  },
+  {
+    "id": "908a6db0-b8b6-ac45-21c7-95a9226881f0",
+    "ts": "2026-12-13T01:42:11.493Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "682fc547-8229-7ec7-e8ed-04233711982f",
+    "ts": "2026-12-13T01:40:16.767Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
+    "id": "defeb443-12f5-a83d-3ad7-d3c2dd3c1abe",
+    "ts": "2026-12-13T01:40:07.939Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Chaussee"
+  },
+  {
     "id": "0161dac8-7c69-5de6-d1f6-b6057051101d",
     "ts": "2026-12-13T01:39:08.239Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Bottine Souriante",
     "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "40b31207-219b-1fa3-8861-fb29863e3710",
-    "ts": "2026-12-12T06:59:44.998Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "eee01703-c447-72c4-5d3b-2609714cc128",
-    "ts": "2026-12-12T06:58:53.444Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
-  },
-  {
-    "id": "1447a03e-8e03-7db1-2505-577091c3d1bf",
-    "ts": "2026-12-12T06:57:13.340Z",
-    "ch": "attitudefranco",
-    "artists": "Mononc' Serge",
-    "title": "Vendeur de biere"
-  },
-  {
-    "id": "b57683aa-a64d-6ceb-5b16-5a100fef8696",
-    "ts": "2026-12-12T06:55:10.700Z",
-    "ch": "influencefranco",
-    "artists": "Imposs & Tina Leon",
-    "title": "Lumiere"
-  },
-  {
-    "id": "4360d95c-aa4d-1738-403c-fea7e9068b9e",
-    "ts": "2026-12-12T06:54:44.593Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
   }
 ]
