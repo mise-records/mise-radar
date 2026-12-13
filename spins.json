@@ -1,5 +1,47 @@
 [
   {
+    "id": "2c36dd00-7471-0ec9-9c17-9b6f79cbf975",
+    "ts": "2026-12-13T08:38:51.485Z",
+    "ch": "influencefranco",
+    "artists": "Domeno",
+    "title": "Alleys (Version francaise) [feat. Kain]"
+  },
+  {
+    "id": "0ca6f657-613f-be36-b3d0-950549ef4c6b",
+    "ts": "2026-12-13T08:37:54.936Z",
+    "ch": "attitudefranco",
+    "artists": "Chloe Leclerc",
+    "title": "Decembre"
+  },
+  {
+    "id": "8272aa99-0726-8359-d9d8-8ffa65b9a6b5",
+    "ts": "2026-12-13T08:35:47.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "a792e48c-2a6c-609a-854b-599652b6ca56",
+    "ts": "2026-12-13T08:35:44.126Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "178a9e2e-783f-e7aa-158f-b0a9b49f06d0",
+    "ts": "2026-12-13T08:34:53.976Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Pas d'chilling (feat. Skandal) (1998)"
+  },
+  {
+    "id": "5464e7e3-b922-5102-17ab-ab94fc5eb7eb",
+    "ts": "2026-12-13T08:34:30.801Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "aa893067-71d0-56c0-5caf-0fd5b036b9b4",
     "ts": "2026-12-13T08:32:37.218Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Classels",
     "title": "Le sentier de neige"
-  },
-  {
-    "id": "e727593f-2690-b611-fd9d-94635a67d84d",
-    "ts": "2026-12-12T13:58:44.772Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "e8a12284-d366-16b6-1b93-de89af529bd6",
-    "ts": "2026-12-12T13:58:44.427Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "d808b9de-62ef-a7c1-3c91-d4128add1618",
-    "ts": "2026-12-12T13:57:49.096Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "0d5d4a50-122a-6736-799c-0d15f87834c6",
-    "ts": "2026-12-12T13:56:42.273Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Quelque chose"
-  },
-  {
-    "id": "fe2863c8-688a-d984-a041-7a247b78645b",
-    "ts": "2026-12-12T13:56:00.130Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "ec3980b1-5d7b-c572-ecc3-c2765a65d98b",
-    "ts": "2026-12-12T13:55:20.038Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
   }
 ]
