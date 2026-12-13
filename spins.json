@@ -1,5 +1,33 @@
 [
   {
+    "id": "5fc66ed0-bf8e-3935-ef8f-668a227e717f",
+    "ts": "2026-12-13T03:03:55.081Z",
+    "ch": "attitudefranco",
+    "artists": "Will Verreault",
+    "title": "Feu de foret"
+  },
+  {
+    "id": "31413c90-f3ef-0195-e402-02e2b4cec7ca",
+    "ts": "2026-12-13T03:01:46.060Z",
+    "ch": "influencefranco",
+    "artists": "Lary Kidd",
+    "title": "La grande beaute"
+  },
+  {
+    "id": "a1698114-c208-f0c0-4c09-c9cd76740400",
+    "ts": "2026-12-13T03:01:16.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Kashtin",
+    "title": "Tipatshimun (1989)"
+  },
+  {
+    "id": "0992bd40-a5db-5ea6-74f8-f8bf586e1c3c",
+    "ts": "2026-12-13T03:00:19.448Z",
+    "ch": "attitudefranco",
+    "artists": "Bon Enfant",
+    "title": "Aujourd'hui"
+  },
+  {
     "id": "71656883-47b6-1de2-dd11-7593088d7b63",
     "ts": "2026-12-13T02:58:49.967Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "64110411-9d8a-163b-e025-7a1374d78fc3",
-    "ts": "2026-12-12T08:23:50.987Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "282f431b-0e60-eaee-9da1-a17dde31fe08",
-    "ts": "2026-12-12T08:21:53.909Z",
-    "ch": "influencefranco",
-    "artists": "Yes Mccan",
-    "title": "Dans la peau (Anxiety)"
-  },
-  {
-    "id": "f5dfd625-5c38-8de5-43d9-f2ba381a7f83",
-    "ts": "2026-12-12T08:21:25.173Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "61637ecb-ff47-d5c8-b3f5-6f183f5a1656",
-    "ts": "2026-12-12T08:19:18.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
   }
 ]
