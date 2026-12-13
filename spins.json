@@ -1,5 +1,26 @@
 [
   {
+    "id": "7fa161ae-afef-611d-54c6-fe368ce97f6a",
+    "ts": "2026-12-13T21:57:45.945Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "b5ab7ef9-2a08-c860-2405-ce1894235568",
+    "ts": "2026-12-13T21:57:18.432Z",
+    "ch": "influencefranco",
+    "artists": "Mouvement rap francophone",
+    "title": "Notre Monde (1990)"
+  },
+  {
+    "id": "e4492eec-ffb5-5c6d-53d5-7b6c5ba52f74",
+    "ts": "2026-12-13T21:56:31.390Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
     "id": "c49033a2-879c-9af4-a5b6-00bc0002f684",
     "ts": "2026-12-13T21:54:39.499Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Leveillee",
     "title": "Frederic (1961)"
-  },
-  {
-    "id": "e3fd9b79-6fa0-c316-05e2-5f539179d56f",
-    "ts": "2026-12-13T03:26:03.684Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Diaspo en Diapo"
-  },
-  {
-    "id": "f00602cd-16f6-c233-753d-3794a44b3581",
-    "ts": "2026-12-13T03:24:01.674Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "84b11228-cfb4-fd07-921f-5307691de9f1",
-    "ts": "2026-12-13T03:23:29.147Z",
-    "ch": "influencefranco",
-    "artists": "Ms. Bella",
-    "title": "Bang Bang"
   }
 ]
