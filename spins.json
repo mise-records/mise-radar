@@ -1,5 +1,26 @@
 [
   {
+    "id": "b5817aee-5f79-e1f4-c1a3-9decee9c6ff8",
+    "ts": "2026-12-13T03:12:46.703Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & L'Aube",
+    "title": "Pas de cob"
+  },
+  {
+    "id": "8d577579-740b-84ca-dd09-93388d4d530e",
+    "ts": "2026-12-13T03:12:03.758Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "635e9ae7-5dc4-25bd-5318-46524d1a149c",
+    "ts": "2026-12-13T03:10:58.727Z",
+    "ch": "attitudefranco",
+    "artists": "Izzo Blues Coalition",
+    "title": "Encore et encore (Radio)"
+  },
+  {
     "id": "80c597ac-0d76-b846-29b4-bd1956f6c8a0",
     "ts": "2026-12-13T03:10:07.788Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chantal Renaud",
     "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "bf224d90-47fd-65d0-d704-052d2c16b0ff",
-    "ts": "2026-12-12T08:34:19.122Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "440b1a79-cc7d-6404-4115-8839a41cb24a",
-    "ts": "2026-12-12T08:33:12.286Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "1dedfce0-3dad-a3c1-26f1-91f37a952c25",
-    "ts": "2026-12-12T08:31:08.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
