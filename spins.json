@@ -1,5 +1,47 @@
 [
   {
+    "id": "ad678bf1-1018-bf7e-6977-a87f0a973e46",
+    "ts": "2026-12-13T02:19:00.484Z",
+    "ch": "influencefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Dans un elan"
+  },
+  {
+    "id": "b2950201-15e6-28f3-4882-8dcaf4800e5b",
+    "ts": "2026-12-13T02:18:42.690Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
+    "id": "633b65e9-c4dd-82ce-9076-2bba6e9c485c",
+    "ts": "2026-12-13T02:17:56.617Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
+    "id": "725735a9-c658-0375-5c5a-1ce8b8beeb0a",
+    "ts": "2026-12-13T02:15:57.202Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
+    "id": "69d26d07-5efa-e186-c60a-440fb6677f1c",
+    "ts": "2026-12-13T02:15:37.505Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "03dbe93a-da39-e746-c064-5034629dd026",
+    "ts": "2026-12-13T02:14:25.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
     "id": "30f146e3-313f-cb01-50fd-094ef8c3495e",
     "ts": "2026-12-13T02:13:25.125Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "@siriusxmfranco",
     "title": "Le Stade de Fredz revu par Kamakazi"
-  },
-  {
-    "id": "9b12ddab-1e59-59e4-aa99-9ba14bd456cd",
-    "ts": "2026-12-12T07:39:50.295Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "L'homme 7 up (1999)"
-  },
-  {
-    "id": "af278b67-c349-9add-63ca-51d08b99320e",
-    "ts": "2026-12-12T07:37:40.426Z",
-    "ch": "influencefranco",
-    "artists": "Misteur Valaire feat. Karim Ouellet",
-    "title": "L'amour est un monstre (2014)"
-  },
-  {
-    "id": "fa7201d5-8b6a-705c-1fea-ac5905fcc42c",
-    "ts": "2026-12-12T07:37:04.429Z",
-    "ch": "attitudefranco",
-    "artists": "Les Culs-de-sac",
-    "title": "Noel en caravane"
-  },
-  {
-    "id": "1ec4fa02-4a86-ec36-1a3f-69508a4b0daf",
-    "ts": "2026-12-12T07:36:22.042Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "4a6a2277-ae17-4587-fe42-10d331082705",
-    "ts": "2026-12-12T07:34:25.881Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "ed5c0c16-d6a0-9af1-f44d-6e6b7e3109a9",
-    "ts": "2026-12-12T07:34:00.209Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
   }
 ]
