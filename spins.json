@@ -1,5 +1,47 @@
 [
   {
+    "id": "c4c4249c-5f03-845a-b723-3ae207c914ca",
+    "ts": "2026-12-13T20:33:16.615Z",
+    "ch": "influencefranco",
+    "artists": "Nik Segoya",
+    "title": "Rester avec toi"
+  },
+  {
+    "id": "9b9ae52b-af40-f31a-6026-bd2e4c1c9222",
+    "ts": "2026-12-13T20:32:59.324Z",
+    "ch": "attitudefranco",
+    "artists": "Metivier",
+    "title": "Feux de joie"
+  },
+  {
+    "id": "864e72e9-8c48-e906-a8e3-6946ac8f8a3d",
+    "ts": "2026-12-13T20:32:21.929Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "5f7d65fc-eb80-db48-a87e-97da223dd040",
+    "ts": "2026-12-13T20:30:03.321Z",
+    "ch": "influencefranco",
+    "artists": "Tel Kel, Taktika",
+    "title": "Disque d'or"
+  },
+  {
+    "id": "8c0e7cba-935c-046c-9c0e-692d43d0ebbc",
+    "ts": "2026-12-13T20:28:49.214Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "3085f545-b557-5243-3b86-47e4f40cc8bd",
+    "ts": "2026-12-13T20:28:34.577Z",
+    "ch": "lestubesfranco",
+    "artists": "Anne Anderssen",
+    "title": "Romeo et Julianne (1974)"
+  },
+  {
     "id": "bec97c36-e1da-ffcd-6e5b-ccb4dffae7f0",
     "ts": "2026-12-13T20:26:07.213Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "fd64bba9-5a3b-9c45-5dd6-ed71f02ba46c",
-    "ts": "2026-12-13T02:02:38.448Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "bd6c36e8-7729-9533-b795-2d31e6f931c4",
-    "ts": "2026-12-13T02:02:28.572Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "Dans ma tête"
-  },
-  {
-    "id": "015cc845-b2d0-ed1a-c91c-a5454b9f29af",
-    "ts": "2026-12-13T02:00:01.830Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
-  },
-  {
-    "id": "17caafa7-dcd8-c270-b201-8ff3fe062822",
-    "ts": "2026-12-13T01:59:40.267Z",
-    "ch": "influencefranco",
-    "artists": "Miro",
-    "title": "Milles à la ronde"
-  },
-  {
-    "id": "5bd70754-b527-660d-641f-1b46c4ea69b2",
-    "ts": "2026-12-13T01:59:07.179Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "7d3313c9-3b9b-9bc8-a4f5-62e397431cbb",
-    "ts": "2026-12-13T01:57:53.491Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
   }
 ]
