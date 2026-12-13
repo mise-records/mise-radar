@@ -1,5 +1,47 @@
 [
   {
+    "id": "300bf9a0-fec2-069a-e371-21aa0d9bd3d3",
+    "ts": "2026-12-13T15:25:09.515Z",
+    "ch": "attitudefranco",
+    "artists": "Bel Ours",
+    "title": "En plein vol"
+  },
+  {
+    "id": "cd7dd81f-3f4c-59cb-0148-7996b85d9909",
+    "ts": "2026-12-13T15:23:42.780Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
+    "id": "0c9f7472-7713-e2f7-0b0b-4a50b12a075b",
+    "ts": "2026-12-13T15:23:38.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "ab97bae1-50e0-8036-9606-47e5cf48f9f4",
+    "ts": "2026-12-13T15:21:28.462Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "e05db571-0816-6763-83f8-1f1dad9fd767",
+    "ts": "2026-12-13T15:20:16.838Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "90840fd2-2d87-a230-e367-db1b3c27a6b8",
+    "ts": "2026-12-13T15:19:34.972Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
     "id": "6005a5d8-bd91-450a-d5af-f79f1cfac592",
     "ts": "2026-12-13T15:17:28.631Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kapois Lamort",
     "title": "Sansarica"
-  },
-  {
-    "id": "8254fcf1-6822-fa7d-59d4-0a69eb9f32e9",
-    "ts": "2026-12-12T20:49:19.015Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Bonne fête (outtake)"
-  },
-  {
-    "id": "17a48bad-e73c-826a-8fca-304765357cb0",
-    "ts": "2026-12-12T20:49:13.166Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "dfc10cd0-f394-d5c4-7120-86a85db93131",
-    "ts": "2026-12-12T20:49:05.635Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "1f69751f-7d0e-9fcc-fb28-453a97ac71f5",
-    "ts": "2026-12-12T20:46:49.527Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "74c4d8df-13ee-433c-dfba-ed13f54ea691",
-    "ts": "2026-12-12T20:45:51.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Dery",
-    "title": "Le monde est rendu peace"
-  },
-  {
-    "id": "83287017-38af-fcc7-c198-7d1ef8254126",
-    "ts": "2026-12-12T20:44:58.546Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "Encore et encore"
   }
 ]
