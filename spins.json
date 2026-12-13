@@ -1,5 +1,47 @@
 [
   {
+    "id": "37dd586d-a778-1022-f37c-2c522358e260",
+    "ts": "2026-12-13T15:49:02.637Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
+    "id": "c5cdff73-b23c-6017-4475-3cb6ba1035f4",
+    "ts": "2026-12-13T15:48:14.732Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "17a3e4e0-b958-39e5-66a3-52bbc546940c",
+    "ts": "2026-12-13T15:46:46.527Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
+    "id": "0aecb4ad-f1b6-97d9-442a-8e3528e319bc",
+    "ts": "2026-12-13T15:45:49.284Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "8bfaf5a2-8eaa-e1bf-5463-075cf4fd27e2",
+    "ts": "2026-12-13T15:44:54.508Z",
+    "ch": "attitudefranco",
+    "artists": "Caroline Savoie",
+    "title": "Quel tourment ! (feat. Jeanne Côté & Ponteix)"
+  },
+  {
+    "id": "8333e156-b555-0139-8711-93076d75c9cf",
+    "ts": "2026-12-13T15:43:29.124Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
     "id": "188f8c91-2e88-5725-81be-1a187d87a6cf",
     "ts": "2026-12-13T15:42:41.961Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence St-Martin",
     "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "d8d69f25-0352-6290-89a3-eb48c1d3f320",
-    "ts": "2026-12-12T21:12:14.443Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "9e60c166-e225-1369-f0d7-83746e422078",
-    "ts": "2026-12-12T21:11:39.160Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "f2e40fb0-7a3b-aa7e-ea8a-3d787dc29674",
-    "ts": "2026-12-12T21:11:23.248Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "07f9a817-2d65-cb2f-d5c0-2c70430bb1a0",
-    "ts": "2026-12-12T21:09:13.678Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "d4017133-821c-e93f-865b-8a79075bb00f",
-    "ts": "2026-12-12T21:08:49.652Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "893bf946-7118-0abb-14c5-08884217acef",
-    "ts": "2026-12-12T21:07:13.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
   }
 ]
