@@ -1,5 +1,33 @@
 [
   {
+    "id": "b00576a5-ce60-9362-d22f-e75eda1b98a3",
+    "ts": "2026-12-13T10:13:35.406Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le blues d'la metropole (ed. remixee) [1975]"
+  },
+  {
+    "id": "2a5921ea-9a02-4dcf-5077-00b39e9e8bbb",
+    "ts": "2026-12-13T10:12:53.228Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "429eac33-0f71-fa45-c52a-3a906dcd287f",
+    "ts": "2026-12-13T10:11:06.554Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "1cea170c-a3d5-4030-a6df-87b878c018a0",
+    "ts": "2026-12-13T10:10:08.583Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
     "id": "30fd2c03-66e7-87bc-dee4-0ddf275e3faa",
     "ts": "2026-12-13T10:09:14.230Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "b3faebc7-6c5f-7055-9b05-446d721fe6ad",
-    "ts": "2026-12-12T15:37:08.656Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "9969fdab-9d41-7423-10c1-d7228446bb5a",
-    "ts": "2026-12-12T15:35:02.345Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "3f82d149-0dfd-cebb-086c-bfd49b63ce2f",
-    "ts": "2026-12-12T15:34:33.837Z",
-    "ch": "attitudefranco",
-    "artists": "Juste Robert",
-    "title": "Il fait toujours beau"
-  },
-  {
-    "id": "a0abf298-1b82-a4fc-1a9f-2f487d7db99c",
-    "ts": "2026-12-12T15:32:59.834Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
   }
 ]
