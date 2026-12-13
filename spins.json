@@ -1,5 +1,26 @@
 [
   {
+    "id": "e0930e48-33b7-112f-d65a-9cfd88425eca",
+    "ts": "2026-12-13T00:42:04.737Z",
+    "ch": "attitudefranco",
+    "artists": "Fyore",
+    "title": "FYORE"
+  },
+  {
+    "id": "a1e9b4be-c588-2c13-0534-877d06366e5b",
+    "ts": "2026-12-13T00:41:20.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
+    "id": "fccbcfa1-b028-061a-5364-5cd838acbc34",
+    "ts": "2026-12-13T00:40:43.771Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "76d5745d-83d5-e453-2b3f-5e49d8dbe6f2",
     "ts": "2026-12-13T00:38:55.063Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rainmen",
     "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "49267574-525e-f485-fb08-9ebd166d0fae",
-    "ts": "2026-12-12T05:58:48.983Z",
-    "ch": "attitudefranco",
-    "artists": "Capable!",
-    "title": "A38"
-  },
-  {
-    "id": "14a605b3-bca1-23eb-a89a-c3eff34a091c",
-    "ts": "2026-12-12T05:58:33.046Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "fdfd564b-cad1-fa5f-d61c-457728db2e43",
-    "ts": "2026-12-12T05:56:14.962Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
   }
 ]
