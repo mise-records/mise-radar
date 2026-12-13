@@ -1,5 +1,26 @@
 [
   {
+    "id": "a7c6d70b-3a04-6377-5fac-241317a1ba1a",
+    "ts": "2026-12-13T10:57:23.304Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "df9fea20-e7e0-64da-3425-bf5483ba55a2",
+    "ts": "2026-12-13T10:57:20.131Z",
+    "ch": "lestubesfranco",
+    "artists": "Jp Le Pad Tremblay",
+    "title": "Tu Sens Bon"
+  },
+  {
+    "id": "284014a0-f847-c724-fed0-e39f0f92ce09",
+    "ts": "2026-12-13T10:56:17.095Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
     "id": "0f103c56-a039-a2a7-a95f-41a4902b0a7f",
     "ts": "2026-12-13T10:53:47.029Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Cafeïne",
     "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "ded51358-1046-11c9-f3a1-692918f3e7a5",
-    "ts": "2026-12-12T16:18:45.519Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "2c41bdb8-649e-f87d-080f-e1abe3c1b02b",
-    "ts": "2026-12-12T16:18:39.887Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "93d91614-d346-0b13-749a-d00598226854",
-    "ts": "2026-12-12T16:17:46.346Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
   }
 ]
