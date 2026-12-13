@@ -1,5 +1,40 @@
 [
   {
+    "id": "ba2e7314-4139-b10d-aefd-5209eb72d600",
+    "ts": "2026-12-13T11:54:20.125Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
+    "id": "3146e0f4-19f0-96bf-6490-189401f98e8e",
+    "ts": "2026-12-13T11:53:41.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "7187f370-7f47-ad85-34bf-a59b40a85220",
+    "ts": "2026-12-13T11:52:55.903Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "23de0c02-9ac2-cde3-bb63-c63883ad6c16",
+    "ts": "2026-12-13T11:51:41.647Z",
+    "ch": "attitudefranco",
+    "artists": "Lotti",
+    "title": "Atterrissage"
+  },
+  {
+    "id": "b712f9cf-1c08-214f-b016-b5931e8271aa",
+    "ts": "2026-12-13T11:51:02.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
     "id": "998d08b3-ef40-02b8-c10b-df4c3b0e7d44",
     "ts": "2026-12-13T11:50:20.781Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "2b5bc0dd-b49a-05f5-ab14-f7bd6e3ec62b",
-    "ts": "2026-12-12T17:19:02.882Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "de8290e0-8844-53b8-22dd-a683825214e8",
-    "ts": "2026-12-12T17:17:51.074Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "86cac601-08fb-2b78-7b18-a562068374cf",
-    "ts": "2026-12-12T17:15:04.310Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
-  },
-  {
-    "id": "e2dcf380-a907-47a5-8270-7308f6d42a76",
-    "ts": "2026-12-12T17:14:13.533Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
-  },
-  {
-    "id": "c053d292-d908-4e03-a675-bf0a05b743f8",
-    "ts": "2026-12-12T17:13:57.384Z",
-    "ch": "lestubesfranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
   }
 ]
