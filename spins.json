@@ -1,5 +1,26 @@
 [
   {
+    "id": "c6092e0c-a432-a06c-9908-ce48a6016d22",
+    "ts": "2026-12-13T10:02:20.746Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "Tempête"
+  },
+  {
+    "id": "8512f33e-61b9-763c-7c46-3638dc7bb87f",
+    "ts": "2026-12-13T10:01:01.879Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "91b63902-f6b3-e2a3-3e83-8efa4c3c4a51",
+    "ts": "2026-12-13T10:00:05.718Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "maison-chalet II"
+  },
+  {
     "id": "da8b0769-0f1b-b4a6-d6db-3e0a14e60f20",
     "ts": "2026-12-13T09:59:13.541Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "CLCTF",
     "title": "Ready For Love"
-  },
-  {
-    "id": "fbfcf323-d55a-4ca2-3b0f-9491e5a08299",
-    "ts": "2026-12-12T15:26:10.979Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "0bfca885-459c-175e-59e7-e0f1b1bb7678",
-    "ts": "2026-12-12T15:25:00.627Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "ef60bc9f-20c1-9153-25d1-eb6df89e4a88",
-    "ts": "2026-12-12T15:23:54.074Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
   }
 ]
