@@ -1,5 +1,33 @@
 [
   {
+    "id": "2a01dd93-48ad-58b0-af76-46eca36dfea3",
+    "ts": "2026-12-13T02:53:34.884Z",
+    "ch": "influencefranco",
+    "artists": "Laurence St-Martin",
+    "title": "Après minuit"
+  },
+  {
+    "id": "d85a551d-db2a-8db4-bdf2-0cd6f4f49762",
+    "ts": "2026-12-13T02:52:06.129Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "a6dedbe1-0e3d-6b7e-bc20-a331b4822f4c",
+    "ts": "2026-12-13T02:51:04.123Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "d5b8a851-fa56-1e8b-cf8c-7851de4ceeac",
+    "ts": "2026-12-13T02:50:33.489Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Blouin",
+    "title": "Le temps de la grippe"
+  },
+  {
     "id": "9b9665dd-3b0b-7323-3e97-82f029eb026b",
     "ts": "2026-12-13T02:49:02.562Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "L'amour, le danger"
-  },
-  {
-    "id": "adb2db42-564c-cffa-b8e7-3506fb6a94ba",
-    "ts": "2026-12-12T08:12:32.067Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Coppee",
-    "title": "Demain il fera beau"
-  },
-  {
-    "id": "d46f354c-c32a-79e3-255a-6141594cd911",
-    "ts": "2026-12-12T08:11:32.814Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Saison"
-  },
-  {
-    "id": "1a6add5e-d11a-2a8c-77de-71af0b982ee1",
-    "ts": "2026-12-12T08:11:17.499Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "7aada589-d7cd-9184-1bf4-b647d31e9dd8",
-    "ts": "2026-12-12T08:10:22.166Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
   }
 ]
