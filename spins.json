@@ -1,5 +1,68 @@
 [
   {
+    "id": "ed2b47db-4e30-0902-79b2-eb1f229dbae6",
+    "ts": "2026-12-13T21:18:20.915Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "e937d924-6bee-f63a-6afd-dc62721cfef4",
+    "ts": "2026-12-13T21:17:32.954Z",
+    "ch": "influencefranco",
+    "artists": "Tifloccon",
+    "title": "ti claude"
+  },
+  {
+    "id": "6204fc46-5cdb-3fa1-6e15-c606978e6cfc",
+    "ts": "2026-12-13T21:17:26.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "1dec8f96-b5ee-c3a2-a6f2-230e6bd5c989",
+    "ts": "2026-12-13T21:15:15.526Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La bienseance (1975)"
+  },
+  {
+    "id": "2721106d-5318-4214-1d41-d8bfcbd8429d",
+    "ts": "2026-12-13T21:14:28.468Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
+    "id": "11a04425-1ab2-6049-a3ac-c523daffe230",
+    "ts": "2026-12-13T21:13:56.584Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "54113ded-bf47-f39f-8137-4dadffdb7603",
+    "ts": "2026-12-13T21:11:24.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Tex Lecor",
+    "title": "Le frigidaire (1972)"
+  },
+  {
+    "id": "3e4601f5-6f3a-c000-0232-09c8b89351a1",
+    "ts": "2026-12-13T21:11:01.539Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "a21134b2-e63f-e5b9-570f-8b9114ca3cc5",
+    "ts": "2026-12-13T21:09:55.895Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
     "id": "0cd2d8c4-6f31-65e2-67e1-ed9008a2fb65",
     "ts": "2026-12-13T21:07:42.523Z",
     "ch": "lestubesfranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dany Aube",
     "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "d674aa18-370d-793c-2cc1-b71af4fe8fdf",
-    "ts": "2026-12-13T02:47:34.201Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "b1447258-8f65-3bf2-aeb0-ca7f91483c4d",
-    "ts": "2026-12-13T02:47:07.597Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "Rien ne sert de courir (2014)"
-  },
-  {
-    "id": "d966f273-f276-801a-45a7-23c81f334b67",
-    "ts": "2026-12-13T02:44:26.371Z",
-    "ch": "influencefranco",
-    "artists": "Wu-sen",
-    "title": "Fait Chaud (avec Seamour)"
-  },
-  {
-    "id": "550eef5c-13ac-e309-173a-c81acae8e276",
-    "ts": "2026-12-13T02:44:07.946Z",
-    "ch": "lestubesfranco",
-    "artists": "Air",
-    "title": "Sexy Boy (1998)"
-  },
-  {
-    "id": "f53e9aea-bbfb-f9bf-9bb3-1cbcd9885c15",
-    "ts": "2026-12-13T02:43:40.999Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
-  },
-  {
-    "id": "fcdb654b-75df-c989-61aa-4cdf96cadac4",
-    "ts": "2026-12-13T02:42:00.610Z",
-    "ch": "influencefranco",
-    "artists": "Chloé Doyon & Mc Grizz",
-    "title": "Rester"
-  },
-  {
-    "id": "efd8e0c8-92fb-3882-3d1a-f2d3bb2ee8b5",
-    "ts": "2026-12-13T02:42:00.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "efb00704-164b-05d1-7be7-4997b4be8e76",
-    "ts": "2026-12-13T02:39:52.787Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "10$"
-  },
-  {
-    "id": "f1cd1b19-e27b-b205-5f95-e094c1b6cc26",
-    "ts": "2026-12-13T02:39:03.980Z",
-    "ch": "influencefranco",
-    "artists": "The River Sun",
-    "title": "Encore"
   }
 ]
