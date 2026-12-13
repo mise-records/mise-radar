@@ -1,5 +1,26 @@
 [
   {
+    "id": "204e6550-7ac2-4144-5763-ad68c026c995",
+    "ts": "2026-12-13T17:32:18.662Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
+    "id": "fd06e499-dc5e-f4f7-64c6-9feecf190368",
+    "ts": "2026-12-13T17:31:26.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "2425fa17-1e59-cb7e-6333-1be7786c2af8",
+    "ts": "2026-12-13T17:31:19.253Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "a927d93b-e617-7226-e04a-987c4c315d0c",
     "ts": "2026-12-13T17:29:53.170Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Bonhomme hiver"
-  },
-  {
-    "id": "a4a14ac9-9e9c-1750-40b9-4edca162e31f",
-    "ts": "2026-12-12T23:01:00.923Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Chamaille"
-  },
-  {
-    "id": "ffb0dc30-05d8-344d-8270-bf94c1620964",
-    "ts": "2026-12-12T22:59:58.353Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "004897dd-5300-e222-2a0f-ee42875f5671",
-    "ts": "2026-12-12T22:59:36.140Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
   }
 ]
