@@ -1,5 +1,33 @@
 [
   {
+    "id": "c0c31dc8-e7b1-aa3f-67d4-1362247999f0",
+    "ts": "2026-12-13T01:13:24.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "e4b5d26b-e323-6767-7797-e5dd8fb697b0",
+    "ts": "2026-12-13T01:12:57.132Z",
+    "ch": "influencefranco",
+    "artists": "Renzo Rivolta",
+    "title": "Vice"
+  },
+  {
+    "id": "5ec12012-d426-255f-8caf-4fc0bf0e8413",
+    "ts": "2026-12-13T01:11:22.916Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "d402162e-1135-cad2-655d-c6ecd66257c9",
+    "ts": "2026-12-13T01:09:56.677Z",
+    "ch": "influencefranco",
+    "artists": "BB Puma",
+    "title": "Brise-Moi"
+  },
+  {
     "id": "7e0797f1-ddc1-e59e-a2c8-fadfa077eeea",
     "ts": "2026-12-13T01:07:25.825Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kishana",
     "title": "Double jeu"
-  },
-  {
-    "id": "082d208a-4687-18f0-4822-e8a99b1e2c8b",
-    "ts": "2026-12-12T06:28:25.171Z",
-    "ch": "attitudefranco",
-    "artists": "Band De Garage",
-    "title": "La chevre (2006)"
-  },
-  {
-    "id": "474e9fbd-40fc-8937-2443-099456f381ab",
-    "ts": "2026-12-12T06:26:53.661Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "ab093519-3f6d-e5d0-1cd2-ac1721bfeb61",
-    "ts": "2026-12-12T06:26:29.909Z",
-    "ch": "attitudefranco",
-    "artists": "Nushu",
-    "title": "Mon Triolet"
-  },
-  {
-    "id": "57b9b06c-0b6b-13a4-f71b-fcac44fc8228",
-    "ts": "2026-12-12T06:26:22.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
   }
 ]
