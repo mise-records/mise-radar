@@ -1,5 +1,40 @@
 [
   {
+    "id": "912d5252-d03e-653e-853d-33dd4170e163",
+    "ts": "2026-12-13T02:08:21.219Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "fe9b4a29-e837-5c30-8b53-ea3a23774144",
+    "ts": "2026-12-13T02:07:35.055Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Mtl me deteste"
+  },
+  {
+    "id": "c73c9641-ffbf-40b9-be8a-1f49907b95e4",
+    "ts": "2026-12-13T02:07:24.779Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "e47ab6ab-9e5a-84f3-94f9-48b5cdc09c61",
+    "ts": "2026-12-13T02:05:06.060Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "eed1dc7b-c558-31bb-0c6c-2b117afc85fa",
+    "ts": "2026-12-13T02:04:34.670Z",
+    "ch": "influencefranco",
+    "artists": "Veronique Bilodeau",
+    "title": "Ecran"
+  },
+  {
     "id": "ef5bf020-d6f6-dc57-8c48-8e4e8093cfdd",
     "ts": "2026-12-13T02:03:26.288Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "80d3a2c0-2c68-8456-9d80-59435fbe56d4",
-    "ts": "2026-12-12T07:28:36.397Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "991379c0-08b3-8402-d600-23d804657d34",
-    "ts": "2026-12-12T07:27:58.823Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "971e3e2d-aae9-fc2a-399b-0c43aebb199e",
-    "ts": "2026-12-12T07:26:02.351Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "fa0b0970-f7a1-85cd-d44f-b1ea8e93803d",
-    "ts": "2026-12-12T07:25:18.776Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "f97879b7-aec2-5e28-dc77-3fef4b922341",
-    "ts": "2026-12-12T07:24:31.781Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
   }
 ]
