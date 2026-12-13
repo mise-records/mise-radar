@@ -1,5 +1,40 @@
 [
   {
+    "id": "39152f55-8656-04b0-245b-e218ef826874",
+    "ts": "2026-12-13T16:13:22.409Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "e1f84f08-1953-eaf6-811d-68d831ae532e",
+    "ts": "2026-12-13T16:13:05.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "10e89ece-1dfd-bd3f-6e3e-a9745cffea41",
+    "ts": "2026-12-13T16:11:35.929Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "61e8c8f6-206d-c483-aac1-0be3b8b69c40",
+    "ts": "2026-12-13T16:10:53.427Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "b1db6c98-c805-c90c-520c-9f2ab08a451d",
+    "ts": "2026-12-13T16:10:04.157Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
     "id": "abd69927-1c4f-3e82-cf17-298c91594c27",
     "ts": "2026-12-13T16:08:13.546Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Raffy & King Melrose",
     "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "a315b9eb-6a26-a94d-d056-2086d463b641",
-    "ts": "2026-12-12T21:38:14.253Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "cf36cce8-92a4-633b-fa77-a54fa191203d",
-    "ts": "2026-12-12T21:36:55.744Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Continue a danser"
-  },
-  {
-    "id": "d0f2882b-e99a-0d92-ada8-b7e0ef97b89f",
-    "ts": "2026-12-12T21:36:14.234Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Laisse tomber les filles (1964)"
-  },
-  {
-    "id": "d19cae37-0bc1-05c3-9b76-52f0bff78566",
-    "ts": "2026-12-12T21:35:11.742Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "ff83fa36-0f2a-d638-5488-87c8f5f75668",
-    "ts": "2026-12-12T21:33:25.072Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
   }
 ]
