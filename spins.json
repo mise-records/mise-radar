@@ -1,5 +1,19 @@
 [
   {
+    "id": "05ad8e1b-3bce-1b55-ef2d-d4e1097ea939",
+    "ts": "2026-12-14T04:17:55.456Z",
+    "ch": "influencefranco",
+    "artists": "Loussa",
+    "title": "Vybe"
+  },
+  {
+    "id": "c118ffde-200b-9444-c556-2f86d2e3be46",
+    "ts": "2026-12-14T04:15:45.160Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
     "id": "08f7d4fe-44db-40b4-efc6-264441728728",
     "ts": "2026-12-14T04:13:59.560Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Imposs",
     "title": "KET"
-  },
-  {
-    "id": "6cc0400d-4b5e-3893-d4e8-eec260e1b66a",
-    "ts": "2026-12-13T09:31:53.294Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "6e0838eb-fc1b-9eb3-585c-aa2b498b2171",
-    "ts": "2026-12-13T09:29:59.133Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
