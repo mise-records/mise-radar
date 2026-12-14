@@ -1,5 +1,40 @@
 [
   {
+    "id": "1cc8f494-5a64-a339-b884-869f748ba873",
+    "ts": "2026-12-14T03:33:33.098Z",
+    "ch": "attitudefranco",
+    "artists": "Maelydee",
+    "title": "Ambre"
+  },
+  {
+    "id": "5904805c-19bd-e8ed-c8b2-27cbff37a5d9",
+    "ts": "2026-12-14T03:33:24.663Z",
+    "ch": "influencefranco",
+    "artists": "Taga",
+    "title": "Ma favorite"
+  },
+  {
+    "id": "7fa147bf-4395-3ebc-628c-e0baac5f11ea",
+    "ts": "2026-12-14T03:32:36.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "cb79bb80-630b-9031-ada6-3ab5c8915810",
+    "ts": "2026-12-14T03:30:47.412Z",
+    "ch": "influencefranco",
+    "artists": "20some, Imposs",
+    "title": "Papercuts"
+  },
+  {
+    "id": "a917edb8-372c-90e1-decc-6340e0a9d520",
+    "ts": "2026-12-14T03:30:23.594Z",
+    "ch": "attitudefranco",
+    "artists": "Gazoline",
+    "title": "Parfaite"
+  },
+  {
     "id": "55c2266f-f7bf-e017-3681-37d906ae8458",
     "ts": "2026-12-14T03:28:35.025Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "61fa984b-7a8f-a513-f991-981fe1f769dd",
-    "ts": "2026-12-13T08:51:37.584Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Laniel",
-    "title": "Bonbons et chocolats"
-  },
-  {
-    "id": "5c176b64-a332-241b-b34a-e4830d88a63b",
-    "ts": "2026-12-13T08:51:03.627Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "6cb1505d-2d39-ab73-62e7-4f862057a2a2",
-    "ts": "2026-12-13T08:50:21.865Z",
-    "ch": "attitudefranco",
-    "artists": "Julien Clerc",
-    "title": "Coeur de rocker (1982)"
-  },
-  {
-    "id": "796666ca-b159-06ae-3b9c-51a099841e21",
-    "ts": "2026-12-13T08:49:07.067Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Dans la nuit (feat. Loud)"
-  },
-  {
-    "id": "c0b80b92-6b97-56b8-a46e-b3c5a3ec3759",
-    "ts": "2026-12-13T08:47:27.718Z",
-    "ch": "attitudefranco",
-    "artists": "Zaz",
-    "title": "Mon sourire"
   }
 ]
