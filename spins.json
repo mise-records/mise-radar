@@ -1,5 +1,40 @@
 [
   {
+    "id": "a09a5b51-4471-aa96-c32f-11cee38863c9",
+    "ts": "2026-12-14T06:29:24.518Z",
+    "ch": "attitudefranco",
+    "artists": "Exterio",
+    "title": "Whippet"
+  },
+  {
+    "id": "74cdcdc8-c679-8f16-e873-2557431ab2cf",
+    "ts": "2026-12-14T06:28:17.911Z",
+    "ch": "influencefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "Si je pleure c'est à cause de lui"
+  },
+  {
+    "id": "8fef66a1-9ad6-d845-6371-b21d2e57bf14",
+    "ts": "2026-12-14T06:26:38.131Z",
+    "ch": "attitudefranco",
+    "artists": "Les Psychos Riders",
+    "title": "Les cafards (2007)"
+  },
+  {
+    "id": "f67cdc54-525b-652c-cc95-cbab4ca73902",
+    "ts": "2026-12-14T06:25:49.315Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "38e3cf03-d97d-5dc2-0c8f-61e43444928e",
+    "ts": "2026-12-14T06:25:29.247Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
     "id": "909586f8-37c7-9966-bd12-7d5b5ceb3c13",
     "ts": "2026-12-14T06:22:51.100Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mitsou",
     "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "93205c04-128f-3e00-b85d-e6fe1dab30d5",
-    "ts": "2026-12-13T11:44:24.998Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "bce27b21-6613-877f-0f20-57e346de88d8",
-    "ts": "2026-12-13T11:44:16.774Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Arseneau",
-    "title": "Guerir les murs"
-  },
-  {
-    "id": "bd12c31d-3175-005e-cf77-30b8d0d0a06b",
-    "ts": "2026-12-13T11:41:41.216Z",
-    "ch": "attitudefranco",
-    "artists": "Ima",
-    "title": "Aime-moi"
-  },
-  {
-    "id": "34d97b83-e1ef-0a62-7756-58e8135a66d4",
-    "ts": "2026-12-13T11:40:41.417Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "14f06c58-f5e0-2f72-728e-5c8c98f9498f",
-    "ts": "2026-12-13T11:40:03.180Z",
-    "ch": "lestubesfranco",
-    "artists": "Johanne Blouin",
-    "title": "Dors Caroline (1989)"
   }
 ]
