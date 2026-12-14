@@ -1,5 +1,33 @@
 [
   {
+    "id": "62251f8e-4139-37e8-309f-5c44f8474fd2",
+    "ts": "2026-12-14T02:18:02.628Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
+    "id": "cbd16598-d63b-fd08-19f3-9cfca199a100",
+    "ts": "2026-12-14T02:17:58.156Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Durand",
+    "title": "Coeurs Migratoires (2008)"
+  },
+  {
+    "id": "be0df829-239f-ca64-fd21-56f3427be39b",
+    "ts": "2026-12-14T02:16:32.652Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "e3ef7c5f-8526-0b66-9632-c97e5f9858be",
+    "ts": "2026-12-14T02:14:47.624Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "24125d22-af4f-00e9-8cbf-de53ff2683ea",
     "ts": "2026-12-14T02:13:42.627Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "a387eb3e-ffa8-880c-c52f-3bc42fd49a35",
-    "ts": "2026-12-13T07:39:41.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Fiori",
-    "title": "De la chambre au salon"
-  },
-  {
-    "id": "2a0a97ab-dd26-0351-b0e3-0659342d6833",
-    "ts": "2026-12-13T07:37:56.525Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "a7892d6c-8a41-0df7-230e-c22f2397144e",
-    "ts": "2026-12-13T07:36:19.761Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Webster",
-    "title": "Gogo Gadget"
-  },
-  {
-    "id": "1735755b-ff0f-e95d-74c3-3062dc5ff305",
-    "ts": "2026-12-13T07:36:16.068Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
   }
 ]
