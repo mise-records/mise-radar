@@ -1,5 +1,40 @@
 [
   {
+    "id": "a3e3179c-d1d5-2ddc-f9e6-11be9569faf7",
+    "ts": "2026-12-14T20:35:09.478Z",
+    "ch": "attitudefranco",
+    "artists": "Bryan Audet",
+    "title": "Joyeux Noel et bonne annee"
+  },
+  {
+    "id": "bc1fcae6-2c12-b644-acc9-546561229781",
+    "ts": "2026-12-14T20:32:44.120Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "f2468031-568a-c9af-8367-5fccc4955b3d",
+    "ts": "2026-12-14T20:32:24.115Z",
+    "ch": "influencefranco",
+    "artists": "Zagata & Rymz",
+    "title": "Legendes"
+  },
+  {
+    "id": "061864aa-fa7f-75a6-5705-85a6e95eb853",
+    "ts": "2026-12-14T20:31:34.953Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "bbbeb576-db53-ec67-08dd-82621940c6ba",
+    "ts": "2026-12-14T20:29:40.094Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "93484f7b-491e-1cba-44c6-ed142671f4e0",
     "ts": "2026-12-14T20:28:55.513Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Cookie (1990)"
-  },
-  {
-    "id": "654cc6d0-532d-d78e-dbc4-bf5502282516",
-    "ts": "2026-12-14T01:48:06.375Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Avec classe (2002)"
-  },
-  {
-    "id": "03fda5d2-b390-7abc-c947-fac71da717b8",
-    "ts": "2026-12-14T01:46:29.900Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "c57b837d-b1c4-2279-7056-f1ce462dbf6d",
-    "ts": "2026-12-14T01:46:08.075Z",
-    "ch": "influencefranco",
-    "artists": "Nikolas Anka",
-    "title": "Plus loin"
-  },
-  {
-    "id": "4674012f-b530-abfc-b0b6-78bbf6e1a0d5",
-    "ts": "2026-12-14T01:45:28.333Z",
-    "ch": "attitudefranco",
-    "artists": "hote",
-    "title": "les vagues"
-  },
-  {
-    "id": "211e6e9d-29ef-60c7-fd17-4c416482f6cf",
-    "ts": "2026-12-14T01:43:07.823Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbe",
-    "title": "Zigzag"
   }
 ]
