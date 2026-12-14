@@ -1,5 +1,26 @@
 [
   {
+    "id": "a4328b4d-605f-c09c-00c9-717c9de1162e",
+    "ts": "2026-12-14T04:27:43.328Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
+    "id": "0ca75124-e2f8-0dee-14cb-0023ad0ec26a",
+    "ts": "2026-12-14T04:27:25.750Z",
+    "ch": "influencefranco",
+    "artists": "MB",
+    "title": "À zéro"
+  },
+  {
+    "id": "88526b1a-cb4c-355a-c0f3-886be8eb6f1c",
+    "ts": "2026-12-14T04:26:37.367Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "5def2cff-79a9-0547-fa95-32911a02b7f6",
     "ts": "2026-12-14T04:24:33.813Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Corridor (1993)"
-  },
-  {
-    "id": "02161107-2956-028d-0388-37776189c2eb",
-    "ts": "2026-12-13T09:43:03.405Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
-  },
-  {
-    "id": "4dac06d1-a6dd-0d2c-e1f5-3810c6f78c58",
-    "ts": "2026-12-13T09:40:43.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Lucille Starr",
-    "title": "Quand le soleil dit bonjour(1964)"
-  },
-  {
-    "id": "b30831e9-d2da-c259-1060-22cba7c6b606",
-    "ts": "2026-12-13T09:40:38.522Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
