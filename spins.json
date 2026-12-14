@@ -1,5 +1,40 @@
 [
   {
+    "id": "0d16d8d0-3d58-02c4-76c4-f7068ec48ead",
+    "ts": "2026-12-14T18:53:30.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "J'irai ou tu iras (1995)"
+  },
+  {
+    "id": "5abc1e72-da16-528f-6795-7ed4aacd90b3",
+    "ts": "2026-12-14T18:52:23.505Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "9268746b-1743-3a9e-3521-34203b458f65",
+    "ts": "2026-12-14T18:52:01.119Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Souffle Sur Moi"
+  },
+  {
+    "id": "8bda9bf5-2bfd-d133-2f49-cfcae297b86c",
+    "ts": "2026-12-14T18:50:24.304Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
+    "id": "46687329-3236-1666-3e91-cf971b8841cc",
+    "ts": "2026-12-14T18:49:30.460Z",
+    "ch": "attitudefranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
     "id": "22cc94a3-36ea-2cb4-c1e5-1fca4bb228f0",
     "ts": "2026-12-14T18:48:22.908Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'amour",
     "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "bf3db8d1-a380-2e86-4f40-b32371ec65e4",
-    "ts": "2026-12-14T00:14:36.912Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Piscine hors terre"
-  },
-  {
-    "id": "e2cbd27c-7902-0699-f37d-dde6f6c9a9fd",
-    "ts": "2026-12-14T00:14:07.437Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "061e731c-271f-11ef-2bd1-32d23a382299",
-    "ts": "2026-12-14T00:11:34.190Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "d3021c85-0fc0-28e7-86e3-a78b15836fe0",
-    "ts": "2026-12-14T00:11:12.608Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "89ca8eb1-138a-4d00-0de0-ec12d3b06f69",
-    "ts": "2026-12-14T00:09:13.852Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
