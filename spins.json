@@ -1,5 +1,33 @@
 [
   {
+    "id": "c29294af-03a5-44f1-617c-5d1c4a530747",
+    "ts": "2026-12-14T20:44:32.772Z",
+    "ch": "attitudefranco",
+    "artists": "Helene Barbier",
+    "title": "Plastique Couch"
+  },
+  {
+    "id": "0b43c67d-8251-1e92-ec21-a53ce16685bb",
+    "ts": "2026-12-14T20:43:48.143Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "a7449415-2815-a833-f4fb-65d06f9b0d21",
+    "ts": "2026-12-14T20:42:12.604Z",
+    "ch": "influencefranco",
+    "artists": "Jeanick Fournier",
+    "title": "Chanson pour une nuit d’hiver"
+  },
+  {
+    "id": "ea8f8afd-f7fa-ae92-15b3-14267bfb6cc7",
+    "ts": "2026-12-14T20:41:34.067Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "f9c3af2f-042c-7145-c7fb-14a1f8590350",
     "ts": "2026-12-14T20:39:50.136Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vaillance",
     "title": "Envie de me reposer"
-  },
-  {
-    "id": "b5ef0d8e-3de7-5361-2651-3514e00d7b0b",
-    "ts": "2026-12-14T01:58:00.934Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "b1af662c-7a32-ad9e-6db3-6ee630d544f6",
-    "ts": "2026-12-14T01:57:29.576Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Poussiere d'ange (2005)"
-  },
-  {
-    "id": "f982ca20-3599-7a17-a51d-5c7d530f8009",
-    "ts": "2026-12-14T01:57:15.785Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Anomie"
-  },
-  {
-    "id": "f1bf3b3f-6eb1-2c1c-b94e-4ddb975a5cbb",
-    "ts": "2026-12-14T01:54:39.151Z",
-    "ch": "influencefranco",
-    "artists": "Aleatoire ft. Jordane",
-    "title": "Loin de toi"
   }
 ]
