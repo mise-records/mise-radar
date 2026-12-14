@@ -1,5 +1,47 @@
 [
   {
+    "id": "7ea0f64b-b2aa-63f3-fab5-ad11c452bdc4",
+    "ts": "2026-12-14T00:29:18.441Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "d03d86e3-7d39-f2e8-a37e-d89d54ab124c",
+    "ts": "2026-12-14T00:29:15.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "c092fd78-5a24-142c-5ea3-dda60d2f3bff",
+    "ts": "2026-12-14T00:28:02.004Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "c419636f-e655-8578-c5d5-9652118e480a",
+    "ts": "2026-12-14T00:25:26.490Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "593439ad-91a7-a523-cb62-32b14d53ea73",
+    "ts": "2026-12-14T00:25:03.934Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "1330259d-8467-a2b8-d7a3-118e533fc357",
+    "ts": "2026-12-14T00:24:57.511Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
     "id": "123030ae-e2b5-2740-6eb5-49214e03a576",
     "ts": "2026-12-14T00:22:17.458Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "b9282073-89af-7b96-cf8f-5b20430bed43",
-    "ts": "2026-12-13T05:51:46.928Z",
-    "ch": "attitudefranco",
-    "artists": "Bolduc tout croche",
-    "title": "Année de repêchage (Alt)"
-  },
-  {
-    "id": "bb0ccd3a-ad4b-3e39-2b48-822b43a052f4",
-    "ts": "2026-12-13T05:51:25.750Z",
-    "ch": "influencefranco",
-    "artists": "Vietotale",
-    "title": "Toile boréale"
-  },
-  {
-    "id": "8226d38f-05a0-89c7-907e-06dc61a8d25a",
-    "ts": "2026-12-13T05:50:22.294Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "e1a9ae4d-52cc-b61d-d1a3-dfe0da015035",
-    "ts": "2026-12-13T05:48:18.715Z",
-    "ch": "attitudefranco",
-    "artists": "Les Ordures Ioniques",
-    "title": "Ma tribune"
-  },
-  {
-    "id": "c20c1a38-f9a5-d12a-7e99-68a4dd6cc287",
-    "ts": "2026-12-13T05:47:33.299Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "4ace8826-f31c-3949-6e41-db0da003de68",
-    "ts": "2026-12-13T05:45:52.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
