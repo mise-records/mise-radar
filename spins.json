@@ -1,5 +1,47 @@
 [
   {
+    "id": "2f8a1a76-e7a1-ef72-f873-ea0131a14a5a",
+    "ts": "2026-12-14T15:08:52.502Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "7c3f8483-2d9a-acca-fb10-f8bdae6a92e1",
+    "ts": "2026-12-14T15:08:22.725Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Parfaits Salauds",
+    "title": "A bout de souffle (1989)"
+  },
+  {
+    "id": "ec17a7c6-295b-6b3e-7a16-6bb72d49efeb",
+    "ts": "2026-12-14T15:07:43.913Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "ad4e9c79-bd94-80ba-1401-b6728ae66e86",
+    "ts": "2026-12-14T15:06:13.335Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "6b8b76a8-beda-d824-abb1-c380aec12fc5",
+    "ts": "2026-12-14T15:05:39.223Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "1b118204-bef4-1247-1508-f5580eb551a8",
+    "ts": "2026-12-14T15:05:20.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
     "id": "9e405e87-1526-a4c1-3f6f-23fc995ed797",
     "ts": "2026-12-14T15:03:18.181Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Encore Malade",
     "title": "Claudia"
-  },
-  {
-    "id": "a42933d7-a609-8dba-0edc-fd3f6b786d46",
-    "ts": "2026-12-13T20:23:12.928Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "7bf507bb-a0dc-fbe7-119e-f413931311a3",
-    "ts": "2026-12-13T20:21:26.622Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "f8e3120e-8bf3-1605-3d20-f9bf03a358b4",
-    "ts": "2026-12-13T20:20:12.396Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Rouler en août"
-  },
-  {
-    "id": "f85fb4ba-04a6-a085-2178-77a22da2f392",
-    "ts": "2026-12-13T20:17:39.191Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Te quitter (2001)"
-  },
-  {
-    "id": "d84facbc-520b-c6b3-b0c8-5ada46803656",
-    "ts": "2026-12-13T20:16:45.902Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "42e0334a-73cc-e9ea-34cc-49f94aca872c",
-    "ts": "2026-12-13T20:16:34.773Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
