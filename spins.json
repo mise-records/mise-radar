@@ -1,5 +1,26 @@
 [
   {
+    "id": "feb117c1-2054-518d-a76e-ec8f0581fd72",
+    "ts": "2026-12-14T06:51:35.068Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "9f794efb-9883-3569-0a02-9bfeabd576e5",
+    "ts": "2026-12-14T06:51:10.337Z",
+    "ch": "attitudefranco",
+    "artists": "Ultramarine",
+    "title": "Abyssal"
+  },
+  {
+    "id": "aeaef7d9-6762-b6bc-450b-8fae12382dd1",
+    "ts": "2026-12-14T06:50:45.746Z",
+    "ch": "influencefranco",
+    "artists": "CEA",
+    "title": "Les ailes d'un ange (feat. Karim Ouellet & Webster)"
+  },
+  {
     "id": "e0a01d1a-cd85-4e76-aee5-0e2fe7920a72",
     "ts": "2026-12-14T06:48:11.777Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "b6cd79ce-bfd4-fb71-ed61-9c5b6f5305a6",
-    "ts": "2026-12-13T12:05:13.074Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Tellement J'Ai d'Amour Pour Toi"
-  },
-  {
-    "id": "fdbb3638-e48f-9dde-f8d7-480e5ec9b2e8",
-    "ts": "2026-12-13T12:02:50.991Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "1412e2ff-199b-72b8-d3b4-2d94ba91d11a",
-    "ts": "2026-12-13T12:02:34.937Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
   }
 ]
