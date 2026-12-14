@@ -1,5 +1,33 @@
 [
   {
+    "id": "bf05c839-691f-0502-1619-ca515c59effa",
+    "ts": "2026-12-14T01:03:24.588Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Fais-moi Confiance"
+  },
+  {
+    "id": "69b093a8-bd3f-82c7-5524-05ab9f817025",
+    "ts": "2026-12-14T01:01:57.722Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Bélanger",
+    "title": "Pour le réveillon"
+  },
+  {
+    "id": "93646b8a-4c84-de24-ae19-2059276ae3f8",
+    "ts": "2026-12-14T01:00:12.626Z",
+    "ch": "influencefranco",
+    "artists": "Rosie Valland",
+    "title": "Tour a tour"
+  },
+  {
+    "id": "aadc283f-7eef-ad05-79b9-337cfc328215",
+    "ts": "2026-12-14T00:59:58.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
     "id": "3e2603b8-721a-fe27-2138-e4da9fc33727",
     "ts": "2026-12-14T00:58:21.271Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gros Big",
     "title": "Quebec Blues"
-  },
-  {
-    "id": "39911cb1-498b-bde8-d184-8f28cf1f1ae4",
-    "ts": "2026-12-13T06:24:50.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "f3e5282d-fc0a-5238-6db7-ac3b52ea219a",
-    "ts": "2026-12-13T06:24:34.500Z",
-    "ch": "attitudefranco",
-    "artists": "Max Planck",
-    "title": "Son audible"
-  },
-  {
-    "id": "05352751-34d1-4099-2aa9-5dcda59b221a",
-    "ts": "2026-12-13T06:21:38.241Z",
-    "ch": "influencefranco",
-    "artists": "le.Panda",
-    "title": "Avoue"
-  },
-  {
-    "id": "0c15f539-d73b-a584-9c1e-bf26e8a9cbe8",
-    "ts": "2026-12-13T06:21:31.606Z",
-    "ch": "attitudefranco",
-    "artists": "Chârogne",
-    "title": "Toune d'amour"
   }
 ]
