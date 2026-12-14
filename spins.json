@@ -1,5 +1,26 @@
 [
   {
+    "id": "a829a3ce-117c-2ae1-b441-47aef122963f",
+    "ts": "2026-12-14T05:47:58.463Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "4272ddf4-2777-5e7b-933d-78c592a0dd7b",
+    "ts": "2026-12-14T05:47:46.964Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "65a2717a-0996-aeeb-ebc5-12ac9d5b1bca",
+    "ts": "2026-12-14T05:46:55.303Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Un peu plus fort (2010)"
+  },
+  {
     "id": "003d3c96-081f-58fe-0600-734d7872b4f9",
     "ts": "2026-12-14T05:44:25.222Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Carla Bruni",
     "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "4466bf40-b6a1-c786-3d59-6549a7c9b263",
-    "ts": "2026-12-13T11:06:04.419Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "365ad46f-e5c5-f4cd-855e-9892b5f23cd1",
-    "ts": "2026-12-13T11:04:55.614Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "2d06384d-49b6-8320-0fe9-c80639df6805",
-    "ts": "2026-12-13T11:03:53.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
   }
 ]
