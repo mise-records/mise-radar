@@ -1,5 +1,47 @@
 [
   {
+    "id": "d9c2e301-1d0a-23b4-cbfe-0c7c8485b247",
+    "ts": "2026-12-14T00:18:26.074Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "d522121e-3f12-f668-c352-a50c14212be7",
+    "ts": "2026-12-14T00:18:04.459Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "63310265-5f6d-b3cc-6ac1-6e6c374e0669",
+    "ts": "2026-12-14T00:17:05.992Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "4b978240-9352-245f-90c9-bd168172d2fd",
+    "ts": "2026-12-14T00:15:21.817Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "bf3db8d1-a380-2e86-4f40-b32371ec65e4",
+    "ts": "2026-12-14T00:14:36.912Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Piscine hors terre"
+  },
+  {
+    "id": "e2cbd27c-7902-0699-f37d-dde6f6c9a9fd",
+    "ts": "2026-12-14T00:14:07.437Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
     "id": "061e731c-271f-11ef-2bd1-32d23a382299",
     "ts": "2026-12-14T00:11:34.190Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Feu Toute!",
     "title": "Cours"
-  },
-  {
-    "id": "d09d562c-946b-fe08-68be-ffae9b2f8eac",
-    "ts": "2026-12-13T05:42:02.044Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "c82cf29f-213a-f9e9-6de5-4c7b08f28d9e",
-    "ts": "2026-12-13T05:40:20.234Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "Mourir j’aime trop ca"
-  },
-  {
-    "id": "97209a27-7cbd-48be-eae6-a299cd0fa278",
-    "ts": "2026-12-13T05:39:52.070Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "L'amour existe encore (1991)"
-  },
-  {
-    "id": "fb9f85a0-047f-ff8d-1ca7-8aef4a89c59a",
-    "ts": "2026-12-13T05:39:11.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "d9f8411c-ed69-c20a-9a39-3c012c6e5177",
-    "ts": "2026-12-13T05:36:56.801Z",
-    "ch": "attitudefranco",
-    "artists": "Puddy",
-    "title": "Ça Plane Pour Moi"
-  },
-  {
-    "id": "d945ba0b-925e-0584-077e-1ba69f4d9efb",
-    "ts": "2026-12-13T05:35:42.887Z",
-    "ch": "attitudefranco",
-    "artists": "Enfants Sauvages",
-    "title": "Peau"
   }
 ]
