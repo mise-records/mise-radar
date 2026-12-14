@@ -1,5 +1,26 @@
 [
   {
+    "id": "7dcc135e-d7a7-6354-742b-5df41fbb8d32",
+    "ts": "2026-12-14T15:52:47.236Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "2548a16b-51e5-dfd5-c921-68a8d2566860",
+    "ts": "2026-12-14T15:51:37.049Z",
+    "ch": "attitudefranco",
+    "artists": "Ced Auger",
+    "title": "T'inquiète pas"
+  },
+  {
+    "id": "742fb3ed-2439-5020-bcc4-0f5307260407",
+    "ts": "2026-12-14T15:50:58.241Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "c2134300-0d9c-609c-2ede-2f63b45f7040",
     "ts": "2026-12-14T15:49:20.203Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "2d93a6f6-8e73-25bd-9a8b-26443ef6391b",
-    "ts": "2026-12-13T21:04:51.917Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "16e6d88b-4619-862b-2788-4f6e1e36d141",
-    "ts": "2026-12-13T21:04:15.200Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "23ce3ddd-5848-479c-2fbb-1290df69a97d",
-    "ts": "2026-12-13T21:03:46.635Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
   }
 ]
