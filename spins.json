@@ -1,5 +1,40 @@
 [
   {
+    "id": "d2a01cfd-1188-240f-0222-2f7625e82ed2",
+    "ts": "2026-12-14T21:39:18.228Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
+    "id": "c1bb228b-7e84-0a8f-bee4-8840c84e9ed7",
+    "ts": "2026-12-14T21:38:27.751Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "34e903fb-0bd6-ec83-6919-2441a2232bbf",
+    "ts": "2026-12-14T21:37:08.487Z",
+    "ch": "influencefranco",
+    "artists": "Marion Brunelle",
+    "title": "Noel a deux"
+  },
+  {
+    "id": "a408b062-0c1f-c1e3-d8e0-67760b638e57",
+    "ts": "2026-12-14T21:36:28.341Z",
+    "ch": "attitudefranco",
+    "artists": "Le Reve du Diable",
+    "title": "Dondaine la Ridaine (1976)"
+  },
+  {
+    "id": "798a4911-7c5e-bffe-47ea-441fb5251890",
+    "ts": "2026-12-14T21:35:32.856Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
     "id": "cdff7590-fbf2-3fc3-dbc7-df3d54458e2f",
     "ts": "2026-12-14T21:33:32.805Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thierry Larose",
     "title": "Si Tu Comprends Pas Maintenant..."
-  },
-  {
-    "id": "cbe59c1c-6bfc-4887-afa9-258e4af893a3",
-    "ts": "2026-12-14T02:54:00.637Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "268c3943-9ea2-19f2-739c-87c1c5a4d280",
-    "ts": "2026-12-14T02:53:33.902Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "En mon bonheur (1999)"
-  },
-  {
-    "id": "d5305928-789b-30f7-8b2c-e1542e923d15",
-    "ts": "2026-12-14T02:52:16.778Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "72c85485-592e-8fa8-893a-33ae084abf5c",
-    "ts": "2026-12-14T02:51:06.204Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott, Raccoon",
-    "title": "Moi Qu'on Regarde"
-  },
-  {
-    "id": "744767ba-9d7d-3a76-f9b0-3ae2ca52e623",
-    "ts": "2026-12-14T02:51:02.361Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
   }
 ]
