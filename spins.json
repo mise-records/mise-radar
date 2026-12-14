@@ -1,5 +1,26 @@
 [
   {
+    "id": "bd69af33-ca9a-e9ea-a34e-cc4145a46582",
+    "ts": "2026-12-14T11:58:43.086Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "e5874252-8df6-8615-116e-5c171c00b382",
+    "ts": "2026-12-14T11:56:48.587Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Too Late (feat. Marieme)"
+  },
+  {
+    "id": "5681212e-0930-d0d8-1cd7-b11406a54ca2",
+    "ts": "2026-12-14T11:55:10.291Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
     "id": "405fbfae-233e-c0a9-57d5-490496336030",
     "ts": "2026-12-14T11:54:14.789Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Belgazou",
     "title": "Quitter ton ile (1982)"
-  },
-  {
-    "id": "13831c68-111e-2527-2dd3-77f15abb638c",
-    "ts": "2026-12-13T17:11:06.961Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "a24b44f8-f5a3-da6b-a029-cfb0f327542a",
-    "ts": "2026-12-13T17:08:29.777Z",
-    "ch": "influencefranco",
-    "artists": "Eddy de Pretto",
-    "title": "sous influence"
-  },
-  {
-    "id": "1cc8b9e2-1fb3-ce45-8b00-108b11a86657",
-    "ts": "2026-12-13T17:08:08.795Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
