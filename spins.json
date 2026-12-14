@@ -1,5 +1,33 @@
 [
   {
+    "id": "48fcc90d-7fe6-1acf-b9ab-b5fa75fdead7",
+    "ts": "2026-12-14T01:23:38.162Z",
+    "ch": "influencefranco",
+    "artists": "Debbie Tebbs",
+    "title": "Best Life"
+  },
+  {
+    "id": "eda03c2e-7c45-9820-d22b-84cec7e950aa",
+    "ts": "2026-12-14T01:21:03.538Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "a9854114-605f-8c88-bba1-7d7f71f7f8e9",
+    "ts": "2026-12-14T01:20:45.397Z",
+    "ch": "influencefranco",
+    "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
+    "title": "Rien"
+  },
+  {
+    "id": "7cd0d380-3f49-0d84-4441-a2fa30f7cd3f",
+    "ts": "2026-12-14T01:20:44.652Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
     "id": "d653e478-6308-b55b-977c-f469cc173ea2",
     "ts": "2026-12-14T01:17:58.572Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shauit",
     "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "51b55a30-0116-8545-6af2-937d7ca834f9",
-    "ts": "2026-12-13T06:44:22.684Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Aureole"
-  },
-  {
-    "id": "a5ce294e-5c0d-54c6-c4c4-7599a2dcf03d",
-    "ts": "2026-12-13T06:43:17.932Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "bfa39851-afda-6393-a78f-7ea2fe420142",
-    "ts": "2026-12-13T06:41:31.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "e87a047d-94d3-a9be-6166-aa12ddfdf0b0",
-    "ts": "2026-12-13T06:41:20.458Z",
-    "ch": "attitudefranco",
-    "artists": "pataugeoire",
-    "title": "CQTND"
   }
 ]
