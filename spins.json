@@ -1,5 +1,40 @@
 [
   {
+    "id": "ae0c0642-0df7-a92c-94f1-17fe6b3dc3ef",
+    "ts": "2026-12-14T06:18:19.813Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "15ea8a9e-c116-c70b-64b5-2e93d8dcfd13",
+    "ts": "2026-12-14T06:17:53.345Z",
+    "ch": "attitudefranco",
+    "artists": "Tony Rust and the Mudhorses",
+    "title": "La route est longue"
+  },
+  {
+    "id": "5b828bda-3816-c329-a9b4-fee25bc7fb5d",
+    "ts": "2026-12-14T06:16:16.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "c72a6f83-e9be-a9d5-ede7-1bae71258edc",
+    "ts": "2026-12-14T06:15:47.337Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "En silence (ft. Marie-Mai)"
+  },
+  {
+    "id": "9f97b5e3-fd7c-c2b6-aee2-b8ec61791652",
+    "ts": "2026-12-14T06:15:21.417Z",
+    "ch": "attitudefranco",
+    "artists": "Dogo Suicide",
+    "title": "NON (feat. Dominic Pelletier)"
+  },
+  {
     "id": "9e1a4963-76c5-f340-490d-5cd5a91c54c9",
     "ts": "2026-12-14T06:13:36.531Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zoey Daferuru",
     "title": "Danser autour du sapin vert"
-  },
-  {
-    "id": "43974b8e-b68d-6faf-6051-042934868423",
-    "ts": "2026-12-13T11:33:09.149Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "d1f9186c-e725-4ea5-d3e8-e4a81f5f2e4b",
-    "ts": "2026-12-13T11:32:55.709Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "0f5ff899-38cb-72e9-a108-0a84ebcc2a28",
-    "ts": "2026-12-13T11:32:00.773Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "858267fe-857e-3496-62bf-faea4a3a7965",
-    "ts": "2026-12-13T11:29:53.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "ab4f48ff-2395-6d40-d2bd-d49efc8e349d",
-    "ts": "2026-12-13T11:29:36.065Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Frenette",
-    "title": "À notre bonheur"
   }
 ]
