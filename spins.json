@@ -1,5 +1,40 @@
 [
   {
+    "id": "8a4e340e-213f-e6ec-f2ae-c49fc938bb33",
+    "ts": "2026-12-14T11:14:20.849Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Tell",
+    "title": "Gilberto (1979)"
+  },
+  {
+    "id": "aa6ab210-02df-260e-1433-96b3f678bc70",
+    "ts": "2026-12-14T11:11:25.120Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "05d4b18b-9694-b417-be17-2971e18de0f6",
+    "ts": "2026-12-14T11:10:59.932Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "cd8a04de-ccba-7762-352c-d414d186c139",
+    "ts": "2026-12-14T11:10:07.669Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
+    "id": "e61f8ef7-c8d5-859b-4455-b2d87dded1de",
+    "ts": "2026-12-14T11:08:51.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
     "id": "5c54e7a7-0718-3893-425a-23f2f5b5a135",
     "ts": "2026-12-14T11:07:59.488Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "832d2023-c2ff-5b85-6c91-81516b5deb34",
-    "ts": "2026-12-13T16:28:58.775Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "21c24b22-cce2-dc3b-af96-e9ba46433960",
-    "ts": "2026-12-13T16:27:46.885Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
-  },
-  {
-    "id": "87b52152-3566-4e97-b17a-eaf464fe6856",
-    "ts": "2026-12-13T16:27:10.375Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Shish taouk (2004)"
-  },
-  {
-    "id": "8de7beee-622d-1b46-af5a-5a91ad28bd79",
-    "ts": "2026-12-13T16:26:28.140Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Soleil (1970)"
-  },
-  {
-    "id": "7631215a-3b8b-8fd5-21d4-f1afe21cd22a",
-    "ts": "2026-12-13T16:25:02.709Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "Coffee (feat. Dub Silence et Adamo)"
   }
 ]
