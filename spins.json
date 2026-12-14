@@ -1,5 +1,47 @@
 [
   {
+    "id": "7ca9d12c-7194-b7f9-f52a-d5623bd7db48",
+    "ts": "2026-12-14T08:09:38.723Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "c40d5323-7aa4-4121-47b1-cd55eb80171f",
+    "ts": "2026-12-14T08:09:07.634Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Delpech",
+    "title": "Pour un flirt (1971)"
+  },
+  {
+    "id": "106a88da-7bac-812d-8a16-d29b788f487e",
+    "ts": "2026-12-14T08:08:18.960Z",
+    "ch": "influencefranco",
+    "artists": "Élage Diouf",
+    "title": "Tolouway"
+  },
+  {
+    "id": "9d4c54fe-73cf-1e8a-3ce0-df710a8bc95e",
+    "ts": "2026-12-14T08:06:20.940Z",
+    "ch": "attitudefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Lumiere"
+  },
+  {
+    "id": "88508cf2-0e42-3e1c-cd87-82ad87ecfa81",
+    "ts": "2026-12-14T08:04:44.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Piaf chanterait du rock (1989)"
+  },
+  {
+    "id": "7df314ed-3497-ada6-c679-23f897c83801",
+    "ts": "2026-12-14T08:04:39.918Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
     "id": "cb2f4d4e-bee6-0690-3873-676b3cd92786",
     "ts": "2026-12-14T08:02:23.798Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia",
     "title": "Valentina"
-  },
-  {
-    "id": "e5e3a7ce-0fea-b70a-473a-f321fdc50cf5",
-    "ts": "2026-12-13T13:23:09.237Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "3dee7eb7-1fa8-c300-9dbb-ec01c8a3ff67",
-    "ts": "2026-12-13T13:22:37.617Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "167f78b1-9b2b-4761-5da8-99df40c9b1f2",
-    "ts": "2026-12-13T13:21:09.101Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Betta Lemme",
-    "title": "Dance With the Sun (Ole Ole)"
-  },
-  {
-    "id": "50d1dc4a-50eb-17f3-acfc-94c9a1622626",
-    "ts": "2026-12-13T13:19:53.701Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "62e1711e-2bb6-8d22-a890-86bf55ac4e53",
-    "ts": "2026-12-13T13:18:38.294Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
-  },
-  {
-    "id": "315952ff-5371-b16b-ba16-dfea2f0b4b42",
-    "ts": "2026-12-13T13:18:30.561Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Montreal (1974)"
   }
 ]
