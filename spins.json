@@ -1,5 +1,19 @@
 [
   {
+    "id": "24125d22-af4f-00e9-8cbf-de53ff2683ea",
+    "ts": "2026-12-14T02:13:42.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "214b11be-3cf7-1fd7-93fd-7ac61492d102",
+    "ts": "2026-12-14T02:12:09.588Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Ecrans de fumee"
+  },
+  {
     "id": "f2275fc2-0cc9-479a-aed3-23cd3dec25dd",
     "ts": "2026-12-14T02:09:58.263Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "e9b49f0c-9e41-8fb4-c59e-5311c197c647",
-    "ts": "2026-12-13T07:35:52.185Z",
-    "ch": "attitudefranco",
-    "artists": "Laurie",
-    "title": "Going Down (v.f.)"
-  },
-  {
-    "id": "17377805-1dfd-1ef8-0c0f-66920d84966d",
-    "ts": "2026-12-13T07:33:42.381Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
   }
 ]
