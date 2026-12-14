@@ -1,5 +1,26 @@
 [
   {
+    "id": "0436bd6b-6fa3-d39e-1ee5-e928708f9178",
+    "ts": "2026-12-14T07:12:12.185Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "ee095ba2-d435-f583-4215-1699a1956273",
+    "ts": "2026-12-14T07:10:39.989Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "a51083cd-9267-e039-fddf-51d292abd67f",
+    "ts": "2026-12-14T07:10:12.225Z",
+    "ch": "lestubesfranco",
+    "artists": "Antoine",
+    "title": "Les elucubrations d'Antoine (1966)"
+  },
+  {
     "id": "47e4a48c-0842-fb6a-12e8-ca4973a53bc3",
     "ts": "2026-12-14T07:09:10.889Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simon Kearney",
     "title": "Out of stock"
-  },
-  {
-    "id": "dbf312aa-5723-f879-0a68-d7e35cb2c153",
-    "ts": "2026-12-13T12:25:51.362Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "c24c3b4d-af9e-fea3-5b54-23d297bdf08f",
-    "ts": "2026-12-13T12:24:45.296Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "d09f837f-e2c6-d391-3a4c-71af1e25774f",
-    "ts": "2026-12-13T12:22:42.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
