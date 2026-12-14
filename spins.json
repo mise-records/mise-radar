@@ -1,5 +1,26 @@
 [
   {
+    "id": "f06a24e4-67b7-2d9f-bc9c-4498ee7879cc",
+    "ts": "2026-12-14T15:13:03.223Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "f9a16785-0803-2578-0660-d4f572c3a5dd",
+    "ts": "2026-12-14T15:11:45.487Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "373672fa-af53-9925-7ed0-b65874a2893c",
+    "ts": "2026-12-14T15:11:09.546Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
     "id": "2f8a1a76-e7a1-ef72-f873-ea0131a14a5a",
     "ts": "2026-12-14T15:08:52.502Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "638e3a43-e241-551b-ec9a-9a9abf46eddc",
-    "ts": "2026-12-13T20:25:43.769Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Niquay",
-    "title": "Nicto Kicko"
-  },
-  {
-    "id": "44c029f2-22b9-2add-9e92-9e63815519ff",
-    "ts": "2026-12-13T20:25:32.252Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "L'encre de tes yeux (1979)"
-  },
-  {
-    "id": "d2d16c12-fadc-8fe8-7fe6-128f44182019",
-    "ts": "2026-12-13T20:23:31.861Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
   }
 ]
