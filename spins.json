@@ -1,5 +1,19 @@
 [
   {
+    "id": "1c76c1db-ac74-f94b-91f9-f27b739b8290",
+    "ts": "2026-12-14T19:13:22.681Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "5524a8f1-bf9d-8ae5-9efb-8bda20111a10",
+    "ts": "2026-12-14T19:13:12.351Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
     "id": "dc739aac-6fd3-065d-06b9-b551558948dd",
     "ts": "2026-12-14T19:12:51.986Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "3ed473d0-90e9-733e-dbef-3e1c9d3f6ed9",
-    "ts": "2026-12-14T00:33:53.242Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "b7b5b2bc-4d92-0a8e-f00f-96a3fd17a9c9",
-    "ts": "2026-12-14T00:33:00.753Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
   }
 ]
