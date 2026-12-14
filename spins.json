@@ -1,5 +1,33 @@
 [
   {
+    "id": "d9a42fcc-c2bd-85ac-6c98-3cd9518f0cef",
+    "ts": "2026-12-14T13:28:34.411Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "19bf3bf6-3914-55aa-3098-eee779f14ecd",
+    "ts": "2026-12-14T13:27:37.514Z",
+    "ch": "attitudefranco",
+    "artists": "Mathieu petitBIG Leduc",
+    "title": "La petite chanson"
+  },
+  {
+    "id": "771edd8b-8c77-70dc-04b3-c9ea7caa645d",
+    "ts": "2026-12-14T13:25:52.145Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "bf2fabd0-9aed-eb5b-e4a0-a5b5bd7f6a2b",
+    "ts": "2026-12-14T13:25:13.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
     "id": "55f7e01e-1480-ed17-0047-bcd63e196519",
     "ts": "2026-12-14T13:23:32.403Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "4425b06f-64af-0eac-8547-715859c623c9",
-    "ts": "2026-12-13T18:42:48.962Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "6f11f828-7dfd-466e-ec0a-e83cd7c99052",
-    "ts": "2026-12-13T18:41:59.961Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine Leduc",
-    "title": "Quand la seule arme qui nous reste est de ne plus mourir jamais"
-  },
-  {
-    "id": "b1813ad5-5574-d5dc-44e4-8ab9c15a1976",
-    "ts": "2026-12-13T18:39:46.799Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "d9ffa20f-c5de-a749-4b5a-5fb0d86fad72",
-    "ts": "2026-12-13T18:39:18.599Z",
-    "ch": "lestubesfranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
   }
 ]
