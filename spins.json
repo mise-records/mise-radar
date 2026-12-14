@@ -1,5 +1,47 @@
 [
   {
+    "id": "fc32924c-0aa1-e51f-6ff3-a5173d0a1bca",
+    "ts": "2026-12-14T08:20:39.734Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "ec6ad11e-1bec-b41a-912e-d8a856b7b88e",
+    "ts": "2026-12-14T08:18:25.220Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "cd8d6d43-94d7-b794-bf52-2aed893ed8f0",
+    "ts": "2026-12-14T08:18:02.858Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "Fan de Toi"
+  },
+  {
+    "id": "c2ef9387-d190-b480-e400-fead6fbd6878",
+    "ts": "2026-12-14T08:17:42.502Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
+    "id": "edfc25b0-976e-afd8-ceb2-957818a329e1",
+    "ts": "2026-12-14T08:15:20.986Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Hana"
+  },
+  {
+    "id": "ffdd0175-d89a-aebe-7962-04edd8a3b94c",
+    "ts": "2026-12-14T08:14:24.238Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
+    "title": "100 raccourcis"
+  },
+  {
     "id": "35f3b20c-f713-b868-84b2-b043f645ddb2",
     "ts": "2026-12-14T08:12:27.806Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "1f83c0d8-c5bc-9ac8-609c-cc603e6c37b5",
-    "ts": "2026-12-13T13:33:17.210Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
-  },
-  {
-    "id": "41ee933b-4b70-cca5-a2e1-bd38bd1b37d5",
-    "ts": "2026-12-13T13:31:36.474Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Dynastie"
-  },
-  {
-    "id": "12b8bbcd-40c1-dc52-2fee-579100e385d6",
-    "ts": "2026-12-13T13:30:59.689Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "The frog song (1976)"
-  },
-  {
-    "id": "9c02ec5b-abb5-6636-1184-0bdd2e9c0589",
-    "ts": "2026-12-13T13:30:22.473Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "85c211b9-cce2-623a-d2a8-26791dbe6db3",
-    "ts": "2026-12-13T13:28:46.478Z",
-    "ch": "attitudefranco",
-    "artists": "Mitaine",
-    "title": "Béluga"
-  },
-  {
-    "id": "35229652-6220-e8f6-53d4-5bdd6b932402",
-    "ts": "2026-12-13T13:27:22.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
   }
 ]
