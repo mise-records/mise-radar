@@ -1,5 +1,26 @@
 [
   {
+    "id": "2864a38d-4682-ffa3-1c12-335bfed395b9",
+    "ts": "2026-12-14T09:02:11.579Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "a9c3751b-f1ea-c4fb-9d02-c728ed9b8132",
+    "ts": "2026-12-14T09:01:40.546Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "ba64f62c-0a66-fbd1-d4a7-fe2b3afe90f3",
+    "ts": "2026-12-14T09:01:24.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
     "id": "9a49625e-46a6-99b7-7db8-c070dbcdf0d9",
     "ts": "2026-12-14T08:59:07.044Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Flora Luna",
     "title": "Trop peu trop tard"
-  },
-  {
-    "id": "b0029f53-4b42-30d1-8883-259b971ba08e",
-    "ts": "2026-12-13T14:13:45.336Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "f0a56a32-4ad1-1f16-f603-2a37a9506989",
-    "ts": "2026-12-13T14:11:29.371Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "317f87ca-386a-fbee-b281-03639cbe8224",
-    "ts": "2026-12-13T14:11:23.208Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
   }
 ]
