@@ -1,5 +1,40 @@
 [
   {
+    "id": "f4fa2e04-6e70-d610-5200-c659e372118b",
+    "ts": "2026-12-14T12:44:44.060Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
+    "id": "6ca188c1-fde7-26b0-9485-3660890df575",
+    "ts": "2026-12-14T12:43:26.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "854e4d1b-4497-75c6-b543-1aeb46f30f1b",
+    "ts": "2026-12-14T12:41:41.816Z",
+    "ch": "attitudefranco",
+    "artists": "Bellerive",
+    "title": "Decembre"
+  },
+  {
+    "id": "ee6d2241-a782-f03c-14b2-4e2973bcbcf1",
+    "ts": "2026-12-14T12:41:20.507Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "ce1dccd7-3ba1-0c80-f193-9494a8d218c2",
+    "ts": "2026-12-14T12:40:31.029Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "L'amour au temps de la fin des temps"
+  },
+  {
     "id": "14e1530d-d684-bffc-bbb5-452f24cf243a",
     "ts": "2026-12-14T12:38:23.322Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgette",
     "title": "Decembre"
-  },
-  {
-    "id": "3f9d5abb-204b-fb46-fce6-6f7961dde2d0",
-    "ts": "2026-12-13T17:58:56.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "322612fd-ff1f-76e9-0598-02bd2378ab8b",
-    "ts": "2026-12-13T17:58:47.320Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "22a8e62a-d0bf-2f37-686d-3b58d89c3477",
-    "ts": "2026-12-13T17:55:40.449Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "b2c4d728-15a5-4acc-bcb8-76d2672738f1",
-    "ts": "2026-12-13T17:55:36.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "1a12ce5c-673e-8ad8-47ad-cb24bc35f94b",
-    "ts": "2026-12-13T17:54:45.260Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Merci Ben!"
   }
 ]
