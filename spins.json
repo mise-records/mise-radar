@@ -1,5 +1,33 @@
 [
   {
+    "id": "f72234ff-90e1-5567-336d-47293571e43e",
+    "ts": "2026-12-14T06:03:22.257Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "75349f92-bf71-d58e-8d68-4a6787f24d8d",
+    "ts": "2026-12-14T06:03:08.835Z",
+    "ch": "attitudefranco",
+    "artists": "Alantar",
+    "title": "Velours vulgaire"
+  },
+  {
+    "id": "d2820257-1665-b6a6-b083-22939fe7eb2a",
+    "ts": "2026-12-14T05:59:41.585Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "e17efba6-a39d-4c1f-7cb7-6e89148bd02f",
+    "ts": "2026-12-14T05:59:38.671Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
     "id": "dedb8932-3092-01d5-af66-4a70bbb8383c",
     "ts": "2026-12-14T05:58:13.999Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sel et sable blanc",
     "title": "Je Boirais Du Romantisme"
-  },
-  {
-    "id": "ff90ff37-3761-fa74-f5f0-29858f4767e4",
-    "ts": "2026-12-13T11:20:24.194Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "5f263001-8239-8fad-7e95-d5a0e38e46c6",
-    "ts": "2026-12-13T11:18:33.058Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Lit vert (1985)"
-  },
-  {
-    "id": "5ce3452d-6c3b-57d5-3665-266de8c43f6e",
-    "ts": "2026-12-13T11:17:55.017Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "9aee312b-4509-4af5-0592-284435baafc5",
-    "ts": "2026-12-13T11:17:32.400Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
   }
 ]
