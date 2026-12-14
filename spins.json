@@ -1,5 +1,40 @@
 [
   {
+    "id": "cbe59c1c-6bfc-4887-afa9-258e4af893a3",
+    "ts": "2026-12-14T02:54:00.637Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "268c3943-9ea2-19f2-739c-87c1c5a4d280",
+    "ts": "2026-12-14T02:53:33.902Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "En mon bonheur (1999)"
+  },
+  {
+    "id": "d5305928-789b-30f7-8b2c-e1542e923d15",
+    "ts": "2026-12-14T02:52:16.778Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "72c85485-592e-8fa8-893a-33ae084abf5c",
+    "ts": "2026-12-14T02:51:06.204Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott, Raccoon",
+    "title": "Moi Qu'on Regarde"
+  },
+  {
+    "id": "744767ba-9d7d-3a76-f9b0-3ae2ca52e623",
+    "ts": "2026-12-14T02:51:02.361Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
     "id": "01406ed6-9bf5-86ec-522d-c2691b2bbdaa",
     "ts": "2026-12-14T02:49:31.162Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Romie",
     "title": "Recommencer"
-  },
-  {
-    "id": "aabadb69-8309-2d75-6993-50965eaf0dad",
-    "ts": "2026-12-13T08:14:58.811Z",
-    "ch": "influencefranco",
-    "artists": "Miro (feat. Eli Rose)",
-    "title": "Ma Way"
-  },
-  {
-    "id": "8cf555c7-da5e-6dbe-d80c-98f1e3d6fad4",
-    "ts": "2026-12-13T08:14:28.689Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "93e6f598-93a0-4897-64e4-dc0bb9c8ee91",
-    "ts": "2026-12-13T08:13:39.412Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "De bord en bord"
-  },
-  {
-    "id": "d08b4eee-59d2-2abe-0922-7abda8cc7ae3",
-    "ts": "2026-12-13T08:11:50.417Z",
-    "ch": "influencefranco",
-    "artists": "Corneille & Vitaa",
-    "title": "Ensemble"
-  },
-  {
-    "id": "090fe596-57e4-6782-8790-66b91e9f1095",
-    "ts": "2026-12-13T08:10:47.737Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
   }
 ]
