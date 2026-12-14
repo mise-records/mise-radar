@@ -1,5 +1,26 @@
 [
   {
+    "id": "538f8955-066d-3319-7728-4089eea96563",
+    "ts": "2026-12-14T13:48:25.877Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "e6152a4e-ec29-9c57-28bc-611c67b9c13c",
+    "ts": "2026-12-14T13:47:42.969Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Les animaux"
+  },
+  {
+    "id": "023c92c4-4ec0-a3bc-434e-07234e638f69",
+    "ts": "2026-12-14T13:47:41.987Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "c72be46b-2bb2-b8f2-04d6-be655b37030c",
     "ts": "2026-12-14T13:45:01.965Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "1d9e9ac0-415d-dbe3-38a0-a769b822c185",
-    "ts": "2026-12-13T19:06:17.079Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "912321e1-d32c-ebbb-46f0-a717e670121e",
-    "ts": "2026-12-13T19:05:03.151Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "4f0c5b0f-9ecc-188a-9918-90d90db1066e",
-    "ts": "2026-12-13T19:04:27.673Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
   }
 ]
