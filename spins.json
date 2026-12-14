@@ -1,5 +1,47 @@
 [
   {
+    "id": "0f88ada2-408e-7b20-eaff-fdc2e1728dac",
+    "ts": "2026-12-14T10:29:51.544Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "dbb0e38c-0358-c50c-0c93-06fe7faa913e",
+    "ts": "2026-12-14T10:29:42.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "4948749c-de57-4ebe-f052-a028078bf1a2",
+    "ts": "2026-12-14T10:28:26.492Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "6c6a186e-ad23-9379-3306-41ddb251db36",
+    "ts": "2026-12-14T10:26:56.470Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "0f9535a7-fee8-255f-deda-fbdee9989582",
+    "ts": "2026-12-14T10:26:25.501Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
+    "id": "f6e39141-e6f5-7b23-f2e9-5376c0444ace",
+    "ts": "2026-12-14T10:25:33.202Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Képinski",
+    "title": "C'est parti!"
+  },
+  {
     "id": "33cd8b3f-36da-9e6c-ba3d-8e06d5983fb5",
     "ts": "2026-12-14T10:23:35.947Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "8bfaf5a2-8eaa-e1bf-5463-075cf4fd27e2",
-    "ts": "2026-12-13T15:44:54.508Z",
-    "ch": "attitudefranco",
-    "artists": "Caroline Savoie",
-    "title": "Quel tourment ! (feat. Jeanne Côté & Ponteix)"
-  },
-  {
-    "id": "8333e156-b555-0139-8711-93076d75c9cf",
-    "ts": "2026-12-13T15:43:29.124Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "188f8c91-2e88-5725-81be-1a187d87a6cf",
-    "ts": "2026-12-13T15:42:41.961Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "a164aab6-3729-0fe1-78a8-de0a86c30f7e",
-    "ts": "2026-12-13T15:42:07.871Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Isabelle (1990)"
-  },
-  {
-    "id": "0378fa1a-dc69-bd91-c278-209b83b2bc47",
-    "ts": "2026-12-13T15:40:23.599Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "776d1080-d6d4-969f-4e77-cb551af11d07",
-    "ts": "2026-12-13T15:38:43.711Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
