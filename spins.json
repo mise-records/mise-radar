@@ -1,5 +1,26 @@
 [
   {
+    "id": "13626df8-fc27-17c0-b62c-7334ae415c63",
+    "ts": "2026-12-14T04:48:18.518Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Maia"
+  },
+  {
+    "id": "5ab2fdfb-04e6-3375-2a3c-e13da9471db5",
+    "ts": "2026-12-14T04:47:21.324Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
+    "id": "6339f5f9-578c-d022-7be9-b11e7da87849",
+    "ts": "2026-12-14T04:46:28.740Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Zafèyayo"
+  },
+  {
     "id": "238c4711-a700-778d-e641-3dcae94ba0d7",
     "ts": "2026-12-14T04:44:15.280Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "TROP"
-  },
-  {
-    "id": "4b8a2b17-6bed-3676-362c-6f759172dc2d",
-    "ts": "2026-12-13T10:04:28.116Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "c6092e0c-a432-a06c-9908-ce48a6016d22",
-    "ts": "2026-12-13T10:02:20.746Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "Tempête"
-  },
-  {
-    "id": "8512f33e-61b9-763c-7c46-3638dc7bb87f",
-    "ts": "2026-12-13T10:01:01.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
   }
 ]
