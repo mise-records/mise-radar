@@ -1,5 +1,47 @@
 [
   {
+    "id": "c1229d8b-8dd3-8377-373d-6378d74da455",
+    "ts": "2026-12-14T07:48:49.432Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "1a7a97ec-5b48-e021-53f3-5356cd9db4a3",
+    "ts": "2026-12-14T07:48:32.217Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "J'ai mal a l'amour (1998)"
+  },
+  {
+    "id": "db75b5b4-e1c1-4d3f-f5c1-4efbe2d6a7cf",
+    "ts": "2026-12-14T07:47:57.327Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "86651440-c772-8a44-a70a-247c552d2f48",
+    "ts": "2026-12-14T07:45:51.838Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "58260cd2-b796-76b1-2a41-e240a3514894",
+    "ts": "2026-12-14T07:44:58.992Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
+    "id": "035fdd93-96b6-1171-c468-52b5ca70e35d",
+    "ts": "2026-12-14T07:44:26.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Le pyromane (2010)"
+  },
+  {
     "id": "14d30140-cff7-1473-3148-f42d93a8af6f",
     "ts": "2026-12-14T07:42:17.035Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Soeurs Boulay",
     "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "7b5e54fd-6cdb-620c-4686-fe9824c5c548",
-    "ts": "2026-12-13T13:02:00.410Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "ddc2170b-4292-c474-17b3-58956bb55523",
-    "ts": "2026-12-13T13:01:57.217Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "104cdc77-3949-ea67-03eb-d20d9e96697f",
-    "ts": "2026-12-13T13:00:15.621Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "7f70907f-64da-e5ce-b8c7-e3e73e183a44",
-    "ts": "2026-12-13T12:59:41.593Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier & Katrine Sansregret",
-    "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "7fd46108-3d56-4c1b-1fd1-b8b441b15296",
-    "ts": "2026-12-13T12:58:58.881Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Anomie"
-  },
-  {
-    "id": "dd2a16d2-818f-eb77-2909-5f9e4833adc9",
-    "ts": "2026-12-13T12:57:40.013Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
   }
 ]
