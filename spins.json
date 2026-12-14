@@ -1,5 +1,26 @@
 [
   {
+    "id": "5d29e91d-b8f5-82f1-03a3-39d0016b02e7",
+    "ts": "2026-12-14T15:41:54.338Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Noel Encore"
+  },
+  {
+    "id": "e834661f-c802-4081-4bd4-c56ddb75e0e2",
+    "ts": "2026-12-14T15:41:32.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "5e31ec42-7bab-aad6-c4bd-205c7c6752a9",
+    "ts": "2026-12-14T15:40:56.981Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
     "id": "56609feb-f9a9-89cf-8556-0e2d66adcb17",
     "ts": "2026-12-14T15:39:23.623Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "FUUDGE",
     "title": "La honte"
-  },
-  {
-    "id": "5a1595fc-55f0-a7ef-cb11-d9f3f1564d98",
-    "ts": "2026-12-13T20:56:26.486Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "5602cce6-51ef-3873-4aa6-680df68207ec",
-    "ts": "2026-12-13T20:54:08.862Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "d2d26d3a-1d26-612c-bcff-9302892bbb8a",
-    "ts": "2026-12-13T20:53:58.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
