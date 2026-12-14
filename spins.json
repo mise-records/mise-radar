@@ -1,5 +1,26 @@
 [
   {
+    "id": "68305212-3d0e-a6ee-62d7-7ccf083f5845",
+    "ts": "2026-12-14T14:31:28.730Z",
+    "ch": "influencefranco",
+    "artists": "Tifloccon",
+    "title": "ti claude"
+  },
+  {
+    "id": "116443d6-db3d-c3bf-4b6f-fdcb298c4656",
+    "ts": "2026-12-14T14:31:12.489Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "2f80326b-580f-82c4-fb4f-9157185237eb",
+    "ts": "2026-12-14T14:30:22.943Z",
+    "ch": "attitudefranco",
+    "artists": "Mantisse",
+    "title": "Le nom d'un chien"
+  },
+  {
     "id": "a27ea3a1-6299-6c6d-f283-6111b981a0e3",
     "ts": "2026-12-14T14:28:56.439Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "Si jamais on me cherche"
-  },
-  {
-    "id": "568be5cd-111a-7fa2-96f8-9ff8f895afd9",
-    "ts": "2026-12-13T19:49:41.523Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "f7b88ed5-246d-34ad-58b5-2b13a1f10f41",
-    "ts": "2026-12-13T19:49:18.385Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
-  },
-  {
-    "id": "5e624b5e-cde3-45cb-10db-27d17c65f9e5",
-    "ts": "2026-12-13T19:46:28.170Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
