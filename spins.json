@@ -1,5 +1,26 @@
 [
   {
+    "id": "65bfb2fc-80f5-e5f6-bde8-1cbfc9fe46b8",
+    "ts": "2026-12-14T02:57:32.889Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "716ed039-ebe4-7531-397b-e44da3adc6c8",
+    "ts": "2026-12-14T02:57:01.434Z",
+    "ch": "influencefranco",
+    "artists": "Sarah Justine",
+    "title": "Mirage"
+  },
+  {
+    "id": "a7096240-a282-46e0-0090-e34a7ae9bb8b",
+    "ts": "2026-12-14T02:55:36.887Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si Tu Comprends Pas Maintenant..."
+  },
+  {
     "id": "cbe59c1c-6bfc-4887-afa9-258e4af893a3",
     "ts": "2026-12-14T02:54:00.637Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mykalle",
     "title": "Lacrimosa (Mozart's Requiem)"
-  },
-  {
-    "id": "452cad2a-a534-0084-1f8d-94ad54e49e67",
-    "ts": "2026-12-13T08:18:54.556Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "dd96c8e4-ad0c-401a-0673-0adbcfb21477",
-    "ts": "2026-12-13T08:17:29.157Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "e43bbfa8-fe72-0dba-0812-80c7a074d8d2",
-    "ts": "2026-12-13T08:16:02.071Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
   }
 ]
