@@ -1,5 +1,40 @@
 [
   {
+    "id": "670f9104-e0fd-8c1d-f95e-08a52dfddcd9",
+    "ts": "2026-12-13T23:57:34.535Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "2e6d2369-15db-b941-ce5a-51ddce752f24",
+    "ts": "2026-12-13T23:57:30.363Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "7e55f111-86b0-b2ec-0d80-19ce481b268b",
+    "ts": "2026-12-13T23:55:35.005Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
+    "id": "a1b8026b-7248-deb7-067d-074e6ead32fa",
+    "ts": "2026-12-13T23:54:12.681Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
+    "id": "c4909ab4-c1bc-e655-301f-5d9279412424",
+    "ts": "2026-12-13T23:53:55.626Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
     "id": "b7224875-a254-0e72-df5c-6971b18b999e",
     "ts": "2026-12-13T23:53:01.723Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rouge Pompier",
     "title": "Hyppocrampe"
-  },
-  {
-    "id": "12f429ad-d0ab-770b-1a47-071e6819a8b7",
-    "ts": "2026-12-13T05:24:23.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "6299f887-2358-68d7-8a38-ed1106ddbfc5",
-    "ts": "2026-12-13T05:22:59.348Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "ec01e284-3317-93e2-bc87-69f91cc3977c",
-    "ts": "2026-12-13T05:20:35.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "c69f1e29-04f6-08a2-63f6-c2b2c85dda8b",
-    "ts": "2026-12-13T05:19:47.063Z",
-    "ch": "attitudefranco",
-    "artists": "Nushu",
-    "title": "I lost my baby"
-  },
-  {
-    "id": "8a7380ec-eb46-73bc-2d1d-565d3a717f62",
-    "ts": "2026-12-13T05:19:42.160Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Ensemble, Sensibles"
   }
 ]
