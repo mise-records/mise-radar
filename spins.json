@@ -1,5 +1,33 @@
 [
   {
+    "id": "458bc15d-e9aa-06ae-accf-f2fbe759dfdf",
+    "ts": "2026-12-14T20:52:47.662Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "4af2b85a-e0f0-3196-b0f2-c328abe00852",
+    "ts": "2026-12-14T20:52:04.051Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
+    "id": "d244117c-bd0b-464f-70e9-0f97abcb789a",
+    "ts": "2026-12-14T20:49:47.482Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "8b6c5df4-32d1-1b59-2ae4-41e1f1fa4978",
+    "ts": "2026-12-14T20:49:26.245Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
     "id": "b24a9e5d-6de4-f03e-216d-7efcefbb6901",
     "ts": "2026-12-14T20:47:42.137Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fredz",
     "title": "L'amour est un jeu"
-  },
-  {
-    "id": "41f49008-bdd7-93b5-3f44-1ae355994631",
-    "ts": "2026-12-14T02:06:52.519Z",
-    "ch": "attitudefranco",
-    "artists": "Roland Hi Ha Tremblay",
-    "title": "Le temps d'une dinde (1988)"
-  },
-  {
-    "id": "36c126d9-11f1-e4f6-a964-d8261deb09aa",
-    "ts": "2026-12-14T02:05:22.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "191b1e17-f58d-0653-de04-2cd7873a1a99",
-    "ts": "2026-12-14T02:04:58.336Z",
-    "ch": "influencefranco",
-    "artists": "Francis Bedard",
-    "title": "Comme on veut"
-  },
-  {
-    "id": "efebcdb2-b5ed-c9ca-b8b2-6b485d603a17",
-    "ts": "2026-12-14T02:03:42.414Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
   }
 ]
