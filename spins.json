@@ -1,5 +1,40 @@
 [
   {
+    "id": "2041d5ff-c70c-a1cf-4fc1-ce84d07e959e",
+    "ts": "2026-12-14T23:03:30.140Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "1ff0ca2e-69d5-ba77-0b37-d51c45af8ad4",
+    "ts": "2026-12-14T23:03:08.544Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "21559e50-bb45-ab90-bb74-2c88f35571ff",
+    "ts": "2026-12-14T23:01:11.951Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "ff37d8c5-6181-c7aa-7fe7-656504237d88",
+    "ts": "2026-12-14T23:00:30.880Z",
+    "ch": "influencefranco",
+    "artists": "Komo, Sans Pression, OG Cyrus, Zarah Jamieson",
+    "title": "Noel d'avant"
+  },
+  {
+    "id": "3d56c0d7-f446-90cd-b7f6-0422d937660e",
+    "ts": "2026-12-14T23:00:26.903Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Maudit bonheur (1998)"
+  },
+  {
     "id": "be20db5c-fb49-239f-c7ba-618148218b82",
     "ts": "2026-12-14T22:59:58.747Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Boule Noire",
     "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "05ad8e1b-3bce-1b55-ef2d-d4e1097ea939",
-    "ts": "2026-12-14T04:17:55.456Z",
-    "ch": "influencefranco",
-    "artists": "Loussa",
-    "title": "Vybe"
-  },
-  {
-    "id": "c118ffde-200b-9444-c556-2f86d2e3be46",
-    "ts": "2026-12-14T04:15:45.160Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "08f7d4fe-44db-40b4-efc6-264441728728",
-    "ts": "2026-12-14T04:13:59.560Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
-  },
-  {
-    "id": "b53343ab-26af-565c-6f66-4dcc667b6e0b",
-    "ts": "2026-12-14T04:12:49.340Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "19b793ba-9702-86c4-5d36-86481085e470",
-    "ts": "2026-12-14T04:11:22.335Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
