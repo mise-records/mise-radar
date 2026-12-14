@@ -1,5 +1,40 @@
 [
   {
+    "id": "47e4a48c-0842-fb6a-12e8-ca4973a53bc3",
+    "ts": "2026-12-14T07:09:10.889Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "54f95031-9ab9-d5bd-edd8-21097269e3d8",
+    "ts": "2026-12-14T07:07:37.093Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "cb850c5d-8982-5fef-6428-bf5a56425721",
+    "ts": "2026-12-14T07:05:09.995Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "df89ef36-f0e0-0fc7-426d-9759eb4ade60",
+    "ts": "2026-12-14T07:05:09.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Le temps de m'y faire (1996)"
+  },
+  {
+    "id": "4b389707-16ab-2f07-90b0-fffadc04268d",
+    "ts": "2026-12-14T07:05:03.331Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "bea947bc-2735-71b3-1d91-22455d0eade0",
     "ts": "2026-12-14T07:01:47.431Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Degenerations (2005)"
-  },
-  {
-    "id": "76729e01-049a-dd58-96ad-34db162c2a24",
-    "ts": "2026-12-13T12:21:33.038Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "b539bb24-953b-4ae3-5bc0-c746364619e0",
-    "ts": "2026-12-13T12:19:39.833Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "52a6b801-79d1-0c46-4ff2-f17db63f9312",
-    "ts": "2026-12-13T12:19:02.306Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "fd5cce14-3ae4-6158-e8e0-e423f612b202",
-    "ts": "2026-12-13T12:18:04.830Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "af342874-cd09-4a9d-29e4-7126a69c6ef3",
-    "ts": "2026-12-13T12:16:18.447Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Le temps passe (2003)"
   }
 ]
