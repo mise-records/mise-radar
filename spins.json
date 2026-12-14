@@ -1,5 +1,40 @@
 [
   {
+    "id": "bdefe710-bbe8-3628-d44d-6f26fd6e21c2",
+    "ts": "2026-12-14T18:18:14.921Z",
+    "ch": "influencefranco",
+    "artists": "Cunnila",
+    "title": "Il ment"
+  },
+  {
+    "id": "bc852be6-70f2-6aad-e1c7-d87c5270fd88",
+    "ts": "2026-12-14T18:17:41.372Z",
+    "ch": "attitudefranco",
+    "artists": "Maheja",
+    "title": "Je fais confiance au temps"
+  },
+  {
+    "id": "08565bc4-2867-ae35-752a-9d729b96087b",
+    "ts": "2026-12-14T18:15:25.157Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "16a03218-df38-e9b1-3b8a-1ff84d454f48",
+    "ts": "2026-12-14T18:14:48.637Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Charland",
+    "title": "Bellechasse"
+  },
+  {
+    "id": "165ab564-52a7-5228-b43a-6e5870341313",
+    "ts": "2026-12-14T18:14:38.545Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
     "id": "64700a2e-7b2e-9dc9-8127-09f1a2c6abe9",
     "ts": "2026-12-14T18:13:07.060Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mayaaa",
     "title": "Le vide"
-  },
-  {
-    "id": "ff69464a-c228-5a7f-ca24-2856398111f8",
-    "ts": "2026-12-13T23:36:28.747Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "e7bfb568-fa4d-f7cf-0053-bccdb756de59",
-    "ts": "2026-12-13T23:35:53.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "d15d42fc-2fbc-c859-2744-a85664818961",
-    "ts": "2026-12-13T23:33:58.778Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "3a50347f-82e3-eff0-a846-cfecef671c1e",
-    "ts": "2026-12-13T23:32:50.455Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "99113b77-5911-71cd-b048-0a76b228364b",
-    "ts": "2026-12-13T23:32:25.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Formidable (2013)"
   }
 ]
