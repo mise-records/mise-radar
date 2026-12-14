@@ -1,10 +1,59 @@
 [
   {
+    "id": "25b02ea0-72c6-9b80-8723-f5a677e64c9f",
+    "ts": "2026-12-14T10:10:11.090Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "b45addca-72be-ad17-90b7-ea7c4cecf91b",
+    "ts": "2026-12-14T10:09:46.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "03d90fa6-9c60-c8e4-daab-5dfd02880dcc",
+    "ts": "2026-12-14T10:09:21.601Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "56e73e1e-e217-41fd-4d40-28f524fc29f6",
+    "ts": "2026-12-14T10:07:02.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "bc617309-344e-e00e-bddd-1b517be041db",
+    "ts": "2026-12-14T10:06:48.146Z",
+    "ch": "attitudefranco",
+    "artists": "Stefie Shock",
+    "title": "Avec ou sans toi"
+  },
+  {
+    "id": "f130fbb2-ab49-3c21-1564-f19b0831fbcb",
+    "ts": "2026-12-14T10:06:45.639Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
     "id": "b59b3c73-01c4-51fd-3931-db82ee858bc8",
     "ts": "2026-12-14T10:04:20.983Z",
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Vous aurez de mes nouvelles..."
+  },
+  {
+    "id": "4101a3e7-3ba2-7de2-a61d-03d326fc4dbf",
+    "ts": "2026-12-14T10:04:13.439Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Peace Love and Good Wifi"
   },
   {
     "id": "909fd3d4-b9a6-7463-759d-7f2e5695e8ee",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "Un homme sentimental"
-  },
-  {
-    "id": "300bf9a0-fec2-069a-e371-21aa0d9bd3d3",
-    "ts": "2026-12-13T15:25:09.515Z",
-    "ch": "attitudefranco",
-    "artists": "Bel Ours",
-    "title": "En plein vol"
-  },
-  {
-    "id": "cd7dd81f-3f4c-59cb-0148-7996b85d9909",
-    "ts": "2026-12-13T15:23:42.780Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "0c9f7472-7713-e2f7-0b0b-4a50b12a075b",
-    "ts": "2026-12-13T15:23:38.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "ab97bae1-50e0-8036-9606-47e5cf48f9f4",
-    "ts": "2026-12-13T15:21:28.462Z",
-    "ch": "attitudefranco",
-    "artists": "Sophie Grenier",
-    "title": "Fermer les yeux"
-  },
-  {
-    "id": "e05db571-0816-6763-83f8-1f1dad9fd767",
-    "ts": "2026-12-13T15:20:16.838Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "90840fd2-2d87-a230-e367-db1b3c27a6b8",
-    "ts": "2026-12-13T15:19:34.972Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "6005a5d8-bd91-450a-d5af-f79f1cfac592",
-    "ts": "2026-12-13T15:17:28.631Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "L’ironie du sort"
   }
 ]
