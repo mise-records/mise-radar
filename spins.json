@@ -1,5 +1,26 @@
 [
   {
+    "id": "7401878d-6d91-c7dd-a021-d4ed66dc375d",
+    "ts": "2026-12-14T16:03:48.770Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Duchel",
+    "title": "Tu l'as bien cherché"
+  },
+  {
+    "id": "017469b2-33d3-86fe-d4fd-e538b34742d2",
+    "ts": "2026-12-14T16:03:23.646Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "229f4885-4aad-b20b-27a0-e30b40268a1a",
+    "ts": "2026-12-14T16:00:34.537Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Scotch & poches"
+  },
+  {
     "id": "53b10998-4951-756e-98e1-fce758a3b868",
     "ts": "2026-12-14T15:59:42.356Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tifloccon",
     "title": "ti claude"
-  },
-  {
-    "id": "6204fc46-5cdb-3fa1-6e15-c606978e6cfc",
-    "ts": "2026-12-13T21:17:26.435Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "1dec8f96-b5ee-c3a2-a6f2-230e6bd5c989",
-    "ts": "2026-12-13T21:15:15.526Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La bienseance (1975)"
-  },
-  {
-    "id": "2721106d-5318-4214-1d41-d8bfcbd8429d",
-    "ts": "2026-12-13T21:14:28.468Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
   }
 ]
