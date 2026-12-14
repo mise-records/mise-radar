@@ -1,5 +1,40 @@
 [
   {
+    "id": "3fa283af-5733-07f9-7cff-a51f1cb100b2",
+    "ts": "2026-12-14T06:35:08.986Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "a06d7451-ca01-7079-c52a-22b41c1675da",
+    "ts": "2026-12-14T06:32:44.162Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "e0a24c58-0732-8506-d6a1-88bcfda98aa1",
+    "ts": "2026-12-14T06:32:34.552Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc Serge & Anonymus",
+    "title": "Metal Canadien Francais"
+  },
+  {
+    "id": "23db8634-94b0-3b4f-4352-68fb4ceb463b",
+    "ts": "2026-12-14T06:31:35.994Z",
+    "ch": "influencefranco",
+    "artists": "Wahlee Ft Baxter Dexter",
+    "title": "Cheat Code"
+  },
+  {
+    "id": "927be10c-1549-f722-9ed7-4b656434069f",
+    "ts": "2026-12-14T06:29:51.247Z",
+    "ch": "lestubesfranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
     "id": "a09a5b51-4471-aa96-c32f-11cee38863c9",
     "ts": "2026-12-14T06:29:24.518Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "998d08b3-ef40-02b8-c10b-df4c3b0e7d44",
-    "ts": "2026-12-13T11:50:20.781Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "fa3d593e-f61b-4071-37d0-efef53ba0379",
-    "ts": "2026-12-13T11:48:53.651Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Fletcher",
-    "title": "À quoi on joue ?"
-  },
-  {
-    "id": "5863a5b0-63c1-3497-a886-a91e8abb82bd",
-    "ts": "2026-12-13T11:48:16.807Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "d8b8dac6-43f6-f4d7-0115-ce1e9ec67278",
-    "ts": "2026-12-13T11:47:07.428Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "f8adf22b-a2a4-1447-1ad6-fb77c9b831cb",
-    "ts": "2026-12-13T11:44:34.206Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
   }
 ]
