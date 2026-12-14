@@ -1,5 +1,47 @@
 [
   {
+    "id": "52147c33-fab3-beb5-c20b-b9983960bb57",
+    "ts": "2026-12-14T09:09:51.334Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "On porte pas de polo"
+  },
+  {
+    "id": "53c2621f-c533-8863-bc86-f30d5c2f60ac",
+    "ts": "2026-12-14T09:09:04.975Z",
+    "ch": "attitudefranco",
+    "artists": "Chances",
+    "title": "L'heure bleue"
+  },
+  {
+    "id": "ccee643a-d2cd-c31b-d0b0-beac93a2075f",
+    "ts": "2026-12-14T09:08:54.497Z",
+    "ch": "lestubesfranco",
+    "artists": "M",
+    "title": "Qui de nous deux"
+  },
+  {
+    "id": "3aa48933-e998-8366-a327-aa4645485131",
+    "ts": "2026-12-14T09:05:47.538Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Avant de disparaître"
+  },
+  {
+    "id": "24f83683-c1ec-a21e-1fdf-2a627af367ff",
+    "ts": "2026-12-14T09:05:34.594Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "2302dd01-5104-9610-aef7-20e009b2ded2",
+    "ts": "2026-12-14T09:05:33.583Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
     "id": "2864a38d-4682-ffa3-1c12-335bfed395b9",
     "ts": "2026-12-14T09:02:11.579Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francoise Hardy",
     "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "ae7a9ac8-739b-6986-cd06-2c945ddd9529",
-    "ts": "2026-12-13T14:20:04.693Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "4ff19951-be2c-736a-802a-dd613b5ea222",
-    "ts": "2026-12-13T14:19:46.380Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "95dff800-9177-5d36-fe7b-9f0615e1483a",
-    "ts": "2026-12-13T14:19:10.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Un jour dans notre vie (1993)"
-  },
-  {
-    "id": "35f3f284-d8f0-73aa-ccf3-90e7ad190a29",
-    "ts": "2026-12-13T14:17:00.699Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "6287f742-d8e9-40da-b1cc-fa0065adedff",
-    "ts": "2026-12-13T14:15:54.506Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Quitter ton ile (1982)"
-  },
-  {
-    "id": "67cb4589-8d8d-4245-86cc-8141a943b329",
-    "ts": "2026-12-13T14:15:40.830Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
   }
 ]
