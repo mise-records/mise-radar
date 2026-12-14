@@ -1,5 +1,26 @@
 [
   {
+    "id": "b16de1de-5699-60eb-5746-b8a01674afaa",
+    "ts": "2026-12-14T10:12:52.670Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "12af1d1e-d516-ace9-76f0-6ceb84517213",
+    "ts": "2026-12-14T10:12:15.986Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "7aece204-9e15-3b9c-a509-d97aec648d80",
+    "ts": "2026-12-14T10:12:08.630Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Ton equilibre"
+  },
+  {
     "id": "25b02ea0-72c6-9b80-8723-f5a677e64c9f",
     "ts": "2026-12-14T10:10:11.090Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wahlee",
     "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "48cec4b5-b10f-cf00-339e-3d0f696b95da",
-    "ts": "2026-12-13T15:28:10.689Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "64de59e3-d58c-1a72-12f4-1bb30077e3f9",
-    "ts": "2026-12-13T15:26:21.282Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
-  },
-  {
-    "id": "da157e04-9a24-50e7-64f9-d6314611e313",
-    "ts": "2026-12-13T15:26:15.818Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Un homme sentimental"
   }
 ]
