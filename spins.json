@@ -1,5 +1,33 @@
 [
   {
+    "id": "6caf54cd-64fd-70d4-dec8-6bf62711cd2a",
+    "ts": "2026-12-14T16:23:51.815Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha",
+    "title": "Avant elle"
+  },
+  {
+    "id": "b7c42979-7c24-bef6-e1a9-41b0ff79bf9c",
+    "ts": "2026-12-14T16:22:47.289Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Smile dans face"
+  },
+  {
+    "id": "f0a88eff-0fa6-6c66-eb36-24805c243d1b",
+    "ts": "2026-12-14T16:20:35.398Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "84a076da-a173-2b69-f2ea-1243b0087316",
+    "ts": "2026-12-14T16:20:22.348Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
     "id": "86bce52d-59c7-7780-4f6c-f1b734520fc6",
     "ts": "2026-12-14T16:18:56.758Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Trans-X",
     "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "747edb47-1146-235b-2a38-e1723ea83b74",
-    "ts": "2026-12-13T21:36:33.970Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "9bdaad60-dbcd-87b1-a25b-b6efe018b01f",
-    "ts": "2026-12-13T21:36:18.856Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "c3e8c294-e661-5d04-23e1-c0021f0d8d57",
-    "ts": "2026-12-13T21:35:40.891Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "abeb64cd-2370-5bbd-4ab6-803cc52626e1",
-    "ts": "2026-12-13T21:33:30.986Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
