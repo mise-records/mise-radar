@@ -1,5 +1,26 @@
 [
   {
+    "id": "bea947bc-2735-71b3-1d91-22455d0eade0",
+    "ts": "2026-12-14T07:01:47.431Z",
+    "ch": "attitudefranco",
+    "artists": "Les Deuxluxes",
+    "title": "Springtime Devil (Version Francaise)"
+  },
+  {
+    "id": "6977283a-8dec-8672-70a7-2a2dee842cfd",
+    "ts": "2026-12-14T07:01:13.631Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "d7519ad6-1d3e-b2d2-de4b-ac70eabf0fd9",
+    "ts": "2026-12-14T07:01:10.091Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "3dd7125e-956c-e112-43ac-94c5461f64c4",
     "ts": "2026-12-14T06:58:47.236Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallières",
     "title": "Le temps passe (2003)"
-  },
-  {
-    "id": "541d476b-b276-ef3f-291e-395df8c4bc28",
-    "ts": "2026-12-13T12:15:11.141Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "63269513-ba28-da80-2ab8-e58e31d4d66f",
-    "ts": "2026-12-13T12:13:41.812Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
-  },
-  {
-    "id": "951811d6-6908-d92f-3820-6b0a71468c3f",
-    "ts": "2026-12-13T12:12:41.765Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
   }
 ]
