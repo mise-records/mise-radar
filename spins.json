@@ -1,5 +1,47 @@
 [
   {
+    "id": "872e35e1-5950-90b0-79b4-23810c4822ad",
+    "ts": "2026-12-14T12:34:22.630Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "f074b214-db4d-b13f-3f4e-3e745bd50134",
+    "ts": "2026-12-14T12:34:07.603Z",
+    "ch": "attitudefranco",
+    "artists": "Forêt Marine",
+    "title": "Je construis mon château"
+  },
+  {
+    "id": "d6984496-3b97-e788-2521-236401a0942e",
+    "ts": "2026-12-14T12:32:22.825Z",
+    "ch": "influencefranco",
+    "artists": "Tha Juice, Deeh Boii & Greezy",
+    "title": "D.K.S (Dous Kon Sa)"
+  },
+  {
+    "id": "b94f5a14-acce-9a55-0cc2-7349430ea03d",
+    "ts": "2026-12-14T12:30:59.068Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "31bbf57f-fefd-3e6c-1cf4-3c9b08dccc74",
+    "ts": "2026-12-14T12:30:19.919Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "08b10718-a3a5-7406-1999-055adb20536b",
+    "ts": "2026-12-14T12:29:19.211Z",
+    "ch": "influencefranco",
+    "artists": "Burna Boy & Stromae",
+    "title": "Pardon"
+  },
+  {
     "id": "94a696f1-3e1e-c6bd-c4de-65c59017481b",
     "ts": "2026-12-14T12:28:10.682Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "1f6ffa79-8623-cc84-792d-960390a158a4",
-    "ts": "2026-12-13T17:47:24.823Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "91fb6bae-7701-a25d-9149-f93e0c576a63",
-    "ts": "2026-12-13T17:46:20.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "b64cdf46-4162-c1f4-fa0f-2a5578b75352",
-    "ts": "2026-12-13T17:44:56.888Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "Revenir"
-  },
-  {
-    "id": "fdc6e753-28f2-e0de-ef12-2d0a76f7b7bb",
-    "ts": "2026-12-13T17:44:33.209Z",
-    "ch": "influencefranco",
-    "artists": "Tove Lo & Stromae",
-    "title": "des fleurs x stromae"
-  },
-  {
-    "id": "3e78cbaf-559b-970e-b54d-6af316ce9b4e",
-    "ts": "2026-12-13T17:42:51.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "8759d10a-b529-cb67-b114-9d905513c3ad",
-    "ts": "2026-12-13T17:42:10.831Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
   }
 ]
