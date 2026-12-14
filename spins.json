@@ -1,5 +1,47 @@
 [
   {
+    "id": "dfbd62c8-3332-c503-5be9-f3188e2350b6",
+    "ts": "2026-12-14T12:54:58.408Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
+    "id": "09111998-abab-b8af-5bf1-51a19c89f876",
+    "ts": "2026-12-14T12:54:06.066Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "67e6b4eb-afd0-248d-1c3a-365b30791f1b",
+    "ts": "2026-12-14T12:52:52.243Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "2a2a014a-c2ae-c8a0-3b6c-1374f2e06fa6",
+    "ts": "2026-12-14T12:50:43.804Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
+    "id": "752912b4-21a1-208d-9951-199d08f7d57d",
+    "ts": "2026-12-14T12:50:17.170Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "801bbef7-1539-1f1a-ebbf-3548805a3f2c",
+    "ts": "2026-12-14T12:50:02.402Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
     "id": "aa680c34-5086-1498-2c07-54fa3bd821c2",
     "ts": "2026-12-14T12:48:12.445Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "3f8389f1-2b44-28a3-601b-9c5bb88dbf4b",
-    "ts": "2026-12-13T18:09:36.748Z",
-    "ch": "attitudefranco",
-    "artists": "Baie",
-    "title": "Baby cheri"
-  },
-  {
-    "id": "7b6589c9-d450-f450-b7b0-8955b78b5a3d",
-    "ts": "2026-12-13T18:08:31.802Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "6358879d-7057-1012-3dc6-ae362982ae2d",
-    "ts": "2026-12-13T18:06:01.445Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "c4f647cc-a7a7-5847-7091-341df6a13c7f",
-    "ts": "2026-12-13T18:05:53.780Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "273cff08-a676-23fe-4b4b-77d1a0b4c2b7",
-    "ts": "2026-12-13T18:05:33.767Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "7d5f9fa6-4495-4f0c-4fe5-cada0f4aaa5b",
-    "ts": "2026-12-13T18:03:05.251Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
