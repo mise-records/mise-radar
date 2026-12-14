@@ -1,5 +1,47 @@
 [
   {
+    "id": "dae5d14c-0314-9d90-ae06-1bde635d4ef9",
+    "ts": "2026-12-14T05:34:08.404Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "461c69fa-52d2-a958-f871-e8458183f619",
+    "ts": "2026-12-14T05:34:05.013Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Cauchemar (1973)"
+  },
+  {
+    "id": "7a1df2a8-0643-d1e8-95e3-8a52ffe735ec",
+    "ts": "2026-12-14T05:33:02.921Z",
+    "ch": "attitudefranco",
+    "artists": "Dany Nicolas",
+    "title": "Ravale ta pluie"
+  },
+  {
+    "id": "be1b2714-c244-70e6-332a-1f27e75080ff",
+    "ts": "2026-12-14T05:31:28.489Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "dd949e6c-c581-4d39-0930-41148509bd13",
+    "ts": "2026-12-14T05:30:24.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
+    "id": "db728cb4-a6d4-a364-cf2b-1867f459677d",
+    "ts": "2026-12-14T05:29:24.728Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
     "id": "4cf225a3-bb3e-6547-b55b-7019933ab914",
     "ts": "2026-12-14T05:27:49.614Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lotti",
     "title": "Braise"
-  },
-  {
-    "id": "856ab62d-6a80-a8d5-5acb-7e3477f2aab8",
-    "ts": "2026-12-13T10:52:44.583Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Tout viendra s'effacer"
-  },
-  {
-    "id": "96a959c1-4e61-94c0-5a5b-50bf70eaabc2",
-    "ts": "2026-12-13T10:50:33.714Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "4486c343-8dc3-e688-6262-1ad104c54a65",
-    "ts": "2026-12-13T10:50:26.665Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "7d008fd2-b075-920a-ade2-9190c0b0ba4b",
-    "ts": "2026-12-13T10:50:09.695Z",
-    "ch": "attitudefranco",
-    "artists": "Miro",
-    "title": "Qu'est-ce que je viens faire ici?"
-  },
-  {
-    "id": "d3e8d4fa-84f1-a187-11c7-8cffb528b645",
-    "ts": "2026-12-13T10:47:29.670Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "2c5e5b6f-cc61-b8d9-7e95-75d1b1ecf50f",
-    "ts": "2026-12-13T10:47:06.040Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de pirate",
-    "title": "Danse et danse (2012)"
   }
 ]
