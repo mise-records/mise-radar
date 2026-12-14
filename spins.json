@@ -1,5 +1,33 @@
 [
   {
+    "id": "d28889fe-9bc3-0f22-b903-156253ad5fd0",
+    "ts": "2026-12-14T06:09:03.157Z",
+    "ch": "attitudefranco",
+    "artists": "Conifère",
+    "title": "Faits d'armes en chants"
+  },
+  {
+    "id": "bb62251c-757c-ac46-83f4-569271be98e3",
+    "ts": "2026-12-14T06:08:31.192Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Lune de novembre (2005)"
+  },
+  {
+    "id": "e01c895c-3f07-8b8d-ed0a-4b4dd2917689",
+    "ts": "2026-12-14T06:06:56.013Z",
+    "ch": "influencefranco",
+    "artists": "Lisa Leblanc",
+    "title": "Gossip"
+  },
+  {
+    "id": "f2ad933e-1a59-fe78-4aa2-7e1232b3f22d",
+    "ts": "2026-12-14T06:06:34.218Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
     "id": "f72234ff-90e1-5567-336d-47293571e43e",
     "ts": "2026-12-14T06:03:22.257Z",
     "ch": "influencefranco",
@@ -12,6 +40,13 @@
     "ch": "attitudefranco",
     "artists": "Alantar",
     "title": "Velours vulgaire"
+  },
+  {
+    "id": "ac579d9a-8132-c0ed-957d-5ac548724f0f",
+    "ts": "2026-12-14T06:03:06.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
   },
   {
     "id": "d2820257-1665-b6a6-b083-22939fe7eb2a",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian",
     "title": "Genocide"
-  },
-  {
-    "id": "841e6e8f-1153-b4f4-776b-572bf032bac8",
-    "ts": "2026-12-13T11:25:34.161Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Saskatchewan (2004)"
-  },
-  {
-    "id": "aaa8b8a3-3f89-4ae4-2ff8-b3c5259c4524",
-    "ts": "2026-12-13T11:23:37.493Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Degrandpre",
-    "title": "Si j'avais su"
-  },
-  {
-    "id": "78de4dd0-b932-6ff6-5fd4-ce74c83d9851",
-    "ts": "2026-12-13T11:23:10.052Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "c6ff3019-366b-ad7b-3c26-def79981cc28",
-    "ts": "2026-12-13T11:21:22.981Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "e3eee8bc-9d2d-3f8b-379d-485d95a2dec9",
-    "ts": "2026-12-13T11:20:36.497Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
   }
 ]
