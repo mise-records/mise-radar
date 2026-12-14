@@ -1,5 +1,33 @@
 [
   {
+    "id": "22cc94a3-36ea-2cb4-c1e5-1fca4bb228f0",
+    "ts": "2026-12-14T18:48:22.908Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "e4d7cc97-5e55-e3ee-979f-07841ff17fb6",
+    "ts": "2026-12-14T18:47:22.850Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "fa3ce4d4-a825-38ba-c85f-b4dc5e06cc50",
+    "ts": "2026-12-14T18:45:59.146Z",
+    "ch": "attitudefranco",
+    "artists": "Orloge Simard",
+    "title": "Casino"
+  },
+  {
+    "id": "c9a1bc80-4b67-36a8-6dca-efd3b2edd298",
+    "ts": "2026-12-14T18:45:31.337Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
     "id": "d4ca1e3d-d18f-bb40-19a6-563b6b08d8f3",
     "ts": "2026-12-14T18:44:19.344Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "0a84dcce-039f-6aae-1d30-fa9a3bf89f9d",
-    "ts": "2026-12-14T00:07:00.345Z",
-    "ch": "influencefranco",
-    "artists": "TjrsTjrsTriste",
-    "title": "Amour Fatal (avec Claudia Bouvette)"
-  },
-  {
-    "id": "d25e1db6-7c35-3239-7978-fa4e6f5a58b4",
-    "ts": "2026-12-14T00:06:59.227Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "ee4cf850-2aaa-6557-3151-6dead46cfcb5",
-    "ts": "2026-12-14T00:04:38.231Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "08f7ef00-6513-f735-a157-e228f31747a3",
-    "ts": "2026-12-14T00:03:30.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Rock pour un gars d'bicyc' (1973)"
   }
 ]
