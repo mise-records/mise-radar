@@ -1,5 +1,33 @@
 [
   {
+    "id": "5de0e4e7-c1c8-404c-2440-bbb7101015db",
+    "ts": "2026-12-14T08:33:41.191Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "f79f946a-a9d9-384a-c908-fd43da1f21da",
+    "ts": "2026-12-14T08:32:30.883Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "e370ba06-430a-f9ae-97a9-390db88dc3c5",
+    "ts": "2026-12-14T08:30:47.192Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "515db36b-615a-82b2-789f-cb5df0a3abab",
+    "ts": "2026-12-14T08:30:11.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "8b447016-c7af-5e56-d93e-911d37a5417f",
     "ts": "2026-12-14T08:29:06.919Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "83d1a9ae-b5ff-a9ef-1eb6-4b61d2c382f1",
-    "ts": "2026-12-13T13:44:52.459Z",
-    "ch": "attitudefranco",
-    "artists": "Jessica Charlie",
-    "title": "Nuages"
-  },
-  {
-    "id": "e12d0cdf-819d-ee01-fe64-2acfc3da5367",
-    "ts": "2026-12-13T13:44:06.892Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "d9890bfd-0a2b-89ed-b8a6-2ffa59f8fade",
-    "ts": "2026-12-13T13:42:21.403Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "23fdd50d-dd2e-dde3-6728-ab1c9ffc54d1",
-    "ts": "2026-12-13T13:41:52.845Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "A toi (35e anniversaire Remasterise) (1990)"
   }
 ]
