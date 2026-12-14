@@ -1,5 +1,26 @@
 [
   {
+    "id": "26cd1303-88b0-f304-b3d6-c771709aeb11",
+    "ts": "2026-12-14T12:57:27.971Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "2a77ba05-48e2-acdf-d559-035e61574e97",
+    "ts": "2026-12-14T12:57:22.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "479ce012-8b07-0045-c0ca-0eaf65764f20",
+    "ts": "2026-12-14T12:55:48.388Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
     "id": "dfbd62c8-3332-c503-5be9-f3188e2350b6",
     "ts": "2026-12-14T12:54:58.408Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "La Boheme (1965)"
-  },
-  {
-    "id": "5aa75398-ca99-88db-317f-4c9829d329ea",
-    "ts": "2026-12-13T18:12:45.043Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
-  },
-  {
-    "id": "8955a412-7129-54ba-bc4b-75953bdd37ad",
-    "ts": "2026-12-13T18:12:00.174Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "4759f822-0791-d01b-dcdd-b7d178002326",
-    "ts": "2026-12-13T18:10:46.771Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
