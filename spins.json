@@ -1,5 +1,26 @@
 [
   {
+    "id": "b24a9e5d-6de4-f03e-216d-7efcefbb6901",
+    "ts": "2026-12-14T20:47:42.137Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "b43828a3-8b70-0b36-002a-075cf9f6711f",
+    "ts": "2026-12-14T20:46:04.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "3a21651f-7c27-24c9-bc61-8fb508099e16",
+    "ts": "2026-12-14T20:45:33.005Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "c29294af-03a5-44f1-617c-5d1c4a530747",
     "ts": "2026-12-14T20:44:32.772Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Noel est arrive"
-  },
-  {
-    "id": "c7f7640f-60e2-dba9-6d3d-b67c5bf155f5",
-    "ts": "2026-12-14T02:02:26.759Z",
-    "ch": "influencefranco",
-    "artists": "Oliver Twist X Oliver Orange",
-    "title": "Soleil"
-  },
-  {
-    "id": "515948f2-5063-31b5-a658-114909fbb9e2",
-    "ts": "2026-12-14T02:01:29.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "d753ea56-0654-4490-8cf7-9d667b744032",
-    "ts": "2026-12-14T02:00:14.305Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
   }
 ]
