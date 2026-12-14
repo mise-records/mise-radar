@@ -1,5 +1,33 @@
 [
   {
+    "id": "a1019fb9-e685-9770-7de2-cf2a82fcfff0",
+    "ts": "2026-12-14T11:18:06.784Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "210d0dfb-c9d7-9396-cd74-1662b7e083f0",
+    "ts": "2026-12-14T11:17:40.460Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "2cb43085-bf97-e55c-d753-45ec1d29ba19",
+    "ts": "2026-12-14T11:15:30.229Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "8aea2df1-2075-3d4e-dd7c-47af96f0cb71",
+    "ts": "2026-12-14T11:14:49.623Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
     "id": "8a4e340e-213f-e6ec-f2ae-c49fc938bb33",
     "ts": "2026-12-14T11:14:20.849Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "4c788182-db4a-d6ce-4b7c-02870c820a2d",
-    "ts": "2026-12-13T16:32:59.342Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "50f2e916-6f8a-9da7-ec1e-2b690085cf9f",
-    "ts": "2026-12-13T16:32:22.349Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "a9a8dc16-d770-a1b8-f4be-462bdd58869f",
-    "ts": "2026-12-13T16:31:02.219Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "310f6e4d-d6a9-6726-2d87-33742c6b8e4d",
-    "ts": "2026-12-13T16:30:08.001Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
   }
 ]
