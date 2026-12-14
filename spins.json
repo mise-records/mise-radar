@@ -1,5 +1,26 @@
 [
   {
+    "id": "e0a01d1a-cd85-4e76-aee5-0e2fe7920a72",
+    "ts": "2026-12-14T06:48:11.777Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Corrine"
+  },
+  {
+    "id": "79c3ab86-3ad7-9b4f-6bee-05b203dc588e",
+    "ts": "2026-12-14T06:48:01.131Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "d0b560b5-d4d1-e829-3bfa-8048c54486d9",
+    "ts": "2026-12-14T06:46:33.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
     "id": "fba0fef2-58da-49f8-a414-d8b5eb56df47",
     "ts": "2026-12-14T06:44:07.656Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "f33a6c81-d9ea-6389-1041-3fe8a58d7862",
-    "ts": "2026-12-13T12:02:00.137Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "0dd968a8-f18e-5dc4-c915-724f6925e374",
-    "ts": "2026-12-13T12:00:13.538Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
-  },
-  {
-    "id": "519ef193-710d-9808-e64e-1d0a49bf7c96",
-    "ts": "2026-12-13T11:59:50.912Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
   }
 ]
