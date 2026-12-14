@@ -1,5 +1,33 @@
 [
   {
+    "id": "a6feb496-6504-1f13-fec2-7f9fae46ccc3",
+    "ts": "2026-12-14T13:38:32.771Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "0fd2494d-acd3-94dc-e946-8260c333eaef",
+    "ts": "2026-12-14T13:36:56.247Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "6d9ae7ec-98fd-f870-8fbe-6dd06644f660",
+    "ts": "2026-12-14T13:36:51.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "56598110-7afd-3d99-cc26-0cded46fcfd5",
+    "ts": "2026-12-14T13:35:32.797Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
     "id": "a26c367d-7f02-4385-57f0-9324c60f3dd0",
     "ts": "2026-12-14T13:34:53.583Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "da3ad386-e33d-0333-fe42-780cfa557b9f",
-    "ts": "2026-12-13T18:55:32.395Z",
-    "ch": "attitudefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Juste Amis [feat. Simon Proulx]"
-  },
-  {
-    "id": "579e7739-00b5-c476-9b79-318832d35e40",
-    "ts": "2026-12-13T18:53:50.747Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
-  },
-  {
-    "id": "bc157729-24f3-954f-fc8c-242baf9b5239",
-    "ts": "2026-12-13T18:53:09.338Z",
-    "ch": "influencefranco",
-    "artists": "Keny Arkana",
-    "title": "Quelque chose de pur"
-  },
-  {
-    "id": "bfb61df3-5ba6-88e3-5550-c77e606d705b",
-    "ts": "2026-12-13T18:51:05.987Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
   }
 ]
