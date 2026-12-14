@@ -1,5 +1,26 @@
 [
   {
+    "id": "22795177-d82b-cb57-1594-7b6fb16539d8",
+    "ts": "2026-12-14T09:23:37.246Z",
+    "ch": "influencefranco",
+    "artists": "Barnev",
+    "title": "J'essaie d'oublier"
+  },
+  {
+    "id": "1b566db0-7f49-0f05-406e-b2777e351953",
+    "ts": "2026-12-14T09:21:34.982Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "f4f49aba-1eeb-1da3-b16f-b8c619c69633",
+    "ts": "2026-12-14T09:20:42.429Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
     "id": "38880aab-ff10-dbdf-99c2-4a7aa8b7b10f",
     "ts": "2026-12-14T09:20:02.432Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Elisapie",
     "title": "Sinnatuumait (Dreams)"
-  },
-  {
-    "id": "505e62c3-7101-15e4-1504-14631ac0cdec",
-    "ts": "2026-12-13T14:32:33.188Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott",
-    "title": "Noel chez nous"
-  },
-  {
-    "id": "01bd8b80-be82-960f-630c-c93b1e423fbd",
-    "ts": "2026-12-13T14:32:21.815Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "ea51fe04-7e82-3404-b6a6-884a15d4de2e",
-    "ts": "2026-12-13T14:29:55.722Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Les neons du last call"
   }
 ]
