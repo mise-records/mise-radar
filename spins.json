@@ -1,5 +1,40 @@
 [
   {
+    "id": "7fe30bff-310a-7dd4-e1fe-f328c2ad4164",
+    "ts": "2026-12-14T12:14:31.494Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
+    "id": "d7a3da89-e7ce-4916-ceb0-4fea4d2bbfb7",
+    "ts": "2026-12-14T12:13:50.466Z",
+    "ch": "attitudefranco",
+    "artists": "Djou",
+    "title": "Immobile"
+  },
+  {
+    "id": "6e4d69ef-db69-2e26-03ac-1a6eb25952bb",
+    "ts": "2026-12-14T12:13:00.575Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Les Amants (1993)"
+  },
+  {
+    "id": "3468e638-2401-79d8-3972-388285245332",
+    "ts": "2026-12-14T12:11:19.586Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Runaway"
+  },
+  {
+    "id": "73192788-8041-7d9a-7e3d-cd39bf59ee7f",
+    "ts": "2026-12-14T12:10:09.958Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
     "id": "e910227f-e226-7299-1a11-3efd85bc6656",
     "ts": "2026-12-14T12:08:32.788Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scøtt",
     "title": "Buzzé"
-  },
-  {
-    "id": "f88da8a1-f850-fe85-8708-eedcf6aef86e",
-    "ts": "2026-12-13T17:27:15.608Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "0a7af91c-ab8b-4c0e-5ac0-1c0c056f0955",
-    "ts": "2026-12-13T17:27:03.154Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "9fa4e4cf-d3f5-7bd1-6765-c10b7c40badc",
-    "ts": "2026-12-13T17:26:32.112Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "2d47c973-6f59-57f8-852b-5ea79c5734ee",
-    "ts": "2026-12-13T17:24:15.338Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "J't'ecoeuree"
-  },
-  {
-    "id": "f36ff10e-c86a-8107-14f4-c89c00310c8a",
-    "ts": "2026-12-13T17:24:01.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
   }
 ]
