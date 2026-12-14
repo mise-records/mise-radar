@@ -1,5 +1,26 @@
 [
   {
+    "id": "4a51df90-0d64-c7fe-2097-b77ca25ce84a",
+    "ts": "2026-12-14T07:33:26.448Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Dondaine"
+  },
+  {
+    "id": "8b48577a-17c9-d8e1-5e48-110ad8e231dc",
+    "ts": "2026-12-14T07:32:07.974Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "0b07037a-0f76-b7fa-c26e-11e4865d6439",
+    "ts": "2026-12-14T07:30:47.760Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
     "id": "83d817ec-d248-48f8-4200-acd68ab80025",
     "ts": "2026-12-14T07:29:39.589Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vanille",
     "title": "Un chant d'amour"
-  },
-  {
-    "id": "0d393e1d-0a31-7cd8-778c-809d5f9eff92",
-    "ts": "2026-12-13T12:47:54.464Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "016314a4-6137-de15-5106-2ed35adc3a45",
-    "ts": "2026-12-13T12:47:06.189Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "040eb6a8-f5d6-30c6-b34c-e6fea976bfdf",
-    "ts": "2026-12-13T12:44:40.106Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
   }
 ]
