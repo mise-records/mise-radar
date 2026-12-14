@@ -1,5 +1,33 @@
 [
   {
+    "id": "b672160c-8fe2-4818-1e67-1cc4c8591dfb",
+    "ts": "2026-12-14T19:04:18.569Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "6695dbf8-8a89-14f0-4c62-ae6b83dd8225",
+    "ts": "2026-12-14T19:02:33.086Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "2e8ab52c-b4d6-33bb-2772-008617be4d7a",
+    "ts": "2026-12-14T19:01:30.944Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
+    "id": "538a8674-a72c-f199-2110-77a4a2c7b71b",
+    "ts": "2026-12-14T19:00:46.727Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
     "id": "83ac56ea-048d-bb3c-dd70-3b8d6f7fe837",
     "ts": "2026-12-14T18:58:18.946Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "France D'Amour",
     "title": "Vivante (1994)"
-  },
-  {
-    "id": "593439ad-91a7-a523-cb62-32b14d53ea73",
-    "ts": "2026-12-14T00:25:03.934Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "1330259d-8467-a2b8-d7a3-118e533fc357",
-    "ts": "2026-12-14T00:24:57.511Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "123030ae-e2b5-2740-6eb5-49214e03a576",
-    "ts": "2026-12-14T00:22:17.458Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Reverbere (2008)"
-  },
-  {
-    "id": "3da153b7-3515-247b-2d95-81841358ac62",
-    "ts": "2026-12-14T00:22:08.205Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
   }
 ]
