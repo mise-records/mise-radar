@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a0593e8-922f-cf76-8068-9d7e02eb657f",
+    "ts": "2026-12-14T14:17:33.026Z",
+    "ch": "attitudefranco",
+    "artists": "Arthur Petiquay",
+    "title": "Miro Kicikaw"
+  },
+  {
+    "id": "d1d26785-42b0-e664-accb-a8f8b18215cc",
+    "ts": "2026-12-14T14:17:28.199Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "3a928b5f-7db8-e60b-ae53-242433c93bd5",
+    "ts": "2026-12-14T14:16:34.479Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
     "id": "6d44e5f6-8552-9839-31be-8b964b62eabf",
     "ts": "2026-12-14T14:13:34.394Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Soleil (1970)"
-  },
-  {
-    "id": "e5c78c3c-748e-444d-e71a-d1ad35689c9e",
-    "ts": "2026-12-13T19:34:31.827Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "54f14678-cfc7-e95f-d703-bc7ee3efe4d4",
-    "ts": "2026-12-13T19:34:01.630Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "4e19c2fe-8b39-848b-fc59-4c54124f5354",
-    "ts": "2026-12-13T19:32:00.990Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph",
-    "title": "Le Pere Nowell c't'un Quebecois"
   }
 ]
