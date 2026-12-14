@@ -1,5 +1,40 @@
 [
   {
+    "id": "a39dcd03-53dd-25f9-992b-7ddd1632e578",
+    "ts": "2026-12-14T15:19:13.637Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "f02636f6-4a20-fa5e-a111-5b027189fb68",
+    "ts": "2026-12-14T15:18:54.269Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Degaine (ft Damso)"
+  },
+  {
+    "id": "f4067e0e-3617-c4c3-b645-538ef82c8e63",
+    "ts": "2026-12-14T15:16:41.524Z",
+    "ch": "lestubesfranco",
+    "artists": "Melissa Ouimet",
+    "title": "Amours jetables"
+  },
+  {
+    "id": "ffac2e0c-a0cf-4095-29d5-3fd52a8f0489",
+    "ts": "2026-12-14T15:15:42.196Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "5d01cf9a-b8b7-65af-6119-91a276f2d694",
+    "ts": "2026-12-14T15:15:21.095Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
     "id": "f06a24e4-67b7-2d9f-bc9c-4498ee7879cc",
     "ts": "2026-12-14T15:13:03.223Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Metivier",
     "title": "Feux de joie"
-  },
-  {
-    "id": "864e72e9-8c48-e906-a8e3-6946ac8f8a3d",
-    "ts": "2026-12-13T20:32:21.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "5f7d65fc-eb80-db48-a87e-97da223dd040",
-    "ts": "2026-12-13T20:30:03.321Z",
-    "ch": "influencefranco",
-    "artists": "Tel Kel, Taktika",
-    "title": "Disque d'or"
-  },
-  {
-    "id": "8c0e7cba-935c-046c-9c0e-692d43d0ebbc",
-    "ts": "2026-12-13T20:28:49.214Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "3085f545-b557-5243-3b86-47e4f40cc8bd",
-    "ts": "2026-12-13T20:28:34.577Z",
-    "ch": "lestubesfranco",
-    "artists": "Anne Anderssen",
-    "title": "Romeo et Julianne (1974)"
-  },
-  {
-    "id": "bec97c36-e1da-ffcd-6e5b-ccb4dffae7f0",
-    "ts": "2026-12-13T20:26:07.213Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
