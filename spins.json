@@ -1,5 +1,33 @@
 [
   {
+    "id": "e910227f-e226-7299-1a11-3efd85bc6656",
+    "ts": "2026-12-14T12:08:32.788Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
+    "id": "c6a85b75-73ec-dde6-588e-7cb5ed1838bf",
+    "ts": "2026-12-14T12:07:17.297Z",
+    "ch": "influencefranco",
+    "artists": "Enigma",
+    "title": "Sadeness (1991)"
+  },
+  {
+    "id": "ab64f182-23e1-beb9-3fba-86c773d78c22",
+    "ts": "2026-12-14T12:06:26.318Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "24041e45-e7d8-28f0-2d57-dfea018e5d4f",
+    "ts": "2026-12-14T12:04:49.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Sensualite (1993)"
+  },
+  {
     "id": "85957863-9209-f11b-d55a-f93f2855ff0a",
     "ts": "2026-12-14T12:04:03.049Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Trois Accords",
     "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "965923b9-056f-66fb-14d0-8f43ab321770",
-    "ts": "2026-12-13T17:22:55.396Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Mademoiselle"
-  },
-  {
-    "id": "61c989be-e070-f5a3-3eec-02484ce7328c",
-    "ts": "2026-12-13T17:22:04.718Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "10ddc202-7f1f-827d-5f20-943a004fd051",
-    "ts": "2026-12-13T17:19:53.148Z",
-    "ch": "influencefranco",
-    "artists": "theodora",
-    "title": "Des mythos"
-  },
-  {
-    "id": "8f5bf052-a97c-6c42-4d23-af616b27cebf",
-    "ts": "2026-12-13T17:19:22.668Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
   }
 ]
