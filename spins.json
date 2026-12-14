@@ -1,5 +1,33 @@
 [
   {
+    "id": "2aa6e834-c356-9e21-dd77-2ce6fda4b459",
+    "ts": "2026-12-14T09:43:34.408Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "5fb482f4-3da0-82e3-1104-759bdae49e69",
+    "ts": "2026-12-14T09:41:49.839Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "85c4f691-a6f8-da82-37d3-46fc13c22f36",
+    "ts": "2026-12-14T09:41:49.097Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "J'espère encore que quelque part..."
+  },
+  {
+    "id": "b97c09ea-cace-0dd6-fd95-9196ce8fc098",
+    "ts": "2026-12-14T09:40:15.722Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
     "id": "55ca8c35-4cce-74f0-a132-a555cae2927c",
     "ts": "2026-12-14T09:39:10.000Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roselle",
     "title": "Eau Salée"
-  },
-  {
-    "id": "df952dbc-fd7f-cd98-979f-55bd0c6c2913",
-    "ts": "2026-12-13T14:54:55.343Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "f4436e07-5c4b-34e6-a8b3-a9231a9d9b75",
-    "ts": "2026-12-13T14:53:02.939Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Riviere"
-  },
-  {
-    "id": "45962109-4db9-b27e-161b-37185c5141b2",
-    "ts": "2026-12-13T14:52:11.006Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "948d989e-598e-60e3-49c8-da32df6a5649",
-    "ts": "2026-12-13T14:50:01.309Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
