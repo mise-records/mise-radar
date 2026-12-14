@@ -1,5 +1,26 @@
 [
   {
+    "id": "aa680c34-5086-1498-2c07-54fa3bd821c2",
+    "ts": "2026-12-14T12:48:12.445Z",
+    "ch": "attitudefranco",
+    "artists": "Maud Evelyne",
+    "title": "Des arbres sur les centres d'achat"
+  },
+  {
+    "id": "932e66da-aba8-d95f-6314-6eb1e8c5fccd",
+    "ts": "2026-12-14T12:47:19.982Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "AFROKEB"
+  },
+  {
+    "id": "dbea9439-ce92-e87e-b382-444ea1ab421d",
+    "ts": "2026-12-14T12:45:01.991Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Fou fou fou mon minou"
+  },
+  {
     "id": "f4fa2e04-6e70-d610-5200-c659e372118b",
     "ts": "2026-12-14T12:44:44.060Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "673a0c65-7edd-b07d-1aa8-598cd1b769e2",
-    "ts": "2026-12-13T18:02:18.153Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "b917ca5c-5f0f-b4e0-80a4-68f40a2a68fe",
-    "ts": "2026-12-13T18:02:00.335Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "ec6ad789-b160-dc6e-4adf-1efe6a655613",
-    "ts": "2026-12-13T17:59:57.061Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Decembre"
   }
 ]
