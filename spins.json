@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a4bc612-e359-9643-c8c4-05384b253b8d",
+    "ts": "2026-12-14T03:47:49.239Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "7167112a-11b5-4e56-dfe8-7f843fccd181",
+    "ts": "2026-12-14T03:47:30.512Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Y'a des matins (1990)"
+  },
+  {
+    "id": "0d9b9cac-3b58-6e35-ae68-bf0c28d716e3",
+    "ts": "2026-12-14T03:46:35.125Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "High On Life"
+  },
+  {
     "id": "f6d81028-bada-9522-158f-0b3ac259292d",
     "ts": "2026-12-14T03:43:48.429Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "e3f4c4f7-5e62-2635-a918-a878c6d4f660",
-    "ts": "2026-12-13T09:04:53.038Z",
-    "ch": "influencefranco",
-    "artists": "King Fali",
-    "title": "T'as Capté ? (feat. Shreez)"
-  },
-  {
-    "id": "9234e066-5e88-0dd7-d354-f07d59288c91",
-    "ts": "2026-12-13T09:04:34.445Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "0de77ad8-30cf-1a0f-4aa7-420ccf70988c",
-    "ts": "2026-12-13T09:03:18.553Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
