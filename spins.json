@@ -1,5 +1,26 @@
 [
   {
+    "id": "9895d299-12be-479c-4560-fb34850a31ce",
+    "ts": "2026-12-14T17:13:44.519Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "15765c71-2453-1c33-f82b-b7f0c59a5578",
+    "ts": "2026-12-14T17:13:07.100Z",
+    "ch": "lestubesfranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
+    "id": "dbf2722d-fd41-f79f-b446-acd63f8e614b",
+    "ts": "2026-12-14T17:11:57.982Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Chinatown Blues (1988)"
+  },
+  {
     "id": "78293aea-3098-b9e5-4126-6ee7270285dc",
     "ts": "2026-12-14T17:09:54.792Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki",
     "title": "80s"
-  },
-  {
-    "id": "2a472049-9a94-0650-7e42-5dc682a3d31f",
-    "ts": "2026-12-13T22:26:41.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
-  },
-  {
-    "id": "cdcf3843-0e6f-203c-012b-433cc54f6323",
-    "ts": "2026-12-13T22:25:48.707Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "3f1a5d48-b549-c852-3a53-79f57a97d68e",
-    "ts": "2026-12-13T22:25:17.320Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
