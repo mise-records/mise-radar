@@ -1,5 +1,33 @@
 [
   {
+    "id": "2e408db7-f4b1-80d7-d894-ab3404a64d49",
+    "ts": "2026-12-14T13:54:08.289Z",
+    "ch": "attitudefranco",
+    "artists": "Mariko",
+    "title": "Dans La Nuit J'avance"
+  },
+  {
+    "id": "c102916f-cc29-d7a0-9379-9c1cc51ed22d",
+    "ts": "2026-12-14T13:53:33.615Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso, Bouldat & JuicemanSF",
+    "title": "Brigands"
+  },
+  {
+    "id": "8b77eb0b-291d-d39f-2de1-e684ecb899ac",
+    "ts": "2026-12-14T13:51:47.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "4c9cd892-5ba8-0558-53d2-93e52ed8811f",
+    "ts": "2026-12-14T13:50:28.136Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
     "id": "538f8955-066d-3319-7728-4089eea96563",
     "ts": "2026-12-14T13:48:25.877Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Pagliaro",
     "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "bc752399-9db4-ec97-ad77-0bfd131a4fd2",
-    "ts": "2026-12-13T19:10:22.545Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "31852c1b-cc9e-30cb-b2f2-29c2f31bd3ba",
-    "ts": "2026-12-13T19:09:35.427Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "c461a710-1b65-6640-33b5-b1df0a3256e5",
-    "ts": "2026-12-13T19:08:13.514Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "c370e3df-2965-e004-c4df-e7ed28054c1b",
-    "ts": "2026-12-13T19:08:00.037Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
