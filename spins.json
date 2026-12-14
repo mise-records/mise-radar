@@ -1,5 +1,33 @@
 [
   {
+    "id": "4411122e-7464-5bdb-9bdb-cdc51015fabd",
+    "ts": "2026-12-14T05:08:53.757Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Le p'tit monsieur pas d'cou"
+  },
+  {
+    "id": "2290c1b8-0350-da70-760a-987b017e30b9",
+    "ts": "2026-12-14T05:06:34.124Z",
+    "ch": "influencefranco",
+    "artists": "Jayleen Mc Carty",
+    "title": "Être adulte c'est l'ghetto"
+  },
+  {
+    "id": "486b861f-c086-cd7b-1d36-49fb3591db13",
+    "ts": "2026-12-14T05:06:15.530Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Je voudrais voir New York (1987)"
+  },
+  {
+    "id": "33224ef4-55a9-9e07-92cd-40dca4961922",
+    "ts": "2026-12-14T05:05:32.673Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Mene",
+    "title": "Ski-doo"
+  },
+  {
     "id": "d429145f-708d-48e9-a67d-96ff8862b544",
     "ts": "2026-12-14T05:03:34.170Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "Le train (1990)"
-  },
-  {
-    "id": "d9bc308a-9269-1431-d7fd-b0269cc96ca6",
-    "ts": "2026-12-13T10:24:48.328Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "Cafe Lezard (2007)"
-  },
-  {
-    "id": "64a448a5-bdc1-e2c5-8784-8c901dfe8162",
-    "ts": "2026-12-13T10:22:15.621Z",
-    "ch": "influencefranco",
-    "artists": "Noem",
-    "title": "SANS TOi"
-  },
-  {
-    "id": "044ddb48-cbf5-635b-69ce-c2b0b3376cb7",
-    "ts": "2026-12-13T10:21:16.470Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Quitter ton ile (1982)"
-  },
-  {
-    "id": "3e9efbdc-bd85-b587-78c8-2571303d8593",
-    "ts": "2026-12-13T10:20:49.467Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Le Feu"
   }
 ]
