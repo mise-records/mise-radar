@@ -1,5 +1,33 @@
 [
   {
+    "id": "12af0028-4974-c58a-3ada-3dca2e0fea3e",
+    "ts": "2026-12-14T06:39:11.469Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "87be4c79-578c-e87c-a480-f8b7c906e5b0",
+    "ts": "2026-12-14T06:37:22.376Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
+    "id": "d72b13f5-62d3-f19e-815d-1b59e0554b31",
+    "ts": "2026-12-14T06:36:48.382Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
+    "id": "a906e15d-e75d-4af5-4318-f7847313dfca",
+    "ts": "2026-12-14T06:36:20.974Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
     "id": "3fa283af-5733-07f9-7cff-a51f1cb100b2",
     "ts": "2026-12-14T06:35:08.986Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "L'Amerique pleure"
-  },
-  {
-    "id": "3146e0f4-19f0-96bf-6490-189401f98e8e",
-    "ts": "2026-12-13T11:53:41.591Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "7187f370-7f47-ad85-34bf-a59b40a85220",
-    "ts": "2026-12-13T11:52:55.903Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "23de0c02-9ac2-cde3-bb63-c63883ad6c16",
-    "ts": "2026-12-13T11:51:41.647Z",
-    "ch": "attitudefranco",
-    "artists": "Lotti",
-    "title": "Atterrissage"
-  },
-  {
-    "id": "b712f9cf-1c08-214f-b016-b5931e8271aa",
-    "ts": "2026-12-13T11:51:02.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
   }
 ]
