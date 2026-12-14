@@ -1,5 +1,33 @@
 [
   {
+    "id": "654cc6d0-532d-d78e-dbc4-bf5502282516",
+    "ts": "2026-12-14T01:48:06.375Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Avec classe (2002)"
+  },
+  {
+    "id": "03fda5d2-b390-7abc-c947-fac71da717b8",
+    "ts": "2026-12-14T01:46:29.900Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "c57b837d-b1c4-2279-7056-f1ce462dbf6d",
+    "ts": "2026-12-14T01:46:08.075Z",
+    "ch": "influencefranco",
+    "artists": "Nikolas Anka",
+    "title": "Plus loin"
+  },
+  {
+    "id": "4674012f-b530-abfc-b0b6-78bbf6e1a0d5",
+    "ts": "2026-12-14T01:45:28.333Z",
+    "ch": "attitudefranco",
+    "artists": "hote",
+    "title": "les vagues"
+  },
+  {
     "id": "211e6e9d-29ef-60c7-fd17-4c416482f6cf",
     "ts": "2026-12-14T01:43:07.823Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zagata & Rymz",
     "title": "Legendes"
-  },
-  {
-    "id": "188b8e8e-0f74-46d9-761c-bb80f968c332",
-    "ts": "2026-12-13T07:12:26.479Z",
-    "ch": "attitudefranco",
-    "artists": "2Freres",
-    "title": "Carolane"
-  },
-  {
-    "id": "743eb0db-e9cf-a257-b608-c4b5dcac6ea3",
-    "ts": "2026-12-13T07:09:42.839Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "c145204f-f3d0-6ab2-39ea-6f2235e43022",
-    "ts": "2026-12-13T07:09:28.423Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "3e8fbc44-623f-e691-5e2f-a9f7a4391e8a",
-    "ts": "2026-12-13T07:09:20.872Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "J'fonce (Feat. Shreez)"
   }
 ]
