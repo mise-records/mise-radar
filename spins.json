@@ -1,5 +1,26 @@
 [
   {
+    "id": "3d737f07-374f-9109-b395-9dddd14fa52b",
+    "ts": "2026-12-14T16:08:30.760Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "ca319ff0-a805-717f-6728-491e56924dac",
+    "ts": "2026-12-14T16:07:30.033Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "65916624-fe5a-41ca-56fb-7daf90a0d118",
+    "ts": "2026-12-14T16:07:20.804Z",
+    "ch": "attitudefranco",
+    "artists": "Jerome 50",
+    "title": "La plus belle fille du moshpit"
+  },
+  {
     "id": "3e944a5d-b646-ef3e-91bb-ee5b0c3cefbb",
     "ts": "2026-12-14T16:05:57.283Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stella Dupre",
     "title": "Novembre"
-  },
-  {
-    "id": "939d1852-9aeb-e509-ae95-2dd825cdf7d0",
-    "ts": "2026-12-13T21:21:35.314Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "0d943164-012d-306c-f0e9-b064d440ed32",
-    "ts": "2026-12-13T21:21:28.319Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
-  },
-  {
-    "id": "2b3fc1c2-0b60-c0e6-555e-9e1c92055062",
-    "ts": "2026-12-13T21:20:14.290Z",
-    "ch": "influencefranco",
-    "artists": "Disiz & theodora",
-    "title": "melodrama"
   }
 ]
