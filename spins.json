@@ -1,5 +1,26 @@
 [
   {
+    "id": "0969779f-8396-1382-39a1-fc7df81d32d9",
+    "ts": "2026-12-14T18:27:43.967Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "a2343499-3aac-c121-9ec8-6b0752fca4cf",
+    "ts": "2026-12-14T18:27:37.894Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
+    "id": "6882c29c-f9a7-7f56-186d-92d876a602c6",
+    "ts": "2026-12-14T18:26:36.308Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
     "id": "6974ff09-4b13-c3a3-1b0b-3183d01adbdf",
     "ts": "2026-12-14T18:24:07.695Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "7cd226ff-1d00-36f6-0279-10a944b64472",
-    "ts": "2026-12-13T23:47:43.415Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "8167458b-36af-af8d-2939-6aea43113a26",
-    "ts": "2026-12-13T23:45:57.013Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "28aae207-0d37-c9c9-3f89-cb09c33a1b6c",
-    "ts": "2026-12-13T23:45:15.199Z",
-    "ch": "influencefranco",
-    "artists": "Les B.B.",
-    "title": "Voici le Père Noël"
   }
 ]
