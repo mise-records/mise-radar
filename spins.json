@@ -1,5 +1,26 @@
 [
   {
+    "id": "330e1e3c-e4c9-f245-b013-230fe3b63528",
+    "ts": "2026-12-15T05:53:04.314Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "D'ou je viens"
+  },
+  {
+    "id": "f9fd26ec-ac12-0699-70a2-ebde669239e0",
+    "ts": "2026-12-15T05:52:45.951Z",
+    "ch": "attitudefranco",
+    "artists": "Mudie",
+    "title": "Dolly Parton"
+  },
+  {
+    "id": "b1c72ec8-197a-798a-1419-e3a266d2ecbe",
+    "ts": "2026-12-15T05:51:51.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
     "id": "dd68706a-fc21-ca71-3298-362b9823fa56",
     "ts": "2026-12-15T05:49:34.763Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "b45addca-72be-ad17-90b7-ea7c4cecf91b",
-    "ts": "2026-12-14T10:09:46.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "03d90fa6-9c60-c8e4-daab-5dfd02880dcc",
-    "ts": "2026-12-14T10:09:21.601Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "56e73e1e-e217-41fd-4d40-28f524fc29f6",
-    "ts": "2026-12-14T10:07:02.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
   }
 ]
