@@ -1,5 +1,26 @@
 [
   {
+    "id": "f58078b7-0646-75c3-ac45-320f341b835d",
+    "ts": "2026-12-15T09:07:01.819Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
+    "id": "2851fa2f-a8b4-cd0e-dc2d-3a4f49a513d1",
+    "ts": "2026-12-15T09:06:56.223Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "b98fc4d8-2fe7-7cc0-f325-a18111d13c99",
+    "ts": "2026-12-15T09:06:42.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
     "id": "ecd9d8cf-6a6d-727f-7170-afa00315bf39",
     "ts": "2026-12-15T09:04:06.575Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mathieu petitBIG Leduc",
     "title": "La petite chanson"
-  },
-  {
-    "id": "771edd8b-8c77-70dc-04b3-c9ea7caa645d",
-    "ts": "2026-12-14T13:25:52.145Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "bf2fabd0-9aed-eb5b-e4a0-a5b5bd7f6a2b",
-    "ts": "2026-12-14T13:25:13.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "55f7e01e-1480-ed17-0047-bcd63e196519",
-    "ts": "2026-12-14T13:23:32.403Z",
-    "ch": "influencefranco",
-    "artists": "THA DUNDUNZ INFAMOUS",
-    "title": "Navette"
   }
 ]
