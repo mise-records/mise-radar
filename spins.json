@@ -1,5 +1,47 @@
 [
   {
+    "id": "41f6cc01-68f9-02bc-955a-ce7dc44f3f0e",
+    "ts": "2026-12-15T08:24:06.638Z",
+    "ch": "attitudefranco",
+    "artists": "Mykalle",
+    "title": "Lacrimosa (Mozart's Requiem)"
+  },
+  {
+    "id": "07324af2-84ce-a1a3-4d32-8063c8b94154",
+    "ts": "2026-12-15T08:22:48.337Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca & Nicky D Soundz",
+    "title": "Pran Plezi"
+  },
+  {
+    "id": "5dee2cd4-084d-1db9-60cf-ab515cd2762d",
+    "ts": "2026-12-15T08:21:49.893Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "La vie est laide (1998)"
+  },
+  {
+    "id": "37ee4ce0-549f-47a4-869a-11723131b836",
+    "ts": "2026-12-15T08:19:40.531Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "ecc0fdb2-1131-b650-8831-cd19f13add52",
+    "ts": "2026-12-15T08:19:26.726Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "a2a17b22-9bda-f0c1-d19f-cfe5ca164f46",
+    "ts": "2026-12-15T08:19:13.347Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "c5addce8-2054-f09e-6636-c0c9d99f0918",
     "ts": "2026-12-15T08:16:53.274Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "ce1dccd7-3ba1-0c80-f193-9494a8d218c2",
-    "ts": "2026-12-14T12:40:31.029Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "L'amour au temps de la fin des temps"
-  },
-  {
-    "id": "14e1530d-d684-bffc-bbb5-452f24cf243a",
-    "ts": "2026-12-14T12:38:23.322Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "9ad447a3-15bb-9e5a-aaaa-666bfb01010b",
-    "ts": "2026-12-14T12:38:21.894Z",
-    "ch": "influencefranco",
-    "artists": "marguerite",
-    "title": "les filles, les meufs"
-  },
-  {
-    "id": "28218955-1678-38b2-cfe1-ed2b322feb3e",
-    "ts": "2026-12-14T12:37:27.114Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "e5c6521f-1531-4343-19f4-fd41fd480e95",
-    "ts": "2026-12-14T12:37:21.767Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "3f97f573-31ce-5303-d015-b68e26e78667",
-    "ts": "2026-12-14T12:35:21.690Z",
-    "ch": "influencefranco",
-    "artists": "Orange Cuervo",
-    "title": "Burnout"
   }
 ]
