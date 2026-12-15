@@ -1,5 +1,26 @@
 [
   {
+    "id": "72e57426-c01c-e260-6ac6-b9fa6e4854dc",
+    "ts": "2026-12-15T19:53:22.096Z",
+    "ch": "influencefranco",
+    "artists": "MARCH",
+    "title": "New Desires [VF]"
+  },
+  {
+    "id": "39dbe4b7-b808-5096-9c73-2886965b2dec",
+    "ts": "2026-12-15T19:52:05.271Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "253427a3-e561-9e11-6eaf-d723e12fa513",
+    "ts": "2026-12-15T19:50:59.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
     "id": "85d07dde-d538-724c-7549-0af9a65f4fed",
     "ts": "2026-12-15T19:50:30.515Z",
     "ch": "influencefranco",
@@ -12,6 +33,13 @@
     "ch": "attitudefranco",
     "artists": "San James",
     "title": "Poupée de cire"
+  },
+  {
+    "id": "c5413ec4-e2b0-002d-23f6-15f6050648b6",
+    "ts": "2026-12-15T19:48:02.482Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
   },
   {
     "id": "dd2f6c6a-d518-8dd4-635a-b240715742d5",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "King Melrose & Katrine Sansregret",
     "title": "Pour que tu m'aimes"
-  },
-  {
-    "id": "596fedd6-01bc-d7e0-e2ef-59172792b772",
-    "ts": "2026-12-15T00:09:40.650Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les ferrofluides fleurs"
-  },
-  {
-    "id": "ca0c4b21-404a-732b-0ddd-7c642592f173",
-    "ts": "2026-12-15T00:09:35.035Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "081401eb-8e42-51f8-9bc5-b63ccbcb5765",
-    "ts": "2026-12-15T00:09:11.342Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "a42470b3-7152-5a40-8d0a-45cce2a91817",
-    "ts": "2026-12-15T00:06:27.911Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
   }
 ]
