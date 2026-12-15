@@ -1,5 +1,26 @@
 [
   {
+    "id": "bbb5acb3-3480-410d-832f-b9e48ecbeb48",
+    "ts": "2026-12-15T02:43:39.278Z",
+    "ch": "influencefranco",
+    "artists": "Martin Guy",
+    "title": "Martin Guy-Coconut cafe"
+  },
+  {
+    "id": "fa217e7e-bc7a-bbad-947d-a965e27dfd2b",
+    "ts": "2026-12-15T02:42:24.824Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Formidable (2013)"
+  },
+  {
+    "id": "590251c9-22b8-c195-ad8a-e5e9eefe7180",
+    "ts": "2026-12-15T02:40:45.448Z",
+    "ch": "influencefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
     "id": "595b88e5-23e4-c9fd-94f3-9e87d1e57de8",
     "ts": "2026-12-15T02:38:56.182Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "b3de43bb-7bdb-2884-94db-ce88266e8f7d",
-    "ts": "2026-12-14T07:13:32.814Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Goulet",
-    "title": "Mauvais Sang"
-  },
-  {
-    "id": "0436bd6b-6fa3-d39e-1ee5-e928708f9178",
-    "ts": "2026-12-14T07:12:12.185Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "ee095ba2-d435-f583-4215-1699a1956273",
-    "ts": "2026-12-14T07:10:39.989Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
   }
 ]
