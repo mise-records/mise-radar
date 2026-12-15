@@ -1,5 +1,26 @@
 [
   {
+    "id": "38ff3bad-fb3a-30c0-d584-111b9aad1f11",
+    "ts": "2026-12-15T19:41:43.657Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "3ab4d725-1643-f89e-85b8-540ba8177248",
+    "ts": "2026-12-15T19:41:24.574Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "b4673a48-0585-1658-83aa-765fc835768d",
+    "ts": "2026-12-15T19:41:05.711Z",
+    "ch": "influencefranco",
+    "artists": "Glass Tiger & Brigitte Boisjoli",
+    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
+  },
+  {
     "id": "059031be-7a29-4277-ac95-9fdec220111d",
     "ts": "2026-12-15T19:39:06.664Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Noel mille feux"
-  },
-  {
-    "id": "5c9665b7-232f-aac8-bfa9-e5cb1cd23f7c",
-    "ts": "2026-12-15T00:00:32.352Z",
-    "ch": "influencefranco",
-    "artists": "Lalancette",
-    "title": "Noel Revient"
-  },
-  {
-    "id": "bf02bb29-8556-b97c-40c7-e0d3501a5902",
-    "ts": "2026-12-14T23:58:30.595Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "30a3027b-0a76-a6f1-960c-f2b853ffe4a2",
-    "ts": "2026-12-14T23:57:15.381Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
   }
 ]
