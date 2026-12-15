@@ -1,5 +1,47 @@
 [
   {
+    "id": "ecd9d8cf-6a6d-727f-7170-afa00315bf39",
+    "ts": "2026-12-15T09:04:06.575Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "0b3215ee-572d-8df4-61d5-aa624a936d9e",
+    "ts": "2026-12-15T09:03:56.854Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "8c5c5062-f222-affc-ce3f-c45e6f43d83b",
+    "ts": "2026-12-15T09:03:26.568Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "1f0a72fc-cdf6-6e21-9ba8-6f9ffe65a746",
+    "ts": "2026-12-15T09:01:13.469Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "2d43cb69-c9a6-17f4-ae46-d99403e65337",
+    "ts": "2026-12-15T09:00:16.634Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "7101bb55-2a88-9f50-3532-ef7499f40a12",
+    "ts": "2026-12-15T08:59:38.637Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
     "id": "a40bbe37-a522-73dd-718d-89a79bbf16df",
     "ts": "2026-12-15T08:58:08.064Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "THA DUNDUNZ INFAMOUS",
     "title": "Navette"
-  },
-  {
-    "id": "c833f383-09a5-96e3-a7b4-ae09bb8bf913",
-    "ts": "2026-12-14T13:23:25.735Z",
-    "ch": "attitudefranco",
-    "artists": "Mahéja",
-    "title": "Eau saline"
-  },
-  {
-    "id": "a5559ad3-e844-c274-70d0-483ed0a5632e",
-    "ts": "2026-12-14T13:22:20.712Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Breastfeeders",
-    "title": "Amoureux solitaires (2004)"
-  },
-  {
-    "id": "60d0689f-0d89-9c05-0228-edac2b401319",
-    "ts": "2026-12-14T13:20:06.820Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon epaule"
-  },
-  {
-    "id": "ddbb85d0-0c3e-8363-cdfa-befad8e23f1f",
-    "ts": "2026-12-14T13:19:52.182Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "9a8d4cc8-31d3-ead6-df79-cc44c8b71c25",
-    "ts": "2026-12-14T13:18:33.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "ee5e15eb-9c4b-432b-9db0-acaa2821c963",
-    "ts": "2026-12-14T13:16:21.589Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
   }
 ]
