@@ -1,5 +1,33 @@
 [
   {
+    "id": "ff8268b1-daac-87f6-da35-227d78dfc85a",
+    "ts": "2026-12-15T04:03:23.310Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Derniere fois!"
+  },
+  {
+    "id": "7322a46a-bf20-5311-b6d1-f33a3d78a981",
+    "ts": "2026-12-15T04:00:43.185Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Rien d'interdit"
+  },
+  {
+    "id": "04d66203-dd4e-4cba-543b-03e60b3c87cf",
+    "ts": "2026-12-15T04:00:25.516Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "a2768935-34bf-51a3-37ee-a10df364362f",
+    "ts": "2026-12-15T04:00:12.505Z",
+    "ch": "attitudefranco",
+    "artists": "Julie Aube",
+    "title": "Le temps des mures"
+  },
+  {
     "id": "848fa383-53f7-548c-ba35-e53d9952965c",
     "ts": "2026-12-15T03:58:13.948Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "ec6ad11e-1bec-b41a-912e-d8a856b7b88e",
-    "ts": "2026-12-14T08:18:25.220Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
-  },
-  {
-    "id": "cd8d6d43-94d7-b794-bf52-2aed893ed8f0",
-    "ts": "2026-12-14T08:18:02.858Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "Fan de Toi"
-  },
-  {
-    "id": "c2ef9387-d190-b480-e400-fead6fbd6878",
-    "ts": "2026-12-14T08:17:42.502Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "edfc25b0-976e-afd8-ceb2-957818a329e1",
-    "ts": "2026-12-14T08:15:20.986Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Hana"
   }
 ]
