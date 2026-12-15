@@ -1,5 +1,26 @@
 [
   {
+    "id": "c8dd3706-d28d-9970-9390-29c9d580f371",
+    "ts": "2026-12-15T02:14:34.151Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Feeling Good"
+  },
+  {
+    "id": "d65dc47d-081f-a49c-9035-f680322b6683",
+    "ts": "2026-12-15T02:11:55.114Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "J'ai mal a l'amour (1998)"
+  },
+  {
+    "id": "d8169ffa-1608-c3d7-4232-24d9c1e964cf",
+    "ts": "2026-12-15T02:10:38.051Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Plus je sais, mieux je suis"
+  },
+  {
     "id": "985fde62-342f-08a1-ebee-b542bc9761c5",
     "ts": "2026-12-15T02:07:51.414Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "The Matchup",
     "title": "Aimes-tu la vie"
-  },
-  {
-    "id": "feb117c1-2054-518d-a76e-ec8f0581fd72",
-    "ts": "2026-12-14T06:51:35.068Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "9f794efb-9883-3569-0a02-9bfeabd576e5",
-    "ts": "2026-12-14T06:51:10.337Z",
-    "ch": "attitudefranco",
-    "artists": "Ultramarine",
-    "title": "Abyssal"
-  },
-  {
-    "id": "aeaef7d9-6762-b6bc-450b-8fae12382dd1",
-    "ts": "2026-12-14T06:50:45.746Z",
-    "ch": "influencefranco",
-    "artists": "CEA",
-    "title": "Les ailes d'un ange (feat. Karim Ouellet & Webster)"
   }
 ]
