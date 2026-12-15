@@ -1,5 +1,26 @@
 [
   {
+    "id": "0f2dff88-1cc2-bf62-e170-518880fec62b",
+    "ts": "2026-12-15T16:34:03.731Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "644bb782-d721-9b48-a509-9de0ebbc2678",
+    "ts": "2026-12-15T16:31:25.205Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "e1f50982-d7d3-9e10-13db-83962b8c6f47",
+    "ts": "2026-12-15T16:29:33.251Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Scotch (2004)"
+  },
+  {
     "id": "d3258aaa-ccb0-7204-4b08-9353381b0b35",
     "ts": "2026-12-15T16:28:43.114Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "bombe",
     "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "d244117c-bd0b-464f-70e9-0f97abcb789a",
-    "ts": "2026-12-14T20:49:47.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "8b6c5df4-32d1-1b59-2ae4-41e1f1fa4978",
-    "ts": "2026-12-14T20:49:26.245Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "b24a9e5d-6de4-f03e-216d-7efcefbb6901",
-    "ts": "2026-12-14T20:47:42.137Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le Chat du Cafe des Artistes (1970)"
   }
 ]
