@@ -1,5 +1,26 @@
 [
   {
+    "id": "e4089500-da48-2bf6-c57a-a3003ef079cc",
+    "ts": "2026-12-15T09:40:09.400Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
+    "id": "c3dd0026-ab5a-a186-301a-a21f29f0f5d3",
+    "ts": "2026-12-15T09:40:01.436Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "d82ea372-0b1e-1167-db86-a702575d0aaf",
+    "ts": "2026-12-15T09:39:26.120Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "95b9fd63-1b37-a7aa-6500-06f9722c79b2",
     "ts": "2026-12-15T09:38:22.320Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "8755776c-5fe5-08bf-783a-8356c70216a6",
-    "ts": "2026-12-14T13:56:59.004Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
-  },
-  {
-    "id": "56c5bbc0-a255-3d1a-c0bc-aaa1c93c9cb7",
-    "ts": "2026-12-14T13:56:07.422Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "fbc3de6c-fbfe-9a50-74ac-ebd71b3cf638",
-    "ts": "2026-12-14T13:55:26.927Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Ce qu'il reste de nous"
   }
 ]
