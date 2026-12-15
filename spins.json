@@ -1,5 +1,33 @@
 [
   {
+    "id": "6dc6f10d-4382-98a3-8b18-fbfbb71efdbd",
+    "ts": "2026-12-15T11:53:21.956Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "f6de1a30-1eb1-3d5d-9e0a-c8bc0b3fd267",
+    "ts": "2026-12-15T11:53:05.144Z",
+    "ch": "influencefranco",
+    "artists": "Mayfly",
+    "title": "Ma peau brule"
+  },
+  {
+    "id": "349e82fc-6c11-f0e4-c0e4-7c4ded84bcf0",
+    "ts": "2026-12-15T11:51:58.524Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Kearney",
+    "title": "Jusqu'a Noel (av. Gabrielle Shonk)"
+  },
+  {
+    "id": "ec6e1776-c01f-f140-3a92-453658bd1138",
+    "ts": "2026-12-15T11:49:45.865Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
     "id": "6b2e178c-87f8-9269-f44f-ca71293794a7",
     "ts": "2026-12-15T11:49:27.598Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jerome 50",
     "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "3e944a5d-b646-ef3e-91bb-ee5b0c3cefbb",
-    "ts": "2026-12-14T16:05:57.283Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "5d45322d-2c2b-4af7-ca2f-8f8bd126f4aa",
-    "ts": "2026-12-14T16:04:28.256Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "7401878d-6d91-c7dd-a021-d4ed66dc375d",
-    "ts": "2026-12-14T16:03:48.770Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "017469b2-33d3-86fe-d4fd-e538b34742d2",
-    "ts": "2026-12-14T16:03:23.646Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
   }
 ]
