@@ -1,5 +1,47 @@
 [
   {
+    "id": "50848dcf-3d75-8306-df22-60ddec763a57",
+    "ts": "2026-12-15T19:29:44.269Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
+    "id": "faeb0c27-ac33-53fa-4ce6-68077a28d6ad",
+    "ts": "2026-12-15T19:28:51.768Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "fde757f8-b773-4e62-d370-0097b4b8e0a4",
+    "ts": "2026-12-15T19:28:09.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "76129092-ac96-8adc-a3d2-dbe7327828b2",
+    "ts": "2026-12-15T19:26:41.994Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "bf2cb319-6741-a094-4643-fd0d94fc5249",
+    "ts": "2026-12-15T19:26:01.234Z",
+    "ch": "influencefranco",
+    "artists": "Burna Boy & Stromae",
+    "title": "Pardon"
+  },
+  {
+    "id": "167096a3-9f83-47a6-d985-bc8c77342251",
+    "ts": "2026-12-15T19:25:58.366Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "7 heures du matin (1967)"
+  },
+  {
     "id": "20fdc402-abcc-19b9-5caa-fc149b2065b4",
     "ts": "2026-12-15T19:24:01.896Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gabriel Fredette & Mahéja",
     "title": "À quoi ça sert"
-  },
-  {
-    "id": "0c341d9e-c55c-6f6f-5fe0-9025d7e2d850",
-    "ts": "2026-12-14T23:47:18.688Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "Elle m'a dit (2003)"
-  },
-  {
-    "id": "1bb7a0d8-2884-f29c-3eba-ced30c40b87b",
-    "ts": "2026-12-14T23:46:19.616Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "067b2650-a585-4c2e-9422-b52249af60d2",
-    "ts": "2026-12-14T23:45:05.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "d2c44086-675c-12f3-b2e1-ab80fde1adba",
-    "ts": "2026-12-14T23:44:01.894Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "cbf28c48-ae00-666d-e0d7-044a7d12617d",
-    "ts": "2026-12-14T23:42:26.797Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "22a21987-9e3f-f9c0-488b-67e017e9a98e",
-    "ts": "2026-12-14T23:41:42.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
   }
 ]
