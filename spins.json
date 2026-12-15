@@ -1,5 +1,26 @@
 [
   {
+    "id": "738cab6f-82fc-95c3-8532-de0348d17664",
+    "ts": "2026-12-15T05:44:01.143Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "25143542-d56b-f4ef-4e13-aab0caf7e40a",
+    "ts": "2026-12-15T05:43:32.195Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Booster",
+    "title": "Le sergent recruteur/La 153/St-Tite Express"
+  },
+  {
+    "id": "7aa1cc06-f3a9-2b40-b5b2-14014c213881",
+    "ts": "2026-12-15T05:41:32.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
     "id": "bd53fcf1-1135-748d-dc0a-4495fadca057",
     "ts": "2026-12-15T05:40:03.033Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Clay",
     "title": "Peace Love and Good Wifi"
-  },
-  {
-    "id": "909fd3d4-b9a6-7463-759d-7f2e5695e8ee",
-    "ts": "2026-12-14T10:03:00.864Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "ab2a1585-0946-2c86-f9d6-76847edfc4b3",
-    "ts": "2026-12-14T10:01:54.954Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "8e1fedd4-2d7d-38d8-9ad2-a07c38fc9bb5",
-    "ts": "2026-12-14T10:00:26.462Z",
-    "ch": "lestubesfranco",
-    "artists": "Hubcaps",
-    "title": "J'suis coq'u (1981)"
   }
 ]
