@@ -1,5 +1,33 @@
 [
   {
+    "id": "ebbf6004-48d5-9142-f7fd-052307a290b1",
+    "ts": "2026-12-15T14:19:01.696Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Un chanteur chante (1985)"
+  },
+  {
+    "id": "ccd93a17-7a16-3681-ed2f-0be2591c0610",
+    "ts": "2026-12-15T14:18:49.273Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Dufour",
+    "title": "People Pleaser"
+  },
+  {
+    "id": "d35b03a9-2892-ec1b-8c52-92fd01d35044",
+    "ts": "2026-12-15T14:17:08.663Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Diablo (feat.Tronel)"
+  },
+  {
+    "id": "21719abc-ddf8-f9ff-2f43-9d219aa5492d",
+    "ts": "2026-12-15T14:15:28.700Z",
+    "ch": "attitudefranco",
+    "artists": "Violette & Jordan",
+    "title": "On partira"
+  },
+  {
     "id": "eaf67d42-ff9f-d5bc-2a7d-53ce5b80fa9a",
     "ts": "2026-12-15T14:14:04.549Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Étienne Coppée",
     "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "3d6bc5b0-628f-a254-d476-a8ae689d03ed",
-    "ts": "2026-12-14T18:30:39.620Z",
-    "ch": "attitudefranco",
-    "artists": "Hipshot",
-    "title": "Encore et encore"
-  },
-  {
-    "id": "d26915a8-22ef-2eac-6b2f-e20cf36359e3",
-    "ts": "2026-12-14T18:30:16.333Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "0969779f-8396-1382-39a1-fc7df81d32d9",
-    "ts": "2026-12-14T18:27:43.967Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "a2343499-3aac-c121-9ec8-6b0752fca4cf",
-    "ts": "2026-12-14T18:27:37.894Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La vie a 2 (1999)"
   }
 ]
