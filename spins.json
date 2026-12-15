@@ -1,5 +1,26 @@
 [
   {
+    "id": "146bed9f-3a16-445e-f271-bb67ecf909c1",
+    "ts": "2026-12-15T03:18:13.661Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Requiem Pour Un Con"
+  },
+  {
+    "id": "838c2e4d-0e90-e5da-edd6-cd517f615d0b",
+    "ts": "2026-12-15T03:17:38.402Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "e0476156-5269-3990-1f20-a8fa6e7ee029",
+    "ts": "2026-12-15T03:15:55.689Z",
+    "ch": "influencefranco",
+    "artists": "Marlogang",
+    "title": "Carree"
+  },
+  {
     "id": "b64b74bb-febd-2d0e-7c4a-99a1569ac6dd",
     "ts": "2026-12-15T03:14:34.924Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "64f6338f-a725-ccda-d772-89918f4f5457",
-    "ts": "2026-12-14T07:38:19.686Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
-  },
-  {
-    "id": "bdfd4166-17b8-4f27-2fa0-cd51709ad6f2",
-    "ts": "2026-12-14T07:37:47.959Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "ae69c2c0-1fcf-5096-c620-cd27444d96c4",
-    "ts": "2026-12-14T07:35:22.979Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
