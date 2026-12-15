@@ -1,5 +1,33 @@
 [
   {
+    "id": "e2583461-7e87-cdf4-1bf7-9f86f63126a5",
+    "ts": "2026-12-15T22:53:18.494Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
+    "id": "c3061729-306f-4572-d98e-ea88dc4e30c4",
+    "ts": "2026-12-15T22:51:58.610Z",
+    "ch": "influencefranco",
+    "artists": "Rebecca Jean",
+    "title": "Zetwal k ap file (Les Etoiles Filante en Creole)"
+  },
+  {
+    "id": "9c016926-a456-b329-4f32-695b46d8de21",
+    "ts": "2026-12-15T22:50:44.588Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "4f3d86e5-45d3-696b-9cd6-0979f8de45bf",
+    "ts": "2026-12-15T22:49:39.013Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Lafontaine",
+    "title": "Coeur de loup (1989)"
+  },
+  {
     "id": "e77a1bce-ef61-23bd-031d-6489f6a98c59",
     "ts": "2026-12-15T22:48:38.363Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Will Verreault",
     "title": "Feu de foret"
-  },
-  {
-    "id": "d593fe40-29ff-34d9-6fa9-b77e66d5957d",
-    "ts": "2026-12-15T04:08:33.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "170e8cf0-e1fb-453e-2290-84034f7ecc76",
-    "ts": "2026-12-15T04:08:21.746Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Tu voulais parler"
-  },
-  {
-    "id": "301f022b-e7db-966f-1b71-e0cddef43214",
-    "ts": "2026-12-15T04:07:58.967Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "cc358d7f-47c0-3425-1d37-6b4bf759d1ac",
-    "ts": "2026-12-15T04:05:53.328Z",
-    "ch": "attitudefranco",
-    "artists": "Wouf Wouf",
-    "title": "Job de marde"
   }
 ]
