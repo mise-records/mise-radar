@@ -1,5 +1,26 @@
 [
   {
+    "id": "0ed0ba98-3325-1e10-e3e2-6cbef5ee6b42",
+    "ts": "2026-12-15T14:23:14.645Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Emmène-moi (2012)"
+  },
+  {
+    "id": "b61615a8-c963-11cb-8d86-368fce9d7fa5",
+    "ts": "2026-12-15T14:21:50.209Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "On ne change pas (1998)"
+  },
+  {
+    "id": "b0e222e0-e358-cf88-786f-6cc5725bdf68",
+    "ts": "2026-12-15T14:20:31.945Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
     "id": "ebbf6004-48d5-9142-f7fd-052307a290b1",
     "ts": "2026-12-15T14:19:01.696Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Charbonniers de l'Enfer",
     "title": "La pointe du jour"
-  },
-  {
-    "id": "9c5bbbb2-c052-9137-6f73-59451ecd2897",
-    "ts": "2026-12-14T18:35:25.270Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "efd2dd99-b9a1-fb0a-cf86-1e064caf1fac",
-    "ts": "2026-12-14T18:33:54.929Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
-  },
-  {
-    "id": "850f76d4-a255-e36c-389d-b374400db1a8",
-    "ts": "2026-12-14T18:30:42.242Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
   }
 ]
