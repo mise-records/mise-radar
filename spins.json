@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8b9c31c-a256-0720-94f2-7df646828fb2",
+    "ts": "2026-12-15T15:07:33.988Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "b39a716b-7f91-1510-054e-25248ee7fd69",
+    "ts": "2026-12-15T15:06:33.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "95e4fc63-9ae9-f5e3-4108-68672efcf5a4",
+    "ts": "2026-12-15T15:06:18.024Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "b08279f9-943b-ae1c-c82d-08cab13980ea",
+    "ts": "2026-12-15T15:05:48.806Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
     "id": "90aeff6c-7f71-457c-5c29-ef19d7f64b8c",
     "ts": "2026-12-15T15:03:35.415Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fuso",
     "title": "Coffee (feat. Dub Silence et Adamo)"
-  },
-  {
-    "id": "0253be61-5817-2fbd-7bae-93b5515e04b5",
-    "ts": "2026-12-14T19:21:54.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Rock de v'lours (1981)"
-  },
-  {
-    "id": "ff2655ea-fae4-4998-666e-71074708646d",
-    "ts": "2026-12-14T19:20:26.380Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "3b835115-d68a-71d0-4f78-9b326a8db35b",
-    "ts": "2026-12-14T19:19:17.150Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "8e8d968e-28c9-78b3-7dfb-f4917f60478e",
-    "ts": "2026-12-14T19:17:20.401Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
   }
 ]
