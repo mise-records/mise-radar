@@ -1,5 +1,26 @@
 [
   {
+    "id": "278a6372-b3b2-df7c-e864-8d6c153f9145",
+    "ts": "2026-12-15T10:18:36.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "2b3b11c5-c03f-940a-e962-9d79e3879cdc",
+    "ts": "2026-12-15T10:18:12.566Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "97d9ec77-42d5-8287-7a2e-ec6289eeb876",
+    "ts": "2026-12-15T10:18:01.438Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "ec3ee4d9-abca-e308-4ab5-fdfee5b060a8",
     "ts": "2026-12-15T10:15:13.912Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Oli Féra",
     "title": "Pick-up truck"
-  },
-  {
-    "id": "68a50f9e-926f-bef1-288f-fc3f368a7d58",
-    "ts": "2026-12-14T14:34:41.442Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "29c6491b-d8fc-e543-f785-04005fd07005",
-    "ts": "2026-12-14T14:33:37.620Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "68305212-3d0e-a6ee-62d7-7ccf083f5845",
-    "ts": "2026-12-14T14:31:28.730Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
   }
 ]
