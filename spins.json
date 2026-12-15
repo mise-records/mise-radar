@@ -1,5 +1,40 @@
 [
   {
+    "id": "8f8d47be-691a-a5fc-aead-3777a9ace9fb",
+    "ts": "2026-12-15T16:14:16.495Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Fou fou fou mon minou"
+  },
+  {
+    "id": "d46bb79a-f1a1-69ed-9a49-3485fac2098f",
+    "ts": "2026-12-15T16:13:50.388Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Valentins",
+    "title": "Parce que"
+  },
+  {
+    "id": "1d2aed5b-7d88-a2a8-d4f8-f20d7a05cbbc",
+    "ts": "2026-12-15T16:11:35.059Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "b90593bf-9670-e736-6046-656024dfbe24",
+    "ts": "2026-12-15T16:10:53.811Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "83729661-2cae-c3c7-2637-109d1c799be9",
+    "ts": "2026-12-15T16:10:24.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
     "id": "70f8077b-6c39-a232-ad73-5c13a08dbcd7",
     "ts": "2026-12-15T16:07:48.533Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sara Dufour",
     "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "f2468031-568a-c9af-8367-5fccc4955b3d",
-    "ts": "2026-12-14T20:32:24.115Z",
-    "ch": "influencefranco",
-    "artists": "Zagata & Rymz",
-    "title": "Legendes"
-  },
-  {
-    "id": "061864aa-fa7f-75a6-5705-85a6e95eb853",
-    "ts": "2026-12-14T20:31:34.953Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "bbbeb576-db53-ec67-08dd-82621940c6ba",
-    "ts": "2026-12-14T20:29:40.094Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "93484f7b-491e-1cba-44c6-ed142671f4e0",
-    "ts": "2026-12-14T20:28:55.513Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "395a3da3-8c6b-f4c2-d255-a7058c000919",
-    "ts": "2026-12-14T20:26:55.368Z",
-    "ch": "attitudefranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
   }
 ]
