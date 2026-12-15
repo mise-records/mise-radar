@@ -1,5 +1,47 @@
 [
   {
+    "id": "371d1303-01bf-5756-c426-f9d18588f5cb",
+    "ts": "2026-12-15T09:34:43.888Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Drapeau",
+    "title": "Ton Chandail De Noel"
+  },
+  {
+    "id": "9daaf3c7-391e-9565-62d2-62d8e96427c1",
+    "ts": "2026-12-15T09:33:55.562Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "0ad2ce7d-ce3d-d252-8980-5113a6bdc050",
+    "ts": "2026-12-15T09:33:01.161Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "c37a8853-f7be-7650-308c-e6faa3c9d339",
+    "ts": "2026-12-15T09:31:32.352Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "c8a9cf9f-54b4-8ed1-170c-4c4c3f2f356d",
+    "ts": "2026-12-15T09:30:09.357Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "62082f46-f27c-2edf-13a0-ecda5f4d6434",
+    "ts": "2026-12-15T09:30:05.555Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
     "id": "7cd91e0a-49ac-a77b-e5ea-02d80112f0d9",
     "ts": "2026-12-15T09:27:23.544Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Connaisseur Ticaso, Bouldat & JuicemanSF",
     "title": "Brigands"
-  },
-  {
-    "id": "8b77eb0b-291d-d39f-2de1-e684ecb899ac",
-    "ts": "2026-12-14T13:51:47.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "4c9cd892-5ba8-0558-53d2-93e52ed8811f",
-    "ts": "2026-12-14T13:50:28.136Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "538f8955-066d-3319-7728-4089eea96563",
-    "ts": "2026-12-14T13:48:25.877Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "e6152a4e-ec29-9c57-28bc-611c67b9c13c",
-    "ts": "2026-12-14T13:47:42.969Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les animaux"
-  },
-  {
-    "id": "023c92c4-4ec0-a3bc-434e-07234e638f69",
-    "ts": "2026-12-14T13:47:41.987Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "c72be46b-2bb2-b8f2-04d6-be655b37030c",
-    "ts": "2026-12-14T13:45:01.965Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
   }
 ]
