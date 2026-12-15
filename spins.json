@@ -1,5 +1,40 @@
 [
   {
+    "id": "ec2d2c25-4cad-bade-9215-b38ae47de4d2",
+    "ts": "2026-12-15T20:53:56.028Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "2f45c9a0-e237-2d8c-af80-677fd4c06e38",
+    "ts": "2026-12-15T20:53:30.594Z",
+    "ch": "attitudefranco",
+    "artists": "Caelin Rivers",
+    "title": "si j'avais les mots"
+  },
+  {
+    "id": "61080970-3f66-7295-ca1f-da02dee2a7e9",
+    "ts": "2026-12-15T20:53:29.486Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "5765f8dc-e3c0-8dab-a3a3-846885e587db",
+    "ts": "2026-12-15T20:50:19.760Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Lili"
+  },
+  {
+    "id": "afa0c326-bf84-77d4-7019-33389e5b0792",
+    "ts": "2026-12-15T20:50:10.709Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "bc4b9f5b-9f07-46ee-90a9-37641e0809b1",
     "ts": "2026-12-15T20:48:51.657Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "Andy (1986)"
-  },
-  {
-    "id": "111476dd-e23f-0a53-1a38-00ddd2443a93",
-    "ts": "2026-12-15T01:36:59.518Z",
-    "ch": "influencefranco",
-    "artists": "Pascale",
-    "title": "Fou de moi"
-  },
-  {
-    "id": "885b3b62-6bd6-6338-12e1-b99385de3aef",
-    "ts": "2026-12-15T01:35:11.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Nancy Dumais",
-    "title": "Ton visage (1997)"
-  },
-  {
-    "id": "46d7c06a-c8f4-312d-f1be-2546cea4d50b",
-    "ts": "2026-12-15T01:34:07.612Z",
-    "ch": "influencefranco",
-    "artists": "Eva Rosa",
-    "title": "Missile"
-  },
-  {
-    "id": "fd4ea161-843f-53af-861c-3b1162b6c15c",
-    "ts": "2026-12-15T01:30:49.633Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "c7ef9b06-2257-655b-f059-5544c0098b2c",
-    "ts": "2026-12-15T01:30:16.437Z",
-    "ch": "influencefranco",
-    "artists": "Melodie Jade",
-    "title": "Dissonante"
   }
 ]
