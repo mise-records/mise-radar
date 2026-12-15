@@ -1,5 +1,40 @@
 [
   {
+    "id": "eaf67d42-ff9f-d5bc-2a7d-53ce5b80fa9a",
+    "ts": "2026-12-15T14:14:04.549Z",
+    "ch": "influencefranco",
+    "artists": "Jamcrew",
+    "title": "Kraken"
+  },
+  {
+    "id": "c58e2db9-8a10-40d4-d1d1-ddcd5cb9e1f5",
+    "ts": "2026-12-15T14:13:40.472Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "31453845-d96f-b2cf-027e-a27c8b85ccac",
+    "ts": "2026-12-15T14:11:46.348Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "94baf55d-62f4-8ae9-4576-f90248aaba4c",
+    "ts": "2026-12-15T14:10:56.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "4b53e15d-7329-1199-f8fb-571a85d861b6",
+    "ts": "2026-12-15T14:10:33.876Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
     "id": "0d35e11a-5a54-a546-4400-7466f8d83d2d",
     "ts": "2026-12-15T14:09:51.416Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Manu Chao",
     "title": "La vie a 2 (1999)"
-  },
-  {
-    "id": "6882c29c-f9a7-7f56-186d-92d876a602c6",
-    "ts": "2026-12-14T18:26:36.308Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
-  },
-  {
-    "id": "6974ff09-4b13-c3a3-1b0b-3183d01adbdf",
-    "ts": "2026-12-14T18:24:07.695Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Comme je suis (2000)"
-  },
-  {
-    "id": "d32d4d57-b584-cf15-1229-1fbfa89c87eb",
-    "ts": "2026-12-14T18:24:03.022Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "3f161a1b-560a-a716-0181-dc4a12186e56",
-    "ts": "2026-12-14T18:23:52.701Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "1cf3768a-9022-d4cb-39f8-57e6643be5fc",
-    "ts": "2026-12-14T18:20:55.967Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
   }
 ]
