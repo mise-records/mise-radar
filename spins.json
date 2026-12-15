@@ -1,5 +1,19 @@
 [
   {
+    "id": "8b51cb5c-800c-4eea-4905-28fca22fd509",
+    "ts": "2026-12-15T00:40:58.052Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "738408e8-4733-c484-9964-a72fb236aeb2",
+    "ts": "2026-12-15T00:40:46.817Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
     "id": "6d9a7c46-d37d-faaf-efad-5316c1cf3375",
     "ts": "2026-12-15T00:37:14.472Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chocolat",
     "title": "Golden Age"
-  },
-  {
-    "id": "a829a3ce-117c-2ae1-b441-47aef122963f",
-    "ts": "2026-12-14T05:47:58.463Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "4272ddf4-2777-5e7b-933d-78c592a0dd7b",
-    "ts": "2026-12-14T05:47:46.964Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
   }
 ]
