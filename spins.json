@@ -1,5 +1,40 @@
 [
   {
+    "id": "d3401307-4ccf-2719-7bcd-36bdc5f67e16",
+    "ts": "2026-12-15T19:03:32.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "9c6f1bf3-840e-ef95-7431-4631b2cd4a8a",
+    "ts": "2026-12-15T19:03:10.374Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "4e02913a-0b0b-f6dd-db8b-568549e02ca5",
+    "ts": "2026-12-15T19:00:50.282Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Million"
+  },
+  {
+    "id": "3d412065-14f8-fdd9-e5ab-cd4e63a2bbd4",
+    "ts": "2026-12-15T19:00:30.093Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
+    "id": "eea823c3-eaf4-6f77-400c-62fdbe90199e",
+    "ts": "2026-12-15T19:00:06.992Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
     "id": "21f7482b-1484-0f99-5596-060d4763bba4",
     "ts": "2026-12-15T18:57:42.937Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Montreal (2005)"
-  },
-  {
-    "id": "d3d51940-9f04-af46-abee-a85526d23182",
-    "ts": "2026-12-14T23:22:48.477Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "7866f301-71a4-a79a-7906-412d020bd6f2",
-    "ts": "2026-12-14T23:21:38.826Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "e27db038-b09a-353f-2989-c5ef683486d1",
-    "ts": "2026-12-14T23:19:53.176Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "3c35855c-a4f9-ab15-49d1-49bf5d3df4ba",
-    "ts": "2026-12-14T23:19:33.352Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
-  },
-  {
-    "id": "adb94ac0-5160-5469-b105-4740269001e1",
-    "ts": "2026-12-14T23:17:34.377Z",
-    "ch": "influencefranco",
-    "artists": "Soleil Secret",
-    "title": "Saison des feux"
   }
 ]
