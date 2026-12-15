@@ -1,5 +1,40 @@
 [
   {
+    "id": "570a2970-da32-f6e1-50dc-defeabfa20e8",
+    "ts": "2026-12-15T06:49:04.908Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie Spear",
+    "title": "Plus qu'une fable"
+  },
+  {
+    "id": "c1e896a4-3172-8e75-3a5e-7080cd32e2a6",
+    "ts": "2026-12-15T06:48:04.086Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "113e7ede-a9df-9d05-b819-6326019c8b72",
+    "ts": "2026-12-15T06:47:57.348Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "6963c2fd-0e9a-b4c2-918c-8c96ae618c50",
+    "ts": "2026-12-15T06:45:06.007Z",
+    "ch": "attitudefranco",
+    "artists": "Thick Glasses",
+    "title": "The glace"
+  },
+  {
+    "id": "03b30f04-7246-ba4c-7703-69cdda012616",
+    "ts": "2026-12-15T06:44:34.126Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Vilain"
+  },
+  {
     "id": "fe8c93e9-558e-7027-9d1c-dc75dd5ecd7f",
     "ts": "2026-12-15T06:43:26.670Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Karelle Beaudoin",
     "title": "MAYDAY"
-  },
-  {
-    "id": "71df2f44-9c6f-800b-f304-0f389c0fb974",
-    "ts": "2026-12-14T11:04:53.755Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "0e0dc6f4-b73d-cd04-99d3-71a5642779a3",
-    "ts": "2026-12-14T11:04:36.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "A toutes les fois (1974)"
-  },
-  {
-    "id": "18f6d19f-150a-673a-4c35-28b04b90e861",
-    "ts": "2026-12-14T11:04:29.486Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "a1ff93cd-c378-f180-6fc8-57357cd07774",
-    "ts": "2026-12-14T11:03:06.153Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
-  },
-  {
-    "id": "b32862a3-fbc4-b465-decc-24fc39f03835",
-    "ts": "2026-12-14T11:01:20.512Z",
-    "ch": "influencefranco",
-    "artists": "Les BB",
-    "title": "J'ai vu maman embrasser (1993)"
   }
 ]
