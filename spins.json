@@ -1,5 +1,33 @@
 [
   {
+    "id": "e60fb663-cba5-9107-8407-80b735cdb18d",
+    "ts": "2026-12-15T14:38:06.093Z",
+    "ch": "influencefranco",
+    "artists": "Arkells, Coeur De Pirate, Aly & AJ",
+    "title": "Danser avec toi"
+  },
+  {
+    "id": "d37c5520-2bf2-45b0-3cf7-5788ffb4d07b",
+    "ts": "2026-12-15T14:36:11.930Z",
+    "ch": "attitudefranco",
+    "artists": "Vanille",
+    "title": "Mon petit chemin"
+  },
+  {
+    "id": "a9d3c5fd-1149-7467-9c45-a59f6c5063fd",
+    "ts": "2026-12-15T14:36:02.581Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "e8c60c1d-36db-9973-3cf4-cd408854564a",
+    "ts": "2026-12-15T14:34:53.530Z",
+    "ch": "influencefranco",
+    "artists": "Matthiew mak Laurence",
+    "title": "Mes racines"
+  },
+  {
     "id": "edf49feb-e8de-1e3b-d826-ea78a3fdd9fe",
     "ts": "2026-12-15T14:33:11.985Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Plastic Bertrand",
     "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "22cc94a3-36ea-2cb4-c1e5-1fca4bb228f0",
-    "ts": "2026-12-14T18:48:22.908Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "e4d7cc97-5e55-e3ee-979f-07841ff17fb6",
-    "ts": "2026-12-14T18:47:22.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "fa3ce4d4-a825-38ba-c85f-b4dc5e06cc50",
-    "ts": "2026-12-14T18:45:59.146Z",
-    "ch": "attitudefranco",
-    "artists": "Orloge Simard",
-    "title": "Casino"
-  },
-  {
-    "id": "c9a1bc80-4b67-36a8-6dca-efd3b2edd298",
-    "ts": "2026-12-14T18:45:31.337Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
