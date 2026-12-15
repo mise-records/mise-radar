@@ -1,5 +1,47 @@
 [
   {
+    "id": "ad3e24fa-0f63-841b-cf46-b07c9af1675d",
+    "ts": "2026-12-15T17:59:26.287Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "0b85275d-7680-7bd1-544f-dcad38b78bfa",
+    "ts": "2026-12-15T17:59:07.542Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "d0f4acee-e231-f062-13b6-fe106f082acd",
+    "ts": "2026-12-15T17:58:48.427Z",
+    "ch": "influencefranco",
+    "artists": "Isabelle Adjani & Gartan Roussel",
+    "title": "Les courants d'air"
+  },
+  {
+    "id": "6f9b0ea9-dfcc-2a21-2cf9-ab582c87a8f9",
+    "ts": "2026-12-15T17:56:00.792Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
+    "id": "95c38084-020a-021f-3a24-16505747f994",
+    "ts": "2026-12-15T17:55:45.107Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "aade1103-4f67-95da-9fea-ffe9783cea4d",
+    "ts": "2026-12-15T17:55:44.481Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Dans la peau (1989)"
+  },
+  {
     "id": "c0105f75-6006-7a60-1477-bcb1b711f1ea",
     "ts": "2026-12-15T17:53:34.704Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Elisapie",
     "title": "Nous avons marche"
-  },
-  {
-    "id": "404503dc-f81a-f54b-12f2-a4dfea185f0a",
-    "ts": "2026-12-14T22:19:12.636Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "09f18bc5-0d3e-6d13-95db-d191db2ca302",
-    "ts": "2026-12-14T22:17:51.635Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "9ecf0754-fcc9-399c-2089-947a64f02e8a",
-    "ts": "2026-12-14T22:17:16.304Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "2fa85eff-73b1-e2f7-9a82-d14351dbea09",
-    "ts": "2026-12-14T22:16:27.880Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "62e27f0e-1bee-32e0-f0c1-a5aa9a7a87fa",
-    "ts": "2026-12-14T22:15:06.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "6cfb52bc-9ec3-524c-9fe1-c1f4fda00747",
-    "ts": "2026-12-14T22:14:24.918Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
   }
 ]
