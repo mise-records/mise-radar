@@ -1,5 +1,47 @@
 [
   {
+    "id": "6c5bfff8-c125-299c-75cb-65cc4666e702",
+    "ts": "2026-12-15T10:04:59.540Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "4982d87d-bfc6-cacd-c685-e6f082384c53",
+    "ts": "2026-12-15T10:03:40.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "Révolver"
+  },
+  {
+    "id": "88dbb9fe-a6e0-03be-5cd3-acc05ffc5006",
+    "ts": "2026-12-15T10:03:38.358Z",
+    "ch": "influencefranco",
+    "artists": "Pomme",
+    "title": "seule dans la foule"
+  },
+  {
+    "id": "5be34cd6-69ef-d7ec-fbd0-19c230318c36",
+    "ts": "2026-12-15T10:01:52.526Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "33c83433-97dc-3c6f-396c-a7f9b24c8943",
+    "ts": "2026-12-15T09:59:31.577Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "df36b823-07e1-ab61-4631-f803820c307e",
+    "ts": "2026-12-15T09:59:24.250Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
+  },
+  {
     "id": "25b5b59c-8a92-8efb-3215-453e10ac7bc5",
     "ts": "2026-12-15T09:57:35.031Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Chantal Toupin",
     "title": "Cette melodie (2005)"
-  },
-  {
-    "id": "3bd0ff0b-5f40-1513-222d-8ae4649dca16",
-    "ts": "2026-12-14T14:20:49.989Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "f1c89a64-f6d5-6187-7ff9-01996af76097",
-    "ts": "2026-12-14T14:20:41.273Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "5a0593e8-922f-cf76-8068-9d7e02eb657f",
-    "ts": "2026-12-14T14:17:33.026Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur Petiquay",
-    "title": "Miro Kicikaw"
-  },
-  {
-    "id": "d1d26785-42b0-e664-accb-a8f8b18215cc",
-    "ts": "2026-12-14T14:17:28.199Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "3a928b5f-7db8-e60b-ae53-242433c93bd5",
-    "ts": "2026-12-14T14:16:34.479Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "6d44e5f6-8552-9839-31be-8b964b62eabf",
-    "ts": "2026-12-14T14:13:34.394Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
   }
 ]
