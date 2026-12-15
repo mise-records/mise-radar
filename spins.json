@@ -1,5 +1,33 @@
 [
   {
+    "id": "8a48fd74-573d-9fb3-6337-7d1eee6fa984",
+    "ts": "2026-12-15T11:12:38.954Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "440c44b8-a9f2-cf27-9cbc-a5b040f02f7a",
+    "ts": "2026-12-15T11:11:42.133Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "dd99e46b-37e4-3a35-9ec8-3e2a863833d0",
+    "ts": "2026-12-15T11:11:08.484Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "2ace7dae-1b9d-4c52-ce6e-d0454f34138a",
+    "ts": "2026-12-15T11:09:38.318Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
     "id": "55a4f18d-a272-d0b9-6f03-8134967ea28f",
     "ts": "2026-12-15T11:07:49.537Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Shauit",
     "title": "Eku nimushum"
-  },
-  {
-    "id": "9abb5016-b3d2-9022-101d-632f2afe03f0",
-    "ts": "2026-12-14T15:29:12.744Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "3b9bf669-7eea-010e-9826-4058962c92b1",
-    "ts": "2026-12-14T15:26:45.415Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "J'ai l'rock'n'roll pis toe (1978)"
-  },
-  {
-    "id": "f5c1d2fa-e91b-1277-aa9f-9cdcba940429",
-    "ts": "2026-12-14T15:25:21.276Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "af4b64da-abe0-69b6-e06f-a88aa3bc6ca0",
-    "ts": "2026-12-14T15:25:16.127Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
   }
 ]
