@@ -1,5 +1,26 @@
 [
   {
+    "id": "60e75467-7fee-7d6b-ffff-22c5aa438fed",
+    "ts": "2026-12-15T21:19:11.730Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "5d5625c5-b14e-2081-cc3e-ddada4c6469f",
+    "ts": "2026-12-15T21:17:27.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "b23779dd-76b7-0429-300f-c264c42701d8",
+    "ts": "2026-12-15T21:16:22.327Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Quand je danse"
+  },
+  {
     "id": "8db93d13-09b1-25f2-681a-f2162fe79d35",
     "ts": "2026-12-15T21:15:06.820Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Boule Noire",
     "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "c8dd3706-d28d-9970-9390-29c9d580f371",
-    "ts": "2026-12-15T02:14:34.151Z",
-    "ch": "influencefranco",
-    "artists": "Passion Poire",
-    "title": "Feeling Good"
-  },
-  {
-    "id": "d65dc47d-081f-a49c-9035-f680322b6683",
-    "ts": "2026-12-15T02:11:55.114Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "J'ai mal a l'amour (1998)"
-  },
-  {
-    "id": "d8169ffa-1608-c3d7-4232-24d9c1e964cf",
-    "ts": "2026-12-15T02:10:38.051Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Plus je sais, mieux je suis"
   }
 ]
