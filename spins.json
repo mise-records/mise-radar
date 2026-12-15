@@ -1,5 +1,33 @@
 [
   {
+    "id": "2a37437b-9226-27e2-bf65-f38369536b07",
+    "ts": "2026-12-15T23:28:25.865Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "bfedbcc7-c9a9-8de8-a396-5d8d87812170",
+    "ts": "2026-12-15T23:27:18.585Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "c20fbdf2-21d7-628c-fea0-a4e959cba9fd",
+    "ts": "2026-12-15T23:24:01.216Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Transfusion"
+  },
+  {
+    "id": "ed2cd4ad-00a1-8cee-08d4-4a5d804b61d5",
+    "ts": "2026-12-15T23:23:46.974Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
     "id": "2cb4efa1-c743-7fe1-3474-7a513bb620b6",
     "ts": "2026-12-15T23:22:38.504Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "d9636256-9d7f-9582-b404-301864074a2b",
-    "ts": "2026-12-15T04:39:13.214Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
-    "title": "Angel Dust"
-  },
-  {
-    "id": "b9f5827d-6492-c969-8392-e0e43c6323fa",
-    "ts": "2026-12-15T04:38:58.957Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur, Olivier Langevin, François Lafontaine",
-    "title": "Tout Recommence"
-  },
-  {
-    "id": "bbd7bed2-f796-4724-d43b-c9166cbf85b9",
-    "ts": "2026-12-15T04:36:40.338Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "dc7a34e7-942f-6a72-7f3f-8c168b1cab46",
-    "ts": "2026-12-15T04:36:15.605Z",
-    "ch": "influencefranco",
-    "artists": "Komedza",
-    "title": "((Mde kuKu))"
   }
 ]
