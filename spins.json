@@ -1,5 +1,40 @@
 [
   {
+    "id": "b5393cc2-04b0-b232-dc66-fe4c11839bcb",
+    "ts": "2026-12-15T16:38:51.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "a68a2255-4ad0-f958-6748-b6ff20bca8c9",
+    "ts": "2026-12-15T16:37:31.902Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel dans ton lit"
+  },
+  {
+    "id": "a55a457f-878d-79a9-0989-f9fd73fba60d",
+    "ts": "2026-12-15T16:36:30.107Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "4f5d3b5f-c38e-8d4f-d80e-50696ec57ca8",
+    "ts": "2026-12-15T16:35:20.043Z",
+    "ch": "attitudefranco",
+    "artists": "Chats Sauvages",
+    "title": "Marjo a propos de"
+  },
+  {
+    "id": "4b12d687-5284-5cb8-fa7f-44e64bcbeef8",
+    "ts": "2026-12-15T16:35:04.171Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "0f2dff88-1cc2-bf62-e170-518880fec62b",
     "ts": "2026-12-15T16:34:03.731Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "Amalgame (1999)"
-  },
-  {
-    "id": "ab5e2d05-cd0b-c4b5-4db8-872c59110871",
-    "ts": "2026-12-14T20:55:47.679Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Hana"
-  },
-  {
-    "id": "65ef1d0f-5f33-e02d-382d-0f0a69c6f0be",
-    "ts": "2026-12-14T20:54:49.916Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "813e891f-7711-aa39-6f48-945e5e29dfff",
-    "ts": "2026-12-14T20:54:25.609Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "458bc15d-e9aa-06ae-accf-f2fbe759dfdf",
-    "ts": "2026-12-14T20:52:47.662Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "4af2b85a-e0f0-3196-b0f2-c328abe00852",
-    "ts": "2026-12-14T20:52:04.051Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
   }
 ]
