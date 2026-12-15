@@ -1,5 +1,33 @@
 [
   {
+    "id": "296b60ec-12c3-4fbe-e461-07d9b62457d1",
+    "ts": "2026-12-15T23:03:09.072Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "1b2bc131-fa82-5287-1890-8fecbc5a78bd",
+    "ts": "2026-12-15T23:02:47.889Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
+    "id": "97f6f783-6c97-ce25-7c00-9c179802a1c2",
+    "ts": "2026-12-15T23:00:36.059Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "3e9b48b5-6637-89ce-caac-20af5634b006",
+    "ts": "2026-12-15T22:59:51.040Z",
+    "ch": "influencefranco",
+    "artists": "Original Gros Bonnet",
+    "title": "Les ondes"
+  },
+  {
     "id": "086e7627-d334-b93c-37a8-68ec66c1273f",
     "ts": "2026-12-15T22:59:25.982Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Hymne a la beaute du monde (1979)"
-  },
-  {
-    "id": "0901934a-a14b-5e45-510b-a0e8ea9f6150",
-    "ts": "2026-12-15T04:17:38.006Z",
-    "ch": "influencefranco",
-    "artists": "Nawfal, DJ White Socks",
-    "title": "Playboi 3arbi"
-  },
-  {
-    "id": "c5207e3c-3e69-d03b-5c3e-e3797d05e715",
-    "ts": "2026-12-15T04:17:15.413Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
-  },
-  {
-    "id": "9cd0c0ba-f09b-75ea-288c-05aee4ff3048",
-    "ts": "2026-12-15T04:15:03.235Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "f1ad056a-1b56-e560-c22a-39c24a66497f",
-    "ts": "2026-12-15T04:15:02.113Z",
-    "ch": "attitudefranco",
-    "artists": "Classical X",
-    "title": "top of the morning"
   }
 ]
