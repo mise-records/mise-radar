@@ -1,5 +1,33 @@
 [
   {
+    "id": "e27b4558-07e0-e384-d27f-b6ac311f88af",
+    "ts": "2026-12-15T21:38:36.064Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Elaine Thibert et Gregory Charles",
+    "title": "Un jour Noel"
+  },
+  {
+    "id": "e3f1653e-902c-8b93-3790-3bf72beb5970",
+    "ts": "2026-12-15T21:36:44.125Z",
+    "ch": "attitudefranco",
+    "artists": "Lynda Lemay",
+    "title": "Reveillon en 20 temps sur 4 accords"
+  },
+  {
+    "id": "0982a35a-37f4-cb07-d219-9df0854ab9da",
+    "ts": "2026-12-15T21:36:35.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "de5af8eb-012c-33db-484e-c3f13169a00d",
+    "ts": "2026-12-15T21:35:43.902Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
     "id": "dd19436b-f00d-178d-c303-04c3b0cbeff0",
     "ts": "2026-12-15T21:33:11.083Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Martin Guy",
     "title": "Martin Guy-Coconut cafe"
-  },
-  {
-    "id": "fa217e7e-bc7a-bbad-947d-a965e27dfd2b",
-    "ts": "2026-12-15T02:42:24.824Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Formidable (2013)"
-  },
-  {
-    "id": "590251c9-22b8-c195-ad8a-e5e9eefe7180",
-    "ts": "2026-12-15T02:40:45.448Z",
-    "ch": "influencefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "595b88e5-23e4-c9fd-94f3-9e87d1e57de8",
-    "ts": "2026-12-15T02:38:56.182Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Cacher l'hiver"
-  },
-  {
-    "id": "69ef9286-fae5-4ff4-fe07-608e92475737",
-    "ts": "2026-12-15T02:38:12.117Z",
-    "ch": "influencefranco",
-    "artists": "Les Freres Petra",
-    "title": "L'hiver en Crocs"
   }
 ]
