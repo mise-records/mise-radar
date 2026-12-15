@@ -1,5 +1,47 @@
 [
   {
+    "id": "44508b60-4dde-c627-4d41-d323836c377a",
+    "ts": "2026-12-15T11:59:44.779Z",
+    "ch": "influencefranco",
+    "artists": "Jace",
+    "title": "Noel dans l'pickup"
+  },
+  {
+    "id": "4599d59a-a7a9-77cd-2d80-50f69a091d90",
+    "ts": "2026-12-15T11:59:12.988Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Envie de me reposer"
+  },
+  {
+    "id": "3a737457-6711-c711-a3e3-8042a4aacf1c",
+    "ts": "2026-12-15T11:58:53.269Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Bonne nouvelle (2004)"
+  },
+  {
+    "id": "c9eac0c8-538a-d2ad-ca93-a495d3c80d3b",
+    "ts": "2026-12-15T11:56:25.637Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "76180041-f52b-7b00-0d66-7931d751ac2b",
+    "ts": "2026-12-15T11:55:43.426Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "ebbf396a-95a7-0969-c7ed-99e883708cbd",
+    "ts": "2026-12-15T11:55:38.126Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
     "id": "6dc6f10d-4382-98a3-8b18-fbfbb71efdbd",
     "ts": "2026-12-15T11:53:21.956Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mélodie-Jade & MikeZup",
     "title": "t'attends quoi?"
-  },
-  {
-    "id": "6e583b6c-9053-016b-5280-fdac56fd4c3b",
-    "ts": "2026-12-14T16:11:27.234Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "b1fa31db-a4b6-1f74-7c3b-8e9989c0ca53",
-    "ts": "2026-12-14T16:10:58.877Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Ou je m'en vais"
-  },
-  {
-    "id": "c72b604c-b3ad-b2c4-f476-ecdf84b951ce",
-    "ts": "2026-12-14T16:10:49.955Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "3d737f07-374f-9109-b395-9dddd14fa52b",
-    "ts": "2026-12-14T16:08:30.760Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "ca319ff0-a805-717f-6728-491e56924dac",
-    "ts": "2026-12-14T16:07:30.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "65916624-fe5a-41ca-56fb-7daf90a0d118",
-    "ts": "2026-12-14T16:07:20.804Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
   }
 ]
