@@ -1,5 +1,33 @@
 [
   {
+    "id": "98045c6f-92ab-7a73-4683-75ef93465f5e",
+    "ts": "2026-12-15T12:18:10.697Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "6c0f6743-19c5-e5d8-7454-db7cd886afcd",
+    "ts": "2026-12-15T12:17:22.238Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "89e7f03a-68c0-ee0c-c01e-20b745b0dfb4",
+    "ts": "2026-12-15T12:15:14.259Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "1ec5e2f9-45c0-8daf-0e6d-59c642ae16d7",
+    "ts": "2026-12-15T12:14:00.847Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
     "id": "dcbe993b-71d5-35ba-f27d-3a7e3f2da85d",
     "ts": "2026-12-15T12:13:17.617Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Printemps"
-  },
-  {
-    "id": "4f102474-9ffb-19d9-be3b-9798462e5bbe",
-    "ts": "2026-12-14T16:28:25.871Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "a43c59f7-f39d-c846-e4fd-07539dfbb10c",
-    "ts": "2026-12-14T16:27:07.913Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "011372b6-a854-d729-63ef-9cb20b9c7be8",
-    "ts": "2026-12-14T16:25:53.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "6ea24c05-fc79-9ff6-af14-9b7120335ccb",
-    "ts": "2026-12-14T16:25:34.616Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
   }
 ]
