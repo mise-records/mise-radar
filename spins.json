@@ -1,5 +1,47 @@
 [
   {
+    "id": "ece2c4f8-c47f-41a1-6555-fd5907e0b429",
+    "ts": "2026-12-15T08:03:50.387Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "8d5609f7-7ab1-f3a4-625f-5cad68606f0e",
+    "ts": "2026-12-15T08:02:45.202Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "91d56ba0-f7fb-bad8-3fe4-83abca540e21",
+    "ts": "2026-12-15T08:01:36.095Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'hiver approche"
+  },
+  {
+    "id": "d0f012c5-6e99-e1c3-c9d6-64ddbd13c359",
+    "ts": "2026-12-15T08:00:28.993Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "7a6abfd3-f9c3-386c-d262-9cbeb76c773c",
+    "ts": "2026-12-15T08:00:28.215Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "18147342-e3d2-97bc-1f25-a5f658f42cf5",
+    "ts": "2026-12-15T07:58:38.732Z",
+    "ch": "attitudefranco",
+    "artists": "Sluice",
+    "title": "Joyeux Noël (j'veux pas fighter desoir)"
+  },
+  {
     "id": "ca0f1ae5-ae42-c061-aa20-b6d9d8818fae",
     "ts": "2026-12-15T07:58:09.478Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Opium (1992)"
-  },
-  {
-    "id": "2fa6abac-af2e-84f7-dea4-b5df47657159",
-    "ts": "2026-12-14T12:21:13.815Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Carmen",
-    "title": "L'aigle noir (1992)"
-  },
-  {
-    "id": "f3ac1cb5-6f46-aacb-5168-a83bcb0b73d6",
-    "ts": "2026-12-14T12:20:42.667Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "d185eba2-59ec-474d-7db5-cd20ede18639",
-    "ts": "2026-12-14T12:18:10.659Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "31cadcef-3a3d-8b62-3b8a-29b7486b1c78",
-    "ts": "2026-12-14T12:17:50.965Z",
-    "ch": "influencefranco",
-    "artists": "Beast & Sans Pression",
-    "title": "Saute"
-  },
-  {
-    "id": "9bd5e136-c12c-cc37-b694-2b7e18c146e1",
-    "ts": "2026-12-14T12:17:31.404Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "7fe30bff-310a-7dd4-e1fe-f328c2ad4164",
-    "ts": "2026-12-14T12:14:31.494Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
   }
 ]
