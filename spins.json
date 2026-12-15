@@ -1,5 +1,47 @@
 [
   {
+    "id": "2589bb5b-57ba-8747-92ac-9db2450f28c3",
+    "ts": "2026-12-15T06:29:39.158Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "7dc3b4f7-9c6b-a415-9666-bcd4f8b8ddc0",
+    "ts": "2026-12-15T06:29:05.306Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "5e4f69a9-9e97-dd2e-94c1-d643fec6cdf4",
+    "ts": "2026-12-15T06:28:46.807Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Calme le jeu"
+  },
+  {
+    "id": "9bd6f0f9-6986-d54b-fb90-61c7407267ff",
+    "ts": "2026-12-15T06:26:20.450Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Kalash",
+    "title": "Alpha"
+  },
+  {
+    "id": "0735582d-25fd-95cc-a09c-31bddb44eeae",
+    "ts": "2026-12-15T06:25:34.448Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "ff15416b-2729-1b3e-081e-3b125c1c953c",
+    "ts": "2026-12-15T06:25:04.544Z",
+    "ch": "attitudefranco",
+    "artists": "Jérémi Mourand",
+    "title": "Triste époque formidable"
+  },
+  {
     "id": "c9c481c3-afc2-b689-3687-504ca6810cee",
     "ts": "2026-12-15T06:23:39.365Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Classe Moyenne",
     "title": "Autour du feu"
-  },
-  {
-    "id": "26ed9eb3-63e8-95c7-b850-7228cde313c9",
-    "ts": "2026-12-14T10:45:09.292Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "23873de9-6749-67cc-5983-7b4e458055f3",
-    "ts": "2026-12-14T10:44:31.543Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "b63bfa77-079e-3e78-8b71-a6313736311d",
-    "ts": "2026-12-14T10:43:41.093Z",
-    "ch": "influencefranco",
-    "artists": "Le Couleur (feat. Standard Emmanuel)",
-    "title": "A la rencontre de Barbara"
-  },
-  {
-    "id": "2e1d57e4-aea8-d6d2-adf3-df3173477b9a",
-    "ts": "2026-12-14T10:41:01.602Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "67b3e137-53af-43df-a386-407592d04798",
-    "ts": "2026-12-14T10:40:44.671Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "2a307bbc-a707-fd51-e1c7-4874f4410c1d",
-    "ts": "2026-12-14T10:40:16.491Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
   }
 ]
