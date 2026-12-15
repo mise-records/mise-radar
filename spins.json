@@ -1,5 +1,26 @@
 [
   {
+    "id": "fe8c93e9-558e-7027-9d1c-dc75dd5ecd7f",
+    "ts": "2026-12-15T06:43:26.670Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "09b51a8d-2cfb-ef29-fb50-5ee4cab816a1",
+    "ts": "2026-12-15T06:41:51.653Z",
+    "ch": "attitudefranco",
+    "artists": "Victime",
+    "title": "Fatigue"
+  },
+  {
+    "id": "866ddd07-82e5-595a-8874-52b1341ae5d8",
+    "ts": "2026-12-15T06:40:29.437Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
     "id": "2d418357-f019-7576-ebdd-bc54e3a76736",
     "ts": "2026-12-15T06:39:38.539Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les BB",
     "title": "J'ai vu maman embrasser (1993)"
-  },
-  {
-    "id": "5d14b32f-d3b5-7c8f-42f6-e754a44d03dd",
-    "ts": "2026-12-14T11:00:17.067Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "2ae5bf36-b239-5bda-707b-d7e8d50d933d",
-    "ts": "2026-12-14T11:00:06.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "a85aafa9-adf5-cd45-9ffe-327bb5bf96bf",
-    "ts": "2026-12-14T10:58:19.797Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
   }
 ]
