@@ -1,5 +1,47 @@
 [
   {
+    "id": "fc356cc0-82ce-5a59-a9f8-9fd959d54083",
+    "ts": "2026-12-15T03:24:43.438Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "035696fc-60ee-0cd9-3797-64f21563b490",
+    "ts": "2026-12-15T03:24:39.584Z",
+    "ch": "influencefranco",
+    "artists": "La Carabine",
+    "title": "Billy the Kid"
+  },
+  {
+    "id": "a092a6ee-fe3b-9d7a-3f48-59e43aeaf18d",
+    "ts": "2026-12-15T03:22:13.326Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "6821d7ab-2495-05af-7a52-062b5ba11f0f",
+    "ts": "2026-12-15T03:21:04.745Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "L'antiquaire (1990)"
+  },
+  {
+    "id": "a7302340-7663-70ee-7b1a-e85895adc308",
+    "ts": "2026-12-15T03:21:01.362Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
+    "id": "4e62d3f1-3d36-b924-2671-0dfd8c408518",
+    "ts": "2026-12-15T03:19:34.225Z",
+    "ch": "influencefranco",
+    "artists": "St-Prince",
+    "title": "TOUT OU RIEN"
+  },
+  {
     "id": "146bed9f-3a16-445e-f271-bb67ecf909c1",
     "ts": "2026-12-15T03:18:13.661Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonquille",
     "title": "Tu prendras des detours"
-  },
-  {
-    "id": "86651440-c772-8a44-a70a-247c552d2f48",
-    "ts": "2026-12-14T07:45:51.838Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
-  },
-  {
-    "id": "58260cd2-b796-76b1-2a41-e240a3514894",
-    "ts": "2026-12-14T07:44:58.992Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "035fdd93-96b6-1171-c468-52b5ca70e35d",
-    "ts": "2026-12-14T07:44:26.807Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Le pyromane (2010)"
-  },
-  {
-    "id": "14d30140-cff7-1473-3148-f42d93a8af6f",
-    "ts": "2026-12-14T07:42:17.035Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "PLEURE BÉBÉ PLEURE"
-  },
-  {
-    "id": "cd29446d-c1db-efe4-4c22-ee73c7f72884",
-    "ts": "2026-12-14T07:42:06.187Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "928b5e34-454f-f51a-521b-3ddabc422d20",
-    "ts": "2026-12-14T07:38:31.454Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
   }
 ]
