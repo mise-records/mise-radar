@@ -1,5 +1,26 @@
 [
   {
+    "id": "70f8077b-6c39-a232-ad73-5c13a08dbcd7",
+    "ts": "2026-12-15T16:07:48.533Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "0d42bc74-7072-8426-b520-455397fd9ad1",
+    "ts": "2026-12-15T16:07:01.560Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "1fd4c292-4797-0fd7-90f3-3d3705849875",
+    "ts": "2026-12-15T16:06:36.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "b1430e1d-7cd2-9540-db1e-cc73c8f57cd5",
     "ts": "2026-12-15T16:04:17.607Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Renee Claude",
     "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "3d4fd548-4d20-bbfe-c47d-56fec85a2dd9",
-    "ts": "2026-12-14T20:26:51.246Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "30bb2289-330c-4da9-158d-f7c692105c27",
-    "ts": "2026-12-14T20:26:00.699Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Léa"
-  },
-  {
-    "id": "56f61aab-ae7a-5180-4aa6-ed6f9be5f582",
-    "ts": "2026-12-14T20:23:43.433Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Correct"
   }
 ]
