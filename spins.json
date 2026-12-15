@@ -1,5 +1,26 @@
 [
   {
+    "id": "939dcf08-4fdf-6398-6015-aba9f5885847",
+    "ts": "2026-12-15T16:17:27.790Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "Moutonoir (1976)"
+  },
+  {
+    "id": "eeea7cb6-3f08-7e8c-0c4c-9f578860eab5",
+    "ts": "2026-12-15T16:16:22.914Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "d22c53cf-4b6e-33d7-f738-91e5e8d12ee6",
+    "ts": "2026-12-15T16:16:05.345Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
     "id": "8f8d47be-691a-a5fc-aead-3777a9ace9fb",
     "ts": "2026-12-15T16:14:16.495Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Cowgirl (Feat. Mitsou)"
-  },
-  {
-    "id": "df850555-b011-b816-904e-f596d01fa6ad",
-    "ts": "2026-12-14T20:36:02.051Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "a3e3179c-d1d5-2ddc-f9e6-11be9569faf7",
-    "ts": "2026-12-14T20:35:09.478Z",
-    "ch": "attitudefranco",
-    "artists": "Bryan Audet",
-    "title": "Joyeux Noel et bonne annee"
-  },
-  {
-    "id": "bc1fcae6-2c12-b644-acc9-546561229781",
-    "ts": "2026-12-14T20:32:44.120Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
   }
 ]
