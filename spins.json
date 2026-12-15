@@ -1,5 +1,33 @@
 [
   {
+    "id": "927e539b-071f-0dd8-bbe0-185f996d3241",
+    "ts": "2026-12-15T18:43:15.295Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "f1186f23-5b8b-e80d-021f-acb81d5e1225",
+    "ts": "2026-12-15T18:42:38.697Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "33e28b3a-a907-628f-32b1-a260c7216a96",
+    "ts": "2026-12-15T18:40:56.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "J'aime les filles (1967)"
+  },
+  {
+    "id": "e272c4e8-6d11-7225-0b37-34cc1ba130f5",
+    "ts": "2026-12-15T18:40:27.778Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
     "id": "a45e5cc8-08a2-f201-7352-ee11ae84aed2",
     "ts": "2026-12-15T18:39:41.563Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "21559e50-bb45-ab90-bb74-2c88f35571ff",
-    "ts": "2026-12-14T23:01:11.951Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "ff37d8c5-6181-c7aa-7fe7-656504237d88",
-    "ts": "2026-12-14T23:00:30.880Z",
-    "ch": "influencefranco",
-    "artists": "Komo, Sans Pression, OG Cyrus, Zarah Jamieson",
-    "title": "Noel d'avant"
-  },
-  {
-    "id": "3d56c0d7-f446-90cd-b7f6-0422d937660e",
-    "ts": "2026-12-14T23:00:26.903Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Maudit bonheur (1998)"
-  },
-  {
-    "id": "be20db5c-fb49-239f-c7ba-618148218b82",
-    "ts": "2026-12-14T22:59:58.747Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
