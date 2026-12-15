@@ -1,5 +1,26 @@
 [
   {
+    "id": "569792dd-0248-fe8e-3e35-d2a4dc750df8",
+    "ts": "2026-12-15T04:43:41.866Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Manu Militari",
+    "title": "Chez moi"
+  },
+  {
+    "id": "63257780-b922-1d0c-eb2d-6057db83e046",
+    "ts": "2026-12-15T04:43:37.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "a995377c-cdf9-9497-abd6-69688fd022e7",
+    "ts": "2026-12-15T04:41:41.164Z",
+    "ch": "attitudefranco",
+    "artists": "Anis",
+    "title": "Tour Eiffel"
+  },
+  {
     "id": "40fc2ed7-72d8-6e16-81c3-33357ac04087",
     "ts": "2026-12-15T04:39:27.764Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-mai",
     "title": "C'est moi (2009)"
-  },
-  {
-    "id": "2302dd01-5104-9610-aef7-20e009b2ded2",
-    "ts": "2026-12-14T09:05:33.583Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "2864a38d-4682-ffa3-1c12-335bfed395b9",
-    "ts": "2026-12-14T09:02:11.579Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "a9c3751b-f1ea-c4fb-9d02-c728ed9b8132",
-    "ts": "2026-12-14T09:01:40.546Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
   }
 ]
