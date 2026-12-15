@@ -1,5 +1,26 @@
 [
   {
+    "id": "030e239c-ab61-0690-162e-3a7fe6e6fbb6",
+    "ts": "2026-12-15T11:32:36.994Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "99edac4e-543c-1d77-2da3-7708143978ae",
+    "ts": "2026-12-15T11:31:48.696Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "328816a8-a356-f4db-06fa-55526c0977c5",
+    "ts": "2026-12-15T11:31:31.042Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
     "id": "d8b8ab0a-5df2-c20d-55d7-adbf276a59ae",
     "ts": "2026-12-15T11:29:11.424Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "DFresh Banger",
     "title": "Renaissance"
-  },
-  {
-    "id": "0037cf78-8d9d-c138-be41-242bb4e59615",
-    "ts": "2026-12-14T15:45:37.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "8ea84e0c-52ce-bea8-d594-097b93eadacc",
-    "ts": "2026-12-14T15:44:31.734Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "1281858b-4aa9-fdb7-6be6-c19cf8f82aef",
-    "ts": "2026-12-14T15:44:03.658Z",
-    "ch": "attitudefranco",
-    "artists": "Ca Cloche De Noel",
-    "title": "Ton Retour Pour Noel"
   }
 ]
