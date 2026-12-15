@@ -1,5 +1,26 @@
 [
   {
+    "id": "9e2d0cb7-da18-882e-a321-c2208994711d",
+    "ts": "2026-12-15T18:22:48.385Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "09d0c4d7-1e81-04cb-9fff-4d4abe4c96b3",
+    "ts": "2026-12-15T18:22:02.546Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "a162275d-98a6-7143-add4-e04b03d7d227",
+    "ts": "2026-12-15T18:20:52.581Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
     "id": "a9ff96ec-ec93-8ef2-1013-11829582bf82",
     "ts": "2026-12-15T18:18:10.356Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "064150d8-603f-8c4d-b35c-b634cbe089ff",
-    "ts": "2026-12-14T22:41:54.484Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "f99211b1-bae3-0a46-eeed-13c3faaf505a",
-    "ts": "2026-12-14T22:41:18.076Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "88f97392-f44e-c93a-0a1a-e3fa9ed05ce5",
-    "ts": "2026-12-14T22:40:06.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Chinatown (1974)"
   }
 ]
