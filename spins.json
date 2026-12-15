@@ -1,5 +1,47 @@
 [
   {
+    "id": "2c1ea855-ae21-588c-61a7-9d764be73215",
+    "ts": "2026-12-15T18:29:42.326Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "fca7d348-0ab3-7dea-07ba-e02546560238",
+    "ts": "2026-12-15T18:28:00.488Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "0f36bb2a-5a12-f837-cecc-92678d7efee2",
+    "ts": "2026-12-15T18:26:55.720Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "f34c1ffc-6934-96a4-ec08-d50f8f1cdf13",
+    "ts": "2026-12-15T18:25:38.155Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "e686ccc2-417f-ac79-a064-1d3d116b180c",
+    "ts": "2026-12-15T18:24:31.105Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
+    "id": "69ff415f-0cfb-2d56-1c5a-66479e7e0fe5",
+    "ts": "2026-12-15T18:24:06.676Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
     "id": "9e2d0cb7-da18-882e-a321-c2208994711d",
     "ts": "2026-12-15T18:22:48.385Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michele Richard",
     "title": "Voyage entre nuit et clarte (1970)"
-  },
-  {
-    "id": "e0d112a9-40c7-989b-3184-9f1c1d9a47c6",
-    "ts": "2026-12-14T22:48:34.022Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "5718d1ff-a7a4-8a44-20c3-62c02f58d92a",
-    "ts": "2026-12-14T22:47:18.409Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Rock and roll sur ton chemin"
-  },
-  {
-    "id": "0f6b88b2-5bea-1f6c-1688-ce65432c7907",
-    "ts": "2026-12-14T22:47:14.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "3838e922-695e-bb27-6df6-488fc6deb4ad",
-    "ts": "2026-12-14T22:45:49.218Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "71193762-d8dc-64e2-3f6b-71cb8738389b",
-    "ts": "2026-12-14T22:44:44.092Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Paradis",
-    "title": "Divine idylle"
-  },
-  {
-    "id": "46c4f57b-033b-d94e-7054-2f4c5b3b0bf9",
-    "ts": "2026-12-14T22:43:10.038Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
   }
 ]
