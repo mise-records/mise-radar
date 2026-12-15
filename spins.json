@@ -1,5 +1,26 @@
 [
   {
+    "id": "74f334f6-1edf-45e1-a5d5-47999a930b7d",
+    "ts": "2026-12-15T07:03:49.657Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "2d6e24dd-8d56-1bb6-f511-d50a34fa50c1",
+    "ts": "2026-12-15T07:03:26.427Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "41937d1d-104d-ae9e-383a-1108dfd28d05",
+    "ts": "2026-12-15T07:00:39.044Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
     "id": "789a2f6a-2846-7989-2ee5-d01ab36831a0",
     "ts": "2026-12-15T07:00:29.283Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Soeurs Boulay",
     "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "c812a376-a117-1989-e3b5-88affe3251ce",
-    "ts": "2026-12-14T11:21:43.156Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "6a8472a7-578a-8291-295f-69166d35bd2e",
-    "ts": "2026-12-14T11:19:04.466Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
-  },
-  {
-    "id": "a1019fb9-e685-9770-7de2-cf2a82fcfff0",
-    "ts": "2026-12-14T11:18:06.784Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
   }
 ]
