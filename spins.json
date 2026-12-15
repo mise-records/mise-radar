@@ -1,5 +1,26 @@
 [
   {
+    "id": "cfea0601-f0b6-c3e4-93d6-499051bb4444",
+    "ts": "2026-12-15T23:13:17.689Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Helie",
+    "title": "Mes sympathies"
+  },
+  {
+    "id": "91555829-4d70-e1b1-ec90-a49c835a0ac8",
+    "ts": "2026-12-15T23:11:52.927Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Runaway"
+  },
+  {
+    "id": "de05f56e-07f7-d211-85be-e716a748553d",
+    "ts": "2026-12-15T23:11:50.728Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
     "id": "1a03261b-4d04-1af3-8d3e-f3124e18e6d2",
     "ts": "2026-12-15T23:09:16.276Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "Hold Me Close"
-  },
-  {
-    "id": "b5de1edb-9386-5a8f-4d5a-f3c7d89d1d6a",
-    "ts": "2026-12-15T04:26:54.684Z",
-    "ch": "influencefranco",
-    "artists": "Clay and Friends",
-    "title": "Gainsbourg"
-  },
-  {
-    "id": "943d5fca-8b24-0058-b9d1-8ce2999342dc",
-    "ts": "2026-12-15T04:26:25.438Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Kearney",
-    "title": "Maison Ouverte"
-  },
-  {
-    "id": "7d7a855d-19bc-752a-a579-64bb3b0fc1c7",
-    "ts": "2026-12-15T04:25:09.974Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
   }
 ]
