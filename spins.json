@@ -1,5 +1,26 @@
 [
   {
+    "id": "1d3259d2-cf35-889f-c3ca-edc9e0e5e604",
+    "ts": "2026-12-15T13:22:01.649Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "5996daf4-a762-967e-e08d-92b444b939e3",
+    "ts": "2026-12-15T13:21:41.780Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
+    "id": "7e7a02df-c554-eab2-5bb7-72ce2ed1e205",
+    "ts": "2026-12-15T13:21:12.452Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
     "id": "62a7142e-3022-2cdf-3383-9f28367c1aac",
     "ts": "2026-12-15T13:19:02.609Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "96718014-4297-c456-945a-06baf60a2baa",
-    "ts": "2026-12-14T17:33:44.145Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "57a4fe6d-8554-bbf4-42b0-e2d4e6abc3ea",
-    "ts": "2026-12-14T17:32:32.053Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "5e89bbb2-1631-9fde-0c75-9407a24ae28c",
-    "ts": "2026-12-14T17:32:29.440Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
   }
 ]
