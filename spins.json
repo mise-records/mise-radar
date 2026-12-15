@@ -1,5 +1,26 @@
 [
   {
+    "id": "6e86bdcb-371c-4387-b889-f8c8d17b5ec5",
+    "ts": "2026-12-15T12:33:02.054Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Grenier",
+    "title": "Velo Tandem (2014)"
+  },
+  {
+    "id": "29c4236d-a529-7536-41a0-d63e15d9b697",
+    "ts": "2026-12-15T12:32:27.804Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
+    "id": "01ba7319-64f8-cf28-fe95-1e1eb12ef597",
+    "ts": "2026-12-15T12:31:16.455Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
     "id": "ec06210c-9d88-7646-8792-5c0336ef8ad6",
     "ts": "2026-12-15T12:29:19.799Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "f7a27d09-bd44-1809-ede8-ba9926b6d34b",
-    "ts": "2026-12-14T16:44:49.163Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "78ed1892-f15a-23f7-547e-699cf98a0885",
-    "ts": "2026-12-14T16:44:13.460Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le spaghetti de papa (1999)"
-  },
-  {
-    "id": "74ffa6fa-c105-ccc3-0dcd-2ac012945558",
-    "ts": "2026-12-14T16:43:29.177Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
   }
 ]
