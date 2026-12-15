@@ -1,5 +1,26 @@
 [
   {
+    "id": "156cb2dc-dc24-443e-3373-0ec3b310ee41",
+    "ts": "2026-12-15T18:03:04.185Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
+    "id": "a8222a3b-2c2e-de1a-b368-89613ec0c227",
+    "ts": "2026-12-15T18:02:57.728Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "d1a27817-bb15-b0a9-231b-22fe606e2fc5",
+    "ts": "2026-12-15T18:02:15.072Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Couleur peau (Your Next Token Asian Friend)"
+  },
+  {
     "id": "ad3e24fa-0f63-841b-cf46-b07c9af1675d",
     "ts": "2026-12-15T17:59:26.287Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurie",
     "title": "Going Down (v.f.)"
-  },
-  {
-    "id": "a0796862-3a41-80a5-e4ab-111443b93958",
-    "ts": "2026-12-14T22:23:29.494Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "3ee9c7f6-6b40-3bef-97e3-6356ae8b4cb8",
-    "ts": "2026-12-14T22:21:14.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "9f012db3-bfce-69a5-07a6-7d4b29fee887",
-    "ts": "2026-12-14T22:20:13.920Z",
-    "ch": "attitudefranco",
-    "artists": "Elisapie",
-    "title": "Nous avons marche"
   }
 ]
