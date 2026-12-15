@@ -1,5 +1,47 @@
 [
   {
+    "id": "9c1c3633-17b8-f5e8-14d4-00e2ef48f997",
+    "ts": "2026-12-15T20:44:36.112Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "82cc45c7-d30d-f4d1-c393-8148519d85bb",
+    "ts": "2026-12-15T20:44:22.738Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
+    "id": "af6285f4-e0dc-56de-2ba4-d5e66ac6b1d1",
+    "ts": "2026-12-15T20:43:42.382Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "f6b35c36-e37f-6789-7488-07f11505555d",
+    "ts": "2026-12-15T20:41:37.842Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "e6e40b2a-401e-9253-2bde-e5b994915548",
+    "ts": "2026-12-15T20:41:15.073Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "eb7d0541-4e1a-64ff-050e-03d077184c92",
+    "ts": "2026-12-15T20:40:41.418Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
     "id": "af478745-9265-8a4e-e310-32fde34f4386",
     "ts": "2026-12-15T20:37:49.450Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Roy et Thierry Larose",
     "title": "Point de mire (feat. Ariane Moffatt)"
-  },
-  {
-    "id": "bf7f93b5-824b-70d5-6107-39878c119ecd",
-    "ts": "2026-12-15T01:23:30.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "ecfa6b72-41e6-2039-7fc0-2e08768c21e7",
-    "ts": "2026-12-15T01:23:00.340Z",
-    "ch": "influencefranco",
-    "artists": "Marie-France Lantin",
-    "title": "Enfin"
-  },
-  {
-    "id": "cd973320-ef0e-e7ac-f74f-12b005ea7339",
-    "ts": "2026-12-15T01:20:15.435Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Dommages"
-  },
-  {
-    "id": "3c765e51-8568-5745-91e1-77e8fed96a81",
-    "ts": "2026-12-15T01:18:49.927Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "d35349a6-3c2c-c917-c4f8-5589ea54f1e7",
-    "ts": "2026-12-15T01:15:44.709Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "01c3a60c-0108-0978-7f15-05622d38c5e2",
-    "ts": "2026-12-15T01:15:18.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
   }
 ]
