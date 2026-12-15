@@ -1,5 +1,47 @@
 [
   {
+    "id": "d8b8ab0a-5df2-c20d-55d7-adbf276a59ae",
+    "ts": "2026-12-15T11:29:11.424Z",
+    "ch": "influencefranco",
+    "artists": "Marlow",
+    "title": "Trappe à Rats"
+  },
+  {
+    "id": "8861136f-6248-314d-184d-95fd33bee6ce",
+    "ts": "2026-12-15T11:28:35.757Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
+    "id": "ea3c6c80-69e6-9246-fe89-441914a3ce8e",
+    "ts": "2026-12-15T11:28:31.110Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "0aa5805a-6a41-3a92-6f90-dd428c867b1b",
+    "ts": "2026-12-15T11:26:18.719Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Quand la route est longue (ft. Fouki)"
+  },
+  {
+    "id": "e7acde47-98da-53e8-3373-bae2b8729d9a",
+    "ts": "2026-12-15T11:25:02.757Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Dis tout sans rien dire (2002)"
+  },
+  {
+    "id": "934e7f64-b524-934d-074f-b740b932ffb4",
+    "ts": "2026-12-15T11:23:34.814Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
     "id": "aae2e69a-8085-6bb4-62d4-fe0d435c40ae",
     "ts": "2026-12-15T11:21:45.523Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ca Cloche De Noel",
     "title": "Ton Retour Pour Noel"
-  },
-  {
-    "id": "5d29e91d-b8f5-82f1-03a3-39d0016b02e7",
-    "ts": "2026-12-14T15:41:54.338Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "e834661f-c802-4081-4bd4-c56ddb75e0e2",
-    "ts": "2026-12-14T15:41:32.972Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "5e31ec42-7bab-aad6-c4bd-205c7c6752a9",
-    "ts": "2026-12-14T15:40:56.981Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "56609feb-f9a9-89cf-8556-0e2d66adcb17",
-    "ts": "2026-12-14T15:39:23.623Z",
-    "ch": "influencefranco",
-    "artists": "Phil Rxcket",
-    "title": "Jealous (VF) [feat. William Cloutier]"
-  },
-  {
-    "id": "549b5706-8df5-5ce6-4dc0-222235bc8c69",
-    "ts": "2026-12-14T15:38:15.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "2489f73b-1165-e9cb-0aa9-8f47ab82e52c",
-    "ts": "2026-12-14T15:38:04.260Z",
-    "ch": "attitudefranco",
-    "artists": "Albert Asselin",
-    "title": "Sauter dans le vide"
   }
 ]
