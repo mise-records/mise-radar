@@ -1,5 +1,33 @@
 [
   {
+    "id": "7c2c36dc-43ff-8b19-2511-28bd1cb5f80f",
+    "ts": "2026-12-15T21:29:09.073Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "6b67c833-e80d-1c91-1f76-d680d3ea2b24",
+    "ts": "2026-12-15T21:28:11.431Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "7dc7e475-5e6d-7974-a56a-60a948812de1",
+    "ts": "2026-12-15T21:27:42.253Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "7d0dd37c-3ae3-a454-6447-2b1b21fee7cc",
+    "ts": "2026-12-15T21:26:18.247Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
     "id": "edef1e09-da91-9876-6d05-5d428da972d0",
     "ts": "2026-12-15T21:25:07.437Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Le picbois (1974)"
-  },
-  {
-    "id": "14bdd135-9467-21a5-3f01-41566f4130cc",
-    "ts": "2026-12-15T02:28:34.497Z",
-    "ch": "influencefranco",
-    "artists": "K.Maro",
-    "title": "Rêver mieux"
-  },
-  {
-    "id": "d33264c4-be4e-f092-b7df-e7d2c3fdf2f8",
-    "ts": "2026-12-15T02:27:47.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "7e061457-48e5-8607-470b-f8e2470ec1f1",
-    "ts": "2026-12-15T02:26:13.278Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Toctoctoc"
-  },
-  {
-    "id": "35be8eda-3223-8ce9-402c-81fa4c81c291",
-    "ts": "2026-12-15T02:24:49.141Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
