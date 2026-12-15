@@ -1,5 +1,26 @@
 [
   {
+    "id": "0ed08dd4-f8d5-25bc-a496-efd144c43afb",
+    "ts": "2026-12-15T19:32:16.916Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "1b68d2f4-1e7f-596b-8129-ca2e4655e8fb",
+    "ts": "2026-12-15T19:32:13.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "1d09b309-b066-7682-893b-71c2b25d8682",
+    "ts": "2026-12-15T19:32:02.808Z",
+    "ch": "attitudefranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
     "id": "50848dcf-3d75-8306-df22-60ddec763a57",
     "ts": "2026-12-15T19:29:44.269Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Coco GB",
     "title": "Couteau"
-  },
-  {
-    "id": "bab925b2-d4d3-51c8-d221-2fce68bbe816",
-    "ts": "2026-12-14T23:50:22.536Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "fb6826d6-34c3-3f51-8861-1b1dac115bff",
-    "ts": "2026-12-14T23:48:34.545Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "Je ne te quitte pas"
-  },
-  {
-    "id": "f696c0f8-72e0-6470-ce7b-de2779ef614f",
-    "ts": "2026-12-14T23:48:09.307Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
   }
 ]
