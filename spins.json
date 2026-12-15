@@ -1,5 +1,33 @@
 [
   {
+    "id": "5b9f2fe7-1c05-d869-6b30-a89effb8823d",
+    "ts": "2026-12-15T05:13:55.649Z",
+    "ch": "influencefranco",
+    "artists": "San James X Miro X L'isle",
+    "title": "Bermudes"
+  },
+  {
+    "id": "775cd321-4b0d-f8a3-ad1e-cef9c4c0b09a",
+    "ts": "2026-12-15T05:13:00.077Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "8b5aa94b-9b27-560b-392f-44865709b8dc",
+    "ts": "2026-12-15T05:12:29.855Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Pars mon engin (2008)"
+  },
+  {
+    "id": "f0b58530-9f13-a89e-4ac4-e6cfbd4f5fda",
+    "ts": "2026-12-15T05:11:00.616Z",
+    "ch": "influencefranco",
+    "artists": "Tove Lo & Stromae",
+    "title": "des fleurs x stromae"
+  },
+  {
     "id": "118c5cb9-bcf2-c0a6-5641-bd57969efd35",
     "ts": "2026-12-15T05:09:34.460Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "b765330f-2be5-33e8-bf8e-cf32bf2a38b3",
-    "ts": "2026-12-14T09:32:57.489Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "eb2135a2-ed8a-30bb-1d08-89395ef88767",
-    "ts": "2026-12-14T09:32:48.293Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "103b44d8-b90e-1cc6-afda-043d6d4a70a3",
-    "ts": "2026-12-14T09:31:25.247Z",
-    "ch": "attitudefranco",
-    "artists": "Les Charbonniers de l'enfer",
-    "title": "Les jours de la semaine"
-  },
-  {
-    "id": "bc163367-778d-8d8d-e6aa-ea0807b94022",
-    "ts": "2026-12-14T09:29:22.351Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
   }
 ]
