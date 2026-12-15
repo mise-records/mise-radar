@@ -1,5 +1,26 @@
 [
   {
+    "id": "23be6c9b-ad2a-7817-86f1-89e3ce80fafc",
+    "ts": "2026-12-15T00:24:25.207Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Last In Line (2024)"
+  },
+  {
+    "id": "8f846c49-f19a-96d4-4905-852d52415037",
+    "ts": "2026-12-15T00:22:07.260Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "7f319975-6ea4-3a9c-ca14-1806e88b7448",
+    "ts": "2026-12-15T00:21:27.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
     "id": "4a78d17f-078f-03c2-6a74-27c9a5b76490",
     "ts": "2026-12-15T00:19:55.071Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Galaxie",
     "title": "Phenomenal"
-  },
-  {
-    "id": "896e7965-063e-2aa9-1bd1-b77b32e87de1",
-    "ts": "2026-12-14T05:37:16.936Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "9607e362-53a0-5965-932d-f9000e32c89d",
-    "ts": "2026-12-14T05:36:41.882Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "dae5d14c-0314-9d90-ae06-1bde635d4ef9",
-    "ts": "2026-12-14T05:34:08.404Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
   }
 ]
