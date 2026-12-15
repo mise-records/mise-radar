@@ -1,5 +1,26 @@
 [
   {
+    "id": "721fa386-71fc-ab7c-1de2-c0543270d994",
+    "ts": "2026-12-15T21:46:36.756Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "83d67647-0569-8e81-3423-e976cc9d32c7",
+    "ts": "2026-12-15T21:46:20.540Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Hélie",
+    "title": "Tendresse et bienveillance"
+  },
+  {
+    "id": "8543811c-55cd-a083-f32a-e6f1425db627",
+    "ts": "2026-12-15T21:45:33.545Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
     "id": "b68e5776-c5ec-b354-f489-72b8b4285442",
     "ts": "2026-12-15T21:44:00.475Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rieau, Ketsmy",
     "title": "Ansanm"
-  },
-  {
-    "id": "e1fd52dd-ce9c-c51c-6119-97c49698b1ca",
-    "ts": "2026-12-15T02:56:39.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "45163ae7-12cb-ed26-3dc3-454484ef6026",
-    "ts": "2026-12-15T02:54:27.035Z",
-    "ch": "attitudefranco",
-    "artists": "LNH P3",
-    "title": "EDM 1 MTL 4"
-  },
-  {
-    "id": "8b993459-32e4-16ac-f841-20f57f0ea601",
-    "ts": "2026-12-15T02:54:24.271Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "T'es Belle"
   }
 ]
