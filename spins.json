@@ -1,5 +1,33 @@
 [
   {
+    "id": "90aeff6c-7f71-457c-5c29-ef19d7f64b8c",
+    "ts": "2026-12-15T15:03:35.415Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "abe4b261-8182-34b4-8c04-151e2d26468a",
+    "ts": "2026-12-15T15:03:26.196Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "82d1b398-c9ce-0ff9-e592-f69f4329bc24",
+    "ts": "2026-12-15T15:02:44.141Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
+    "id": "237a7612-19bf-b127-bca0-f2e184159041",
+    "ts": "2026-12-15T15:00:49.230Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
     "id": "25ce9439-49ab-2371-b61a-af7a79cdc251",
     "ts": "2026-12-15T14:57:58.614Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Cash City (1990)"
-  },
-  {
-    "id": "323f4669-282a-9c56-b6ad-889cdf3fcf07",
-    "ts": "2026-12-14T19:16:50.447Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "f9c3f19a-eee5-1093-72b5-37411b9404c2",
-    "ts": "2026-12-14T19:15:43.065Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "1c76c1db-ac74-f94b-91f9-f27b739b8290",
-    "ts": "2026-12-14T19:13:22.681Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "5524a8f1-bf9d-8ae5-9efb-8bda20111a10",
-    "ts": "2026-12-14T19:13:12.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
