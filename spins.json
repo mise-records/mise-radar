@@ -1,5 +1,26 @@
 [
   {
+    "id": "d8de2b69-df42-ee49-869e-b1e400b56200",
+    "ts": "2026-12-15T12:42:49.911Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "db8d354d-a3ba-2992-01c8-1ae061e8f21a",
+    "ts": "2026-12-15T12:42:19.580Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
+    "id": "5959ce08-fa48-3750-4984-735f73924322",
+    "ts": "2026-12-15T12:41:41.149Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
     "id": "eea553f4-839f-8ade-2bb4-dd26cce4fff9",
     "ts": "2026-12-15T12:39:45.907Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "45680baf-f33c-2470-09f4-6edf1411e313",
-    "ts": "2026-12-14T16:55:32.400Z",
-    "ch": "attitudefranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "356a9ce8-37fa-cd08-1f52-4630214e7e3e",
-    "ts": "2026-12-14T16:52:33.149Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "2cbcb98f-2afb-5294-8cc2-bb192ca8f5be",
-    "ts": "2026-12-14T16:52:32.401Z",
-    "ch": "influencefranco",
-    "artists": "Knlo & DJ Manifest",
-    "title": "TOI"
   }
 ]
