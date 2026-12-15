@@ -1,5 +1,47 @@
 [
   {
+    "id": "789a2f6a-2846-7989-2ee5-d01ab36831a0",
+    "ts": "2026-12-15T07:00:29.283Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Cinq a sept"
+  },
+  {
+    "id": "b3996e81-4843-41e7-e3c7-bc2311f0f2a7",
+    "ts": "2026-12-15T07:00:05.546Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "d654259f-e841-9501-bc2c-aeea5d62b3be",
+    "ts": "2026-12-15T06:57:48.857Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "J'avais pas pense a lui"
+  },
+  {
+    "id": "2912517f-a3ea-c37f-2038-68bbac22e33d",
+    "ts": "2026-12-15T06:57:01.432Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "d1e6e756-69dc-7481-9a73-523ef68b96a2",
+    "ts": "2026-12-15T06:56:55.350Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "Ecofeministe"
+  },
+  {
+    "id": "068cff47-76d2-1369-ffb8-1f09c8ec634d",
+    "ts": "2026-12-15T06:54:46.151Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vivant·e"
+  },
+  {
     "id": "38df2768-7165-ab66-b3fc-afa69a97b04d",
     "ts": "2026-12-15T06:53:42.219Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lost",
     "title": "Iceberg"
-  },
-  {
-    "id": "210d0dfb-c9d7-9396-cd74-1662b7e083f0",
-    "ts": "2026-12-14T11:17:40.460Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "2cb43085-bf97-e55c-d753-45ec1d29ba19",
-    "ts": "2026-12-14T11:15:30.229Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "8aea2df1-2075-3d4e-dd7c-47af96f0cb71",
-    "ts": "2026-12-14T11:14:49.623Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "8a4e340e-213f-e6ec-f2ae-c49fc938bb33",
-    "ts": "2026-12-14T11:14:20.849Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "Gilberto (1979)"
-  },
-  {
-    "id": "aa6ab210-02df-260e-1433-96b3f678bc70",
-    "ts": "2026-12-14T11:11:25.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "05d4b18b-9694-b417-be17-2971e18de0f6",
-    "ts": "2026-12-14T11:10:59.932Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
