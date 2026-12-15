@@ -1,5 +1,40 @@
 [
   {
+    "id": "06aa8556-71ac-dee5-78b6-7f142885ee22",
+    "ts": "2026-12-15T05:28:55.311Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "14ae2558-c413-abaf-610a-deca41202b6b",
+    "ts": "2026-12-15T05:28:05.310Z",
+    "ch": "attitudefranco",
+    "artists": "Autre Part",
+    "title": "La machine"
+  },
+  {
+    "id": "a048f067-5d0b-acc1-61dd-5576ee74c193",
+    "ts": "2026-12-15T05:26:23.762Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "11213665-3553-a8a5-9209-307c20df35e3",
+    "ts": "2026-12-15T05:26:18.705Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
+    "id": "a6d86a2a-1f03-447b-2ec3-80ae7a2a570b",
+    "ts": "2026-12-15T05:25:09.154Z",
+    "ch": "attitudefranco",
+    "artists": "Exterio",
+    "title": "Bonhomme 7h"
+  },
+  {
     "id": "3612e765-83da-3411-d1a7-f702b9446dec",
     "ts": "2026-12-15T05:23:32.060Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "DVTR",
     "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "eaf61fad-f269-7cc1-6392-99048b7534cc",
-    "ts": "2026-12-14T09:48:52.124Z",
-    "ch": "influencefranco",
-    "artists": "Miro Feat. Ariane Moffatt",
-    "title": "Quitter la ville"
-  },
-  {
-    "id": "f1e2495b-ec48-bb46-da70-f5c609cafe2e",
-    "ts": "2026-12-14T09:48:49.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "79a76eef-b34e-d62e-8166-78ffdf006a7b",
-    "ts": "2026-12-14T09:47:17.160Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
-  },
-  {
-    "id": "0963007c-dcb6-0d04-e2b7-22974277bbb1",
-    "ts": "2026-12-14T09:45:21.448Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "5560c578-b8eb-ac9e-8356-76e1a91abb51",
-    "ts": "2026-12-14T09:44:51.429Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
   }
 ]
