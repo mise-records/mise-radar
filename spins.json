@@ -1,5 +1,26 @@
 [
   {
+    "id": "517ed069-6a7b-432d-2964-b8e82b2abf1c",
+    "ts": "2026-12-15T00:48:12.445Z",
+    "ch": "influencefranco",
+    "artists": "Les Twenty-Nines",
+    "title": "Perdus (feat. Koriass & Leonie Gray)"
+  },
+  {
+    "id": "7bc8bdae-66bf-bad2-878d-f92b7834ce99",
+    "ts": "2026-12-15T00:45:59.994Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
+    "id": "446f7103-5866-01c3-fb82-fa4ce8ed8ac0",
+    "ts": "2026-12-15T00:45:06.782Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "8b51cb5c-800c-4eea-4905-28fca22fd509",
     "ts": "2026-12-15T00:40:58.052Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "La Boheme (1965)"
-  },
-  {
-    "id": "8f5ca02d-f8b7-cffc-bdcf-3d7bf4abe17d",
-    "ts": "2026-12-14T05:52:11.788Z",
-    "ch": "attitudefranco",
-    "artists": "Les Veterans",
-    "title": "Et maintenant..."
-  },
-  {
-    "id": "672861a2-48f6-ff5e-956d-711ec44778dd",
-    "ts": "2026-12-14T05:50:46.078Z",
-    "ch": "influencefranco",
-    "artists": "Claudelle",
-    "title": "Perle"
-  },
-  {
-    "id": "b814fb5d-f17c-80e4-d510-23be2c1c8ee5",
-    "ts": "2026-12-14T05:49:41.720Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Golden Age"
   }
 ]
