@@ -1,5 +1,33 @@
 [
   {
+    "id": "3e259247-c4d0-204a-f3e0-fac7e5cc146a",
+    "ts": "2026-12-15T10:34:10.672Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
+    "id": "bbf8f0d8-f2fa-5e1e-8031-6c22697e364d",
+    "ts": "2026-12-15T10:32:35.757Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "d5188ae3-0b9d-4712-3085-140b76f26fe9",
+    "ts": "2026-12-15T10:30:59.619Z",
+    "ch": "influencefranco",
+    "artists": "Theodora",
+    "title": "FASHION DESIGNA"
+  },
+  {
+    "id": "e03338e0-af23-40a3-26e0-0a346c3fe31c",
+    "ts": "2026-12-15T10:30:45.805Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
     "id": "fa1babf2-0181-697c-c75e-373cfca504ba",
     "ts": "2026-12-15T10:29:22.424Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "47a5d5f7-47d6-c672-75f4-d6b27faf5f7e",
-    "ts": "2026-12-14T14:49:21.551Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "f18c8134-f212-0bc8-e3fd-816d80aa25dd",
-    "ts": "2026-12-14T14:46:56.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "3066b5f9-73b4-c183-b4df-8edb119c55db",
-    "ts": "2026-12-14T14:46:48.104Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "769a35cb-e855-cccf-6bdc-d272b2b9bdab",
-    "ts": "2026-12-14T14:46:34.624Z",
-    "ch": "attitudefranco",
-    "artists": "Lauriane Morel",
-    "title": "Elegie Hivernale"
   }
 ]
