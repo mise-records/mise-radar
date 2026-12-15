@@ -1,5 +1,47 @@
 [
   {
+    "id": "cedfe2bb-d5ae-7530-b167-fd58fdb68caa",
+    "ts": "2026-12-15T17:49:37.695Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Tell",
+    "title": "Le Mot et la Chose"
+  },
+  {
+    "id": "6b5e2fda-569f-6269-2076-cbb56c7498b8",
+    "ts": "2026-12-15T17:49:12.734Z",
+    "ch": "lestubesfranco",
+    "artists": "Salebarbes",
+    "title": "Good Lord"
+  },
+  {
+    "id": "92063dd8-4421-7d2e-68e9-86261b43fdfe",
+    "ts": "2026-12-15T17:47:45.175Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "43c97651-62dc-acf5-9c11-465f355fb419",
+    "ts": "2026-12-15T17:46:39.727Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "4368bf5f-cc32-a2ab-c96c-99efa98568f1",
+    "ts": "2026-12-15T17:46:15.168Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "95ce7481-6a8b-aaa2-71e8-9f4d13378a36",
+    "ts": "2026-12-15T17:43:54.034Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
     "id": "ee55f0b4-9601-8949-6ddd-23c4b68259bf",
     "ts": "2026-12-15T17:43:22.853Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "8ef63810-b5b5-4aed-c140-a1ee8ca5a1d2",
-    "ts": "2026-12-14T22:08:51.113Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
-  },
-  {
-    "id": "3c99e45e-40fe-3870-0318-ff6f1eccd6dc",
-    "ts": "2026-12-14T22:06:54.710Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "df5e459f-868f-4fb5-45c5-f855d9087090",
-    "ts": "2026-12-14T22:05:38.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "95c48ffa-a1f3-32c3-ad1e-562d78615131",
-    "ts": "2026-12-14T22:05:27.351Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "20b69f82-2d30-4259-d4af-b5950ff0d9be",
-    "ts": "2026-12-14T22:04:40.713Z",
-    "ch": "influencefranco",
-    "artists": "Francois Perusse",
-    "title": "Pot pourri de Noel (1992)"
-  },
-  {
-    "id": "1b5784fa-dffb-69be-f0b6-680b34317e91",
-    "ts": "2026-12-14T22:02:07.068Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
   }
 ]
