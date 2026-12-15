@@ -1,5 +1,33 @@
 [
   {
+    "id": "02c09fa2-cae7-07ab-3496-17a075ab448e",
+    "ts": "2026-12-15T21:08:37.092Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "9e11ae6e-8174-00c1-7d45-31da4632d571",
+    "ts": "2026-12-15T21:06:54.279Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "a42d06d0-2ff0-2a79-7d96-33a7d0921ea2",
+    "ts": "2026-12-15T21:06:52.756Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "f8c7ea5f-6fd8-73e4-b4ce-aef6eaf9b671",
+    "ts": "2026-12-15T21:05:58.166Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "bd686452-4e36-8466-10f2-3be86b9a010e",
     "ts": "2026-12-15T21:04:33.621Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rednext Level",
     "title": "Faible pour toi (Avec Claude Bégin)"
-  },
-  {
-    "id": "587d6eea-9663-8188-bcf1-828f9574323a",
-    "ts": "2026-12-15T01:58:09.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Te quitter (2001)"
-  },
-  {
-    "id": "9da2dec1-63b7-2a8b-c5bf-a868a9671140",
-    "ts": "2026-12-15T01:57:51.846Z",
-    "ch": "influencefranco",
-    "artists": "Narcisse",
-    "title": "Marjorie"
-  },
-  {
-    "id": "4a56eb73-3f7f-bd6a-d72a-56838e315cf6",
-    "ts": "2026-12-15T01:56:44.067Z",
-    "ch": "attitudefranco",
-    "artists": "LNH P2",
-    "title": "EDM 1 MTL 4"
-  },
-  {
-    "id": "4771e7a2-48fc-85c8-b782-389e80d978d0",
-    "ts": "2026-12-15T01:54:13.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
