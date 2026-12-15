@@ -1,5 +1,47 @@
 [
   {
+    "id": "1ab41346-eace-96f4-07a7-69c4f6f1680e",
+    "ts": "2026-12-15T07:53:50.452Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "8abee8da-d19d-1127-d35d-4fa787de7036",
+    "ts": "2026-12-15T07:52:06.628Z",
+    "ch": "influencefranco",
+    "artists": "Felix Dyotte et Evelyne Brochu",
+    "title": "C'est pire et c'est mieux"
+  },
+  {
+    "id": "b7687006-365c-754e-0d69-252ca12a08c1",
+    "ts": "2026-12-15T07:52:02.844Z",
+    "ch": "attitudefranco",
+    "artists": "Mike Paul",
+    "title": "Ilnu Utapelitamun"
+  },
+  {
+    "id": "7fc2dca2-6772-a5e9-461d-5ab75f3a1337",
+    "ts": "2026-12-15T07:50:18.210Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "51b3974e-5326-c7ab-1071-88af31d1c40c",
+    "ts": "2026-12-15T07:49:52.564Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "2bb773e3-fb45-db57-cb46-788dcc6b8074",
+    "ts": "2026-12-15T07:49:23.735Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
     "id": "441b9659-fe97-4285-ae91-20bf7d6ecf7f",
     "ts": "2026-12-15T07:47:36.393Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "e910227f-e226-7299-1a11-3efd85bc6656",
-    "ts": "2026-12-14T12:08:32.788Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "c6a85b75-73ec-dde6-588e-7cb5ed1838bf",
-    "ts": "2026-12-14T12:07:17.297Z",
-    "ch": "influencefranco",
-    "artists": "Enigma",
-    "title": "Sadeness (1991)"
-  },
-  {
-    "id": "ab64f182-23e1-beb9-3fba-86c773d78c22",
-    "ts": "2026-12-14T12:06:26.318Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "24041e45-e7d8-28f0-2d57-dfea018e5d4f",
-    "ts": "2026-12-14T12:04:49.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Sensualite (1993)"
-  },
-  {
-    "id": "85957863-9209-f11b-d55a-f93f2855ff0a",
-    "ts": "2026-12-14T12:04:03.049Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "f42ec496-4878-7b6a-cb6f-05f8c27752ad",
-    "ts": "2026-12-14T12:03:59.800Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
