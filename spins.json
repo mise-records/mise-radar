@@ -1,5 +1,33 @@
 [
   {
+    "id": "eaa5258b-5ef4-ac9c-a7b9-c17e93621361",
+    "ts": "2026-12-15T15:24:24.789Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "ef65130c-93d7-ed69-12a7-ace1a4ba289e",
+    "ts": "2026-12-15T15:21:20.491Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
+    "id": "e93b6d75-5501-f4f2-f04f-0687369a1388",
+    "ts": "2026-12-15T15:21:09.728Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le geant beaupre (1974)"
+  },
+  {
+    "id": "45c963bd-56cd-c6de-f67c-eae5991e160f",
+    "ts": "2026-12-15T15:20:46.548Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
     "id": "6b8368cf-323b-92e8-ce81-a6682b3f36b2",
     "ts": "2026-12-15T15:17:47.638Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Pookie"
-  },
-  {
-    "id": "7aa27cbe-3aba-b803-005e-e08b777029c2",
-    "ts": "2026-12-14T19:38:05.269Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "44442dab-7dff-8a45-89d2-d1584eda7fdc",
-    "ts": "2026-12-14T19:37:38.906Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "942b6b6d-1736-70ec-7fad-485a3705457f",
-    "ts": "2026-12-14T19:36:02.812Z",
-    "ch": "influencefranco",
-    "artists": "Zoe Sanders",
-    "title": "La chute est douce"
-  },
-  {
-    "id": "38e74d0f-f987-046c-9ce1-aa06b73cd3fb",
-    "ts": "2026-12-14T19:34:01.345Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Dans nos vieilles maisons (1994)"
   }
 ]
