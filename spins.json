@@ -1,5 +1,40 @@
 [
   {
+    "id": "45163ae7-12cb-ed26-3dc3-454484ef6026",
+    "ts": "2026-12-15T02:54:27.035Z",
+    "ch": "attitudefranco",
+    "artists": "LNH P3",
+    "title": "EDM 1 MTL 4"
+  },
+  {
+    "id": "8b993459-32e4-16ac-f841-20f57f0ea601",
+    "ts": "2026-12-15T02:54:24.271Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "T'es Belle"
+  },
+  {
+    "id": "b4a9d3ee-73cb-57a0-a75c-ae248ae022a8",
+    "ts": "2026-12-15T02:52:13.165Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "c8322e24-f995-eebd-0972-a52287fed8f9",
+    "ts": "2026-12-15T02:51:35.216Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "2b7b24ed-8f35-b153-dbfb-f378223358e8",
+    "ts": "2026-12-15T02:49:41.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
     "id": "48273e83-d99a-49bc-8a9a-907be68474ba",
     "ts": "2026-12-15T02:47:02.450Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet",
     "title": "Un beau grand bateau"
-  },
-  {
-    "id": "9341884f-7c65-7d0d-7bf0-f0fccaed5bd3",
-    "ts": "2026-12-14T07:20:54.899Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "a49335f7-18b9-c026-ccfa-248e7f8e5396",
-    "ts": "2026-12-14T07:20:36.440Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "a9ff1f68-09f9-9bfe-8ece-56790fbfe07d",
-    "ts": "2026-12-14T07:17:44.876Z",
-    "ch": "influencefranco",
-    "artists": "Comment Debord",
-    "title": "Blood pareil"
-  },
-  {
-    "id": "7dfd1700-4f71-f749-f8b5-b1a77efed047",
-    "ts": "2026-12-14T07:17:19.376Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
-  },
-  {
-    "id": "a506c5e2-92b0-f036-d4f9-1eb2cc9e7f07",
-    "ts": "2026-12-14T07:16:37.085Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
   }
 ]
