@@ -1,5 +1,47 @@
 [
   {
+    "id": "edef1e09-da91-9876-6d05-5d428da972d0",
+    "ts": "2026-12-15T21:25:07.437Z",
+    "ch": "influencefranco",
+    "artists": "Corneille, Aya Nakamura, Trinix",
+    "title": "Avec classe"
+  },
+  {
+    "id": "20792dd6-52b4-a692-747a-b69d2e354f48",
+    "ts": "2026-12-15T21:24:08.756Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Denise Pelletier",
+    "title": "Pour une histoire d'un soir (1987)"
+  },
+  {
+    "id": "6294ac96-9ee7-77b8-b757-d14a4d42b4c9",
+    "ts": "2026-12-15T21:22:04.994Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "c695cf38-5984-453d-44fc-a3af098af9f0",
+    "ts": "2026-12-15T21:21:57.218Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "fae59a80-d28d-27cc-0213-e10360cdcaa9",
+    "ts": "2026-12-15T21:19:58.331Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "0e9f564f-bdff-cd67-9f4f-dfd76597d979",
+    "ts": "2026-12-15T21:19:44.385Z",
+    "ch": "influencefranco",
+    "artists": "Rowjay",
+    "title": "Kung Fu Margiela 2"
+  },
+  {
     "id": "60e75467-7fee-7d6b-ffff-22c5aa438fed",
     "ts": "2026-12-15T21:19:11.730Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "a14f0334-e5f8-887f-db06-117ce86da2f9",
-    "ts": "2026-12-15T02:23:24.973Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice",
-    "title": "Avec Toi (Radio Edit)"
-  },
-  {
-    "id": "ce5de365-26ed-9b68-5a2f-94329f5707b1",
-    "ts": "2026-12-15T02:21:11.419Z",
-    "ch": "lestubesfranco",
-    "artists": "Zara Larrson",
-    "title": "Only you (feat. Olivier DIon) (2017)"
-  },
-  {
-    "id": "aa2a5f84-92d6-e878-3935-f5f967562c8e",
-    "ts": "2026-12-15T02:19:47.303Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "8cfe6738-bd5b-7ef3-30f0-a7a42eb958df",
-    "ts": "2026-12-15T02:18:32.843Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "95ca4879-59a6-1508-e2a4-6f49ad998973",
-    "ts": "2026-12-15T02:16:54.957Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Hometown"
-  },
-  {
-    "id": "975f3fd0-eefc-2a11-fc4d-7feed4c607d7",
-    "ts": "2026-12-15T02:15:04.079Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
   }
 ]
