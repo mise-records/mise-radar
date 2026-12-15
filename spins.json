@@ -1,5 +1,40 @@
 [
   {
+    "id": "500eaab6-bd54-f280-9202-8f8959a8115e",
+    "ts": "2026-12-15T00:03:33.830Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "9e4a67f9-1041-b147-0ec7-d59636bf88c2",
+    "ts": "2026-12-15T00:03:26.147Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "716b5370-f4eb-7d42-a1ae-c25a77d7e7c8",
+    "ts": "2026-12-15T00:01:56.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "7dd80eb2-3bc4-966b-1f5c-d9c5ddcee978",
+    "ts": "2026-12-15T00:00:55.842Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "5c9665b7-232f-aac8-bfa9-e5cb1cd23f7c",
+    "ts": "2026-12-15T00:00:32.352Z",
+    "ch": "influencefranco",
+    "artists": "Lalancette",
+    "title": "Noel Revient"
+  },
+  {
     "id": "bf02bb29-8556-b97c-40c7-e0d3501a5902",
     "ts": "2026-12-14T23:58:30.595Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TeddyBear",
     "title": "Chaussures Roses"
-  },
-  {
-    "id": "d5417e83-806b-f525-5ac7-bdfd7a70d889",
-    "ts": "2026-12-14T05:17:57.212Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "0c0c887e-7cd3-a4e3-e441-338a6c877099",
-    "ts": "2026-12-14T05:17:10.058Z",
-    "ch": "attitudefranco",
-    "artists": "Canular",
-    "title": "Limonade"
-  },
-  {
-    "id": "71fffd34-de2f-788d-659a-df99c6fa772a",
-    "ts": "2026-12-14T05:15:53.591Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Si ton coeur bat"
-  },
-  {
-    "id": "ca05e9e2-4552-57c2-137b-0af3759f6b9f",
-    "ts": "2026-12-14T05:13:47.975Z",
-    "ch": "attitudefranco",
-    "artists": "Saltwater Hank",
-    "title": "Xga P Isgu"
-  },
-  {
-    "id": "0130a21a-3640-b98f-9dbf-2d0d0798f703",
-    "ts": "2026-12-14T05:13:30.109Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "L'amour enterre vivant"
   }
 ]
