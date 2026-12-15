@@ -1,5 +1,33 @@
 [
   {
+    "id": "a45e5cc8-08a2-f201-7352-ee11ae84aed2",
+    "ts": "2026-12-15T18:39:41.563Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Noel Encore"
+  },
+  {
+    "id": "210c7c5e-ad18-8d55-1922-79cd7404ae27",
+    "ts": "2026-12-15T18:37:27.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "0944799f-76b4-20ae-a14a-8e42d270f21a",
+    "ts": "2026-12-15T18:34:50.380Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
+    "id": "e971e838-8161-fde5-893f-e77a4e8e80f7",
+    "ts": "2026-12-15T18:34:26.121Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "99659283-372f-278d-c56a-f6c0800d2e82",
     "ts": "2026-12-15T18:33:13.655Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Emile Bilodeau",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "fdb51ab4-a0a5-f927-2ac0-540c8d1e4d7d",
-    "ts": "2026-12-14T22:56:50.214Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "27d9c751-bf54-15ea-e0dd-6b28a69a62ea",
-    "ts": "2026-12-14T22:56:39.742Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "54108ba0-a47b-1f8d-e8e6-66ff7e54e6dd",
-    "ts": "2026-12-14T22:56:17.398Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Type"
-  },
-  {
-    "id": "7fbe4d12-8f61-e8ea-2640-efe9767a578e",
-    "ts": "2026-12-14T22:53:05.549Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
