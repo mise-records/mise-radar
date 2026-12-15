@@ -1,5 +1,26 @@
 [
   {
+    "id": "6f0d00fa-9e50-dab2-c308-7eef56db60d0",
+    "ts": "2026-12-15T09:47:48.604Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "3072e5ed-2ea4-40c5-8b5b-b9c4dd39cbe6",
+    "ts": "2026-12-15T09:47:25.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "9de4509e-6f64-a80d-fc3e-bf2b83aa02ed",
+    "ts": "2026-12-15T09:46:19.549Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "a90a06fa-d204-1038-19c5-849368631fe5",
     "ts": "2026-12-15T09:44:43.219Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "RATATA"
-  },
-  {
-    "id": "b3ed6826-7d67-4baa-9730-e257a158b919",
-    "ts": "2026-12-14T14:05:15.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "La Monogamie (2006)"
-  },
-  {
-    "id": "1729cffc-f611-4963-29cf-db1dbd242489",
-    "ts": "2026-12-14T14:03:02.809Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Signe (avec Statzz)"
-  },
-  {
-    "id": "2c11894e-1ccc-08dc-cc72-707f8633a48e",
-    "ts": "2026-12-14T14:02:43.402Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
   }
 ]
