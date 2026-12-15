@@ -1,5 +1,33 @@
 [
   {
+    "id": "c7b7887b-f93b-3ed3-840c-70ce9339b96d",
+    "ts": "2026-12-15T13:33:50.628Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "5fcea13d-d2b8-f325-9ffd-c099f7471629",
+    "ts": "2026-12-15T13:32:20.178Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
+    "id": "597d0454-6646-bc6d-53ce-8156567f281d",
+    "ts": "2026-12-15T13:31:56.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "41a1eb91-cdb4-f406-2ad5-4e15a04fbc0a",
+    "ts": "2026-12-15T13:30:43.063Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "92fc89a7-ca8b-ab69-e2b2-c796f850bc40",
     "ts": "2026-12-15T13:29:08.943Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Le deni de l'evidence (2008)"
-  },
-  {
-    "id": "409ee3e1-c5eb-4b50-c23d-48878888bfa2",
-    "ts": "2026-12-14T17:45:19.369Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "7dd5ca17-a160-e1fa-7d27-b155fa3449e4",
-    "ts": "2026-12-14T17:43:38.675Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "541de703-357f-0310-7f6a-cf3b300897d5",
-    "ts": "2026-12-14T17:43:20.659Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "cd31a23c-5b6a-38c7-9904-2f40e37bee91",
-    "ts": "2026-12-14T17:41:43.872Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
   }
 ]
