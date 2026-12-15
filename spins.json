@@ -1,5 +1,33 @@
 [
   {
+    "id": "394da408-96f2-d7d2-d5f2-1734020b7d68",
+    "ts": "2026-12-15T12:22:46.160Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "7068dda3-4104-ea0e-4ebd-6cd6e3addca9",
+    "ts": "2026-12-15T12:21:58.518Z",
+    "ch": "attitudefranco",
+    "artists": "DoMarier",
+    "title": "Helicoptere"
+  },
+  {
+    "id": "211ddacf-15bc-8d09-9d4c-f1e073b0a374",
+    "ts": "2026-12-15T12:21:24.468Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "261699eb-a5d3-aca4-c323-e33a2f28fb55",
+    "ts": "2026-12-15T12:19:45.394Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
     "id": "98045c6f-92ab-7a73-4683-75ef93465f5e",
     "ts": "2026-12-15T12:18:10.697Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "672e176e-524f-f058-380e-3f3f261e30d4",
-    "ts": "2026-12-14T16:32:11.814Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure"
-  },
-  {
-    "id": "ac5dbf92-fccb-b59b-da91-b4b4b66aac9c",
-    "ts": "2026-12-14T16:32:04.017Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "7f27b637-9cf7-5038-65f0-1fe5b9c06aab",
-    "ts": "2026-12-14T16:30:19.948Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "9266def5-2a98-ff0a-129d-f8f6e74599d6",
-    "ts": "2026-12-14T16:29:51.799Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
   }
 ]
