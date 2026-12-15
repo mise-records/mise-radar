@@ -1,5 +1,47 @@
 [
   {
+    "id": "bd686452-4e36-8466-10f2-3be86b9a010e",
+    "ts": "2026-12-15T21:04:33.621Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "e2c571b4-5e58-f126-73bd-2b76dd942d6f",
+    "ts": "2026-12-15T21:03:27.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "L'acouphene (2010)"
+  },
+  {
+    "id": "dfab1ed0-cadc-08f7-189a-6a96b8779bcb",
+    "ts": "2026-12-15T21:02:53.591Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Noel en amoureux"
+  },
+  {
+    "id": "350c2060-d963-6ff7-9d02-1676e3c62a15",
+    "ts": "2026-12-15T21:01:40.815Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbé",
+    "title": "Eczéma"
+  },
+  {
+    "id": "cc2a9f33-4a75-1df4-395d-0e5b20dd3ce7",
+    "ts": "2026-12-15T20:59:49.332Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "16dfaae4-5be2-8f05-e60e-51cd5e49e270",
+    "ts": "2026-12-15T20:59:46.488Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Eastside Story"
+  },
+  {
     "id": "a3a59ef4-fdb7-63ca-a0e1-4b95a4f3a570",
     "ts": "2026-12-15T20:57:05.073Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "7627c403-598b-bdbd-b959-c174c0bcee01",
-    "ts": "2026-12-15T01:51:27.455Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Burn out"
-  },
-  {
-    "id": "e43c5a5f-f251-6f01-b74c-e52101dec458",
-    "ts": "2026-12-15T01:51:04.442Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "402fb2df-b81d-4019-eea0-012c8a2fcca3",
-    "ts": "2026-12-15T01:48:22.256Z",
-    "ch": "influencefranco",
-    "artists": "Aaricia",
-    "title": "Tout va bien"
-  },
-  {
-    "id": "2157cf92-4803-71ae-c8fa-bb3175c4d4c4",
-    "ts": "2026-12-15T01:47:20.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Météore (2011)"
-  },
-  {
-    "id": "43b34fac-8e53-675e-3a93-904d11db8009",
-    "ts": "2026-12-15T01:45:08.112Z",
-    "ch": "influencefranco",
-    "artists": "6ODEM3",
-    "title": "Hedi Dior"
-  },
-  {
-    "id": "903e766e-a698-fb3d-65d2-7b7f97ef5cd4",
-    "ts": "2026-12-15T01:44:06.019Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
   }
 ]
