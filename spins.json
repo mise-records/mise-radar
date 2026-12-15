@@ -1,5 +1,33 @@
 [
   {
+    "id": "1c2813b9-1242-b7bc-8fff-0ffdad6dda59",
+    "ts": "2026-12-15T08:43:02.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "efd1fb47-4d62-c5df-ea55-088bfa710179",
+    "ts": "2026-12-15T08:42:21.087Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "11a70be3-5c35-6eec-df91-0a773d2459eb",
+    "ts": "2026-12-15T08:41:36.384Z",
+    "ch": "attitudefranco",
+    "artists": "oui merci",
+    "title": "Sans moi"
+  },
+  {
+    "id": "3c332fc4-e99e-c0a7-630f-03e4e20d4cfc",
+    "ts": "2026-12-15T08:39:39.326Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
     "id": "27a53a90-ee43-7395-4880-2372f2446328",
     "ts": "2026-12-15T08:37:53.000Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Hubert Lenoir",
     "title": "Fille de personne II (2018)"
-  },
-  {
-    "id": "78fb9ea9-254e-2f8d-fcf5-471ee1dff801",
-    "ts": "2026-12-14T12:59:34.659Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "1b3e9098-ebd4-4416-2b5c-5b48fff741d0",
-    "ts": "2026-12-14T12:59:07.675Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
-  },
-  {
-    "id": "26cd1303-88b0-f304-b3d6-c771709aeb11",
-    "ts": "2026-12-14T12:57:27.971Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "2a77ba05-48e2-acdf-d559-035e61574e97",
-    "ts": "2026-12-14T12:57:22.815Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
   }
 ]
