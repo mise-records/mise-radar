@@ -1,5 +1,40 @@
 [
   {
+    "id": "0bfab155-d113-4e0b-b02a-dc5018c25b6e",
+    "ts": "2026-12-15T06:10:02.077Z",
+    "ch": "attitudefranco",
+    "artists": "Sam & The Terrible News",
+    "title": "Revolver (Version francaise)"
+  },
+  {
+    "id": "aeeff62a-f4a6-f5a3-44f6-1e1fd2b72f68",
+    "ts": "2026-12-15T06:07:29.592Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Coeur Rebelle"
+  },
+  {
+    "id": "0ebdfa1f-c281-7e08-dbd1-e51d171a1e62",
+    "ts": "2026-12-15T06:06:40.004Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (CRi Remix) (2016)"
+  },
+  {
+    "id": "041d67a4-9802-d78c-41e3-b1520bea147e",
+    "ts": "2026-12-15T06:05:54.606Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "3078d098-1e02-f82f-19fe-7c6a8d395f2b",
+    "ts": "2026-12-15T06:05:32.408Z",
+    "ch": "attitudefranco",
+    "artists": "Gutter Demons",
+    "title": "Pauvre Martin"
+  },
+  {
     "id": "46288054-ce6e-5448-4fe9-463fcaf183fe",
     "ts": "2026-12-15T06:03:33.087Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "John Lennon & Yoko Ono",
     "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "f6e39141-e6f5-7b23-f2e9-5376c0444ace",
-    "ts": "2026-12-14T10:25:33.202Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Képinski",
-    "title": "C'est parti!"
-  },
-  {
-    "id": "33cd8b3f-36da-9e6c-ba3d-8e06d5983fb5",
-    "ts": "2026-12-14T10:23:35.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "bac42a34-623f-58f6-c1fa-5db396fb0e59",
-    "ts": "2026-12-14T10:23:05.909Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "fd4435f9-49bd-79b6-5f18-8eec71559a3d",
-    "ts": "2026-12-14T10:22:56.908Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "cece574b-9445-5803-f03e-ecf9d80f2585",
-    "ts": "2026-12-14T10:19:52.796Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
   }
 ]
