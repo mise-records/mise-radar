@@ -1,5 +1,33 @@
 [
   {
+    "id": "a90a06fa-d204-1038-19c5-849368631fe5",
+    "ts": "2026-12-15T09:44:43.219Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Dolbeau"
+  },
+  {
+    "id": "bf2128ec-120b-659c-2487-f9d143ae269a",
+    "ts": "2026-12-15T09:44:09.837Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "f1a9b66d-d125-946a-5fb8-aa88640df306",
+    "ts": "2026-12-15T09:43:38.417Z",
+    "ch": "influencefranco",
+    "artists": "Shreez",
+    "title": "Diamant"
+  },
+  {
+    "id": "72d37111-1d4f-34f4-882f-3293d3ed2ba2",
+    "ts": "2026-12-15T09:42:12.880Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
     "id": "e4089500-da48-2bf6-c57a-a3003ef079cc",
     "ts": "2026-12-15T09:40:09.400Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jace",
     "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "96ec22b9-b6bb-0dcb-1455-02fad6dfe53a",
-    "ts": "2026-12-14T14:02:28.054Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "eb41bf90-b60e-4d78-0941-29105915e76b",
-    "ts": "2026-12-14T13:59:39.022Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "56d3982d-a175-95aa-23d4-b033dc13455d",
-    "ts": "2026-12-14T13:59:14.915Z",
-    "ch": "influencefranco",
-    "artists": "Vendou",
-    "title": "Par chez nous"
-  },
-  {
-    "id": "19bfd168-b9f8-74aa-3232-a08e72456729",
-    "ts": "2026-12-14T13:59:02.650Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
   }
 ]
