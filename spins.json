@@ -1,5 +1,40 @@
 [
   {
+    "id": "bff8f6e3-b1b2-45ca-e5ca-52014064f911",
+    "ts": "2026-12-16T04:13:06.059Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Ariane Roy",
+    "title": "Champagne rubis"
+  },
+  {
+    "id": "2d066953-29e1-7f63-ee73-47b2c21259af",
+    "ts": "2026-12-16T04:12:36.227Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "4c2bd04c-fcdd-b12a-5ad6-0097c2a216d2",
+    "ts": "2026-12-16T04:11:45.304Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Je combats le spleen (2000)"
+  },
+  {
+    "id": "11d17e95-0d8b-c66c-a180-62c9f11c8b85",
+    "ts": "2026-12-16T04:09:48.031Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "c9584516-df22-f284-1bdf-85be85beed76",
+    "ts": "2026-12-16T04:09:17.759Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Dans la chambre"
+  },
+  {
     "id": "19466f02-daf1-b177-9667-50f64c304abd",
     "ts": "2026-12-16T04:08:03.016Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Harmonie du soir a Chateauguay"
-  },
-  {
-    "id": "637c3bf5-3c0c-60a8-af34-a91a342ea9df",
-    "ts": "2026-12-15T09:22:11.908Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
-  },
-  {
-    "id": "68ad7c41-bed3-bd39-c536-ab25d5175bda",
-    "ts": "2026-12-15T09:21:17.653Z",
-    "ch": "influencefranco",
-    "artists": "Tali-B & Marieme",
-    "title": "ONLY U"
-  },
-  {
-    "id": "79024e3d-80e0-8dc2-a444-faebe82b2459",
-    "ts": "2026-12-15T09:19:43.851Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "c3991e86-52f6-b099-4c35-81e1f50d0856",
-    "ts": "2026-12-15T09:18:52.632Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "395b7239-fa1b-676c-9e9f-88035660cda3",
-    "ts": "2026-12-15T09:18:27.859Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
   }
 ]
