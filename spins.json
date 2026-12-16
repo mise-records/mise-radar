@@ -1,5 +1,47 @@
 [
   {
+    "id": "9e766e19-35e6-638f-5c8c-2ce7243fab72",
+    "ts": "2026-12-16T22:04:47.773Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "f7e2fffa-dc8c-9cb9-d9b2-31a262b91548",
+    "ts": "2026-12-16T22:04:23.342Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "82206ceb-43cd-4578-22aa-027ee5a52f57",
+    "ts": "2026-12-16T22:03:23.675Z",
+    "ch": "influencefranco",
+    "artists": "Amarante",
+    "title": "Noel c'est nous"
+  },
+  {
+    "id": "1a037dde-26c8-03ed-ca5b-ebd3d8e7e5d5",
+    "ts": "2026-12-16T22:02:00.767Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "82c90cad-3d03-092f-ab8c-d0799595e96e",
+    "ts": "2026-12-16T22:01:13.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "9bf13f9c-661f-7629-62ae-d7435ac91892",
+    "ts": "2026-12-16T22:00:37.749Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
     "id": "2b75ab97-ed40-6e87-d2ef-bbd450e74db1",
     "ts": "2026-12-16T21:58:20.745Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lewis Barlot",
     "title": "Colette"
-  },
-  {
-    "id": "1f6a90a4-633d-f2e0-851a-a6ce77065e93",
-    "ts": "2026-12-16T03:17:01.542Z",
-    "ch": "influencefranco",
-    "artists": "Racine",
-    "title": "D.D.C. (Drogue de choix)"
-  },
-  {
-    "id": "fb48714b-a82b-1a1c-545f-5adf87379c8d",
-    "ts": "2026-12-16T03:15:26.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "95786a1b-c596-e367-e8b6-b05d9e07434a",
-    "ts": "2026-12-16T03:14:18.712Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "c117c0de-5f75-a280-4b52-42347693bd85",
-    "ts": "2026-12-16T03:13:49.210Z",
-    "ch": "influencefranco",
-    "artists": "Nibi704",
-    "title": "Pas la peine"
-  },
-  {
-    "id": "27cacbbf-ed4b-a088-d07b-191b58fad3cf",
-    "ts": "2026-12-16T03:12:37.950Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "dfc21b4c-2581-765b-0c9d-5b0d410318a7",
-    "ts": "2026-12-16T03:11:18.816Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Attiser le dilemme"
   }
 ]
