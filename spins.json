@@ -1,5 +1,40 @@
 [
   {
+    "id": "4aa80bc8-167d-1231-c2df-3e227ba30e18",
+    "ts": "2026-12-16T10:24:23.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "3313d108-cc8a-0a22-92eb-d300b97cb89e",
+    "ts": "2026-12-16T10:23:48.965Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "606a4a17-b4a5-7bfd-4e28-86249159c49a",
+    "ts": "2026-12-16T10:22:15.996Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Le feu de chaque jour (2014)"
+  },
+  {
+    "id": "cd866b58-2c3e-9609-ee1d-a8ba344dc638",
+    "ts": "2026-12-16T10:20:47.270Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "6cec0fcc-716f-69e4-acdf-ed36d073e119",
+    "ts": "2026-12-16T10:20:20.485Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
     "id": "7fce76a0-d2d1-768e-a063-566b6589a362",
     "ts": "2026-12-16T10:19:07.401Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mahéja",
     "title": "Une seconde."
-  },
-  {
-    "id": "18aa54d6-e97a-cc3d-f8b5-b9da713bcad5",
-    "ts": "2026-12-15T15:41:58.881Z",
-    "ch": "attitudefranco",
-    "artists": "Maxim Doucet",
-    "title": "C'est l'hiver"
-  },
-  {
-    "id": "474d19dd-d378-84c1-3af7-60e3c285458c",
-    "ts": "2026-12-15T15:40:17.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "944ce864-5e8b-514a-757f-d3505fde9d6f",
-    "ts": "2026-12-15T15:39:53.159Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "a53f8967-c111-b72d-aeec-e55cc9021848",
-    "ts": "2026-12-15T15:38:40.096Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "21487e47-65ea-4863-72f1-ab043ce4335f",
-    "ts": "2026-12-15T15:37:48.100Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
   }
 ]
