@@ -1,5 +1,26 @@
 [
   {
+    "id": "ea6da83b-412a-2b77-ef5e-57c41cd471d7",
+    "ts": "2026-12-16T07:48:20.923Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "47aebdd2-ef56-2fb3-7c5f-3efd805ca75a",
+    "ts": "2026-12-16T07:47:18.365Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Dormir dans l'auto"
+  },
+  {
+    "id": "8a00bef7-3ff3-deb8-4722-36ec46f400a1",
+    "ts": "2026-12-16T07:46:23.387Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
     "id": "972efce3-c361-d0a8-9a6b-0956f47cc28f",
     "ts": "2026-12-16T07:43:57.512Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rouge Pompier",
     "title": "Jouets"
-  },
-  {
-    "id": "f5205cac-be60-fc57-ad69-cce2809f660f",
-    "ts": "2026-12-15T13:06:47.273Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "ab3c6ddf-579f-b01c-dfbb-2f2d2f01829c",
-    "ts": "2026-12-15T13:05:01.527Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "8c25d608-ee11-df6d-c7a2-0d8c69330cf7",
-    "ts": "2026-12-15T13:04:29.582Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
   }
 ]
