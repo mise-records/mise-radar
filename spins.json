@@ -1,5 +1,47 @@
 [
   {
+    "id": "2abaa2eb-02a6-9625-8fe0-165ffffae9d1",
+    "ts": "2026-12-16T12:59:33.452Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "b73411f5-53ed-5483-4321-10941d7c6d88",
+    "ts": "2026-12-16T12:59:23.084Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
+    "id": "d71cfe54-eebe-5c1b-756d-7ead21ca367e",
+    "ts": "2026-12-16T12:58:28.102Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le blues d'la metropole (ed. remixee) [1975]"
+  },
+  {
+    "id": "9f2f2e63-a50f-840d-9804-4cca456d368c",
+    "ts": "2026-12-16T12:57:20.073Z",
+    "ch": "influencefranco",
+    "artists": "Fléau Dicaprio",
+    "title": "Big Wop"
+  },
+  {
+    "id": "6c809386-e20e-4d42-6219-08bd3994c7fd",
+    "ts": "2026-12-16T12:56:01.459Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "ea46103e-bcc4-3463-9103-8802bb2730ef",
+    "ts": "2026-12-16T12:55:36.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "77f9ad57-f9f6-e178-008e-720b6e333f0e",
     "ts": "2026-12-16T12:54:12.680Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kethe Magane",
     "title": "Downtown"
-  },
-  {
-    "id": "a9ff96ec-ec93-8ef2-1013-11829582bf82",
-    "ts": "2026-12-15T18:18:10.356Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "1940f54d-a1af-6cb4-212d-031a9f05e589",
-    "ts": "2026-12-15T18:18:08.998Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Le Shack à Hector (2000)"
-  },
-  {
-    "id": "68305681-ac64-5924-b168-da65adfd42d6",
-    "ts": "2026-12-15T18:17:52.621Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "dad37950-5f7f-68d0-67ce-433e91564dd4",
-    "ts": "2026-12-15T18:15:04.222Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "7167920a-cbd7-c7f7-35f0-a76173773b05",
-    "ts": "2026-12-15T18:15:02.444Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "a0d55f2d-3b9b-b151-09fd-9334a88e394c",
-    "ts": "2026-12-15T18:14:10.914Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Hughes",
-    "title": "Dans la Peau (feat. Robby Krieger)"
   }
 ]
