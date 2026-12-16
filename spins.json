@@ -1,5 +1,33 @@
 [
   {
+    "id": "2cbfbf8c-f1f9-85c2-0328-8823306eabdc",
+    "ts": "2026-12-16T01:23:39.618Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "876baf89-21d1-c5be-34d5-b8eb62065b0d",
+    "ts": "2026-12-16T01:21:21.097Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "a05ca2e4-1908-4248-c2fb-8b2c20a7be1e",
+    "ts": "2026-12-16T01:21:04.713Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "3708172d-1091-b756-5d1d-b7e05cba5585",
+    "ts": "2026-12-16T01:20:31.814Z",
+    "ch": "attitudefranco",
+    "artists": "Larynx",
+    "title": "Chu tellement jeune"
+  },
+  {
     "id": "97a6ab03-0222-b023-ad31-9ffec58a4522",
     "ts": "2026-12-16T01:18:59.889Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Rau_Ze",
     "title": "La dérive"
-  },
-  {
-    "id": "1bc760f4-a077-4e62-31ff-9a7c09f1415d",
-    "ts": "2026-12-15T06:35:50.123Z",
-    "ch": "attitudefranco",
-    "artists": "PasMort",
-    "title": "Homme-rat"
-  },
-  {
-    "id": "6e9c9db1-1126-dd74-d3dc-37bc83241d1c",
-    "ts": "2026-12-15T06:35:35.351Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "9e09fef1-9667-ae1f-2aa0-61f1b69f0890",
-    "ts": "2026-12-15T06:33:34.319Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "de012856-1344-2a0a-c96c-c7215fafcef4",
-    "ts": "2026-12-15T06:32:08.831Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
   }
 ]
