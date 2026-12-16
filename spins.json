@@ -1,5 +1,19 @@
 [
   {
+    "id": "689a9bfe-1b08-3cc4-fdb4-9a44129dfab8",
+    "ts": "2026-12-16T06:51:02.701Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "a6622d95-9efa-d775-2cf1-95e01915c2e0",
+    "ts": "2026-12-16T06:50:46.739Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "d9c47dc9-878b-c988-4139-49ec1c5b70cb",
     "ts": "2026-12-16T06:49:44.989Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Pour toi"
-  },
-  {
-    "id": "8d19429f-f0d0-ba6b-b3a2-737ebe354758",
-    "ts": "2026-12-15T12:06:49.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "20d20f37-c7c6-5582-67c4-35a1ad22e2df",
-    "ts": "2026-12-15T12:06:26.619Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
   }
 ]
