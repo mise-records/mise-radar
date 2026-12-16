@@ -1,5 +1,40 @@
 [
   {
+    "id": "ad97ea00-f734-7f95-a252-26e6d9f97036",
+    "ts": "2026-12-16T08:30:25.514Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "cc17b91b-34f4-fbbd-2298-8492190bb1f8",
+    "ts": "2026-12-16T08:28:55.911Z",
+    "ch": "influencefranco",
+    "artists": "Luis Clavis",
+    "title": "Courtside"
+  },
+  {
+    "id": "b076d1d8-b5df-8e6c-d46c-304884a2b398",
+    "ts": "2026-12-16T08:26:48.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "ca098098-30af-272e-5846-119ae25278ed",
+    "ts": "2026-12-16T08:26:39.872Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "4d1d7046-a9bf-6aed-3d8d-a66c71e8e707",
+    "ts": "2026-12-16T08:25:53.917Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
     "id": "7b61d0b2-6d4c-1dea-68cf-1a920497b980",
     "ts": "2026-12-16T08:24:07.925Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zoey Daferuru",
     "title": "Danser autour du sapin vert"
-  },
-  {
-    "id": "d6078ffb-3678-9497-0622-2152b5c7c656",
-    "ts": "2026-12-15T13:47:52.568Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "a59af70b-28c7-eee7-5ca7-340666e99b1f",
-    "ts": "2026-12-15T13:45:52.714Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "797a489b-0f78-787b-96ea-b5cb27ab01a0",
-    "ts": "2026-12-15T13:45:20.233Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "f22cf148-a2b8-1796-1d57-e3d51e3ddea5",
-    "ts": "2026-12-15T13:44:39.220Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "9644d0c8-470c-def1-33be-f9ed6dd30c01",
-    "ts": "2026-12-15T13:42:41.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
   }
 ]
