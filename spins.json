@@ -1,5 +1,19 @@
 [
   {
+    "id": "97efdeff-41e3-4bd7-b076-42c750515d31",
+    "ts": "2026-12-16T11:39:38.111Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "61a984cd-5865-2b23-0174-f634b2acf24d",
+    "ts": "2026-12-16T11:39:28.268Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
     "id": "062255b4-bff3-5d02-ef35-d78394b9ecde",
     "ts": "2026-12-16T11:37:29.284Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vilain Pingouin",
     "title": "Le train (1990)"
-  },
-  {
-    "id": "1b941cf1-5ded-f375-ac54-8bc712256e63",
-    "ts": "2026-12-15T16:58:28.627Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Je cours plus vite que toi"
-  },
-  {
-    "id": "e20a9805-8a1b-5fca-2267-43bddbf64bbd",
-    "ts": "2026-12-15T16:57:44.960Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
   }
 ]
