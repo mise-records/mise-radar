@@ -1,5 +1,26 @@
 [
   {
+    "id": "cb2af74f-fe14-3550-b8a3-369950c3290a",
+    "ts": "2026-12-16T10:27:50.715Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Mentir (2007)"
+  },
+  {
+    "id": "1ee0c2e7-5034-01f8-94eb-3deecefb4620",
+    "ts": "2026-12-16T10:27:37.440Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Deux autres bieres (1978)"
+  },
+  {
+    "id": "744a6ae9-7587-dd1e-5b06-08594ac79049",
+    "ts": "2026-12-16T10:26:35.464Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
     "id": "4aa80bc8-167d-1231-c2df-3e227ba30e18",
     "ts": "2026-12-16T10:24:23.636Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "f85db54a-e2b9-a985-5a44-590fc5f9032e",
-    "ts": "2026-12-15T15:45:38.914Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "e0c2dbd1-a1d8-3e92-d813-433fec2c8ce9",
-    "ts": "2026-12-15T15:44:00.224Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "a7566760-94cf-31e6-6baa-45b65aa8eb93",
-    "ts": "2026-12-15T15:43:36.740Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
   }
 ]
