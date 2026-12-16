@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d1c171d-5d39-56bb-d84a-740554fd401a",
+    "ts": "2026-12-16T08:11:37.876Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "c33ae514-07ec-8c49-cc6b-bbb7ec1933b5",
+    "ts": "2026-12-16T08:11:02.976Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "L'amour existe encore (1991)"
+  },
+  {
+    "id": "3822b567-6532-9abc-a50b-8cec6aadf922",
+    "ts": "2026-12-16T08:11:00.358Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
     "id": "c5539ba2-3745-53ad-0da4-4ae8a56d3067",
     "ts": "2026-12-16T08:07:48.926Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "41a1eb91-cdb4-f406-2ad5-4e15a04fbc0a",
-    "ts": "2026-12-15T13:30:43.063Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "92fc89a7-ca8b-ab69-e2b2-c796f850bc40",
-    "ts": "2026-12-15T13:29:08.943Z",
-    "ch": "attitudefranco",
-    "artists": "Clémentine Weck",
-    "title": "Presque"
-  },
-  {
-    "id": "49d35de4-fe18-53cc-cd78-c56292c169ac",
-    "ts": "2026-12-15T13:28:51.874Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
   }
 ]
