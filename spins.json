@@ -1,5 +1,26 @@
 [
   {
+    "id": "7de20e72-34f6-7b82-eb3b-75c56c5b8feb",
+    "ts": "2026-12-16T01:42:25.007Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "L'Americaine"
+  },
+  {
+    "id": "04f6af97-6fe4-c5ab-e40e-5e5103a04ae5",
+    "ts": "2026-12-16T01:41:37.802Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "En berne (2002)"
+  },
+  {
+    "id": "9672e370-fae8-fbb6-c006-af0c33ffed22",
+    "ts": "2026-12-16T01:41:09.855Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Disco Serge"
+  },
+  {
     "id": "fb1a1334-52c1-81d9-0320-61a90ae64290",
     "ts": "2026-12-16T01:39:33.181Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Fievre",
     "title": "Ecofeministe"
-  },
-  {
-    "id": "068cff47-76d2-1369-ffb8-1f09c8ec634d",
-    "ts": "2026-12-15T06:54:46.151Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Vivant·e"
-  },
-  {
-    "id": "38df2768-7165-ab66-b3fc-afa69a97b04d",
-    "ts": "2026-12-15T06:53:42.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "1eca1406-b773-dd27-0581-d2257c951dfc",
-    "ts": "2026-12-15T06:52:25.053Z",
-    "ch": "attitudefranco",
-    "artists": "Fokyoushima",
-    "title": "Comment ca coute"
   }
 ]
