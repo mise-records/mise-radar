@@ -1,5 +1,47 @@
 [
   {
+    "id": "c5539ba2-3745-53ad-0da4-4ae8a56d3067",
+    "ts": "2026-12-16T08:07:48.926Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "2968b661-0296-d7b4-de81-fce2f3b868ad",
+    "ts": "2026-12-16T08:07:01.997Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un voyou (1987)"
+  },
+  {
+    "id": "4da5c3f2-9227-91a8-f9ec-4bca6b6d5468",
+    "ts": "2026-12-16T08:05:38.757Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "d68dc14d-4bb2-c434-4b52-45a6c0daf511",
+    "ts": "2026-12-16T08:05:37.487Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "d4f57de9-8e8d-4709-8006-3511c64b1c11",
+    "ts": "2026-12-16T08:04:24.513Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "ea8d33a9-4e24-1f72-2492-383ccee1cbfe",
+    "ts": "2026-12-16T08:04:22.430Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
     "id": "b328fcca-9b0d-6fad-33ea-14e698f7e241",
     "ts": "2026-12-16T08:01:29.097Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louise Attaque",
     "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "0e79941c-119f-7f2f-a2aa-fe1745915f67",
-    "ts": "2026-12-15T13:27:44.848Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
-  },
-  {
-    "id": "3607e5aa-dc5d-e897-53fa-65d027b5c3bd",
-    "ts": "2026-12-15T13:25:27.550Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Sais-tu vraiment qui tu es"
-  },
-  {
-    "id": "c4887d2f-fc9c-1ba8-a0d5-2cdc0f5a672e",
-    "ts": "2026-12-15T13:25:04.833Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
-  },
-  {
-    "id": "4dcbb1ac-97bf-e81f-aeba-adeeeddd4b1b",
-    "ts": "2026-12-15T13:24:20.236Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "1d3259d2-cf35-889f-c3ca-edc9e0e5e604",
-    "ts": "2026-12-15T13:22:01.649Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "5996daf4-a762-967e-e08d-92b444b939e3",
-    "ts": "2026-12-15T13:21:41.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
   }
 ]
