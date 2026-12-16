@@ -1,5 +1,33 @@
 [
   {
+    "id": "caf628ec-b78b-6825-7fc4-344f96a747d3",
+    "ts": "2026-12-16T13:24:12.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "05ed355b-4695-761a-0a42-67a2fc302fcb",
+    "ts": "2026-12-16T13:22:20.489Z",
+    "ch": "attitudefranco",
+    "artists": "Manon Lisa",
+    "title": "Seules Ensemble (Mistral Gagnant)"
+  },
+  {
+    "id": "168d98dd-cb6a-d854-2df0-d8d295c49b91",
+    "ts": "2026-12-16T13:21:40.248Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "50caf5f3-615c-5b7a-4d4b-45e40d443f98",
+    "ts": "2026-12-16T13:21:12.300Z",
+    "ch": "lestubesfranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
     "id": "afe8df0a-5e82-9300-4d89-ecb0fefd964f",
     "ts": "2026-12-16T13:19:15.131Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jerome 50",
     "title": "Tokebakicitte"
-  },
-  {
-    "id": "927e539b-071f-0dd8-bbe0-185f996d3241",
-    "ts": "2026-12-15T18:43:15.295Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "f1186f23-5b8b-e80d-021f-acb81d5e1225",
-    "ts": "2026-12-15T18:42:38.697Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "33e28b3a-a907-628f-32b1-a260c7216a96",
-    "ts": "2026-12-15T18:40:56.855Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "J'aime les filles (1967)"
-  },
-  {
-    "id": "e272c4e8-6d11-7225-0b37-34cc1ba130f5",
-    "ts": "2026-12-15T18:40:27.778Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
   }
 ]
