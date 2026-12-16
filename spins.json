@@ -1,5 +1,47 @@
 [
   {
+    "id": "fbe04bdf-b14c-c077-23a8-3fe71a140716",
+    "ts": "2026-12-16T03:03:24.284Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "d2861cb8-1704-1fbc-1f09-4a407b0fbc54",
+    "ts": "2026-12-16T03:02:58.447Z",
+    "ch": "influencefranco",
+    "artists": "CEA",
+    "title": "C'est ça le fun!?"
+  },
+  {
+    "id": "c70145ae-a3dd-8ff1-37ed-548885802195",
+    "ts": "2026-12-16T03:02:53.949Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Fais attention"
+  },
+  {
+    "id": "b5953eda-2a18-8b5e-a4e6-8d2f6158900b",
+    "ts": "2026-12-16T03:00:24.882Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "695468c5-3d19-9206-db32-c443c25a18a9",
+    "ts": "2026-12-16T03:00:15.981Z",
+    "ch": "attitudefranco",
+    "artists": "Douance",
+    "title": "J'attends"
+  },
+  {
+    "id": "f85953c3-d575-1345-ec2b-1406a1e05fc3",
+    "ts": "2026-12-16T02:59:50.073Z",
+    "ch": "influencefranco",
+    "artists": "MCM",
+    "title": "Relève-moi"
+  },
+  {
     "id": "72122d1d-1a6a-7d74-beb2-8e6e8546b1e3",
     "ts": "2026-12-16T02:56:45.829Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "c5addce8-2054-f09e-6636-c0c9d99f0918",
-    "ts": "2026-12-15T08:16:53.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "38c02f89-d432-f5ea-c8a2-462bf831efc1",
-    "ts": "2026-12-15T08:15:20.887Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Decennie (feat. White-B)"
-  },
-  {
-    "id": "d65b7c14-e4c9-7843-f82c-bddefc078cbd",
-    "ts": "2026-12-15T08:14:32.646Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "483265e2-5db6-cdd6-b2f5-9ce905f7598e",
-    "ts": "2026-12-15T08:12:52.108Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "2a8922af-e673-2c3f-d6dd-e7c69e8a7fea",
-    "ts": "2026-12-15T08:12:37.867Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "f09799ba-ee8c-ff2e-e70d-3e2a577d618f",
-    "ts": "2026-12-15T08:12:15.023Z",
-    "ch": "influencefranco",
-    "artists": "Thx4Crying, Yoa & Safia Nolin",
-    "title": "Bizarre"
   }
 ]
