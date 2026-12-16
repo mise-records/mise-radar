@@ -1,5 +1,40 @@
 [
   {
+    "id": "bc449abc-a133-02da-1c12-e6a72832c6a5",
+    "ts": "2026-12-16T23:48:32.510Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "4306338f-eca0-4dc5-604f-ecda0ce02670",
+    "ts": "2026-12-16T23:46:55.824Z",
+    "ch": "attitudefranco",
+    "artists": "Sam Sauvage",
+    "title": "La Fin Du Monde"
+  },
+  {
+    "id": "5ebf7bd3-020a-b810-2841-0ee044e938b7",
+    "ts": "2026-12-16T23:46:46.843Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "2686461f-0593-37f8-1b76-909eddaefb37",
+    "ts": "2026-12-16T23:45:34.554Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "01faefd5-a31d-b742-515d-d54aab629a1c",
+    "ts": "2026-12-16T23:44:07.154Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
     "id": "5278a482-1fff-34e8-0fc2-0a83a8307c50",
     "ts": "2026-12-16T23:42:59.868Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grosse Montagne",
     "title": "Retombe"
-  },
-  {
-    "id": "3bf87293-982b-78fa-7a4c-c5df2da03fc9",
-    "ts": "2026-12-16T05:01:14.272Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "26beb19d-f032-eb66-e7f8-96bb408cfe8b",
-    "ts": "2026-12-16T05:00:36.269Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "5e7fa558-3014-3f6f-b5fd-275b77d62cc0",
-    "ts": "2026-12-16T05:00:03.328Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Leclerc",
-    "title": "Neuf point cinq"
-  },
-  {
-    "id": "918f6fcd-e1c2-663d-7ffa-af33a2f28ea5",
-    "ts": "2026-12-16T05:00:01.207Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "2c99bd66-5c99-80c5-120a-cd31752ad0c5",
-    "ts": "2026-12-16T04:57:05.074Z",
-    "ch": "lestubesfranco",
-    "artists": "Indila",
-    "title": "Derniere danse (2013)"
   }
 ]
