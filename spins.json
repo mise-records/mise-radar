@@ -1,5 +1,26 @@
 [
   {
+    "id": "30cc2d22-cd70-a0b7-7663-cf54d28ebbe7",
+    "ts": "2026-12-16T13:14:02.759Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "ff4c7b4b-ac65-6cce-52e6-1cc5f95b5030",
+    "ts": "2026-12-16T13:13:36.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "0b87602a-22d4-548a-619d-342771e9ea1d",
+    "ts": "2026-12-16T13:13:22.970Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
     "id": "f4123d9b-2a28-01af-2a46-a4ec856d10ab",
     "ts": "2026-12-16T13:10:18.664Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "99659283-372f-278d-c56a-f6c0800d2e82",
-    "ts": "2026-12-15T18:33:13.655Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "e3bcebfb-b4cb-8a0a-96a8-4f9f9e0e2046",
-    "ts": "2026-12-15T18:32:41.079Z",
-    "ch": "influencefranco",
-    "artists": "THA DUNDUNZ INFAMOUS",
-    "title": "Navette"
-  },
-  {
-    "id": "76edc466-955e-36dc-6fbb-49db29ec03ae",
-    "ts": "2026-12-15T18:31:54.284Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
   }
 ]
