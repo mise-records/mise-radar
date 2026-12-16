@@ -1,5 +1,54 @@
 [
   {
+    "id": "a5c820f1-23df-270f-1c53-0026e9decdbb",
+    "ts": "2026-12-16T01:10:00.685Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "af4aeaa4-99f6-49e9-c042-9627704b77fa",
+    "ts": "2026-12-16T01:09:27.110Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "db0ccb78-b55d-a0c4-b4fa-39c88f514199",
+    "ts": "2026-12-16T01:07:28.327Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "73d5ce7e-b4a5-83c6-94f1-64a954bfbf0e",
+    "ts": "2026-12-16T01:07:17.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "1033c5c0-ec4a-9bdd-727d-edfb1e9cae91",
+    "ts": "2026-12-16T01:06:20.435Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "c2552817-17dc-22fb-228a-ba50dc009183",
+    "ts": "2026-12-16T01:04:51.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "e5236746-762f-a1a7-e7e9-6fb5683757aa",
+    "ts": "2026-12-16T01:04:38.391Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
     "id": "329a272a-b521-41a4-62f5-6e6673e4f005",
     "ts": "2026-12-16T01:03:07.998Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sandrine Marin, Komedza & Ryan Payne",
     "title": "Elegie"
-  },
-  {
-    "id": "fb9ea467-219b-4002-af11-596b7a7d1664",
-    "ts": "2026-12-15T06:22:55.851Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Juste comme ca"
-  },
-  {
-    "id": "00da2df9-30f7-a0ef-50df-9307de4712bd",
-    "ts": "2026-12-15T06:22:17.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "fb5b9a84-5176-00e3-7944-8d9860db5121",
-    "ts": "2026-12-15T06:20:48.645Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "df2901b9-0103-4126-0728-832b4b438c8e",
-    "ts": "2026-12-15T06:19:03.421Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "202e7eeb-4a3f-0578-bd8c-b33c4b17f252",
-    "ts": "2026-12-15T06:18:52.424Z",
-    "ch": "attitudefranco",
-    "artists": "Aston Villa",
-    "title": "Raisonne (1997)"
-  },
-  {
-    "id": "12eae6a6-72c6-ebe8-1fa0-9af0730d9c8d",
-    "ts": "2026-12-15T06:18:10.134Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Le Monde Est Fou"
-  },
-  {
-    "id": "ea16ac68-d1a4-1faf-b69f-79dc16abfdab",
-    "ts": "2026-12-15T06:15:49.029Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "On ne prête qu'aux riches"
   }
 ]
