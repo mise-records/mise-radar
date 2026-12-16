@@ -1,5 +1,47 @@
 [
   {
+    "id": "c3c47617-7734-7208-03f1-1bc661fcba2b",
+    "ts": "2026-12-16T11:14:52.432Z",
+    "ch": "attitudefranco",
+    "artists": "Céline Dion",
+    "title": "S'il suffisait d'aimer (1998)"
+  },
+  {
+    "id": "2333bf81-416d-e846-ac13-d8f881c96bb0",
+    "ts": "2026-12-16T11:13:48.004Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "9f88c3f7-2fe5-146a-c9a2-ee064bc96625",
+    "ts": "2026-12-16T11:12:57.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "J'lache pas (1981)"
+  },
+  {
+    "id": "c2936334-a944-8859-61fe-fd4ddf102198",
+    "ts": "2026-12-16T11:11:40.180Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "2b58c2e7-a1f3-ddae-d9d5-22582b989877",
+    "ts": "2026-12-16T11:10:25.380Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1980)"
+  },
+  {
+    "id": "4239b2fd-f02d-0ab4-6b26-b4b88f68c716",
+    "ts": "2026-12-16T11:09:53.608Z",
+    "ch": "lestubesfranco",
+    "artists": "TIBZ",
+    "title": "Nation"
+  },
+  {
     "id": "965eb731-1869-4a6f-f9fe-3e1596143400",
     "ts": "2026-12-16T11:07:33.759Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chats Sauvages",
     "title": "Marjo a propos de"
-  },
-  {
-    "id": "4b12d687-5284-5cb8-fa7f-44e64bcbeef8",
-    "ts": "2026-12-15T16:35:04.171Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "0f2dff88-1cc2-bf62-e170-518880fec62b",
-    "ts": "2026-12-15T16:34:03.731Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "644bb782-d721-9b48-a509-9de0ebbc2678",
-    "ts": "2026-12-15T16:31:25.205Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "e1f50982-d7d3-9e10-13db-83962b8c6f47",
-    "ts": "2026-12-15T16:29:33.251Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Scotch (2004)"
-  },
-  {
-    "id": "d3258aaa-ccb0-7204-4b08-9353381b0b35",
-    "ts": "2026-12-15T16:28:43.114Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "0764d66b-74e8-2803-95d2-71fc12ec3d44",
-    "ts": "2026-12-15T16:28:19.965Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
   }
 ]
