@@ -1,5 +1,47 @@
 [
   {
+    "id": "f62791d3-7622-764c-7dea-77e491d5637f",
+    "ts": "2026-12-16T06:59:38.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "3b944c16-6b67-8c8b-b153-5b19b1ecf28a",
+    "ts": "2026-12-16T06:58:25.688Z",
+    "ch": "attitudefranco",
+    "artists": "Tcheu Misère",
+    "title": "Sawdust sur mes hardes"
+  },
+  {
+    "id": "2d6d29ba-5c77-5887-2a82-fa93c1e2a6f8",
+    "ts": "2026-12-16T06:58:20.294Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "KIA RIO"
+  },
+  {
+    "id": "a29911b9-0708-cea9-97b6-2e69dd8d6bff",
+    "ts": "2026-12-16T06:55:39.910Z",
+    "ch": "attitudefranco",
+    "artists": "Remi Chasse",
+    "title": "Phenomene Pheromonal"
+  },
+  {
+    "id": "9da6fa5c-0cfa-f5d9-9b5c-3ae8974c717a",
+    "ts": "2026-12-16T06:54:45.622Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "Le monstre"
+  },
+  {
+    "id": "21a5c4f7-57ca-f87c-4cc8-2707f88a508f",
+    "ts": "2026-12-16T06:54:33.709Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
     "id": "45c0ff0c-9ae8-2ac8-b877-9821eadde586",
     "ts": "2026-12-16T06:52:20.917Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "89e7f03a-68c0-ee0c-c01e-20b745b0dfb4",
-    "ts": "2026-12-15T12:15:14.259Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "1ec5e2f9-45c0-8daf-0e6d-59c642ae16d7",
-    "ts": "2026-12-15T12:14:00.847Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
-  },
-  {
-    "id": "dcbe993b-71d5-35ba-f27d-3a7e3f2da85d",
-    "ts": "2026-12-15T12:13:17.617Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "9420be86-9c70-c231-45f2-7a26187de338",
-    "ts": "2026-12-15T12:12:14.284Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "d615a515-e82f-2e6f-de0d-ac164b10f40b",
-    "ts": "2026-12-15T12:09:58.606Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "a44210d7-7844-29bf-b0f7-ef431a9f8f15",
-    "ts": "2026-12-15T12:09:44.836Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Mademoiselle Anne (1990)"
   }
 ]
