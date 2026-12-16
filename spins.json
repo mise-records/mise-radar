@@ -1,5 +1,54 @@
 [
   {
+    "id": "ec63bc58-c70c-1a62-29fb-312d4d8c132b",
+    "ts": "2026-12-16T05:04:56.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "J'aime les filles (1967)"
+  },
+  {
+    "id": "2c407ca6-4b69-9fe9-e8cc-949127ddd3e4",
+    "ts": "2026-12-16T05:04:31.006Z",
+    "ch": "influencefranco",
+    "artists": "Christine And The Queens",
+    "title": "Doesn't Matter (voleur de soleil)"
+  },
+  {
+    "id": "0c810d7a-5551-1097-282a-2f7f165c7337",
+    "ts": "2026-12-16T05:03:08.592Z",
+    "ch": "attitudefranco",
+    "artists": "Grosse Montagne",
+    "title": "Retombe"
+  },
+  {
+    "id": "3bf87293-982b-78fa-7a4c-c5df2da03fc9",
+    "ts": "2026-12-16T05:01:14.272Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "26beb19d-f032-eb66-e7f8-96bb408cfe8b",
+    "ts": "2026-12-16T05:00:36.269Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "5e7fa558-3014-3f6f-b5fd-275b77d62cc0",
+    "ts": "2026-12-16T05:00:03.328Z",
+    "ch": "attitudefranco",
+    "artists": "Guillaume Leclerc",
+    "title": "Neuf point cinq"
+  },
+  {
+    "id": "918f6fcd-e1c2-663d-7ffa-af33a2f28ea5",
+    "ts": "2026-12-16T05:00:01.207Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
     "id": "2c99bd66-5c99-80c5-120a-cd31752ad0c5",
     "ts": "2026-12-16T04:57:05.074Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "5968a9ad-bf9f-2224-aae9-12a236c1485c",
-    "ts": "2026-12-15T10:14:44.061Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
-  },
-  {
-    "id": "481182b8-ed67-fcf3-de4b-3e8e6bc52455",
-    "ts": "2026-12-15T10:11:38.891Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "ca867ebf-fb4a-1f7b-a0dc-1c3cd1545716",
-    "ts": "2026-12-15T10:11:12.051Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le geant beaupre (1974)"
-  },
-  {
-    "id": "cac89bb2-ac2b-8dfd-d412-21af09637209",
-    "ts": "2026-12-15T10:10:37.586Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Silence on danse (1988)"
-  },
-  {
-    "id": "eaf70261-5613-52f4-9174-a0ed3cd8a02e",
-    "ts": "2026-12-15T10:09:03.789Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "c81e9209-6e26-90c2-ec11-8d579e86ec98",
-    "ts": "2026-12-15T10:07:10.181Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "fb99c947-37f4-2c7b-9644-96b71238c653",
-    "ts": "2026-12-15T10:06:39.355Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
   }
 ]
