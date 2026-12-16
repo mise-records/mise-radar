@@ -1,5 +1,33 @@
 [
   {
+    "id": "3b58a3e9-6f13-b1ba-1d5d-42c22f63b4dc",
+    "ts": "2026-12-16T10:08:16.260Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "db6fe5b8-de51-e51a-ab71-2585245de43f",
+    "ts": "2026-12-16T10:08:09.286Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "faa94cbc-c40b-52e5-0bdf-175a394dd2f3",
+    "ts": "2026-12-16T10:07:10.508Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Les ferrofluides fleurs"
+  },
+  {
+    "id": "644b848b-86b2-52c4-196c-81fc9c29972d",
+    "ts": "2026-12-16T10:05:43.307Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Attends-moi Ti-gars (1958)"
+  },
+  {
     "id": "02cb1928-c631-9672-8e28-e1e8d03c95e3",
     "ts": "2026-12-16T10:04:50.929Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "e846e2de-686b-3b03-0068-ac657c23dbf5",
-    "ts": "2026-12-15T15:27:49.459Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "79ff6dea-445e-122d-f70b-8dacce2a208f",
-    "ts": "2026-12-15T15:27:24.324Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "54ac1b11-6a7a-faf8-52d2-4a17e84b1bed",
-    "ts": "2026-12-15T15:25:09.163Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lachance & Emile Bourgeault",
-    "title": "Astronaute (Deluxe)"
-  },
-  {
-    "id": "041bd45b-bd55-7571-6a8b-ae4eb8cf9652",
-    "ts": "2026-12-15T15:25:05.388Z",
-    "ch": "lestubesfranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
