@@ -1,5 +1,26 @@
 [
   {
+    "id": "aa43af01-585d-3d3f-3336-444833ef261e",
+    "ts": "2026-12-16T03:46:55.946Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Apero (VF)"
+  },
+  {
+    "id": "a5869e5b-568c-f470-036f-95fa15badf59",
+    "ts": "2026-12-16T03:46:30.524Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "f4ef62f0-ca7e-ca2e-430b-0e25164bf6ff",
+    "ts": "2026-12-16T03:45:33.861Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Au gre des saisons (2006)"
+  },
+  {
     "id": "5b8efb37-8876-5d59-0686-40846c2f509d",
     "ts": "2026-12-16T03:43:56.468Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dubmatique",
     "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "7101bb55-2a88-9f50-3532-ef7499f40a12",
-    "ts": "2026-12-15T08:59:38.637Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "a40bbe37-a522-73dd-718d-89a79bbf16df",
-    "ts": "2026-12-15T08:58:08.064Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Blabla"
-  },
-  {
-    "id": "b6344e06-4692-6e99-7fc3-e1e173ec64bc",
-    "ts": "2026-12-15T08:57:23.323Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
   }
 ]
