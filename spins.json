@@ -1,5 +1,47 @@
 [
   {
+    "id": "af36dfa2-278b-08b1-1abc-856e9e9a693c",
+    "ts": "2026-12-16T05:48:54.813Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "9f216a73-e4be-caf6-8e71-9f6786d11070",
+    "ts": "2026-12-16T05:48:53.719Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Fontaine",
+    "title": "Conne (1995)"
+  },
+  {
+    "id": "2c959dcd-43eb-4b96-96a4-b33779ab7589",
+    "ts": "2026-12-16T05:47:34.757Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "2bed9f0b-bbd9-c174-2833-5f819b80ceb1",
+    "ts": "2026-12-16T05:46:32.526Z",
+    "ch": "attitudefranco",
+    "artists": "Interdit les chiens",
+    "title": "ABC No Rio"
+  },
+  {
+    "id": "7eb30f31-59c0-c189-7ae5-d47910a65595",
+    "ts": "2026-12-16T05:44:57.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "e4709433-0618-ca02-5139-abf0d4c62d4e",
+    "ts": "2026-12-16T05:44:14.695Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
     "id": "28e84c7d-7337-9528-9ac0-be7c89c6af16",
     "ts": "2026-12-16T05:43:10.067Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shah Frank & Zarion Uti",
     "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "86a8183b-eb39-1098-f5f7-82764123e200",
-    "ts": "2026-12-15T11:01:40.156Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
-  },
-  {
-    "id": "a6b62398-cac8-5cbf-b654-26e28d2004ef",
-    "ts": "2026-12-15T11:00:43.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "27c0b1f6-0eef-546b-2f3c-214ef752b196",
-    "ts": "2026-12-15T10:59:58.980Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "67faafb7-91b5-f779-fe91-864e91dafded",
-    "ts": "2026-12-15T10:59:25.819Z",
-    "ch": "influencefranco",
-    "artists": "Milli & Bob",
-    "title": "My Little Drum"
-  },
-  {
-    "id": "199b93a0-00c9-4e4a-f68a-1be578357e5a",
-    "ts": "2026-12-15T10:57:04.595Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "6f8c2e00-a92e-4c53-dabf-209c3a4cb1d0",
-    "ts": "2026-12-15T10:56:45.741Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
   }
 ]
