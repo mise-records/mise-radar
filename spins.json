@@ -1,5 +1,33 @@
 [
   {
+    "id": "9d9c22fb-8df8-2f00-661a-31ebb1834753",
+    "ts": "2026-12-16T16:48:39.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "3b4658f5-fecd-2603-61e1-3d57f69c9aaa",
+    "ts": "2026-12-16T16:46:49.050Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "6fe94865-e767-6438-f420-445e5fab5fae",
+    "ts": "2026-12-16T16:46:33.432Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "3f841a4b-2a06-fd4d-e3fc-5f5a3fcd6618",
+    "ts": "2026-12-16T16:45:48.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
     "id": "e4e3410f-325a-f0ff-5b4c-68579dd23592",
     "ts": "2026-12-16T16:43:42.752Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Okoume",
     "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "bb0ba8f9-8be8-8009-24e2-b3a42e6a8cbb",
-    "ts": "2026-12-15T22:03:21.799Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Les anges dans nos campagnes"
-  },
-  {
-    "id": "91d29929-0747-55b3-e074-f5c1b09a39ef",
-    "ts": "2026-12-15T22:03:04.157Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "83fe3f01-ad68-07a5-2460-f9f98ffedc18",
-    "ts": "2026-12-15T22:00:25.196Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "06b361ac-fd61-cb0a-9878-84f8f4d337bc",
-    "ts": "2026-12-15T21:59:35.285Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
   }
 ]
