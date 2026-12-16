@@ -1,5 +1,40 @@
 [
   {
+    "id": "5be78493-1797-e9b9-db48-99412c6adb3a",
+    "ts": "2026-12-16T10:13:56.436Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "dd7c75c1-daa2-7559-e8be-3fd93ffa6683",
+    "ts": "2026-12-16T10:13:23.767Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "08a373cf-26eb-e8c3-35d6-e029b2a88662",
+    "ts": "2026-12-16T10:12:39.573Z",
+    "ch": "lestubesfranco",
+    "artists": "Lucien Francoeur",
+    "title": "Le rap a Billy (1983)"
+  },
+  {
+    "id": "1bfed107-db9c-648c-188d-038a6579cd38",
+    "ts": "2026-12-16T10:11:46.357Z",
+    "ch": "influencefranco",
+    "artists": "La Bronze",
+    "title": "L'amour enterre vivant"
+  },
+  {
+    "id": "f67356cc-6e5e-8928-9f7f-7603015a43bc",
+    "ts": "2026-12-16T10:09:47.706Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Costume de bain"
+  },
+  {
     "id": "3b58a3e9-6f13-b1ba-1d5d-42c22f63b4dc",
     "ts": "2026-12-16T10:08:16.260Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Camping Lagon",
     "title": "Au Pire"
-  },
-  {
-    "id": "949b5ff1-ee38-24f0-ab0e-2872e8ee29ed",
-    "ts": "2026-12-15T15:32:18.368Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "b7e411a3-8baf-3f46-c166-d3ce4eda023b",
-    "ts": "2026-12-15T15:32:12.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
-  },
-  {
-    "id": "89e95375-8143-c1b4-cc47-ff3ab7158ff0",
-    "ts": "2026-12-15T15:30:56.965Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Coppée",
-    "title": "Le petit pain au chocolat"
-  },
-  {
-    "id": "09e0684d-6b99-1bfa-a401-a475a3bfc503",
-    "ts": "2026-12-15T15:29:44.322Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "6e9f8b30-db55-038c-0967-dc185ecd10d6",
-    "ts": "2026-12-15T15:29:02.889Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
