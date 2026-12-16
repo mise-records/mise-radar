@@ -1,5 +1,33 @@
 [
   {
+    "id": "7a2951de-815c-c8cf-c4d8-1a1b089cd80a",
+    "ts": "2026-12-16T11:23:26.905Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "36786b4f-1aec-615f-4ec2-154090948d81",
+    "ts": "2026-12-16T11:21:42.329Z",
+    "ch": "attitudefranco",
+    "artists": "Orloge Simard",
+    "title": "L'oiseau (Live)"
+  },
+  {
+    "id": "6d937a69-06ff-4b17-a5c5-074d4a01e677",
+    "ts": "2026-12-16T11:21:35.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "18bc9a2d-95f3-d081-4033-eb803a1b5783",
+    "ts": "2026-12-16T11:20:24.191Z",
+    "ch": "influencefranco",
+    "artists": "jgamalielz, Greezy",
+    "title": "Vaisseau"
+  },
+  {
     "id": "430be59e-e201-a86e-b791-fddbdf199a4e",
     "ts": "2026-12-16T11:18:21.686Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "0c424902-d9c0-bfa5-a930-7e2de4f8d271",
-    "ts": "2026-12-15T16:42:31.497Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "174920e0-7445-33ff-7a1d-fbd04a313897",
-    "ts": "2026-12-15T16:40:51.667Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "d5092437-0242-f361-d22c-47ec323af5b3",
-    "ts": "2026-12-15T16:40:03.290Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "b5393cc2-04b0-b232-dc66-fe4c11839bcb",
-    "ts": "2026-12-15T16:38:51.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
   }
 ]
