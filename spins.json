@@ -1,5 +1,26 @@
 [
   {
+    "id": "758269b6-239c-b3db-0f92-2398299b3858",
+    "ts": "2026-12-16T13:39:56.421Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "d11c6abb-6ca0-cef6-4c38-c5d4bf3b9fa6",
+    "ts": "2026-12-16T13:38:46.314Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "8e82f1a5-cd7c-6a98-41d4-7ae0102f19f2",
+    "ts": "2026-12-16T13:38:42.293Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
     "id": "dad0884d-931c-12bc-fb73-4e01c1927030",
     "ts": "2026-12-16T13:36:02.736Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "eea823c3-eaf4-6f77-400c-62fdbe90199e",
-    "ts": "2026-12-15T19:00:06.992Z",
-    "ch": "attitudefranco",
-    "artists": "Oli Féra",
-    "title": "Pick-up truck"
-  },
-  {
-    "id": "21f7482b-1484-0f99-5596-060d4763bba4",
-    "ts": "2026-12-15T18:57:42.937Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "a99f1699-4ca3-a626-b99b-ce9e719381ef",
-    "ts": "2026-12-15T18:57:21.378Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
