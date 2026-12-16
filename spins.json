@@ -1,5 +1,26 @@
 [
   {
+    "id": "e1e2b359-2769-844b-6de5-a5c590da02d6",
+    "ts": "2026-12-16T04:48:23.305Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "1000 coeurs debout"
+  },
+  {
+    "id": "96c7ec2e-443d-30f7-b8a3-19a1c07d0db6",
+    "ts": "2026-12-16T04:46:57.336Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "a40e012a-d7ae-c5fc-7f1f-43c1bb355127",
+    "ts": "2026-12-16T04:46:47.835Z",
+    "ch": "influencefranco",
+    "artists": "Eman",
+    "title": "MIROIR"
+  },
+  {
     "id": "a002e88a-d9d1-4360-16d9-8ad199258f0f",
     "ts": "2026-12-16T04:44:38.764Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Trans-X",
     "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "33d92902-e477-ffc2-0327-fa3fb5d140fe",
-    "ts": "2026-12-15T09:56:05.194Z",
-    "ch": "attitudefranco",
-    "artists": "Limonade",
-    "title": "Polyrythmo"
-  },
-  {
-    "id": "711bd65f-55a1-333e-7893-7704e1a12b41",
-    "ts": "2026-12-15T09:55:57.908Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Gold",
-    "title": "C'est qui la boss"
-  },
-  {
-    "id": "bc9879e1-b9cd-a6a7-6a0d-b2f79366feee",
-    "ts": "2026-12-15T09:53:51.745Z",
-    "ch": "attitudefranco",
-    "artists": "A.Roy, T. Larose, L-A. Cassidy",
-    "title": "Le Roy, La Rose Et Lou[p]"
   }
 ]
