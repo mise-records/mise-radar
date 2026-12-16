@@ -1,5 +1,40 @@
 [
   {
+    "id": "51b7aec8-e508-6465-d504-605f5079215b",
+    "ts": "2026-12-16T00:19:56.230Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "27a31d53-5e1b-ebaf-883d-d28f37c8d164",
+    "ts": "2026-12-16T00:17:44.657Z",
+    "ch": "attitudefranco",
+    "artists": "Talk",
+    "title": "La Ziguezon"
+  },
+  {
+    "id": "45f584db-c6ce-0da2-3081-cd9c3c83a383",
+    "ts": "2026-12-16T00:16:56.515Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "e6dfa4ed-5ea4-0277-e893-bd4f2f6d87a6",
+    "ts": "2026-12-16T00:14:32.873Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "1b77d716-1dfd-ece6-dae8-c0b3053d44d9",
+    "ts": "2026-12-16T00:14:12.834Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
     "id": "76243238-a4dc-e9dd-b9b9-f91568963e54",
     "ts": "2026-12-16T00:13:23.614Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "dad32782-7386-3828-f2df-42561e84ea6f",
-    "ts": "2026-12-15T05:31:51.262Z",
-    "ch": "attitudefranco",
-    "artists": "RIPÉ",
-    "title": "J'veux sniffer d'la colle maintenant"
-  },
-  {
-    "id": "b94929c1-685f-567a-f54d-130c5218448d",
-    "ts": "2026-12-15T05:29:58.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "06aa8556-71ac-dee5-78b6-7f142885ee22",
-    "ts": "2026-12-15T05:28:55.311Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "14ae2558-c413-abaf-610a-deca41202b6b",
-    "ts": "2026-12-15T05:28:05.310Z",
-    "ch": "attitudefranco",
-    "artists": "Autre Part",
-    "title": "La machine"
-  },
-  {
-    "id": "a048f067-5d0b-acc1-61dd-5576ee74c193",
-    "ts": "2026-12-15T05:26:23.762Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
   }
 ]
