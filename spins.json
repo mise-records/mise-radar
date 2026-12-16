@@ -1,5 +1,26 @@
 [
   {
+    "id": "04c27fdc-cca7-7164-8039-b6955ad22fd8",
+    "ts": "2026-12-16T13:43:51.827Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "1044fe6d-869c-d4ff-d893-d12cb62d24eb",
+    "ts": "2026-12-16T13:41:40.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "c6db3896-cdb4-c281-637c-d7d678f81473",
+    "ts": "2026-12-16T13:41:07.930Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
     "id": "758269b6-239c-b3db-0f92-2398299b3858",
     "ts": "2026-12-16T13:39:56.421Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les soeurs Boulay",
     "title": "Mappemonde"
-  },
-  {
-    "id": "9c6f1bf3-840e-ef95-7431-4631b2cd4a8a",
-    "ts": "2026-12-15T19:03:10.374Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "4e02913a-0b0b-f6dd-db8b-568549e02ca5",
-    "ts": "2026-12-15T19:00:50.282Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Million"
-  },
-  {
-    "id": "3d412065-14f8-fdd9-e5ab-cd4e63a2bbd4",
-    "ts": "2026-12-15T19:00:30.093Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
   }
 ]
