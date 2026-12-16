@@ -1,5 +1,26 @@
 [
   {
+    "id": "ca1a733d-30ae-69c9-5de1-01ff98efc2b5",
+    "ts": "2026-12-16T05:27:33.510Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "82ca7edd-336d-b8ba-7e1b-3e380b493713",
+    "ts": "2026-12-16T05:27:08.515Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "b39388e4-ad30-08b7-93eb-2e88572ed361",
+    "ts": "2026-12-16T05:26:41.252Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "1d85ab93-c8c4-ab86-a525-c3694908ec82",
     "ts": "2026-12-16T05:23:58.107Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lova",
     "title": "Money Up (feat. Imposs)"
-  },
-  {
-    "id": "aa736f88-043b-e8a9-7ff1-b5edf44b7aa2",
-    "ts": "2026-12-15T10:38:58.467Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "21e10817-d1c3-4130-bbd6-d9a18cd572c7",
-    "ts": "2026-12-15T10:37:54.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "4e795fde-e937-1768-afb8-634b2291ad2a",
-    "ts": "2026-12-15T10:37:17.714Z",
-    "ch": "influencefranco",
-    "artists": "Souldia",
-    "title": "Valentina"
   }
 ]
