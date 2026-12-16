@@ -1,5 +1,47 @@
 [
   {
+    "id": "0a9d9053-844f-c104-45cd-0a05557b38cd",
+    "ts": "2026-12-16T09:53:03.988Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
+    "id": "d03ea420-e16d-ad64-8723-c71f4dacd459",
+    "ts": "2026-12-16T09:53:01.547Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "a8ed4b57-14d1-cc88-a76a-d5dfcdf23f55",
+    "ts": "2026-12-16T09:52:34.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "6a2ce931-ef39-ef24-8aac-cbef2379d28c",
+    "ts": "2026-12-16T09:50:04.114Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "719118fa-a235-1100-306b-67c3e28eb714",
+    "ts": "2026-12-16T09:49:52.058Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "d9b9b1be-6f4b-1640-8d61-5a66caea4711",
+    "ts": "2026-12-16T09:49:44.784Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
     "id": "e9731e12-cbf5-ae42-717d-56798e6d2439",
     "ts": "2026-12-16T09:46:54.339Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rive Nord",
     "title": "Le pacte"
-  },
-  {
-    "id": "92af9dc9-6955-3d47-f2a2-f5548f351ffc",
-    "ts": "2026-12-15T15:10:39.051Z",
-    "ch": "lestubesfranco",
-    "artists": "Julien Clerc",
-    "title": "Coeur de rocker (1982)"
-  },
-  {
-    "id": "3405bcc9-2280-3693-dfcb-a7e049e5d051",
-    "ts": "2026-12-15T15:10:01.237Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "25a1cf45-cb71-d6c5-91af-3addfa673992",
-    "ts": "2026-12-15T15:09:41.814Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "b8b9c31c-a256-0720-94f2-7df646828fb2",
-    "ts": "2026-12-15T15:07:33.988Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "b39a716b-7f91-1510-054e-25248ee7fd69",
-    "ts": "2026-12-15T15:06:33.421Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "95e4fc63-9ae9-f5e3-4108-68672efcf5a4",
-    "ts": "2026-12-15T15:06:18.024Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
