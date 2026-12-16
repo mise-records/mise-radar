@@ -1,5 +1,26 @@
 [
   {
+    "id": "19b13c8d-a42e-79b5-df1f-5df6745a99a1",
+    "ts": "2026-12-16T19:01:36.002Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "a8d80ad1-ba63-80e2-5bc5-e0e51d90f091",
+    "ts": "2026-12-16T19:01:08.103Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
+    "id": "40719fa2-f86f-f121-1500-8045b1174bbd",
+    "ts": "2026-12-16T19:00:35.873Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
     "id": "d37bafe6-2709-f479-4b8c-9ef4ca486b1d",
     "ts": "2026-12-16T18:58:11.868Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "2b6ef3e3-a840-08b7-dac3-04e4ecec9aa2",
-    "ts": "2026-12-16T00:23:19.759Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "836da8f0-58cd-1255-c70f-50322cd16fe4",
-    "ts": "2026-12-16T00:23:15.470Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "a9cd1e8c-e733-c18d-8c3c-d4198b21e347",
-    "ts": "2026-12-16T00:20:17.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
   }
 ]
