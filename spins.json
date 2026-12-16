@@ -1,5 +1,26 @@
 [
   {
+    "id": "65e56647-8d77-5301-65f2-0a32791cc3e6",
+    "ts": "2026-12-16T19:43:37.239Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Ici-bas"
+  },
+  {
+    "id": "683d0284-29de-b770-3bb5-a52cbc9c7a5f",
+    "ts": "2026-12-16T19:43:24.447Z",
+    "ch": "attitudefranco",
+    "artists": "Baie",
+    "title": "Awaille"
+  },
+  {
+    "id": "e0229ed4-d736-8506-e440-389a54c9e277",
+    "ts": "2026-12-16T19:43:02.328Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
     "id": "4eaab191-0301-3b85-a31e-a6ec98312871",
     "ts": "2026-12-16T19:40:12.094Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Dales Hawerchuk",
     "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "1033c5c0-ec4a-9bdd-727d-edfb1e9cae91",
-    "ts": "2026-12-16T01:06:20.435Z",
-    "ch": "influencefranco",
-    "artists": "Annie-Claude Deschenes",
-    "title": "Les manieres de table"
-  },
-  {
-    "id": "c2552817-17dc-22fb-228a-ba50dc009183",
-    "ts": "2026-12-16T01:04:51.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "e5236746-762f-a1a7-e7e9-6fb5683757aa",
-    "ts": "2026-12-16T01:04:38.391Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
   }
 ]
