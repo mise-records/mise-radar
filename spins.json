@@ -1,5 +1,26 @@
 [
   {
+    "id": "516a3c05-471f-8ab2-2a81-acfe7c913f5a",
+    "ts": "2026-12-16T06:02:02.563Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute Des Autres",
+    "title": "Gaspé broue"
+  },
+  {
+    "id": "a8bc28f3-670b-3ce4-c26e-b3f894257bc8",
+    "ts": "2026-12-16T06:01:23.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B",
+    "title": "Loulou (1989)"
+  },
+  {
+    "id": "d809f761-725a-cdb1-b137-2ee03dfe05a7",
+    "ts": "2026-12-16T06:00:25.648Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
     "id": "8b761754-80cb-a13e-7bd5-a25a93f36b71",
     "ts": "2026-12-16T05:58:41.590Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian & Loco Locass",
     "title": "La paix des braves"
-  },
-  {
-    "id": "64414485-d307-f480-0e19-3202cf1864fe",
-    "ts": "2026-12-15T11:13:58.881Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "8a48fd74-573d-9fb3-6337-7d1eee6fa984",
-    "ts": "2026-12-15T11:12:38.954Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "440c44b8-a9f2-cf27-9cbc-a5b040f02f7a",
-    "ts": "2026-12-15T11:11:42.133Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
   }
 ]
