@@ -1,5 +1,47 @@
 [
   {
+    "id": "77c60c4c-dce6-8ef5-9c59-1fade6ae87ec",
+    "ts": "2026-12-16T16:04:17.000Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "31c12537-5009-e1c3-8998-a8fe375cd742",
+    "ts": "2026-12-16T16:03:59.520Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "cbdb143d-9401-ddf3-6216-5d96859acf48",
+    "ts": "2026-12-16T16:02:14.982Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "89349b96-e245-d731-d8ed-fb6c9a0e8186",
+    "ts": "2026-12-16T16:01:19.019Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "Joyeux Noel a toi mon cœur"
+  },
+  {
+    "id": "93741cab-e8d7-daea-66a9-db00f8a34876",
+    "ts": "2026-12-16T16:00:58.955Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "1d2be561-ea0e-d304-0287-250e51454223",
+    "ts": "2026-12-16T15:59:56.903Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
     "id": "d16e17d4-94cb-2a94-00c5-ca2b5427d899",
     "ts": "2026-12-16T15:58:04.741Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Régis Niquay",
     "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "fae59a80-d28d-27cc-0213-e10360cdcaa9",
-    "ts": "2026-12-15T21:19:58.331Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "0e9f564f-bdff-cd67-9f4f-dfd76597d979",
-    "ts": "2026-12-15T21:19:44.385Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "60e75467-7fee-7d6b-ffff-22c5aa438fed",
-    "ts": "2026-12-15T21:19:11.730Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "J'en sais rien"
-  },
-  {
-    "id": "5d5625c5-b14e-2081-cc3e-ddada4c6469f",
-    "ts": "2026-12-15T21:17:27.495Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "b23779dd-76b7-0429-300f-c264c42701d8",
-    "ts": "2026-12-15T21:16:22.327Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Quand je danse"
-  },
-  {
-    "id": "8db93d13-09b1-25f2-681a-f2162fe79d35",
-    "ts": "2026-12-15T21:15:06.820Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
   }
 ]
