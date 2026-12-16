@@ -1,5 +1,33 @@
 [
   {
+    "id": "f7cd88cd-a661-b3b1-2449-e4225ec00381",
+    "ts": "2026-12-16T10:38:18.254Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "24d8f9e7-70d8-f754-17d8-b335a81785a4",
+    "ts": "2026-12-16T10:38:01.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "6de8fa3f-420c-b52c-96be-a7a42d220ad2",
+    "ts": "2026-12-16T10:36:52.273Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Kearney",
+    "title": "Jusqu'a Noel (av. Gabrielle Shonk)"
+  },
+  {
+    "id": "1bdd8f55-093f-97e5-5f2f-a11ceaba338f",
+    "ts": "2026-12-16T10:36:06.254Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
     "id": "634f1570-4161-ff52-2af3-16486711755d",
     "ts": "2026-12-16T10:34:44.666Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "d87c7d01-ea3e-cf79-d089-f5afb59c92fc",
-    "ts": "2026-12-15T15:55:25.199Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "255396cc-c9e7-cd91-2d62-47b5f72cd176",
-    "ts": "2026-12-15T15:54:59.730Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "c6218a37-5816-3977-5865-abfff029bb5c",
-    "ts": "2026-12-15T15:53:26.176Z",
-    "ch": "attitudefranco",
-    "artists": "Amadou et Mariam",
-    "title": "Je pense a toi"
-  },
-  {
-    "id": "ccdf0e66-3ca4-6c1d-8ffe-c0647f53f315",
-    "ts": "2026-12-15T15:52:47.207Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin",
-    "title": "Dans la foule"
   }
 ]
