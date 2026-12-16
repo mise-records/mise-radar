@@ -1,5 +1,26 @@
 [
   {
+    "id": "6303d21c-8692-5306-7d4e-228f5b295d3e",
+    "ts": "2026-12-16T15:27:40.214Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
+    "id": "eb7e14ac-e462-7f1a-2a24-73e3450d90ab",
+    "ts": "2026-12-16T15:27:39.261Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Paradis",
+    "title": "Le retour des beaux jours"
+  },
+  {
+    "id": "75e2997a-a41e-1bbc-882c-fc11f32eb795",
+    "ts": "2026-12-16T15:26:06.589Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
     "id": "0461ac75-8278-022c-07c3-7b6acb5eea76",
     "ts": "2026-12-16T15:24:05.157Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zachary Richard",
     "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "9fb2f6a4-6326-0311-ff96-7b303cca26f6",
-    "ts": "2026-12-15T20:47:32.902Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "58d89d8c-9a28-2fac-d95e-6a039b633a10",
-    "ts": "2026-12-15T20:46:56.116Z",
-    "ch": "attitudefranco",
-    "artists": "Jérôme Minière",
-    "title": "Pensées sans calcul (feat. Salomé Leclerc)"
-  },
-  {
-    "id": "9c1c3633-17b8-f5e8-14d4-00e2ef48f997",
-    "ts": "2026-12-15T20:44:36.112Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
   }
 ]
