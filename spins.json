@@ -1,5 +1,40 @@
 [
   {
+    "id": "aa416d15-a1f5-f88c-a5b7-8648f0068fc1",
+    "ts": "2026-12-16T02:02:08.232Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "6677b52b-d325-6719-0900-6a7548df7193",
+    "ts": "2026-12-16T02:02:05.161Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Breastfeeders",
+    "title": "Betty-Lou (2009)"
+  },
+  {
+    "id": "ea5b517f-c22d-3263-e10f-af05264ae893",
+    "ts": "2026-12-16T02:01:13.523Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Du soleil a Pekin"
+  },
+  {
+    "id": "c593d1dc-811a-f8a9-12ef-6ee5837dcfaa",
+    "ts": "2026-12-16T02:00:52.718Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "f44adbca-090b-a91a-30a1-fd7f9f993f94",
+    "ts": "2026-12-16T01:58:35.877Z",
+    "ch": "influencefranco",
+    "artists": "MJE Cassettes",
+    "title": "Un mirage"
+  },
+  {
     "id": "2865e644-b170-bf3b-8227-4766f7baf8dd",
     "ts": "2026-12-16T01:57:11.566Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Hrshie, Miro Chino",
     "title": "Nouveau Prix"
-  },
-  {
-    "id": "c6494792-ef66-1326-6a40-d68dd6861479",
-    "ts": "2026-12-15T07:13:42.571Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Comme Chartrand (1973)"
-  },
-  {
-    "id": "42647f5e-d05e-c1e4-ed6d-f73e438f35a0",
-    "ts": "2026-12-15T07:13:30.200Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Je sens un changement m'envahir"
-  },
-  {
-    "id": "7a0aff6b-9d18-8541-02d0-e08c8790b0fc",
-    "ts": "2026-12-15T07:12:30.715Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Laisser tout derriere"
-  },
-  {
-    "id": "fac8edb8-701a-ad64-27e0-d6a265a30f9e",
-    "ts": "2026-12-15T07:10:17.197Z",
-    "ch": "lestubesfranco",
-    "artists": "Samuele",
-    "title": "La sortie (2017)"
-  },
-  {
-    "id": "86bbfede-0366-4019-d342-3a0b9f3dde27",
-    "ts": "2026-12-15T07:09:50.759Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
   }
 ]
