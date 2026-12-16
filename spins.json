@@ -1,5 +1,47 @@
 [
   {
+    "id": "dccfb066-8c5b-05e7-e3fc-fd0d753af142",
+    "ts": "2026-12-16T20:13:48.586Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
+    "id": "d41c6578-e67e-b5ad-75fa-525cd722a235",
+    "ts": "2026-12-16T20:13:26.840Z",
+    "ch": "attitudefranco",
+    "artists": "Eric Maheu",
+    "title": "Ma Marilyn (1997)"
+  },
+  {
+    "id": "00873434-e6ff-042d-eb56-85cc155a6e05",
+    "ts": "2026-12-16T20:13:04.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "8e0421e7-d11e-6b8e-397f-4b3a04d179dc",
+    "ts": "2026-12-16T20:10:29.624Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "c6e4ae5f-5437-aadb-1fcf-91f3cf3b8c82",
+    "ts": "2026-12-16T20:10:20.615Z",
+    "ch": "attitudefranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "49e49dba-b575-5c31-415e-a3205b77186e",
+    "ts": "2026-12-16T20:09:50.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
     "id": "e43d476f-4057-2515-c1e5-e1dcb5bd767c",
     "ts": "2026-12-16T20:07:27.719Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Damien Robitaille",
     "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "8a795d41-00be-1228-7845-4d2d34f0a0f4",
-    "ts": "2026-12-16T01:35:49.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "1031d797-d437-25fc-5808-44243b0dfa45",
-    "ts": "2026-12-16T01:35:22.614Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "La femme que tu es"
-  },
-  {
-    "id": "c293380f-fd66-5f7a-7200-c6dd5f3ba436",
-    "ts": "2026-12-16T01:33:10.202Z",
-    "ch": "attitudefranco",
-    "artists": "Cette feroce envie",
-    "title": "La nausee en bandouliere"
-  },
-  {
-    "id": "a4a3feb0-5e7a-b552-e245-2329fc152340",
-    "ts": "2026-12-16T01:33:09.314Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "d859a91f-1a92-d486-a4ca-06cde894fb20",
-    "ts": "2026-12-16T01:31:57.581Z",
-    "ch": "influencefranco",
-    "artists": "Amay Laoni",
-    "title": "L'heritiere"
-  },
-  {
-    "id": "53a11e7e-f932-2ced-4c29-d5dfb1a8c729",
-    "ts": "2026-12-16T01:29:03.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
