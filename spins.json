@@ -1,5 +1,33 @@
 [
   {
+    "id": "a2fedf87-6da9-ca26-5134-3a56e201901a",
+    "ts": "2026-12-16T21:28:23.871Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "a034c65e-f1ec-bde7-b318-38d8dee45c2f",
+    "ts": "2026-12-16T21:27:28.246Z",
+    "ch": "attitudefranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "a51d3cf6-18f0-d166-da97-da66e5de5a44",
+    "ts": "2026-12-16T21:27:05.215Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "9b39131c-2956-a1c4-7df4-901e0d24b302",
+    "ts": "2026-12-16T21:25:54.124Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "ecb597fd-0e2e-7f0b-5148-9522554be937",
     "ts": "2026-12-16T21:23:33.692Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Montreal (2005)"
-  },
-  {
-    "id": "9d8cb7f5-1a28-2fe9-1c06-3b2614564557",
-    "ts": "2026-12-16T02:42:02.419Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "d10e98d3-373d-6eea-9e3d-81c0cd186194",
-    "ts": "2026-12-16T02:40:59.751Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "Je ne crois plus au karma"
-  },
-  {
-    "id": "0bfdf18b-2ce8-bf2f-3d20-a03b51af1dfe",
-    "ts": "2026-12-16T02:40:36.460Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "65db9bdc-b72a-71fa-3b23-888a329f09e8",
-    "ts": "2026-12-16T02:38:43.144Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
