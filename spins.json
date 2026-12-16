@@ -1,5 +1,47 @@
 [
   {
+    "id": "8fb1a9ab-9164-b30d-bd61-91ecf34963d4",
+    "ts": "2026-12-16T14:44:26.012Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Prends des vacances"
+  },
+  {
+    "id": "e7483f5c-ccaa-ef85-7861-372c7f8754b9",
+    "ts": "2026-12-16T14:43:36.928Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "40c637a6-904e-fc39-69ff-2a137ba8d2f9",
+    "ts": "2026-12-16T14:42:03.454Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Entre Matane et Baton Rouge (2007)"
+  },
+  {
+    "id": "7facf176-a837-080b-beef-a6d75263ed92",
+    "ts": "2026-12-16T14:41:29.336Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "9f39d533-e7eb-77a9-d8df-2ea71c0e1171",
+    "ts": "2026-12-16T14:41:05.380Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "0b8391cb-0de4-f9b5-f0c8-afbf782482b6",
+    "ts": "2026-12-16T14:39:10.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Loin (2014)"
+  },
+  {
     "id": "ebf725a0-8573-4bdf-67ae-86378d5e1655",
     "ts": "2026-12-16T14:38:02.548Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mc12",
     "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "022281c3-d4a0-ee4b-4440-03cae45cf022",
-    "ts": "2026-12-15T20:00:22.731Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "c2f96ab6-66bc-58ec-2734-4a8310520fe1",
-    "ts": "2026-12-15T19:59:36.920Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "c399a218-0323-c495-f76e-a9deaac39ab2",
-    "ts": "2026-12-15T19:58:20.100Z",
-    "ch": "influencefranco",
-    "artists": "Salimo",
-    "title": "AURA"
-  },
-  {
-    "id": "0b04da74-ebf9-ff5c-42fe-e0eda26da10d",
-    "ts": "2026-12-15T19:57:35.904Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "c56e83d8-48ed-3402-2972-a1c5007e5f51",
-    "ts": "2026-12-15T19:55:27.475Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "5051d281-ab0d-9e45-31e5-2c451852de73",
-    "ts": "2026-12-15T19:55:20.045Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
   }
 ]
