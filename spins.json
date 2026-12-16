@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7e53608-539d-abfe-2495-e62560b2c0fb",
+    "ts": "2026-12-16T07:23:39.203Z",
+    "ch": "attitudefranco",
+    "artists": "Jerome 50",
+    "title": "La plus belle fille du moshpit"
+  },
+  {
+    "id": "567a4970-773d-487f-2c37-ccc5dd0efd27",
+    "ts": "2026-12-16T07:21:42.007Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "b6e06e45-3fb1-9c47-0683-a076fb89ad06",
+    "ts": "2026-12-16T07:21:27.434Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "e3014f31-befa-b4d2-8a5d-c0b9ca462282",
     "ts": "2026-12-16T07:19:51.541Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Wampas",
     "title": "Manu Chaos"
-  },
-  {
-    "id": "5959ce08-fa48-3750-4984-735f73924322",
-    "ts": "2026-12-15T12:41:41.149Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "eea553f4-839f-8ade-2bb4-dd26cce4fff9",
-    "ts": "2026-12-15T12:39:45.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "81f9b54b-28b6-34a7-8737-570c8280d9a0",
-    "ts": "2026-12-15T12:39:19.335Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
