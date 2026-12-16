@@ -1,5 +1,47 @@
 [
   {
+    "id": "6d41b5f2-2e09-92f0-adb0-836f3de56201",
+    "ts": "2026-12-16T11:28:39.229Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "9a1df7d1-9eac-6aa7-06ec-b5b255dfdaa5",
+    "ts": "2026-12-16T11:28:13.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Je cours après Marie (2014)"
+  },
+  {
+    "id": "802e7d6a-9020-2f04-4c29-348c6abc65f4",
+    "ts": "2026-12-16T11:27:47.309Z",
+    "ch": "attitudefranco",
+    "artists": "Benjamin Biolay",
+    "title": "Comment est ta peine ?"
+  },
+  {
+    "id": "b88f1608-164b-240c-4256-3992cc047c6f",
+    "ts": "2026-12-16T11:25:39.254Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "1997ee74-5adc-89ed-bcdf-6e8a5025972b",
+    "ts": "2026-12-16T11:25:24.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "e6deef71-a639-9f4d-225f-e05ababe07e1",
+    "ts": "2026-12-16T11:24:04.868Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, chérie",
+    "title": "Les avions"
+  },
+  {
     "id": "7a2951de-815c-c8cf-c4d8-1a1b089cd80a",
     "ts": "2026-12-16T11:23:26.905Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gladysse",
     "title": "Dysphorie"
-  },
-  {
-    "id": "098a84b7-3bdf-745c-75c7-96a367d8adab",
-    "ts": "2026-12-15T16:47:42.609Z",
-    "ch": "influencefranco",
-    "artists": "Phil Rxcket",
-    "title": "Jealous (VF) [feat. William Cloutier]"
-  },
-  {
-    "id": "0837cf42-0d11-88af-2a7a-2a50cd1ea5ae",
-    "ts": "2026-12-15T16:47:18.565Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Coppee",
-    "title": "Demain il fera beau"
-  },
-  {
-    "id": "db73b23e-5bc0-452a-697d-b833a9131cf4",
-    "ts": "2026-12-15T16:47:15.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "b498c68f-19d5-efb9-ba3c-ddbe992da007",
-    "ts": "2026-12-15T16:45:41.380Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "7bf8cc12-849e-ed31-3986-e55d70013384",
-    "ts": "2026-12-15T16:44:33.708Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "f75aa06f-e167-28c7-f9c8-8ad1f038f918",
-    "ts": "2026-12-15T16:44:09.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
