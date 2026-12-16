@@ -1,5 +1,33 @@
 [
   {
+    "id": "fd79da49-126e-939d-a493-b7c3517c5041",
+    "ts": "2026-12-16T00:03:17.628Z",
+    "ch": "influencefranco",
+    "artists": "Kristine St-Pierre et Justin Lacroix",
+    "title": "Ma commande de Noel"
+  },
+  {
+    "id": "99d54cfc-0aad-aa19-7db1-cac87ad252b3",
+    "ts": "2026-12-16T00:02:08.043Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "f6662a66-ac42-de50-3b6d-b98cda0970d2",
+    "ts": "2026-12-16T00:01:45.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "24ba8ae8-fed8-ba94-91bd-e8b0207fa6ba",
+    "ts": "2026-12-16T00:00:15.152Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
     "id": "b6944d69-b930-0052-58d5-1074b0778dbe",
     "ts": "2026-12-15T23:59:09.749Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-chantal Toupin",
     "title": "Comment j'pourrais te l'dire (2000)"
-  },
-  {
-    "id": "03218a18-56a0-b952-ea2d-cf77577a03c5",
-    "ts": "2026-12-15T05:18:18.388Z",
-    "ch": "attitudefranco",
-    "artists": "Mononc' Serge & Anonymus",
-    "title": "Redoubler"
-  },
-  {
-    "id": "55b4d40e-bc45-fb34-2a5f-67c165c03878",
-    "ts": "2026-12-15T05:17:11.557Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-mai",
-    "title": "Tout le monde a ses raisons"
-  },
-  {
-    "id": "95a6773c-f6f6-e978-1378-81a3b2434638",
-    "ts": "2026-12-15T05:16:48.844Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "2ad48364-5e41-b2d4-f66c-c5280b8a3921",
-    "ts": "2026-12-15T05:15:01.343Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "Mutation"
   }
 ]
