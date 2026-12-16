@@ -1,5 +1,26 @@
 [
   {
+    "id": "0a8fcb11-654a-9c0f-d966-f04b7947451d",
+    "ts": "2026-12-16T21:46:41.006Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "66d65f18-42d9-8dd1-6c2a-a89f6560f72b",
+    "ts": "2026-12-16T21:46:21.260Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "c5fc4dec-575c-e357-3252-447f0759fc27",
+    "ts": "2026-12-16T21:45:12.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "34fbbcda-399c-85da-6ac1-e5c4883e7d6c",
     "ts": "2026-12-16T21:43:59.795Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "695468c5-3d19-9206-db32-c443c25a18a9",
-    "ts": "2026-12-16T03:00:15.981Z",
-    "ch": "attitudefranco",
-    "artists": "Douance",
-    "title": "J'attends"
-  },
-  {
-    "id": "f85953c3-d575-1345-ec2b-1406a1e05fc3",
-    "ts": "2026-12-16T02:59:50.073Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Relève-moi"
-  },
-  {
-    "id": "72122d1d-1a6a-7d74-beb2-8e6e8546b1e3",
-    "ts": "2026-12-16T02:56:45.829Z",
-    "ch": "influencefranco",
-    "artists": "Ultra Violette",
-    "title": "Prete-a-porter"
   }
 ]
