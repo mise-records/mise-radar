@@ -1,5 +1,26 @@
 [
   {
+    "id": "ac857076-2f75-2c6a-86f0-d37d7031a080",
+    "ts": "2026-12-16T00:53:10.864Z",
+    "ch": "influencefranco",
+    "artists": "Mario McFly",
+    "title": "Sans retour"
+  },
+  {
+    "id": "01d62a00-af81-6914-5963-009d6eb89f5c",
+    "ts": "2026-12-16T00:52:27.569Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
+    "id": "07bbfad6-dd76-bd02-3fea-f02599e96c75",
+    "ts": "2026-12-16T00:52:02.091Z",
+    "ch": "lestubesfranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
     "id": "fecad040-ccbb-4632-784f-9f26e27ed4a4",
     "ts": "2026-12-16T00:49:56.465Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bad Skin",
     "title": "Coeur Rebelle"
-  },
-  {
-    "id": "0ebdfa1f-c281-7e08-dbd1-e51d171a1e62",
-    "ts": "2026-12-15T06:06:40.004Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (CRi Remix) (2016)"
-  },
-  {
-    "id": "041d67a4-9802-d78c-41e3-b1520bea147e",
-    "ts": "2026-12-15T06:05:54.606Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "3078d098-1e02-f82f-19fe-7c6a8d395f2b",
-    "ts": "2026-12-15T06:05:32.408Z",
-    "ch": "attitudefranco",
-    "artists": "Gutter Demons",
-    "title": "Pauvre Martin"
   }
 ]
