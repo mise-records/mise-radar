@@ -1,5 +1,26 @@
 [
   {
+    "id": "d28a6fe6-85b0-1267-cfca-3d36d8ca43e2",
+    "ts": "2026-12-16T06:32:12.876Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "66c05798-8223-a0d9-ace6-62440e93afa8",
+    "ts": "2026-12-16T06:30:59.590Z",
+    "ch": "attitudefranco",
+    "artists": "La Descente Du Coude",
+    "title": "L'axe du mal malaxe"
+  },
+  {
+    "id": "2ecc563f-6caf-d7c0-1327-c6065bcb15a4",
+    "ts": "2026-12-16T06:30:31.710Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
     "id": "75dfff82-7f41-09e7-2533-088956a45d9e",
     "ts": "2026-12-16T06:29:12.761Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Provocante (1990)"
-  },
-  {
-    "id": "64f30b29-4b79-b3f4-b3dd-8902c9ef367e",
-    "ts": "2026-12-15T11:45:51.874Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
-  },
-  {
-    "id": "19a83d02-b26d-0cea-2603-bca69d53555d",
-    "ts": "2026-12-15T11:45:51.422Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "64acc4ff-9393-db65-d741-e2c0d539ad06",
-    "ts": "2026-12-15T11:44:44.620Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Le deni de l'evidence (2008)"
   }
 ]
