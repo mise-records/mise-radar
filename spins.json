@@ -1,5 +1,26 @@
 [
   {
+    "id": "5cb5bcce-c660-2d33-2061-265151c1d47e",
+    "ts": "2026-12-16T12:10:16.728Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "067d8f91-1700-80fe-7d82-df8656a58581",
+    "ts": "2026-12-16T12:10:12.203Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Le delire"
+  },
+  {
+    "id": "ecb088ad-4148-bbbe-f0f7-ede61a95b249",
+    "ts": "2026-12-16T12:10:05.846Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "9516007c-33e4-1805-58b1-3553d02280f4",
     "ts": "2026-12-16T12:07:06.621Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naisha Azor",
     "title": "Bye Bye"
-  },
-  {
-    "id": "e2322f19-2f67-02fd-a256-d4deca9148ca",
-    "ts": "2026-12-15T17:33:25.273Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "5441b6bd-c5ed-a2ec-1492-6fe792321d90",
-    "ts": "2026-12-15T17:30:53.735Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "f53a42ba-a1ad-c32d-eb86-5bfb21a3602f",
-    "ts": "2026-12-15T17:30:27.291Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
   }
 ]
