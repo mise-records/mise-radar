@@ -1,5 +1,26 @@
 [
   {
+    "id": "dad0884d-931c-12bc-fb73-4e01c1927030",
+    "ts": "2026-12-16T13:36:02.736Z",
+    "ch": "influencefranco",
+    "artists": "Jace",
+    "title": "Noel dans l'pickup"
+  },
+  {
+    "id": "ae103802-c4c6-5eed-f23d-85590e789e6d",
+    "ts": "2026-12-16T13:35:33.944Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
+    "id": "a450bdb6-9258-4800-5c16-ca7929f73b4e",
+    "ts": "2026-12-16T13:34:35.216Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
     "id": "9e847419-90f7-42a7-8219-38d9b1ae578c",
     "ts": "2026-12-16T13:32:27.624Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Degenerations (2005)"
-  },
-  {
-    "id": "dfd994f0-43b6-15e8-0ec8-7eca4042a6f5",
-    "ts": "2026-12-15T18:55:15.336Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "40934c15-1a40-ac45-e2f7-73d72785498b",
-    "ts": "2026-12-15T18:54:25.149Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Sauvage"
-  },
-  {
-    "id": "eca69daf-08c2-2f4e-0be2-7e18ff3f2eaf",
-    "ts": "2026-12-15T18:54:08.299Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
   }
 ]
