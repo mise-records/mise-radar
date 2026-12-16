@@ -1,5 +1,26 @@
 [
   {
+    "id": "3028ad3d-8879-1438-a8ef-ecb5d1fc59a8",
+    "ts": "2026-12-16T03:38:06.657Z",
+    "ch": "attitudefranco",
+    "artists": "Alex Burger",
+    "title": "C'est pas l'Perou"
+  },
+  {
+    "id": "55af5bd7-6ef4-9c44-93f1-426caf5160a2",
+    "ts": "2026-12-16T03:37:34.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "f99c458b-c10d-c3ed-7058-2905fac98c22",
+    "ts": "2026-12-16T03:35:50.034Z",
+    "ch": "influencefranco",
+    "artists": "Taktika",
+    "title": "Drapeau noir (feat. Souldia)"
+  },
+  {
     "id": "5031740e-5e4b-e08b-75fb-2eaffb002dae",
     "ts": "2026-12-16T03:34:36.545Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Meghan Oak & Dvinyle",
     "title": "Avant que le ciel ne tombe"
-  },
-  {
-    "id": "4dcd0a29-e382-ba0c-b29e-5016b38403ca",
-    "ts": "2026-12-15T08:50:50.531Z",
-    "ch": "lestubesfranco",
-    "artists": "TIBZ",
-    "title": "Nation"
-  },
-  {
-    "id": "84078c07-6715-e89f-6cc3-12a53c49105d",
-    "ts": "2026-12-15T08:50:04.126Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "0fe825f3-8388-279b-31dd-a77a24fe8aca",
-    "ts": "2026-12-15T08:49:36.616Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
