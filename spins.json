@@ -1,5 +1,47 @@
 [
   {
+    "id": "ab4f7637-941f-2c06-026f-adbfeae5b38f",
+    "ts": "2026-12-16T22:54:27.551Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
+    "id": "d2652e8e-5c77-192d-2490-b89fd68560de",
+    "ts": "2026-12-16T22:53:20.902Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "194961e6-ade8-fd8a-3126-35aa84cd0945",
+    "ts": "2026-12-16T22:53:10.598Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Hysteria"
+  },
+  {
+    "id": "d79a8df3-afc3-17d8-c98c-8ad79b9fa87f",
+    "ts": "2026-12-16T22:50:17.013Z",
+    "ch": "attitudefranco",
+    "artists": "Coeur de pirate",
+    "title": "Danse et danse (2012)"
+  },
+  {
+    "id": "9a0ea5a2-b66f-27e0-9d2a-d07ad62666d9",
+    "ts": "2026-12-16T22:50:06.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "02fb80c9-c87f-b9ab-5637-2a367ae9a2be",
+    "ts": "2026-12-16T22:49:37.181Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
     "id": "d7fd71bc-c431-1e59-9144-0a6517669401",
     "ts": "2026-12-16T22:47:14.887Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Beast & Sans Pression",
     "title": "Saute"
-  },
-  {
-    "id": "e82061cb-281b-20db-f51a-123fe8a29ec0",
-    "ts": "2026-12-16T04:04:16.556Z",
-    "ch": "lestubesfranco",
-    "artists": "Julien Clerc",
-    "title": "Coeur de rocker (1982)"
-  },
-  {
-    "id": "dc8b1e0b-3f63-c7cf-5539-6b7985db9a04",
-    "ts": "2026-12-16T04:04:13.533Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lacas",
-    "title": "Apres l'hiver"
-  },
-  {
-    "id": "8e36adc5-43c2-57d8-4430-713902f9f8ff",
-    "ts": "2026-12-16T04:02:55.295Z",
-    "ch": "influencefranco",
-    "artists": "Deal Time",
-    "title": "Rien N'a Change"
-  },
-  {
-    "id": "60d46194-ede8-d78b-e94c-86bdaf655944",
-    "ts": "2026-12-16T04:00:20.340Z",
-    "ch": "attitudefranco",
-    "artists": "Les Lunatiques",
-    "title": "Sudation"
-  },
-  {
-    "id": "eedeb5df-8378-7dfd-477f-7beefca85e91",
-    "ts": "2026-12-16T04:00:12.816Z",
-    "ch": "influencefranco",
-    "artists": "Zamdane",
-    "title": "Bad Day (SABR)"
-  },
-  {
-    "id": "40d84e7c-5d96-608d-5f82-1c09aebf13ca",
-    "ts": "2026-12-16T04:00:08.996Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
