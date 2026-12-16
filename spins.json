@@ -1,5 +1,40 @@
 [
   {
+    "id": "d81c50dc-3860-9d3a-12ca-5d40e1bf1f2f",
+    "ts": "2026-12-16T15:34:51.752Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "adfd434a-2bfb-df33-5206-16ae03f847ec",
+    "ts": "2026-12-16T15:33:47.761Z",
+    "ch": "attitudefranco",
+    "artists": "Bellerive",
+    "title": "Decembre"
+  },
+  {
+    "id": "c518d431-845c-854c-5137-ad09977ae910",
+    "ts": "2026-12-16T15:31:06.954Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
+    "id": "e5253ecc-9531-0ca6-f681-e360fe55e9b3",
+    "ts": "2026-12-16T15:30:44.353Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "b233e8e2-36d2-b2d2-e38d-8e5fc8ff4d73",
+    "ts": "2026-12-16T15:30:06.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Je chante comme un coyote (1978)"
+  },
+  {
     "id": "6303d21c-8692-5306-7d4e-228f5b295d3e",
     "ts": "2026-12-16T15:27:40.214Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "2f45c9a0-e237-2d8c-af80-677fd4c06e38",
-    "ts": "2026-12-15T20:53:30.594Z",
-    "ch": "attitudefranco",
-    "artists": "Caelin Rivers",
-    "title": "si j'avais les mots"
-  },
-  {
-    "id": "61080970-3f66-7295-ca1f-da02dee2a7e9",
-    "ts": "2026-12-15T20:53:29.486Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "5765f8dc-e3c0-8dab-a3a3-846885e587db",
-    "ts": "2026-12-15T20:50:19.760Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
-  },
-  {
-    "id": "afa0c326-bf84-77d4-7019-33389e5b0792",
-    "ts": "2026-12-15T20:50:10.709Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "bc4b9f5b-9f07-46ee-90a9-37641e0809b1",
-    "ts": "2026-12-15T20:48:51.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
   }
 ]
