@@ -1,5 +1,33 @@
 [
   {
+    "id": "97a6ab03-0222-b023-ad31-9ffec58a4522",
+    "ts": "2026-12-16T01:18:59.889Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "Tout le monde a ses raisons"
+  },
+  {
+    "id": "8d1f9688-3a35-bb83-9669-124671ea75a1",
+    "ts": "2026-12-16T01:17:26.191Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Pres de toi (2009)"
+  },
+  {
+    "id": "632835e0-efb8-7188-de0d-55f4dddcd8fa",
+    "ts": "2026-12-16T01:16:43.141Z",
+    "ch": "influencefranco",
+    "artists": "Rosalie Ayotte",
+    "title": "Femme Invincible"
+  },
+  {
+    "id": "3ac0e59d-f064-b328-5cfc-b728d5b2f424",
+    "ts": "2026-12-16T01:15:59.135Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Je pense a toi"
+  },
+  {
     "id": "738f6245-733b-9030-db22-88f12a09222b",
     "ts": "2026-12-16T01:13:49.779Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "04abdcbe-fa7e-c042-3660-7eaa58cf70b8",
-    "ts": "2026-12-15T06:31:49.542Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
-  },
-  {
-    "id": "2589bb5b-57ba-8747-92ac-9db2450f28c3",
-    "ts": "2026-12-15T06:29:39.158Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
-  },
-  {
-    "id": "7dc3b4f7-9c6b-a415-9666-bcd4f8b8ddc0",
-    "ts": "2026-12-15T06:29:05.306Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "5e4f69a9-9e97-dd2e-94c1-d643fec6cdf4",
-    "ts": "2026-12-15T06:28:46.807Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Calme le jeu"
   }
 ]
