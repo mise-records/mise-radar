@@ -1,5 +1,47 @@
 [
   {
+    "id": "117bd092-bace-4288-f4e2-c4c99bb36de9",
+    "ts": "2026-12-16T09:14:21.254Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piege a charme"
+  },
+  {
+    "id": "a1a84f11-6d6d-7732-e30b-b69231106b47",
+    "ts": "2026-12-16T09:13:59.281Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "6f960d33-a9ce-10c9-13fe-2d73a869807b",
+    "ts": "2026-12-16T09:12:52.858Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
+    "id": "3e0502cd-54cf-51a1-f0ca-66d63c616e3d",
+    "ts": "2026-12-16T09:11:34.302Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Demontigny",
+    "title": "Je suis un mari fidele"
+  },
+  {
+    "id": "0b181a96-90fe-a1db-6601-2a52161854ab",
+    "ts": "2026-12-16T09:11:17.679Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Ne me laisse pas tomber (2015)"
+  },
+  {
+    "id": "ecc89093-24d4-1b7f-fb65-881059cf39f1",
+    "ts": "2026-12-16T09:09:08.852Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "95f86efc-a074-a76b-c74a-90eba1af9dd5",
     "ts": "2026-12-16T09:08:11.184Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "ae7932c3-e1aa-3a46-e8bf-cccde030616e",
-    "ts": "2026-12-15T14:31:38.388Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Apprendre a voler"
-  },
-  {
-    "id": "25c0ae3a-a4c9-c9da-da83-6495ff843f3f",
-    "ts": "2026-12-15T14:29:17.165Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "bb96b62d-be5e-1300-765e-c87263b8c796",
-    "ts": "2026-12-15T14:28:53.135Z",
-    "ch": "attitudefranco",
-    "artists": "Matiu",
-    "title": "Jack Monoloy"
-  },
-  {
-    "id": "82d75c8b-3e36-927a-18a2-82bea563eb47",
-    "ts": "2026-12-15T14:28:09.705Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "daaf0306-272f-8724-462e-9c21b5afc4dc",
-    "ts": "2026-12-15T14:26:06.161Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "a2c09d47-c6d9-7fbc-28c0-2d8103cfbe2e",
-    "ts": "2026-12-15T14:26:00.569Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Alinea"
   }
 ]
