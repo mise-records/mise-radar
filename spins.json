@@ -1,5 +1,26 @@
 [
   {
+    "id": "c0e9c482-e9c6-79a0-4dda-3f1ba3ec42cd",
+    "ts": "2026-12-16T16:17:04.936Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "1fcbb817-8b73-944e-ae7a-c6188809fc02",
+    "ts": "2026-12-16T16:16:26.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Elle"
+  },
+  {
+    "id": "515e8294-50c4-1d9c-5b2a-a951bc85aee7",
+    "ts": "2026-12-16T16:16:21.649Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
     "id": "15959629-123d-14d7-89c6-7ef9eaf7e253",
     "ts": "2026-12-16T16:14:10.790Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "de5af8eb-012c-33db-484e-c3f13169a00d",
-    "ts": "2026-12-15T21:35:43.902Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "dd19436b-f00d-178d-c303-04c3b0cbeff0",
-    "ts": "2026-12-15T21:33:11.083Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "b37bd56a-3139-05b6-b1d6-d648765349b6",
-    "ts": "2026-12-15T21:33:04.257Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
   }
 ]
