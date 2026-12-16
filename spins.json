@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3e99676-6bac-f5c0-5286-b276a7982aeb",
+    "ts": "2026-12-16T00:56:27.488Z",
+    "ch": "influencefranco",
+    "artists": "Tayc",
+    "title": "N'y pense plus"
+  },
+  {
+    "id": "dc28e5d4-1161-7ddd-54f3-f1925b5fa803",
+    "ts": "2026-12-16T00:55:52.382Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "4aa42771-0900-8cb9-0304-25e715b8454e",
+    "ts": "2026-12-16T00:55:32.059Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "ac857076-2f75-2c6a-86f0-d37d7031a080",
     "ts": "2026-12-16T00:53:10.864Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cobra Barbara",
     "title": "Les doigts dans les yeux"
-  },
-  {
-    "id": "dcb43135-597c-5ca6-c38a-412ba05c943a",
-    "ts": "2026-12-15T06:10:17.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "0bfab155-d113-4e0b-b02a-dc5018c25b6e",
-    "ts": "2026-12-15T06:10:02.077Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "aeeff62a-f4a6-f5a3-44f6-1e1fd2b72f68",
-    "ts": "2026-12-15T06:07:29.592Z",
-    "ch": "attitudefranco",
-    "artists": "Bad Skin",
-    "title": "Coeur Rebelle"
   }
 ]
