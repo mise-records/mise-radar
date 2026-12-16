@@ -1,5 +1,47 @@
 [
   {
+    "id": "4b1ac006-86a4-eeeb-7c9a-65f4a49e6335",
+    "ts": "2026-12-16T14:24:26.690Z",
+    "ch": "attitudefranco",
+    "artists": "Caelin Rivers",
+    "title": "si j'avais les mots"
+  },
+  {
+    "id": "5d5e4c3a-6b0e-af56-744a-6a25cc98bfb9",
+    "ts": "2026-12-16T14:23:19.351Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "fd1bd1d5-9279-ca25-46ed-e0a9b65186ba",
+    "ts": "2026-12-16T14:22:57.419Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "8e8a1e6b-3c20-e597-5c8c-8969837d2b21",
+    "ts": "2026-12-16T14:21:21.715Z",
+    "ch": "attitudefranco",
+    "artists": "Edgar Bori",
+    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
+  },
+  {
+    "id": "da635cc3-d5b7-b05f-4b01-197c2ed5e1d6",
+    "ts": "2026-12-16T14:20:34.703Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "710593fe-6f0f-5d55-ed9e-2e1fa8adf308",
+    "ts": "2026-12-16T14:19:55.082Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
     "id": "cdb474ca-ddc7-aba4-6f0f-b15a1bad5741",
     "ts": "2026-12-16T14:17:04.657Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Hipshot",
     "title": "Encore et encore"
-  },
-  {
-    "id": "38ff3bad-fb3a-30c0-d584-111b9aad1f11",
-    "ts": "2026-12-15T19:41:43.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "3ab4d725-1643-f89e-85b8-540ba8177248",
-    "ts": "2026-12-15T19:41:24.574Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "b4673a48-0585-1658-83aa-765fc835768d",
-    "ts": "2026-12-15T19:41:05.711Z",
-    "ch": "influencefranco",
-    "artists": "Glass Tiger & Brigitte Boisjoli",
-    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
-  },
-  {
-    "id": "059031be-7a29-4277-ac95-9fdec220111d",
-    "ts": "2026-12-15T19:39:06.664Z",
-    "ch": "attitudefranco",
-    "artists": "Dan Moisan",
-    "title": "Un autre Noel"
-  },
-  {
-    "id": "be8eaf4e-2a72-6159-9562-9334d7ec3252",
-    "ts": "2026-12-15T19:38:51.633Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "074826cd-3623-6c56-5c79-3334bddda620",
-    "ts": "2026-12-15T19:38:21.235Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
   }
 ]
