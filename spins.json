@@ -1,5 +1,40 @@
 [
   {
+    "id": "b6944d69-b930-0052-58d5-1074b0778dbe",
+    "ts": "2026-12-15T23:59:09.749Z",
+    "ch": "lestubesfranco",
+    "artists": "Marianne",
+    "title": "Histoire sans prenom (1996)"
+  },
+  {
+    "id": "932463b4-a495-6168-b42d-9bf3996c2990",
+    "ts": "2026-12-15T23:58:31.669Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "ca3ed14f-d3f8-1038-0354-25489fd58965",
+    "ts": "2026-12-15T23:56:20.858Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Vle Ale"
+  },
+  {
+    "id": "9106c13e-9d45-76fc-a49c-065c39220490",
+    "ts": "2026-12-15T23:55:18.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "3cebb455-2811-99d2-85d5-b59947ac574d",
+    "ts": "2026-12-15T23:55:16.196Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
     "id": "015b7432-598b-f1c6-c010-2e2443e15fce",
     "ts": "2026-12-15T23:53:50.286Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Victorella",
     "title": "Mutation"
-  },
-  {
-    "id": "5b9f2fe7-1c05-d869-6b30-a89effb8823d",
-    "ts": "2026-12-15T05:13:55.649Z",
-    "ch": "influencefranco",
-    "artists": "San James X Miro X L'isle",
-    "title": "Bermudes"
-  },
-  {
-    "id": "775cd321-4b0d-f8a3-ad1e-cef9c4c0b09a",
-    "ts": "2026-12-15T05:13:00.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "8b5aa94b-9b27-560b-392f-44865709b8dc",
-    "ts": "2026-12-15T05:12:29.855Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Pars mon engin (2008)"
-  },
-  {
-    "id": "f0b58530-9f13-a89e-4ac4-e6cfbd4f5fda",
-    "ts": "2026-12-15T05:11:00.616Z",
-    "ch": "influencefranco",
-    "artists": "Tove Lo & Stromae",
-    "title": "des fleurs x stromae"
-  },
-  {
-    "id": "118c5cb9-bcf2-c0a6-5641-bd57969efd35",
-    "ts": "2026-12-15T05:09:34.460Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Le vice et le culte"
   }
 ]
