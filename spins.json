@@ -1,5 +1,26 @@
 [
   {
+    "id": "440d86cf-fc39-cd13-9af7-9309c73ea1c6",
+    "ts": "2026-12-16T12:33:04.766Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "06fadbc7-e0a7-edfe-b6a4-6d67946d3cbd",
+    "ts": "2026-12-16T12:32:39.303Z",
+    "ch": "attitudefranco",
+    "artists": "Steven & Steeven",
+    "title": "Asteur"
+  },
+  {
+    "id": "b26879b7-26a9-0cf5-0258-9b1df9caa191",
+    "ts": "2026-12-16T12:30:59.831Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
     "id": "0c9b9463-0c03-d5e9-7d86-e2d82683be8e",
     "ts": "2026-12-16T12:28:41.557Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Olivier Bergeron",
     "title": "On partira"
-  },
-  {
-    "id": "90184bc4-875f-5bb1-d57e-ea768e4f5762",
-    "ts": "2026-12-15T17:52:16.940Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "ac4f931d-5db8-1680-6230-33b2716eaf25",
-    "ts": "2026-12-15T17:49:59.337Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "cedfe2bb-d5ae-7530-b167-fd58fdb68caa",
-    "ts": "2026-12-15T17:49:37.695Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "Le Mot et la Chose"
   }
 ]
