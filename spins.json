@@ -1,5 +1,26 @@
 [
   {
+    "id": "5b47510f-126c-3449-0c31-d824ad82e41a",
+    "ts": "2026-12-16T23:28:02.517Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "c0e3db09-c362-14c2-e2ff-3f02e9e47bcb",
+    "ts": "2026-12-16T23:26:29.960Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "10a52200-d262-7bb0-b972-1f249eaa0772",
+    "ts": "2026-12-16T23:26:03.319Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Amene pas ta gang (1975)"
+  },
+  {
     "id": "aa38a4d4-0a98-ca4c-52e5-7767d7c2bb8b",
     "ts": "2026-12-16T23:23:36.334Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Radiant Baby",
     "title": "Une image en couleur"
-  },
-  {
-    "id": "dc072a8b-65fb-4dd8-5d9b-50333a980133",
-    "ts": "2026-12-16T04:40:32.728Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "1895ab99-9f73-38bf-97a3-fe8c4bee24d2",
-    "ts": "2026-12-16T04:39:40.691Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Plus rien n'est pareil (1997)"
-  },
-  {
-    "id": "e7b8f09a-418a-0ea7-ec3a-46fada26719c",
-    "ts": "2026-12-16T04:38:14.939Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "J'aimerais ben ca aimer ca (mais j'aime pas ca)"
   }
 ]
