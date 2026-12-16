@@ -1,5 +1,26 @@
 [
   {
+    "id": "f033fdfc-082a-0359-962d-3115f4ec3a75",
+    "ts": "2026-12-16T23:16:51.192Z",
+    "ch": "attitudefranco",
+    "artists": "Zaz",
+    "title": "Mon sourire"
+  },
+  {
+    "id": "9fa25e00-a237-55f1-0c7f-bd0b920b78a5",
+    "ts": "2026-12-16T23:16:40.829Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "70be1a7b-e988-7103-1fda-af15ed70bdfd",
+    "ts": "2026-12-16T23:16:39.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
     "id": "87b6e313-4653-4caa-41f3-7851d51edf94",
     "ts": "2026-12-16T23:13:59.372Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "SINZA",
     "title": "Mon bébé"
-  },
-  {
-    "id": "9819a254-88a6-cf52-cebf-0f7ee14a4a7d",
-    "ts": "2026-12-16T04:29:26.490Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Voyager (1998)"
-  },
-  {
-    "id": "95c72283-f596-7642-0889-a1604c23eac4",
-    "ts": "2026-12-16T04:27:36.900Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Marilyn & John (1988)"
-  },
-  {
-    "id": "2a5472ce-a2c1-af11-cff0-258a1b2d2a0a",
-    "ts": "2026-12-16T04:26:24.027Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Manifestif"
   }
 ]
