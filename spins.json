@@ -1,5 +1,47 @@
 [
   {
+    "id": "aa38a4d4-0a98-ca4c-52e5-7767d7c2bb8b",
+    "ts": "2026-12-16T23:23:36.334Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
+    "id": "e6dc7115-b47e-46c3-2faa-6a8c6d28b13b",
+    "ts": "2026-12-16T23:23:25.187Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "01987c18-102f-6c0b-82a3-9ded79dfd453",
+    "ts": "2026-12-16T23:23:24.145Z",
+    "ch": "attitudefranco",
+    "artists": "Luan Larobina",
+    "title": "Voz de mi vida"
+  },
+  {
+    "id": "3a303cd4-2aae-8d4c-ab69-7f2a6a581ea5",
+    "ts": "2026-12-16T23:20:27.220Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Continue a danser"
+  },
+  {
+    "id": "ea8eb0e2-1c6e-a57d-d713-ce26474dd8fd",
+    "ts": "2026-12-16T23:19:51.503Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "2c1dd07e-064b-bb09-3e63-f7b96e7f1c07",
+    "ts": "2026-12-16T23:19:28.616Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "f033fdfc-082a-0359-962d-3115f4ec3a75",
     "ts": "2026-12-16T23:16:51.192Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Fuudge",
     "title": "J'aimerais ben ca aimer ca (mais j'aime pas ca)"
-  },
-  {
-    "id": "efe3f51b-1797-3ee0-0c08-325927e8c7a7",
-    "ts": "2026-12-16T04:37:19.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "d8dbd40c-1f58-2287-58d3-69a52e913af6",
-    "ts": "2026-12-16T04:36:10.368Z",
-    "ch": "influencefranco",
-    "artists": "Emdee Wright & Meby",
-    "title": "Dernière Fois"
-  },
-  {
-    "id": "4cb694dd-76bb-a581-2206-28a8c37b98dc",
-    "ts": "2026-12-16T04:34:48.513Z",
-    "ch": "attitudefranco",
-    "artists": "Claudie Letourneau",
-    "title": "La neige tombe"
-  },
-  {
-    "id": "33c0129c-271d-4dbd-56d3-a063467ecc74",
-    "ts": "2026-12-16T04:33:49.306Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "de1b4935-893e-a76c-b67d-55be0c9cc0f8",
-    "ts": "2026-12-16T04:33:23.278Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "12006f3b-dc73-9258-f456-71cc07929458",
-    "ts": "2026-12-16T04:31:18.143Z",
-    "ch": "influencefranco",
-    "artists": "SINZA",
-    "title": "Mon bébé"
   }
 ]
