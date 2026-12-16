@@ -1,5 +1,33 @@
 [
   {
+    "id": "a5232d2a-0f8c-cf71-e7d0-846f99817597",
+    "ts": "2026-12-16T03:28:16.234Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "18"
+  },
+  {
+    "id": "c5127311-a7ff-c11d-f0f9-fcaccf2ec46d",
+    "ts": "2026-12-16T03:27:35.177Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "2e60ecd5-4c96-5188-d6ac-e4a4c149b65a",
+    "ts": "2026-12-16T03:26:57.931Z",
+    "ch": "attitudefranco",
+    "artists": "BLEU REINE",
+    "title": "Cavalier Seul"
+  },
+  {
+    "id": "d270d248-633b-f1a0-9dc1-02d9e5772318",
+    "ts": "2026-12-16T03:26:02.545Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Rocky IV"
+  },
+  {
     "id": "2b86cec3-3755-7278-bacf-78551b253b15",
     "ts": "2026-12-16T03:23:53.826Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "11a70be3-5c35-6eec-df91-0a773d2459eb",
-    "ts": "2026-12-15T08:41:36.384Z",
-    "ch": "attitudefranco",
-    "artists": "oui merci",
-    "title": "Sans moi"
-  },
-  {
-    "id": "3c332fc4-e99e-c0a7-630f-03e4e20d4cfc",
-    "ts": "2026-12-15T08:39:39.326Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "27a53a90-ee43-7395-4880-2372f2446328",
-    "ts": "2026-12-15T08:37:53.000Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "93cb763c-3c36-52e2-a8fe-b39126726fbe",
-    "ts": "2026-12-15T08:37:51.572Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
   }
 ]
