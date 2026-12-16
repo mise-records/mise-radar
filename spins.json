@@ -1,5 +1,40 @@
 [
   {
+    "id": "e519e745-4af1-36d7-e50a-42e6f1475c09",
+    "ts": "2026-12-16T00:43:57.719Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "003a33c3-2b29-a48c-7b9a-54c0677587f1",
+    "ts": "2026-12-16T00:43:36.414Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "46f7da1a-5698-0b86-b3a0-9f52d09c0310",
+    "ts": "2026-12-16T00:40:53.018Z",
+    "ch": "influencefranco",
+    "artists": "Milli & Bob",
+    "title": "My Little Drum"
+  },
+  {
+    "id": "4f6b24d3-53d6-61a1-c3a7-6ae67e796f10",
+    "ts": "2026-12-16T00:40:36.056Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "Ovni"
+  },
+  {
+    "id": "9ee3a83b-a0f2-fc2b-61f6-40640859fb66",
+    "ts": "2026-12-16T00:40:26.414Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
     "id": "ce0ef713-4b0c-f0a5-5c59-03f54d42b5f8",
     "ts": "2026-12-16T00:37:25.771Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki",
     "title": "Gaye"
-  },
-  {
-    "id": "ccea4148-e504-d19b-7be2-1437ec9f6f56",
-    "ts": "2026-12-15T05:58:47.003Z",
-    "ch": "attitudefranco",
-    "artists": "Hate It Too",
-    "title": "Rien a faire"
-  },
-  {
-    "id": "3949d584-925a-fe27-9417-e6a61372ee46",
-    "ts": "2026-12-15T05:55:49.631Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "La Manic (1966)"
-  },
-  {
-    "id": "412c9b87-e626-8f35-131a-249bfd1f2266",
-    "ts": "2026-12-15T05:55:45.811Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Au bord du lac (feat. Nadja) (2013)"
-  },
-  {
-    "id": "4b3a3e57-787a-83df-4d7e-4dc541e72212",
-    "ts": "2026-12-15T05:55:35.246Z",
-    "ch": "attitudefranco",
-    "artists": "L'Affaire Pelican",
-    "title": "Le soleil tombe"
-  },
-  {
-    "id": "330e1e3c-e4c9-f245-b013-230fe3b63528",
-    "ts": "2026-12-15T05:53:04.314Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "D'ou je viens"
   }
 ]
