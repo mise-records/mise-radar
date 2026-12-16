@@ -1,5 +1,26 @@
 [
   {
+    "id": "bf0a540e-9f8e-6148-d672-7c0fa5a636dd",
+    "ts": "2026-12-16T18:42:40.216Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "5b4b8f89-e2d7-9f5d-453d-99f2eb34f144",
+    "ts": "2026-12-16T18:41:31.630Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
+    "id": "f2e56b4d-15b3-e9de-a094-a9137d8bc225",
+    "ts": "2026-12-16T18:40:21.090Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
     "id": "ba852a48-7ab0-5b3b-cff4-f8f5bcadb05d",
     "ts": "2026-12-16T18:38:31.078Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kristine St-Pierre et Justin Lacroix",
     "title": "Ma commande de Noel"
-  },
-  {
-    "id": "99d54cfc-0aad-aa19-7db1-cac87ad252b3",
-    "ts": "2026-12-16T00:02:08.043Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "f6662a66-ac42-de50-3b6d-b98cda0970d2",
-    "ts": "2026-12-16T00:01:45.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "24ba8ae8-fed8-ba94-91bd-e8b0207fa6ba",
-    "ts": "2026-12-16T00:00:15.152Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
   }
 ]
