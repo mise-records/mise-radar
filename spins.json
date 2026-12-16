@@ -1,5 +1,26 @@
 [
   {
+    "id": "97f3e119-dabd-4b88-1a7b-37cf7014fc89",
+    "ts": "2026-12-16T08:56:25.795Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "c6b044fa-e0a5-5c31-7bcf-df8eac32824c",
+    "ts": "2026-12-16T08:55:37.830Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "05b3c83a-c1c5-99c3-1ac5-743bbe126d1e",
+    "ts": "2026-12-16T08:55:04.419Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
     "id": "39ba71ce-d488-577c-a24c-2323e87d6bcf",
     "ts": "2026-12-16T08:52:36.424Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "31453845-d96f-b2cf-027e-a27c8b85ccac",
-    "ts": "2026-12-15T14:11:46.348Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "94baf55d-62f4-8ae9-4576-f90248aaba4c",
-    "ts": "2026-12-15T14:10:56.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "4b53e15d-7329-1199-f8fb-571a85d861b6",
-    "ts": "2026-12-15T14:10:33.876Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
   }
 ]
