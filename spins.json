@@ -1,5 +1,40 @@
 [
   {
+    "id": "3effaef0-61e0-9f8e-69dc-394694e1453c",
+    "ts": "2026-12-16T15:08:29.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Ne fais pas ca (1999)"
+  },
+  {
+    "id": "8cdc170e-6a5f-199d-f682-d31013f36426",
+    "ts": "2026-12-16T15:08:29.045Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
+    "id": "ebdd8220-40d9-685c-4ec1-6595784702d8",
+    "ts": "2026-12-16T15:08:13.532Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "251e648a-a3f6-548b-779a-73d47bc44989",
+    "ts": "2026-12-16T15:06:28.315Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Aube",
+    "title": "Ma Casquette (1966)"
+  },
+  {
+    "id": "6c89e456-f9fa-d6e3-85f4-77549bda85f6",
+    "ts": "2026-12-16T15:05:32.150Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
     "id": "279a8634-8b42-689b-690e-51b6284d1df2",
     "ts": "2026-12-16T15:04:47.753Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Indochine",
     "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "644b6eb6-1b0b-7fd8-504a-332a0e2feebb",
-    "ts": "2026-12-15T20:25:28.928Z",
-    "ch": "influencefranco",
-    "artists": "Angele & Justice",
-    "title": "What You Want"
-  },
-  {
-    "id": "4ae6f00a-5b9e-7610-378a-1bc6a3a5aa2b",
-    "ts": "2026-12-15T20:25:08.263Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "5e665ba6-3b2f-ce28-8622-8d49e0120923",
-    "ts": "2026-12-15T20:22:57.342Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "26c686e7-fb0e-0f6a-0135-e0fc3132e7c7",
-    "ts": "2026-12-15T20:21:34.462Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "3ea786f8-d66e-1323-1bef-903f289f3271",
-    "ts": "2026-12-15T20:21:10.478Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
   }
 ]
