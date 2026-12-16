@@ -1,5 +1,40 @@
 [
   {
+    "id": "4cb694dd-76bb-a581-2206-28a8c37b98dc",
+    "ts": "2026-12-16T04:34:48.513Z",
+    "ch": "attitudefranco",
+    "artists": "Claudie Letourneau",
+    "title": "La neige tombe"
+  },
+  {
+    "id": "33c0129c-271d-4dbd-56d3-a063467ecc74",
+    "ts": "2026-12-16T04:33:49.306Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "de1b4935-893e-a76c-b67d-55be0c9cc0f8",
+    "ts": "2026-12-16T04:33:23.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "12006f3b-dc73-9258-f456-71cc07929458",
+    "ts": "2026-12-16T04:31:18.143Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "9819a254-88a6-cf52-cebf-0f7ee14a4a7d",
+    "ts": "2026-12-16T04:29:26.490Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Voyager (1998)"
+  },
+  {
     "id": "95c72283-f596-7642-0889-a1604c23eac4",
     "ts": "2026-12-16T04:27:36.900Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "f1a9b66d-d125-946a-5fb8-aa88640df306",
-    "ts": "2026-12-15T09:43:38.417Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "72d37111-1d4f-34f4-882f-3293d3ed2ba2",
-    "ts": "2026-12-15T09:42:12.880Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "e4089500-da48-2bf6-c57a-a3003ef079cc",
-    "ts": "2026-12-15T09:40:09.400Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "c3dd0026-ab5a-a186-301a-a21f29f0f5d3",
-    "ts": "2026-12-15T09:40:01.436Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "On s'aimera toujours"
-  },
-  {
-    "id": "d82ea372-0b1e-1167-db86-a702575d0aaf",
-    "ts": "2026-12-15T09:39:26.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
   }
 ]
