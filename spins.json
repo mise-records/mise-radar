@@ -1,5 +1,40 @@
 [
   {
+    "id": "50f944e4-5f98-1132-9b75-0a2456315bd9",
+    "ts": "2026-12-16T17:18:48.046Z",
+    "ch": "influencefranco",
+    "artists": "Tifloccon",
+    "title": "ti claude"
+  },
+  {
+    "id": "bd55d1fd-cf7d-4ff0-de66-5ea833b555c9",
+    "ts": "2026-12-16T17:18:30.259Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "c4099eb3-84fe-43a9-edf0-ca87f2470d45",
+    "ts": "2026-12-16T17:17:32.960Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "ff781b36-c6f7-8dd9-978e-90ed7f600a06",
+    "ts": "2026-12-16T17:14:16.899Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "d69a7bd3-3fba-a438-9a25-60fce359e3e3",
+    "ts": "2026-12-16T17:14:07.241Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Entre Matane et Baton Rouge (2007)"
+  },
+  {
     "id": "ff92a259-32f4-c65c-55ea-5557d420b596",
     "ts": "2026-12-16T17:13:24.839Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "K'maro",
     "title": "Femme like u (2004)"
-  },
-  {
-    "id": "9bca7853-a72d-6789-2b46-19c8f0b68ebd",
-    "ts": "2026-12-15T22:34:38.255Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "0c1889c6-bd58-4423-2baa-97ba2a58c92d",
-    "ts": "2026-12-15T22:33:56.259Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "9f53af32-5886-5bf8-02f8-88d0724b121c",
-    "ts": "2026-12-15T22:33:37.448Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "70b9cdfc-a7d7-7e78-7061-b5122fe94082",
-    "ts": "2026-12-15T22:31:21.548Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "28da45b5-52d7-4ddc-d62f-4157bd7b80bd",
-    "ts": "2026-12-15T22:31:16.011Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Remora"
   }
 ]
