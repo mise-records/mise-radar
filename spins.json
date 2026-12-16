@@ -1,5 +1,26 @@
 [
   {
+    "id": "ce0ef713-4b0c-f0a5-5c59-03f54d42b5f8",
+    "ts": "2026-12-16T00:37:25.771Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "4fe836cc-03c5-36a1-732f-417a479e6fe2",
+    "ts": "2026-12-16T00:37:01.933Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "5e33620c-a5bf-8ac7-1439-4e214ab98365",
+    "ts": "2026-12-16T00:36:42.894Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "070700b3-4d65-56ff-39c4-77c6fcfa058e",
     "ts": "2026-12-16T00:33:52.050Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "D'ou je viens"
-  },
-  {
-    "id": "f9fd26ec-ac12-0699-70a2-ebde669239e0",
-    "ts": "2026-12-15T05:52:45.951Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Dolly Parton"
-  },
-  {
-    "id": "b1c72ec8-197a-798a-1419-e3a266d2ecbe",
-    "ts": "2026-12-15T05:51:51.845Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "dd68706a-fc21-ca71-3298-362b9823fa56",
-    "ts": "2026-12-15T05:49:34.763Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Petites joies"
   }
 ]
