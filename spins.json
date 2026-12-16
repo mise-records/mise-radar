@@ -1,5 +1,26 @@
 [
   {
+    "id": "9e847419-90f7-42a7-8219-38d9b1ae578c",
+    "ts": "2026-12-16T13:32:27.624Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "62704e26-6a06-eb82-434d-1db63e53514c",
+    "ts": "2026-12-16T13:31:53.272Z",
+    "ch": "attitudefranco",
+    "artists": "Karelle Beaudoin",
+    "title": "MAYDAY"
+  },
+  {
+    "id": "294fd89e-f3e6-3738-0c33-4fd5d42d7815",
+    "ts": "2026-12-16T13:30:52.184Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
     "id": "3c2b3228-f3b4-2731-0264-9cdb3ce45655",
     "ts": "2026-12-16T13:30:05.956Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fred Fortin",
     "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "94381cf0-5a68-ad75-782b-76337bf6fa9b",
-    "ts": "2026-12-15T18:52:37.519Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
-  },
-  {
-    "id": "c7cb201e-fb7b-0f7e-efc0-b7e8d5765dbf",
-    "ts": "2026-12-15T18:51:26.545Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "683f0a55-17ef-e5c9-57d6-aab11559983f",
-    "ts": "2026-12-15T18:50:51.577Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "J'espère encore que quelque part..."
   }
 ]
