@@ -1,5 +1,33 @@
 [
   {
+    "id": "4e4e1c8d-676f-4f13-eadb-901cffc95b12",
+    "ts": "2026-12-16T14:33:52.937Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "e418553f-2c89-b7b2-a8c6-cda7e58cd84c",
+    "ts": "2026-12-16T14:32:01.864Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "fa983261-9478-3645-a267-3a76603dc240",
+    "ts": "2026-12-16T14:31:29.045Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Schembri",
+    "title": "Elle danse"
+  },
+  {
+    "id": "01ed4c41-927f-eb18-14eb-9f4305536877",
+    "ts": "2026-12-16T14:30:28.524Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
     "id": "3e3e504b-a965-a09f-4e4e-9a03ff3b33c7",
     "ts": "2026-12-16T14:28:11.985Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Damien Robitaille",
     "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "253427a3-e561-9e11-6eaf-d723e12fa513",
-    "ts": "2026-12-15T19:50:59.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "85d07dde-d538-724c-7549-0af9a65f4fed",
-    "ts": "2026-12-15T19:50:30.515Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "9fd3a182-cfe4-23a9-7507-5b3e4e879029",
-    "ts": "2026-12-15T19:48:48.038Z",
-    "ch": "attitudefranco",
-    "artists": "San James",
-    "title": "Poupée de cire"
-  },
-  {
-    "id": "c5413ec4-e2b0-002d-23f6-15f6050648b6",
-    "ts": "2026-12-15T19:48:02.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
   }
 ]
