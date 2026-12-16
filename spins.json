@@ -1,5 +1,40 @@
 [
   {
+    "id": "565ba132-53f5-e066-b98e-848f7cd1a61d",
+    "ts": "2026-12-16T17:02:59.510Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "93f09586-0ba4-72f8-dceb-587db27fdc33",
+    "ts": "2026-12-16T17:02:43.437Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "94fe8a79-d869-6478-3a87-a561b0c1d204",
+    "ts": "2026-12-16T17:02:28.548Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "e133ccaa-545d-ebc3-edfb-0bfd300ede23",
+    "ts": "2026-12-16T17:00:17.454Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "d9f0de87-ced6-0523-72ec-bee02c820dd3",
+    "ts": "2026-12-16T17:00:13.749Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
     "id": "ec7aaf72-aaad-1fd9-9598-0b185d5a74d6",
     "ts": "2026-12-16T16:58:35.937Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "0d08623e-3d8b-acf1-e13f-a8f5fb522dc4",
-    "ts": "2026-12-15T22:21:21.949Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "e9579377-d8c0-a339-df95-da35be7d129e",
-    "ts": "2026-12-15T22:20:20.048Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "5d885306-94c1-45ab-232a-deec17736cdb",
-    "ts": "2026-12-15T22:19:35.764Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "ae74db9a-44a1-76b9-210f-08d0a84d880b",
-    "ts": "2026-12-15T22:17:47.517Z",
-    "ch": "attitudefranco",
-    "artists": "Vermeil",
-    "title": "Cuticules"
-  },
-  {
-    "id": "5df1a079-3e3f-7b6d-d80f-42344e5476ed",
-    "ts": "2026-12-15T22:17:00.517Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
   }
 ]
