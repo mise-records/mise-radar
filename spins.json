@@ -1,5 +1,33 @@
 [
   {
+    "id": "9375d3eb-247f-155b-686a-ced514f91816",
+    "ts": "2026-12-16T20:48:24.645Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "c9a30ee6-c5ca-0b2d-a1d7-ad4ab94d8728",
+    "ts": "2026-12-16T20:47:13.694Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "3fef7435-43cf-e072-c197-541656153993",
+    "ts": "2026-12-16T20:45:46.918Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "6c1f4caa-1daf-524c-0052-3d0fbd434b4b",
+    "ts": "2026-12-16T20:44:54.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Avec pas d'casque",
+    "title": "La journee qui s'en vient est..."
+  },
+  {
     "id": "2b447f14-6757-6008-acc3-ceb034496095",
     "ts": "2026-12-16T20:44:15.179Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "f99b4d7d-ad97-d589-f68d-b799df883d99",
-    "ts": "2026-12-16T02:09:10.987Z",
-    "ch": "influencefranco",
-    "artists": "Wu-sen",
-    "title": "Fait Chaud (avec Seamour)"
-  },
-  {
-    "id": "179da08d-9905-b9cd-9bad-8b9de7824548",
-    "ts": "2026-12-16T02:07:49.174Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "31e64df1-8de5-20ee-e4d8-6d981af1eefe",
-    "ts": "2026-12-16T02:05:24.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "9bf28b2c-5951-57c5-b6ca-9a0d55b8efb2",
-    "ts": "2026-12-16T02:04:41.012Z",
-    "ch": "influencefranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
