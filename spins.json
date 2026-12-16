@@ -1,5 +1,26 @@
 [
   {
+    "id": "e644bd07-cef7-520b-711c-74039ec7e6b5",
+    "ts": "2026-12-16T03:56:59.623Z",
+    "ch": "influencefranco",
+    "artists": "LE VIBE",
+    "title": "LIBRE RÉPONSE"
+  },
+  {
+    "id": "b5543a0c-3041-1ddc-917e-e1f67ce05d1f",
+    "ts": "2026-12-16T03:56:58.886Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "61888c33-1e30-5782-17df-759f04ee0d69",
+    "ts": "2026-12-16T03:56:19.415Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
     "id": "22d358c0-6dea-aeae-1d4d-1fa06be9c59e",
     "ts": "2026-12-16T03:53:13.394Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "La Boheme (1965)"
-  },
-  {
-    "id": "f58078b7-0646-75c3-ac45-320f341b835d",
-    "ts": "2026-12-15T09:07:01.819Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Diva"
-  },
-  {
-    "id": "2851fa2f-a8b4-cd0e-dc2d-3a4f49a513d1",
-    "ts": "2026-12-15T09:06:56.223Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "b98fc4d8-2fe7-7cc0-f325-a18111d13c99",
-    "ts": "2026-12-15T09:06:42.592Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
   }
 ]
