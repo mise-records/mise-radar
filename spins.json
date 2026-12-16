@@ -1,5 +1,47 @@
 [
   {
+    "id": "3c4f9a88-3fa9-2459-8ddc-ad018aab70be",
+    "ts": "2026-12-16T21:04:39.069Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "9a1083dc-6114-2e25-09bd-7e2f67f54f61",
+    "ts": "2026-12-16T21:03:58.412Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "cd36b89f-5a07-05d1-9955-e69bf51fca0c",
+    "ts": "2026-12-16T21:03:41.247Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "6623cdcb-db7c-7d30-1770-cc83a1709956",
+    "ts": "2026-12-16T21:01:16.736Z",
+    "ch": "influencefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mon etoile de Noel"
+  },
+  {
+    "id": "e0a2b3c4-8712-c6d5-3ded-9f0eec8058a2",
+    "ts": "2026-12-16T21:00:46.733Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "6bcd2a99-8152-ca2b-3c33-2e6b127918bc",
+    "ts": "2026-12-16T21:00:38.562Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
     "id": "272c29d4-4d26-aead-035a-ee33102cb009",
     "ts": "2026-12-16T20:57:47.202Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "Le droit de chialer (1992)"
-  },
-  {
-    "id": "f81da78e-98f2-f3d5-171d-c023bfcc6c09",
-    "ts": "2026-12-16T02:24:05.311Z",
-    "ch": "influencefranco",
-    "artists": "SAM & Allen B",
-    "title": "Idiot"
-  },
-  {
-    "id": "e7a2b81f-2221-e69f-d4b5-70b4d4a116ff",
-    "ts": "2026-12-16T02:22:42.097Z",
-    "ch": "attitudefranco",
-    "artists": "Marily Dorion",
-    "title": "A force de jouer"
-  },
-  {
-    "id": "f4451245-8d30-b76f-8c69-ddeb707b247e",
-    "ts": "2026-12-16T02:22:18.730Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "71f8a9c0-66a2-c1ba-e790-2d2c430dfba9",
-    "ts": "2026-12-16T02:20:04.281Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "0c22f663-598e-1420-e894-6009817472e5",
-    "ts": "2026-12-16T02:19:48.783Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "f1c36407-2e40-ed90-d9f7-f02b5aa45500",
-    "ts": "2026-12-16T02:19:43.377Z",
-    "ch": "attitudefranco",
-    "artists": "Laviolette",
-    "title": "Duel"
   }
 ]
