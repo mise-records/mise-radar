@@ -1,5 +1,47 @@
 [
   {
+    "id": "4eaab191-0301-3b85-a31e-a6ec98312871",
+    "ts": "2026-12-16T19:40:12.094Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "c9bc202d-6803-d3c7-47c5-c798340c6957",
+    "ts": "2026-12-16T19:39:31.608Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "a6af6dea-8f80-d767-e93d-5e2addd98e77",
+    "ts": "2026-12-16T19:38:35.841Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "4193b35d-9819-477f-8f2a-5c86f0d40bfe",
+    "ts": "2026-12-16T19:36:55.594Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
+    "id": "610943a6-bf36-fe9b-d66c-30b385d2d682",
+    "ts": "2026-12-16T19:35:21.518Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "0bb28a12-782a-93f6-850d-cd4a5d09f197",
+    "ts": "2026-12-16T19:34:46.349Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Drop",
+    "title": "T'oublier"
+  },
+  {
     "id": "a878049a-0056-d842-3e39-2a27d3d34015",
     "ts": "2026-12-16T19:34:14.198Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "329a272a-b521-41a4-62f5-6e6673e4f005",
-    "ts": "2026-12-16T01:03:07.998Z",
-    "ch": "influencefranco",
-    "artists": "Yves Jacques",
-    "title": "On ne peut pas tous etre pauvre (1981)"
-  },
-  {
-    "id": "a91f4903-01e0-9afa-df4f-634f9e430332",
-    "ts": "2026-12-16T01:01:12.931Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "3169b9d7-ce15-58fb-5a7e-49b343290ca5",
-    "ts": "2026-12-16T01:00:17.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "2437dfdd-6c87-cea0-0137-320a712f522c",
-    "ts": "2026-12-16T01:00:11.327Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "d3e99676-6bac-f5c0-5286-b276a7982aeb",
-    "ts": "2026-12-16T00:56:27.488Z",
-    "ch": "influencefranco",
-    "artists": "Tayc",
-    "title": "N'y pense plus"
-  },
-  {
-    "id": "dc28e5d4-1161-7ddd-54f3-f1925b5fa803",
-    "ts": "2026-12-16T00:55:52.382Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
   }
 ]
