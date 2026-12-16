@@ -1,5 +1,40 @@
 [
   {
+    "id": "1011f566-16cd-d431-d363-89deada1e575",
+    "ts": "2026-12-16T17:37:42.816Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "f7bb1650-a530-1187-5046-f184bffa7d89",
+    "ts": "2026-12-16T17:36:48.793Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "873e8747-eb49-8981-5667-47e6f9135c27",
+    "ts": "2026-12-16T17:36:39.616Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
+    "id": "8ee8c3c7-78e0-bc2c-c732-295dfc2f8645",
+    "ts": "2026-12-16T17:35:17.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Signe (avec Statzz)"
+  },
+  {
+    "id": "fef3c4c5-41a8-1b82-83cc-b47343c29d9e",
+    "ts": "2026-12-16T17:33:58.618Z",
+    "ch": "attitudefranco",
+    "artists": "Jacques Dutronc",
+    "title": "La fille du Pere Noel"
+  },
+  {
     "id": "7552ee19-1c01-fcde-58f9-63368d974f76",
     "ts": "2026-12-16T17:32:16.748Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Original Gros Bonnet",
     "title": "Les ondes"
-  },
-  {
-    "id": "086e7627-d334-b93c-37a8-68ec66c1273f",
-    "ts": "2026-12-15T22:59:25.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "ef50fda1-6ba7-cac4-569a-c041286be72c",
-    "ts": "2026-12-15T22:56:54.036Z",
-    "ch": "influencefranco",
-    "artists": "DeFoy",
-    "title": "Je m'en fous"
-  },
-  {
-    "id": "fd3c0ffe-fe61-ec35-c696-bf6e95144409",
-    "ts": "2026-12-15T22:56:41.349Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
-  },
-  {
-    "id": "9ace0c91-ee57-ccdf-f4f5-2f5b47e042bd",
-    "ts": "2026-12-15T22:55:38.623Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "e2583461-7e87-cdf4-1bf7-9f86f63126a5",
-    "ts": "2026-12-15T22:53:18.494Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
   }
 ]
