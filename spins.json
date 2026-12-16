@@ -1,5 +1,26 @@
 [
   {
+    "id": "2b75ab97-ed40-6e87-d2ef-bbd450e74db1",
+    "ts": "2026-12-16T21:58:20.745Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
+    "id": "cb2ae105-3168-5ac6-0b91-ce6089e58af0",
+    "ts": "2026-12-16T21:58:12.600Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Ma vie"
+  },
+  {
+    "id": "e6da2b76-5823-00eb-fd99-80029777001a",
+    "ts": "2026-12-16T21:57:48.725Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
     "id": "517f223d-d9cb-543c-c1b0-0515226f3dcf",
     "ts": "2026-12-16T21:55:06.956Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rosie Valland",
     "title": "Attiser le dilemme"
-  },
-  {
-    "id": "e2f613f5-e0f0-1a39-aa3c-7777a99cdc54",
-    "ts": "2026-12-16T03:11:05.504Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "d7a6aade-beed-2f75-4d47-404fe68ed5c3",
-    "ts": "2026-12-16T03:08:18.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "4de65706-2108-6765-1cb7-dacefadc5591",
-    "ts": "2026-12-16T03:08:11.039Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
   }
 ]
