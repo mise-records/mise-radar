@@ -1,5 +1,33 @@
 [
   {
+    "id": "191e6f93-59f4-e40b-aa27-3ea4316d0386",
+    "ts": "2026-12-16T10:49:12.762Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "4d0d2c40-350e-bb11-8977-af70a885ca12",
+    "ts": "2026-12-16T10:49:01.734Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "14a6fe80-842f-a63d-f412-69a5a71dc6d2",
+    "ts": "2026-12-16T10:47:05.650Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "9c1ce8b3-c00e-9c49-9ea3-755818edef35",
+    "ts": "2026-12-16T10:46:28.786Z",
+    "ch": "attitudefranco",
+    "artists": "Cassily",
+    "title": "Oublier ton Nom"
+  },
+  {
     "id": "1356588e-32fb-5d02-7f3e-66f3515804b6",
     "ts": "2026-12-16T10:45:09.459Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "70f8077b-6c39-a232-ad73-5c13a08dbcd7",
-    "ts": "2026-12-15T16:07:48.533Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "0d42bc74-7072-8426-b520-455397fd9ad1",
-    "ts": "2026-12-15T16:07:01.560Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "1fd4c292-4797-0fd7-90f3-3d3705849875",
-    "ts": "2026-12-15T16:06:36.458Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "b1430e1d-7cd2-9540-db1e-cc73c8f57cd5",
-    "ts": "2026-12-15T16:04:17.607Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
   }
 ]
