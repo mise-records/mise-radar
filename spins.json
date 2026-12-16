@@ -1,5 +1,47 @@
 [
   {
+    "id": "766d5843-bb20-cf91-8462-2d697c294a93",
+    "ts": "2026-12-16T06:37:24.309Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "81fd08ea-3745-9fc0-d082-63fc77b6b1d8",
+    "ts": "2026-12-16T06:36:23.456Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
+    "id": "fd49689e-b099-51c4-49ac-9a6ef618f17b",
+    "ts": "2026-12-16T06:36:22.101Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Mon Joe (1978)"
+  },
+  {
+    "id": "f4e3c5a9-1929-9ae9-c624-3a440a6ad40e",
+    "ts": "2026-12-16T06:35:17.955Z",
+    "ch": "influencefranco",
+    "artists": "Inouï & Juan Talo Naranjo",
+    "title": "Marianne (feat. Mike Clay & Juan Talo)"
+  },
+  {
+    "id": "ac5a7436-6727-a7fd-7425-b8a1f2fe21f6",
+    "ts": "2026-12-16T06:34:00.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "d7766d4b-bd8d-9265-f3fd-029682d28e00",
+    "ts": "2026-12-16T06:33:51.590Z",
+    "ch": "attitudefranco",
+    "artists": "Major Lee",
+    "title": "Les Guerriers Du Dimanche"
+  },
+  {
     "id": "d28a6fe6-85b0-1267-cfca-3d36d8ca43e2",
     "ts": "2026-12-16T06:32:12.876Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grace of Arc",
     "title": "La fin"
-  },
-  {
-    "id": "6dc6f10d-4382-98a3-8b18-fbfbb71efdbd",
-    "ts": "2026-12-15T11:53:21.956Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "f6de1a30-1eb1-3d5d-9e0a-c8bc0b3fd267",
-    "ts": "2026-12-15T11:53:05.144Z",
-    "ch": "influencefranco",
-    "artists": "Mayfly",
-    "title": "Ma peau brule"
-  },
-  {
-    "id": "349e82fc-6c11-f0e4-c0e4-7c4ded84bcf0",
-    "ts": "2026-12-15T11:51:58.524Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Kearney",
-    "title": "Jusqu'a Noel (av. Gabrielle Shonk)"
-  },
-  {
-    "id": "ec6e1776-c01f-f140-3a92-453658bd1138",
-    "ts": "2026-12-15T11:49:45.865Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "6b2e178c-87f8-9269-f44f-ca71293794a7",
-    "ts": "2026-12-15T11:49:27.598Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "d4e4a3b7-4163-7a3c-9f10-b9517c52d3f1",
-    "ts": "2026-12-15T11:49:00.572Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
   }
 ]
