@@ -1,5 +1,26 @@
 [
   {
+    "id": "cdb474ca-ddc7-aba4-6f0f-b15a1bad5741",
+    "ts": "2026-12-16T14:17:04.657Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "97951d84-0ef4-4a80-c10a-172a2fa8a89c",
+    "ts": "2026-12-16T14:16:56.602Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "b9407fa7-8e24-a744-d727-a4d6eb9442c7",
+    "ts": "2026-12-16T14:15:24.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Dolores (1968)"
+  },
+  {
     "id": "0635ba50-5bc7-d527-2fd7-15797b6a0874",
     "ts": "2026-12-16T14:13:06.291Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Après Tout",
     "title": "On fera briller le ciel"
-  },
-  {
-    "id": "f654a252-d7e9-7ff1-1027-10616c4e2506",
-    "ts": "2026-12-15T19:35:59.547Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "e11b6e23-198a-cf67-f01d-f43a2a5c1f26",
-    "ts": "2026-12-15T19:35:40.751Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "d3019cb3-1f15-a467-c62f-2dc89fe55fc2",
-    "ts": "2026-12-15T19:35:32.234Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
   }
 ]
