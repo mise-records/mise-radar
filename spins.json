@@ -1,5 +1,47 @@
 [
   {
+    "id": "1e0b12a9-5714-cd13-6c69-5c04ccb95fa4",
+    "ts": "2026-12-16T21:14:45.259Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "3f58f520-3f6d-ce3d-2f43-c4a6bb23d3ca",
+    "ts": "2026-12-16T21:13:05.557Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Prefere, Zach Chico & Adamo",
+    "title": "Nuage"
+  },
+  {
+    "id": "e8ee1a8a-ba9a-3d8e-4b68-153b18795f92",
+    "ts": "2026-12-16T21:12:59.223Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
+    "id": "14b65963-09ba-2478-2b3a-b2de55dcb552",
+    "ts": "2026-12-16T21:11:55.672Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leclerc",
+    "title": "Tangerine"
+  },
+  {
+    "id": "a64d3a47-b028-3f1d-606e-20d2278c5078",
+    "ts": "2026-12-16T21:09:36.855Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "9665c94c-3964-38af-8583-e03bddc529d1",
+    "ts": "2026-12-16T21:08:55.523Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
     "id": "5989e91c-5ab2-ae92-fa1a-2a0ee3c5deba",
     "ts": "2026-12-16T21:07:22.856Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "Le picbois (1974)"
-  },
-  {
-    "id": "fddb825d-e239-2d14-dd01-79c176da637c",
-    "ts": "2026-12-16T02:31:18.555Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "19cd2fbb-2e7e-537b-eacf-1f09edc1cf2c",
-    "ts": "2026-12-16T02:30:33.137Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Everyday"
-  },
-  {
-    "id": "e4090820-63f7-58b2-1c31-055604102e52",
-    "ts": "2026-12-16T02:28:43.718Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "01297ddc-43b3-20b2-710a-19cfe4113744",
-    "ts": "2026-12-16T02:28:34.484Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "L'avenir est plus proche qu'avant (2004)"
-  },
-  {
-    "id": "d88553fc-97aa-ff5d-f216-147d71a8bb34",
-    "ts": "2026-12-16T02:27:30.713Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Whine"
-  },
-  {
-    "id": "dc1910e2-c9f8-4ca7-a124-cea3a1a71f23",
-    "ts": "2026-12-16T02:26:58.359Z",
-    "ch": "influencefranco",
-    "artists": "Andee",
-    "title": "Running Wild (VF)"
   }
 ]
