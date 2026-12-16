@@ -1,5 +1,33 @@
 [
   {
+    "id": "738f6245-733b-9030-db22-88f12a09222b",
+    "ts": "2026-12-16T01:13:49.779Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "c9d05b8d-b260-3835-fc2b-f1d3b455ed3a",
+    "ts": "2026-12-16T01:13:12.507Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "J'aurai ton enfant quand meme"
+  },
+  {
+    "id": "beb6ee65-b1e8-b986-3a38-1dfd9f4fb133",
+    "ts": "2026-12-16T01:13:07.870Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Tout L'amour Qu'on Donne"
+  },
+  {
+    "id": "5f9f3728-23b3-506e-3bd5-2dad66d516ba",
+    "ts": "2026-12-16T01:10:41.570Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
     "id": "a5c820f1-23df-270f-1c53-0026e9decdbb",
     "ts": "2026-12-16T01:10:00.685Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Obey The Brave",
     "title": "Calme le jeu"
-  },
-  {
-    "id": "9bd6f0f9-6986-d54b-fb90-61c7407267ff",
-    "ts": "2026-12-15T06:26:20.450Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "0735582d-25fd-95cc-a09c-31bddb44eeae",
-    "ts": "2026-12-15T06:25:34.448Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "ff15416b-2729-1b3e-081e-3b125c1c953c",
-    "ts": "2026-12-15T06:25:04.544Z",
-    "ch": "attitudefranco",
-    "artists": "Jérémi Mourand",
-    "title": "Triste époque formidable"
-  },
-  {
-    "id": "c9c481c3-afc2-b689-3687-504ca6810cee",
-    "ts": "2026-12-15T06:23:39.365Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine Marin, Komedza & Ryan Payne",
-    "title": "Elegie"
   }
 ]
