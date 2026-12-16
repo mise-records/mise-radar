@@ -1,5 +1,47 @@
 [
   {
+    "id": "d9c47dc9-878b-c988-4139-49ec1c5b70cb",
+    "ts": "2026-12-16T06:49:44.989Z",
+    "ch": "attitudefranco",
+    "artists": "Madiba King",
+    "title": "Territoire"
+  },
+  {
+    "id": "d3f0ce9c-10e5-9205-c657-0a5357fe14b3",
+    "ts": "2026-12-16T06:47:38.957Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
+    "id": "a624f049-ca73-6027-62d5-bfb2c2de45dd",
+    "ts": "2026-12-16T06:47:15.171Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Barracuda"
+  },
+  {
+    "id": "b01d9e7d-ec6b-71c2-2ec5-e357e6a146cd",
+    "ts": "2026-12-16T06:47:11.145Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "ae6fed81-afa5-7439-4c65-a0fc6ddb7594",
+    "ts": "2026-12-16T06:44:44.242Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
+    "id": "2fe57e6e-8296-e2ef-ed3b-ce8c38c8382a",
+    "ts": "2026-12-16T06:43:39.099Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Rester dehors"
+  },
+  {
     "id": "93cbee2e-d461-2944-c112-bd2bda2e6e06",
     "ts": "2026-12-16T06:43:01.787Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Delphine",
     "title": "TDPM"
-  },
-  {
-    "id": "ee4751f1-d72f-5ffc-a737-0497712811ec",
-    "ts": "2026-12-15T12:05:46.706Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "e6876a21-d930-7a9e-73f1-e9992b126581",
-    "ts": "2026-12-15T12:03:26.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "1d04e66b-450c-12d5-d2c4-1bd8f8b8406d",
-    "ts": "2026-12-15T12:02:59.590Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "79ca6d25-34f7-742e-6f78-06dfd6222146",
-    "ts": "2026-12-15T12:02:22.117Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "44508b60-4dde-c627-4d41-d323836c377a",
-    "ts": "2026-12-15T11:59:44.779Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "4599d59a-a7a9-77cd-2d80-50f69a091d90",
-    "ts": "2026-12-15T11:59:12.988Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
   }
 ]
