@@ -1,5 +1,33 @@
 [
   {
+    "id": "3373d4ea-a6b1-589b-ebce-f78e84e82bb7",
+    "ts": "2026-12-16T18:02:26.215Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "e0cc071d-713b-246a-e836-e54c26e4145c",
+    "ts": "2026-12-16T18:02:12.412Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "dcc22a97-5e91-168e-e7b2-7b6289e3197c",
+    "ts": "2026-12-16T18:00:55.625Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "26817f0e-035b-7cc0-434a-6370d60af420",
+    "ts": "2026-12-16T18:00:14.658Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
     "id": "ffecdbb4-b502-cced-d5f8-af1ad8567462",
     "ts": "2026-12-16T17:59:01.614Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Swing",
     "title": "ILY"
-  },
-  {
-    "id": "c20fbdf2-21d7-628c-fea0-a4e959cba9fd",
-    "ts": "2026-12-15T23:24:01.216Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
-  },
-  {
-    "id": "ed2cd4ad-00a1-8cee-08d4-4a5d804b61d5",
-    "ts": "2026-12-15T23:23:46.974Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "2cb4efa1-c743-7fe1-3474-7a513bb620b6",
-    "ts": "2026-12-15T23:22:38.504Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "8bc715bf-c672-753a-3989-f9749fb1b039",
-    "ts": "2026-12-15T23:21:04.221Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
   }
 ]
