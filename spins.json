@@ -1,5 +1,47 @@
 [
   {
+    "id": "1a600121-3536-26f1-de3b-1d3791e4ec14",
+    "ts": "2026-12-16T12:03:35.688Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "7dc2ecb9-3255-af23-8362-1d19fc795c2b",
+    "ts": "2026-12-16T12:03:21.607Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "8c7e1053-9819-c36f-c935-c6bc234f72a6",
+    "ts": "2026-12-16T12:01:12.018Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "1361715e-dfaf-2185-92c8-3ded23b133c7",
+    "ts": "2026-12-16T12:00:39.462Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Clio",
+    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
+  },
+  {
+    "id": "7243764a-601d-7eb2-f6a5-fd4dcfd4bac0",
+    "ts": "2026-12-16T12:00:00.263Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "966996ea-2a37-cb3d-b4f2-868542fdb17d",
+    "ts": "2026-12-16T11:59:59.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
     "id": "2f4941f4-d3c0-3d65-a8b0-978c13c45545",
     "ts": "2026-12-16T11:56:45.873Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "8096b83d-b3fa-8715-b394-bb6910b6be03",
-    "ts": "2026-12-15T17:23:50.780Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
-  },
-  {
-    "id": "4d2185a8-6add-c8bb-52c0-5470da9406a1",
-    "ts": "2026-12-15T17:23:31.612Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "7bdc7bf8-5ad4-c7ed-fca2-b46889ac4a1c",
-    "ts": "2026-12-15T17:22:45.883Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "6ddf9215-0e78-1b76-2723-b26de48340c0",
-    "ts": "2026-12-15T17:21:07.605Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "78511fdb-128a-4085-6ddf-1488a55722e9",
-    "ts": "2026-12-15T17:20:03.359Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "7ea3e529-eac0-167a-cbcb-45d9af8fdc27",
-    "ts": "2026-12-15T17:19:00.342Z",
-    "ch": "attitudefranco",
-    "artists": "Vidjay Rangaya",
-    "title": "Deja demain"
   }
 ]
