@@ -1,5 +1,19 @@
 [
   {
+    "id": "fda7ecac-f62d-a2b7-c3d1-b14269fdc11e",
+    "ts": "2026-12-16T11:43:22.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "cf88f60d-ce24-c62a-375b-8c7110b167be",
+    "ts": "2026-12-16T11:39:50.652Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "97efdeff-41e3-4bd7-b076-42c750515d31",
     "ts": "2026-12-16T11:39:38.111Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mylene Farmer",
     "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "7fef18d1-2e3e-eb8a-770f-867ac3d04ce2",
-    "ts": "2026-12-15T17:01:13.702Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "85231306-3bcd-1eb8-6eaa-6fbf8bf388d4",
-    "ts": "2026-12-15T17:00:02.914Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
   }
 ]
