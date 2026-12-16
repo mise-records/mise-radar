@@ -1,5 +1,26 @@
 [
   {
+    "id": "ac0d5498-87e5-3351-c7f3-a8c2924fa6b6",
+    "ts": "2026-12-16T22:28:47.368Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Coffee (feat. Dub Silence et Adamo)"
+  },
+  {
+    "id": "c543df7d-d9c0-1284-afba-21c152b85e95",
+    "ts": "2026-12-16T22:28:31.835Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
+    "id": "8d7a4737-bd38-c615-a98e-e5c9f858b254",
+    "ts": "2026-12-16T22:26:02.464Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Souffleuse (feat. Johannie Tremblay)"
+  },
+  {
     "id": "36428f0f-3199-76aa-ca9b-a13611eb0bad",
     "ts": "2026-12-16T22:24:34.318Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mika",
     "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "3ad93ce3-4be4-86e1-20b6-57c09429b6c1",
-    "ts": "2026-12-16T03:40:11.611Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "L'amour du troisieme couplet"
-  },
-  {
-    "id": "3028ad3d-8879-1438-a8ef-ecb5d1fc59a8",
-    "ts": "2026-12-16T03:38:06.657Z",
-    "ch": "attitudefranco",
-    "artists": "Alex Burger",
-    "title": "C'est pas l'Perou"
-  },
-  {
-    "id": "55af5bd7-6ef4-9c44-93f1-426caf5160a2",
-    "ts": "2026-12-16T03:37:34.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
   }
 ]
