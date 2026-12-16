@@ -1,5 +1,47 @@
 [
   {
+    "id": "de351bda-7ccf-db1c-a95f-2cb9c7d31750",
+    "ts": "2026-12-16T06:07:38.809Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "b0d9c39a-1ffd-76f3-b227-524b2fc9e66a",
+    "ts": "2026-12-16T06:07:37.402Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "4a713340-ee06-c355-59eb-6dbd377315d8",
+    "ts": "2026-12-16T06:06:55.939Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
+    "id": "b3fd7426-6ca5-558c-49b0-c70d9923d854",
+    "ts": "2026-12-16T06:04:47.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "78328008-ffaa-b834-5fa0-4d9a142c71a1",
+    "ts": "2026-12-16T06:04:18.312Z",
+    "ch": "attitudefranco",
+    "artists": "Ska Sound System",
+    "title": "Pure Laine"
+  },
+  {
+    "id": "ec1f0d61-0c04-fc68-adaf-bbd0522ea4d7",
+    "ts": "2026-12-16T06:03:37.949Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Revolte vers (feat. Dan Fiyah Beats)"
+  },
+  {
     "id": "516a3c05-471f-8ab2-2a81-acfe7c913f5a",
     "ts": "2026-12-16T06:02:02.563Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mara Tremblay",
     "title": "Le bateau (1999)"
-  },
-  {
-    "id": "669e0792-9cd1-64f6-adf2-5f721aa40208",
-    "ts": "2026-12-15T11:21:39.740Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "e78cc75a-1c5e-7cf0-1a2a-1fc102c743c3",
-    "ts": "2026-12-15T11:20:50.163Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "a5604dd8-2acf-b753-e972-6a5749821921",
-    "ts": "2026-12-15T11:18:41.949Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
-  },
-  {
-    "id": "0028b1fa-6324-426f-3488-f714643d8209",
-    "ts": "2026-12-15T11:17:41.293Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "3bcfee02-713b-b8f4-d53b-b298b357b99c",
-    "ts": "2026-12-15T11:16:29.775Z",
-    "ch": "attitudefranco",
-    "artists": "Saints Martyrs",
-    "title": "Enfants de choeur (feat. Margaret Tracteur)"
-  },
-  {
-    "id": "20375516-dd96-8b02-ee95-b2a43b89d342",
-    "ts": "2026-12-15T11:14:23.718Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
   }
 ]
