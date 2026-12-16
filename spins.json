@@ -1,5 +1,40 @@
 [
   {
+    "id": "e5121d9d-f04b-a9f8-b294-546eae40acab",
+    "ts": "2026-12-16T18:19:20.878Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "4bec1317-8716-b950-9f11-305cc17c4120",
+    "ts": "2026-12-16T18:17:39.350Z",
+    "ch": "influencefranco",
+    "artists": "Naisha Azor",
+    "title": "Bye Bye"
+  },
+  {
+    "id": "d2dda3d1-5d38-88c6-fb38-acb4d31aa989",
+    "ts": "2026-12-16T18:17:23.422Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "On Fait C'qu'on Aime (2002)"
+  },
+  {
+    "id": "e1d42681-b031-a43e-729f-3d599ccd03a9",
+    "ts": "2026-12-16T18:16:23.057Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "a3f96d98-1895-3101-45c0-b1950d0085e9",
+    "ts": "2026-12-16T18:15:03.513Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Qc History X"
+  },
+  {
     "id": "4afe0dfe-9959-70ed-1fe5-f5f584308286",
     "ts": "2026-12-16T18:13:27.791Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ya Cetidon",
     "title": "Kob"
-  },
-  {
-    "id": "0905af57-4ddd-638e-6edc-8dda94bb4eff",
-    "ts": "2026-12-15T23:43:06.465Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Pourquoi j'écris"
-  },
-  {
-    "id": "4422bda4-7719-2096-9a16-9df2eff3692e",
-    "ts": "2026-12-15T23:41:33.356Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "5b0d5bd7-9eca-6286-2d5e-719638ada898",
-    "ts": "2026-12-15T23:40:52.884Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Touchee-Coulee (R.E.)"
-  },
-  {
-    "id": "bca415ef-c14a-9fed-940b-5303d5202b17",
-    "ts": "2026-12-15T23:40:18.909Z",
-    "ch": "attitudefranco",
-    "artists": "Meteo",
-    "title": "Paradis"
-  },
-  {
-    "id": "56f1a8d6-743f-5499-2428-3350ed2b12a1",
-    "ts": "2026-12-15T23:37:58.124Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
