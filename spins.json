@@ -1,5 +1,40 @@
 [
   {
+    "id": "1d85ab93-c8c4-ab86-a525-c3694908ec82",
+    "ts": "2026-12-16T05:23:58.107Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "4596fdd2-8d87-13c5-336b-9a478c0aa3a5",
+    "ts": "2026-12-16T05:23:56.140Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "77"
+  },
+  {
+    "id": "da5176b9-def9-89c1-cca3-18f652c70145",
+    "ts": "2026-12-16T05:23:34.537Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "e83627a8-591b-a619-bd4c-14fe61643b29",
+    "ts": "2026-12-16T05:20:35.175Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Solo Night (version francaise)"
+  },
+  {
+    "id": "dce9d809-12c7-05e4-337f-c77ba543fe17",
+    "ts": "2026-12-16T05:20:26.242Z",
+    "ch": "attitudefranco",
+    "artists": "Requin Chagrin",
+    "title": "Croisades"
+  },
+  {
     "id": "24283be0-bf44-4143-cbca-250b91859172",
     "ts": "2026-12-16T05:18:24.948Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia",
     "title": "Valentina"
-  },
-  {
-    "id": "e388be9d-d636-9272-41e7-f48f5445aec1",
-    "ts": "2026-12-15T10:36:13.419Z",
-    "ch": "attitudefranco",
-    "artists": "Janvier L'ete",
-    "title": "Noel C'est Trop Triste"
-  },
-  {
-    "id": "3e259247-c4d0-204a-f3e0-fac7e5cc146a",
-    "ts": "2026-12-15T10:34:10.672Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "bbf8f0d8-f2fa-5e1e-8031-6c22697e364d",
-    "ts": "2026-12-15T10:32:35.757Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "d5188ae3-0b9d-4712-3085-140b76f26fe9",
-    "ts": "2026-12-15T10:30:59.619Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "e03338e0-af23-40a3-26e0-0a346c3fe31c",
-    "ts": "2026-12-15T10:30:45.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
