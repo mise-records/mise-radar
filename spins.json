@@ -1,5 +1,40 @@
 [
   {
+    "id": "39ba71ce-d488-577c-a24c-2323e87d6bcf",
+    "ts": "2026-12-16T08:52:36.424Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "edb62400-1615-f079-82ec-4b479de06888",
+    "ts": "2026-12-16T08:52:02.437Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "9e7d9d12-6eb9-fd64-d856-6f240d4404cc",
+    "ts": "2026-12-16T08:51:45.007Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "aa07efb1-87de-4082-3291-13cc9e5e7552",
+    "ts": "2026-12-16T08:48:53.733Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "285b698a-5bba-3fa7-c9fd-b6f8162f9c61",
+    "ts": "2026-12-16T08:48:38.883Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Last In Line (2024)"
+  },
+  {
     "id": "6a2d702b-a2e6-33d8-940c-4ed3078a746b",
     "ts": "2026-12-16T08:47:09.840Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Damso, Blynk",
     "title": "MTL"
-  },
-  {
-    "id": "0d35e11a-5a54-a546-4400-7466f8d83d2d",
-    "ts": "2026-12-15T14:09:51.416Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "e61b80fe-add2-4338-4f79-30c82a922c8a",
-    "ts": "2026-12-15T14:07:08.579Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "09d9768d-043d-cdb4-18fa-3352bd48711b",
-    "ts": "2026-12-15T14:07:06.833Z",
-    "ch": "influencefranco",
-    "artists": "Täbi Yosha",
-    "title": "Red Flag [Version francaise]"
-  },
-  {
-    "id": "ee8eab8f-8023-5386-42d6-7a183b8f4346",
-    "ts": "2026-12-15T14:06:47.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "1239e492-067e-e98a-d6b2-ae235aa60268",
-    "ts": "2026-12-15T14:04:05.710Z",
-    "ch": "influencefranco",
-    "artists": "Therapie Taxi",
-    "title": "Hit Sale (feat. Romeo Elvis)"
   }
 ]
