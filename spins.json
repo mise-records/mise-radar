@@ -1,5 +1,68 @@
 [
   {
+    "id": "d37bafe6-2709-f479-4b8c-9ef4ca486b1d",
+    "ts": "2026-12-16T18:58:11.868Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "4736ea1d-1998-0178-141a-2eeacfc2011b",
+    "ts": "2026-12-16T18:56:58.696Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
+    "id": "578a22d0-0764-cc1e-be99-a50d74fd6519",
+    "ts": "2026-12-16T18:56:45.493Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Ton coeur qui bat"
+  },
+  {
+    "id": "0c9d8a07-9b1e-9691-a44d-dc12498d7810",
+    "ts": "2026-12-16T18:54:28.717Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "f23e9ab7-1fb3-c1f0-28c6-1f8d3cb5b4ac",
+    "ts": "2026-12-16T18:54:04.487Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "a798f69a-8a46-c76a-4b6f-8781d2756c7f",
+    "ts": "2026-12-16T18:53:45.812Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "dfc24661-8b2f-3689-5693-8e1b09416685",
+    "ts": "2026-12-16T18:51:41.969Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Ce qui me rend vivant"
+  },
+  {
+    "id": "a9a92720-5108-f1e3-db92-e6e5c8875b34",
+    "ts": "2026-12-16T18:51:21.496Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "e39bd0f9-63ce-d720-e11c-b32415caef67",
+    "ts": "2026-12-16T18:50:11.849Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
     "id": "dafa6bfb-9dee-04b9-b549-3bc69f146d56",
     "ts": "2026-12-16T18:48:37.465Z",
     "ch": "lestubesfranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vulgaires Machins",
     "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "f62fd183-4fdf-e3bb-82c8-17e9795214b0",
-    "ts": "2026-12-16T00:20:11.085Z",
-    "ch": "attitudefranco",
-    "artists": "Claudia Bouvette, Sophia Bel",
-    "title": "First Date (Version francaise)"
-  },
-  {
-    "id": "51b7aec8-e508-6465-d504-605f5079215b",
-    "ts": "2026-12-16T00:19:56.230Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "27a31d53-5e1b-ebaf-883d-d28f37c8d164",
-    "ts": "2026-12-16T00:17:44.657Z",
-    "ch": "attitudefranco",
-    "artists": "Talk",
-    "title": "La Ziguezon"
-  },
-  {
-    "id": "45f584db-c6ce-0da2-3081-cd9c3c83a383",
-    "ts": "2026-12-16T00:16:56.515Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "e6dfa4ed-5ea4-0277-e893-bd4f2f6d87a6",
-    "ts": "2026-12-16T00:14:32.873Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "1b77d716-1dfd-ece6-dae8-c0b3053d44d9",
-    "ts": "2026-12-16T00:14:12.834Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "76243238-a4dc-e9dd-b9b9-f91568963e54",
-    "ts": "2026-12-16T00:13:23.614Z",
-    "ch": "influencefranco",
-    "artists": "Georgio & Coeur de Pirate",
-    "title": "Concept flou"
-  },
-  {
-    "id": "7ab6a33e-1486-2c61-9708-9897ee5614b6",
-    "ts": "2026-12-16T00:10:08.564Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
-  },
-  {
-    "id": "30763884-e047-4719-e768-f233d5c2b105",
-    "ts": "2026-12-16T00:08:44.968Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
   }
 ]
