@@ -1,5 +1,26 @@
 [
   {
+    "id": "7511f529-a1ae-693e-a044-b6b6ef1ed450",
+    "ts": "2026-12-16T02:18:21.664Z",
+    "ch": "attitudefranco",
+    "artists": "avec Laviolette",
+    "title": "@siriusxmfranco"
+  },
+  {
+    "id": "70692117-8e2a-cf95-1d4d-b404af6d66ff",
+    "ts": "2026-12-16T02:17:37.813Z",
+    "ch": "influencefranco",
+    "artists": "Blynk",
+    "title": "Sans voix"
+  },
+  {
+    "id": "b6850379-ec47-f77b-c467-644be9460978",
+    "ts": "2026-12-16T02:16:33.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
     "id": "b330807f-decc-10c6-9425-d3d336c7278f",
     "ts": "2026-12-16T02:14:19.153Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JJJu",
     "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "70b8722b-8916-e50e-92b7-59f9165b4579",
-    "ts": "2026-12-15T07:29:52.332Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "9494f125-690c-4f97-ce48-8ed185b804ba",
-    "ts": "2026-12-15T07:27:15.953Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "69b56eee-be0c-ff67-03ce-621d51c248b0",
-    "ts": "2026-12-15T07:27:06.684Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
   }
 ]
