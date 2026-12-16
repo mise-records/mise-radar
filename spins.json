@@ -1,5 +1,54 @@
 [
   {
+    "id": "3bcecb7e-0eb0-3393-f53a-bd8309065792",
+    "ts": "2026-12-16T11:48:58.748Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "3763096c-81bd-5980-04d3-9f67c837b5a9",
+    "ts": "2026-12-16T11:48:48.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "ab817502-dd6a-cb4a-d1a6-e66e0c48f50c",
+    "ts": "2026-12-16T11:48:46.177Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Lapointe",
+    "title": "La fuite"
+  },
+  {
+    "id": "f0298b83-4e84-82ad-fabb-e076bd51ba31",
+    "ts": "2026-12-16T11:46:07.161Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "9212acfb-2f9b-103e-d24e-2180c4dbde7a",
+    "ts": "2026-12-16T11:46:04.339Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "6448f4b7-051f-26ba-f20c-fc32acec8eb6",
+    "ts": "2026-12-16T11:43:58.240Z",
+    "ch": "attitudefranco",
+    "artists": "Jade Lessard",
+    "title": "J'veux pas être ici"
+  },
+  {
+    "id": "e46918c8-8790-e1de-21a3-ebf525d775fd",
+    "ts": "2026-12-16T11:43:43.893Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
     "id": "fda7ecac-f62d-a2b7-c3d1-b14269fdc11e",
     "ts": "2026-12-16T11:43:22.089Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "19bb2b65-cd4d-40ba-265c-93c0d17ba050",
-    "ts": "2026-12-15T17:08:45.792Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "5dffe122-8c6c-2c18-4585-2e415a94f336",
-    "ts": "2026-12-15T17:08:32.574Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "AFROKEB"
-  },
-  {
-    "id": "09c1dfa1-53be-7a91-c916-f8291a8b87d7",
-    "ts": "2026-12-15T17:06:46.064Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "d72876d8-497d-bf7e-f0e4-702a37e82925",
-    "ts": "2026-12-15T17:05:52.324Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "b0cbdde1-cdfd-a97c-53f4-90e0b2b9729e",
-    "ts": "2026-12-15T17:04:17.963Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "400128e8-eb38-f6bb-3c1d-bed0b4e7ec78",
-    "ts": "2026-12-15T17:04:07.927Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "c96722a8-0b64-4146-48ac-52c20101d5e2",
-    "ts": "2026-12-15T17:02:00.075Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
   }
 ]
