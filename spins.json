@@ -1,5 +1,33 @@
 [
   {
+    "id": "21fee50b-911a-d2da-ebeb-3ceb8e80ae0e",
+    "ts": "2026-12-17T09:43:56.522Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Bull's Eye (2012)"
+  },
+  {
+    "id": "88e654c5-1405-8bb2-eaa7-a3205fe761b7",
+    "ts": "2026-12-17T09:43:33.767Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "36b7e3d7-476b-9645-8a92-54db9a5d683d",
+    "ts": "2026-12-17T09:41:17.345Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "686a6dcd-7ee2-7b6a-cc72-5f356e1d91c9",
+    "ts": "2026-12-17T09:40:28.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
     "id": "c9406d6d-0d22-d16e-2b33-1685de54a7b8",
     "ts": "2026-12-17T09:40:00.345Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Annie Villeneuve",
     "title": "Promenade en traineau"
-  },
-  {
-    "id": "9fa6d65f-2151-f984-314c-600f650535ec",
-    "ts": "2026-12-16T15:02:06.936Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "56654e5c-abfd-116d-a039-68f001c74140",
-    "ts": "2026-12-16T15:00:33.710Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "54c0a0fb-b478-ed66-3688-05e0084a3eae",
-    "ts": "2026-12-16T15:00:12.835Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "157ebf0b-45b8-66f4-3e3b-2f1fa213829c",
-    "ts": "2026-12-16T14:59:19.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
   }
 ]
