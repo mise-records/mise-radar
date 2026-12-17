@@ -1,5 +1,33 @@
 [
   {
+    "id": "3ae12c2e-22ce-70a6-ea13-febb98b30171",
+    "ts": "2026-12-17T22:34:11.884Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "6b042b28-35aa-fa45-ad83-fc6b151bf696",
+    "ts": "2026-12-17T22:33:35.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "4655fc3f-44b0-f7e9-c786-cde3ca49ac08",
+    "ts": "2026-12-17T22:32:28.391Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "f06450eb-b98f-84d3-d0dc-e4b482326be7",
+    "ts": "2026-12-17T22:30:40.042Z",
+    "ch": "attitudefranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
     "id": "4a8710e1-d065-5086-dcc2-759929946d68",
     "ts": "2026-12-17T22:29:59.035Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "fe7e46c6-65c5-6356-a449-9a397ecaba50",
-    "ts": "2026-12-17T04:02:48.665Z",
-    "ch": "influencefranco",
-    "artists": "Marlogang",
-    "title": "Carree"
-  },
-  {
-    "id": "891aa21c-e85d-f4be-0f13-170aef961695",
-    "ts": "2026-12-17T03:59:55.917Z",
-    "ch": "attitudefranco",
-    "artists": "Bon Enfant",
-    "title": "Porcelaine"
-  },
-  {
-    "id": "7ff8efd9-3344-550b-250d-83f054998a14",
-    "ts": "2026-12-17T03:59:38.500Z",
-    "ch": "influencefranco",
-    "artists": "OGB",
-    "title": "Rebondir (feat FouKi)"
-  },
-  {
-    "id": "5d6bfeb6-fc52-320f-cf47-9f2b3e3e5b20",
-    "ts": "2026-12-17T03:58:25.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
   }
 ]
