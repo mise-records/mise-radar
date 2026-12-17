@@ -1,5 +1,40 @@
 [
   {
+    "id": "e4adfaf2-c9cd-dbd9-88a8-8d0e907f692c",
+    "ts": "2026-12-17T00:23:05.127Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "99e7f52e-392e-e61c-b138-1b494233cbfa",
+    "ts": "2026-12-17T00:22:20.422Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
+    "id": "b94e8e29-553b-4c15-2c2c-d54f0a7db1f4",
+    "ts": "2026-12-17T00:22:11.050Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "4cce65cb-50e5-2a03-71a9-8b4ec9681d4c",
+    "ts": "2026-12-17T00:19:46.409Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
+    "id": "15a7f797-a265-02cd-218a-7a3910fb0b2e",
+    "ts": "2026-12-17T00:19:39.113Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
     "id": "505b5e30-5638-425f-985e-7239504e5a42",
     "ts": "2026-12-17T00:18:57.346Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "La Chicane",
     "title": "Calvaire (1998)"
-  },
-  {
-    "id": "a28060ed-30dd-c0cf-af6d-374314e328be",
-    "ts": "2026-12-16T05:36:13.366Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle & Benny Adam",
-    "title": "Ses dents"
-  },
-  {
-    "id": "786d4448-20d2-5dec-be89-66368ceb054d",
-    "ts": "2026-12-16T05:33:49.953Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "ae839747-89ee-3714-706a-c20d08a837fc",
-    "ts": "2026-12-16T05:33:31.290Z",
-    "ch": "influencefranco",
-    "artists": "Sens Uniq",
-    "title": "Demain"
-  },
-  {
-    "id": "d709c4be-c82b-91d5-be6e-310a10a8ddaf",
-    "ts": "2026-12-16T05:32:54.012Z",
-    "ch": "lestubesfranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "4f4e28ee-605b-901f-7951-58ee96d016f5",
-    "ts": "2026-12-16T05:31:12.771Z",
-    "ch": "influencefranco",
-    "artists": "N.aY, Lito",
-    "title": "On Est Ensemble"
   }
 ]
