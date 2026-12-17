@@ -1,5 +1,26 @@
 [
   {
+    "id": "301fdb10-6d87-e8c3-145d-d3710071eeac",
+    "ts": "2026-12-17T16:34:10.936Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "0a64e1bc-bef3-8187-23e8-103b90735a0a",
+    "ts": "2026-12-17T16:32:34.390Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "9bceb7b0-7357-3d97-67e1-24da1bc20bb1",
+    "ts": "2026-12-17T16:31:19.919Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "2596f599-554e-36f0-b81a-b0c318589d84",
     "ts": "2026-12-17T16:29:56.373Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Amarante",
     "title": "Noel c'est nous"
-  },
-  {
-    "id": "1a037dde-26c8-03ed-ca5b-ebd3d8e7e5d5",
-    "ts": "2026-12-16T22:02:00.767Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "82c90cad-3d03-092f-ab8c-d0799595e96e",
-    "ts": "2026-12-16T22:01:13.579Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "9bf13f9c-661f-7629-62ae-d7435ac91892",
-    "ts": "2026-12-16T22:00:37.749Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
   }
 ]
