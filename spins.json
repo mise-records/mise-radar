@@ -1,5 +1,26 @@
 [
   {
+    "id": "11cbc22d-990e-0bd9-0548-d65f00394f41",
+    "ts": "2026-12-17T09:23:31.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "db4bd59f-6d94-7e71-8c50-d2ec44993f09",
+    "ts": "2026-12-17T09:22:27.984Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Le grand rendez-vous"
+  },
+  {
+    "id": "fc856bdd-c4f1-f83d-7cad-bca547c88ea6",
+    "ts": "2026-12-17T09:22:01.153Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "GODDAMN!"
+  },
+  {
     "id": "3e234541-6288-0c71-0172-824ecfe9e419",
     "ts": "2026-12-17T09:18:51.417Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Entre Matane et Baton Rouge (2007)"
-  },
-  {
-    "id": "7facf176-a837-080b-beef-a6d75263ed92",
-    "ts": "2026-12-16T14:41:29.336Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "9f39d533-e7eb-77a9-d8df-2ea71c0e1171",
-    "ts": "2026-12-16T14:41:05.380Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "0b8391cb-0de4-f9b5-f0c8-afbf782482b6",
-    "ts": "2026-12-16T14:39:10.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Loin (2014)"
   }
 ]
