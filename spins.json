@@ -1,5 +1,33 @@
 [
   {
+    "id": "56f288ea-7f37-6dea-9ab3-52f59967bffd",
+    "ts": "2026-12-17T06:29:16.905Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "e33d51f5-3b17-29b0-97fa-08131bc1d7d9",
+    "ts": "2026-12-17T06:28:12.468Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Mene",
+    "title": "Ski-doo"
+  },
+  {
+    "id": "a1a4776a-d1ac-6708-807c-a8ca7a6bcb50",
+    "ts": "2026-12-17T06:26:46.347Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "75b0224a-e1e9-6e29-c6a8-a14f9ec94ab1",
+    "ts": "2026-12-17T06:25:33.440Z",
+    "ch": "attitudefranco",
+    "artists": "Feu Toute!",
+    "title": "Cours"
+  },
+  {
     "id": "1fd57630-3407-a7df-eeee-940357066a41",
     "ts": "2026-12-17T06:25:12.865Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jade Lessard",
     "title": "J'veux pas être ici"
-  },
-  {
-    "id": "e46918c8-8790-e1de-21a3-ebf525d775fd",
-    "ts": "2026-12-16T11:43:43.893Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "fda7ecac-f62d-a2b7-c3d1-b14269fdc11e",
-    "ts": "2026-12-16T11:43:22.089Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "cf88f60d-ce24-c62a-375b-8c7110b167be",
-    "ts": "2026-12-16T11:39:50.652Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "97efdeff-41e3-4bd7-b076-42c750515d31",
-    "ts": "2026-12-16T11:39:38.111Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le Chat du Cafe des Artistes (1970)"
   }
 ]
