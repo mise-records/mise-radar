@@ -1,5 +1,33 @@
 [
   {
+    "id": "2bfda048-732f-04f5-af13-5ea432434256",
+    "ts": "2026-12-17T01:13:45.241Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "C'est N'importe Quoi (oulalala)"
+  },
+  {
+    "id": "e917e4cb-aa4b-4f39-88ad-a056847f5409",
+    "ts": "2026-12-17T01:13:03.462Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "02e8fb4e-bba3-2c9b-3060-14ac4d674643",
+    "ts": "2026-12-17T01:11:20.237Z",
+    "ch": "influencefranco",
+    "artists": "Oliver Twist X Oliver Orange",
+    "title": "Soleil"
+  },
+  {
+    "id": "13866bff-2614-0a92-d275-d41f195c702c",
+    "ts": "2026-12-17T01:10:50.264Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
     "id": "bd90cf92-8787-e980-685a-2e708eb723ea",
     "ts": "2026-12-17T01:08:27.262Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Laisse tomber les filles (1964)"
-  },
-  {
-    "id": "c45593ac-ae32-3ae5-b028-494156f55add",
-    "ts": "2026-12-16T06:28:03.535Z",
-    "ch": "attitudefranco",
-    "artists": "Chyenex",
-    "title": "Gueule de bois"
-  },
-  {
-    "id": "fec7239b-9589-1815-d1d9-a7bbf4f5746a",
-    "ts": "2026-12-16T06:26:11.956Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage; Virginie B; Nectar Palace",
-    "title": "Nos Corps"
-  },
-  {
-    "id": "a1eecb74-3785-a026-e2e0-51635e23d2a1",
-    "ts": "2026-12-16T06:25:07.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "416d91c2-4eea-8f84-6a02-66862a2b45e3",
-    "ts": "2026-12-16T06:24:38.992Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Ultra-sonde"
   }
 ]
