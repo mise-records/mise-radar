@@ -1,5 +1,47 @@
 [
   {
+    "id": "85a75625-e50e-554f-336e-dc369ac0124e",
+    "ts": "2026-12-17T13:24:36.397Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "ccee7c31-643b-60b1-60be-6acecaa70605",
+    "ts": "2026-12-17T13:23:48.804Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "8f5a4d98-aa6a-6400-648e-e796d79162f5",
+    "ts": "2026-12-17T13:23:24.676Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier & 3 & Moi",
+    "title": "L'envie de la vie"
+  },
+  {
+    "id": "e351774b-63e8-689e-ae76-0bfb23697511",
+    "ts": "2026-12-17T13:21:01.104Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "d237cfd8-0f69-896b-7889-38bcad1068f1",
+    "ts": "2026-12-17T13:20:28.082Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "d3824978-e695-a76f-e9e3-7e23858504be",
+    "ts": "2026-12-17T13:19:30.005Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
     "id": "8cc72b84-a184-a9c9-1b88-9de4143f7467",
     "ts": "2026-12-17T13:17:36.066Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Toxic (to Me) - French Version"
-  },
-  {
-    "id": "f2e56b4d-15b3-e9de-a094-a9137d8bc225",
-    "ts": "2026-12-16T18:40:21.090Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "ba852a48-7ab0-5b3b-cff4-f8f5bcadb05d",
-    "ts": "2026-12-16T18:38:31.078Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "b736d31b-eadb-0e01-53ea-67877e8b67e2",
-    "ts": "2026-12-16T18:37:13.412Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "858093f4-f297-af62-3569-02b210741273",
-    "ts": "2026-12-16T18:35:47.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephanie",
-    "title": "Ouragan (1986)"
-  },
-  {
-    "id": "8bc6f616-6a2f-fca7-4363-cd3c026d346c",
-    "ts": "2026-12-16T18:35:07.994Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "606921d7-0409-075f-bad4-26239b1211a9",
-    "ts": "2026-12-16T18:34:06.649Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
   }
 ]
