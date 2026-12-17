@@ -1,5 +1,33 @@
 [
   {
+    "id": "b7917738-f8fb-6475-0a47-b3c355d6d134",
+    "ts": "2026-12-17T18:24:09.404Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le columbarium (2004)"
+  },
+  {
+    "id": "90a14cac-1001-d92e-0ce0-734700354ae2",
+    "ts": "2026-12-17T18:21:37.692Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "8f598601-135a-377e-87c3-7fd9dfd67cc6",
+    "ts": "2026-12-17T18:21:27.017Z",
+    "ch": "attitudefranco",
+    "artists": "Mantisse",
+    "title": "Le nom d'un chien"
+  },
+  {
+    "id": "4d119c9a-c395-6b8e-7dea-12cf1f66eb9e",
+    "ts": "2026-12-17T18:19:39.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
     "id": "1d86fe8c-b5a2-8bb7-81bc-45cdbb129f17",
     "ts": "2026-12-17T18:19:11.304Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mitsou",
     "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "e279cfd4-9495-a452-a942-00bd0bd53ed8",
-    "ts": "2026-12-16T23:54:23.360Z",
-    "ch": "influencefranco",
-    "artists": "Hansom Eli",
-    "title": "Oumamie"
-  },
-  {
-    "id": "0c2918ad-9b4a-f7ae-d110-687a82c465eb",
-    "ts": "2026-12-16T23:54:10.669Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "e3a014f9-5b79-d653-b3e5-a3c9a7270ea0",
-    "ts": "2026-12-16T23:52:40.175Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "d388a20a-bd72-5df6-a135-eeabd28af0f0",
-    "ts": "2026-12-16T23:50:33.349Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
   }
 ]
