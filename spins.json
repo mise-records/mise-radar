@@ -1,5 +1,47 @@
 [
   {
+    "id": "f27aee59-3ae0-de94-e8dc-5fbec61b3734",
+    "ts": "2026-12-17T02:19:12.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
+    "id": "577be419-5683-97ed-073a-d1341068e383",
+    "ts": "2026-12-17T02:18:39.535Z",
+    "ch": "attitudefranco",
+    "artists": "2Freres",
+    "title": "Carolane"
+  },
+  {
+    "id": "8cda0550-cb0b-a5f9-71dc-d5a0d632f7cd",
+    "ts": "2026-12-17T02:17:58.368Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "2cbe5ebd-d143-4ec6-8d3b-a818fde200a4",
+    "ts": "2026-12-17T02:15:22.748Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "5084e539-b516-4e6d-5b92-2a56518e2830",
+    "ts": "2026-12-17T02:15:12.713Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "L'age du Bronze"
+  },
+  {
+    "id": "5cb401ad-20c1-b4c2-b263-9d88c0a31ab4",
+    "ts": "2026-12-17T02:15:00.157Z",
+    "ch": "influencefranco",
+    "artists": "Rick Pagano",
+    "title": "Comment t'oublier"
+  },
+  {
     "id": "e98bc5fd-3d24-c264-4643-9c048aeacc1f",
     "ts": "2026-12-17T02:13:22.023Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott & Jeunes rêveurs",
     "title": "Bien Ensemble"
-  },
-  {
-    "id": "24957576-4b14-0757-e065-a41cea4b45b4",
-    "ts": "2026-12-16T07:32:36.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "d1944588-41bc-b01c-50b3-38849ed9091b",
-    "ts": "2026-12-16T07:31:54.886Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "9ed0ee5f-72ca-07dd-dff9-dc125cac4b00",
-    "ts": "2026-12-16T07:31:05.686Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "143eb0b1-72b7-f69c-85bb-c0c2322ed5f4",
-    "ts": "2026-12-16T07:28:52.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "d6f942a5-8e40-e61a-1f43-2efd51817759",
-    "ts": "2026-12-16T07:27:43.553Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "91426141-6a1b-eb93-bd7a-185a6f4c8c27",
-    "ts": "2026-12-16T07:27:41.207Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
   }
 ]
