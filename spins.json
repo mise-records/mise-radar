@@ -1,5 +1,26 @@
 [
   {
+    "id": "8cc72b84-a184-a9c9-1b88-9de4143f7467",
+    "ts": "2026-12-17T13:17:36.066Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "d10ca726-0333-f5f4-c545-6b927058a425",
+    "ts": "2026-12-17T13:16:49.815Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "6b438748-735f-692f-0413-fdf9dc2755e0",
+    "ts": "2026-12-17T13:15:32.655Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Edgar (1996)"
+  },
+  {
     "id": "de91ee37-7376-78b4-a5a0-b43b64190db9",
     "ts": "2026-12-17T13:14:46.920Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "ff563f10-95f0-8f41-9bbb-dfe1c1641eef",
-    "ts": "2026-12-16T18:34:04.458Z",
-    "ch": "influencefranco",
-    "artists": "Les BB",
-    "title": "J'ai vu maman embrasser (1993)"
-  },
-  {
-    "id": "5eaee1ef-495b-2832-0d7b-35787893eac8",
-    "ts": "2026-12-16T18:31:42.382Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "0ef08bbb-3bcd-56b2-cd01-69bd35995de2",
-    "ts": "2026-12-16T18:31:21.064Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
   }
 ]
