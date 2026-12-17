@@ -1,5 +1,33 @@
 [
   {
+    "id": "10e2e58d-29c5-7f45-25e2-b3691096fbbb",
+    "ts": "2026-12-17T09:53:24.289Z",
+    "ch": "attitudefranco",
+    "artists": "Juste Robert, Ariane Roy",
+    "title": "Cap-Pele"
+  },
+  {
+    "id": "dd932248-0134-c8e9-c49f-e3b983eff4a5",
+    "ts": "2026-12-17T09:52:28.851Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "aed5070f-09dd-9173-db0e-a9b7588fa32c",
+    "ts": "2026-12-17T09:50:57.102Z",
+    "ch": "influencefranco",
+    "artists": "Pierre Lapointe, Fishbach",
+    "title": "L'origine du mal"
+  },
+  {
+    "id": "b69645c3-0c61-8b27-82cd-5f53c95def65",
+    "ts": "2026-12-17T09:50:18.113Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "4e55d851-f3d0-a3ea-68ec-7acb5d197305",
     "ts": "2026-12-17T09:48:14.731Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Allo Allo",
     "title": "La Fin du Monde"
-  },
-  {
-    "id": "3effaef0-61e0-9f8e-69dc-394694e1453c",
-    "ts": "2026-12-16T15:08:29.876Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "8cdc170e-6a5f-199d-f682-d31013f36426",
-    "ts": "2026-12-16T15:08:29.045Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
-  },
-  {
-    "id": "ebdd8220-40d9-685c-4ec1-6595784702d8",
-    "ts": "2026-12-16T15:08:13.532Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "251e648a-a3f6-548b-779a-73d47bc44989",
-    "ts": "2026-12-16T15:06:28.315Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
   }
 ]
