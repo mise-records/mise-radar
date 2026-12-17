@@ -1,5 +1,47 @@
 [
   {
+    "id": "39caf4de-8a0b-3e52-9c21-a9d9911a94a2",
+    "ts": "2026-12-17T22:18:47.275Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
+    "id": "ae187fac-d4bd-d412-4374-ff32accb1781",
+    "ts": "2026-12-17T22:17:40.780Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Degaine (ft Damso)"
+  },
+  {
+    "id": "116eae3d-2d3c-ce20-f7ad-1eba04f31e97",
+    "ts": "2026-12-17T22:17:25.966Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "62c83c63-6423-46f8-576b-4cde844a79b0",
+    "ts": "2026-12-17T22:16:14.082Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "c0656085-1c67-4356-d435-145213612320",
+    "ts": "2026-12-17T22:15:11.033Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "076f4a9e-5a26-5ae9-c5e0-2fee10715eb2",
+    "ts": "2026-12-17T22:14:36.710Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "24a4f750-f9fb-fd08-4f2c-bf776ff628aa",
     "ts": "2026-12-17T22:11:03.484Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ponctuation",
     "title": "Exil"
-  },
-  {
-    "id": "3b14199c-9d68-3abc-0f36-4f2ec77bd4d3",
-    "ts": "2026-12-17T03:45:15.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "183e52c7-8c2a-27ac-0b82-bd8f2d7ed23f",
-    "ts": "2026-12-17T03:44:04.930Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "MINIMUM"
-  },
-  {
-    "id": "89448a61-382f-1478-ae5d-5b05d656328e",
-    "ts": "2026-12-17T03:43:04.770Z",
-    "ch": "attitudefranco",
-    "artists": "Anis",
-    "title": "Tour Eiffel"
-  },
-  {
-    "id": "d744f29c-28f3-04b0-3491-d55052814637",
-    "ts": "2026-12-17T03:41:55.921Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Fayolle"
-  },
-  {
-    "id": "0870dd8d-5a21-1a5a-f173-3a92858efed8",
-    "ts": "2026-12-17T03:40:37.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Montreal (1974)"
-  },
-  {
-    "id": "89ec2f4c-010b-a0d3-876f-7a042397fa27",
-    "ts": "2026-12-17T03:39:58.265Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
   }
 ]
