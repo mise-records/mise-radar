@@ -1,5 +1,26 @@
 [
   {
+    "id": "24a4f750-f9fb-fd08-4f2c-bf776ff628aa",
+    "ts": "2026-12-17T22:11:03.484Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "ee77c37f-18f4-33c9-4815-17f15d7adfd1",
+    "ts": "2026-12-17T22:10:48.063Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "9427abb1-e5b8-9d9a-2ff7-e21cfd984b37",
+    "ts": "2026-12-17T22:10:30.410Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
     "id": "21573d21-3b5e-5385-8dd5-928905ef0e99",
     "ts": "2026-12-17T22:09:02.393Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "a3027c08-b0ca-1232-a33d-5c9f0775e90e",
-    "ts": "2026-12-17T03:38:59.766Z",
-    "ch": "influencefranco",
-    "artists": "Keny Arkana",
-    "title": "Quelque chose de pur"
-  },
-  {
-    "id": "196a762f-c13e-e9eb-f138-765b50c625a7",
-    "ts": "2026-12-17T03:36:48.477Z",
-    "ch": "attitudefranco",
-    "artists": "Cobra Barbara",
-    "title": "Rien faire"
-  },
-  {
-    "id": "501eee5b-7782-e5e2-e4ae-a2c18c31aa62",
-    "ts": "2026-12-17T03:36:42.787Z",
-    "ch": "influencefranco",
-    "artists": "Dawa Mafia",
-    "title": "Bah ouais"
   }
 ]
