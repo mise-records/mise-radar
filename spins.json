@@ -1,5 +1,47 @@
 [
   {
+    "id": "1b4a0c56-d88a-13ea-07ab-75d735d3b331",
+    "ts": "2026-12-17T14:57:59.880Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Durand",
+    "title": "Quelque chose de beau"
+  },
+  {
+    "id": "bdbf4498-f254-3cf7-523c-f22d228daefb",
+    "ts": "2026-12-17T14:57:32.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "dbb68751-8b1f-4f49-54ab-3a7cc7abebd1",
+    "ts": "2026-12-17T14:57:14.080Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Trop tard"
+  },
+  {
+    "id": "34d0a561-7d4f-9851-f0d2-c4b672eedb4e",
+    "ts": "2026-12-17T14:54:58.305Z",
+    "ch": "attitudefranco",
+    "artists": "Mel et Marie",
+    "title": "J'serai toujours la"
+  },
+  {
+    "id": "f27467e0-8e3e-2908-289d-046743e6049a",
+    "ts": "2026-12-17T14:53:48.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
+    "id": "e63c8d0d-84f3-24f5-0d12-f448abe4d6d3",
+    "ts": "2026-12-17T14:53:35.828Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
     "id": "1e75d7af-4f88-7b46-ed69-728ecdfaf80c",
     "ts": "2026-12-17T14:51:01.404Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "04fc275d-e053-0d6f-4add-a5f8db14e8b4",
-    "ts": "2026-12-16T20:17:05.031Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "dccfb066-8c5b-05e7-e3fc-fd0d753af142",
-    "ts": "2026-12-16T20:13:48.586Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
-  },
-  {
-    "id": "d41c6578-e67e-b5ad-75fa-525cd722a235",
-    "ts": "2026-12-16T20:13:26.840Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Maheu",
-    "title": "Ma Marilyn (1997)"
-  },
-  {
-    "id": "00873434-e6ff-042d-eb56-85cc155a6e05",
-    "ts": "2026-12-16T20:13:04.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "8e0421e7-d11e-6b8e-397f-4b3a04d179dc",
-    "ts": "2026-12-16T20:10:29.624Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "c6e4ae5f-5437-aadb-1fcf-91f3cf3b8c82",
-    "ts": "2026-12-16T20:10:20.615Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
   }
 ]
