@@ -1,5 +1,33 @@
 [
   {
+    "id": "c7796d1a-8023-d3b0-dc20-8e01a165d4bb",
+    "ts": "2026-12-17T01:33:25.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Patricia Carli",
+    "title": "Le lion (1967)"
+  },
+  {
+    "id": "ca5d1d7b-86ad-01ca-82b8-6ff67c6f9435",
+    "ts": "2026-12-17T01:32:14.410Z",
+    "ch": "influencefranco",
+    "artists": "Lea Morgane",
+    "title": "Jungle Urbaine"
+  },
+  {
+    "id": "10a35bf3-bbdc-a9a6-002a-89b39a3f837a",
+    "ts": "2026-12-17T01:31:58.870Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "e382242a-bcd0-c86c-af36-1de7142bc099",
+    "ts": "2026-12-17T01:30:14.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "63cc963f-abe1-9d9a-56fc-f51ae3776d1f",
     "ts": "2026-12-17T01:29:01.595Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Miels",
     "title": "Barracuda"
-  },
-  {
-    "id": "b01d9e7d-ec6b-71c2-2ec5-e357e6a146cd",
-    "ts": "2026-12-16T06:47:11.145Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "ae6fed81-afa5-7439-4c65-a0fc6ddb7594",
-    "ts": "2026-12-16T06:44:44.242Z",
-    "ch": "influencefranco",
-    "artists": "Nikki Yanofsky",
-    "title": "Big Mouth (version Française)"
-  },
-  {
-    "id": "2fe57e6e-8296-e2ef-ed3b-ce8c38c8382a",
-    "ts": "2026-12-16T06:43:39.099Z",
-    "ch": "attitudefranco",
-    "artists": "Oktoplut",
-    "title": "Rester dehors"
-  },
-  {
-    "id": "93cbee2e-d461-2944-c112-bd2bda2e6e06",
-    "ts": "2026-12-16T06:43:01.787Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
   }
 ]
