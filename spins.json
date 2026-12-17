@@ -1,5 +1,47 @@
 [
   {
+    "id": "f5823e9a-01d8-b12e-3490-b987a88f3558",
+    "ts": "2026-12-17T05:34:56.319Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "3909b980-7d79-a5a0-652a-728a78b777a2",
+    "ts": "2026-12-17T05:33:40.945Z",
+    "ch": "attitudefranco",
+    "artists": "Nuage Flou",
+    "title": "La vie des rois"
+  },
+  {
+    "id": "a582349b-dea1-a6b8-0094-593273c0e850",
+    "ts": "2026-12-17T05:33:30.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "1d0884d4-c145-0e5c-4571-e0e244e06d17",
+    "ts": "2026-12-17T05:32:16.522Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "71247709-70be-3a5a-29f0-9e1b0bf44ce2",
+    "ts": "2026-12-17T05:29:51.236Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "5a293275-b33f-1df5-a474-b365ac07039b",
+    "ts": "2026-12-17T05:29:31.246Z",
+    "ch": "attitudefranco",
+    "artists": "Slater & Fils",
+    "title": "Watatatow"
+  },
+  {
     "id": "250d198a-49fc-2cac-c917-4db0554fdb26",
     "ts": "2026-12-17T05:29:03.318Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "14a6fe80-842f-a63d-f412-69a5a71dc6d2",
-    "ts": "2026-12-16T10:47:05.650Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "9c1ce8b3-c00e-9c49-9ea3-755818edef35",
-    "ts": "2026-12-16T10:46:28.786Z",
-    "ch": "attitudefranco",
-    "artists": "Cassily",
-    "title": "Oublier ton Nom"
-  },
-  {
-    "id": "1356588e-32fb-5d02-7f3e-66f3515804b6",
-    "ts": "2026-12-16T10:45:09.459Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "831853cc-6ca4-ed43-5f3e-65df120ba863",
-    "ts": "2026-12-16T10:44:25.337Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
-  },
-  {
-    "id": "eeaccf36-8660-c7fa-cd52-4cd9469850ff",
-    "ts": "2026-12-16T10:44:08.599Z",
-    "ch": "lestubesfranco",
-    "artists": "Air",
-    "title": "Sexy Boy (1998)"
-  },
-  {
-    "id": "7a9a8f13-a8a6-af2b-949c-ff41710edd98",
-    "ts": "2026-12-16T10:42:38.260Z",
-    "ch": "attitudefranco",
-    "artists": "@siriusxmfranco",
-    "title": "Le Stade de Fredz revu par Kamakazi"
   }
 ]
