@@ -1,5 +1,40 @@
 [
   {
+    "id": "d523e24e-1e7b-dc48-339b-1815fb4be821",
+    "ts": "2026-12-17T08:08:37.001Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "196dc539-62fe-5488-2165-f287635a6672",
+    "ts": "2026-12-17T08:08:08.711Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "7aa74be9-2189-ec0e-afb6-a287a7a91378",
+    "ts": "2026-12-17T08:07:54.351Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "ba328e1b-18ae-686d-3ad2-7b04f83abb1b",
+    "ts": "2026-12-17T08:05:54.719Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Replay"
+  },
+  {
+    "id": "53f82bb6-9050-d691-c680-2b8a6adf3503",
+    "ts": "2026-12-17T08:03:55.860Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
     "id": "5c0d0a08-ec3e-a935-eb23-fd380d416f5b",
     "ts": "2026-12-17T08:03:37.752Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gildor Roy",
     "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "05ed355b-4695-761a-0a42-67a2fc302fcb",
-    "ts": "2026-12-16T13:22:20.489Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "168d98dd-cb6a-d854-2df0-d8d295c49b91",
-    "ts": "2026-12-16T13:21:40.248Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "50caf5f3-615c-5b7a-4d4b-45e40d443f98",
-    "ts": "2026-12-16T13:21:12.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "afe8df0a-5e82-9300-4d89-ecb0fefd964f",
-    "ts": "2026-12-16T13:19:15.131Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "a69a1cce-4159-3167-ac17-5f55868aa6d5",
-    "ts": "2026-12-16T13:18:28.858Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
   }
 ]
