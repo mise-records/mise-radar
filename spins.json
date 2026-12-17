@@ -1,5 +1,33 @@
 [
   {
+    "id": "47f44b07-72c5-5113-d942-05bdff5528b1",
+    "ts": "2026-12-17T20:22:45.453Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "f5133335-7508-7620-3486-e667ae7327dc",
+    "ts": "2026-12-17T20:22:18.056Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
+    "id": "2fd34aee-314c-f68f-b8a1-9b871ded8508",
+    "ts": "2026-12-17T20:21:49.640Z",
+    "ch": "lestubesfranco",
+    "artists": "Capitaine Revolte",
+    "title": "J'ai oublie"
+  },
+  {
+    "id": "615d1134-221b-768a-f14b-0b17aeb9f1f6",
+    "ts": "2026-12-17T20:20:14.850Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "7d21735f-3c42-8697-c75e-82b81ea9e790",
     "ts": "2026-12-17T20:18:32.416Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ludovick Bourgeois",
     "title": "Reveurs"
-  },
-  {
-    "id": "3e41b1e8-b807-67a6-b00f-adcbbf8787ef",
-    "ts": "2026-12-17T01:53:33.075Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "40bffb9f-aba1-9afa-35d8-f4b465a555ba",
-    "ts": "2026-12-17T01:52:27.917Z",
-    "ch": "influencefranco",
-    "artists": "Jonathan Guilbault",
-    "title": "Je tombe"
-  },
-  {
-    "id": "6a823523-8410-fa7d-79d4-817c40dd7997",
-    "ts": "2026-12-17T01:52:05.035Z",
-    "ch": "attitudefranco",
-    "artists": "Elia Laure",
-    "title": "Ca sent Noel"
-  },
-  {
-    "id": "f428a4dc-9af4-c8ae-c018-6a899d46a277",
-    "ts": "2026-12-17T01:50:15.676Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
