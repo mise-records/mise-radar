@@ -1,5 +1,40 @@
 [
   {
+    "id": "322c44f8-ab40-758c-15d8-b1d543f65643",
+    "ts": "2026-12-17T19:28:27.901Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "1f653140-8be1-2100-2d15-bed9c9f1c6aa",
+    "ts": "2026-12-17T19:27:33.001Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "4be35b7a-1354-d41f-1812-d12f9dd1a1c0",
+    "ts": "2026-12-17T19:26:53.508Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
+    "id": "18f79b63-34d1-5ba4-a448-2057bd5271f3",
+    "ts": "2026-12-17T19:24:47.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
+    "id": "bf1d6fb7-9e75-a0b4-48fd-122cc719fea7",
+    "ts": "2026-12-17T19:24:46.645Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
     "id": "99953c57-176b-0d01-2d7e-c741e5f9b16c",
     "ts": "2026-12-17T19:23:09.017Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Toune d'automne (2002)"
-  },
-  {
-    "id": "970ca0a2-ad13-99c2-e3c5-683456cf9d6a",
-    "ts": "2026-12-17T00:57:04.934Z",
-    "ch": "influencefranco",
-    "artists": "Luis Clavis",
-    "title": "Kodak jetable (av. Claudia Bouvette)"
-  },
-  {
-    "id": "0f13cf28-cf5e-376f-371b-b5e714e77cd8",
-    "ts": "2026-12-17T00:54:41.667Z",
-    "ch": "influencefranco",
-    "artists": "CTR",
-    "title": "Santorini"
-  },
-  {
-    "id": "b7050879-486a-5f2c-93dc-b43f557c9608",
-    "ts": "2026-12-17T00:54:32.901Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "01c22b79-e04b-9d7b-387d-919ccc1e991b",
-    "ts": "2026-12-17T00:52:57.586Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "b599bf0d-475c-68e2-af72-a13542e1ffde",
-    "ts": "2026-12-17T00:52:19.293Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
