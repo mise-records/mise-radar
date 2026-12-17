@@ -1,5 +1,26 @@
 [
   {
+    "id": "3b79e6af-54e8-ec7b-9018-d6597d0369ea",
+    "ts": "2026-12-17T13:58:45.972Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
+    "id": "a307a854-8a5b-e0fb-51bb-dc9dd65d4608",
+    "ts": "2026-12-17T13:58:04.350Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "0eb09026-1d7a-434b-e4a7-545346a63341",
+    "ts": "2026-12-17T13:56:03.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
     "id": "3f8e6e8a-5165-ff3a-10e6-c9d318fcde6b",
     "ts": "2026-12-17T13:55:04.572Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Droit devant"
-  },
-  {
-    "id": "4cdbe2a0-5fe7-ca80-49d9-602ec1034083",
-    "ts": "2026-12-16T19:13:45.293Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "3b08401c-ce2c-5183-18ed-958ffa85c66d",
-    "ts": "2026-12-16T19:12:43.764Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "b00dd9b9-bb3e-e4ad-11dc-590d45eb2564",
-    "ts": "2026-12-16T19:10:47.257Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
   }
 ]
