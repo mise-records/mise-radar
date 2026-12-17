@@ -1,5 +1,33 @@
 [
   {
+    "id": "3d230457-8af1-21a2-a5eb-7146ff783438",
+    "ts": "2026-12-17T22:03:58.242Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "c9816037-48cc-8f0a-a36c-e5a097d3c73a",
+    "ts": "2026-12-17T22:03:38.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "3b0a50c7-fbc2-8ae0-7e24-b76f4f8ba33b",
+    "ts": "2026-12-17T22:01:49.369Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "05d698d1-22a1-5e2a-e41c-84eccd54b097",
+    "ts": "2026-12-17T22:00:37.339Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
     "id": "b36cdb58-921a-8843-3d2a-b2e8a1c33c65",
     "ts": "2026-12-17T21:59:50.147Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Alaclair Ensemble",
     "title": "Sauvetage "
-  },
-  {
-    "id": "f68f8050-50c3-260c-2c0f-0cf14beae380",
-    "ts": "2026-12-17T03:30:03.381Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "Friday Night"
-  },
-  {
-    "id": "feee4c77-4c9d-b2a6-0e7e-2d6769365627",
-    "ts": "2026-12-17T03:29:56.624Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "Drugstar (1996)"
-  },
-  {
-    "id": "e69b5900-3036-582a-04b4-fb4a79913afa",
-    "ts": "2026-12-17T03:29:10.786Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "05cb0062-61de-1f5f-6af8-5692bbd4e79a",
-    "ts": "2026-12-17T03:26:32.697Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Si jamais on me cherche"
   }
 ]
