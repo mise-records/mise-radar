@@ -1,5 +1,47 @@
 [
   {
+    "id": "5321e8fc-f498-91c1-3f59-d58d4af146a1",
+    "ts": "2026-12-17T06:48:46.459Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "c003d4b0-1132-dd28-3220-cb7260437cf1",
+    "ts": "2026-12-17T06:48:25.209Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ou aller (1991)"
+  },
+  {
+    "id": "00e42183-4b1e-78f5-e2ea-bc070e9f4218",
+    "ts": "2026-12-17T06:48:24.537Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Malaise"
+  },
+  {
+    "id": "f77e13bf-edd4-8651-45ce-343c0f33aada",
+    "ts": "2026-12-17T06:45:50.901Z",
+    "ch": "attitudefranco",
+    "artists": "The Damn Truth",
+    "title": "C'est mieux comme ça"
+  },
+  {
+    "id": "8c08c493-9842-4072-478c-d7178df8fc1f",
+    "ts": "2026-12-17T06:45:10.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Ce qu'il reste de nous"
+  },
+  {
+    "id": "c7c24ab9-c31b-83f7-b3df-dbe69938e8bf",
+    "ts": "2026-12-17T06:44:46.949Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
     "id": "e248ccb3-6270-d92c-818a-ecb6956bca47",
     "ts": "2026-12-17T06:43:02.985Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Imposs",
     "title": "KET"
-  },
-  {
-    "id": "7dc2ecb9-3255-af23-8362-1d19fc795c2b",
-    "ts": "2026-12-16T12:03:21.607Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "8c7e1053-9819-c36f-c935-c6bc234f72a6",
-    "ts": "2026-12-16T12:01:12.018Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "1361715e-dfaf-2185-92c8-3ded23b133c7",
-    "ts": "2026-12-16T12:00:39.462Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Clio",
-    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
-  },
-  {
-    "id": "7243764a-601d-7eb2-f6a5-fd4dcfd4bac0",
-    "ts": "2026-12-16T12:00:00.263Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "966996ea-2a37-cb3d-b4f2-868542fdb17d",
-    "ts": "2026-12-16T11:59:59.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "2f4941f4-d3c0-3d65-a8b0-978c13c45545",
-    "ts": "2026-12-16T11:56:45.873Z",
-    "ch": "influencefranco",
-    "artists": "C-Drik",
-    "title": "Ta yeule"
   }
 ]
