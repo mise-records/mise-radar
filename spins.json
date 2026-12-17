@@ -1,5 +1,54 @@
 [
   {
+    "id": "b4e93331-5e79-e72b-d9d6-a4b4c113a4ce",
+    "ts": "2026-12-17T11:04:30.155Z",
+    "ch": "influencefranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "08def914-819f-fca3-c263-f1296a735a71",
+    "ts": "2026-12-17T11:04:03.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "29e092c7-5ffe-c308-36d7-572deeeab432",
+    "ts": "2026-12-17T11:03:09.976Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "011d6c5e-84e3-6495-c8dd-8d86ceef69ad",
+    "ts": "2026-12-17T11:01:11.583Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "c3da3830-cb47-fe93-74b7-32584f33c94e",
+    "ts": "2026-12-17T11:00:17.370Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "82fc1243-e5f4-d168-2823-2ecf4eba15ce",
+    "ts": "2026-12-17T10:59:58.529Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "b1149aaf-56b8-80a9-152c-c49269815855",
+    "ts": "2026-12-17T10:59:44.499Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "ec21d5d6-098f-5b76-e90e-b5882ff2438e",
     "ts": "2026-12-17T10:56:21.616Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Burna Boy & Stromae",
     "title": "Pardon"
-  },
-  {
-    "id": "b2491cf1-fd6e-c2ae-ff9b-ff7225e427db",
-    "ts": "2026-12-16T16:23:16.416Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "10$"
-  },
-  {
-    "id": "eb9c7963-10bb-f4e7-4a5c-acec7b0ed0a5",
-    "ts": "2026-12-16T16:20:45.158Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "d66ba9bd-2a1c-96e8-b545-feda04e7ec10",
-    "ts": "2026-12-16T16:19:58.635Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "277a2e9b-c087-bc04-e763-3f938a82372f",
-    "ts": "2026-12-16T16:19:30.255Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur H",
-    "title": "La boxeuse amoureuse"
-  },
-  {
-    "id": "c0e9c482-e9c6-79a0-4dda-3f1ba3ec42cd",
-    "ts": "2026-12-16T16:17:04.936Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "1fcbb817-8b73-944e-ae7a-c6188809fc02",
-    "ts": "2026-12-16T16:16:26.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Elle"
-  },
-  {
-    "id": "515e8294-50c4-1d9c-5b2a-a951bc85aee7",
-    "ts": "2026-12-16T16:16:21.649Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
   }
 ]
