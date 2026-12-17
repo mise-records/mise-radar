@@ -1,5 +1,33 @@
 [
   {
+    "id": "3b0feb71-5f3a-0c76-22a6-b2ba02d1f6f6",
+    "ts": "2026-12-17T14:03:33.668Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
+    "id": "375cbff4-5c74-a4b5-4332-8884c11ccdff",
+    "ts": "2026-12-17T14:03:15.436Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "129352cc-11d9-0bed-e5e3-16dfa7b64286",
+    "ts": "2026-12-17T14:00:49.497Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "4c17d170-7452-e0fc-745e-b2c054bdea6d",
+    "ts": "2026-12-17T14:00:36.618Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
     "id": "3b79e6af-54e8-ec7b-9018-d6597d0369ea",
     "ts": "2026-12-17T13:58:45.972Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "THA DUNDUNZ INFAMOUS",
     "title": "Navette"
-  },
-  {
-    "id": "10170782-0ed9-8c17-dc56-0a640cc8fea5",
-    "ts": "2026-12-16T19:17:27.554Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "5dc89e13-521d-83d9-36d3-9dd03f8eb9c3",
-    "ts": "2026-12-16T19:17:03.518Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "a4e2dcb1-af3e-b694-f4e0-4abe50c7d7b5",
-    "ts": "2026-12-16T19:15:10.981Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "596cc7f8-919b-ca94-ec38-1b88049372ce",
-    "ts": "2026-12-16T19:14:02.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Droit devant"
   }
 ]
