@@ -1,5 +1,47 @@
 [
   {
+    "id": "278681bb-34a3-0e3e-1e24-5cf1bb3ea186",
+    "ts": "2026-12-17T01:19:14.568Z",
+    "ch": "influencefranco",
+    "artists": "Sympa Cesar",
+    "title": "Au bout de ta langue"
+  },
+  {
+    "id": "a6013bc8-b069-af73-52b5-369b5424fb16",
+    "ts": "2026-12-17T01:18:44.634Z",
+    "ch": "lestubesfranco",
+    "artists": "Anne Anderssen",
+    "title": "Romeo et Julianne (1974)"
+  },
+  {
+    "id": "3807a4d8-b08f-0762-2168-88b566d21427",
+    "ts": "2026-12-17T01:18:33.544Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "e2284f60-3e5c-f2e0-e277-7176b30bea3b",
+    "ts": "2026-12-17T01:16:00.863Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "db902b17-1cb1-aa98-f0d3-672536baf500",
+    "ts": "2026-12-17T01:15:24.006Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "f609b06a-a1ae-c55c-6d89-4ca90d4afc62",
+    "ts": "2026-12-17T01:14:51.009Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
     "id": "2bfda048-732f-04f5-af13-5ea432434256",
     "ts": "2026-12-17T01:13:45.241Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "Hold Me Close"
-  },
-  {
-    "id": "d7766d4b-bd8d-9265-f3fd-029682d28e00",
-    "ts": "2026-12-16T06:33:51.590Z",
-    "ch": "attitudefranco",
-    "artists": "Major Lee",
-    "title": "Les Guerriers Du Dimanche"
-  },
-  {
-    "id": "d28a6fe6-85b0-1267-cfca-3d36d8ca43e2",
-    "ts": "2026-12-16T06:32:12.876Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "66c05798-8223-a0d9-ace6-62440e93afa8",
-    "ts": "2026-12-16T06:30:59.590Z",
-    "ch": "attitudefranco",
-    "artists": "La Descente Du Coude",
-    "title": "L'axe du mal malaxe"
-  },
-  {
-    "id": "2ecc563f-6caf-d7c0-1327-c6065bcb15a4",
-    "ts": "2026-12-16T06:30:31.710Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "75dfff82-7f41-09e7-2533-088956a45d9e",
-    "ts": "2026-12-16T06:29:12.761Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "65f4ef99-ea3d-06d1-4516-55c8e05dd9fc",
-    "ts": "2026-12-16T06:28:31.710Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Laisse tomber les filles (1964)"
   }
 ]
