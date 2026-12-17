@@ -1,5 +1,26 @@
 [
   {
+    "id": "ee0599b1-8b53-b602-08b0-f31af5b193c2",
+    "ts": "2026-12-17T08:53:52.642Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "e7559379-6f89-80f8-d317-298fd4badb80",
+    "ts": "2026-12-17T08:50:34.494Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Notre annee (ft. Laurence Nerbonne)"
+  },
+  {
+    "id": "54994db0-cde7-70e7-d87a-b102326dae13",
+    "ts": "2026-12-17T08:50:30.638Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "e6c55ef6-fc1d-31ee-8df6-33a0f7bf75a3",
     "ts": "2026-12-17T08:48:52.396Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'amour",
     "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "1282bc8a-3c57-d01a-430d-f419256d9ee2",
-    "ts": "2026-12-16T14:06:56.100Z",
-    "ch": "influencefranco",
-    "artists": "Zagata, Souldia",
-    "title": "Minuit trop tard"
-  },
-  {
-    "id": "6db0cfd2-1540-1976-5798-af5cacbcb9d9",
-    "ts": "2026-12-16T14:06:22.139Z",
-    "ch": "attitudefranco",
-    "artists": "Ivytide",
-    "title": "Detours"
-  },
-  {
-    "id": "6bfec370-ef51-344f-b9df-28767e41d968",
-    "ts": "2026-12-16T14:04:54.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
   }
 ]
