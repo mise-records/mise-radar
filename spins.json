@@ -1,5 +1,40 @@
 [
   {
+    "id": "a88ac57b-c31c-f8f1-0fa2-e9fe94399272",
+    "ts": "2026-12-17T04:34:37.347Z",
+    "ch": "attitudefranco",
+    "artists": "La Sécurite",
+    "title": "Nah Nah"
+  },
+  {
+    "id": "108f4645-7d0c-5b6a-d0eb-c91e53cf8ca6",
+    "ts": "2026-12-17T04:33:44.690Z",
+    "ch": "influencefranco",
+    "artists": "M2V",
+    "title": "Astronaute"
+  },
+  {
+    "id": "1ade96e6-f6a3-4c84-ccd7-4b755cb9f1a9",
+    "ts": "2026-12-17T04:30:42.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "Le tour de la terre"
+  },
+  {
+    "id": "f719f307-0b06-d196-2c13-f79f23348603",
+    "ts": "2026-12-17T04:30:33.476Z",
+    "ch": "attitudefranco",
+    "artists": "Laymen Twaist",
+    "title": "Jeudi sans oxygene (1996)"
+  },
+  {
+    "id": "401fd557-5a0a-820f-1591-95bad703d33d",
+    "ts": "2026-12-17T04:30:23.468Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
     "id": "923a2895-9280-3d9c-adad-4af64e65c3e6",
     "ts": "2026-12-17T04:28:09.266Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonquille",
     "title": "Tu prendras des detours"
-  },
-  {
-    "id": "d9b9b1be-6f4b-1640-8d61-5a66caea4711",
-    "ts": "2026-12-16T09:49:44.784Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "e9731e12-cbf5-ae42-717d-56798e6d2439",
-    "ts": "2026-12-16T09:46:54.339Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "3c23e0db-a332-0ae6-ef7e-ede94b5e5821",
-    "ts": "2026-12-16T09:45:45.006Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "ddd5537e-00b1-9a04-9992-884d4d582b25",
-    "ts": "2026-12-16T09:45:16.799Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "c65ecf74-71ce-9b3e-6e8f-756ce35b231f",
-    "ts": "2026-12-16T09:44:28.690Z",
-    "ch": "attitudefranco",
-    "artists": "Casabon",
-    "title": "Rose (feat. BLXWD)"
   }
 ]
