@@ -1,5 +1,26 @@
 [
   {
+    "id": "ec21d5d6-098f-5b76-e90e-b5882ff2438e",
+    "ts": "2026-12-17T10:56:21.616Z",
+    "ch": "influencefranco",
+    "artists": "La Fievre",
+    "title": "Medusa (feat. Narcisse)"
+  },
+  {
+    "id": "cfbfc484-dc7f-f91a-5ebe-a54f30e8ecff",
+    "ts": "2026-12-17T10:56:04.785Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Calliari",
+    "title": "GRAND BISON (feat. Beatrice Deer & Paul Cargnello)"
+  },
+  {
+    "id": "45695d1c-fbb7-9841-89e3-fade94525321",
+    "ts": "2026-12-17T10:55:07.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
     "id": "f0261cbd-a091-bc01-01d5-e725bf04de9e",
     "ts": "2026-12-17T10:53:53.448Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lily Thibodeau",
     "title": "Des saisons de toi"
-  },
-  {
-    "id": "15959629-123d-14d7-89c6-7ef9eaf7e253",
-    "ts": "2026-12-16T16:14:10.790Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "325dce69-5747-ac98-2157-a6b2850628dc",
-    "ts": "2026-12-16T16:13:53.922Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "5962df8c-40a6-7a23-08bd-cdd6841f14a8",
-    "ts": "2026-12-16T16:13:16.828Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
