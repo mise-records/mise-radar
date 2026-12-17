@@ -1,5 +1,26 @@
 [
   {
+    "id": "4dd24d3c-c0d6-0b57-24a9-62d02827ee52",
+    "ts": "2026-12-17T03:33:37.797Z",
+    "ch": "attitudefranco",
+    "artists": "Pascal Larose & l'Orchestre savoureux",
+    "title": "La tete a terre"
+  },
+  {
+    "id": "66803d5a-d1d2-065b-8d24-f1945f1de32d",
+    "ts": "2026-12-17T03:33:32.163Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "df5904c5-4701-d6b9-f98a-10baff0a97e7",
+    "ts": "2026-12-17T03:33:19.284Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "Sauvetage "
+  },
+  {
     "id": "f68f8050-50c3-260c-2c0f-0cf14beae380",
     "ts": "2026-12-17T03:30:03.381Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "edb62400-1615-f079-82ec-4b479de06888",
-    "ts": "2026-12-16T08:52:02.437Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "9e7d9d12-6eb9-fd64-d856-6f240d4404cc",
-    "ts": "2026-12-16T08:51:45.007Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "aa07efb1-87de-4082-3291-13cc9e5e7552",
-    "ts": "2026-12-16T08:48:53.733Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
