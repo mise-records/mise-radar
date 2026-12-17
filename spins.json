@@ -1,5 +1,26 @@
 [
   {
+    "id": "3ef46e0f-008d-862d-9dd2-b0de7626fab5",
+    "ts": "2026-12-17T00:40:57.145Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "3baaf540-3fd5-aa1a-a59c-37fb41ccb7d7",
+    "ts": "2026-12-17T00:40:08.329Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "b1ba50de-89a7-882b-cda5-39325e2acf4b",
+    "ts": "2026-12-17T00:40:02.291Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Pookie"
+  },
+  {
     "id": "9c8f0fc0-7db5-22c5-77fe-a924fec103f0",
     "ts": "2026-12-17T00:35:56.379Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "a331a880-5952-ad74-3b1f-a9fe60a1ecb5",
-    "ts": "2026-12-16T05:52:32.970Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Les Temps Sont Durs"
-  },
-  {
-    "id": "bf95580a-8f2c-ad7e-02c3-52b7cf47adda",
-    "ts": "2026-12-16T05:50:47.712Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "af36dfa2-278b-08b1-1abc-856e9e9a693c",
-    "ts": "2026-12-16T05:48:54.813Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
   }
 ]
