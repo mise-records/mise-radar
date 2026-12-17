@@ -1,5 +1,33 @@
 [
   {
+    "id": "486b7a69-ad22-4713-e117-441f0966656a",
+    "ts": "2026-12-17T09:29:18.484Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
+    "id": "5b15814a-f863-ee63-50a2-0e65efba6a29",
+    "ts": "2026-12-17T09:27:14.543Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Dery",
+    "title": "Le monde est rendu peace"
+  },
+  {
+    "id": "b11e6426-fd5d-447e-3684-af01e083fb09",
+    "ts": "2026-12-17T09:26:24.841Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "656046c4-9e4a-3df2-8c9c-957842df5c8d",
+    "ts": "2026-12-17T09:25:36.468Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
     "id": "11cbc22d-990e-0bd9-0548-d65f00394f41",
     "ts": "2026-12-17T09:23:31.521Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Peine perdue"
-  },
-  {
-    "id": "306e80d6-ebd6-3c57-8f4f-1f09649ee4fd",
-    "ts": "2026-12-16T14:46:49.251Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "8fb1a9ab-9164-b30d-bd61-91ecf34963d4",
-    "ts": "2026-12-16T14:44:26.012Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Prends des vacances"
-  },
-  {
-    "id": "e7483f5c-ccaa-ef85-7861-372c7f8754b9",
-    "ts": "2026-12-16T14:43:36.928Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "40c637a6-904e-fc39-69ff-2a137ba8d2f9",
-    "ts": "2026-12-16T14:42:03.454Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
   }
 ]
