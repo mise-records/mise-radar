@@ -1,5 +1,40 @@
 [
   {
+    "id": "000dc181-512e-c1c3-caff-fd4e646b9ff2",
+    "ts": "2026-12-17T21:09:08.793Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "b3109b1e-a425-928a-cbb6-08f5e86c659e",
+    "ts": "2026-12-17T21:07:47.997Z",
+    "ch": "attitudefranco",
+    "artists": "Mara Tremblay",
+    "title": "Tout nue avec toi (1999)"
+  },
+  {
+    "id": "c4422918-2a10-c81f-3aa7-ac2e6ba4caa0",
+    "ts": "2026-12-17T21:06:07.804Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylene Farmer",
+    "title": "Sans contrefacon (1988)"
+  },
+  {
+    "id": "c6f32f7b-08e7-248e-12c5-5ae76836642f",
+    "ts": "2026-12-17T21:05:39.730Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
+    "id": "cf557f55-f2d5-ecf9-b0ea-3ba06167991c",
+    "ts": "2026-12-17T21:04:38.238Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "9a356d44-7a96-b0a6-36c7-79e629cf4439",
     "ts": "2026-12-17T21:02:11.419Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Classels",
     "title": "Les soirs d'hiver"
-  },
-  {
-    "id": "c61f7aa4-c43c-a2cb-1099-1f24f67fb970",
-    "ts": "2026-12-17T02:38:11.000Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Libre"
-  },
-  {
-    "id": "cc873fe6-cf9c-ac94-0c95-f12746e8f48a",
-    "ts": "2026-12-17T02:35:41.623Z",
-    "ch": "influencefranco",
-    "artists": "Signee florence",
-    "title": "High"
-  },
-  {
-    "id": "d4857f06-8f57-9149-6b3f-36ba82ee648e",
-    "ts": "2026-12-17T02:34:45.739Z",
-    "ch": "attitudefranco",
-    "artists": "Juliette Crépeau",
-    "title": "Regarde Louis"
-  },
-  {
-    "id": "07d9154c-6445-17cf-e17e-465a0a0a4625",
-    "ts": "2026-12-17T02:34:02.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "cbd4bba2-fa51-cf0c-0208-044cc4f1e492",
-    "ts": "2026-12-17T02:33:00.966Z",
-    "ch": "influencefranco",
-    "artists": "Heika",
-    "title": "La derniere"
   }
 ]
