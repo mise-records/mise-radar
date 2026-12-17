@@ -1,5 +1,26 @@
 [
   {
+    "id": "e3d55a15-98b6-df3f-e4a1-3d508234dd39",
+    "ts": "2026-12-17T08:44:10.040Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Webster",
+    "title": "Gogo Gadget"
+  },
+  {
+    "id": "35d8887f-5ff4-586c-71fb-0798412ed9c2",
+    "ts": "2026-12-17T08:43:49.596Z",
+    "ch": "attitudefranco",
+    "artists": "David Thibault",
+    "title": "Mon Amour, Mon Cadeau"
+  },
+  {
+    "id": "dc654d15-204f-78db-5304-3e6a26e1bcb2",
+    "ts": "2026-12-17T08:43:14.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
     "id": "dbd8462d-9ec7-04d0-4d00-9c922c5adbf2",
     "ts": "2026-12-17T08:41:19.243Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "359498a2-1aab-3435-eac0-2d9d262fe309",
-    "ts": "2026-12-16T13:59:56.674Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "30fb271a-0b21-ba99-c75f-97b3a3785810",
-    "ts": "2026-12-16T13:58:57.080Z",
-    "ch": "influencefranco",
-    "artists": "Milli & Bob",
-    "title": "My Little Drum"
-  },
-  {
-    "id": "f4922875-2819-aa55-5987-dbd22a46a544",
-    "ts": "2026-12-16T13:56:20.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
   }
 ]
