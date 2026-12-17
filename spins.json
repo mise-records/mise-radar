@@ -1,5 +1,47 @@
 [
   {
+    "id": "ce385f27-a8e8-2f24-cdf5-70bfed2f75c3",
+    "ts": "2026-12-17T11:24:30.420Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "214e5742-a034-2da8-e978-1d71f0c089e5",
+    "ts": "2026-12-17T11:22:06.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "5289818d-2667-6543-5039-4bc255edbfff",
+    "ts": "2026-12-17T11:21:25.791Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "a1644519-cc1d-e554-7a5a-dfbd90279e35",
+    "ts": "2026-12-17T11:21:02.218Z",
+    "ch": "attitudefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
+    "id": "856701f1-55b5-1bff-6111-71ca63d26caa",
+    "ts": "2026-12-17T11:19:08.767Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "a48f2cad-3fa1-a49c-d2b8-e32d70f64f28",
+    "ts": "2026-12-17T11:18:53.498Z",
+    "ch": "influencefranco",
+    "artists": "Amel Bent x Benny Adam",
+    "title": "Lossa"
+  },
+  {
     "id": "d26429d2-bebc-1fb8-995d-92bac897d603",
     "ts": "2026-12-17T11:17:49.098Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Antoine Corriveau",
     "title": "Parc Avenue (feat. Cherry Lena)"
-  },
-  {
-    "id": "9cea1567-9aa7-62ac-8698-86ebc5d77608",
-    "ts": "2026-12-16T16:41:40.500Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Six Pieds Sur Terre (1990)"
-  },
-  {
-    "id": "ef63900b-a256-e24f-0f6a-72e38965c2b1",
-    "ts": "2026-12-16T16:41:10.335Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "7581958c-7913-e7a6-9e3f-f943d6f4e2ef",
-    "ts": "2026-12-16T16:39:10.757Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "b9cf9f8c-0c10-a4c4-0c88-a381cfcb0c6a",
-    "ts": "2026-12-16T16:37:55.006Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "3bfc6944-79c7-b916-9962-d6a4b27df180",
-    "ts": "2026-12-16T16:37:50.179Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "11b359ee-65a8-f794-6ef0-7afb943e9e59",
-    "ts": "2026-12-16T16:35:29.457Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
   }
 ]
