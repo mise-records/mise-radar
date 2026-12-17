@@ -1,5 +1,26 @@
 [
   {
+    "id": "9a356d44-7a96-b0a6-36c7-79e629cf4439",
+    "ts": "2026-12-17T21:02:11.419Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Promenade en traineau"
+  },
+  {
+    "id": "7b2593c4-76c1-de39-b590-04699ef7ed9b",
+    "ts": "2026-12-17T21:01:59.169Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
+    "id": "e1c9f749-bf62-0920-ffc5-0be34baf3bb4",
+    "ts": "2026-12-17T21:00:41.370Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
     "id": "550585f0-952b-38e1-37f7-5fb1971f8b3e",
     "ts": "2026-12-17T20:59:26.838Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Heika",
     "title": "La derniere"
-  },
-  {
-    "id": "87105090-8b24-4db7-c455-be41a38b4a94",
-    "ts": "2026-12-17T02:31:19.406Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "2f48c7c7-b0c3-2bd5-0f67-05a7abd0a71b",
-    "ts": "2026-12-17T02:30:41.886Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Salut Salaud (1990)"
-  },
-  {
-    "id": "a01e7851-8a98-6f90-b2ed-22fb90502198",
-    "ts": "2026-12-17T02:29:40.824Z",
-    "ch": "influencefranco",
-    "artists": "Face-T, Sans Pression",
-    "title": "Là d'où je viens"
   }
 ]
