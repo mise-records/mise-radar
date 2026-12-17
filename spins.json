@@ -1,5 +1,47 @@
 [
   {
+    "id": "0819b0b5-0439-323a-d77e-6173cb853981",
+    "ts": "2026-12-17T11:34:11.562Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Et si tu n'existais pas (1975)"
+  },
+  {
+    "id": "708c8321-e9a9-19d1-9add-65d050818536",
+    "ts": "2026-12-17T11:33:44.299Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "4074c338-4e37-a8a4-b014-8b0949148b65",
+    "ts": "2026-12-17T11:33:16.487Z",
+    "ch": "influencefranco",
+    "artists": "Bibi Club",
+    "title": "La Nuit"
+  },
+  {
+    "id": "a01540bf-f61c-8fe3-763c-2a818ae77983",
+    "ts": "2026-12-17T11:31:02.858Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "90ba7287-d95a-9607-19ad-bc14be27c745",
+    "ts": "2026-12-17T11:30:49.588Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Félix",
+    "title": "Quand tu s'ras là"
+  },
+  {
+    "id": "f8514f9f-6ce4-e0a6-7de6-052f3a4cd948",
+    "ts": "2026-12-17T11:30:17.546Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Blouin",
+    "title": "Le temps de la grippe"
+  },
+  {
     "id": "369de5ff-ee75-863b-2b13-db552135b38f",
     "ts": "2026-12-17T11:28:08.367Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Sous-sol"
-  },
-  {
-    "id": "17011765-be54-3ba1-5cc0-b3ba8ad9193f",
-    "ts": "2026-12-16T16:53:46.795Z",
-    "ch": "attitudefranco",
-    "artists": "Mike Paul",
-    "title": "Ilnu Utapelitamun"
-  },
-  {
-    "id": "d05442a7-4db7-cbb1-662b-90cece0c4170",
-    "ts": "2026-12-16T16:52:58.845Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "b1f1c33a-52c8-f764-3f0c-07fecb21ae89",
-    "ts": "2026-12-16T16:52:05.630Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "488f98c7-5588-77c4-1f0c-1a6c6d91bbb5",
-    "ts": "2026-12-16T16:50:38.862Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "cb8e2d29-711c-aeed-96f6-e342631cb559",
-    "ts": "2026-12-16T16:49:58.915Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Roy",
-    "title": "Âmes soeurs"
-  },
-  {
-    "id": "9d9c22fb-8df8-2f00-661a-31ebb1834753",
-    "ts": "2026-12-16T16:48:39.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
