@@ -1,5 +1,47 @@
 [
   {
+    "id": "183e52c7-8c2a-27ac-0b82-bd8f2d7ed23f",
+    "ts": "2026-12-17T03:44:04.930Z",
+    "ch": "influencefranco",
+    "artists": "Shreez",
+    "title": "MINIMUM"
+  },
+  {
+    "id": "89448a61-382f-1478-ae5d-5b05d656328e",
+    "ts": "2026-12-17T03:43:04.770Z",
+    "ch": "attitudefranco",
+    "artists": "Anis",
+    "title": "Tour Eiffel"
+  },
+  {
+    "id": "d744f29c-28f3-04b0-3491-d55052814637",
+    "ts": "2026-12-17T03:41:55.921Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon",
+    "title": "Fayolle"
+  },
+  {
+    "id": "0870dd8d-5a21-1a5a-f173-3a92858efed8",
+    "ts": "2026-12-17T03:40:37.138Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Montreal (1974)"
+  },
+  {
+    "id": "89ec2f4c-010b-a0d3-876f-7a042397fa27",
+    "ts": "2026-12-17T03:39:58.265Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "a3027c08-b0ca-1232-a33d-5c9f0775e90e",
+    "ts": "2026-12-17T03:38:59.766Z",
+    "ch": "influencefranco",
+    "artists": "Keny Arkana",
+    "title": "Quelque chose de pur"
+  },
+  {
     "id": "196a762f-c13e-e9eb-f138-765b50c625a7",
     "ts": "2026-12-17T03:36:48.477Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Te ressembler (Edit Single)"
-  },
-  {
-    "id": "a97b23ac-e41b-9f32-032f-4d1a0b628c0a",
-    "ts": "2026-12-16T09:02:09.311Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
-  },
-  {
-    "id": "37d96167-131c-0a53-1a80-d760cb547a70",
-    "ts": "2026-12-16T09:01:30.437Z",
-    "ch": "influencefranco",
-    "artists": "Qualité Motel",
-    "title": "On n'oublie pas (feat. Muzion)"
-  },
-  {
-    "id": "e97642e2-288c-34b3-f4ac-ffba62318a31",
-    "ts": "2026-12-16T08:59:50.849Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "50f471d3-f339-2f32-d6f2-eb923773d0d1",
-    "ts": "2026-12-16T08:59:30.520Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si Tu Comprends Pas Maintenant..."
-  },
-  {
-    "id": "9a66c074-7a35-8adb-9471-ecad83fe822a",
-    "ts": "2026-12-16T08:58:42.141Z",
-    "ch": "influencefranco",
-    "artists": "Domeno, Eli Rose",
-    "title": "Gratte-Ciel"
-  },
-  {
-    "id": "97f3e119-dabd-4b88-1a7b-37cf7014fc89",
-    "ts": "2026-12-16T08:56:25.795Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
   }
 ]
