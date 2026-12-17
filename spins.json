@@ -1,5 +1,40 @@
 [
   {
+    "id": "f2c92864-904f-fb52-4f5a-58b1d143d50f",
+    "ts": "2026-12-17T05:53:20.170Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Mexico (2005)"
+  },
+  {
+    "id": "fe8372d3-0c56-aa30-6cba-7baead0b297f",
+    "ts": "2026-12-17T05:52:42.873Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Mariano (Jamais je ne t’oublierai)"
+  },
+  {
+    "id": "732d7510-7c3f-3c1b-ab0b-1cdb1eef3efe",
+    "ts": "2026-12-17T05:52:22.522Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
+    "id": "5974608e-101b-5736-12b5-997987c1c7c3",
+    "ts": "2026-12-17T05:49:58.318Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "a29dcf3a-3dcf-9495-c42f-1649391743d6",
+    "ts": "2026-12-17T05:49:47.274Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin et Lysandre Nadeau",
+    "title": "Parenthese"
+  },
+  {
     "id": "1aaa9c23-557c-d64c-e3a8-cf1b0926dac1",
     "ts": "2026-12-17T05:49:09.459Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "f3286f96-0dc7-a5e6-4591-9c1b9cebf0c8",
-    "ts": "2026-12-16T11:06:04.892Z",
-    "ch": "lestubesfranco",
-    "artists": "Gaston Mandeville",
-    "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "66b1cb32-f536-efb9-edcc-7005ff38cdb3",
-    "ts": "2026-12-16T11:04:18.985Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "5e046345-521d-996a-9f11-3b8565a95be7",
-    "ts": "2026-12-16T11:04:01.312Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Classels",
-    "title": "Qu'est devenu notre passe (1965)"
-  },
-  {
-    "id": "92f65333-661e-3f0f-0c9f-e2951f9c0ef0",
-    "ts": "2026-12-16T11:04:00.964Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "95c6f157-93ac-d112-c6a4-f3e1c3f3a772",
-    "ts": "2026-12-16T11:00:32.820Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre, Stella Dupre",
-    "title": "Le plus beau Noel de tous les temps"
   }
 ]
