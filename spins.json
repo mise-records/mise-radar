@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b25ee3d-20c1-3ff6-b7a3-a69e12fcdaf6",
+    "ts": "2026-12-17T19:08:44.153Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Rêve américain"
+  },
+  {
+    "id": "4311c8a0-2bf2-a0ad-800c-1d10461a95a3",
+    "ts": "2026-12-17T19:05:49.646Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Lettre a un cowboy (1990)"
+  },
+  {
+    "id": "8a58aa12-ae27-3cb7-4409-930effb3a7b9",
+    "ts": "2026-12-17T19:05:48.613Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "2f0c37ac-f63d-994c-aea1-0570a980200a",
+    "ts": "2026-12-17T19:05:43.389Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
     "id": "344d950d-6402-c00b-903b-a5070fe40d33",
     "ts": "2026-12-17T19:04:36.880Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "goodgoodgood, Zach Chico, benjamiin",
     "title": "goodgoodgood"
-  },
-  {
-    "id": "3ef46e0f-008d-862d-9dd2-b0de7626fab5",
-    "ts": "2026-12-17T00:40:57.145Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
-  },
-  {
-    "id": "3baaf540-3fd5-aa1a-a59c-37fb41ccb7d7",
-    "ts": "2026-12-17T00:40:08.329Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "b1ba50de-89a7-882b-cda5-39325e2acf4b",
-    "ts": "2026-12-17T00:40:02.291Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
-  },
-  {
-    "id": "9c8f0fc0-7db5-22c5-77fe-a924fec103f0",
-    "ts": "2026-12-17T00:35:56.379Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
   }
 ]
