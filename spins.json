@@ -1,5 +1,40 @@
 [
   {
+    "id": "a4b05eb3-b785-eea7-fda1-725cee95c085",
+    "ts": "2026-12-17T16:03:59.055Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "77102db8-8ae6-e11d-d15a-882d2075a9a4",
+    "ts": "2026-12-17T16:03:22.928Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "09632233-8a22-41de-44ae-6b925f95c525",
+    "ts": "2026-12-17T16:01:56.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "8e49c155-b294-9c54-7253-5d1cab0ecc22",
+    "ts": "2026-12-17T16:01:33.115Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "3324f85e-2e19-eb30-3214-be1a8d22f5fa",
+    "ts": "2026-12-17T16:01:09.428Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
     "id": "a4ede0f1-556e-ff9a-f801-912a397d204d",
     "ts": "2026-12-17T15:58:35.167Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francine Raymond",
     "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "a51d3cf6-18f0-d166-da97-da66e5de5a44",
-    "ts": "2026-12-16T21:27:05.215Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
-  },
-  {
-    "id": "9b39131c-2956-a1c4-7df4-901e0d24b302",
-    "ts": "2026-12-16T21:25:54.124Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "ecb597fd-0e2e-7f0b-5148-9522554be937",
-    "ts": "2026-12-16T21:23:33.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Phenix"
-  },
-  {
-    "id": "857bd6c0-a543-97d0-d84d-2412f3251f3b",
-    "ts": "2026-12-16T21:23:22.656Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
-  },
-  {
-    "id": "3129fa33-92a2-b0a4-b904-bd2184b7c307",
-    "ts": "2026-12-16T21:22:15.433Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
   }
 ]
