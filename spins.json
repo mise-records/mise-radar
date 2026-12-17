@@ -1,5 +1,33 @@
 [
   {
+    "id": "82f778a0-ff5a-6ca3-670a-aa680ff19d9d",
+    "ts": "2026-12-17T10:37:55.125Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre-Herve Goulet",
+    "title": "Tout le temps dans les bars"
+  },
+  {
+    "id": "4dffdaf9-8b8b-d066-ba84-3272962c62bc",
+    "ts": "2026-12-17T10:37:16.061Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
+    "id": "fc7aebb2-a33e-d2dc-094a-08fde4a69b33",
+    "ts": "2026-12-17T10:36:03.027Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "b6b780bb-b42f-aa2e-0fdc-f5fa132f18af",
+    "ts": "2026-12-17T10:34:36.091Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
     "id": "3d9c4306-6044-20c3-9a55-3c8bf80e4f0f",
     "ts": "2026-12-17T10:32:30.731Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LAVANDE",
     "title": "maison-chalet II"
-  },
-  {
-    "id": "abee0cbe-6f43-b201-0c50-ead70bed7a6d",
-    "ts": "2026-12-16T15:54:28.820Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "5c72a327-4e7d-8679-8a0c-f2d28f5be73b",
-    "ts": "2026-12-16T15:53:59.646Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "7d4639a0-8245-67bb-33e3-4610aba2f342",
-    "ts": "2026-12-16T15:52:31.148Z",
-    "ch": "attitudefranco",
-    "artists": "Alex Burger",
-    "title": "La pente descendante"
-  },
-  {
-    "id": "4e0f7392-dd40-ecd0-9eaf-a7dce6512e4c",
-    "ts": "2026-12-16T15:52:12.711Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
   }
 ]
