@@ -1,5 +1,26 @@
 [
   {
+    "id": "1e75d7af-4f88-7b46-ed69-728ecdfaf80c",
+    "ts": "2026-12-17T14:51:01.404Z",
+    "ch": "attitudefranco",
+    "artists": "Benjamin Biolay",
+    "title": "Le penseur"
+  },
+  {
+    "id": "0fe24c36-e56e-2807-6d97-7c9ee75d1b83",
+    "ts": "2026-12-17T14:50:41.674Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "b9002a4a-9c1d-6a02-5507-9734a0c12adf",
+    "ts": "2026-12-17T14:49:58.636Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "0ae9caba-0ca8-16e4-10c3-7572252d1deb",
     "ts": "2026-12-17T14:47:45.440Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noir Silence",
     "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "49e49dba-b575-5c31-415e-a3205b77186e",
-    "ts": "2026-12-16T20:09:50.089Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "e43d476f-4057-2515-c1e5-e1dcb5bd767c",
-    "ts": "2026-12-16T20:07:27.719Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "b4b61e0d-f806-57d7-dd24-709397898acf",
-    "ts": "2026-12-16T20:06:46.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
   }
 ]
