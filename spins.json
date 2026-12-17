@@ -1,5 +1,19 @@
 [
   {
+    "id": "d6882b45-a2fd-87a1-2b07-1dc7dc571cd8",
+    "ts": "2026-12-17T05:39:12.447Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "0ea54183-8711-ac5f-809e-29cf67cee150",
+    "ts": "2026-12-17T05:37:42.623Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Vive le Quebec"
+  },
+  {
     "id": "f5823e9a-01d8-b12e-3490-b987a88f3558",
     "ts": "2026-12-17T05:34:56.319Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Vanessa Paradis & Julien Jabre",
     "title": "Les épines du coeur (Julien Jabre Remix)"
-  },
-  {
-    "id": "191e6f93-59f4-e40b-aa27-3ea4316d0386",
-    "ts": "2026-12-16T10:49:12.762Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "4d0d2c40-350e-bb11-8977-af70a885ca12",
-    "ts": "2026-12-16T10:49:01.734Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
   }
 ]
