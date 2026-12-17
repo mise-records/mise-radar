@@ -1,5 +1,40 @@
 [
   {
+    "id": "a91293f0-5640-08fd-541d-c301b121aac0",
+    "ts": "2026-12-17T20:28:48.346Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "a17f0293-b761-3edf-3851-0dea6f1e2945",
+    "ts": "2026-12-17T20:28:13.779Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "4324cd6b-ee3f-39de-615d-3c66a92b902d",
+    "ts": "2026-12-17T20:26:22.734Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "8af63b44-31c3-2063-71e8-4ba732a0fbf3",
+    "ts": "2026-12-17T20:25:49.245Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "5b74c2a9-d74e-7177-4181-9053e4df9343",
+    "ts": "2026-12-17T20:24:50.095Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
     "id": "47f44b07-72c5-5113-d942-05bdff5528b1",
     "ts": "2026-12-17T20:22:45.453Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Peter Peter",
     "title": "Loving Game"
-  },
-  {
-    "id": "e89f646a-fbfc-671d-e787-2fd3f6ff3df0",
-    "ts": "2026-12-17T01:58:34.904Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "6f0bb9b8-b71d-c7dc-a233-220947cf9759",
-    "ts": "2026-12-17T01:58:13.477Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "dac05efd-e89a-3ebc-9521-076fd72234ec",
-    "ts": "2026-12-17T01:56:57.015Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Les brigands"
-  },
-  {
-    "id": "701666c8-44cd-8194-2b32-fb0f2cfc5851",
-    "ts": "2026-12-17T01:55:31.603Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Revolution (la Chanson)"
-  },
-  {
-    "id": "5dea3e1d-65c9-a1a0-6f52-4ff4d0a5b943",
-    "ts": "2026-12-17T01:54:54.674Z",
-    "ch": "influencefranco",
-    "artists": "Ludovick Bourgeois",
-    "title": "Reveurs"
   }
 ]
