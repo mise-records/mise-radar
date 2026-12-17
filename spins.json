@@ -1,5 +1,26 @@
 [
   {
+    "id": "3367cfe4-c972-6df2-d610-5a757fcb3736",
+    "ts": "2026-12-17T23:45:49.203Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
+    "id": "5493f664-c5a6-1c76-14dc-45d59ba1ca57",
+    "ts": "2026-12-17T23:45:17.467Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
+    "id": "bb1af576-9429-c8c8-bb88-a43ae5e7067b",
+    "ts": "2026-12-17T23:45:14.669Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
     "id": "3025bb01-f154-fcb3-af0e-4a11ddf7ae58",
     "ts": "2026-12-17T23:43:14.528Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "BB PUMA",
     "title": "Besoin de personne"
-  },
-  {
-    "id": "18fab2ca-6a22-9454-57eb-f7fb8e6d5424",
-    "ts": "2026-12-17T05:12:52.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "74a58afb-7e96-c3fa-4011-d3a471bcc8bc",
-    "ts": "2026-12-17T05:12:26.391Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Pouvoirs magiques"
-  },
-  {
-    "id": "36e56d55-4946-d79d-8525-6ec2b233ab2e",
-    "ts": "2026-12-17T05:10:35.296Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
   }
 ]
