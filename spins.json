@@ -1,5 +1,26 @@
 [
   {
+    "id": "fed1e878-0d1c-8c9d-86fd-e63e2a722623",
+    "ts": "2026-12-17T13:38:14.703Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "05b6edf2-5b2e-f20c-1b03-988172150447",
+    "ts": "2026-12-17T13:37:55.989Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "9f5605a1-66c4-7be4-c5d3-82b67d681f56",
+    "ts": "2026-12-17T13:36:54.930Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "6606f3bf-8cc2-5fd0-b70b-f536816006de",
     "ts": "2026-12-17T13:35:08.382Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom",
     "title": "Ton coeur qui bat"
-  },
-  {
-    "id": "0c9d8a07-9b1e-9691-a44d-dc12498d7810",
-    "ts": "2026-12-16T18:54:28.717Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "f23e9ab7-1fb3-c1f0-28c6-1f8d3cb5b4ac",
-    "ts": "2026-12-16T18:54:04.487Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "a798f69a-8a46-c76a-4b6f-8781d2756c7f",
-    "ts": "2026-12-16T18:53:45.812Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
   }
 ]
