@@ -1,5 +1,33 @@
 [
   {
+    "id": "ee8a6bbc-ce69-c65a-0099-cb25852cab31",
+    "ts": "2026-12-17T22:24:03.294Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Ta biographie"
+  },
+  {
+    "id": "b27d78ef-c7f5-c08e-019c-2253e8609079",
+    "ts": "2026-12-17T22:22:54.659Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
+    "id": "2f39d6cc-86e7-84a4-b0be-6f114f3f1e70",
+    "ts": "2026-12-17T22:21:04.913Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "e9922cd1-a15d-0ee2-9303-cbb5973736f2",
+    "ts": "2026-12-17T22:20:30.101Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
     "id": "39caf4de-8a0b-3e52-9c21-a9d9911a94a2",
     "ts": "2026-12-17T22:18:47.275Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Charlie-Rose",
     "title": "Echos"
-  },
-  {
-    "id": "8a99d8bb-f5a5-949b-38f2-0349bcc9538e",
-    "ts": "2026-12-17T03:49:32.452Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Plane (avec L Nino)"
-  },
-  {
-    "id": "a10781cf-60ed-4a6d-7c0a-565959fb7e7a",
-    "ts": "2026-12-17T03:48:28.680Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "c8d1c135-71bd-599c-203d-484efd8e94f4",
-    "ts": "2026-12-17T03:47:16.944Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS, Lebza Khey",
-    "title": "Tombe"
-  },
-  {
-    "id": "084cb9bc-da03-b4a2-b3b7-40f131ca1e49",
-    "ts": "2026-12-17T03:47:03.300Z",
-    "ch": "attitudefranco",
-    "artists": "Ponctuation",
-    "title": "Exil"
   }
 ]
