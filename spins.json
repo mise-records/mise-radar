@@ -1,5 +1,40 @@
 [
   {
+    "id": "b1e3efa4-4f28-71da-6efb-cc76d66ad7ac",
+    "ts": "2026-12-17T15:54:06.163Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Cantalou"
+  },
+  {
+    "id": "d8cb4325-901f-f52b-92a7-142a3bf95a52",
+    "ts": "2026-12-17T15:54:05.884Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
+    "id": "0ad6d2f9-66e1-d9c0-12cf-bdbad8758b36",
+    "ts": "2026-12-17T15:52:50.694Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "dc0e219a-92c3-1919-ccd9-e97e5cabc7ea",
+    "ts": "2026-12-17T15:51:25.891Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
+    "id": "2278bb43-8149-8ae3-78a7-25bcfb149d2a",
+    "ts": "2026-12-17T15:50:20.171Z",
+    "ch": "attitudefranco",
+    "artists": "Charlotte Gainsbourg",
+    "title": "Le Chat Du Cafe Des Artistes"
+  },
+  {
     "id": "d56eb9b5-c204-e2ca-81d7-56038ce494c5",
     "ts": "2026-12-17T15:49:46.690Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Accrophone",
     "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "1e0b12a9-5714-cd13-6c69-5c04ccb95fa4",
-    "ts": "2026-12-16T21:14:45.259Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "3f58f520-3f6d-ce3d-2f43-c4a6bb23d3ca",
-    "ts": "2026-12-16T21:13:05.557Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "e8ee1a8a-ba9a-3d8e-4b68-153b18795f92",
-    "ts": "2026-12-16T21:12:59.223Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "14b65963-09ba-2478-2b3a-b2de55dcb552",
-    "ts": "2026-12-16T21:11:55.672Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leclerc",
-    "title": "Tangerine"
-  },
-  {
-    "id": "a64d3a47-b028-3f1d-606e-20d2278c5078",
-    "ts": "2026-12-16T21:09:36.855Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
   }
 ]
