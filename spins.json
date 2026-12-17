@@ -1,5 +1,19 @@
 [
   {
+    "id": "bc1ef8b6-8ff0-1c6a-64f5-ff7fef43d188",
+    "ts": "2026-12-17T17:50:48.171Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "b31fa0a2-e57c-9738-31dd-aa0cd1eb5925",
+    "ts": "2026-12-17T17:49:14.586Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
     "id": "1cc211da-7d65-869e-a0b8-1571d14271c5",
     "ts": "2026-12-17T17:48:36.358Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luan Larobina",
     "title": "Voz de mi vida"
-  },
-  {
-    "id": "3a303cd4-2aae-8d4c-ab69-7f2a6a581ea5",
-    "ts": "2026-12-16T23:20:27.220Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Continue a danser"
-  },
-  {
-    "id": "ea8eb0e2-1c6e-a57d-d713-ce26474dd8fd",
-    "ts": "2026-12-16T23:19:51.503Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
   }
 ]
