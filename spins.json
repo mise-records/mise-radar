@@ -1,5 +1,40 @@
 [
   {
+    "id": "3dd12e1e-7413-b302-fb6b-3c42e47898b4",
+    "ts": "2026-12-17T12:34:45.070Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "26126552-eb89-c98d-584b-fad59f654bca",
+    "ts": "2026-12-17T12:34:36.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "225eac1a-f6d3-2aaf-7f30-b57345f523b9",
+    "ts": "2026-12-17T12:31:47.316Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Tizzo, Le Ice",
+    "title": "Facile"
+  },
+  {
+    "id": "858154c7-8bda-619b-6011-6d1f53b106ab",
+    "ts": "2026-12-17T12:30:40.667Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "fdc4aa57-040c-cd2e-edbf-d3e51a0af4e6",
+    "ts": "2026-12-17T12:29:56.938Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Domino"
+  },
+  {
     "id": "cedcde5c-652e-c978-9a46-33e0f7c42578",
     "ts": "2026-12-17T12:27:42.407Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille & Soolking",
     "title": "Seul au monde (feat. Soolking)"
-  },
-  {
-    "id": "9da2bee6-a8e6-f054-d6a5-89cd5e239dc0",
-    "ts": "2026-12-16T17:51:36.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "81aec275-126b-6395-ff66-375df454c724",
-    "ts": "2026-12-16T17:50:50.349Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "aa0d3026-e854-1e7c-4d26-7ed1b801f519",
-    "ts": "2026-12-16T17:49:55.109Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "71bc626c-ee5f-af25-2fd1-79eac5fa194d",
-    "ts": "2026-12-16T17:49:03.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "20f4ea2f-338c-6f65-b259-2c330578fc00",
-    "ts": "2026-12-16T17:47:50.959Z",
-    "ch": "attitudefranco",
-    "artists": "Thomas Fersen",
-    "title": "Deux pieds (2003)"
   }
 ]
