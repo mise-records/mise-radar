@@ -1,5 +1,26 @@
 [
   {
+    "id": "2fc02093-5b3e-737c-1540-4718b6964bfb",
+    "ts": "2026-12-17T06:52:15.450Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'Arc",
+    "title": "Je ne veux pas"
+  },
+  {
+    "id": "e5039a92-c104-280a-308d-750cb0e4558e",
+    "ts": "2026-12-17T06:51:55.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "7c41ab55-be4f-b84d-859a-faf5db8daac1",
+    "ts": "2026-12-17T06:51:11.434Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "La marge"
+  },
+  {
     "id": "5321e8fc-f498-91c1-3f59-d58d4af146a1",
     "ts": "2026-12-17T06:48:46.459Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-mai",
     "title": "C'est moi (2009)"
-  },
-  {
-    "id": "a6c47452-dc67-576d-e0a6-238418cc8a2b",
-    "ts": "2026-12-16T12:06:05.343Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "b1c4fe13-bf0c-f2e2-6d1d-eb14587729a7",
-    "ts": "2026-12-16T12:03:57.459Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "1a600121-3536-26f1-de3b-1d3791e4ec14",
-    "ts": "2026-12-16T12:03:35.688Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
   }
 ]
