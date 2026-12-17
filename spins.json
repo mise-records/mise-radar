@@ -1,5 +1,33 @@
 [
   {
+    "id": "54e90917-4fbe-a02f-f50c-86acb64453d6",
+    "ts": "2026-12-17T22:47:58.337Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Isabelle (1990)"
+  },
+  {
+    "id": "0549ef96-08a9-caba-08fd-0ab2ed4773f9",
+    "ts": "2026-12-17T22:47:29.839Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "05a3101b-ba20-dee2-b20d-a2ba87f63555",
+    "ts": "2026-12-17T22:47:07.633Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha",
+    "title": "Avant elle"
+  },
+  {
+    "id": "7d3e0e61-b544-4394-f8a0-0cfd1181db75",
+    "ts": "2026-12-17T22:44:44.862Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Om mani padme hum"
+  },
+  {
     "id": "e81f75f2-8086-b443-8aee-bf3ac06af5db",
     "ts": "2026-12-17T22:44:16.886Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "jacob d'amour",
     "title": "J'espere"
-  },
-  {
-    "id": "6e224916-5a97-24cb-1204-96abd623854c",
-    "ts": "2026-12-17T04:15:44.148Z",
-    "ch": "lestubesfranco",
-    "artists": "Gillian Hills",
-    "title": "Zou bisou bisou (1961)"
-  },
-  {
-    "id": "a3be990c-852d-c929-0f59-0a061690c758",
-    "ts": "2026-12-17T04:15:18.681Z",
-    "ch": "influencefranco",
-    "artists": "Zaho",
-    "title": "Probleme (feat. La Fouine)"
-  },
-  {
-    "id": "0a79afd7-d948-5707-18b2-cddeda0bd41c",
-    "ts": "2026-12-17T04:13:24.205Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Maurice",
-    "title": "Le Viaduc"
-  },
-  {
-    "id": "a83cea9c-a67b-8aea-3190-2c131e28b81d",
-    "ts": "2026-12-17T04:12:15.205Z",
-    "ch": "lestubesfranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
   }
 ]
