@@ -1,5 +1,26 @@
 [
   {
+    "id": "c3b5ff7b-40fe-cfff-272f-605dc8b07c2c",
+    "ts": "2026-12-17T16:12:57.709Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "89a8efa8-0f40-5a7b-2775-cff3e0b2ff71",
+    "ts": "2026-12-17T16:12:10.703Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
+    "id": "423bf951-0fe6-5559-f7c6-3fdcdc536128",
+    "ts": "2026-12-17T16:11:46.012Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
     "id": "1f3f99e3-efe5-57cf-f4d1-f11fa468673c",
     "ts": "2026-12-17T16:09:08.148Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "b179e7fe-7ae8-8db4-2142-7c5535eb1f04",
-    "ts": "2026-12-16T21:37:57.574Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "139cf02a-77d8-6dd1-e0e4-bc320317b353",
-    "ts": "2026-12-16T21:37:33.722Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Apocalypso (1991)"
-  },
-  {
-    "id": "f6630d29-154f-c976-0ac2-491f6f1d9dc1",
-    "ts": "2026-12-16T21:37:20.005Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Petit Papa Noel (1996)"
   }
 ]
