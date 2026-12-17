@@ -1,5 +1,47 @@
 [
   {
+    "id": "a81fdc48-43da-d2e2-8e15-01e617db32f0",
+    "ts": "2026-12-17T19:35:12.873Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "748c6a00-fd42-5684-e6ca-e0e93f01640c",
+    "ts": "2026-12-17T19:33:55.598Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "54f432e9-c628-552c-c8e6-06ac5ed63e19",
+    "ts": "2026-12-17T19:33:44.960Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "77c9edd2-2f00-a4d8-c734-2e3dff531eca",
+    "ts": "2026-12-17T19:31:28.032Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "0836ac96-1bb8-ca45-236c-3f5b657d951e",
+    "ts": "2026-12-17T19:30:05.543Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "31d85188-2b2f-4613-e2bb-4bb704c57b4b",
+    "ts": "2026-12-17T19:29:45.444Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
     "id": "322c44f8-ab40-758c-15d8-b1d543f65643",
     "ts": "2026-12-17T19:28:27.901Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vanessa Duchel",
     "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "1b4c9f91-e89a-0679-a345-715e1243dead",
-    "ts": "2026-12-17T01:02:57.759Z",
-    "ch": "influencefranco",
-    "artists": "Sarah",
-    "title": "Tu me manques"
-  },
-  {
-    "id": "eacdad0a-3531-abf2-aee7-acba7e40d5ff",
-    "ts": "2026-12-17T01:00:47.828Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "8127cf2b-09d7-a03c-bf36-facf866035be",
-    "ts": "2026-12-17T01:00:38.444Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
-  },
-  {
-    "id": "272af042-f6fe-a084-cdf7-47d6a8a7d549",
-    "ts": "2026-12-17T01:00:17.988Z",
-    "ch": "influencefranco",
-    "artists": "Fuso et Caracol",
-    "title": "Ici maintenant"
-  },
-  {
-    "id": "1f5852fe-3aeb-acaf-fdd0-4e4ff0ecb047",
-    "ts": "2026-12-17T00:57:47.586Z",
-    "ch": "attitudefranco",
-    "artists": "Perseide",
-    "title": "La-bas"
-  },
-  {
-    "id": "bbd5dc18-0ff0-6db3-46e6-c861b0537a48",
-    "ts": "2026-12-17T00:57:10.579Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Toune d'automne (2002)"
   }
 ]
