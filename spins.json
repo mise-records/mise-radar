@@ -1,5 +1,19 @@
 [
   {
+    "id": "5530076e-1b17-6e2b-9d41-87862abb883a",
+    "ts": "2026-12-17T05:19:39.385Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "Drapeau noir"
+  },
+  {
+    "id": "f5045fa5-2a22-a605-5621-8cd7b4021a95",
+    "ts": "2026-12-17T05:19:22.782Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "ffa36629-c9f0-e019-e2de-eb634a0ea7ac",
     "ts": "2026-12-17T05:16:47.245Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian & Loco Locass",
     "title": "La paix des braves"
-  },
-  {
-    "id": "06d3ade8-34dc-bc32-0f4a-d9f4071de653",
-    "ts": "2026-12-16T10:31:08.233Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "c4282bc2-55dd-73c7-348d-e0e64681edf5",
-    "ts": "2026-12-16T10:29:37.438Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
