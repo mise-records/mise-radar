@@ -1,5 +1,26 @@
 [
   {
+    "id": "e35b81fc-beb7-f475-1bb2-4bfdde747995",
+    "ts": "2026-12-17T03:17:25.554Z",
+    "ch": "influencefranco",
+    "artists": "Lamar",
+    "title": "Bag&Sell"
+  },
+  {
+    "id": "60aabd1c-1d48-8259-b16f-4648e81f9bcc",
+    "ts": "2026-12-17T03:16:33.256Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "A l'avenir"
+  },
+  {
+    "id": "ae3b5480-10cd-7175-d0f6-9ac22e58a4d6",
+    "ts": "2026-12-17T03:16:21.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Le stomp de l'accidente"
+  },
+  {
     "id": "ff7462f1-2f4f-14f6-1824-5785a1104281",
     "ts": "2026-12-17T03:13:46.243Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shauit",
     "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "a2a9c0fc-771b-657c-5508-36ffe6f04313",
-    "ts": "2026-12-16T08:33:28.567Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "b5487a2e-bd9f-6d8d-993d-108a450d85e6",
-    "ts": "2026-12-16T08:33:09.146Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "0f52d363-87a2-afde-916e-b4fa40b3f18d",
-    "ts": "2026-12-16T08:31:42.206Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
   }
 ]
