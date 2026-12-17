@@ -1,5 +1,26 @@
 [
   {
+    "id": "550585f0-952b-38e1-37f7-5fb1971f8b3e",
+    "ts": "2026-12-17T20:59:26.838Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "02f1cbec-8850-43a4-9f22-27a068861463",
+    "ts": "2026-12-17T20:58:45.815Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "98e6c50d-5fce-c17b-95c3-2f1a4c3b6190",
+    "ts": "2026-12-17T20:57:50.035Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
     "id": "9abc13d5-3a7d-be2e-f0d5-0df1a756be9c",
     "ts": "2026-12-17T20:55:54.519Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Face-T, Sans Pression",
     "title": "Là d'où je viens"
-  },
-  {
-    "id": "1ba00fc1-c3ca-f637-71c8-7a543aab5990",
-    "ts": "2026-12-17T02:26:43.749Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Dis tout sans rien dire"
-  },
-  {
-    "id": "d2160a1b-3bc8-50fc-4956-685a9e89d5fb",
-    "ts": "2026-12-17T02:26:31.000Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "e0076393-1764-10c4-4870-0a30e7ffe02c",
-    "ts": "2026-12-17T02:25:58.492Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Hyperboi"
   }
 ]
