@@ -1,5 +1,40 @@
 [
   {
+    "id": "0a76aa0b-6426-fe7d-3796-f4e2ef06dc1c",
+    "ts": "2026-12-17T07:08:37.756Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "5b95b74f-7fa2-41c0-41e1-9298b4993a50",
+    "ts": "2026-12-17T07:07:52.432Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "e790f8ab-8f42-2621-6322-bbb1d0ae9326",
+    "ts": "2026-12-17T07:06:19.838Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "735794a9-e1f9-61ee-76e5-3dd785392adc",
+    "ts": "2026-12-17T07:05:39.937Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "c3b1be36-042e-c42e-ef2e-3d4374219e5f",
+    "ts": "2026-12-17T07:05:12.495Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Gorille"
+  },
+  {
     "id": "2a161176-57fe-6385-54dd-b309e0bc8ae5",
     "ts": "2026-12-17T07:01:52.051Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "c15d426b-8faf-7cc8-345f-4684faca72e9",
-    "ts": "2026-12-16T12:24:37.282Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "85e7ff16-b7a5-566a-3250-149623ddbe20",
-    "ts": "2026-12-16T12:22:18.015Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
-  },
-  {
-    "id": "18f476d4-6dcc-2b2e-efc3-c879ff646e0a",
-    "ts": "2026-12-16T12:21:19.190Z",
-    "ch": "influencefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "dda3c7fd-7cf8-7be9-3917-9f1d4068e53e",
-    "ts": "2026-12-16T12:20:24.313Z",
-    "ch": "lestubesfranco",
-    "artists": "La Gamic",
-    "title": "Simple cite (1997)"
-  },
-  {
-    "id": "b1774b47-b484-1e96-542d-0b65bc2223ce",
-    "ts": "2026-12-16T12:17:19.919Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
   }
 ]
