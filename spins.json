@@ -1,5 +1,12 @@
 [
   {
+    "id": "31ebeb30-7327-ee08-a809-c9e05449b78b",
+    "ts": "2026-12-17T12:40:49.244Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
     "id": "37c9afa7-1ee6-4a2e-f38b-9fb7bcc7535a",
     "ts": "2026-12-17T12:38:58.456Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurie",
     "title": "Tu reviendras"
-  },
-  {
-    "id": "4e8a5b14-b806-2cd0-9946-650004a5ae73",
-    "ts": "2026-12-16T17:58:14.736Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
   }
 ]
