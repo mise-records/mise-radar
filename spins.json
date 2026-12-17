@@ -1,5 +1,26 @@
 [
   {
+    "id": "2a161176-57fe-6385-54dd-b309e0bc8ae5",
+    "ts": "2026-12-17T07:01:52.051Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "1f7b91c4-3d10-c67b-f97e-6eaf31ddf490",
+    "ts": "2026-12-17T07:01:28.254Z",
+    "ch": "attitudefranco",
+    "artists": "Teke Teke",
+    "title": "Barbara"
+  },
+  {
+    "id": "6df86234-dead-5c13-4d15-f078e4eac2a5",
+    "ts": "2026-12-17T07:01:06.659Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
     "id": "95b1ed42-7c90-288e-1852-37835bbc14f7",
     "ts": "2026-12-17T06:59:31.833Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wahlee",
     "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "6e0cb7a9-4e0e-58a6-d957-012348fe051f",
-    "ts": "2026-12-16T12:17:07.998Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "Je voudrais voir la mer (1988)"
-  },
-  {
-    "id": "2dba42fe-810f-abc2-78d4-1ed3cb64ce50",
-    "ts": "2026-12-16T12:14:19.487Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "d3d25a60-0c91-e93d-ff1c-ee4599210636",
-    "ts": "2026-12-16T12:14:13.404Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
