@@ -1,5 +1,26 @@
 [
   {
+    "id": "5b99fcb8-2fef-4630-8a6b-1c6a2be03c27",
+    "ts": "2026-12-17T10:24:07.436Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "d58bad11-31c2-c155-1cbd-641122dbf424",
+    "ts": "2026-12-17T10:22:43.199Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "da2e6c55-6b4f-dbdc-8916-8e7d224b7165",
+    "ts": "2026-12-17T10:21:02.513Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
     "id": "626afdd1-bf8e-daaa-3dab-d0422f005cb8",
     "ts": "2026-12-17T10:20:03.736Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Axelle Red",
     "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "6246222a-ac45-3960-5f66-d7500381c727",
-    "ts": "2026-12-16T15:40:56.605Z",
-    "ch": "attitudefranco",
-    "artists": "Rick et les bons moments",
-    "title": "La tête ailleurs"
-  },
-  {
-    "id": "b19232d7-ccee-f0d8-4468-8f8eddc0e557",
-    "ts": "2026-12-16T15:39:04.172Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "f0defca5-69df-31b3-04fd-733e27aa9c13",
-    "ts": "2026-12-16T15:38:31.848Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
   }
 ]
