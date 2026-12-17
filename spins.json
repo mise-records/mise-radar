@@ -1,5 +1,33 @@
 [
   {
+    "id": "07d9154c-6445-17cf-e17e-465a0a0a4625",
+    "ts": "2026-12-17T02:34:02.287Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "cbd4bba2-fa51-cf0c-0208-044cc4f1e492",
+    "ts": "2026-12-17T02:33:00.966Z",
+    "ch": "influencefranco",
+    "artists": "Heika",
+    "title": "La derniere"
+  },
+  {
+    "id": "87105090-8b24-4db7-c455-be41a38b4a94",
+    "ts": "2026-12-17T02:31:19.406Z",
+    "ch": "lestubesfranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
+    "id": "2f48c7c7-b0c3-2bd5-0f67-05a7abd0a71b",
+    "ts": "2026-12-17T02:30:41.886Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
     "id": "a01e7851-8a98-6f90-b2ed-22fb90502198",
     "ts": "2026-12-17T02:29:40.824Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KNLO",
     "title": "C'est beau"
-  },
-  {
-    "id": "47aebdd2-ef56-2fb3-7c5f-3efd805ca75a",
-    "ts": "2026-12-16T07:47:18.365Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Dormir dans l'auto"
-  },
-  {
-    "id": "8a00bef7-3ff3-deb8-4722-36ec46f400a1",
-    "ts": "2026-12-16T07:46:23.387Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "972efce3-c361-d0a8-9a6b-0956f47cc28f",
-    "ts": "2026-12-16T07:43:57.512Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "623b0081-4f56-cd5d-b1b1-2a3d1fc40a18",
-    "ts": "2026-12-16T07:43:26.629Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
   }
 ]
