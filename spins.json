@@ -1,5 +1,33 @@
 [
   {
+    "id": "75f721a8-bef1-8a42-01a1-8944a7561dd1",
+    "ts": "2026-12-17T10:48:19.767Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "ce1aae6f-88d0-6b9a-bc72-79ac0434c534",
+    "ts": "2026-12-17T10:48:10.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "L'amour c'est pas pour les peureux"
+  },
+  {
+    "id": "8c80aef0-8488-9a21-e673-551620e3c4d2",
+    "ts": "2026-12-17T10:45:37.557Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "19216ad2-116f-c795-fde4-2b19271fc217",
+    "ts": "2026-12-17T10:45:11.268Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
     "id": "77c2cff6-f3dd-7840-fa33-2705fd850839",
     "ts": "2026-12-17T10:44:14.357Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Wampas",
     "title": "Manu Chaos"
-  },
-  {
-    "id": "80c5422f-2885-ad61-3fb6-e8f8557eb759",
-    "ts": "2026-12-16T16:06:19.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "77c60c4c-dce6-8ef5-9c59-1fade6ae87ec",
-    "ts": "2026-12-16T16:04:17.000Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "31c12537-5009-e1c3-8998-a8fe375cd742",
-    "ts": "2026-12-16T16:03:59.520Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "cbdb143d-9401-ddf3-6216-5d96859acf48",
-    "ts": "2026-12-16T16:02:14.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
