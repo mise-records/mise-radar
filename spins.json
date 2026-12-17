@@ -1,5 +1,40 @@
 [
   {
+    "id": "63cc963f-abe1-9d9a-56fc-f51ae3776d1f",
+    "ts": "2026-12-17T01:29:01.595Z",
+    "ch": "influencefranco",
+    "artists": "Petipe",
+    "title": "Oulala"
+  },
+  {
+    "id": "59849b65-29ed-1cda-a566-3686edc7274d",
+    "ts": "2026-12-17T01:29:00.268Z",
+    "ch": "attitudefranco",
+    "artists": "Alice Bro",
+    "title": "Six-pack"
+  },
+  {
+    "id": "c10c8265-1ec7-43af-f0e7-87951418b365",
+    "ts": "2026-12-17T01:27:24.758Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "3b06b6c6-c0ae-fa87-e212-c32ede7ab11a",
+    "ts": "2026-12-17T01:26:30.008Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Pas Prevu"
+  },
+  {
+    "id": "105c985d-9dd9-4560-a7ab-0b0d8db42ad5",
+    "ts": "2026-12-17T01:25:16.302Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Février et le mauve"
+  },
+  {
     "id": "31c65933-9b34-4783-fafd-bda89e93c1e7",
     "ts": "2026-12-17T01:22:44.003Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "826885e5-910a-eff0-5bd6-cf4e1cc197f2",
-    "ts": "2026-12-16T06:41:09.141Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "971bcddc-4a34-1aeb-01d4-abe8c0d80ff9",
-    "ts": "2026-12-16T06:40:36.528Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "964d4afa-d183-c20e-5e0e-81d287ee61ac",
-    "ts": "2026-12-16T06:40:01.030Z",
-    "ch": "attitudefranco",
-    "artists": "Puddy",
-    "title": "Ça Plane Pour Moi"
-  },
-  {
-    "id": "766d5843-bb20-cf91-8462-2d697c294a93",
-    "ts": "2026-12-16T06:37:24.309Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "81fd08ea-3745-9fc0-d082-63fc77b6b1d8",
-    "ts": "2026-12-16T06:36:23.456Z",
-    "ch": "attitudefranco",
-    "artists": "Poulin",
-    "title": "Assez"
   }
 ]
