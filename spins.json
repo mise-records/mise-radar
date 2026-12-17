@@ -1,5 +1,33 @@
 [
   {
+    "id": "9fb2c5a1-6b8d-f921-4555-f3c791afaf64",
+    "ts": "2026-12-17T23:28:14.250Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "f4f41b51-f571-8117-9adc-53fe948d908e",
+    "ts": "2026-12-17T23:25:20.873Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "f3f156aa-540e-517c-7674-0f53d8c9a7b8",
+    "ts": "2026-12-17T23:25:02.074Z",
+    "ch": "attitudefranco",
+    "artists": "Le Rockonteur",
+    "title": "La Faisance"
+  },
+  {
+    "id": "1e2fa06f-5608-a4b6-a8c4-47bd1bc35069",
+    "ts": "2026-12-17T23:24:48.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
     "id": "8a4477d3-aed7-8ba4-06a0-e8e07dfcdbec",
     "ts": "2026-12-17T23:22:22.077Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Soraï",
     "title": "GRHOE UP"
-  },
-  {
-    "id": "8ae64b52-a167-10d0-7b54-b1bced8b6b08",
-    "ts": "2026-12-17T04:52:30.428Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Je n'ai pas compris"
-  },
-  {
-    "id": "2edef93b-985f-f6bd-cacf-b705b1ba9eb7",
-    "ts": "2026-12-17T04:50:05.440Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "e016947c-885e-47e8-6128-64d53fa78b4f",
-    "ts": "2026-12-17T04:48:42.157Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "7e331a2b-2f85-dd94-36f1-f8c9843bdc98",
-    "ts": "2026-12-17T04:48:07.861Z",
-    "ch": "attitudefranco",
-    "artists": "Notre Dame",
-    "title": "Lentement (1993)"
   }
 ]
