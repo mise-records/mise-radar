@@ -1,5 +1,40 @@
 [
   {
+    "id": "cec6b402-fbcc-1e83-2622-7ed8c38e39ca",
+    "ts": "2026-12-17T04:03:59.265Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "79a5eb4f-1e70-f600-7963-d4d66b9962e2",
+    "ts": "2026-12-17T04:03:16.990Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "fe7e46c6-65c5-6356-a449-9a397ecaba50",
+    "ts": "2026-12-17T04:02:48.665Z",
+    "ch": "influencefranco",
+    "artists": "Marlogang",
+    "title": "Carree"
+  },
+  {
+    "id": "891aa21c-e85d-f4be-0f13-170aef961695",
+    "ts": "2026-12-17T03:59:55.917Z",
+    "ch": "attitudefranco",
+    "artists": "Bon Enfant",
+    "title": "Porcelaine"
+  },
+  {
+    "id": "7ff8efd9-3344-550b-250d-83f054998a14",
+    "ts": "2026-12-17T03:59:38.500Z",
+    "ch": "influencefranco",
+    "artists": "OGB",
+    "title": "Rebondir (feat FouKi)"
+  },
+  {
     "id": "5d6bfeb6-fc52-320f-cf47-9f2b3e3e5b20",
     "ts": "2026-12-17T03:58:25.552Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Encore Malade",
     "title": "Claudia"
-  },
-  {
-    "id": "b406c42d-6b4e-750d-940a-24c39d4eae4a",
-    "ts": "2026-12-16T09:20:09.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Ta douleur (2005)"
-  },
-  {
-    "id": "975766e0-2f23-ced3-19e1-af9ef530596b",
-    "ts": "2026-12-16T09:19:53.666Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Artiste"
-  },
-  {
-    "id": "3548f29e-435a-a320-6e89-a88c001a0ab2",
-    "ts": "2026-12-16T09:18:22.742Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "8cd324ed-c3a3-2466-4693-77b1a1b639d9",
-    "ts": "2026-12-16T09:17:32.707Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "bd183516-3254-7cd0-9dc8-fc5ab1c3f0c7",
-    "ts": "2026-12-16T09:17:21.754Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
   }
 ]
