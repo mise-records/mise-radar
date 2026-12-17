@@ -1,5 +1,33 @@
 [
   {
+    "id": "bb06e06a-eb30-a64a-d947-01827e293b40",
+    "ts": "2026-12-17T02:54:11.081Z",
+    "ch": "influencefranco",
+    "artists": "Randy Raymond",
+    "title": "No More"
+  },
+  {
+    "id": "86581709-189d-ddba-f74e-52826c72c5a2",
+    "ts": "2026-12-17T02:52:06.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "bff4b1a8-f493-3614-2e96-49da208a2811",
+    "ts": "2026-12-17T02:51:16.195Z",
+    "ch": "influencefranco",
+    "artists": "Rose Bonbon",
+    "title": "Ma soeur a moi"
+  },
+  {
+    "id": "ba37fca7-5d2b-1076-dbff-d656792f2314",
+    "ts": "2026-12-17T02:51:15.585Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
     "id": "f1bbc86b-feca-8dc7-e05f-b49df0b0db1f",
     "ts": "2026-12-17T02:49:02.606Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "c5539ba2-3745-53ad-0da4-4ae8a56d3067",
-    "ts": "2026-12-16T08:07:48.926Z",
-    "ch": "attitudefranco",
-    "artists": "Claire Pelletier",
-    "title": "Ca Bergers"
-  },
-  {
-    "id": "2968b661-0296-d7b4-de81-fce2f3b868ad",
-    "ts": "2026-12-16T08:07:01.997Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "4da5c3f2-9227-91a8-f9ec-4bca6b6d5468",
-    "ts": "2026-12-16T08:05:38.757Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "d68dc14d-4bb2-c434-4b52-45a6c0daf511",
-    "ts": "2026-12-16T08:05:37.487Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
   }
 ]
