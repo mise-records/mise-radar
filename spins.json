@@ -1,5 +1,40 @@
 [
   {
+    "id": "369de5ff-ee75-863b-2b13-db552135b38f",
+    "ts": "2026-12-17T11:28:08.367Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "2705b1d2-feaf-160b-b56b-18958d1ee902",
+    "ts": "2026-12-17T11:28:04.088Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "401b701e-53bc-4c9b-2ece-e41bb9b94963",
+    "ts": "2026-12-17T11:27:29.540Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Hymne pour ceux qui ne s'excusent pas"
+  },
+  {
+    "id": "50f70689-a211-6e6c-e18c-2b5b43a60023",
+    "ts": "2026-12-17T11:25:20.656Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "1b5c592e-b270-3e04-45b1-68800bbbca57",
+    "ts": "2026-12-17T11:24:57.578Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
     "id": "ce385f27-a8e8-2f24-cdf5-70bfed2f75c3",
     "ts": "2026-12-17T11:24:30.420Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "3b4658f5-fecd-2603-61e1-3d57f69c9aaa",
-    "ts": "2026-12-16T16:46:49.050Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "6fe94865-e767-6438-f420-445e5fab5fae",
-    "ts": "2026-12-16T16:46:33.432Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "3f841a4b-2a06-fd4d-e3fc-5f5a3fcd6618",
-    "ts": "2026-12-16T16:45:48.720Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "e4e3410f-325a-f0ff-5b4c-68579dd23592",
-    "ts": "2026-12-16T16:43:42.752Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "87d1f199-dccb-c27f-58ae-bc31cbb1f1e7",
-    "ts": "2026-12-16T16:42:58.248Z",
-    "ch": "attitudefranco",
-    "artists": "Antoine Corriveau",
-    "title": "Parc Avenue (feat. Cherry Lena)"
   }
 ]
