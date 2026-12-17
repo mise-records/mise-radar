@@ -1,5 +1,47 @@
 [
   {
+    "id": "d5e434cd-6fd9-6519-bd46-8d2f445c2624",
+    "ts": "2026-12-17T06:05:09.474Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna",
+    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
+  },
+  {
+    "id": "cdc93364-65fc-3ac3-19aa-9d366d873028",
+    "ts": "2026-12-17T06:05:01.772Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "33dafa86-7d7c-d270-7aac-fb5b674f977f",
+    "ts": "2026-12-17T06:02:28.755Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
+    "id": "d69279d9-5a3a-d629-107c-c1dcdf5b6858",
+    "ts": "2026-12-17T06:02:14.821Z",
+    "ch": "influencefranco",
+    "artists": "Clay & Friends",
+    "title": "Bouge ton thang"
+  },
+  {
+    "id": "6778f6f4-a9ee-bfb0-ffc9-d9a968b21f41",
+    "ts": "2026-12-17T06:00:20.536Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "adadad23-ef1d-ef5d-725b-0ea4a9fcb4a4",
+    "ts": "2026-12-17T05:59:47.198Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Ingurgitus"
+  },
+  {
     "id": "a518a9b2-b3a7-fa6e-7f02-f623bb05005d",
     "ts": "2026-12-17T05:58:39.930Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bye Parula",
     "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "ac969645-19f8-6d44-66bf-5bbe02e43d5a",
-    "ts": "2026-12-16T11:17:34.176Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "f98f748b-dc22-b91c-3d6a-40b82f81e8f3",
-    "ts": "2026-12-16T11:16:49.399Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
-  },
-  {
-    "id": "c3c47617-7734-7208-03f1-1bc661fcba2b",
-    "ts": "2026-12-16T11:14:52.432Z",
-    "ch": "attitudefranco",
-    "artists": "Céline Dion",
-    "title": "S'il suffisait d'aimer (1998)"
-  },
-  {
-    "id": "2333bf81-416d-e846-ac13-d8f881c96bb0",
-    "ts": "2026-12-16T11:13:48.004Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "9f88c3f7-2fe5-146a-c9a2-ee064bc96625",
-    "ts": "2026-12-16T11:12:57.648Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "J'lache pas (1981)"
-  },
-  {
-    "id": "c2936334-a944-8859-61fe-fd4ddf102198",
-    "ts": "2026-12-16T11:11:40.180Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
