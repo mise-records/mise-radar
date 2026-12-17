@@ -1,5 +1,47 @@
 [
   {
+    "id": "626afdd1-bf8e-daaa-3dab-d0422f005cb8",
+    "ts": "2026-12-17T10:20:03.736Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "06150e2b-768b-42a6-a648-c2d769063ad6",
+    "ts": "2026-12-17T10:18:57.193Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "c5ec9639-6a32-feaf-eb9c-a5b3b4654c91",
+    "ts": "2026-12-17T10:17:29.357Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "7993da50-22c3-33cc-687d-e70819eb4241",
+    "ts": "2026-12-17T10:16:03.305Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "ffd62e04-8ed0-640c-6c7b-19380394955f",
+    "ts": "2026-12-17T10:15:44.819Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "337b721f-59f6-9420-fa74-64d7553b2846",
+    "ts": "2026-12-17T10:14:48.371Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
     "id": "03cb643c-9973-1b11-bdd9-258ca6a56568",
     "ts": "2026-12-17T10:13:12.519Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "4b156ea1-c6fd-2b64-6505-cc48330077a9",
-    "ts": "2026-12-16T15:37:07.254Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "76cf379e-4657-72b7-a2a9-ac3becfaf629",
-    "ts": "2026-12-16T15:35:13.394Z",
-    "ch": "lestubesfranco",
-    "artists": "Corneille",
-    "title": "Nouveau Monde"
-  },
-  {
-    "id": "d81c50dc-3860-9d3a-12ca-5d40e1bf1f2f",
-    "ts": "2026-12-16T15:34:51.752Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "adfd434a-2bfb-df33-5206-16ae03f847ec",
-    "ts": "2026-12-16T15:33:47.761Z",
-    "ch": "attitudefranco",
-    "artists": "Bellerive",
-    "title": "Decembre"
-  },
-  {
-    "id": "c518d431-845c-854c-5137-ad09977ae910",
-    "ts": "2026-12-16T15:31:06.954Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
-  },
-  {
-    "id": "e5253ecc-9531-0ca6-f681-e360fe55e9b3",
-    "ts": "2026-12-16T15:30:44.353Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
   }
 ]
