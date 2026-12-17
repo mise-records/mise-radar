@@ -1,5 +1,47 @@
 [
   {
+    "id": "100a3f48-4806-3feb-73f0-8bf030b4eeac",
+    "ts": "2026-12-17T14:43:18.563Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
+    "id": "c82a3ca1-babb-344d-8e8a-b56992275e6f",
+    "ts": "2026-12-17T14:43:17.519Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "fcc8c0ca-ef72-bc06-6808-63af10d0f0cc",
+    "ts": "2026-12-17T14:42:55.992Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "f15384c0-fefb-1ded-0d3d-55e5e5b5e8c6",
+    "ts": "2026-12-17T14:40:19.165Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Magnifique"
+  },
+  {
+    "id": "9b1c3e3d-c604-5722-1b88-0923589dbd9b",
+    "ts": "2026-12-17T14:40:12.357Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "8d4c6812-d395-f5ea-17fd-d8aeef8c612c",
+    "ts": "2026-12-17T14:39:45.547Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Une derniere fois (1988)"
+  },
+  {
     "id": "b961f524-3682-fde7-0e91-22f48a11c99f",
     "ts": "2026-12-17T14:37:38.053Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stefie Shock",
     "title": "Presque rien (2000)"
-  },
-  {
-    "id": "e4675348-b0a9-5a1b-1a4d-8b3734010038",
-    "ts": "2026-12-16T20:02:00.561Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "e58c964e-bb17-013d-520c-3975c2a112f0",
-    "ts": "2026-12-16T20:01:05.490Z",
-    "ch": "influencefranco",
-    "artists": "Glass Tiger & Brigitte Boisjoli",
-    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
-  },
-  {
-    "id": "5e7bdee3-c596-e702-9963-d3f2f83066b5",
-    "ts": "2026-12-16T19:58:04.888Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "4771808e-90f9-2a28-6194-888140a0fa7d",
-    "ts": "2026-12-16T19:58:00.106Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "f1fb1c5f-158c-f65c-0327-678618fbb6fb",
-    "ts": "2026-12-16T19:57:12.621Z",
-    "ch": "influencefranco",
-    "artists": "K.Maro & Jalouse",
-    "title": "Feeling (rework by Jalouse)"
-  },
-  {
-    "id": "8a571b32-358a-658a-1514-011ca150be89",
-    "ts": "2026-12-16T19:54:39.293Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
   }
 ]
