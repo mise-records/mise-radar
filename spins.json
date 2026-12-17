@@ -1,5 +1,26 @@
 [
   {
+    "id": "c739adb9-6e6d-604f-f4dd-06428fb3bdca",
+    "ts": "2026-12-17T05:07:54.230Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Je ne te quitte pas"
+  },
+  {
+    "id": "65b12f47-7b17-16d5-5ce6-e036a9d77692",
+    "ts": "2026-12-17T05:07:22.455Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
+    "id": "63cbcd68-7455-66b4-ed95-dfaf047b210d",
+    "ts": "2026-12-17T05:05:25.225Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
     "id": "013c580e-bd07-3ee8-8a09-5aad25820eda",
     "ts": "2026-12-17T05:04:21.797Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Stephanie Boulay",
     "title": "La mauvaise question"
-  },
-  {
-    "id": "5db25b9f-55b5-fcb2-2d51-13582f3256d9",
-    "ts": "2026-12-16T10:18:00.754Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "b1dfeaef-514b-fdaa-1a11-c0319e81fcad",
-    "ts": "2026-12-16T10:17:01.271Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "7bdc4f9b-936a-5ff9-9975-5e542b198f14",
-    "ts": "2026-12-16T10:16:03.307Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
   }
 ]
