@@ -1,5 +1,40 @@
 [
   {
+    "id": "3c8fa24f-f317-61a8-286c-9e015166fd54",
+    "ts": "2026-12-17T17:44:28.139Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "6896bbb3-da0a-6f28-87c1-98539a993797",
+    "ts": "2026-12-17T17:43:31.503Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "646bf80f-f72c-b4d9-5b9e-c7432a76734d",
+    "ts": "2026-12-17T17:41:42.222Z",
+    "ch": "attitudefranco",
+    "artists": "oui merci",
+    "title": "Sans moi"
+  },
+  {
+    "id": "643ee8a8-beac-1502-5bfa-6396bb2fa580",
+    "ts": "2026-12-17T17:40:44.077Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "9ae687ae-2b47-8235-846d-9ba0cac65ce2",
+    "ts": "2026-12-17T17:40:42.821Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "1325756e-1f90-a493-58bf-7111cfdede0e",
     "ts": "2026-12-17T17:37:53.562Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "87b6e313-4653-4caa-41f3-7851d51edf94",
-    "ts": "2026-12-16T23:13:59.372Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "9e995dbd-8930-f959-a009-3f8f87efecc8",
-    "ts": "2026-12-16T23:13:20.912Z",
-    "ch": "lestubesfranco",
-    "artists": "Galaxie",
-    "title": "Dragon (2015)"
-  },
-  {
-    "id": "a31a6dd8-0d72-f279-2568-b03330007461",
-    "ts": "2026-12-16T23:13:10.550Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Stéphanie"
-  },
-  {
-    "id": "b0b81da7-d630-28fb-fe96-0d2b7e178143",
-    "ts": "2026-12-16T23:10:27.975Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "e869316c-10de-b20e-5c94-a96e31994fe6",
-    "ts": "2026-12-16T23:10:18.290Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
   }
 ]
