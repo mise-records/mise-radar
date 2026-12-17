@@ -1,5 +1,47 @@
 [
   {
+    "id": "013c580e-bd07-3ee8-8a09-5aad25820eda",
+    "ts": "2026-12-17T05:04:21.797Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Noir Eden"
+  },
+  {
+    "id": "021bdf78-72d6-3072-f6a2-e1835ce9eb24",
+    "ts": "2026-12-17T05:04:16.870Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
+    "id": "df5725d1-73aa-76b6-3097-88bdee18f418",
+    "ts": "2026-12-17T05:02:44.937Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "1b921d87-11ce-73fd-5edf-99969e92632f",
+    "ts": "2026-12-17T05:00:31.307Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "a4d536d6-5b46-a4ca-11c2-eb1a82245e1b",
+    "ts": "2026-12-17T05:00:03.482Z",
+    "ch": "attitudefranco",
+    "artists": "Thrash La Reine",
+    "title": "Derrière Le Masque"
+  },
+  {
+    "id": "2c114340-42f5-a325-d1c5-97709a92700f",
+    "ts": "2026-12-17T04:59:31.719Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
     "id": "3ffcad8e-4bd2-3576-7489-f56452099d95",
     "ts": "2026-12-17T04:57:03.846Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "5be78493-1797-e9b9-db48-99412c6adb3a",
-    "ts": "2026-12-16T10:13:56.436Z",
-    "ch": "influencefranco",
-    "artists": "JJJu",
-    "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "dd7c75c1-daa2-7559-e8be-3fd93ffa6683",
-    "ts": "2026-12-16T10:13:23.767Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "08a373cf-26eb-e8c3-35d6-e029b2a88662",
-    "ts": "2026-12-16T10:12:39.573Z",
-    "ch": "lestubesfranco",
-    "artists": "Lucien Francoeur",
-    "title": "Le rap a Billy (1983)"
-  },
-  {
-    "id": "1bfed107-db9c-648c-188d-038a6579cd38",
-    "ts": "2026-12-16T10:11:46.357Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "L'amour enterre vivant"
-  },
-  {
-    "id": "f67356cc-6e5e-8928-9f7f-7603015a43bc",
-    "ts": "2026-12-16T10:09:47.706Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Costume de bain"
-  },
-  {
-    "id": "3b58a3e9-6f13-b1ba-1d5d-42c22f63b4dc",
-    "ts": "2026-12-16T10:08:16.260Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
   }
 ]
