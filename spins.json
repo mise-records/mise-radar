@@ -1,5 +1,33 @@
 [
   {
+    "id": "1aaa9c23-557c-d64c-e3a8-cf1b0926dac1",
+    "ts": "2026-12-17T05:49:09.459Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Des jours et des mois (2017)"
+  },
+  {
+    "id": "33e8e0db-4ff0-6171-0b6d-52b92c2bf620",
+    "ts": "2026-12-17T05:47:03.628Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "89771c79-8a6c-966c-a016-05a6268719e3",
+    "ts": "2026-12-17T05:46:15.865Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Juste pour toi (Live chez Moune)"
+  },
+  {
+    "id": "1d1ef407-f8e9-6fbd-15bb-10656662f76b",
+    "ts": "2026-12-17T05:46:15.334Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
     "id": "1588487d-12a8-49aa-1b58-b80f37f3c7bb",
     "ts": "2026-12-17T05:43:45.984Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marc Dupre, Stella Dupre",
     "title": "Le plus beau Noel de tous les temps"
-  },
-  {
-    "id": "431a9f12-6d97-0caa-ec05-1e7b901c50cd",
-    "ts": "2026-12-16T11:00:25.105Z",
-    "ch": "attitudefranco",
-    "artists": "Ca Cloche De Noel",
-    "title": "Ton Retour Pour Noel"
-  },
-  {
-    "id": "42d2f754-f450-19af-ce07-c393f68cd919",
-    "ts": "2026-12-16T11:00:05.561Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "cb8f9d6b-5faa-5bb3-daf5-ec0ac6636d52",
-    "ts": "2026-12-16T10:57:52.014Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "e9be8171-be1b-0fb5-04c1-f651f7c2017b",
-    "ts": "2026-12-16T10:57:22.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
   }
 ]
