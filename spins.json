@@ -1,5 +1,33 @@
 [
   {
+    "id": "e6c55ef6-fc1d-31ee-8df6-33a0f7bf75a3",
+    "ts": "2026-12-17T08:48:52.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Les plaisirs demodes (1972)"
+  },
+  {
+    "id": "1aa6f5f4-1a11-7f50-d02c-5d37125f2e8c",
+    "ts": "2026-12-17T08:48:26.519Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
+    "id": "a5eee616-22e6-17e8-07e7-1c074cb1daab",
+    "ts": "2026-12-17T08:47:56.522Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "2b5a5d0b-9184-aa21-937f-6facc7e7e425",
+    "ts": "2026-12-17T08:46:38.887Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
     "id": "e3d55a15-98b6-df3f-e4a1-3d508234dd39",
     "ts": "2026-12-17T08:44:10.040Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plastic Bertrand",
     "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "31d294de-5311-6e89-7745-96624b8e9c8b",
-    "ts": "2026-12-16T14:03:51.107Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "fb649e5d-c97c-ade3-9303-15bc7716e424",
-    "ts": "2026-12-16T14:03:19.577Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "2853905a-47d2-c2f3-98fb-05ceb3c64959",
-    "ts": "2026-12-16T14:01:38.648Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "4197fd20-a945-398f-29f2-a979c14f9250",
-    "ts": "2026-12-16T14:00:38.478Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
   }
 ]
