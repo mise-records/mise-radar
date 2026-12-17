@@ -1,5 +1,40 @@
 [
   {
+    "id": "e89f646a-fbfc-671d-e787-2fd3f6ff3df0",
+    "ts": "2026-12-17T01:58:34.904Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
+    "id": "6f0bb9b8-b71d-c7dc-a233-220947cf9759",
+    "ts": "2026-12-17T01:58:13.477Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "dac05efd-e89a-3ebc-9521-076fd72234ec",
+    "ts": "2026-12-17T01:56:57.015Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Les brigands"
+  },
+  {
+    "id": "701666c8-44cd-8194-2b32-fb0f2cfc5851",
+    "ts": "2026-12-17T01:55:31.603Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Revolution (la Chanson)"
+  },
+  {
+    "id": "5dea3e1d-65c9-a1a0-6f52-4ff4d0a5b943",
+    "ts": "2026-12-17T01:54:54.674Z",
+    "ch": "influencefranco",
+    "artists": "Ludovick Bourgeois",
+    "title": "Reveurs"
+  },
+  {
     "id": "3e41b1e8-b807-67a6-b00f-adcbbf8787ef",
     "ts": "2026-12-17T01:53:33.075Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Mon baby"
-  },
-  {
-    "id": "12f51e75-eb3c-9ebb-8677-df124d838c21",
-    "ts": "2026-12-16T07:12:40.006Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "49146223-cd7d-025c-9dee-22ba2e66f163",
-    "ts": "2026-12-16T07:11:10.010Z",
-    "ch": "influencefranco",
-    "artists": "Izzy-S, Shreez",
-    "title": "Merite"
-  },
-  {
-    "id": "06507da7-33b7-b020-48e5-229539448039",
-    "ts": "2026-12-16T07:10:29.288Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "ce5039cc-aeb9-d268-98ce-3bd95a7dbf39",
-    "ts": "2026-12-16T07:10:25.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "330d02b8-3de1-bf7a-56ac-108021584ab9",
-    "ts": "2026-12-16T07:08:21.728Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Promenade en traineau"
   }
 ]
