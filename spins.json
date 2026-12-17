@@ -1,5 +1,26 @@
 [
   {
+    "id": "9c8f0fc0-7db5-22c5-77fe-a924fec103f0",
+    "ts": "2026-12-17T00:35:56.379Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "Cours toujours"
+  },
+  {
+    "id": "13be4063-948d-b296-3503-005776d8399b",
+    "ts": "2026-12-17T00:35:52.370Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Le deni de l'evidence (2008)"
+  },
+  {
+    "id": "1dca38f4-8c5e-1456-9af4-3292315a6d5e",
+    "ts": "2026-12-17T00:35:19.185Z",
+    "ch": "influencefranco",
+    "artists": "Julie Belanger",
+    "title": "Joyeux Noel"
+  },
+  {
     "id": "0e2b7ebd-297c-0a74-5699-4f77f4549f16",
     "ts": "2026-12-17T00:33:00.494Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fiori-Seguin",
     "title": "Viens danser (1978)"
-  },
-  {
-    "id": "9f216a73-e4be-caf6-8e71-9f6786d11070",
-    "ts": "2026-12-16T05:48:53.719Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Fontaine",
-    "title": "Conne (1995)"
-  },
-  {
-    "id": "2c959dcd-43eb-4b96-96a4-b33779ab7589",
-    "ts": "2026-12-16T05:47:34.757Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "2bed9f0b-bbd9-c174-2833-5f819b80ceb1",
-    "ts": "2026-12-16T05:46:32.526Z",
-    "ch": "attitudefranco",
-    "artists": "Interdit les chiens",
-    "title": "ABC No Rio"
   }
 ]
