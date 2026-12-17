@@ -1,5 +1,40 @@
 [
   {
+    "id": "0d500ddc-c203-1ff0-5dda-0f6c2ff6c92c",
+    "ts": "2026-12-17T07:59:10.648Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "ed25f8a5-45ec-d81e-eac0-19a3c9d4a2db",
+    "ts": "2026-12-17T07:58:24.718Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "54ccc1fe-329d-a99d-498f-fbfab72ace05",
+    "ts": "2026-12-17T07:56:52.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "59f368d1-b589-91a0-a3ab-11b696116d6f",
+    "ts": "2026-12-17T07:55:15.687Z",
+    "ch": "influencefranco",
+    "artists": "Sabrina Sabotage",
+    "title": "Dans mes DMs"
+  },
+  {
+    "id": "e3cae4d4-c283-9f8e-1cca-074fa1443674",
+    "ts": "2026-12-17T07:54:17.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "19735626-30e8-ced5-753d-8d26580dab0c",
     "ts": "2026-12-17T07:53:02.924Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "ff4c7b4b-ac65-6cce-52e6-1cc5f95b5030",
-    "ts": "2026-12-16T13:13:36.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "0b87602a-22d4-548a-619d-342771e9ea1d",
-    "ts": "2026-12-16T13:13:22.970Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "f4123d9b-2a28-01af-2a46-a4ec856d10ab",
-    "ts": "2026-12-16T13:10:18.664Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "70820e59-7216-befe-e4ae-45fb1fd73f19",
-    "ts": "2026-12-16T13:09:44.308Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
-  },
-  {
-    "id": "f1aa1508-7d9a-b25f-b233-22412b6122d5",
-    "ts": "2026-12-16T13:09:41.669Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
