@@ -1,5 +1,40 @@
 [
   {
+    "id": "1f5852fe-3aeb-acaf-fdd0-4e4ff0ecb047",
+    "ts": "2026-12-17T00:57:47.586Z",
+    "ch": "attitudefranco",
+    "artists": "Perseide",
+    "title": "La-bas"
+  },
+  {
+    "id": "bbd5dc18-0ff0-6db3-46e6-c861b0537a48",
+    "ts": "2026-12-17T00:57:10.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Toune d'automne (2002)"
+  },
+  {
+    "id": "970ca0a2-ad13-99c2-e3c5-683456cf9d6a",
+    "ts": "2026-12-17T00:57:04.934Z",
+    "ch": "influencefranco",
+    "artists": "Luis Clavis",
+    "title": "Kodak jetable (av. Claudia Bouvette)"
+  },
+  {
+    "id": "0f13cf28-cf5e-376f-371b-b5e714e77cd8",
+    "ts": "2026-12-17T00:54:41.667Z",
+    "ch": "influencefranco",
+    "artists": "CTR",
+    "title": "Santorini"
+  },
+  {
+    "id": "b7050879-486a-5f2c-93dc-b43f557c9608",
+    "ts": "2026-12-17T00:54:32.901Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "01c22b79-e04b-9d7b-387d-919ccc1e991b",
     "ts": "2026-12-17T00:52:57.586Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claude Bégin",
     "title": "Garde-Malade"
-  },
-  {
-    "id": "65649eb2-d614-dc78-cc2f-7133fb0b95c9",
-    "ts": "2026-12-16T06:11:16.804Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Youri (2006)"
-  },
-  {
-    "id": "c88dcc96-40a4-7ee1-0c8a-716ef46140e6",
-    "ts": "2026-12-16T06:09:45.325Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Nightclub (Live chez Moune)"
-  },
-  {
-    "id": "de351bda-7ccf-db1c-a95f-2cb9c7d31750",
-    "ts": "2026-12-16T06:07:38.809Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "b0d9c39a-1ffd-76f3-b227-524b2fc9e66a",
-    "ts": "2026-12-16T06:07:37.402Z",
-    "ch": "lestubesfranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
-  },
-  {
-    "id": "4a713340-ee06-c355-59eb-6dbd377315d8",
-    "ts": "2026-12-16T06:06:55.939Z",
-    "ch": "attitudefranco",
-    "artists": "Reine De France",
-    "title": "Les annees 10"
   }
 ]
