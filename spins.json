@@ -1,5 +1,47 @@
 [
   {
+    "id": "f0261cbd-a091-bc01-01d5-e725bf04de9e",
+    "ts": "2026-12-17T10:53:53.448Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "1209ac32-2c38-4581-cc05-6fd3d040ba13",
+    "ts": "2026-12-17T10:53:04.055Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "41795139-1f39-71a7-e645-d45119341ffa",
+    "ts": "2026-12-17T10:52:18.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "b9cdcacb-eee0-60cb-0ede-078853454119",
+    "ts": "2026-12-17T10:51:20.672Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "45e42e32-c1e4-796b-000d-e51558207bb8",
+    "ts": "2026-12-17T10:50:16.084Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "ff26c12f-6ff4-0ee9-614a-26d77523501b",
+    "ts": "2026-12-17T10:49:00.135Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "75f721a8-bef1-8a42-01a1-8944a7561dd1",
     "ts": "2026-12-17T10:48:19.767Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "c756ada6-e9b8-b7e0-b9b5-c55adece602e",
-    "ts": "2026-12-16T16:12:20.900Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "13aedced-8b3d-764b-86d0-dfc22cbde4b3",
-    "ts": "2026-12-16T16:09:52.817Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "697bb252-e6d4-e837-195f-475ef51f8f69",
-    "ts": "2026-12-16T16:09:41.724Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "De bord en bord"
-  },
-  {
-    "id": "d4bcf4fd-7645-bf96-aaf8-8ee46be9a446",
-    "ts": "2026-12-16T16:09:25.856Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "02a4a646-5abc-9211-038c-007a6d25be03",
-    "ts": "2026-12-16T16:07:06.275Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "b4c1f925-c42e-4e0d-36d8-c70aff417dc1",
-    "ts": "2026-12-16T16:06:57.156Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
   }
 ]
