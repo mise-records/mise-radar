@@ -1,5 +1,40 @@
 [
   {
+    "id": "1d86fe8c-b5a2-8bb7-81bc-45cdbb129f17",
+    "ts": "2026-12-17T18:19:11.304Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "eb83914f-0f34-311b-a2c0-73e8c449b204",
+    "ts": "2026-12-17T18:18:13.403Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
+    "id": "bbcf473e-3f55-d163-3f47-40bd04d6640a",
+    "ts": "2026-12-17T18:16:06.283Z",
+    "ch": "attitudefranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Couleur Cafe (1964)"
+  },
+  {
+    "id": "4f19606f-168b-93f4-4df2-8f2ad0ae0e56",
+    "ts": "2026-12-17T18:16:04.349Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "La fuite (2005)"
+  },
+  {
+    "id": "99a18885-e3c3-bbd4-fd4a-df1e83c37381",
+    "ts": "2026-12-17T18:15:58.100Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
     "id": "9b4817ac-e317-bc89-d193-97ac0e41b799",
     "ts": "2026-12-17T18:12:43.120Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro Chino, Enomis",
     "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "ca8bda27-5424-70cf-e91f-e9444bf66e75",
-    "ts": "2026-12-16T23:50:24.443Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "PLEURE BÉBÉ PLEURE"
-  },
-  {
-    "id": "7ab9dc5a-9fea-9bf5-c7be-c5e4e87520ef",
-    "ts": "2026-12-16T23:50:09.322Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "bc449abc-a133-02da-1c12-e6a72832c6a5",
-    "ts": "2026-12-16T23:48:32.510Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "4306338f-eca0-4dc5-604f-ecda0ce02670",
-    "ts": "2026-12-16T23:46:55.824Z",
-    "ch": "attitudefranco",
-    "artists": "Sam Sauvage",
-    "title": "La Fin Du Monde"
-  },
-  {
-    "id": "5ebf7bd3-020a-b810-2841-0ee044e938b7",
-    "ts": "2026-12-16T23:46:46.843Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
