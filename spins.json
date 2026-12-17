@@ -1,5 +1,33 @@
 [
   {
+    "id": "49adf881-f04b-bf10-583b-db2e641f2ca6",
+    "ts": "2026-12-17T21:44:08.899Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "7ff201bd-99d4-0049-05f1-78005d716405",
+    "ts": "2026-12-17T21:42:26.707Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "8dd1c3d6-7f4c-9374-1be9-6be37237addc",
+    "ts": "2026-12-17T21:40:51.604Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "1e8a7cc7-ac9e-cc61-3dfc-c6bc05ce91c1",
+    "ts": "2026-12-17T21:40:45.027Z",
+    "ch": "attitudefranco",
+    "artists": "Meloire",
+    "title": "L'amour des autres"
+  },
+  {
     "id": "f4c5c724-dab0-07fa-f33e-6f4e42070a20",
     "ts": "2026-12-17T21:38:31.037Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Melamine"
-  },
-  {
-    "id": "0ee784be-930f-b1d9-af2e-1b2a94641aca",
-    "ts": "2026-12-17T03:10:47.857Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "032dc895-d07f-54ee-e55a-d7018735f62a",
-    "ts": "2026-12-17T03:07:40.590Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "2101b3f1-495c-5b98-c366-9f39d81f3f1a",
-    "ts": "2026-12-17T03:07:30.054Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "89533961-fe30-c47b-c11d-c47fedc6e1da",
-    "ts": "2026-12-17T03:07:11.187Z",
-    "ch": "attitudefranco",
-    "artists": "Lucill",
-    "title": "Compte a rebours"
   }
 ]
