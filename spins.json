@@ -1,5 +1,54 @@
 [
   {
+    "id": "ad8044ed-00ab-6fad-f0b8-d52df6db19d6",
+    "ts": "2026-12-17T03:00:19.651Z",
+    "ch": "attitudefranco",
+    "artists": "Pataugeoire",
+    "title": "Supermonkeyball"
+  },
+  {
+    "id": "364419fb-c5d4-7812-8533-163f57205847",
+    "ts": "2026-12-17T03:00:04.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Double vie (1985)"
+  },
+  {
+    "id": "0d00c079-d5bb-5af8-0bba-58b63a46b370",
+    "ts": "2026-12-17T02:59:21.345Z",
+    "ch": "influencefranco",
+    "artists": "VEN1",
+    "title": "22"
+  },
+  {
+    "id": "aa943013-1989-620f-4af2-420364700dbf",
+    "ts": "2026-12-17T02:56:45.042Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "0ee1e9db-451f-9e07-3d7f-5db596c7f143",
+    "ts": "2026-12-17T02:56:26.728Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Chaise Musicale (av. Rosalie Vaillancourt)"
+  },
+  {
+    "id": "7bd4fe5a-4fc2-82bc-8c6c-79736d0dfba5",
+    "ts": "2026-12-17T02:56:04.727Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "ba774e1a-e4e6-88b3-c156-f1aeaba12c34",
+    "ts": "2026-12-17T02:54:41.868Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbé",
+    "title": "Eczéma"
+  },
+  {
     "id": "bb06e06a-eb30-a64a-d947-01827e293b40",
     "ts": "2026-12-17T02:54:11.081Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "eb7edfa3-3ea1-94d8-052e-9af602f24d2c",
-    "ts": "2026-12-16T08:17:39.142Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "acc5049b-8f13-3ad1-cf5f-930e0a762f45",
-    "ts": "2026-12-16T08:15:43.747Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Entre avec moi (1992)"
-  },
-  {
-    "id": "c72d14b9-9053-c50d-a00f-b52b9276e157",
-    "ts": "2026-12-16T08:14:47.102Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Dion",
-    "title": "Vraiment"
-  },
-  {
-    "id": "561f8c8e-9f59-4d22-b8ff-13b465b7602e",
-    "ts": "2026-12-16T08:14:46.849Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Pierre",
-    "title": "Les enfants de l'avenir (1970)"
-  },
-  {
-    "id": "6d1c171d-5d39-56bb-d84a-740554fd401a",
-    "ts": "2026-12-16T08:11:37.876Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
-  },
-  {
-    "id": "c33ae514-07ec-8c49-cc6b-bbb7ec1933b5",
-    "ts": "2026-12-16T08:11:02.976Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "L'amour existe encore (1991)"
-  },
-  {
-    "id": "3822b567-6532-9abc-a50b-8cec6aadf922",
-    "ts": "2026-12-16T08:11:00.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
   }
 ]
