@@ -1,5 +1,26 @@
 [
   {
+    "id": "a7b40b7e-9246-1144-a919-473331738ee1",
+    "ts": "2026-12-17T15:23:36.212Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "f5336163-0ea6-4af3-80a5-0a446444cadd",
+    "ts": "2026-12-17T15:22:12.474Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "ad2786cc-735d-40bc-dbdd-85e86195ea38",
+    "ts": "2026-12-17T15:21:06.610Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Solitude (1995)"
+  },
+  {
     "id": "30598888-62ff-0cf7-0639-04d0d726e1f7",
     "ts": "2026-12-17T15:19:01.157Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Audrey Gagnon & Mike Lee",
     "title": "Noel Chez Moi Noel Chez Toi"
-  },
-  {
-    "id": "89668b18-1035-fe10-841b-bb8a20990351",
-    "ts": "2026-12-16T20:37:21.173Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "b7033536-b1c1-d4c5-77e3-0f7fa2fbd272",
-    "ts": "2026-12-16T20:36:02.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Julie (1993)"
-  },
-  {
-    "id": "f512e47d-5825-b9ad-09a6-ccf0074f56a9",
-    "ts": "2026-12-16T20:35:34.384Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
   }
 ]
