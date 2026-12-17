@@ -1,5 +1,33 @@
 [
   {
+    "id": "a740ead2-6bca-12ce-adf2-c88d19dfc8ab",
+    "ts": "2026-12-17T19:39:01.549Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Scotch & poches"
+  },
+  {
+    "id": "f110716e-7129-8736-5bf4-99752b3e2e09",
+    "ts": "2026-12-17T19:38:42.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "722349c6-4d4d-1497-900a-d36fd517f658",
+    "ts": "2026-12-17T19:36:56.987Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Uber (feat. Tizzo)"
+  },
+  {
+    "id": "2c46d868-af8b-8035-bd60-ba5ce8a3bb8a",
+    "ts": "2026-12-17T19:36:19.033Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
     "id": "a81fdc48-43da-d2e2-8e15-01e617db32f0",
     "ts": "2026-12-17T19:35:12.873Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Docteur (1978)"
-  },
-  {
-    "id": "7672f7bd-4f09-2151-32a8-22f86c8604b5",
-    "ts": "2026-12-17T01:06:37.549Z",
-    "ch": "attitudefranco",
-    "artists": "avec Melanie Venditti",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "632c7185-76c2-32e6-09a8-597a2bf1189d",
-    "ts": "2026-12-17T01:05:26.896Z",
-    "ch": "influencefranco",
-    "artists": "Veronique Bilodeau",
-    "title": "Ecran"
-  },
-  {
-    "id": "1aa513e9-0660-4a69-643e-bccd983ff6d6",
-    "ts": "2026-12-17T01:03:56.642Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "780a3bc1-71af-37f9-0ca4-84358b135aec",
-    "ts": "2026-12-17T01:03:46.217Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
   }
 ]
