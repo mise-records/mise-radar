@@ -1,5 +1,33 @@
 [
   {
+    "id": "aa48c486-31fb-8524-3591-03c4b52c61d4",
+    "ts": "2026-12-17T16:23:50.934Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "7b857ef9-d8a5-8d89-63d7-58edf1856b79",
+    "ts": "2026-12-17T16:22:58.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "13548162-b7d7-89ba-95b3-e5ad48c34586",
+    "ts": "2026-12-17T16:21:29.067Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "018f98e0-fe47-8725-948c-123f4577c980",
+    "ts": "2026-12-17T16:21:25.878Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "99eb74a8-ed1f-bb64-86ae-19c851dac6fa",
     "ts": "2026-12-17T16:19:10.110Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie Claudel",
     "title": "La fin d'une époque"
-  },
-  {
-    "id": "3579f61b-5b99-0310-5a3d-92fb78eb6fc7",
-    "ts": "2026-12-16T21:51:22.715Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "5713afd1-fb35-fbad-3df2-cf472f5625ed",
-    "ts": "2026-12-16T21:50:54.747Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
-  },
-  {
-    "id": "b69b1bd0-b7bd-c35c-5f8c-516690196a72",
-    "ts": "2026-12-16T21:50:06.205Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "0a8fcb11-654a-9c0f-d966-f04b7947451d",
-    "ts": "2026-12-16T21:46:41.006Z",
-    "ch": "attitudefranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
   }
 ]
