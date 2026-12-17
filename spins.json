@@ -1,5 +1,40 @@
 [
   {
+    "id": "e4ebed23-7b6d-25d2-6f4d-2381b1f3c425",
+    "ts": "2026-12-17T17:13:36.781Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "2ed07877-4d49-9fcf-f1e4-1934ab6fe17e",
+    "ts": "2026-12-17T17:13:00.460Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "bf4a22ab-40e9-7bb5-0861-1ddd46e00963",
+    "ts": "2026-12-17T17:10:12.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
+    "id": "857008ba-473f-70a3-a9e0-5e60ed08fc59",
+    "ts": "2026-12-17T17:10:08.419Z",
+    "ch": "attitudefranco",
+    "artists": "Maddie Bay",
+    "title": "fin pm"
+  },
+  {
+    "id": "9a2a3417-6d7f-1754-b1aa-f88042953923",
+    "ts": "2026-12-17T17:09:33.648Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
     "id": "a4d64a67-57b1-d170-9593-677c63b66311",
     "ts": "2026-12-17T17:07:47.728Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Oli Féra",
     "title": "Pick-up truck"
-  },
-  {
-    "id": "38ed814d-f5d5-72d3-7b8f-f8c6bf4b8000",
-    "ts": "2026-12-16T22:45:20.461Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "b4101f03-3358-d59d-7c89-632c398fae6c",
-    "ts": "2026-12-16T22:43:25.526Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "57f2e8a5-a1c0-9a0a-2ee9-50693af1ce2e",
-    "ts": "2026-12-16T22:41:03.578Z",
-    "ch": "influencefranco",
-    "artists": "La Braise",
-    "title": "Feter Noel"
-  },
-  {
-    "id": "a30687c5-1b39-ab9e-3479-d67296ccf47d",
-    "ts": "2026-12-16T22:40:35.287Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "5a80b067-216f-06aa-abee-57a84839df96",
-    "ts": "2026-12-16T22:40:00.849Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis Perdu (2002)"
   }
 ]
