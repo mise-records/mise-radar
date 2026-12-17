@@ -1,5 +1,40 @@
 [
   {
+    "id": "a1135a5a-fcd3-33af-e0ea-f4365582807e",
+    "ts": "2026-12-17T14:28:02.807Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "b1fe3b18-6dc6-5c6b-6ea7-fe4ab1d03cdf",
+    "ts": "2026-12-17T14:27:09.391Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
+    "id": "b584c0ca-d6b1-d800-a1da-74e0f8c236b6",
+    "ts": "2026-12-17T14:26:20.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "19aba00a-3710-681d-847f-ba88babf10bd",
+    "ts": "2026-12-17T14:24:57.497Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
+    "id": "99c2f2dd-867e-583c-4ebf-db26d00e3fce",
+    "ts": "2026-12-17T14:24:08.777Z",
+    "ch": "attitudefranco",
+    "artists": "Bel Ours",
+    "title": "En plein vol"
+  },
+  {
     "id": "bed6c560-3c91-84a7-bf81-26c029f0cea7",
     "ts": "2026-12-17T14:22:14.756Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Greezy",
     "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "05c89c66-93a2-fe23-4c16-908d3c4521fe",
-    "ts": "2026-12-16T19:46:07.994Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "65e56647-8d77-5301-65f2-0a32791cc3e6",
-    "ts": "2026-12-16T19:43:37.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Ici-bas"
-  },
-  {
-    "id": "683d0284-29de-b770-3bb5-a52cbc9c7a5f",
-    "ts": "2026-12-16T19:43:24.447Z",
-    "ch": "attitudefranco",
-    "artists": "Baie",
-    "title": "Awaille"
-  },
-  {
-    "id": "e0229ed4-d736-8506-e440-389a54c9e277",
-    "ts": "2026-12-16T19:43:02.328Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
-  },
-  {
-    "id": "4eaab191-0301-3b85-a31e-a6ec98312871",
-    "ts": "2026-12-16T19:40:12.094Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
