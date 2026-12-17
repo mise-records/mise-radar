@@ -1,5 +1,47 @@
 [
   {
+    "id": "3e3c5dfc-f29f-0483-58d4-df665c6cc3ea",
+    "ts": "2026-12-17T05:14:19.597Z",
+    "ch": "influencefranco",
+    "artists": "BB PUMA",
+    "title": "Besoin de personne"
+  },
+  {
+    "id": "18fab2ca-6a22-9454-57eb-f7fb8e6d5424",
+    "ts": "2026-12-17T05:12:52.558Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "74a58afb-7e96-c3fa-4011-d3a471bcc8bc",
+    "ts": "2026-12-17T05:12:26.391Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Pouvoirs magiques"
+  },
+  {
+    "id": "36e56d55-4946-d79d-8525-6ec2b233ab2e",
+    "ts": "2026-12-17T05:10:35.296Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "42e32f7c-3906-838a-6cd0-b0af3a28ac01",
+    "ts": "2026-12-17T05:09:51.663Z",
+    "ch": "attitudefranco",
+    "artists": "Valery Vaughn",
+    "title": "QUATRE CLOCHES"
+  },
+  {
+    "id": "9ac6718d-69cf-8624-da6e-ca894d3e50b6",
+    "ts": "2026-12-17T05:09:15.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Lumiere (2014)"
+  },
+  {
     "id": "c739adb9-6e6d-604f-f4dd-06428fb3bdca",
     "ts": "2026-12-17T05:07:54.230Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kain",
     "title": "Adam et Ève (2005)"
-  },
-  {
-    "id": "4aa80bc8-167d-1231-c2df-3e227ba30e18",
-    "ts": "2026-12-16T10:24:23.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "3313d108-cc8a-0a22-92eb-d300b97cb89e",
-    "ts": "2026-12-16T10:23:48.965Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
-  },
-  {
-    "id": "606a4a17-b4a5-7bfd-4e28-86249159c49a",
-    "ts": "2026-12-16T10:22:15.996Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Le feu de chaque jour (2014)"
-  },
-  {
-    "id": "cd866b58-2c3e-9609-ee1d-a8ba344dc638",
-    "ts": "2026-12-16T10:20:47.270Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "6cec0fcc-716f-69e4-acdf-ed36d073e119",
-    "ts": "2026-12-16T10:20:20.485Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "7fce76a0-d2d1-768e-a063-566b6589a362",
-    "ts": "2026-12-16T10:19:07.401Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
   }
 ]
