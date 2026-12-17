@@ -1,5 +1,26 @@
 [
   {
+    "id": "5c0d0a08-ec3e-a935-eb23-fd380d416f5b",
+    "ts": "2026-12-17T08:03:37.752Z",
+    "ch": "attitudefranco",
+    "artists": "Maten, Ninan, Ivan Boivin-Flamand, Bryan André et Scott-Pien Picard",
+    "title": "Katak"
+  },
+  {
+    "id": "77673ab7-e14a-4701-c8cd-c9b8e0b5462a",
+    "ts": "2026-12-17T08:03:16.752Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Zaybae"
+  },
+  {
+    "id": "218c42d2-c24e-df41-9233-c0e1bf68570e",
+    "ts": "2026-12-17T08:01:33.813Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
     "id": "0d500ddc-c203-1ff0-5dda-0f6c2ff6c92c",
     "ts": "2026-12-17T07:59:10.648Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vivresse",
     "title": "La saison des melodies"
-  },
-  {
-    "id": "036e8307-d576-66ef-110c-db530bf627d7",
-    "ts": "2026-12-16T13:17:23.083Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Beliveau",
-    "title": "Cover girl (1985)"
-  },
-  {
-    "id": "8ee6859e-8112-34b9-fe0f-76b861a94976",
-    "ts": "2026-12-16T13:16:17.985Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "30cc2d22-cd70-a0b7-7663-cf54d28ebbe7",
-    "ts": "2026-12-16T13:14:02.759Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
   }
 ]
