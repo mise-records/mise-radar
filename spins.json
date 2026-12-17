@@ -1,5 +1,40 @@
 [
   {
+    "id": "bd90cf92-8787-e980-685a-2e708eb723ea",
+    "ts": "2026-12-17T01:08:27.262Z",
+    "ch": "influencefranco",
+    "artists": "Marilyne Leonard",
+    "title": "Honey"
+  },
+  {
+    "id": "0a7790d1-3307-276c-655b-1c2a51185c7b",
+    "ts": "2026-12-17T01:08:19.141Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "d3bebf1a-9eb8-d12d-5e17-cfd5c71047cc",
+    "ts": "2026-12-17T01:07:41.524Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Docteur (1978)"
+  },
+  {
+    "id": "7672f7bd-4f09-2151-32a8-22f86c8604b5",
+    "ts": "2026-12-17T01:06:37.549Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "632c7185-76c2-32e6-09a8-597a2bf1189d",
+    "ts": "2026-12-17T01:05:26.896Z",
+    "ch": "influencefranco",
+    "artists": "Veronique Bilodeau",
+    "title": "Ecran"
+  },
+  {
     "id": "1aa513e9-0660-4a69-643e-bccd983ff6d6",
     "ts": "2026-12-17T01:03:56.642Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Groovy Aardvark",
     "title": "Ultra-sonde"
-  },
-  {
-    "id": "ceb1057a-e14d-291c-7d4d-3e1753b45c5a",
-    "ts": "2026-12-16T06:23:21.511Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "e18ee4b2-66a5-4337-a0b9-e593b62db75d",
-    "ts": "2026-12-16T06:21:52.243Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "fcb94af1-807d-3c02-55bc-fca1c8d57f9c",
-    "ts": "2026-12-16T06:20:50.422Z",
-    "ch": "influencefranco",
-    "artists": "Jefferson Bridge",
-    "title": "Comme si"
-  },
-  {
-    "id": "2451c0c6-c646-85e6-7bd2-0ad46892e876",
-    "ts": "2026-12-16T06:19:12.930Z",
-    "ch": "attitudefranco",
-    "artists": "Nushu",
-    "title": "I lost my baby"
-  },
-  {
-    "id": "f8743c21-a637-486d-f0be-cf63b82addf1",
-    "ts": "2026-12-16T06:18:31.495Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
   }
 ]
