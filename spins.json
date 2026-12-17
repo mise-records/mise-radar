@@ -1,5 +1,40 @@
 [
   {
+    "id": "add777a2-1bc4-9d0e-4e80-8dffb5f252a1",
+    "ts": "2026-12-16T23:57:31.563Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "La journee va etre chaude"
+  },
+  {
+    "id": "cb1a01e2-9cc6-3714-f5dc-04d1f3b1e1f2",
+    "ts": "2026-12-16T23:56:37.708Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Monte Mes Gardes (2007)"
+  },
+  {
+    "id": "40cc7196-72cd-d505-3a2a-59fd6baf1ef7",
+    "ts": "2026-12-16T23:55:38.740Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "e279cfd4-9495-a452-a942-00bd0bd53ed8",
+    "ts": "2026-12-16T23:54:23.360Z",
+    "ch": "influencefranco",
+    "artists": "Hansom Eli",
+    "title": "Oumamie"
+  },
+  {
+    "id": "0c2918ad-9b4a-f7ae-d110-687a82c465eb",
+    "ts": "2026-12-16T23:54:10.669Z",
+    "ch": "attitudefranco",
+    "artists": "Maheja",
+    "title": "Je fais confiance au temps"
+  },
+  {
     "id": "e3a014f9-5b79-d653-b3e5-a3c9a7270ea0",
     "ts": "2026-12-16T23:52:40.175Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Palais",
     "title": "Las Vegas (ou rien)"
-  },
-  {
-    "id": "ae6173a8-1023-4d93-ac4a-53d8dacf3330",
-    "ts": "2026-12-16T05:10:51.803Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "80d7f42b-5807-2f51-1b17-0b9691a2f191",
-    "ts": "2026-12-16T05:10:12.752Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Bonjour bonsoir (1971)"
-  },
-  {
-    "id": "9042ff45-aff9-ed8a-69b0-c30916ac3c33",
-    "ts": "2026-12-16T05:08:39.015Z",
-    "ch": "influencefranco",
-    "artists": "Sorai",
-    "title": "LATENIGHTSNACK"
-  },
-  {
-    "id": "837e0b4f-b1d6-c130-25a6-80d0512e84bd",
-    "ts": "2026-12-16T05:08:05.130Z",
-    "ch": "attitudefranco",
-    "artists": "Renard Blanc",
-    "title": "Mon corps m'hait"
-  },
-  {
-    "id": "0d9edbf1-d829-e284-2634-953edfe81a2a",
-    "ts": "2026-12-16T05:07:51.874Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
   }
 ]
