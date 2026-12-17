@@ -1,5 +1,26 @@
 [
   {
+    "id": "6edcdf49-1825-f23e-0356-ee06fadba8ca",
+    "ts": "2026-12-17T10:03:57.347Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Transfusion"
+  },
+  {
+    "id": "6947e68a-acc5-6ff4-e664-845dd5821eb8",
+    "ts": "2026-12-17T10:03:08.518Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Bebe requin (1967)"
+  },
+  {
+    "id": "36a6f8fc-dcec-8313-2e3c-a355c00db531",
+    "ts": "2026-12-17T10:01:07.730Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
     "id": "c9def2aa-0b4f-40c0-abcb-751066c18151",
     "ts": "2026-12-17T10:00:18.585Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Serge Fiori",
     "title": "Folle de nuit (1986)"
-  },
-  {
-    "id": "829cec6f-964b-385b-412e-8264c4694756",
-    "ts": "2026-12-16T15:18:36.919Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "6b15ffa2-d5d1-f60c-723f-41be1e0fc083",
-    "ts": "2026-12-16T15:17:38.740Z",
-    "ch": "attitudefranco",
-    "artists": "Djou",
-    "title": "Immobile"
-  },
-  {
-    "id": "85b9492e-0478-15d3-5faf-54e43fac1675",
-    "ts": "2026-12-16T15:16:26.310Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
   }
 ]
