@@ -1,5 +1,47 @@
 [
   {
+    "id": "b7693d90-bea1-8fb2-7004-3fa08b4a055d",
+    "ts": "2026-12-17T09:00:12.501Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Ma Peau"
+  },
+  {
+    "id": "7c06ae84-19b5-2ffa-922c-e798ba3cdc07",
+    "ts": "2026-12-17T08:58:05.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "3112322a-df3d-7ee4-829b-ae1b7164df42",
+    "ts": "2026-12-17T08:56:39.878Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "c36d1350-9daf-52db-0f8a-8aa1d1d41c10",
+    "ts": "2026-12-17T08:56:35.718Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo, Ramon Chicharron",
+    "title": "Apres la pluie"
+  },
+  {
+    "id": "589967c9-cf55-5863-cb00-3ee230a34a8c",
+    "ts": "2026-12-17T08:55:05.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "e125e9c4-2695-121e-83a1-a59d38f47462",
+    "ts": "2026-12-17T08:54:27.645Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scøtt",
+    "title": "Buzzé"
+  },
+  {
     "id": "ee0599b1-8b53-b602-08b0-f31af5b193c2",
     "ts": "2026-12-17T08:53:52.642Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Dolores (1968)"
-  },
-  {
-    "id": "0635ba50-5bc7-d527-2fd7-15797b6a0874",
-    "ts": "2026-12-16T14:13:06.291Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "fd52a80a-afed-8e41-d795-dfefb4a2b6cd",
-    "ts": "2026-12-16T14:12:55.776Z",
-    "ch": "attitudefranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "425c11b3-0a9c-ad95-4922-002467732e00",
-    "ts": "2026-12-16T14:10:34.584Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "24761bb0-f036-c385-c5a9-286f3a0cc8aa",
-    "ts": "2026-12-16T14:09:41.038Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "a26dc74c-674a-5ff0-9ba8-d9571cc4f341",
-    "ts": "2026-12-16T14:09:05.605Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "67d08f79-2bdf-7959-86ce-828ef608d774",
-    "ts": "2026-12-16T14:07:46.733Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
   }
 ]
