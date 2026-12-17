@@ -1,5 +1,33 @@
 [
   {
+    "id": "60e810ee-c0f3-2ef9-4247-69e29970f1e4",
+    "ts": "2026-12-17T09:03:10.410Z",
+    "ch": "influencefranco",
+    "artists": "JORDANN",
+    "title": "Dehors"
+  },
+  {
+    "id": "49ce8448-c9eb-1d69-cd65-dfa3e9210727",
+    "ts": "2026-12-17T09:02:55.108Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "c948d2b1-9416-0845-1f6c-8c1247ae0918",
+    "ts": "2026-12-17T09:01:34.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "3f267b48-666d-0c29-71bd-5f7b88e56ff9",
+    "ts": "2026-12-17T09:00:58.897Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
     "id": "b7693d90-bea1-8fb2-7004-3fa08b4a055d",
     "ts": "2026-12-17T09:00:12.501Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Loin de moi"
-  },
-  {
-    "id": "710593fe-6f0f-5d55-ed9e-2e1fa8adf308",
-    "ts": "2026-12-16T14:19:55.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "cdb474ca-ddc7-aba4-6f0f-b15a1bad5741",
-    "ts": "2026-12-16T14:17:04.657Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "97951d84-0ef4-4a80-c10a-172a2fa8a89c",
-    "ts": "2026-12-16T14:16:56.602Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "b9407fa7-8e24-a744-d727-a4d6eb9442c7",
-    "ts": "2026-12-16T14:15:24.495Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Dolores (1968)"
   }
 ]
