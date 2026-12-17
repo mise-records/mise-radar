@@ -1,5 +1,26 @@
 [
   {
+    "id": "401c5496-7b79-23e4-73a4-2890b5427734",
+    "ts": "2026-12-17T01:44:07.133Z",
+    "ch": "influencefranco",
+    "artists": "Tristan Guay",
+    "title": "Prévu d'avance"
+  },
+  {
+    "id": "273030a7-eb27-cfbc-04e9-276aa03ffb79",
+    "ts": "2026-12-17T01:43:16.551Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "0845470a-f326-c986-af72-92527ce30d0d",
+    "ts": "2026-12-17T01:41:22.298Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
     "id": "08e3867d-70b3-0bf7-4517-c303e64084f1",
     "ts": "2026-12-17T01:39:40.051Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Tcheu Misère",
     "title": "Sawdust sur mes hardes"
-  },
-  {
-    "id": "2d6d29ba-5c77-5887-2a82-fa93c1e2a6f8",
-    "ts": "2026-12-16T06:58:20.294Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "KIA RIO"
-  },
-  {
-    "id": "a29911b9-0708-cea9-97b6-2e69dd8d6bff",
-    "ts": "2026-12-16T06:55:39.910Z",
-    "ch": "attitudefranco",
-    "artists": "Remi Chasse",
-    "title": "Phenomene Pheromonal"
-  },
-  {
-    "id": "9da6fa5c-0cfa-f5d9-9b5c-3ae8974c717a",
-    "ts": "2026-12-16T06:54:45.622Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "Le monstre"
   }
 ]
