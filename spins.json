@@ -1,5 +1,75 @@
 [
   {
+    "id": "62a94cf2-4429-0b2b-686a-40645c591e42",
+    "ts": "2026-12-17T18:04:57.498Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
+    "id": "eff0666f-238b-30e8-635d-7dbad21ebff4",
+    "ts": "2026-12-17T18:04:41.625Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "a46c55b8-aba0-7f7d-193d-2f842500ae1e",
+    "ts": "2026-12-17T18:04:35.517Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "ef327022-56a2-23e9-4e0e-76b16e9ee0d9",
+    "ts": "2026-12-17T18:01:24.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Nancy Dumais",
+    "title": "Ton visage (1997)"
+  },
+  {
+    "id": "f4b5dca8-2109-0a3c-4125-838852685c89",
+    "ts": "2026-12-17T18:00:59.398Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "e76634c6-596e-8283-c49e-dbe450535cb0",
+    "ts": "2026-12-17T18:00:33.371Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "6ad2d7c9-29b1-4426-a54f-a2c60894f7c4",
+    "ts": "2026-12-17T17:58:41.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "c15bb6ae-1d98-4f5e-d3c7-bc6ae2308313",
+    "ts": "2026-12-17T17:56:49.950Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "d1da42f1-edad-807f-928b-b12149393e9d",
+    "ts": "2026-12-17T17:56:48.588Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "8e18bc60-c42a-4046-015f-d097ab7e9fe6",
+    "ts": "2026-12-17T17:56:15.967Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
     "id": "03164da8-35d5-ab66-062f-96dbffd2a57f",
     "ts": "2026-12-17T17:53:59.641Z",
     "ch": "influencefranco",
@@ -6928,75 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "258a1f24-dcee-7f6c-bf2d-4c0bdf071d70",
-    "ts": "2026-12-16T23:35:50.643Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "713c0fd1-33bc-502a-e10d-64f326453794",
-    "ts": "2026-12-16T23:34:34.224Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Chanson pour Odile"
-  },
-  {
-    "id": "c94f0589-5371-48f4-9ed3-e2bd687eac70",
-    "ts": "2026-12-16T23:34:14.990Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "5b612e66-89f0-31db-06a1-6ac834659309",
-    "ts": "2026-12-16T23:32:59.917Z",
-    "ch": "influencefranco",
-    "artists": "Eva Rosa",
-    "title": "Missile"
-  },
-  {
-    "id": "3dc1aeb4-d1e1-aea6-73cd-f50793f5f51d",
-    "ts": "2026-12-16T23:31:00.752Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "acbde3b6-7986-237e-f7ca-efe7079716f9",
-    "ts": "2026-12-16T23:30:08.402Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Quand la route est longue (ft. Fouki)"
-  },
-  {
-    "id": "665f251e-2935-fccd-8fd6-ea9ef54f3f56",
-    "ts": "2026-12-16T23:29:12.700Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "5b47510f-126c-3449-0c31-d824ad82e41a",
-    "ts": "2026-12-16T23:28:02.517Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "c0e3db09-c362-14c2-e2ff-3f02e9e47bcb",
-    "ts": "2026-12-16T23:26:29.960Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "10a52200-d262-7bb0-b972-1f249eaa0772",
-    "ts": "2026-12-16T23:26:03.319Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Amene pas ta gang (1975)"
   }
 ]
