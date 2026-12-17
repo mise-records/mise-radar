@@ -1,5 +1,26 @@
 [
   {
+    "id": "f0bdb55c-0a86-87e5-8c54-fd8ceac2302a",
+    "ts": "2026-12-17T11:58:02.405Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "2e42a359-b225-8bc9-aff5-5ad0f485ae3c",
+    "ts": "2026-12-17T11:57:54.426Z",
+    "ch": "lestubesfranco",
+    "artists": "Blaise et Daphne",
+    "title": "Jeanine (1995)"
+  },
+  {
+    "id": "69f22f3a-020c-d1da-e6be-3d3814fc92f1",
+    "ts": "2026-12-17T11:57:43.271Z",
+    "ch": "attitudefranco",
+    "artists": "Quétiapine",
+    "title": "Parcelles"
+  },
+  {
     "id": "c3c10485-b3af-502d-f3b8-743497cf004e",
     "ts": "2026-12-17T11:54:11.634Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tifloccon",
     "title": "ti claude"
-  },
-  {
-    "id": "bd55d1fd-cf7d-4ff0-de66-5ea833b555c9",
-    "ts": "2026-12-16T17:18:30.259Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "c4099eb3-84fe-43a9-edf0-ca87f2470d45",
-    "ts": "2026-12-16T17:17:32.960Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
-  },
-  {
-    "id": "ff781b36-c6f7-8dd9-978e-90ed7f600a06",
-    "ts": "2026-12-16T17:14:16.899Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
   }
 ]
