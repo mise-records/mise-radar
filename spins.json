@@ -1,5 +1,33 @@
 [
   {
+    "id": "2f498ca4-ec28-20f4-8b78-6d579c60c155",
+    "ts": "2026-12-17T12:44:19.411Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "3ed4cd17-9981-cc04-4749-ca3d426b8939",
+    "ts": "2026-12-17T12:44:14.155Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "302ec412-883f-f290-598c-c7c773c4305e",
+    "ts": "2026-12-17T12:42:45.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "fefc19d8-2597-2a41-066f-b64c9ee0ae9c",
+    "ts": "2026-12-17T12:41:15.939Z",
+    "ch": "influencefranco",
+    "artists": "Deja Vu",
+    "title": "C'est ca Noel"
+  },
+  {
     "id": "31ebeb30-7327-ee08-a809-c9e05449b78b",
     "ts": "2026-12-17T12:40:49.244Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "dcc22a97-5e91-168e-e7b2-7b6289e3197c",
-    "ts": "2026-12-16T18:00:55.625Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "26817f0e-035b-7cc0-434a-6370d60af420",
-    "ts": "2026-12-16T18:00:14.658Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "ffecdbb4-b502-cced-d5f8-af1ad8567462",
-    "ts": "2026-12-16T17:59:01.614Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "7437df00-be57-2e18-e868-9b2baa7f85c7",
-    "ts": "2026-12-16T17:58:20.966Z",
-    "ch": "influencefranco",
-    "artists": "Laurie",
-    "title": "Tu reviendras"
   }
 ]
