@@ -1,5 +1,40 @@
 [
   {
+    "id": "fe47301e-bbaa-af7d-32fd-a34e39c69d3a",
+    "ts": "2026-12-18T20:14:10.036Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "c9d901a7-4091-5b71-0fca-80d294f82c8f",
+    "ts": "2026-12-18T20:12:40.566Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "0eafeb1b-ce13-93d5-51c9-63f7ca4f3244",
+    "ts": "2026-12-18T20:10:40.910Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Domino"
+  },
+  {
+    "id": "d5c0ddd7-5933-6919-7af8-10ed95dd8d8b",
+    "ts": "2026-12-18T20:10:05.689Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Spread Love"
+  },
+  {
+    "id": "06885529-1176-91fe-df3a-49705e9026c2",
+    "ts": "2026-12-18T20:09:46.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
     "id": "fdcf4127-14b1-b2df-2292-85856f13edbb",
     "ts": "2026-12-18T20:07:43.840Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vanessa Duchel",
     "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "6dd05038-856b-8b64-4414-4768c349c8db",
-    "ts": "2026-12-18T01:53:13.255Z",
-    "ch": "influencefranco",
-    "artists": "Emi Jeen",
-    "title": "I'm (Not) Good (VF)"
-  },
-  {
-    "id": "33ccaaad-7cad-f4b6-49b4-a3effce4e75b",
-    "ts": "2026-12-18T01:52:52.765Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "c8eacc80-ea6d-9f90-34d5-660435a081d8",
-    "ts": "2026-12-18T01:51:35.963Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "3c4816bb-17aa-4f62-7445-3e43e31b8f4d",
-    "ts": "2026-12-18T01:50:14.219Z",
-    "ch": "influencefranco",
-    "artists": "Nik Segoya",
-    "title": "Rester avec toi"
-  },
-  {
-    "id": "605440ba-47af-3ce2-9ab7-424b3788e777",
-    "ts": "2026-12-18T01:48:37.225Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
   }
 ]
