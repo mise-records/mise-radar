@@ -1,5 +1,26 @@
 [
   {
+    "id": "2fa7c150-e781-9c07-d43f-d83a195f18cf",
+    "ts": "2026-12-18T04:32:07.229Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Sincèrement"
+  },
+  {
+    "id": "12e15189-8eaa-0800-a389-19f0bee33d28",
+    "ts": "2026-12-18T04:31:55.946Z",
+    "ch": "attitudefranco",
+    "artists": "Godspeed You! Black Emperor",
+    "title": "09-15-00 (cont.)"
+  },
+  {
+    "id": "271f396b-c943-08dd-2e28-49551118fc19",
+    "ts": "2026-12-18T04:31:54.298Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
     "id": "7bd84882-6dc7-4874-eb82-2d48b2d71be8",
     "ts": "2026-12-18T04:29:41.460Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Je joue de la guitare (1998)"
-  },
-  {
-    "id": "bc1ee741-b897-65a6-d22f-b39aec36fce7",
-    "ts": "2026-12-17T09:57:46.866Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "ebc88ae2-fedb-fa28-e382-dc81ffee29bc",
-    "ts": "2026-12-17T09:57:44.267Z",
-    "ch": "influencefranco",
-    "artists": "Meryem Saci",
-    "title": "Les ailes"
-  },
-  {
-    "id": "cdd182bd-9d05-b78d-0e0a-b9acd254b506",
-    "ts": "2026-12-17T09:55:30.295Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
   }
 ]
