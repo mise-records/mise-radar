@@ -1,5 +1,26 @@
 [
   {
+    "id": "544e2f6f-89dd-66fb-2559-b4524a189837",
+    "ts": "2026-12-18T08:47:46.977Z",
+    "ch": "lestubesfranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "0786a0ad-fd36-1a2f-54df-d00a98fb77d7",
+    "ts": "2026-12-18T08:47:30.781Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "J'aime comment tu bouges"
+  },
+  {
+    "id": "db841b06-91fd-1008-b54f-87706557edab",
+    "ts": "2026-12-18T08:46:49.522Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "coucou, comment ca va?"
+  },
+  {
     "id": "74319815-a029-bbab-0f3f-4f805475e83f",
     "ts": "2026-12-18T08:44:46.741Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "cd51f0be-84b4-ec92-2a5d-bab8411425a7",
-    "ts": "2026-12-17T14:15:23.340Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "5f76eadf-3f09-30f3-e702-49684ef9a068",
-    "ts": "2026-12-17T14:13:47.189Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "eb3701c1-e2f2-ce7f-9d95-22a8a8ebc918",
-    "ts": "2026-12-17T14:13:25.139Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
   }
 ]
