@@ -1,5 +1,26 @@
 [
   {
+    "id": "488115a0-4df6-6806-2156-842d6b760a1f",
+    "ts": "2026-12-18T12:41:48.184Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "3eb782b8-3a81-0d3f-6eb8-61ebd200941b",
+    "ts": "2026-12-18T12:40:47.708Z",
+    "ch": "lestubesfranco",
+    "artists": "AutChose",
+    "title": "Le freak de Montreal (1975)"
+  },
+  {
+    "id": "ef22a6ef-aaf8-1ff4-cb83-6eba328d0ab2",
+    "ts": "2026-12-18T12:40:40.281Z",
+    "ch": "attitudefranco",
+    "artists": "Ca Cloche De Noel",
+    "title": "Ton Retour Pour Noel"
+  },
+  {
     "id": "30b570e4-3778-6fd7-7c58-ad3048a6e7f6",
     "ts": "2026-12-18T12:39:11.337Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Chantal Toupin",
     "title": "Cette melodie (2005)"
-  },
-  {
-    "id": "ba467b12-d23e-e59e-e8d8-072b6b68cef3",
-    "ts": "2026-12-17T18:08:51.969Z",
-    "ch": "attitudefranco",
-    "artists": "Cat Dio",
-    "title": "Reves si reels"
-  },
-  {
-    "id": "a9858816-510e-fd72-cb43-3aa8cfefd746",
-    "ts": "2026-12-17T18:08:05.834Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt",
-    "title": "OK SANS LE T"
-  },
-  {
-    "id": "94758149-aa71-ca68-d2a1-ceea2f8769ee",
-    "ts": "2026-12-17T18:06:46.400Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Le stade (de parents milleniaux)"
   }
 ]
