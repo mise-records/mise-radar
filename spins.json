@@ -1,5 +1,33 @@
 [
   {
+    "id": "6d0ca30b-b94c-32e3-d44c-636739ebc58c",
+    "ts": "2026-12-18T11:13:50.372Z",
+    "ch": "attitudefranco",
+    "artists": "Zaz",
+    "title": "Mon sourire"
+  },
+  {
+    "id": "aba43e1f-a69c-0c68-69ca-3e8711313d0b",
+    "ts": "2026-12-18T11:13:16.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "f767e6a1-54b3-40fe-db9a-22b06e2660dd",
+    "ts": "2026-12-18T11:12:07.734Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "68757def-9ae8-aea3-511d-6a1182a05f0b",
+    "ts": "2026-12-18T11:10:10.630Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Stéphanie"
+  },
+  {
     "id": "1e6e30ce-6995-a8b9-a2c8-ab10bf8d48e0",
     "ts": "2026-12-18T11:09:51.142Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "M!ND",
     "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "7ce77356-a537-a20f-3ac1-212d9f87b0b9",
-    "ts": "2026-12-17T16:37:43.000Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "81c46366-58e8-6ba3-00c8-46ecf9d66b53",
-    "ts": "2026-12-17T16:37:23.339Z",
-    "ch": "attitudefranco",
-    "artists": "Nana Quinn",
-    "title": "Et je respire"
-  },
-  {
-    "id": "db79cec0-a806-f819-6c2c-570512a67e57",
-    "ts": "2026-12-17T16:36:03.148Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "ff2d097c-494f-c6b4-f6da-c1d183ec16d8",
-    "ts": "2026-12-17T16:34:50.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Breastfeeders",
-    "title": "Amoureux solitaires (2004)"
   }
 ]
