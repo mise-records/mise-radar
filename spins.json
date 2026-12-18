@@ -1,5 +1,40 @@
 [
   {
+    "id": "beced7c2-5eea-3f9f-c589-d0ba40b224b9",
+    "ts": "2026-12-18T11:27:52.689Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "ea400d11-ed2a-b7c1-b8cf-21df7eff441d",
+    "ts": "2026-12-18T11:27:05.843Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "f9f54d0e-cfe1-50c1-4888-2bc53a4e94b8",
+    "ts": "2026-12-18T11:25:53.539Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "c21e6631-d6a6-5b6f-2df9-e5b65f6554b0",
+    "ts": "2026-12-18T11:25:08.408Z",
+    "ch": "influencefranco",
+    "artists": "THA DUNDUNZ INFAMOUS",
+    "title": "Navette"
+  },
+  {
+    "id": "6993b52f-2fa6-7b95-72e9-350193dbbe89",
+    "ts": "2026-12-18T11:24:08.341Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
     "id": "f3af36bf-3ca9-5f2b-12a1-dd10a562488c",
     "ts": "2026-12-18T11:22:55.428Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louise Attaque",
     "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "21ee857f-c840-84bc-02b0-fa43dfe56266",
-    "ts": "2026-12-17T16:55:06.523Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "f0b10b07-ffcd-50f8-54cf-63d442a7afef",
-    "ts": "2026-12-17T16:53:48.638Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Neige (feat. Ehla)"
-  },
-  {
-    "id": "8955af1a-732f-7582-c126-572c5062057a",
-    "ts": "2026-12-17T16:52:04.158Z",
-    "ch": "attitudefranco",
-    "artists": "Kain",
-    "title": "Adam et Ève (2005)"
-  },
-  {
-    "id": "6af1a792-837e-b4e0-c4bf-9903c1dcaf76",
-    "ts": "2026-12-17T16:51:36.585Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "48f09994-a9ef-3de4-98ef-20c78c7625a0",
-    "ts": "2026-12-17T16:50:28.217Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
   }
 ]
