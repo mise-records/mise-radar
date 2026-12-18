@@ -1,5 +1,12 @@
 [
   {
+    "id": "551be68a-7c25-a576-82b8-5611c2a9b8ad",
+    "ts": "2026-12-18T05:02:50.044Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Les doigts dans les yeux"
+  },
+  {
     "id": "c44195a9-4d7d-4519-eb8d-5ee07fc81be0",
     "ts": "2026-12-18T05:00:51.175Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "eb798993-7bfb-7b76-552d-393678bf3b8e",
-    "ts": "2026-12-17T10:26:45.808Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
   }
 ]
