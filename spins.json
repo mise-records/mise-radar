@@ -1,5 +1,33 @@
 [
   {
+    "id": "f4c5c6d1-8ace-c7be-1135-b1ed0467075d",
+    "ts": "2026-12-18T09:24:03.629Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "9621a83c-ca45-d649-e90b-85c30c917db3",
+    "ts": "2026-12-18T09:23:30.281Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
+    "id": "1ca7e725-03bb-8710-9819-d1498f6571bf",
+    "ts": "2026-12-18T09:22:06.648Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sous le soleil"
+  },
+  {
+    "id": "2342a823-bcd4-a173-8ecc-8c3842fcf0d4",
+    "ts": "2026-12-18T09:19:56.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
     "id": "7cc89e42-5175-42a0-eb2e-285061e84bee",
     "ts": "2026-12-18T09:18:58.244Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Benjamin Biolay",
     "title": "Le penseur"
-  },
-  {
-    "id": "0fe24c36-e56e-2807-6d97-7c9ee75d1b83",
-    "ts": "2026-12-17T14:50:41.674Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "b9002a4a-9c1d-6a02-5507-9734a0c12adf",
-    "ts": "2026-12-17T14:49:58.636Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "0ae9caba-0ca8-16e4-10c3-7572252d1deb",
-    "ts": "2026-12-17T14:47:45.440Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "5181a32d-9860-556e-21b3-9e68e93ed5f1",
-    "ts": "2026-12-17T14:47:07.911Z",
-    "ch": "lestubesfranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
