@@ -1,5 +1,40 @@
 [
   {
+    "id": "f292e50a-beba-d2e0-1844-521d6fefbeab",
+    "ts": "2026-12-18T01:44:54.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "3dcfb081-093a-febe-1ca1-f75d3ed3ce96",
+    "ts": "2026-12-18T01:44:17.750Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Mai",
+    "title": "Mentir (2007)"
+  },
+  {
+    "id": "110778ae-4f03-3b50-e841-197a9ddfa6d5",
+    "ts": "2026-12-18T01:43:34.083Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
+    "id": "f6991ced-2b84-a62c-908d-852fc7a6fa26",
+    "ts": "2026-12-18T01:41:12.235Z",
+    "ch": "attitudefranco",
+    "artists": "Météo",
+    "title": "Ta Langue Au Chat"
+  },
+  {
+    "id": "77ea378b-be99-5644-e525-dc2a4f333ef9",
+    "ts": "2026-12-18T01:40:17.489Z",
+    "ch": "influencefranco",
+    "artists": "Junes & BRÖ",
+    "title": "Perdu d'avance"
+  },
+  {
     "id": "2ff91d06-744b-10e4-6a4d-e4f10fbfdda8",
     "ts": "2026-12-18T01:38:26.945Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TJ DTS",
     "title": "BORA BORA"
-  },
-  {
-    "id": "5b95b74f-7fa2-41c0-41e1-9298b4993a50",
-    "ts": "2026-12-17T07:07:52.432Z",
-    "ch": "attitudefranco",
-    "artists": "Claire Pelletier",
-    "title": "Ca Bergers"
-  },
-  {
-    "id": "e790f8ab-8f42-2621-6322-bbb1d0ae9326",
-    "ts": "2026-12-17T07:06:19.838Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "735794a9-e1f9-61ee-76e5-3dd785392adc",
-    "ts": "2026-12-17T07:05:39.937Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "c3b1be36-042e-c42e-ef2e-3d4374219e5f",
-    "ts": "2026-12-17T07:05:12.495Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Gorille"
-  },
-  {
-    "id": "2a161176-57fe-6385-54dd-b309e0bc8ae5",
-    "ts": "2026-12-17T07:01:52.051Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
   }
 ]
