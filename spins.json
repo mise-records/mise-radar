@@ -1,5 +1,40 @@
 [
   {
+    "id": "f74c58ac-91a3-1775-8d25-440697a54ca2",
+    "ts": "2026-12-18T17:09:32.621Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "c8c60bc5-6b61-39e3-9682-44e546c15f6c",
+    "ts": "2026-12-18T17:06:33.644Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
+    "id": "383bf104-c4b6-c92c-26c0-d9df685b32ce",
+    "ts": "2026-12-18T17:06:30.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "b8a92bca-7bfb-14c4-4511-bfac52540820",
+    "ts": "2026-12-18T17:06:14.035Z",
+    "ch": "attitudefranco",
+    "artists": "Vert Olive",
+    "title": "Rester la"
+  },
+  {
+    "id": "1beea452-e0ae-8067-b2e4-5e1dc8351a3a",
+    "ts": "2026-12-18T17:03:50.984Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
     "id": "8ff72f2a-74d1-4056-92ec-5f99b121429a",
     "ts": "2026-12-18T17:03:46.567Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aliocha",
     "title": "Avant elle"
-  },
-  {
-    "id": "7d3e0e61-b544-4394-f8a0-0cfd1181db75",
-    "ts": "2026-12-17T22:44:44.862Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Om mani padme hum"
-  },
-  {
-    "id": "e81f75f2-8086-b443-8aee-bf3ac06af5db",
-    "ts": "2026-12-17T22:44:16.886Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "a2e5f37e-0e7a-7818-3c3b-43e3440a2ec0",
-    "ts": "2026-12-17T22:43:10.732Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "902bc3e4-2b04-1919-3497-9ee70d756e0f",
-    "ts": "2026-12-17T22:41:04.965Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "d7102b33-033d-9930-4aa3-d5d5f9fa7dec",
-    "ts": "2026-12-17T22:41:01.450Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
   }
 ]
