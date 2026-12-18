@@ -1,5 +1,33 @@
 [
   {
+    "id": "f54e7b8c-e209-9ec8-c6b5-1a559b708b19",
+    "ts": "2026-12-18T21:18:59.587Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Tout viendra s'effacer"
+  },
+  {
+    "id": "d9d20ca7-16eb-81a9-0f9e-596a25247e49",
+    "ts": "2026-12-18T21:18:05.793Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
+    "id": "c6d02c20-c5a8-1819-7629-9d3e6a3c34ea",
+    "ts": "2026-12-18T21:17:20.737Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "ce4ad41f-1f21-5af5-886c-d9bc1fcb879a",
+    "ts": "2026-12-18T21:16:43.698Z",
+    "ch": "attitudefranco",
+    "artists": "A.Roy, T. Larose, L-A. Cassidy",
+    "title": "Le Roy, La Rose Et Lou[p]"
+  },
+  {
     "id": "e8d4e589-0eef-2a8e-7ffe-821ee45ba8c6",
     "ts": "2026-12-18T21:14:47.247Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Jenny"
-  },
-  {
-    "id": "6c3337de-d0fc-6165-ad13-7bc11315d68c",
-    "ts": "2026-12-18T02:58:23.335Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Femme de reve (1973)"
-  },
-  {
-    "id": "a60d60de-a5e4-4d1c-673e-4bd5db3074c3",
-    "ts": "2026-12-18T02:57:21.739Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "6c0c429c-e9ae-1c66-e0f7-fc896c7fcd19",
-    "ts": "2026-12-18T02:56:08.192Z",
-    "ch": "influencefranco",
-    "artists": "Colossale",
-    "title": "Seul dans le bois"
-  },
-  {
-    "id": "8a82e998-5385-6f84-1fb6-f8a0ea9019fc",
-    "ts": "2026-12-18T02:54:24.713Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Soeurs"
   }
 ]
