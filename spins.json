@@ -1,5 +1,26 @@
 [
   {
+    "id": "61b64be3-d0df-dacc-1c36-77771382dbbe",
+    "ts": "2026-12-18T08:17:23.203Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "001abe48-975c-0102-d9a6-b6cda0d3304f",
+    "ts": "2026-12-18T08:16:24.271Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "e2e406ee-5870-6469-7b15-f9dfd5003245",
+    "ts": "2026-12-18T08:15:06.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
     "id": "e07aff88-c229-335a-45fb-ac5c41d44904",
     "ts": "2026-12-18T08:14:44.466Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Call girl (1983)"
-  },
-  {
-    "id": "61c8d4ca-8e88-b3c7-b28b-765f9d92b84c",
-    "ts": "2026-12-17T13:44:47.671Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "4888f21e-9135-ad7a-cf16-cb84aefb06ca",
-    "ts": "2026-12-17T13:44:16.947Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "ffe87605-92bd-e55c-f68a-003001f3a2a2",
-    "ts": "2026-12-17T13:41:37.594Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Lindsay",
-    "title": "Plus rien à perdre"
   }
 ]
