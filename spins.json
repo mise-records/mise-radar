@@ -1,5 +1,47 @@
 [
   {
+    "id": "4daeaef4-6b07-0a88-e5ac-7e963889abdc",
+    "ts": "2026-12-18T18:20:08.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "79a5c852-8ecd-d8d4-f179-722c782f7269",
+    "ts": "2026-12-18T18:19:59.754Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "b3dcb9db-2993-2745-5b68-645956d4400c",
+    "ts": "2026-12-18T18:19:32.290Z",
+    "ch": "attitudefranco",
+    "artists": "Nicole Martin",
+    "title": "Glory Glory Alleluia"
+  },
+  {
+    "id": "0af5ea8a-d534-5d34-e0e3-8c27fe7090f2",
+    "ts": "2026-12-18T18:17:25.646Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "L'amour au temps de la fin des temps"
+  },
+  {
+    "id": "9e65e9b6-9eb9-e8e2-eed3-4cacd83ac1f4",
+    "ts": "2026-12-18T18:16:42.991Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "221d6156-ad19-d3dc-f92b-3aa84c00ba7c",
+    "ts": "2026-12-18T18:15:51.328Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
     "id": "be39c286-0329-0195-b9e6-dc6de158122d",
     "ts": "2026-12-18T18:13:46.809Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "07e5b3dd-e025-ab3c-381c-617754cf9989",
-    "ts": "2026-12-18T00:01:20.445Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "baa2514a-36ec-1a3a-a7a7-f05bfa81ac5a",
-    "ts": "2026-12-18T00:00:02.436Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "304ce459-c337-f7f1-dfd0-4163bf321dcc",
-    "ts": "2026-12-17T23:58:35.412Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "bcfad0f7-63c9-6b26-3d4c-689b8f5b8123",
-    "ts": "2026-12-17T23:56:07.141Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
-  },
-  {
-    "id": "1220d2cd-b6c0-58ed-0c36-04663b6baa07",
-    "ts": "2026-12-17T23:55:49.486Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "1f8a9eda-8aa5-b47a-67bb-c6dddb1941ae",
-    "ts": "2026-12-17T23:55:35.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Paradoxale (1988)"
   }
 ]
