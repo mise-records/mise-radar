@@ -1,5 +1,47 @@
 [
   {
+    "id": "8bf7d01e-297a-960b-de88-815e510a4386",
+    "ts": "2026-12-18T06:29:52.676Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Golden Age"
+  },
+  {
+    "id": "b08f21c1-d823-0184-d37c-957791ddccc7",
+    "ts": "2026-12-18T06:28:28.104Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "8c72f5a9-211f-841a-4ac7-74c4fee8a116",
+    "ts": "2026-12-18T06:28:18.174Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "690a0963-e3dd-837c-ae9f-6b174b629683",
+    "ts": "2026-12-18T06:26:55.250Z",
+    "ch": "attitudefranco",
+    "artists": "Exterio",
+    "title": "Bonhomme 7h"
+  },
+  {
+    "id": "e95a11e1-73bd-2e16-c5cc-6f62a2fe8bfa",
+    "ts": "2026-12-18T06:25:49.896Z",
+    "ch": "attitudefranco",
+    "artists": "Enfants Sauvages",
+    "title": "Teleroman Banlieue"
+  },
+  {
+    "id": "21ff38aa-16a1-4ce6-25ab-b3820724365c",
+    "ts": "2026-12-18T06:25:11.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
     "id": "e3cf134e-8b2e-b53e-ef46-05365eb6b627",
     "ts": "2026-12-18T06:23:26.900Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "cc491e87-f83e-ccea-b8cb-ea6b159a6aea",
-    "ts": "2026-12-17T11:54:01.005Z",
-    "ch": "influencefranco",
-    "artists": "Lildeuce24k & Yung Blues",
-    "title": "Nimetau feat. Shauit"
-  },
-  {
-    "id": "92e8caa7-8987-f3da-3b56-9a7cad18ab96",
-    "ts": "2026-12-17T11:51:09.789Z",
-    "ch": "attitudefranco",
-    "artists": "Adame$",
-    "title": "Fou de toi"
-  },
-  {
-    "id": "a2ea6e2d-4dc9-c274-947a-001b5c6161ef",
-    "ts": "2026-12-17T11:50:25.940Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "01b0fde8-0996-2d3a-b829-5d047f821db1",
-    "ts": "2026-12-17T11:50:02.304Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "ca069969-bc32-8580-5eb0-f2446d73b502",
-    "ts": "2026-12-17T11:48:33.701Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "c8f13206-f3cb-efed-3096-0bba4602ddaa",
-    "ts": "2026-12-17T11:47:54.673Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
