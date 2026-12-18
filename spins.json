@@ -1,5 +1,12 @@
 [
   {
+    "id": "516d88f2-45ae-abc7-0832-e89096b5baa0",
+    "ts": "2026-12-18T13:44:12.517Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "c14a2229-62d7-4e51-3a8c-5dbcd24b5bb1",
     "ts": "2026-12-18T13:42:31.941Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "A toutes les fois (1974)"
-  },
-  {
-    "id": "6af0e97f-bfb8-8e3f-cd6e-a53cc1dd72d6",
-    "ts": "2026-12-17T19:19:10.402Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
   }
 ]
