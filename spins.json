@@ -1,5 +1,40 @@
 [
   {
+    "id": "17514e24-be0b-9b9d-6654-33e49911500e",
+    "ts": "2026-12-18T01:14:50.045Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Dufresne",
+    "title": "pauvre pomme"
+  },
+  {
+    "id": "4590c56c-6591-00a4-fe8d-594eddd1f327",
+    "ts": "2026-12-18T01:13:06.566Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "690914c6-9d46-1327-77d5-1d1d89f9a330",
+    "ts": "2026-12-18T01:12:04.934Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "c8dd5045-1b05-db50-ef08-f3eddd22d43b",
+    "ts": "2026-12-18T01:10:59.074Z",
+    "ch": "attitudefranco",
+    "artists": "Chances",
+    "title": "L'heure bleue"
+  },
+  {
+    "id": "dadf28e6-43ad-28da-83c0-dc839e479d4c",
+    "ts": "2026-12-18T01:10:40.290Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good (Version Acoustique)"
+  },
+  {
     "id": "e9884995-a56d-070d-0cda-5cc863bb8aaa",
     "ts": "2026-12-18T01:08:27.548Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Misteur Valaire feat. Karim Ouellet",
     "title": "L'amour est un monstre (2014)"
-  },
-  {
-    "id": "7a5b5ece-e63c-0f25-8ba6-3cdeaacaefd9",
-    "ts": "2026-12-17T06:38:27.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "1e78d797-cf3b-31f1-3208-e41da669046e",
-    "ts": "2026-12-17T06:38:01.199Z",
-    "ch": "attitudefranco",
-    "artists": "Dany Nicolas",
-    "title": "Ravale ta pluie"
-  },
-  {
-    "id": "8856a9df-2a7f-1bb1-9d20-6f5867b9cd42",
-    "ts": "2026-12-17T06:36:49.886Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "fdec42b8-6131-cd31-6294-1b813e572b27",
-    "ts": "2026-12-17T06:35:43.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "b75d1e4a-2a85-0d7a-389f-edea49791411",
-    "ts": "2026-12-17T06:34:27.177Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
   }
 ]
