@@ -1,5 +1,26 @@
 [
   {
+    "id": "342a936d-6a48-749a-ef9d-12ac2dbdf4ec",
+    "ts": "2026-12-18T17:23:34.828Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "416a9f84-b3d1-6952-477b-713122b0fcc8",
+    "ts": "2026-12-18T17:21:43.325Z",
+    "ch": "attitudefranco",
+    "artists": "Mehdi Cayenne",
+    "title": "Bye mon bebe bye ma belle"
+  },
+  {
+    "id": "d4bc7dc1-5685-d603-0f93-d0017a242ac8",
+    "ts": "2026-12-18T17:20:08.546Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
     "id": "bf810da2-744c-4c75-aced-591ffa354820",
     "ts": "2026-12-18T17:19:31.616Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maryse Letarte",
     "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "51c9ce44-dff6-bee5-2e59-1e5c47db2996",
-    "ts": "2026-12-17T22:59:38.085Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "8e3b814e-cb46-9847-68dc-c98ec302217a",
-    "ts": "2026-12-17T22:59:23.194Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
-  },
-  {
-    "id": "72e73305-b42c-a915-a721-b5594ee27da4",
-    "ts": "2026-12-17T22:56:20.245Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
   }
 ]
