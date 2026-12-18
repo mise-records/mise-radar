@@ -1,5 +1,40 @@
 [
   {
+    "id": "87f9ee30-a5bc-6010-e0dc-91d2e7a9c6b9",
+    "ts": "2026-12-18T22:22:44.416Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
+    "id": "979c38c3-3f07-4890-3fd8-d4c71aaef3bb",
+    "ts": "2026-12-18T22:22:29.983Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "afd0a9ab-d3bd-5e95-798e-12a09684bae7",
+    "ts": "2026-12-18T22:22:12.640Z",
+    "ch": "influencefranco",
+    "artists": "Burna Boy & Stromae",
+    "title": "Pardon"
+  },
+  {
+    "id": "e1b98bba-06f5-ffdc-3182-019fdd285459",
+    "ts": "2026-12-18T22:19:41.168Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
+    "id": "caf14f2b-6046-a08d-b8f3-11c4af356e99",
+    "ts": "2026-12-18T22:19:38.683Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
     "id": "e19ccc47-2f89-c3f0-6dc1-d9128d110d6e",
     "ts": "2026-12-18T22:18:49.547Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "ddfe46ef-27d6-2ce0-f599-1ba09502464b",
-    "ts": "2026-12-18T03:58:44.930Z",
-    "ch": "lestubesfranco",
-    "artists": "Cherry Chérie",
-    "title": "J'entends la bête (2015)"
-  },
-  {
-    "id": "487ce35e-1145-9423-9796-3ff646adba67",
-    "ts": "2026-12-18T03:57:48.150Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Coin de paradis (2005)"
-  },
-  {
-    "id": "cf3c8862-35a0-bf4f-ec63-57378f704eca",
-    "ts": "2026-12-18T03:55:55.853Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "9981d914-a284-5d55-7588-cb848064b46b",
-    "ts": "2026-12-18T03:55:46.644Z",
-    "ch": "influencefranco",
-    "artists": "St-Prince",
-    "title": "COMPAGNIE"
-  },
-  {
-    "id": "3f742ed5-d6f0-3895-8597-ded6a0824ac3",
-    "ts": "2026-12-18T03:55:23.076Z",
-    "ch": "attitudefranco",
-    "artists": "Alice Animal",
-    "title": "Tes elephants roses"
   }
 ]
