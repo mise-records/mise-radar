@@ -1,5 +1,54 @@
 [
   {
+    "id": "767ee49d-9f51-974c-e54b-7d9e9aee8ce6",
+    "ts": "2026-12-18T07:32:58.515Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "e9afc710-4638-f56f-da2a-77bf954ee170",
+    "ts": "2026-12-18T07:32:11.819Z",
+    "ch": "attitudefranco",
+    "artists": "Celeste Levis",
+    "title": "Chante Noel"
+  },
+  {
+    "id": "52486d3b-75a2-0396-3796-d753ca348a8b",
+    "ts": "2026-12-18T07:31:53.828Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "70a797e8-459c-3fd1-0dc5-7abf25f2a93e",
+    "ts": "2026-12-18T07:30:03.219Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "c9a85ad4-588e-4cc0-09bd-978e2613163b",
+    "ts": "2026-12-18T07:29:35.771Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
+    "id": "1150f1c7-e81f-e5a1-3c87-c73a842e9a4d",
+    "ts": "2026-12-18T07:28:51.475Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "6187f6b6-a9db-e026-5f1d-9de8891cb558",
+    "ts": "2026-12-18T07:28:40.948Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
     "id": "e1d53ea4-9475-103b-f006-295ccbc7a3b2",
     "ts": "2026-12-18T07:26:40.996Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "California (1995)"
-  },
-  {
-    "id": "abf26636-c0d0-70d8-dafb-31a0be6d5f2d",
-    "ts": "2026-12-17T12:59:14.455Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "ea0fdc6e-c035-fc72-a6bc-62b56f986131",
-    "ts": "2026-12-17T12:57:44.101Z",
-    "ch": "attitudefranco",
-    "artists": "Douance",
-    "title": "Je sais pas"
-  },
-  {
-    "id": "bf032039-d817-1fd1-2afd-4f31cf8d3954",
-    "ts": "2026-12-17T12:56:23.917Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "437c2504-290d-cee6-393a-df67a9655aa4",
-    "ts": "2026-12-17T12:56:19.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "f0c888e2-b8d1-bbe1-24bf-2625dd6518bf",
-    "ts": "2026-12-17T12:54:47.345Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "7bc0f930-cb49-cbcc-534d-0ba4e33aca34",
-    "ts": "2026-12-17T12:53:09.027Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "827e0e31-5661-700d-956b-821c45870e66",
-    "ts": "2026-12-17T12:53:07.329Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
   }
 ]
