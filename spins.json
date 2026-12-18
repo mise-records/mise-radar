@@ -1,5 +1,47 @@
 [
   {
+    "id": "e07aff88-c229-335a-45fb-ac5c41d44904",
+    "ts": "2026-12-18T08:14:44.466Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Sandwich aux tomates"
+  },
+  {
+    "id": "becc71fe-66b1-1ccd-7be0-0837df19f70c",
+    "ts": "2026-12-18T08:13:01.752Z",
+    "ch": "influencefranco",
+    "artists": "Sorai",
+    "title": "LATENIGHTSNACK"
+  },
+  {
+    "id": "c8370614-7d5e-9cb3-46de-4fd1d3e0a333",
+    "ts": "2026-12-18T08:12:30.931Z",
+    "ch": "attitudefranco",
+    "artists": "Bayta",
+    "title": "Personne après nous"
+  },
+  {
+    "id": "a57d2359-c934-0087-66f8-eb21ff76b952",
+    "ts": "2026-12-18T08:10:57.001Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
+    "id": "ffa624cb-eaad-954c-aa50-31cb88ac34b9",
+    "ts": "2026-12-18T08:10:23.435Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "ecd3f53f-e332-df36-d19e-6a094f512d99",
+    "ts": "2026-12-18T08:08:51.628Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
     "id": "12c00c15-e621-89b5-51c2-2e709d4eb8a5",
     "ts": "2026-12-18T08:07:49.379Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Andrea Lindsay",
     "title": "Plus rien à perdre"
-  },
-  {
-    "id": "3716dfc3-4056-e158-e0e6-45b3c08b44fc",
-    "ts": "2026-12-17T13:41:31.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "393f1f05-0c05-b3dc-b4d0-9c7d8ac10f49",
-    "ts": "2026-12-17T13:41:16.753Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "fed1e878-0d1c-8c9d-86fd-e63e2a722623",
-    "ts": "2026-12-17T13:38:14.703Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "05b6edf2-5b2e-f20c-1b03-988172150447",
-    "ts": "2026-12-17T13:37:55.989Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "9f5605a1-66c4-7be4-c5d3-82b67d681f56",
-    "ts": "2026-12-17T13:36:54.930Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "6606f3bf-8cc2-5fd0-b70b-f536816006de",
-    "ts": "2026-12-17T13:35:08.382Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
   }
 ]
