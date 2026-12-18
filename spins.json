@@ -1,5 +1,33 @@
 [
   {
+    "id": "f2027249-c778-2650-f714-7e1207e7a376",
+    "ts": "2026-12-18T23:38:33.770Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "7cebc41c-6646-dbdd-0288-59d8123ea338",
+    "ts": "2026-12-18T23:37:47.160Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
+    "id": "dcb292e6-5886-4cef-3ddf-57a85bee2c54",
+    "ts": "2026-12-18T23:37:13.323Z",
+    "ch": "influencefranco",
+    "artists": "Silo Black",
+    "title": "911"
+  },
+  {
+    "id": "9fdee69c-9202-7e09-5f5a-ac82d6b89431",
+    "ts": "2026-12-18T23:34:13.822Z",
+    "ch": "attitudefranco",
+    "artists": "Tire le coyote",
+    "title": "Calfeutrer les failles (2013)"
+  },
+  {
     "id": "5d326ffc-a828-f9fc-7b58-05b0de40237e",
     "ts": "2026-12-18T23:33:42.261Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille",
     "title": "Dis-moi que tu m'aimes (2011)"
-  },
-  {
-    "id": "fb8b37d3-23b8-098e-0835-c13c9f06b69e",
-    "ts": "2026-12-18T05:14:57.777Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "The frog song (1976)"
-  },
-  {
-    "id": "d1adbd30-6f8c-8964-5f77-07d1bfe8bf2f",
-    "ts": "2026-12-18T05:13:20.862Z",
-    "ch": "attitudefranco",
-    "artists": "Reine de France",
-    "title": "L.A.M.U.E.R.T.E."
-  },
-  {
-    "id": "13a7e5cc-0f52-6afb-c4a1-6ad6397ed818",
-    "ts": "2026-12-18T05:11:16.194Z",
-    "ch": "influencefranco",
-    "artists": "Noem",
-    "title": "SANS TOi"
-  },
-  {
-    "id": "7080cda6-0714-840f-0d07-d5f09e355202",
-    "ts": "2026-12-18T05:10:28.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
   }
 ]
