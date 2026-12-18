@@ -1,5 +1,26 @@
 [
   {
+    "id": "8ff72f2a-74d1-4056-92ec-5f99b121429a",
+    "ts": "2026-12-18T17:03:46.567Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Copines"
+  },
+  {
+    "id": "c6a18a20-fc4d-8b44-2751-6b2d09a45277",
+    "ts": "2026-12-18T17:01:52.303Z",
+    "ch": "attitudefranco",
+    "artists": "Beatrice Deer, Juurini, Kathy Snowball, Sylvia Cloutier",
+    "title": "Tasiulaurluk (Isuarsivik Anthem)"
+  },
+  {
+    "id": "c00a6f09-bf8a-77d8-d707-9c345f90c1ba",
+    "ts": "2026-12-18T17:00:25.874Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "9dac383b-02b6-6bc3-15ef-f7f9d660caf6",
     "ts": "2026-12-18T16:59:35.441Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Bilodeau",
     "title": "Ca va (2016)"
-  },
-  {
-    "id": "b0f717ba-9304-4978-0b66-502f50798262",
-    "ts": "2026-12-17T22:39:18.046Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "3a7749f8-adec-07c8-6c32-31eccf14b382",
-    "ts": "2026-12-17T22:37:59.195Z",
-    "ch": "attitudefranco",
-    "artists": "Andie Therio",
-    "title": "Doux Noel"
-  },
-  {
-    "id": "413c57a8-1115-fde7-0b93-668fafd0cbb8",
-    "ts": "2026-12-17T22:37:04.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
   }
 ]
