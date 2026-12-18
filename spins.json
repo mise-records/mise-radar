@@ -1,5 +1,26 @@
 [
   {
+    "id": "aee925da-f4ca-4d62-aaf2-acddda745382",
+    "ts": "2026-12-18T08:26:22.482Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
+    "id": "8161e44b-f98b-390f-ff4b-a9e86274e2b9",
+    "ts": "2026-12-18T08:26:22.342Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "a648f985-beb6-08dc-e9be-2fd02a89835b",
+    "ts": "2026-12-18T08:25:06.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Drop",
+    "title": "T'oublier"
+  },
+  {
     "id": "1daf34f0-253b-fd14-6923-ca21a4e3d980",
     "ts": "2026-12-18T08:23:01.154Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Farfadet",
     "title": "Un jour a la fois"
-  },
-  {
-    "id": "ca85d7e2-fe9e-a2c1-b46c-c5f068dd7acb",
-    "ts": "2026-12-17T13:53:05.440Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Merci Ben!"
-  },
-  {
-    "id": "4d4bf674-cb83-a0f6-1a74-7fcb68495b73",
-    "ts": "2026-12-17T13:52:45.668Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "High On Life"
-  },
-  {
-    "id": "9d494253-0bd8-362f-5d9c-72bca8c82d18",
-    "ts": "2026-12-17T13:52:01.650Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Pendant que les champs brulent"
   }
 ]
