@@ -1,5 +1,26 @@
 [
   {
+    "id": "fd874146-cafb-65d5-20c9-c0477b99d751",
+    "ts": "2026-12-18T23:51:58.948Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "9a41233e-1691-ed9f-2861-ffd04d3afcbe",
+    "ts": "2026-12-18T23:51:06.068Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "e961b4b1-0b62-3fe4-9207-f2ca9fc63834",
+    "ts": "2026-12-18T23:50:40.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
     "id": "11732e5f-5fc6-0d68-ffeb-3081432ac7a8",
     "ts": "2026-12-18T23:48:59.973Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "e62d9ad1-22aa-a910-9560-a82f83e12b30",
-    "ts": "2026-12-18T05:29:01.640Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "f0336d7d-9110-5847-e9c8-5026db4232f2",
-    "ts": "2026-12-18T05:28:58.717Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
-  },
-  {
-    "id": "f7315d2b-7ee8-8714-17ca-7926e168a7bb",
-    "ts": "2026-12-18T05:28:01.090Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
   }
 ]
