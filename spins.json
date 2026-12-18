@@ -1,5 +1,26 @@
 [
   {
+    "id": "a1ef19e9-7d80-1864-3005-d942050d6357",
+    "ts": "2026-12-18T22:33:12.351Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
+    "id": "b44086c6-e4d2-405e-3f37-590ffe7a7ecf",
+    "ts": "2026-12-18T22:31:48.622Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "272ef5cd-e4af-7630-c7d1-5f0a478100f2",
+    "ts": "2026-12-18T22:31:24.734Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "622211cc-8e53-a6ea-f888-b048a3d3bc4e",
     "ts": "2026-12-18T22:28:48.078Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Monsieur Saturne",
     "title": "Jackpot"
-  },
-  {
-    "id": "2afbf2cd-9d86-8072-569f-9f57344a32ac",
-    "ts": "2026-12-18T04:06:43.585Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "e00ab9d3-404b-4762-f8ed-31a36fc5e8cb",
-    "ts": "2026-12-18T04:06:01.482Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "1a8fe584-f9be-d617-1a99-fcee80a52112",
-    "ts": "2026-12-18T04:05:35.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
   }
 ]
