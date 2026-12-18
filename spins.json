@@ -1,5 +1,26 @@
 [
   {
+    "id": "58daa7e5-d44c-5184-5597-d497c68752b5",
+    "ts": "2026-12-18T12:23:52.385Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "5c90ca58-ebb5-d8c4-6ecf-9a6b99750058",
+    "ts": "2026-12-18T12:22:52.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "Pas fait en chocolat (2007)"
+  },
+  {
+    "id": "3abf45ce-fea9-0240-563d-ecac43f16a5c",
+    "ts": "2026-12-18T12:22:51.632Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Des croissants de soleil (1973)"
+  },
+  {
     "id": "f7124a2f-8547-3d0d-e348-ca5a7f7aca96",
     "ts": "2026-12-18T12:20:07.435Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "bc1ef8b6-8ff0-1c6a-64f5-ff7fef43d188",
-    "ts": "2026-12-17T17:50:48.171Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "b31fa0a2-e57c-9738-31dd-aa0cd1eb5925",
-    "ts": "2026-12-17T17:49:14.586Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "1cc211da-7d65-869e-a0b8-1571d14271c5",
-    "ts": "2026-12-17T17:48:36.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
   }
 ]
