@@ -1,5 +1,33 @@
 [
   {
+    "id": "cde3344e-99cc-1ecc-2c06-3337065ea964",
+    "ts": "2026-12-18T09:03:26.192Z",
+    "ch": "influencefranco",
+    "artists": "le.Panda",
+    "title": "Avoue"
+  },
+  {
+    "id": "f81a4697-44eb-5a8c-804c-c05ba8e52299",
+    "ts": "2026-12-18T09:02:44.194Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "0ff73f1c-1e75-0f44-a458-58f8b71cf955",
+    "ts": "2026-12-18T09:01:52.479Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "127e0dd6-0485-dda1-bb03-1b594698bd71",
+    "ts": "2026-12-18T08:59:45.689Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
     "id": "8d45e161-0297-5709-dd05-da52b40d6cad",
     "ts": "2026-12-18T08:57:54.497Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rick Pagano",
     "title": "48H"
-  },
-  {
-    "id": "4fe17539-8c22-c297-5556-2ef25087bac5",
-    "ts": "2026-12-17T14:30:17.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "a1135a5a-fcd3-33af-e0ea-f4365582807e",
-    "ts": "2026-12-17T14:28:02.807Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "b1fe3b18-6dc6-5c6b-6ea7-fe4ab1d03cdf",
-    "ts": "2026-12-17T14:27:09.391Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "b584c0ca-d6b1-d800-a1da-74e0f8c236b6",
-    "ts": "2026-12-17T14:26:20.089Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
   }
 ]
