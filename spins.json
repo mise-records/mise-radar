@@ -1,5 +1,26 @@
 [
   {
+    "id": "ed62c864-a085-35aa-9142-7011f3e94007",
+    "ts": "2026-12-18T16:48:43.923Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "d47494c3-9abb-842c-ffde-ff2d30ff4c16",
+    "ts": "2026-12-18T16:48:06.226Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "cd1d9b39-5749-3866-13c5-7c3f5208e017",
+    "ts": "2026-12-18T16:47:31.713Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
     "id": "c1b23db9-52f8-cfec-9aeb-a2a301483f86",
     "ts": "2026-12-18T16:45:22.290Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fredz",
     "title": "Extraordinaire"
-  },
-  {
-    "id": "ee8a6bbc-ce69-c65a-0099-cb25852cab31",
-    "ts": "2026-12-17T22:24:03.294Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Ta biographie"
-  },
-  {
-    "id": "b27d78ef-c7f5-c08e-019c-2253e8609079",
-    "ts": "2026-12-17T22:22:54.659Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "2f39d6cc-86e7-84a4-b0be-6f114f3f1e70",
-    "ts": "2026-12-17T22:21:04.913Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
