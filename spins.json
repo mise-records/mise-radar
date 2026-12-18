@@ -1,5 +1,26 @@
 [
   {
+    "id": "db77e930-ea73-b305-3da1-f8db2cff924b",
+    "ts": "2026-12-18T13:58:11.718Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "27342917-5d4e-8bd1-8495-b0f36f4295fe",
+    "ts": "2026-12-18T13:57:43.276Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Kelly",
+    "title": "Rideau tombe"
+  },
+  {
+    "id": "4536f986-bb83-c746-e7eb-745d5e7affab",
+    "ts": "2026-12-18T13:55:58.563Z",
+    "ch": "influencefranco",
+    "artists": "Gael Faye",
+    "title": "Respire"
+  },
+  {
     "id": "3861ac15-6e5d-d42e-80bf-264ffe130b04",
     "ts": "2026-12-18T13:54:27.037Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nino Ferrer",
     "title": "Mirza (1965)"
-  },
-  {
-    "id": "a81fdc48-43da-d2e2-8e15-01e617db32f0",
-    "ts": "2026-12-17T19:35:12.873Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "748c6a00-fd42-5684-e6ca-e0e93f01640c",
-    "ts": "2026-12-17T19:33:55.598Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "54f432e9-c628-552c-c8e6-06ac5ed63e19",
-    "ts": "2026-12-17T19:33:44.960Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
   }
 ]
