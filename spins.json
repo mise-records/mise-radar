@@ -1,5 +1,26 @@
 [
   {
+    "id": "8da6b2a9-5035-8f77-cefd-9c29ac1c4258",
+    "ts": "2026-12-18T05:23:54.550Z",
+    "ch": "attitudefranco",
+    "artists": "Zéro 3, 4",
+    "title": "Sur le rock"
+  },
+  {
+    "id": "6ff2361a-649c-d523-0169-550f7cab6d49",
+    "ts": "2026-12-18T05:21:47.775Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "14cf54a9-ca76-b1c9-ed04-0c8236b7be4b",
+    "ts": "2026-12-18T05:21:08.635Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
     "id": "65546d67-dedd-4b4a-962e-793e658782e3",
     "ts": "2026-12-18T05:19:11.993Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "ce1aae6f-88d0-6b9a-bc72-79ac0434c534",
-    "ts": "2026-12-17T10:48:10.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "L'amour c'est pas pour les peureux"
-  },
-  {
-    "id": "8c80aef0-8488-9a21-e673-551620e3c4d2",
-    "ts": "2026-12-17T10:45:37.557Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "19216ad2-116f-c795-fde4-2b19271fc217",
-    "ts": "2026-12-17T10:45:11.268Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
   }
 ]
