@@ -1,5 +1,26 @@
 [
   {
+    "id": "9c6178bc-78cd-981d-50f1-853f8a552b59",
+    "ts": "2026-12-18T05:31:43.262Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Corrine"
+  },
+  {
+    "id": "6e631592-59fd-fe1c-3c1a-1fb375c8b0f5",
+    "ts": "2026-12-18T05:31:35.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Zara Larrson",
+    "title": "Only you (feat. Olivier DIon) (2017)"
+  },
+  {
+    "id": "8b387546-c063-ce9d-0af3-54c6ef4a91dd",
+    "ts": "2026-12-18T05:31:06.635Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
     "id": "e62d9ad1-22aa-a910-9560-a82f83e12b30",
     "ts": "2026-12-18T05:29:01.640Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Fievre",
     "title": "Medusa (feat. Narcisse)"
-  },
-  {
-    "id": "cfbfc484-dc7f-f91a-5ebe-a54f30e8ecff",
-    "ts": "2026-12-17T10:56:04.785Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Calliari",
-    "title": "GRAND BISON (feat. Beatrice Deer & Paul Cargnello)"
-  },
-  {
-    "id": "45695d1c-fbb7-9841-89e3-fade94525321",
-    "ts": "2026-12-17T10:55:07.715Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "f0261cbd-a091-bc01-01d5-e725bf04de9e",
-    "ts": "2026-12-17T10:53:53.448Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
   }
 ]
