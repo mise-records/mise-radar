@@ -1,5 +1,26 @@
 [
   {
+    "id": "c44195a9-4d7d-4519-eb8d-5ee07fc81be0",
+    "ts": "2026-12-18T05:00:51.175Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "b0138ece-433c-b2b7-1b98-6c8170bd6164",
+    "ts": "2026-12-18T05:00:49.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "2a5d3924-d188-880f-f0a1-81b6cc78b7e5",
+    "ts": "2026-12-18T05:00:03.308Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Jusque-la"
+  },
+  {
     "id": "5feb3796-cea5-7eb7-00a3-de7a376e967c",
     "ts": "2026-12-18T04:57:17.678Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-chantal Toupin",
     "title": "Soiree de fille (2003)"
-  },
-  {
-    "id": "5b4fa1bd-5d96-d545-5cd4-5907836aeba9",
-    "ts": "2026-12-17T10:26:04.029Z",
-    "ch": "influencefranco",
-    "artists": "Thx4Crying, Yoa & Safia Nolin",
-    "title": "Bizarre"
-  },
-  {
-    "id": "5b99fcb8-2fef-4630-8a6b-1c6a2be03c27",
-    "ts": "2026-12-17T10:24:07.436Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "d58bad11-31c2-c155-1cbd-641122dbf424",
-    "ts": "2026-12-17T10:22:43.199Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
   }
 ]
