@@ -1,5 +1,40 @@
 [
   {
+    "id": "3cec9a49-fe44-44e7-1415-033bfcad11df",
+    "ts": "2026-12-18T06:58:25.011Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "16b4cc69-519a-ef10-7cc4-dad82569b18f",
+    "ts": "2026-12-18T06:57:23.391Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie Spear",
+    "title": "Ana"
+  },
+  {
+    "id": "90e51b1c-dcd4-47d6-414d-78a7e71b64a9",
+    "ts": "2026-12-18T06:57:17.259Z",
+    "ch": "influencefranco",
+    "artists": "Junes",
+    "title": "Laisser aller"
+  },
+  {
+    "id": "7fbfc9a4-d9e8-89e0-6270-1440be0f0af2",
+    "ts": "2026-12-18T06:55:14.833Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "954a9b74-09c2-f790-b736-10920d7ac3e1",
+    "ts": "2026-12-18T06:55:12.631Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Desastre"
+  },
+  {
     "id": "9782bd33-b400-d40b-9d53-80ee746d15de",
     "ts": "2026-12-18T06:54:11.505Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Bun Dem"
-  },
-  {
-    "id": "11328d49-db38-9764-8bc7-2ac0df9a8da7",
-    "ts": "2026-12-17T12:23:45.353Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "cf65e8e1-5269-2f4c-e395-5d3fc38ce663",
-    "ts": "2026-12-17T12:22:41.635Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "9daa19ab-c267-3c60-2cd0-e5cde2318c30",
-    "ts": "2026-12-17T12:21:07.980Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "b1ab61f4-21a7-7f3b-436e-0252e1a8626c",
-    "ts": "2026-12-17T12:20:34.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "8e61e874-01f0-64b7-1e3a-3477a515cb44",
-    "ts": "2026-12-17T12:18:30.043Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha Schneider",
-    "title": "L'Ocean des Amoureux"
   }
 ]
