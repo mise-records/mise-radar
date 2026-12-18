@@ -1,5 +1,26 @@
 [
   {
+    "id": "d4b8a986-a743-33ff-65ee-714d54b027de",
+    "ts": "2026-12-18T00:18:46.173Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "c6747944-9276-7e3b-ea72-ae3e5ccec6de",
+    "ts": "2026-12-18T00:18:36.598Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Prefere, Zach Chico & Adamo",
+    "title": "Nuage"
+  },
+  {
+    "id": "b6aca23e-f61b-edde-5511-874687343468",
+    "ts": "2026-12-18T00:16:13.063Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
     "id": "ab015601-6b9f-5c0f-aa0b-8c5f317c82ec",
     "ts": "2026-12-18T00:14:56.377Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Oktoplut",
     "title": "Tester Les Limites"
-  },
-  {
-    "id": "68042129-6140-c330-b989-8d80cad84c59",
-    "ts": "2026-12-17T05:43:21.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "202bb90f-a6b8-a5bf-55de-7d150e8aa7b9",
-    "ts": "2026-12-17T05:40:41.823Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "bcc26b16-a025-8b26-9f32-128d593e323e",
-    "ts": "2026-12-17T05:40:35.151Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Aureole"
   }
 ]
