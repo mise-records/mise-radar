@@ -1,5 +1,26 @@
 [
   {
+    "id": "f521ffd5-3f98-365a-2950-ca5644c376c2",
+    "ts": "2026-12-18T15:57:36.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "536ffa40-c457-d1d1-40ee-cf32bdd8dd7b",
+    "ts": "2026-12-18T15:56:12.978Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "a3f2b0a4-96f7-ae66-564b-75e8e3e3aad7",
+    "ts": "2026-12-18T15:56:00.982Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
     "id": "a0c45573-b9e9-a236-3008-814f7c6fd351",
     "ts": "2026-12-18T15:54:03.392Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "efb25e22-8fd2-a964-1da0-9d2df9b5ffa2",
-    "ts": "2026-12-17T21:31:30.225Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "d225d9df-47fa-a142-d766-bbbedd66c1b6",
-    "ts": "2026-12-17T21:31:03.543Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "733eea84-2b9f-03fc-9c58-2be06ba88b94",
-    "ts": "2026-12-17T21:30:56.874Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
   }
 ]
