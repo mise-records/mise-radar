@@ -1,5 +1,47 @@
 [
   {
+    "id": "7bd84882-6dc7-4874-eb82-2d48b2d71be8",
+    "ts": "2026-12-18T04:29:41.460Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Ghir hak"
+  },
+  {
+    "id": "c9b01fad-a521-ac0e-01c2-dc28a7700fab",
+    "ts": "2026-12-18T04:29:23.979Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
+    "id": "8f7a6852-7dbd-a45f-141d-f190b613d1f6",
+    "ts": "2026-12-18T04:28:48.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "05b9876c-ac80-c35e-d7bc-60b9b67121cf",
+    "ts": "2026-12-18T04:26:15.264Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Celeste",
+    "title": "Ciao bye bonsoir!"
+  },
+  {
+    "id": "8fb179af-b2ca-573d-ec16-5ee088b61fc8",
+    "ts": "2026-12-18T04:26:11.774Z",
+    "ch": "influencefranco",
+    "artists": "Litige",
+    "title": "Tu dates"
+  },
+  {
+    "id": "42e86318-1372-1b0b-33af-855518e41654",
+    "ts": "2026-12-18T04:24:47.232Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
     "id": "73ae8f51-2e32-6878-737a-02ffe284bb44",
     "ts": "2026-12-18T04:22:54.041Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "857e224e-800b-fcfb-fe08-d76bbd2ad6c7",
-    "ts": "2026-12-17T09:54:52.632Z",
-    "ch": "influencefranco",
-    "artists": "Kamilou",
-    "title": "Paranormal"
-  },
-  {
-    "id": "10e2e58d-29c5-7f45-25e2-b3691096fbbb",
-    "ts": "2026-12-17T09:53:24.289Z",
-    "ch": "attitudefranco",
-    "artists": "Juste Robert, Ariane Roy",
-    "title": "Cap-Pele"
-  },
-  {
-    "id": "dd932248-0134-c8e9-c49f-e3b983eff4a5",
-    "ts": "2026-12-17T09:52:28.851Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "aed5070f-09dd-9173-db0e-a9b7588fa32c",
-    "ts": "2026-12-17T09:50:57.102Z",
-    "ch": "influencefranco",
-    "artists": "Pierre Lapointe, Fishbach",
-    "title": "L'origine du mal"
-  },
-  {
-    "id": "b69645c3-0c61-8b27-82cd-5f53c95def65",
-    "ts": "2026-12-17T09:50:18.113Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "4e55d851-f3d0-a3ea-68ec-7acb5d197305",
-    "ts": "2026-12-17T09:48:14.731Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le blues d'la metropole (ed. remixee) [1975]"
   }
 ]
