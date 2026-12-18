@@ -1,5 +1,40 @@
 [
   {
+    "id": "03def3e2-ffd4-08d0-055d-616d916db63b",
+    "ts": "2026-12-18T17:49:31.017Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
+    "id": "0b58e521-53db-f256-16a3-14322773f923",
+    "ts": "2026-12-18T17:49:19.488Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "f83617fb-1ddd-5d49-09e2-c9a4b2afe61c",
+    "ts": "2026-12-18T17:46:59.480Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "aaf1bb80-9164-b92c-651f-748e867b277b",
+    "ts": "2026-12-18T17:45:53.505Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "8b1396ad-3bce-c6ca-50fd-b400b41a1d6c",
+    "ts": "2026-12-18T17:45:37.147Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Envie de me reposer"
+  },
+  {
     "id": "7aef61ba-2b00-ea34-8518-b11975aff29a",
     "ts": "2026-12-18T17:43:13.528Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "J'haïs les happy ends"
-  },
-  {
-    "id": "fc6b9d44-baa9-f87d-a2ad-8c7629d73b02",
-    "ts": "2026-12-17T23:29:03.915Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "9e85965b-1048-c3c1-ef24-e02ba36fce72",
-    "ts": "2026-12-17T23:28:54.175Z",
-    "ch": "attitudefranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "9fb2c5a1-6b8d-f921-4555-f3c791afaf64",
-    "ts": "2026-12-17T23:28:14.250Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "f4f41b51-f571-8117-9adc-53fe948d908e",
-    "ts": "2026-12-17T23:25:20.873Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "f3f156aa-540e-517c-7674-0f53d8c9a7b8",
-    "ts": "2026-12-17T23:25:02.074Z",
-    "ch": "attitudefranco",
-    "artists": "Le Rockonteur",
-    "title": "La Faisance"
   }
 ]
