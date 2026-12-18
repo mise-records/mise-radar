@@ -1,5 +1,26 @@
 [
   {
+    "id": "8d45e161-0297-5709-dd05-da52b40d6cad",
+    "ts": "2026-12-18T08:57:54.497Z",
+    "ch": "attitudefranco",
+    "artists": "Cesar Schmidt",
+    "title": "A chaque fois (PROBLEME)"
+  },
+  {
+    "id": "6dc64c51-76a3-0787-3df8-6cad725b5be7",
+    "ts": "2026-12-18T08:57:51.027Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "a9791dd6-621f-08c1-c464-320074b7a7a4",
+    "ts": "2026-12-18T08:55:29.787Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
     "id": "39086add-47d5-76fa-d0bf-bd831d5e290f",
     "ts": "2026-12-18T08:54:03.235Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "19aba00a-3710-681d-847f-ba88babf10bd",
-    "ts": "2026-12-17T14:24:57.497Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "99c2f2dd-867e-583c-4ebf-db26d00e3fce",
-    "ts": "2026-12-17T14:24:08.777Z",
-    "ch": "attitudefranco",
-    "artists": "Bel Ours",
-    "title": "En plein vol"
-  },
-  {
-    "id": "bed6c560-3c91-84a7-bf81-26c029f0cea7",
-    "ts": "2026-12-17T14:22:14.756Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
   }
 ]
