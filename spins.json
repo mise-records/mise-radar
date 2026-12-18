@@ -1,5 +1,40 @@
 [
   {
+    "id": "0fa530ce-56fe-b2e8-ca76-c64e5cda08b1",
+    "ts": "2026-12-18T03:43:51.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Milady's",
+    "title": "Tu vas trop loin (1969)"
+  },
+  {
+    "id": "521f1086-4425-7461-0198-630eb0557e0c",
+    "ts": "2026-12-18T03:43:50.063Z",
+    "ch": "attitudefranco",
+    "artists": "Minuit Phosphene",
+    "title": "Reveille-moi"
+  },
+  {
+    "id": "727eb2c4-5778-8ef8-597c-48f6ea5e9a7d",
+    "ts": "2026-12-18T03:41:45.339Z",
+    "ch": "influencefranco",
+    "artists": "Ivoo",
+    "title": "Charnel"
+  },
+  {
+    "id": "b368e8a3-5e2f-86b7-c690-461cf5f0b1f8",
+    "ts": "2026-12-18T03:40:59.496Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "4199c2a6-8e38-79eb-9258-7bf41de109f7",
+    "ts": "2026-12-18T03:40:09.161Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La belle et la bete"
+  },
+  {
     "id": "dbe672fa-7e2b-28c1-6fe1-2da24d9396e7",
     "ts": "2026-12-18T03:39:13.393Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "577fc119-aca4-c6e0-aba5-c41688e1b646",
-    "ts": "2026-12-17T09:09:55.037Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "64f5d437-63cc-c979-9167-adba46ddc4ba",
-    "ts": "2026-12-17T09:09:48.498Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "95bd0f3d-a0ca-c290-69cf-910ed732f230",
-    "ts": "2026-12-17T09:08:25.095Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "c3cdf03f-50f8-cde4-057e-6ded284ac805",
-    "ts": "2026-12-17T09:06:23.295Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Mademoiselle"
-  },
-  {
-    "id": "26085bb4-8a3e-34df-9c2d-52034e221901",
-    "ts": "2026-12-17T09:06:07.322Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
   }
 ]
