@@ -1,5 +1,33 @@
 [
   {
+    "id": "385e0d31-6210-eb3e-545f-d0863e9879c1",
+    "ts": "2026-12-18T09:54:36.095Z",
+    "ch": "influencefranco",
+    "artists": "Lisa Leblanc",
+    "title": "Gossip"
+  },
+  {
+    "id": "a1d90196-9c7f-90c4-2928-ccf09994ed38",
+    "ts": "2026-12-18T09:53:11.162Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "ea6fede5-e2b0-bce2-a3d2-4851bbf2340d",
+    "ts": "2026-12-18T09:52:53.926Z",
+    "ch": "attitudefranco",
+    "artists": "Jerome 50",
+    "title": "La plus belle fille du moshpit"
+  },
+  {
+    "id": "eae172b2-bde2-29f2-5e9f-563d124815f3",
+    "ts": "2026-12-18T09:50:46.664Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Plan a trois"
+  },
+  {
     "id": "c1dfcc0f-8a4b-c84d-56fe-ab472ebc2013",
     "ts": "2026-12-18T09:48:29.769Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "romie",
     "title": "TROP"
-  },
-  {
-    "id": "ad2786cc-735d-40bc-dbdd-85e86195ea38",
-    "ts": "2026-12-17T15:21:06.610Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Solitude (1995)"
-  },
-  {
-    "id": "30598888-62ff-0cf7-0639-04d0d726e1f7",
-    "ts": "2026-12-17T15:19:01.157Z",
-    "ch": "attitudefranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "620e6b48-8988-9989-556e-37bd31faa8fa",
-    "ts": "2026-12-17T15:18:25.887Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
-  },
-  {
-    "id": "348978ff-9d9d-edee-af9f-36427ab99b6d",
-    "ts": "2026-12-17T15:18:09.764Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
   }
 ]
