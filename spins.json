@@ -1,5 +1,47 @@
 [
   {
+    "id": "69d1b172-1d09-6006-be2c-362a041566fa",
+    "ts": "2026-12-18T14:43:54.948Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Led Zeppline"
+  },
+  {
+    "id": "f36c97aa-2547-26fb-f96a-1e4219df8d6c",
+    "ts": "2026-12-18T14:42:33.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "55eab228-31b7-db7d-3bbb-3cbc7fda4fc2",
+    "ts": "2026-12-18T14:42:23.728Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "90c7be71-f8cf-3433-e0fd-aab53a6d6781",
+    "ts": "2026-12-18T14:40:27.784Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Chacun pour toi"
+  },
+  {
+    "id": "5379b477-3aac-fb08-924a-71f4d0a08fc6",
+    "ts": "2026-12-18T14:39:03.181Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Pt. III avec Melvin"
+  },
+  {
+    "id": "f43d37bb-aaaa-4b56-31dc-296a0dea43aa",
+    "ts": "2026-12-18T14:38:48.394Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
     "id": "8e49b9b7-7db9-c310-6877-b4f00bcdd886",
     "ts": "2026-12-18T14:37:54.696Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kathleen",
     "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "d16a0b7c-6d97-3ed4-9837-d555a876960b",
-    "ts": "2026-12-17T20:17:03.881Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "692afea2-a474-cea9-4576-63109f0714ee",
-    "ts": "2026-12-17T20:15:53.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "b0785d94-4dd3-2ecf-7dba-732eb87587d2",
-    "ts": "2026-12-17T20:14:32.599Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "bfd6b93c-bd2e-3e5e-c3fb-99bb218df119",
-    "ts": "2026-12-17T20:12:53.900Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Goulet",
-    "title": "Mauvais Sang"
-  },
-  {
-    "id": "2a2dbf56-6ed2-1d61-02fd-f137a66e1bf2",
-    "ts": "2026-12-17T20:12:16.551Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "ca4b3926-b8d0-9886-bf3d-b9087b28bb2e",
-    "ts": "2026-12-17T20:12:00.022Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
   }
 ]
