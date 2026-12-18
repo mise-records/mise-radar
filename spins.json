@@ -1,5 +1,33 @@
 [
   {
+    "id": "7cc89e42-5175-42a0-eb2e-285061e84bee",
+    "ts": "2026-12-18T09:18:58.244Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "4cdc0ff3-478b-2ad8-cbd5-5e9d82e6389e",
+    "ts": "2026-12-18T09:18:53.844Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "becb7ac2-04fe-f388-23e8-4007c14daf7e",
+    "ts": "2026-12-18T09:16:49.686Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "010d9ee2-e69b-f9c1-eecb-15c72e0e289e",
+    "ts": "2026-12-18T09:15:55.978Z",
+    "ch": "attitudefranco",
+    "artists": "Phil Murray",
+    "title": "On reviendra de loin"
+  },
+  {
     "id": "4a6e0909-f55f-c791-e9df-fa58eba32232",
     "ts": "2026-12-18T09:14:26.257Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dobacaracol",
     "title": "Etrange (2004)"
-  },
-  {
-    "id": "874e99ab-1cb1-6fb6-d280-c2b9db485de7",
-    "ts": "2026-12-17T14:45:43.238Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "100a3f48-4806-3feb-73f0-8bf030b4eeac",
-    "ts": "2026-12-17T14:43:18.563Z",
-    "ch": "attitudefranco",
-    "artists": "Yan Riverin",
-    "title": "Nikaui (Nipaiamianan)"
-  },
-  {
-    "id": "c82a3ca1-babb-344d-8e8a-b56992275e6f",
-    "ts": "2026-12-17T14:43:17.519Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "fcc8c0ca-ef72-bc06-6808-63af10d0f0cc",
-    "ts": "2026-12-17T14:42:55.992Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
   }
 ]
