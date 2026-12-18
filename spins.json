@@ -1,5 +1,40 @@
 [
   {
+    "id": "c4c8a105-5cce-a10c-c8ac-39baa713bb76",
+    "ts": "2026-12-18T06:20:14.285Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "46b6d1a1-6492-318b-7560-19214895f398",
+    "ts": "2026-12-18T06:18:46.300Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Phenomenal"
+  },
+  {
+    "id": "258dcc9a-e38f-8582-e333-b4c683522b23",
+    "ts": "2026-12-18T06:17:03.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "abd66c45-a99f-85e7-f7c2-c46ef80a141a",
+    "ts": "2026-12-18T06:17:01.557Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'arc",
+    "title": "Comme les garçons"
+  },
+  {
+    "id": "bcfab8d1-3aa3-bfe6-e453-66f499514901",
+    "ts": "2026-12-18T06:15:04.209Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Le Cortège des Fugitives"
+  },
+  {
     "id": "60077b6c-337f-f23b-ac85-8ce9d7f46137",
     "ts": "2026-12-18T06:14:01.239Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "2Frères",
     "title": "C'est l'heure"
-  },
-  {
-    "id": "a68f9b7e-edfc-49f3-0a99-a01e50f251d8",
-    "ts": "2026-12-17T11:43:00.068Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "4e97aeb0-bba4-7517-33b5-0925d1f46bab",
-    "ts": "2026-12-17T11:41:42.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "0fa290e5-0dbd-c776-b601-aacba732517d",
-    "ts": "2026-12-17T11:40:32.721Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Seulement qu'une aventure (1985)"
-  },
-  {
-    "id": "b6cb0cbd-eee4-2535-b2c4-7ca085f5ef4d",
-    "ts": "2026-12-17T11:40:01.303Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
-  },
-  {
-    "id": "c33a96d4-8c26-0d85-11f3-59064daa5cce",
-    "ts": "2026-12-17T11:37:32.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
   }
 ]
