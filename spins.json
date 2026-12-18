@@ -1,5 +1,33 @@
 [
   {
+    "id": "cb2fe317-ecf5-c9c7-88fe-8d7dc5f6c186",
+    "ts": "2026-12-18T02:42:43.381Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Le stade (de parents milleniaux)"
+  },
+  {
+    "id": "a4011ab9-e355-26b7-43ba-f81ee7300d79",
+    "ts": "2026-12-18T02:41:31.211Z",
+    "ch": "influencefranco",
+    "artists": "Sissi",
+    "title": "La nuit sera longue"
+  },
+  {
+    "id": "345f4f60-28c7-6dc5-1a7b-00f5933aa8f2",
+    "ts": "2026-12-18T02:40:57.935Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Signe (avec Statzz)"
+  },
+  {
+    "id": "d158bbb1-1f18-8168-4cff-14b249243bbe",
+    "ts": "2026-12-18T02:40:55.894Z",
+    "ch": "attitudefranco",
+    "artists": "@siriusxmfranco",
+    "title": "Le Stade de Fredz revu par Kamakazi"
+  },
+  {
     "id": "df5dc888-627c-6f08-8eef-eabb1790460e",
     "ts": "2026-12-18T02:39:19.112Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "ba328e1b-18ae-686d-3ad2-7b04f83abb1b",
-    "ts": "2026-12-17T08:05:54.719Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Replay"
-  },
-  {
-    "id": "53f82bb6-9050-d691-c680-2b8a6adf3503",
-    "ts": "2026-12-17T08:03:55.860Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "5c0d0a08-ec3e-a935-eb23-fd380d416f5b",
-    "ts": "2026-12-17T08:03:37.752Z",
-    "ch": "attitudefranco",
-    "artists": "Maten, Ninan, Ivan Boivin-Flamand, Bryan André et Scott-Pien Picard",
-    "title": "Katak"
-  },
-  {
-    "id": "77673ab7-e14a-4701-c8cd-c9b8e0b5462a",
-    "ts": "2026-12-17T08:03:16.752Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Zaybae"
   }
 ]
