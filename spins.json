@@ -1,5 +1,40 @@
 [
   {
+    "id": "c14a2229-62d7-4e51-3a8c-5dbcd24b5bb1",
+    "ts": "2026-12-18T13:42:31.941Z",
+    "ch": "attitudefranco",
+    "artists": "FUUDGE",
+    "title": "La honte"
+  },
+  {
+    "id": "5b0112a6-b500-cce4-06db-d9d836ad4d68",
+    "ts": "2026-12-18T13:42:23.370Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "105329e9-c5bb-b4e8-5ef4-cfae575981ff",
+    "ts": "2026-12-18T13:40:03.658Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "9a556feb-5961-4a6c-7bb9-186adad5d54e",
+    "ts": "2026-12-18T13:39:35.464Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
+    "id": "6860d286-060a-5a47-a727-926e273b8a8c",
+    "ts": "2026-12-18T13:39:07.594Z",
+    "ch": "attitudefranco",
+    "artists": "Leona",
+    "title": "Canons D'amour"
+  },
+  {
     "id": "5d7f47bb-1836-9a97-0c43-137d3573ad97",
     "ts": "2026-12-18T13:37:34.020Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Scott",
     "title": "Woodstock"
-  },
-  {
-    "id": "759fe8b7-1964-62a5-f4b5-5daaa9630d60",
-    "ts": "2026-12-17T19:16:22.255Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "6aaa1631-b5ff-b2ec-9798-6a7d22174b44",
-    "ts": "2026-12-17T19:15:01.856Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeine",
-    "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "fc4ad15a-c0f6-8702-c5bc-2d03e614ce0a",
-    "ts": "2026-12-17T19:14:22.767Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "4acedeed-8b66-3e27-4b27-0fe18d0061f6",
-    "ts": "2026-12-17T19:10:46.038Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "98668d6f-e396-6cbd-86f5-2a30b6e44263",
-    "ts": "2026-12-17T19:09:46.859Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
