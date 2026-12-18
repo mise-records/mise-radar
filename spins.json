@@ -1,5 +1,33 @@
 [
   {
+    "id": "304ce459-c337-f7f1-dfd0-4163bf321dcc",
+    "ts": "2026-12-17T23:58:35.412Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "bcfad0f7-63c9-6b26-3d4c-689b8f5b8123",
+    "ts": "2026-12-17T23:56:07.141Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "1220d2cd-b6c0-58ed-0c36-04663b6baa07",
+    "ts": "2026-12-17T23:55:49.486Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "1f8a9eda-8aa5-b47a-67bb-c6dddb1941ae",
+    "ts": "2026-12-17T23:55:35.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Bocan",
+    "title": "Paradoxale (1988)"
+  },
+  {
     "id": "8c6248f2-263a-8ba6-fbc5-dcf2aac5dbe2",
     "ts": "2026-12-17T23:53:40.393Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stephen Faulkner",
     "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "0b9b4392-db07-79ab-d191-eb0e495e5728",
-    "ts": "2026-12-17T05:23:28.642Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "b47f7a06-13e9-0930-b6f6-9a9b29590e80",
-    "ts": "2026-12-17T05:21:54.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Le Nombre",
-    "title": "Laissez venir a moi les grandes brunes (2002)"
-  },
-  {
-    "id": "e40070c8-1973-b314-be96-ba4a22ea6496",
-    "ts": "2026-12-17T05:21:50.664Z",
-    "ch": "attitudefranco",
-    "artists": "Les Vautours",
-    "title": "Parechoc"
-  },
-  {
-    "id": "425961ea-5e71-5eb6-2ca8-6018c6b50325",
-    "ts": "2026-12-17T05:21:24.691Z",
-    "ch": "influencefranco",
-    "artists": "Racasse, KNLO",
-    "title": "La vie d'reve"
   }
 ]
