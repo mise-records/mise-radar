@@ -1,5 +1,47 @@
 [
   {
+    "id": "7f3d0efc-6f93-4ca1-a72b-1996125fe2e2",
+    "ts": "2026-12-18T12:59:39.845Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Noel a l'annee longue"
+  },
+  {
+    "id": "03663dc9-0065-2780-6e18-093c4337614b",
+    "ts": "2026-12-18T12:59:27.246Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "2c2c17f8-608e-91bf-45bd-6ee62d1a5b75",
+    "ts": "2026-12-18T12:58:13.532Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "4a1215c4-e91c-7115-ddf4-a5f9b5529fd6",
+    "ts": "2026-12-18T12:56:37.810Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "aae63445-6037-6946-0021-28b73521dc18",
+    "ts": "2026-12-18T12:56:27.852Z",
+    "ch": "influencefranco",
+    "artists": "ROSEMIKA",
+    "title": "Brisé"
+  },
+  {
+    "id": "ef575d7f-6fc4-35bf-3978-ef13415e94ff",
+    "ts": "2026-12-18T12:56:05.208Z",
+    "ch": "attitudefranco",
+    "artists": "Sluice",
+    "title": "Joyeux Noël (j'veux pas fighter desoir)"
+  },
+  {
     "id": "d1f34067-bede-b317-1a0f-2b32f3d1c697",
     "ts": "2026-12-18T12:53:22.862Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Billie du Page",
     "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "a1e74a8d-f247-f84f-7e0f-0300c788c649",
-    "ts": "2026-12-17T18:26:34.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "68beb464-bca4-607b-a0bd-78d6f3e50d96",
-    "ts": "2026-12-17T18:25:25.648Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
-  },
-  {
-    "id": "352ab4e0-e211-9495-0b2f-7ded93e143a9",
-    "ts": "2026-12-17T18:25:22.158Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "b7917738-f8fb-6475-0a47-b3c355d6d134",
-    "ts": "2026-12-17T18:24:09.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le columbarium (2004)"
-  },
-  {
-    "id": "90a14cac-1001-d92e-0ce0-734700354ae2",
-    "ts": "2026-12-17T18:21:37.692Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "8f598601-135a-377e-87c3-7fd9dfd67cc6",
-    "ts": "2026-12-17T18:21:27.017Z",
-    "ch": "attitudefranco",
-    "artists": "Mantisse",
-    "title": "Le nom d'un chien"
   }
 ]
