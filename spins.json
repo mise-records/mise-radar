@@ -1,5 +1,61 @@
 [
   {
+    "id": "fed9d5a9-e4ab-3bc5-0db1-29f0b62f65eb",
+    "ts": "2026-12-18T09:35:06.793Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "12082143-e5ce-331d-7263-6a4e0a4d5616",
+    "ts": "2026-12-18T09:34:23.265Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "d3ddabe8-d19a-e626-58fa-c8533d85e2e5",
+    "ts": "2026-12-18T09:33:27.263Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "a3819b4b-5604-21a5-9799-c0019d30b5d2",
+    "ts": "2026-12-18T09:32:55.755Z",
+    "ch": "attitudefranco",
+    "artists": "Les Bel-Canto",
+    "title": "Nous marcherons dans la neige (1967)"
+  },
+  {
+    "id": "7e7e249c-29ee-005e-d94e-03c2f99efbfc",
+    "ts": "2026-12-18T09:31:23.167Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "162ea04b-e6a0-a0d3-906f-dccb1e0eaad1",
+    "ts": "2026-12-18T09:31:06.059Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "Tout le monde a ses raisons"
+  },
+  {
+    "id": "9cb336af-35ce-03ef-8dc6-5899cb9d9b59",
+    "ts": "2026-12-18T09:30:34.606Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "8be86b74-8756-9558-55ae-dbb61568ad8b",
+    "ts": "2026-12-18T09:29:18.483Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
     "id": "49e5cac4-dcd6-d4cd-31d5-610bf3d69513",
     "ts": "2026-12-18T09:26:44.964Z",
     "ch": "attitudefranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jace",
     "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "9354d8b5-4fa5-f3d7-6dbc-dfcae36d7d3a",
-    "ts": "2026-12-17T15:03:29.536Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "569d5d08-6fb8-57e9-95f5-8a2e6e6faeb1",
-    "ts": "2026-12-17T15:01:21.352Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
-  },
-  {
-    "id": "233852dd-1cb5-295d-f840-f96a47e4e0a7",
-    "ts": "2026-12-17T15:00:12.622Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
-  },
-  {
-    "id": "7086f4bc-b0fa-6a88-134d-cca741bef0bb",
-    "ts": "2026-12-17T14:59:54.787Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "1b4a0c56-d88a-13ea-07ab-75d735d3b331",
-    "ts": "2026-12-17T14:57:59.880Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine Durand",
-    "title": "Quelque chose de beau"
-  },
-  {
-    "id": "bdbf4498-f254-3cf7-523c-f22d228daefb",
-    "ts": "2026-12-17T14:57:32.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Jay Scott",
-    "title": "Broken"
-  },
-  {
-    "id": "dbb68751-8b1f-4f49-54ab-3a7cc7abebd1",
-    "ts": "2026-12-17T14:57:14.080Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Trop tard"
-  },
-  {
-    "id": "34d0a561-7d4f-9851-f0d2-c4b672eedb4e",
-    "ts": "2026-12-17T14:54:58.305Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
   }
 ]
