@@ -1,5 +1,12 @@
 [
   {
+    "id": "34a36e19-e6b7-738e-4fb2-b118a5c92ad1",
+    "ts": "2026-12-18T19:07:52.659Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
     "id": "51ebbfb7-2048-3759-43b7-689a488f1dfa",
     "ts": "2026-12-18T19:06:35.738Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mc12",
     "title": "C'est la vie"
-  },
-  {
-    "id": "1aafd15c-887d-afaa-f79f-e1b81754dd4d",
-    "ts": "2026-12-18T00:48:16.905Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
   }
 ]
