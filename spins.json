@@ -1,5 +1,26 @@
 [
   {
+    "id": "42c4c3ab-693c-81c8-c98a-bae47edabdde",
+    "ts": "2026-12-18T04:02:53.837Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Le soleil a son zenith"
+  },
+  {
+    "id": "c1cd0f2c-8658-9432-5e4d-405868579e27",
+    "ts": "2026-12-18T04:01:31.277Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "c2593b47-91ca-1421-55c8-0a1128786817",
+    "ts": "2026-12-18T04:01:11.144Z",
+    "ch": "influencefranco",
+    "artists": "Nibi704",
+    "title": "Pas la peine"
+  },
+  {
     "id": "fbb373d1-d160-7fc4-171b-45d12a00047a",
     "ts": "2026-12-18T03:59:23.724Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roger Whittaker",
     "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "486b7a69-ad22-4713-e117-441f0966656a",
-    "ts": "2026-12-17T09:29:18.484Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Entre nous"
-  },
-  {
-    "id": "5b15814a-f863-ee63-50a2-0e65efba6a29",
-    "ts": "2026-12-17T09:27:14.543Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Dery",
-    "title": "Le monde est rendu peace"
-  },
-  {
-    "id": "b11e6426-fd5d-447e-3684-af01e083fb09",
-    "ts": "2026-12-17T09:26:24.841Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
