@@ -1,5 +1,47 @@
 [
   {
+    "id": "bf810da2-744c-4c75-aced-591ffa354820",
+    "ts": "2026-12-18T17:19:31.616Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "c41ccc7a-f0db-9e37-baad-c51613972288",
+    "ts": "2026-12-18T17:18:40.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Muriel Dacq",
+    "title": "Tropique (1985)"
+  },
+  {
+    "id": "87cc0abf-bfd3-b885-092a-0dc40e4cdbea",
+    "ts": "2026-12-18T17:17:25.608Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
+    "id": "56d1cb4d-20c0-4f0f-b1f6-ddbf7e0cb46d",
+    "ts": "2026-12-18T17:16:16.838Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "b70d470f-2188-e704-1205-8f10dd885982",
+    "ts": "2026-12-18T17:14:39.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "ce2b38b7-3b77-cc02-a2cd-9f179e2464ff",
+    "ts": "2026-12-18T17:13:52.787Z",
+    "ch": "influencefranco",
+    "artists": "Less",
+    "title": "Chaque fois"
+  },
+  {
     "id": "01f220a0-8742-1378-d6f9-e3d6cb398480",
     "ts": "2026-12-18T17:12:54.709Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "09f71439-e06b-7c4a-acd6-3c9bab42d7f0",
-    "ts": "2026-12-17T22:55:33.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "05a0d5df-0e95-923c-50e7-860e387fe2af",
-    "ts": "2026-12-17T22:55:20.113Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "F*ck You"
-  },
-  {
-    "id": "74a4a46f-d187-f49a-7c93-1504e5fd87c6",
-    "ts": "2026-12-17T22:54:11.866Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "1c9caca2-cb4b-82e9-e9bb-a250af5f6402",
-    "ts": "2026-12-17T22:50:49.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "e11d6ba7-c1d6-f736-4102-b51052bbd6f2",
-    "ts": "2026-12-17T22:50:45.853Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
-  },
-  {
-    "id": "6ebe1edb-8353-1391-f8a3-95b739e37ab2",
-    "ts": "2026-12-17T22:50:22.736Z",
-    "ch": "influencefranco",
-    "artists": "Phono",
-    "title": "Point De Mire (feat. Joly)"
   }
 ]
