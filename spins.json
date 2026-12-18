@@ -1,5 +1,33 @@
 [
   {
+    "id": "a36cb805-99a7-6e15-7628-b9bc893cfb05",
+    "ts": "2026-12-18T00:58:00.347Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "d4aee3a6-4c3a-ed49-abc5-62345fa7a6bc",
+    "ts": "2026-12-18T00:57:58.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "6d472a23-8cf4-c69d-28b9-0caee6637152",
+    "ts": "2026-12-18T00:57:45.052Z",
+    "ch": "influencefranco",
+    "artists": "Clay Scott",
+    "title": "Faut qu'on s'parle (Ft. Le.Panda)"
+  },
+  {
+    "id": "e1304548-b0eb-d97f-3999-b78156797e22",
+    "ts": "2026-12-18T00:55:59.597Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbé",
+    "title": "Eczéma"
+  },
+  {
     "id": "fc2a26c1-92f0-9a63-2cd6-18e6220d4e92",
     "ts": "2026-12-18T00:54:34.878Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "WD-40",
     "title": "La mer des tourments"
-  },
-  {
-    "id": "20620892-b2de-3b23-374f-02159f341e6c",
-    "ts": "2026-12-17T06:21:32.472Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "3a93d10d-62eb-52bb-f1cd-6410e519e8fa",
-    "ts": "2026-12-17T06:20:16.511Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Le bon choix"
-  },
-  {
-    "id": "ae837a8f-3459-59af-204c-1b3ea7ffcef5",
-    "ts": "2026-12-17T06:19:40.739Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "Mourir j’aime trop ca"
-  },
-  {
-    "id": "a6c922be-4b87-7ad5-bdb9-a3c2a74c3f42",
-    "ts": "2026-12-17T06:19:14.394Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
   }
 ]
