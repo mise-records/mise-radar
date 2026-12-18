@@ -1,5 +1,26 @@
 [
   {
+    "id": "2c1a5d1d-75c9-cc81-97ad-6dee312bda0f",
+    "ts": "2026-12-18T11:17:15.687Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "c4c0490a-4d07-da86-ce7e-444bcf9f4442",
+    "ts": "2026-12-18T11:16:49.967Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "69d742c6-dd02-ac99-e0c5-2c09f2dd0b8f",
+    "ts": "2026-12-18T11:16:23.454Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
     "id": "21768bef-cc95-819c-47e3-282de936892d",
     "ts": "2026-12-18T11:14:40.620Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nino Ferrer",
     "title": "Le sud (1975)"
-  },
-  {
-    "id": "b252d534-c0f5-5bb9-dc2f-3de55f87aa97",
-    "ts": "2026-12-17T16:41:40.325Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "96eea56b-e570-38a2-2c83-e9c7eaa2779b",
-    "ts": "2026-12-17T16:41:40.179Z",
-    "ch": "attitudefranco",
-    "artists": "Johnny Hallyday",
-    "title": "Noel interdit"
-  },
-  {
-    "id": "934953f4-f9cb-eef2-5c87-85b2c97dd5f5",
-    "ts": "2026-12-17T16:40:08.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
   }
 ]
