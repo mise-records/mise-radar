@@ -1,5 +1,40 @@
 [
   {
+    "id": "3ba8294d-6a56-65bf-ceef-7cd0509eb36d",
+    "ts": "2026-12-18T22:04:54.697Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
+    "id": "1c0cc5b3-81e1-ad84-eebc-596e017c4595",
+    "ts": "2026-12-18T22:03:57.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
+    "id": "868be1ca-97ea-f075-5414-611614e5850d",
+    "ts": "2026-12-18T22:02:49.630Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "44e3057e-c3c1-a1e8-610a-a271ce3d5dda",
+    "ts": "2026-12-18T21:59:59.111Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "10dade6b-ad70-8046-7db8-f424fc4a581d",
+    "ts": "2026-12-18T21:59:47.430Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
     "id": "9a747901-7160-d190-7d89-cfd8135e5f5c",
     "ts": "2026-12-18T21:59:26.878Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ivoo",
     "title": "Charnel"
-  },
-  {
-    "id": "b368e8a3-5e2f-86b7-c690-461cf5f0b1f8",
-    "ts": "2026-12-18T03:40:59.496Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "4199c2a6-8e38-79eb-9258-7bf41de109f7",
-    "ts": "2026-12-18T03:40:09.161Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "La belle et la bete"
-  },
-  {
-    "id": "dbe672fa-7e2b-28c1-6fe1-2da24d9396e7",
-    "ts": "2026-12-18T03:39:13.393Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Ciel (avec Alicia Moffet)"
-  },
-  {
-    "id": "608fc5ff-4149-e7d4-6624-dd37c358d2d9",
-    "ts": "2026-12-18T03:37:14.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "e1249ad9-0671-f4c5-d185-97f6dcbbcc8e",
-    "ts": "2026-12-18T03:36:38.478Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
   }
 ]
