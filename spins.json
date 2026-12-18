@@ -1,5 +1,47 @@
 [
   {
+    "id": "ecd3dc97-cd65-c6b3-5dd8-c48527d99f6f",
+    "ts": "2026-12-18T06:10:17.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
+    "id": "bb40ae8b-9df5-5ae0-efeb-1dfa58eea48f",
+    "ts": "2026-12-18T06:10:01.297Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "6967afec-8bda-7729-9fe1-a11b7fb642f6",
+    "ts": "2026-12-18T06:08:02.303Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "'tit Verrat (1985)"
+  },
+  {
+    "id": "9b316787-a784-c240-3b1a-f7811ada57e9",
+    "ts": "2026-12-18T06:07:51.248Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Bye Bye"
+  },
+  {
+    "id": "16b840ea-88fa-7725-35af-adc0e95e2695",
+    "ts": "2026-12-18T06:06:58.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "fda85a48-51fe-de15-f678-8f96b67b94fa",
+    "ts": "2026-12-18T06:04:27.646Z",
+    "ch": "influencefranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1980)"
+  },
+  {
     "id": "1a11afd8-6b48-d83b-309c-f41fc8b89044",
     "ts": "2026-12-18T06:04:17.882Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Bottine Souriante",
     "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "4074c338-4e37-a8a4-b014-8b0949148b65",
-    "ts": "2026-12-17T11:33:16.487Z",
-    "ch": "influencefranco",
-    "artists": "Bibi Club",
-    "title": "La Nuit"
-  },
-  {
-    "id": "a01540bf-f61c-8fe3-763c-2a818ae77983",
-    "ts": "2026-12-17T11:31:02.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
-  },
-  {
-    "id": "90ba7287-d95a-9607-19ad-bc14be27c745",
-    "ts": "2026-12-17T11:30:49.588Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "f8514f9f-6ce4-e0a6-7de6-052f3a4cd948",
-    "ts": "2026-12-17T11:30:17.546Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Blouin",
-    "title": "Le temps de la grippe"
-  },
-  {
-    "id": "369de5ff-ee75-863b-2b13-db552135b38f",
-    "ts": "2026-12-17T11:28:08.367Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "2705b1d2-feaf-160b-b56b-18958d1ee902",
-    "ts": "2026-12-17T11:28:04.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
   }
 ]
