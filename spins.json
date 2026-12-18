@@ -1,5 +1,26 @@
 [
   {
+    "id": "93d5696b-dac0-89bb-c524-4cc9b30b027d",
+    "ts": "2026-12-18T03:13:31.425Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Brel",
+    "title": "Madeleine"
+  },
+  {
+    "id": "964e1009-4749-5075-1782-8ed17b29a8cf",
+    "ts": "2026-12-18T03:10:37.637Z",
+    "ch": "attitudefranco",
+    "artists": "Ellemetue",
+    "title": "J'aime ta photo"
+  },
+  {
+    "id": "2ad6e547-d653-ab48-6bc2-71226b32d373",
+    "ts": "2026-12-18T03:09:49.288Z",
+    "ch": "lestubesfranco",
+    "artists": "Andreanne A. Malette",
+    "title": "Fou (2017)"
+  },
+  {
     "id": "6be8a277-cc32-a015-7147-86de22006e7e",
     "ts": "2026-12-18T03:09:23.541Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "97de8773-a0f6-e510-d10f-7bf5bc29f581",
-    "ts": "2026-12-17T08:37:52.731Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "9ff8b5b4-7081-4447-ca99-018a4e53d718",
-    "ts": "2026-12-17T08:36:56.596Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "dfef2c89-0779-c346-bafb-ccdcef7a397f",
-    "ts": "2026-12-17T08:35:59.024Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
   }
 ]
