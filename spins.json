@@ -1,5 +1,19 @@
 [
   {
+    "id": "9ed90db8-4851-48fd-b118-612aa8d4f226",
+    "ts": "2026-12-18T12:12:53.511Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "d0209e9a-d69c-19ed-b315-11ea64fd7093",
+    "ts": "2026-12-18T12:12:50.410Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
     "id": "cad75235-dd43-84cd-9c7b-cf8fe82329ec",
     "ts": "2026-12-18T12:09:53.381Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "oui merci",
     "title": "Sans moi"
-  },
-  {
-    "id": "643ee8a8-beac-1502-5bfa-6396bb2fa580",
-    "ts": "2026-12-17T17:40:44.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "9ae687ae-2b47-8235-846d-9ba0cac65ce2",
-    "ts": "2026-12-17T17:40:42.821Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
