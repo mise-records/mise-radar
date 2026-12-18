@@ -1,5 +1,40 @@
 [
   {
+    "id": "788c85d1-f2a1-2b8a-804a-eec1901150bd",
+    "ts": "2026-12-18T02:28:42.009Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "1600f69e-0230-29cb-ee6e-faf6ec7d775b",
+    "ts": "2026-12-18T02:27:13.469Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "b9eb912f-ec84-e814-deb9-1bbab836a4f3",
+    "ts": "2026-12-18T02:26:25.706Z",
+    "ch": "influencefranco",
+    "artists": "Monastere",
+    "title": "Hey you !"
+  },
+  {
+    "id": "e041fb9b-93d2-4812-97b2-5c0aae52f547",
+    "ts": "2026-12-18T02:25:29.377Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "J'espère encore que quelque part..."
+  },
+  {
+    "id": "8d9a8d18-d619-6540-d51a-c52ddc061682",
+    "ts": "2026-12-18T02:24:27.284Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
     "id": "32d12573-ad00-20b4-dd83-d2ceff802464",
     "ts": "2026-12-18T02:23:09.316Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Melrose",
     "title": "Tout est permis"
-  },
-  {
-    "id": "f455eddf-dfc0-0e48-cb2d-e9d107d747b8",
-    "ts": "2026-12-17T07:50:36.938Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "61b24696-e7de-6a29-de7e-c4dca3b80722",
-    "ts": "2026-12-17T07:49:58.080Z",
-    "ch": "attitudefranco",
-    "artists": "Kanen",
-    "title": "F**k That Shit"
-  },
-  {
-    "id": "dfd9a10d-7848-f9bf-0562-a38a7d9f7a0d",
-    "ts": "2026-12-17T07:47:59.869Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
-  },
-  {
-    "id": "9833069c-fc7c-5b0a-9ceb-8722bb0ad04e",
-    "ts": "2026-12-17T07:46:59.794Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "78f9c96c-1717-a91e-b268-71bcc4416567",
-    "ts": "2026-12-17T07:46:13.318Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
   }
 ]
