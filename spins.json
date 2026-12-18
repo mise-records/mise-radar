@@ -1,5 +1,33 @@
 [
   {
+    "id": "42f4a5b7-6d57-22e1-e3d8-1f4cfa3cd6b3",
+    "ts": "2026-12-18T14:07:39.833Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "b8d423f8-60fc-07c4-ef7f-0480b54003ec",
+    "ts": "2026-12-18T14:06:26.621Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Bohemienne (1995)"
+  },
+  {
+    "id": "81a8c354-1243-3b00-6932-367e05b6d865",
+    "ts": "2026-12-18T14:05:51.865Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Lapointe",
+    "title": "Les menteries (1980)"
+  },
+  {
+    "id": "d4fdaa7f-83fa-d2d1-b932-72d325626378",
+    "ts": "2026-12-18T14:05:23.997Z",
+    "ch": "attitudefranco",
+    "artists": "Bohemienne",
+    "title": "Marjo a propos de"
+  },
+  {
     "id": "16f4f454-20d7-ad21-4432-3e864a6771a5",
     "ts": "2026-12-18T14:03:41.584Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "f61e0913-fe35-e697-ea8f-d608c716759b",
-    "ts": "2026-12-17T19:45:06.006Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "c34503e0-6c83-82df-b147-6869f70934f7",
-    "ts": "2026-12-17T19:42:59.970Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "9fda8cc9-775e-fe32-c80d-68830e082a42",
-    "ts": "2026-12-17T19:42:38.488Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "18e7d001-17ba-277c-c4e1-9d7a29259350",
-    "ts": "2026-12-17T19:42:18.459Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
   }
 ]
