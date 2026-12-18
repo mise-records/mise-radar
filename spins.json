@@ -1,5 +1,26 @@
 [
   {
+    "id": "01f220a0-8742-1378-d6f9-e3d6cb398480",
+    "ts": "2026-12-18T17:12:54.709Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
+    "id": "7cb5a0c7-9483-77dc-6ce7-b8a39960e491",
+    "ts": "2026-12-18T17:10:20.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "c0d1f22f-35f8-a328-d72e-4edb7d40460c",
+    "ts": "2026-12-18T17:10:10.160Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
     "id": "f74c58ac-91a3-1775-8d25-440697a54ca2",
     "ts": "2026-12-18T17:09:32.621Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Phono",
     "title": "Point De Mire (feat. Joly)"
-  },
-  {
-    "id": "54e90917-4fbe-a02f-f50c-86acb64453d6",
-    "ts": "2026-12-17T22:47:58.337Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Isabelle (1990)"
-  },
-  {
-    "id": "0549ef96-08a9-caba-08fd-0ab2ed4773f9",
-    "ts": "2026-12-17T22:47:29.839Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "05a3101b-ba20-dee2-b20d-a2ba87f63555",
-    "ts": "2026-12-17T22:47:07.633Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
   }
 ]
