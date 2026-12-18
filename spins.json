@@ -1,5 +1,40 @@
 [
   {
+    "id": "ab015601-6b9f-5c0f-aa0b-8c5f317c82ec",
+    "ts": "2026-12-18T00:14:56.377Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "5819d6a9-f95e-2bfa-a20b-98115bd06e61",
+    "ts": "2026-12-18T00:14:43.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "267b8347-c3ff-aac7-472c-906dc8a21bfa",
+    "ts": "2026-12-18T00:12:30.151Z",
+    "ch": "attitudefranco",
+    "artists": "Basia Bulat",
+    "title": "Baby (Version francaise)"
+  },
+  {
+    "id": "1bc0f81c-42ae-b58a-c78f-c280f2e73175",
+    "ts": "2026-12-18T00:11:41.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "b1deb03a-4f3e-cfa1-1668-a628cd20ed42",
+    "ts": "2026-12-18T00:10:30.669Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
     "id": "01179aba-f76f-59d3-dbb8-5a85d78437bb",
     "ts": "2026-12-18T00:08:38.753Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zouz",
     "title": "Aureole"
-  },
-  {
-    "id": "d6882b45-a2fd-87a1-2b07-1dc7dc571cd8",
-    "ts": "2026-12-17T05:39:12.447Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "0ea54183-8711-ac5f-809e-29cf67cee150",
-    "ts": "2026-12-17T05:37:42.623Z",
-    "ch": "attitudefranco",
-    "artists": "Bad Skin",
-    "title": "Vive le Quebec"
-  },
-  {
-    "id": "f5823e9a-01d8-b12e-3490-b987a88f3558",
-    "ts": "2026-12-17T05:34:56.319Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "3909b980-7d79-a5a0-652a-728a78b777a2",
-    "ts": "2026-12-17T05:33:40.945Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
-  },
-  {
-    "id": "a582349b-dea1-a6b8-0094-593273c0e850",
-    "ts": "2026-12-17T05:33:30.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
   }
 ]
