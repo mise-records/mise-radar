@@ -1,5 +1,26 @@
 [
   {
+    "id": "f28ac931-8f91-e147-1412-240968dee78b",
+    "ts": "2026-12-18T02:52:19.786Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Danser dans l'ombre"
+  },
+  {
+    "id": "7bc91ce6-1156-b1ba-47c2-0fc0e634394a",
+    "ts": "2026-12-18T02:51:35.233Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "3b55d17e-2bba-4fa2-2ede-ccea42a1b0d5",
+    "ts": "2026-12-18T02:51:25.528Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
     "id": "b8341816-f73a-37c5-ae99-c3c642b45c60",
     "ts": "2026-12-18T02:49:42.034Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mika",
     "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "82704e4c-1f59-d0c4-0645-fe76438c45c8",
-    "ts": "2026-12-17T08:18:05.358Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "876f3e2e-eff3-b38f-f7a1-b0607f147cf1",
-    "ts": "2026-12-17T08:17:12.015Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "30529f26-3586-63f4-949c-0c50cac7fe60",
-    "ts": "2026-12-17T08:15:10.592Z",
-    "ch": "influencefranco",
-    "artists": "D-Track, Sam Faye & Caro Dupont",
-    "title": "Good Times"
   }
 ]
