@@ -1,5 +1,47 @@
 [
   {
+    "id": "369ac224-7d3f-ad2c-6951-99adabf2c7c2",
+    "ts": "2026-12-18T11:33:52.764Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "8cbc6ce3-a989-cc77-b438-5d469db6a885",
+    "ts": "2026-12-18T11:33:43.660Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "05c5d3d7-8866-a713-f6bf-94a2ad803be1",
+    "ts": "2026-12-18T11:33:16.436Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema, Rose Perron",
+    "title": "Tarot"
+  },
+  {
+    "id": "deb4dd60-5a8a-e320-b899-23de5f7f9416",
+    "ts": "2026-12-18T11:30:41.740Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "590d6b76-52f1-bb1f-f38b-011034afb272",
+    "ts": "2026-12-18T11:30:38.419Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Chanson pour Odile"
+  },
+  {
+    "id": "f681c65a-6b0e-4544-7e80-abc87b0feaaf",
+    "ts": "2026-12-18T11:30:01.078Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Bocan",
+    "title": "Ces femmes voilees (1988)"
+  },
+  {
     "id": "beced7c2-5eea-3f9f-c589-d0ba40b224b9",
     "ts": "2026-12-18T11:27:52.689Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Tricot Machine",
     "title": "L'ours (2007)"
-  },
-  {
-    "id": "b400f8a2-2b06-85bf-3eb5-429b47ee8849",
-    "ts": "2026-12-17T17:01:06.627Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "e790726c-3f29-c99d-2dac-9d09b375b732",
-    "ts": "2026-12-17T17:00:38.631Z",
-    "ch": "attitudefranco",
-    "artists": "Statzz & Erika Rollin",
-    "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "de9e8ca1-b6c1-2dfc-abe5-66b176e7753d",
-    "ts": "2026-12-17T16:58:40.556Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "09e2ef77-39de-34d2-87dd-edd57b49e684",
-    "ts": "2026-12-17T16:57:51.640Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "f2c86419-31d2-465d-a83f-ed9d04931d67",
-    "ts": "2026-12-17T16:57:42.774Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "e2157bb2-16c5-23ab-f728-57930c929ad2",
-    "ts": "2026-12-17T16:55:30.098Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
   }
 ]
