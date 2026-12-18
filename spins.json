@@ -1,5 +1,47 @@
 [
   {
+    "id": "65546d67-dedd-4b4a-962e-793e658782e3",
+    "ts": "2026-12-18T05:19:11.993Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "R.B."
+  },
+  {
+    "id": "ea3a7c2d-b8d0-ce82-bd37-b56b7582cd7c",
+    "ts": "2026-12-18T05:18:41.676Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "f3fa1af0-5109-4f5f-e861-5017b7709734",
+    "ts": "2026-12-18T05:17:17.502Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "663b605e-4905-675c-1183-0eaaaf529fa4",
+    "ts": "2026-12-18T05:15:46.471Z",
+    "ch": "attitudefranco",
+    "artists": "Les Batards",
+    "title": "Ramene moi"
+  },
+  {
+    "id": "10c63dc4-ad31-1aeb-f635-6be3ce33d99b",
+    "ts": "2026-12-18T05:15:19.044Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Dis-moi que tu m'aimes (2011)"
+  },
+  {
+    "id": "fb8b37d3-23b8-098e-0835-c13c9f06b69e",
+    "ts": "2026-12-18T05:14:57.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "The frog song (1976)"
+  },
+  {
     "id": "d1adbd30-6f8c-8964-5f77-07d1bfe8bf2f",
     "ts": "2026-12-18T05:13:20.862Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Romance"
-  },
-  {
-    "id": "77c2cff6-f3dd-7840-fa33-2705fd850839",
-    "ts": "2026-12-17T10:44:14.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "680267ab-6997-55fd-5798-066302ab29bb",
-    "ts": "2026-12-17T10:42:34.635Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Laniel",
-    "title": "Bonbons et chocolats"
-  },
-  {
-    "id": "bbfff604-0073-af48-c26d-696670151aeb",
-    "ts": "2026-12-17T10:41:09.863Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "5247f24f-11c1-e42f-9085-26a2b04b4851",
-    "ts": "2026-12-17T10:40:32.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Comment j'pourrais te l'dire (2000)"
-  },
-  {
-    "id": "4b3a7723-c1f4-b22d-91ef-6b825bea6750",
-    "ts": "2026-12-17T10:40:01.494Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "82f778a0-ff5a-6ca3-670a-aa680ff19d9d",
-    "ts": "2026-12-17T10:37:55.125Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre-Herve Goulet",
-    "title": "Tout le temps dans les bars"
   }
 ]
