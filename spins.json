@@ -1,5 +1,47 @@
 [
   {
+    "id": "06c9b8bf-83b7-f334-97a1-1df58a583165",
+    "ts": "2026-12-18T16:14:32.069Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "bc767269-6962-6c2f-6ded-523fda64ee4e",
+    "ts": "2026-12-18T16:13:40.875Z",
+    "ch": "attitudefranco",
+    "artists": "Donald Lautrec",
+    "title": "Manon vient danser le ska (1964)"
+  },
+  {
+    "id": "0d45eb92-0a1c-3105-3c41-da1795496cc1",
+    "ts": "2026-12-18T16:13:05.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Dan Bigras",
+    "title": "Tue-Moi (1992)"
+  },
+  {
+    "id": "0ac541f3-0f97-e1cf-7c66-5ca0612d38ab",
+    "ts": "2026-12-18T16:11:17.300Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "f71e6722-76c2-054b-b2c0-c7a457d5fb01",
+    "ts": "2026-12-18T16:10:25.061Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "c25814ea-c519-af35-4dc3-8425437a4447",
+    "ts": "2026-12-18T16:09:24.806Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
     "id": "42220001-81a2-3a39-1a01-919ad71d37d8",
     "ts": "2026-12-18T16:08:21.814Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roch Voisine",
     "title": "Helene (1989)"
-  },
-  {
-    "id": "d15741b9-218e-10ce-2d78-b05c2b4cc67b",
-    "ts": "2026-12-17T21:51:37.100Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "c0a8266e-cd5b-0f0a-e8c5-345e8ace4e73",
-    "ts": "2026-12-17T21:48:33.549Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "3a9db7e3-c861-1051-3f0e-1d8ee2f2e8dd",
-    "ts": "2026-12-17T21:48:30.512Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "28929ec5-f37f-b7ef-bf6e-0a4ef6fd74ce",
-    "ts": "2026-12-17T21:47:30.120Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "ba0ce13a-d3be-e1c1-43e6-64fd6d5d3dd9",
-    "ts": "2026-12-17T21:44:40.727Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "11446c78-f933-5ea2-b62d-a6420f1d3e31",
-    "ts": "2026-12-17T21:44:36.926Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
   }
 ]
