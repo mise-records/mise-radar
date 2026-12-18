@@ -1,5 +1,19 @@
 [
   {
+    "id": "de92f921-ec16-9c44-7fc6-5f3f870429cc",
+    "ts": "2026-12-18T07:47:42.051Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "a9854a87-8d85-bb6d-9a37-f89ee2bb85f6",
+    "ts": "2026-12-18T07:46:22.374Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
     "id": "e6064d3a-dd3f-163e-aa21-dbf381258a9e",
     "ts": "2026-12-18T07:44:39.375Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chantal Renaud",
     "title": "Plattsburgh Drive-In Blues (1969)"
-  },
-  {
-    "id": "952a6824-ae35-7bc8-ef46-7616ae417e07",
-    "ts": "2026-12-17T13:14:00.819Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "cbdef10c-0bcd-4694-c7f7-a9dffdae46d4",
-    "ts": "2026-12-17T13:11:48.733Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
   }
 ]
