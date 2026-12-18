@@ -1,5 +1,26 @@
 [
   {
+    "id": "5a0caa96-a326-03c7-3c46-e5224c897e14",
+    "ts": "2026-12-18T23:03:01.495Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "b5701c4c-1b01-688a-7981-82ee1ceff701",
+    "ts": "2026-12-18T23:02:02.735Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "52c6f56c-f934-1dbf-b369-bbfe6db12e6c",
+    "ts": "2026-12-18T23:00:30.498Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
     "id": "9346a458-9baf-b1b1-d256-4383a56d373c",
     "ts": "2026-12-18T22:58:19.410Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "L'Amour a la plage (1986)"
-  },
-  {
-    "id": "7367208a-dfa9-00fe-7a66-50ce20e970fe",
-    "ts": "2026-12-18T04:38:30.097Z",
-    "ch": "influencefranco",
-    "artists": "Manu Militari",
-    "title": "Tout est dit"
-  },
-  {
-    "id": "fdd609c2-9948-4117-65c2-06010b8f8e4a",
-    "ts": "2026-12-18T04:38:09.606Z",
-    "ch": "attitudefranco",
-    "artists": "Je Lalune",
-    "title": "Reste la"
-  },
-  {
-    "id": "65f6d3be-8521-3fcf-c736-2812ec27c53a",
-    "ts": "2026-12-18T04:36:03.628Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
   }
 ]
