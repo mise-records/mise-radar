@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5a2cfdb-285c-e589-caa0-baa588cf1921",
+    "ts": "2026-12-19T22:23:43.075Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "d81f164c-1963-d073-0f4a-0d46564083db",
+    "ts": "2026-12-19T22:23:04.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Rock pour un gars d'bicyc' (1973)"
+  },
+  {
+    "id": "8fafe16e-e50a-5e6c-9563-71916edb6b17",
+    "ts": "2026-12-19T22:22:40.880Z",
+    "ch": "attitudefranco",
+    "artists": "Donald Lautrec",
+    "title": "Loin dans ma campagne (1965)"
+  },
+  {
     "id": "511f0d0e-073e-d97f-aa1d-7038d79e407f",
     "ts": "2026-12-19T22:20:43.009Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "7e26f04c-84ae-dd3c-cc2f-0bdecde20cc8",
-    "ts": "2026-12-19T03:54:57.850Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "Monte Mes Gardes [feat. F. D'Amour]"
-  },
-  {
-    "id": "02946e19-5d16-5446-143f-9b6d47229212",
-    "ts": "2026-12-19T03:52:13.542Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "5a6963d5-cd22-62e3-a949-afd93458179d",
-    "ts": "2026-12-19T03:51:50.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
