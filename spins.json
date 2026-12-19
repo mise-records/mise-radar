@@ -1,5 +1,47 @@
 [
   {
+    "id": "ba6688b8-79dc-5c3a-8b4b-0142dc139ebc",
+    "ts": "2026-12-19T04:03:58.405Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "5a92d63b-7d1e-8c18-f165-244562925f5f",
+    "ts": "2026-12-19T04:02:41.911Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "d51ce87e-981f-53c9-8722-8826892abcd1",
+    "ts": "2026-12-19T04:02:05.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "cf488b91-ef44-1578-3efe-039a10e0ca92",
+    "ts": "2026-12-19T04:01:38.808Z",
+    "ch": "influencefranco",
+    "artists": "D-Track et Kalibre",
+    "title": "Pouce sur les frontières"
+  },
+  {
+    "id": "4e9a63f5-9698-26e5-d954-c00a1c5f52a4",
+    "ts": "2026-12-19T03:59:16.822Z",
+    "ch": "influencefranco",
+    "artists": "Sensei H",
+    "title": "Derniere lune"
+  },
+  {
+    "id": "a0b97e4f-9c13-0e6e-ed18-07c258e95474",
+    "ts": "2026-12-19T03:59:16.658Z",
+    "ch": "attitudefranco",
+    "artists": "Izzo Blues Coalition",
+    "title": "Encore et encore (Radio)"
+  },
+  {
     "id": "7c3884d4-d27b-021b-463f-1ad0cfc3fa23",
     "ts": "2026-12-19T03:56:01.074Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Connaisseur",
     "title": "A Montreal"
-  },
-  {
-    "id": "39086add-47d5-76fa-d0bf-bd831d5e290f",
-    "ts": "2026-12-18T08:54:03.235Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
-  },
-  {
-    "id": "cfadb11c-7d8e-3535-6260-6d1a9e5a9006",
-    "ts": "2026-12-18T08:52:53.480Z",
-    "ch": "influencefranco",
-    "artists": "Plame OKT",
-    "title": "RAISONS"
-  },
-  {
-    "id": "b68c8e4d-8147-7008-a808-7b657aa548fe",
-    "ts": "2026-12-18T08:50:39.738Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "bdef91ad-0b5e-7a84-9d7b-1b0ee2b31dfd",
-    "ts": "2026-12-18T08:50:18.053Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Les etoiles"
-  },
-  {
-    "id": "88e654f0-12f1-6e61-052e-fc3a1fc98b07",
-    "ts": "2026-12-18T08:50:09.725Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "544e2f6f-89dd-66fb-2559-b4524a189837",
-    "ts": "2026-12-18T08:47:46.977Z",
-    "ch": "lestubesfranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
   }
 ]
