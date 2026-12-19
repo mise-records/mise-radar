@@ -1,5 +1,47 @@
 [
   {
+    "id": "39aa72a4-345a-3fa6-89d0-e0c2dc1bf38c",
+    "ts": "2026-12-19T22:38:42.969Z",
+    "ch": "influencefranco",
+    "artists": "Glass Tiger & Brigitte Boisjoli",
+    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
+  },
+  {
+    "id": "8458eada-0355-e3aa-0f94-deeb4619b534",
+    "ts": "2026-12-19T22:38:12.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
+    "id": "e274b4ee-5037-a539-eb27-3f3bd06fb6fc",
+    "ts": "2026-12-19T22:38:06.105Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "d77dc5dd-190e-dce6-0842-f9ba8aec5962",
+    "ts": "2026-12-19T22:35:03.920Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Bélanger",
+    "title": "Pour le réveillon"
+  },
+  {
+    "id": "aa41607b-fd34-4276-b72d-b7f98b106f5b",
+    "ts": "2026-12-19T22:34:46.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "3cb6c9f6-1d1f-bba1-c56f-762cf1d57966",
+    "ts": "2026-12-19T22:34:25.315Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
     "id": "88255dcd-58ad-9238-9c61-d296923786a9",
     "ts": "2026-12-19T22:31:01.221Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "ae5d854c-82d3-73e6-73f9-552b60eedf78",
-    "ts": "2026-12-19T04:08:44.496Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "5be16309-9514-e737-b9c5-acedf4a50f91",
-    "ts": "2026-12-19T04:06:23.903Z",
-    "ch": "attitudefranco",
-    "artists": "Ian Kelly",
-    "title": "Noel sur Terre"
-  },
-  {
-    "id": "df536631-196d-5bf2-2081-3d0e7145840b",
-    "ts": "2026-12-19T04:05:44.093Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
-  },
-  {
-    "id": "0549153f-16f6-6fcd-56bc-c96c363f0e27",
-    "ts": "2026-12-19T04:05:34.282Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "ba6688b8-79dc-5c3a-8b4b-0142dc139ebc",
-    "ts": "2026-12-19T04:03:58.405Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "5a92d63b-7d1e-8c18-f165-244562925f5f",
-    "ts": "2026-12-19T04:02:41.911Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
