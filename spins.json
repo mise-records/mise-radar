@@ -1,5 +1,26 @@
 [
   {
+    "id": "f8ababdf-8580-7832-8473-543c705b375a",
+    "ts": "2026-12-19T11:18:11.297Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "942b2c0c-36aa-2712-91dd-eeb4772aa7c7",
+    "ts": "2026-12-19T11:16:45.112Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "3062f854-aef4-d221-52dd-9d92370f4299",
+    "ts": "2026-12-19T11:15:05.067Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Tell",
+    "title": "Si j'etais un homme (1980)"
+  },
+  {
     "id": "e3573518-029c-331e-dc81-f1235ec35571",
     "ts": "2026-12-19T11:13:38.389Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Femme",
     "title": "Cool Colorado"
-  },
-  {
-    "id": "5cf6c1b5-9b76-f2a1-fcd1-86e8aa932c7f",
-    "ts": "2026-12-18T15:59:20.472Z",
-    "ch": "influencefranco",
-    "artists": "Colin Léo",
-    "title": "Tout ce qui depasse"
-  },
-  {
-    "id": "f521ffd5-3f98-365a-2950-ca5644c376c2",
-    "ts": "2026-12-18T15:57:36.654Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "536ffa40-c457-d1d1-40ee-cf32bdd8dd7b",
-    "ts": "2026-12-18T15:56:12.978Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
