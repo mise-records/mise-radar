@@ -1,5 +1,40 @@
 [
   {
+    "id": "c499e663-21f0-3d0c-cedc-27c84614ebc2",
+    "ts": "2026-12-19T12:18:02.068Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "8b593261-c2fa-f2f1-532a-a6803e999d52",
+    "ts": "2026-12-19T12:17:43.046Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "eb6fb914-bb6a-34f9-dc7a-3069e5d7d572",
+    "ts": "2026-12-19T12:17:00.116Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "7b270bc1-d8b7-68fc-2bf2-cdf264fa6243",
+    "ts": "2026-12-19T12:15:36.780Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Ou je m'en vais"
+  },
+  {
+    "id": "f50a0173-74c7-9e70-bb5c-b42aec04f72a",
+    "ts": "2026-12-19T12:15:21.867Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
     "id": "1629114f-3642-3bea-fa7c-dde75d6ebc5f",
     "ts": "2026-12-19T12:13:05.211Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "731005ee-4227-85d6-d504-b0fdc9e59cb7",
-    "ts": "2026-12-18T16:59:12.810Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "99cd6b79-a9b6-9407-89fd-5eb00166ceeb",
-    "ts": "2026-12-18T16:58:43.904Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il y a tant a faire (2016)"
-  },
-  {
-    "id": "7698899e-f197-e3a8-7dd3-9a081410ef6a",
-    "ts": "2026-12-18T16:56:32.538Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "e5576b09-d74b-e579-e780-d54e28a289cf",
-    "ts": "2026-12-18T16:56:02.271Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "20485702-c59c-90cd-575b-e7bc04b68ea0",
-    "ts": "2026-12-18T16:55:41.008Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
   }
 ]
