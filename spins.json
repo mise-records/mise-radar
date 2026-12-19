@@ -1,5 +1,26 @@
 [
   {
+    "id": "f59139cd-f80f-38b2-305c-54bec2748e72",
+    "ts": "2026-12-19T01:43:44.798Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "L'insouciance des derniers jours d'ete"
+  },
+  {
+    "id": "86a2e22c-92b4-9040-a047-3ba26f818720",
+    "ts": "2026-12-19T01:41:44.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "7178342d-ea9e-047a-e260-bd4d47019bcf",
+    "ts": "2026-12-19T01:40:37.693Z",
+    "ch": "influencefranco",
+    "artists": "Jaymie",
+    "title": "Ciel azur"
+  },
+  {
     "id": "9a47c419-9b16-6663-85b6-42de3497a369",
     "ts": "2026-12-19T01:39:37.946Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "16b4cc69-519a-ef10-7cc4-dad82569b18f",
-    "ts": "2026-12-18T06:57:23.391Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie Spear",
-    "title": "Ana"
-  },
-  {
-    "id": "90e51b1c-dcd4-47d6-414d-78a7e71b64a9",
-    "ts": "2026-12-18T06:57:17.259Z",
-    "ch": "influencefranco",
-    "artists": "Junes",
-    "title": "Laisser aller"
-  },
-  {
-    "id": "7fbfc9a4-d9e8-89e0-6270-1440be0f0af2",
-    "ts": "2026-12-18T06:55:14.833Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
   }
 ]
