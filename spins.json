@@ -1,5 +1,33 @@
 [
   {
+    "id": "61248c02-01a3-baf0-7252-c8af9eb70676",
+    "ts": "2026-12-19T23:23:38.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
+    "id": "dba14b6a-742b-d931-109b-594c2263fc43",
+    "ts": "2026-12-19T23:23:29.824Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
+    "id": "8b6820cc-b254-ef3d-8cc9-48b9716a9815",
+    "ts": "2026-12-19T23:21:36.411Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "263b8c80-7106-ee0a-2fe6-df4aef46a9cc",
+    "ts": "2026-12-19T23:20:30.779Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
     "id": "d38af7b6-9f3f-661b-df6d-571d82db869c",
     "ts": "2026-12-19T23:18:52.891Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "a7c0d1f4-2603-8135-8cfc-ffaa209a7308",
-    "ts": "2026-12-19T04:51:36.177Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Zafèyayo"
-  },
-  {
-    "id": "4e6a78a3-3e05-61d8-281d-9c14a0609d07",
-    "ts": "2026-12-19T04:48:17.104Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "1ed5dcdb-b153-ed18-53e2-9d0bbe229011",
-    "ts": "2026-12-19T04:48:15.336Z",
-    "ch": "attitudefranco",
-    "artists": "BAAB",
-    "title": "Cherche-moi"
-  },
-  {
-    "id": "24120fae-6338-f8bc-73ca-afe06c9296fc",
-    "ts": "2026-12-19T04:47:30.868Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
   }
 ]
