@@ -1,5 +1,61 @@
 [
   {
+    "id": "1bfead3b-afeb-d3ce-44c0-100e3568d645",
+    "ts": "2026-12-19T09:10:08.676Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "81889d10-b057-93c6-b1a3-43c59f623197",
+    "ts": "2026-12-19T09:10:05.227Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
+    "id": "4f1f267a-45e3-2180-edf0-b4f6e93d8db2",
+    "ts": "2026-12-19T09:10:00.064Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "3609db81-0112-d40b-913a-0ba29373884d",
+    "ts": "2026-12-19T09:07:23.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "6e22786b-d317-3466-0a2a-e317e99b133e",
+    "ts": "2026-12-19T09:07:22.040Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "7aa48a0e-fc97-234b-a12d-230810a5ea50",
+    "ts": "2026-12-19T09:07:04.147Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "d14bdc3f-9027-b68c-2a23-1dce44987f55",
+    "ts": "2026-12-19T09:05:19.085Z",
+    "ch": "influencefranco",
+    "artists": "Justin Roy",
+    "title": "Ce soir"
+  },
+  {
+    "id": "b324a591-4bf3-5733-a516-d36d48d00a41",
+    "ts": "2026-12-19T09:04:39.299Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
     "id": "d0c81774-b2a8-4416-bc74-2b7fd66fbb47",
     "ts": "2026-12-19T09:03:38.585Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gael Faye",
     "title": "Respire"
-  },
-  {
-    "id": "3861ac15-6e5d-d42e-80bf-264ffe130b04",
-    "ts": "2026-12-18T13:54:27.037Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "dca33a71-8158-13a7-c69f-e1898d4a8de7",
-    "ts": "2026-12-18T13:54:23.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "0163d8b7-535d-bd3f-38b5-fa845c58d70f",
-    "ts": "2026-12-18T13:53:57.283Z",
-    "ch": "influencefranco",
-    "artists": "goodgoodgood, Zach Chico, benjamiin",
-    "title": "goodgoodgood"
-  },
-  {
-    "id": "d035963f-a3c7-5f72-b529-9d35ae67b026",
-    "ts": "2026-12-18T13:52:12.492Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "b679458b-c5e4-27d6-f4de-81b18aac2e22",
-    "ts": "2026-12-18T13:50:59.292Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "244060d2-ca0b-26fc-3b76-0541c346ac40",
-    "ts": "2026-12-18T13:50:47.367Z",
-    "ch": "influencefranco",
-    "artists": "HAWA B",
-    "title": "Je veux rester"
-  },
-  {
-    "id": "ca1e64f2-3870-830b-ca14-305cb7fbbb37",
-    "ts": "2026-12-18T13:50:29.791Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "d5f747b7-1db6-1789-9eae-7775a1af4a1a",
-    "ts": "2026-12-18T13:47:53.213Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
   }
 ]
