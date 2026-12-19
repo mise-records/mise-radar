@@ -1,5 +1,47 @@
 [
   {
+    "id": "96ba9e26-ac83-6097-f8d7-91ae5005f3e1",
+    "ts": "2026-12-19T18:24:35.433Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "0dcfd57a-4d9c-88cb-23ef-6fc03971a481",
+    "ts": "2026-12-19T18:23:52.927Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Ginette (1974)"
+  },
+  {
+    "id": "8db86aab-3a6c-9519-8342-dcb1a2ad1417",
+    "ts": "2026-12-19T18:23:37.800Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "d860bfa6-7742-17b2-7abd-083985793b1f",
+    "ts": "2026-12-19T18:21:08.922Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "7988ad50-b6d1-ab82-7749-36f6ab3fd441",
+    "ts": "2026-12-19T18:21:03.620Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
+    "id": "1425af63-aeb4-6e8e-90b4-42eb3d528cd5",
+    "ts": "2026-12-19T18:19:59.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
     "id": "75623cca-b80b-246a-97f5-5bc0d2f0906c",
     "ts": "2026-12-19T18:18:28.835Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "Solo Night (version francaise)"
-  },
-  {
-    "id": "2c389dbc-dcd8-4b71-3805-feeb41407769",
-    "ts": "2026-12-18T23:14:24.520Z",
-    "ch": "attitudefranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "24229549-cda3-28bb-3f49-da44666c4deb",
-    "ts": "2026-12-18T23:13:45.706Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "7f5f2e91-a39e-f917-1b64-e08115929533",
-    "ts": "2026-12-18T23:11:01.960Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "59753f0d-5c26-25fd-2720-497f5bc9b7e4",
-    "ts": "2026-12-18T23:10:18.340Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Le Feu"
-  },
-  {
-    "id": "d0cbafa0-7f2c-48fc-d67b-8aa876ac3163",
-    "ts": "2026-12-18T23:09:53.825Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "1a97b0ce-7d93-52ba-e0ff-1acec1bf1537",
-    "ts": "2026-12-18T23:06:43.961Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Ma priere (1996)"
   }
 ]
