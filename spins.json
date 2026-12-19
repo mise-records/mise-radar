@@ -1,5 +1,47 @@
 [
   {
+    "id": "261b3f08-e6d9-361d-b88b-44b4a101132c",
+    "ts": "2026-12-19T14:19:44.219Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "f0e55baa-3aa5-aea7-26f6-1e76685ff73c",
+    "ts": "2026-12-19T14:18:30.666Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "e6fa34ad-00b8-28a7-7bde-3c0fb72d1c55",
+    "ts": "2026-12-19T14:17:16.702Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "518da06b-5e60-99e7-ca4f-ed636aadba24",
+    "ts": "2026-12-19T14:16:01.184Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "473048e9-c662-0e39-0aab-167d6f81e2e5",
+    "ts": "2026-12-19T14:15:02.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Les bises",
+    "title": "Tu as tout ce que j'aime d'un gars (1967)"
+  },
+  {
+    "id": "cbcce11b-2d03-09dc-cc1d-b1e517611aa8",
+    "ts": "2026-12-19T14:13:49.749Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
     "id": "e3c42724-fef3-6d3f-e795-b9c0f83ffd7b",
     "ts": "2026-12-19T14:13:10.479Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Régis Niquay",
     "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "60722dd2-b335-2e55-199d-64b0ba8ed1f2",
-    "ts": "2026-12-18T19:00:25.755Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Lapointe",
-    "title": "Les menteries (1980)"
-  },
-  {
-    "id": "748452de-ab24-db6d-cca2-ae6710fcd435",
-    "ts": "2026-12-18T18:57:26.783Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Le monstre"
-  },
-  {
-    "id": "41e69a8f-2406-3851-4ffd-71443a281d84",
-    "ts": "2026-12-18T18:56:53.995Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "0abd09c7-0b44-ad06-db92-85160e5f55c6",
-    "ts": "2026-12-18T18:56:38.735Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "7d031004-a8e1-0938-33b6-7f14561f7900",
-    "ts": "2026-12-18T18:55:16.124Z",
-    "ch": "attitudefranco",
-    "artists": "Martin Lapalme",
-    "title": "Carole (2001)"
-  },
-  {
-    "id": "bc998ee4-4561-c1d6-0931-77adde9e5d74",
-    "ts": "2026-12-18T18:54:02.418Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
