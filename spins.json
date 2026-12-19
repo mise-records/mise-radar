@@ -1,5 +1,33 @@
 [
   {
+    "id": "b9c37930-3967-4ec7-cbc1-4fda35b71ca6",
+    "ts": "2026-12-19T17:48:38.110Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "0ce0e9eb-eef3-b5aa-031c-54cb2b6c777a",
+    "ts": "2026-12-19T17:46:21.616Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "f7425a7f-7e0a-6617-3440-40cb2f7fe382",
+    "ts": "2026-12-19T17:45:16.895Z",
+    "ch": "attitudefranco",
+    "artists": "Adieu Narcisse",
+    "title": "Jamais"
+  },
+  {
+    "id": "25c4c490-2742-e9e2-81f9-e692f9d513e2",
+    "ts": "2026-12-19T17:45:14.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
     "id": "8292ce28-b04b-5ac5-34b6-3dd23601964f",
     "ts": "2026-12-19T17:43:30.791Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "a1ef19e9-7d80-1864-3005-d942050d6357",
-    "ts": "2026-12-18T22:33:12.351Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
-  },
-  {
-    "id": "b44086c6-e4d2-405e-3f37-590ffe7a7ecf",
-    "ts": "2026-12-18T22:31:48.622Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "272ef5cd-e4af-7630-c7d1-5f0a478100f2",
-    "ts": "2026-12-18T22:31:24.734Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "622211cc-8e53-a6ea-f888-b048a3d3bc4e",
-    "ts": "2026-12-18T22:28:48.078Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Willie"
   }
 ]
