@@ -1,5 +1,12 @@
 [
   {
+    "id": "7be98776-93fd-ba3a-c436-a2cf6e8ebb60",
+    "ts": "2026-12-19T04:38:34.165Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "6985c12c-6ee4-c72c-de55-aa933ca43d12",
     "ts": "2026-12-19T04:36:12.948Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "a3819b4b-5604-21a5-9799-c0019d30b5d2",
-    "ts": "2026-12-18T09:32:55.755Z",
-    "ch": "attitudefranco",
-    "artists": "Les Bel-Canto",
-    "title": "Nous marcherons dans la neige (1967)"
   }
 ]
