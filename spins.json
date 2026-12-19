@@ -1,5 +1,47 @@
 [
   {
+    "id": "6dce8a1f-8f33-0cc7-dc41-79271acd1155",
+    "ts": "2026-12-19T08:29:25.522Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "0020b578-37fc-5027-e673-13937947e9a8",
+    "ts": "2026-12-19T08:28:30.527Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "5665ff2b-e345-d52f-699e-07b3f6e6bf9d",
+    "ts": "2026-12-19T08:28:09.382Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "2cc96d28-b02e-46af-9869-79121891939e",
+    "ts": "2026-12-19T08:26:39.326Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Lunettes roses"
+  },
+  {
+    "id": "46907e2f-9bf2-8116-da42-63087e488658",
+    "ts": "2026-12-19T08:25:54.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Dede (1993)"
+  },
+  {
+    "id": "3e701aec-5229-0f7c-485f-35732a92306c",
+    "ts": "2026-12-19T08:24:44.739Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
     "id": "0fcbb755-5944-527b-59d0-dc5bec4bea3f",
     "ts": "2026-12-19T08:22:41.086Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Veronique Beliveau",
     "title": "Je suis fidele (1983)"
-  },
-  {
-    "id": "5ba42849-242c-62cb-fc3b-47e1c8be021e",
-    "ts": "2026-12-18T13:16:52.708Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "d5860692-672a-c41a-1ccd-4c739d9cfdb7",
-    "ts": "2026-12-18T13:15:45.081Z",
-    "ch": "attitudefranco",
-    "artists": "Queen Ka",
-    "title": "Pour toi (Poeme de Gilbert Langevin)"
-  },
-  {
-    "id": "14d558ac-0e71-04a4-8771-785daf9199df",
-    "ts": "2026-12-18T13:13:52.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "d821729d-a09e-c4f8-8208-fbf09890ace9",
-    "ts": "2026-12-18T13:13:31.706Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "fdfc7820-610d-8c68-0a7c-15870f817933",
-    "ts": "2026-12-18T13:11:57.160Z",
-    "ch": "attitudefranco",
-    "artists": "Camping Lagon",
-    "title": "Au Pire"
-  },
-  {
-    "id": "ec499370-b8c0-65eb-925a-ff6d41467aad",
-    "ts": "2026-12-18T13:11:37.701Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Hymne a la beaute du monde (1979)"
   }
 ]
