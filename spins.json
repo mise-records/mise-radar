@@ -1,5 +1,26 @@
 [
   {
+    "id": "6e754237-1af2-2344-f882-9027e52fe401",
+    "ts": "2026-12-19T11:52:40.432Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "13a081ae-32a2-1e7b-e013-ac387409a6c5",
+    "ts": "2026-12-19T11:52:37.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "92aac8f5-f492-4f23-6db2-3809122b37f5",
+    "ts": "2026-12-19T11:51:58.330Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "fc9cfc9e-a31e-a9fc-7a42-11d7a42e9fbb",
     "ts": "2026-12-19T11:48:54.314Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "7c5b3c68-073e-2fb5-ba4b-e03ae51407c9",
-    "ts": "2026-12-18T16:35:03.851Z",
-    "ch": "attitudefranco",
-    "artists": "Klô Pelgag",
-    "title": "Lettre à une jeune poète"
-  },
-  {
-    "id": "8426913c-fb87-8c81-aa09-20925fe00c92",
-    "ts": "2026-12-18T16:33:53.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "bc168420-47f3-72d3-6243-b71f775d724a",
-    "ts": "2026-12-18T16:33:02.682Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
   }
 ]
