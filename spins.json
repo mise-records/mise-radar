@@ -1,5 +1,26 @@
 [
   {
+    "id": "17ee9235-35f6-5969-0195-f88a59942819",
+    "ts": "2026-12-19T22:27:35.540Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "2677f529-1484-41b1-8a37-da7fa1c25f92",
+    "ts": "2026-12-19T22:26:33.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "f5d09b77-a665-09f7-ef77-fdf9723a1af8",
+    "ts": "2026-12-19T22:26:14.204Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "a5a2cfdb-285c-e589-caa0-baa588cf1921",
     "ts": "2026-12-19T22:23:43.075Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sensei H",
     "title": "Derniere lune"
-  },
-  {
-    "id": "a0b97e4f-9c13-0e6e-ed18-07c258e95474",
-    "ts": "2026-12-19T03:59:16.658Z",
-    "ch": "attitudefranco",
-    "artists": "Izzo Blues Coalition",
-    "title": "Encore et encore (Radio)"
-  },
-  {
-    "id": "7c3884d4-d27b-021b-463f-1ad0cfc3fa23",
-    "ts": "2026-12-19T03:56:01.074Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
-  },
-  {
-    "id": "e8689537-f802-fdb7-e3f8-1f012be2bd63",
-    "ts": "2026-12-19T03:55:08.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
   }
 ]
