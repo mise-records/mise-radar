@@ -1,5 +1,33 @@
 [
   {
+    "id": "4bd4498e-3668-6043-3e91-162c912c1731",
+    "ts": "2026-12-19T21:52:38.853Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "bd3723ad-6bc5-05ef-67f5-d33e0be902f7",
+    "ts": "2026-12-19T21:51:54.013Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "1ec6c4d8-5863-bf95-80fc-51f3ef32d9ff",
+    "ts": "2026-12-19T21:51:47.310Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "774108c0-5b84-573a-9f0d-91376cf42c45",
+    "ts": "2026-12-19T21:50:31.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
     "id": "98ed3731-0403-52cf-d28a-85f9a7a64bed",
     "ts": "2026-12-19T21:48:14.671Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Yocto",
     "title": "Dactylo"
-  },
-  {
-    "id": "2033d960-6097-889f-1a38-d8e07dec5241",
-    "ts": "2026-12-19T03:24:44.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "a5267baa-ba2e-5af3-d8b6-a664864017b0",
-    "ts": "2026-12-19T03:24:39.264Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Oh Gawd"
-  },
-  {
-    "id": "75495415-5d74-511c-abc7-f323c2c514ca",
-    "ts": "2026-12-19T03:22:47.430Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "f1410611-a3dc-3317-fefc-31cff59e9dfe",
-    "ts": "2026-12-19T03:22:06.996Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Univers Parallele"
   }
 ]
