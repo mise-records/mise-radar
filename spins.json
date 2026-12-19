@@ -1,5 +1,26 @@
 [
   {
+    "id": "b064ee41-1680-3348-1cc0-14344cdd1689",
+    "ts": "2026-12-19T21:22:20.751Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "0d24f6bb-d10e-3a5a-5500-33e781f358fd",
+    "ts": "2026-12-19T21:22:03.980Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "7a59c203-7dac-0b56-c43d-47cfa92fdda0",
+    "ts": "2026-12-19T21:20:12.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
     "id": "ac0a1056-008b-96c0-692c-500e3b125f9b",
     "ts": "2026-12-19T21:18:49.645Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "La femme que tu es"
-  },
-  {
-    "id": "485e9e1c-0d76-44fe-0428-0069b56f04b3",
-    "ts": "2026-12-19T02:48:27.905Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Quitte ou double"
-  },
-  {
-    "id": "55450c8e-1128-b780-30cc-38c09f3a2371",
-    "ts": "2026-12-19T02:47:52.842Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "85cb15d0-653d-244a-d1e5-e3c4ca357847",
-    "ts": "2026-12-19T02:45:16.980Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle Glasow",
-    "title": "Mirage"
   }
 ]
