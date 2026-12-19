@@ -1,5 +1,26 @@
 [
   {
+    "id": "d4207e23-5fbb-feb7-c86e-71afa8a564f5",
+    "ts": "2026-12-19T14:52:00.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "312f6cca-9871-ff89-20c8-ecf2f7ee67bb",
+    "ts": "2026-12-19T14:51:10.241Z",
+    "ch": "attitudefranco",
+    "artists": "Anthony Roussel",
+    "title": "Figure de style"
+  },
+  {
+    "id": "2711b1f6-6ce7-d745-32fc-03277738618a",
+    "ts": "2026-12-19T14:51:04.826Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
     "id": "24af60cc-4ba5-b6d9-1622-a10d7bb83eed",
     "ts": "2026-12-19T14:49:25.704Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tizzo & Shreez",
     "title": "Chill?"
-  },
-  {
-    "id": "83ded62a-08a4-5aa1-922f-aa850688f0d2",
-    "ts": "2026-12-18T19:36:15.843Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "J'espère encore que quelque part..."
-  },
-  {
-    "id": "5281a6dc-cedb-192f-592c-690514859d0e",
-    "ts": "2026-12-18T19:36:10.231Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "11e7166f-1754-3664-3a4a-1d5f0e7150fa",
-    "ts": "2026-12-18T19:33:16.030Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
   }
 ]
