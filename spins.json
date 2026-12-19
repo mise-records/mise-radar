@@ -1,5 +1,40 @@
 [
   {
+    "id": "aa35c735-0f3d-56a8-1d37-14f1995f1467",
+    "ts": "2026-12-19T07:08:33.578Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Elle tient debout"
+  },
+  {
+    "id": "deeb661a-7a10-42b1-2cc3-2d514276248c",
+    "ts": "2026-12-19T07:07:02.849Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "11c05075-03d9-4c96-2aa1-6af24f8c99db",
+    "ts": "2026-12-19T07:05:34.224Z",
+    "ch": "influencefranco",
+    "artists": "Izzy-S",
+    "title": "Corleone"
+  },
+  {
+    "id": "f52496b1-30c8-b4dc-153d-2227c3295c1b",
+    "ts": "2026-12-19T07:04:51.036Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "76662f0f-8543-c4ea-8efc-1ae284c6eef9",
+    "ts": "2026-12-19T07:03:46.954Z",
+    "ch": "attitudefranco",
+    "artists": "Jesuslesfilles",
+    "title": "Tete de mort (reprise)"
+  },
+  {
     "id": "6a829c66-cdfb-077b-fd08-177be1f21026",
     "ts": "2026-12-19T07:02:55.806Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roselle",
     "title": "Regardez-moi"
-  },
-  {
-    "id": "75cd647d-9309-85c8-31af-b6b4d800b7b3",
-    "ts": "2026-12-18T11:56:22.909Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "773c0207-a654-91f8-f1bd-065166577885",
-    "ts": "2026-12-18T11:54:50.561Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dans l’temps"
-  },
-  {
-    "id": "19bd6a89-86a6-2a40-3c1a-bbf82c0693fc",
-    "ts": "2026-12-18T11:53:31.993Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "1602d300-5edc-24f9-8954-386585c0166c",
-    "ts": "2026-12-18T11:53:22.647Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "6f68aa5e-3074-9acb-d51d-3d6aa5c623b4",
-    "ts": "2026-12-18T11:51:33.322Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "La journee va etre chaude"
   }
 ]
