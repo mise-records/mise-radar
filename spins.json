@@ -1,5 +1,47 @@
 [
   {
+    "id": "ad463935-abbb-52af-757b-6d86a9f40fc0",
+    "ts": "2026-12-19T20:34:47.082Z",
+    "ch": "attitudefranco",
+    "artists": "Francois Perusse",
+    "title": "Pot pourri de Noel (1992)"
+  },
+  {
+    "id": "8cc69d01-c37c-df2d-da4c-36b1f1f68d3f",
+    "ts": "2026-12-19T20:33:50.893Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "9e3984de-8997-b394-ded7-82e03f1dd167",
+    "ts": "2026-12-19T20:33:25.837Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "ed9be75f-74b1-11ca-622c-9795c478ecd4",
+    "ts": "2026-12-19T20:31:19.760Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "d022d181-5d62-01e1-f27e-260eebf1c3e0",
+    "ts": "2026-12-19T20:30:53.137Z",
+    "ch": "lestubesfranco",
+    "artists": "Caravane",
+    "title": "Bleu sang (2016)"
+  },
+  {
+    "id": "bdea4987-4a9f-f4b2-b69e-a9566ece5841",
+    "ts": "2026-12-19T20:30:19.583Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "db561203-94bc-ddb6-9cf0-a37dba6a0a2e",
     "ts": "2026-12-19T20:27:08.640Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jaymie",
     "title": "Ciel azur"
-  },
-  {
-    "id": "9a47c419-9b16-6663-85b6-42de3497a369",
-    "ts": "2026-12-19T01:39:37.946Z",
-    "ch": "attitudefranco",
-    "artists": "P2",
-    "title": "MTL 2 BUF 0"
-  },
-  {
-    "id": "3b46a050-066c-5b41-0e07-a076d8fa57c8",
-    "ts": "2026-12-19T01:37:53.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "8e355cf0-05cd-165e-720d-7f6b893e52b3",
-    "ts": "2026-12-19T01:37:47.427Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Premonition"
-  },
-  {
-    "id": "6e17cf6d-a7d7-3c0d-d2ac-849f8d42ba82",
-    "ts": "2026-12-19T01:34:50.155Z",
-    "ch": "attitudefranco",
-    "artists": "P2",
-    "title": "MTL 1 BUF 0"
-  },
-  {
-    "id": "e7a35d3e-fec1-cb25-8f50-7699595a9d64",
-    "ts": "2026-12-19T01:34:49.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "a1a00379-e65b-1b69-8593-1b95dbaa693b",
-    "ts": "2026-12-19T01:34:34.474Z",
-    "ch": "influencefranco",
-    "artists": "Jean-Felix",
-    "title": "Mexique"
   }
 ]
