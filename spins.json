@@ -1,5 +1,47 @@
 [
   {
+    "id": "09cbc4a4-cdb3-8d38-1ce3-1cd6fdf944cb",
+    "ts": "2026-12-19T11:34:30.521Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
+    "title": "Vendredi"
+  },
+  {
+    "id": "cd3af258-2093-57d1-b3f4-402564a545ab",
+    "ts": "2026-12-19T11:33:25.289Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "45335063-76c6-fba5-fe3a-2f2f50507d48",
+    "ts": "2026-12-19T11:33:01.794Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "a7ae50a1-43b0-7203-9b63-b5bcb1870e0c",
+    "ts": "2026-12-19T11:30:45.570Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
+  },
+  {
+    "id": "c6f0feea-de6e-6300-8990-2ac85ce60dac",
+    "ts": "2026-12-19T11:30:25.094Z",
+    "ch": "influencefranco",
+    "artists": "Theodora",
+    "title": "FASHION DESIGNA"
+  },
+  {
+    "id": "8d3506d8-d281-9092-0e6b-f453dab378f8",
+    "ts": "2026-12-19T11:29:18.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
     "id": "8e37401b-03ce-ebdd-7bcd-6554fba8d4b7",
     "ts": "2026-12-19T11:27:50.946Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Te quitter (2001)"
-  },
-  {
-    "id": "d9520575-cb1c-6b69-65fb-2d8ce1e415ad",
-    "ts": "2026-12-18T16:15:48.344Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "06c9b8bf-83b7-f334-97a1-1df58a583165",
-    "ts": "2026-12-18T16:14:32.069Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "bc767269-6962-6c2f-6ded-523fda64ee4e",
-    "ts": "2026-12-18T16:13:40.875Z",
-    "ch": "attitudefranco",
-    "artists": "Donald Lautrec",
-    "title": "Manon vient danser le ska (1964)"
-  },
-  {
-    "id": "0d45eb92-0a1c-3105-3c41-da1795496cc1",
-    "ts": "2026-12-18T16:13:05.113Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
-  },
-  {
-    "id": "0ac541f3-0f97-e1cf-7c66-5ca0612d38ab",
-    "ts": "2026-12-18T16:11:17.300Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "f71e6722-76c2-054b-b2c0-c7a457d5fb01",
-    "ts": "2026-12-18T16:10:25.061Z",
-    "ch": "attitudefranco",
-    "artists": "Valence, Ariane Roy",
-    "title": "Charlie"
   }
 ]
