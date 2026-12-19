@@ -1,5 +1,26 @@
 [
   {
+    "id": "f254b9be-3937-8102-e039-789ed06f252b",
+    "ts": "2026-12-19T08:11:56.928Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Seul au monde (2002)"
+  },
+  {
+    "id": "98ea6beb-5dd0-9958-3747-2fc5eccceeae",
+    "ts": "2026-12-19T08:11:31.359Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "a642c16c-119e-fd1a-06da-24d8fe14f05f",
+    "ts": "2026-12-19T08:10:56.443Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
     "id": "911ccec1-a72a-44cb-a4cb-dc386e08a1a4",
     "ts": "2026-12-19T08:09:34.575Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "@siriusxmfranco, @mariemeqc",
     "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "7f3d0efc-6f93-4ca1-a72b-1996125fe2e2",
-    "ts": "2026-12-18T12:59:39.845Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Noel a l'annee longue"
-  },
-  {
-    "id": "03663dc9-0065-2780-6e18-093c4337614b",
-    "ts": "2026-12-18T12:59:27.246Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "2c2c17f8-608e-91bf-45bd-6ee62d1a5b75",
-    "ts": "2026-12-18T12:58:13.532Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
   }
 ]
