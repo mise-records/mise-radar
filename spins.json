@@ -1,5 +1,26 @@
 [
   {
+    "id": "28e77886-a6bc-8fd6-9b11-c47de4ec2e9e",
+    "ts": "2026-12-19T09:22:40.867Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
+    "id": "e52af501-3b7b-c61a-13ce-d69b197e7090",
+    "ts": "2026-12-19T09:22:40.133Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
+    "id": "db59b2d1-2823-ba6f-8bbd-56f5e1a854ba",
+    "ts": "2026-12-19T09:21:23.077Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
     "id": "e8d9591c-609c-d3ec-f67f-46be4680add5",
     "ts": "2026-12-19T09:20:00.611Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "b8d423f8-60fc-07c4-ef7f-0480b54003ec",
-    "ts": "2026-12-18T14:06:26.621Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Bohemienne (1995)"
-  },
-  {
-    "id": "81a8c354-1243-3b00-6932-367e05b6d865",
-    "ts": "2026-12-18T14:05:51.865Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Lapointe",
-    "title": "Les menteries (1980)"
-  },
-  {
-    "id": "d4fdaa7f-83fa-d2d1-b932-72d325626378",
-    "ts": "2026-12-18T14:05:23.997Z",
-    "ch": "attitudefranco",
-    "artists": "Bohemienne",
-    "title": "Marjo a propos de"
   }
 ]
