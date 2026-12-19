@@ -1,5 +1,26 @@
 [
   {
+    "id": "72fdc2fc-a6f0-d3b7-193c-744b93ead648",
+    "ts": "2026-12-19T04:17:40.193Z",
+    "ch": "influencefranco",
+    "artists": "Juste Shani",
+    "title": "La Vraie Vie (Freestyle des Flammes)"
+  },
+  {
+    "id": "d87cfdd3-74a8-a2d0-0317-05c6fd6a519e",
+    "ts": "2026-12-19T04:15:55.566Z",
+    "ch": "attitudefranco",
+    "artists": "VINCENT KHOUNI",
+    "title": "Accident"
+  },
+  {
+    "id": "c09483d3-5d00-0406-427f-3e5ee3fe286b",
+    "ts": "2026-12-19T04:15:54.381Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
     "id": "d1729c17-29f5-e932-fc81-b029516ce543",
     "ts": "2026-12-19T04:15:03.310Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marc Dery",
     "title": "Miss Meteo"
-  },
-  {
-    "id": "d3a98902-41f5-b1f3-6c11-92c71eb096d1",
-    "ts": "2026-12-18T09:10:06.668Z",
-    "ch": "influencefranco",
-    "artists": "Indochine",
-    "title": "Victoria"
-  },
-  {
-    "id": "47d97c11-aff0-bb25-a2f2-0e611b698960",
-    "ts": "2026-12-18T09:09:32.355Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "8211c73f-39bf-a29c-e18e-424616a9ee15",
-    "ts": "2026-12-18T09:07:33.767Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
   }
 ]
