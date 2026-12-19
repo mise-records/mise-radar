@@ -1,5 +1,47 @@
 [
   {
+    "id": "0e99c77a-3323-7702-9b7e-5910ac54d69e",
+    "ts": "2026-12-19T01:28:45.672Z",
+    "ch": "influencefranco",
+    "artists": "Malko",
+    "title": "Club Story"
+  },
+  {
+    "id": "2494454b-47de-18ec-de8d-632ae65892d9",
+    "ts": "2026-12-19T01:28:45.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "d59c4c85-f103-690c-2ac3-6840b561c567",
+    "ts": "2026-12-19T01:26:35.448Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Aube",
+    "title": "Ma Casquette (1966)"
+  },
+  {
+    "id": "78792fef-5fcb-8bac-d270-6f0ae0201f3f",
+    "ts": "2026-12-19T01:26:05.656Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "LOVING YOU CAREFULLY (v.f.)"
+  },
+  {
+    "id": "7f2ac3f3-6bd2-ee64-a685-4c3f1ddd5bce",
+    "ts": "2026-12-19T01:22:35.293Z",
+    "ch": "influencefranco",
+    "artists": "Queen Ka",
+    "title": "Ce soir (Poeme d'Helene Monette)"
+  },
+  {
+    "id": "cda2b097-1446-ec63-ff99-0538cb8ab9d8",
+    "ts": "2026-12-19T01:22:27.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "d46bd97f-7296-8328-b3d6-5d49e411d926",
     "ts": "2026-12-19T01:19:32.818Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Duchess Says",
     "title": "Travaillez"
-  },
-  {
-    "id": "319522f5-9ee9-a185-beed-1d1047a7555a",
-    "ts": "2026-12-18T06:45:40.997Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
-  },
-  {
-    "id": "7fae6689-1dbc-fa0e-c528-d2b2151a5490",
-    "ts": "2026-12-18T06:44:43.363Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Le vice et le culte"
-  },
-  {
-    "id": "da40a358-0484-5ef3-a1c7-f34d73a6e894",
-    "ts": "2026-12-18T06:44:30.010Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "bc1657a8-8fcf-1b31-e49e-5f50ae559b69",
-    "ts": "2026-12-18T06:42:37.643Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "d63ed41d-4ccc-fb19-63e6-76c7633dc2b1",
-    "ts": "2026-12-18T06:41:33.938Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "254d59ca-83d1-0f34-6eda-ad00adbf417a",
-    "ts": "2026-12-18T06:40:54.552Z",
-    "ch": "attitudefranco",
-    "artists": "Le College d'ingenierie a l'oeil",
-    "title": "Un sequoia de l'Ohio"
   }
 ]
