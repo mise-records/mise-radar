@@ -1,5 +1,33 @@
 [
   {
+    "id": "7bb67753-db04-590a-cdd2-6706302e5bbe",
+    "ts": "2026-12-19T03:28:08.721Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "091f5bc8-6004-3385-8e0d-0ea448d86b18",
+    "ts": "2026-12-19T03:27:58.155Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
+    "id": "70a98dd7-2f8d-b2d0-7499-326068f9e110",
+    "ts": "2026-12-19T03:26:53.333Z",
+    "ch": "influencefranco",
+    "artists": "Koriass & St-Prince",
+    "title": "Détour"
+  },
+  {
+    "id": "af7d7974-0a0b-a311-2d1d-c93d7f3d888b",
+    "ts": "2026-12-19T03:26:01.461Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
     "id": "2033d960-6097-889f-1a38-d8e07dec5241",
     "ts": "2026-12-19T03:24:44.951Z",
     "ch": "lestubesfranco",
@@ -12,6 +40,13 @@
     "ch": "influencefranco",
     "artists": "Sloan Lucas",
     "title": "Oh Gawd"
+  },
+  {
+    "id": "75495415-5d74-511c-abc7-f323c2c514ca",
+    "ts": "2026-12-19T03:22:47.430Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
   },
   {
     "id": "f1410611-a3dc-3317-fefc-31cff59e9dfe",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Pendant que les champs brulent"
-  },
-  {
-    "id": "ba733331-bfe0-39f9-fbe9-9e37af9e5a60",
-    "ts": "2026-12-18T08:19:47.295Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Niquay",
-    "title": "Nicto Kicko"
-  },
-  {
-    "id": "5e71683a-c468-d54c-c5ee-48c1b9b5467e",
-    "ts": "2026-12-18T08:19:24.999Z",
-    "ch": "influencefranco",
-    "artists": "Rosie Valland",
-    "title": "Attiser le dilemme"
-  },
-  {
-    "id": "61b64be3-d0df-dacc-1c36-77771382dbbe",
-    "ts": "2026-12-18T08:17:23.203Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "001abe48-975c-0102-d9a6-b6cda0d3304f",
-    "ts": "2026-12-18T08:16:24.271Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "e2e406ee-5870-6469-7b15-f9dfd5003245",
-    "ts": "2026-12-18T08:15:06.341Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
