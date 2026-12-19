@@ -1,5 +1,26 @@
 [
   {
+    "id": "a4615d65-0549-2b29-87d8-74e6895d89ff",
+    "ts": "2026-12-19T20:17:45.071Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Sans Toi (2003)"
+  },
+  {
+    "id": "68f47fa4-6942-ca10-1d57-4d289d9e1d5a",
+    "ts": "2026-12-19T20:17:27.488Z",
+    "ch": "attitudefranco",
+    "artists": "Eric Charland",
+    "title": "Lyon"
+  },
+  {
+    "id": "0a44fb98-de0e-70c6-5b1e-f6746755ccf2",
+    "ts": "2026-12-19T20:17:25.705Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
     "id": "23a0250c-4566-b88f-4f30-eb38a8249312",
     "ts": "2026-12-19T20:14:38.516Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "d46bd97f-7296-8328-b3d6-5d49e411d926",
-    "ts": "2026-12-19T01:19:32.818Z",
-    "ch": "influencefranco",
-    "artists": "Leo Rafael",
-    "title": "Un ete au fond de mon coeur"
-  },
-  {
-    "id": "5ee96de9-bf10-6b1f-3229-041b263f0de5",
-    "ts": "2026-12-19T01:18:57.765Z",
-    "ch": "lestubesfranco",
-    "artists": "Caravane",
-    "title": "Maxyme"
-  },
-  {
-    "id": "12624f5b-2405-fdef-1ed1-0d113452572e",
-    "ts": "2026-12-19T01:16:38.999Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'pas stresse"
   }
 ]
