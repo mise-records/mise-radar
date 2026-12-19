@@ -1,5 +1,40 @@
 [
   {
+    "id": "b7e79bd8-346d-5d90-a37b-2150ebfddb5a",
+    "ts": "2026-12-19T22:59:18.950Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "Joyeux Noel a toi mon cœur"
+  },
+  {
+    "id": "fd834136-d162-b149-ce23-cc202e2a53ab",
+    "ts": "2026-12-19T22:58:49.083Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "4ecc8aa0-0ffd-df88-5571-3aeefe20f84b",
+    "ts": "2026-12-19T22:57:10.580Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "2d717766-5831-a208-3277-b92b30075902",
+    "ts": "2026-12-19T22:56:27.967Z",
+    "ch": "lestubesfranco",
+    "artists": "Muguette",
+    "title": "Tu ne comprends rien aux filles"
+  },
+  {
+    "id": "1abf0175-8bef-e954-ee6d-dc04f144386c",
+    "ts": "2026-12-19T22:55:52.843Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Et puis merde"
+  },
+  {
     "id": "85408665-c8a8-3fd1-c513-731bcbdbff10",
     "ts": "2026-12-19T22:53:46.418Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'amour",
     "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "9da817ef-e328-7e0e-2927-e06c8ac72cd5",
-    "ts": "2026-12-19T04:26:15.624Z",
-    "ch": "influencefranco",
-    "artists": "Maestronautes",
-    "title": "Space Lullaby"
-  },
-  {
-    "id": "bfef6c79-36bc-0c1a-8d17-a01e45370c4e",
-    "ts": "2026-12-19T04:25:44.288Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha Schneider",
-    "title": "Julia"
-  },
-  {
-    "id": "3f03152b-5c60-1672-18fc-752fa474f1f0",
-    "ts": "2026-12-19T04:23:53.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Breastfeeders",
-    "title": "Funny Funiculaire (2006)"
-  },
-  {
-    "id": "2155a266-c3a2-a0a7-88ac-ea0a347b4aa0",
-    "ts": "2026-12-19T04:22:57.955Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "84c2fd65-fb9d-8fde-b125-b2c0c7fcebaf",
-    "ts": "2026-12-19T04:22:02.946Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
   }
 ]
