@@ -1,5 +1,33 @@
 [
   {
+    "id": "a31a3c6d-f831-7f28-d6db-ced5770c1a8b",
+    "ts": "2026-12-19T19:48:58.408Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "4b4b56c7-b31e-5697-d801-047bf602f2bb",
+    "ts": "2026-12-19T19:47:42.765Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "90b083f3-ce08-d9ae-ab18-b0761dd11349",
+    "ts": "2026-12-19T19:46:29.633Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "0dbf17b7-c51e-0c06-3ff9-0f57d4a0ae12",
+    "ts": "2026-12-19T19:46:08.892Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "cd69e05e-7287-7659-79d6-27d509b86099",
     "ts": "2026-12-19T19:45:03.674Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rowjay",
     "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "a2057f24-36f6-3b16-f4b1-ba9ed668b31a",
-    "ts": "2026-12-19T00:37:18.888Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "31422679-9bcb-93b8-eecd-28bcf97a74f7",
-    "ts": "2026-12-19T00:36:32.622Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
-  },
-  {
-    "id": "bc0bb3a7-db0b-d0d9-66d8-8209326a5527",
-    "ts": "2026-12-19T00:35:02.149Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "1c156f01-ae6e-5b52-1979-db71db419d93",
-    "ts": "2026-12-19T00:33:32.574Z",
-    "ch": "attitudefranco",
-    "artists": "Attitude Franco",
-    "title": "Attitude Franco"
   }
 ]
