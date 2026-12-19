@@ -1,5 +1,47 @@
 [
   {
+    "id": "d1729c17-29f5-e932-fc81-b029516ce543",
+    "ts": "2026-12-19T04:15:03.310Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "3ae4d15b-dd5e-0548-59c3-f2338a22b53d",
+    "ts": "2026-12-19T04:12:43.402Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Depuis Marseille"
+  },
+  {
+    "id": "dba5508c-68df-cac6-3253-cc55c2526049",
+    "ts": "2026-12-19T04:12:23.354Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "fe6461e0-1584-3023-a91f-cbadbabcb88c",
+    "ts": "2026-12-19T04:11:28.514Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "dd2658ad-df61-cf0f-2102-7babed009673",
+    "ts": "2026-12-19T04:10:11.300Z",
+    "ch": "attitudefranco",
+    "artists": "Juliette Crépeau",
+    "title": "Regarde Louis"
+  },
+  {
+    "id": "cd113a12-501d-0ff8-0e06-5144ce26767c",
+    "ts": "2026-12-19T04:09:23.858Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
     "id": "ae5d854c-82d3-73e6-73f9-552b60eedf78",
     "ts": "2026-12-19T04:08:44.496Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ya Cetidon",
     "title": "Kob"
-  },
-  {
-    "id": "5452bd49-0aba-817d-f76e-680c0e4de123",
-    "ts": "2026-12-18T09:07:27.080Z",
-    "ch": "attitudefranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "ed9d2b22-68f5-acc9-df32-0682cfef977d",
-    "ts": "2026-12-18T09:05:49.748Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "3cbf93db-b11f-bed8-9100-fd6fedf8a2ef",
-    "ts": "2026-12-18T09:05:29.700Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "cde3344e-99cc-1ecc-2c06-3337065ea964",
-    "ts": "2026-12-18T09:03:26.192Z",
-    "ch": "influencefranco",
-    "artists": "le.Panda",
-    "title": "Avoue"
-  },
-  {
-    "id": "f81a4697-44eb-5a8c-804c-c05ba8e52299",
-    "ts": "2026-12-18T09:02:44.194Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "0ff73f1c-1e75-0f44-a458-58f8b71cf955",
-    "ts": "2026-12-18T09:01:52.479Z",
-    "ch": "attitudefranco",
-    "artists": "Claire Pelletier",
-    "title": "Ca Bergers"
   }
 ]
