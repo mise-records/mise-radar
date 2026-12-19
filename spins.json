@@ -1,5 +1,26 @@
 [
   {
+    "id": "dd40f8b4-9a34-997a-bc43-ea0d6b657452",
+    "ts": "2026-12-19T07:53:17.866Z",
+    "ch": "influencefranco",
+    "artists": "Catboot & Xela Edna",
+    "title": "Apocalips"
+  },
+  {
+    "id": "19aa20fd-92e1-f2ee-776b-646edbc4042e",
+    "ts": "2026-12-19T07:52:57.882Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
+    "id": "2360a6ab-3b22-c165-93ae-7b4c6bf3fbbf",
+    "ts": "2026-12-19T07:51:23.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
     "id": "2c8f7be5-cbea-8334-1bb5-83044981e48d",
     "ts": "2026-12-19T07:49:19.661Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "488115a0-4df6-6806-2156-842d6b760a1f",
-    "ts": "2026-12-18T12:41:48.184Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "3eb782b8-3a81-0d3f-6eb8-61ebd200941b",
-    "ts": "2026-12-18T12:40:47.708Z",
-    "ch": "lestubesfranco",
-    "artists": "AutChose",
-    "title": "Le freak de Montreal (1975)"
-  },
-  {
-    "id": "ef22a6ef-aaf8-1ff4-cb83-6eba328d0ab2",
-    "ts": "2026-12-18T12:40:40.281Z",
-    "ch": "attitudefranco",
-    "artists": "Ca Cloche De Noel",
-    "title": "Ton Retour Pour Noel"
   }
 ]
