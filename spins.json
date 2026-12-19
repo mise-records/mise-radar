@@ -1,5 +1,40 @@
 [
   {
+    "id": "1c9d1b18-1dc8-ee55-c37c-52f8ee6ed963",
+    "ts": "2026-12-19T15:28:57.785Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "2aeda59d-d79c-facf-d737-d2c68139b935",
+    "ts": "2026-12-19T15:27:07.761Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariel",
+    "title": "Apres le crime"
+  },
+  {
+    "id": "ba62a1f2-a679-cbcc-1fd6-3f03114c6850",
+    "ts": "2026-12-19T15:26:03.999Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
+    "title": "La riviere de Cassis"
+  },
+  {
+    "id": "994c901a-9a4f-dd9b-ef8b-75b7f449a514",
+    "ts": "2026-12-19T15:24:27.614Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
+  },
+  {
+    "id": "e0c95adb-1005-539b-f1ca-bf2d3d23ce9f",
+    "ts": "2026-12-19T15:24:12.535Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "ab710103-95c8-4146-063a-366a5d9d21d0",
     "ts": "2026-12-19T15:22:34.206Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Towo",
     "title": "Spread Love"
-  },
-  {
-    "id": "06885529-1176-91fe-df3a-49705e9026c2",
-    "ts": "2026-12-18T20:09:46.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "fdcf4127-14b1-b2df-2292-85856f13edbb",
-    "ts": "2026-12-18T20:07:43.840Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt, Jeycee",
-    "title": "JCOKT"
-  },
-  {
-    "id": "63a41faa-b5c1-8976-abee-cca9a6b4ef09",
-    "ts": "2026-12-18T20:07:03.993Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "b3205dcf-727e-4590-7b5f-7cabca56dc0f",
-    "ts": "2026-12-18T20:06:35.380Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "5f4bda3c-2d71-6042-0e99-ec668090da0f",
-    "ts": "2026-12-18T20:06:23.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
   }
 ]
