@@ -1,5 +1,26 @@
 [
   {
+    "id": "b6012a06-71e7-346d-5161-00958599dfe0",
+    "ts": "2026-12-19T00:01:45.322Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "f4ace26b-ec46-7815-5f66-d3a03a52de2d",
+    "ts": "2026-12-19T00:00:49.411Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
+    "id": "b5284bac-4bef-a8ca-d298-68b8bc07be9a",
+    "ts": "2026-12-19T00:00:41.954Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
     "id": "dbf52f8e-f48c-207a-aab1-2c4b12fe3e02",
     "ts": "2026-12-18T23:58:14.649Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "5f6bad3f-5a1f-d650-a36b-59f0b670ea21",
-    "ts": "2026-12-18T05:38:38.408Z",
-    "ch": "attitudefranco",
-    "artists": "VNGNCE",
-    "title": "DÉSARMÉ"
-  },
-  {
-    "id": "37d18ed0-11e4-2b56-96f2-30c35ad24e7b",
-    "ts": "2026-12-18T05:37:02.905Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "9b7987f6-dab0-4f76-9633-28810cdab80f",
-    "ts": "2026-12-18T05:35:13.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
   }
 ]
