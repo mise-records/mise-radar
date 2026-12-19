@@ -1,5 +1,33 @@
 [
   {
+    "id": "1c11a0e9-fdbe-4bb6-5fb7-7ea67af80cf4",
+    "ts": "2026-12-19T03:14:04.013Z",
+    "ch": "lestubesfranco",
+    "artists": "Edith Butler",
+    "title": "Paquetville (1980)"
+  },
+  {
+    "id": "c61ec2b5-d65b-c0dc-13de-ddc11a71f3fd",
+    "ts": "2026-12-19T03:12:44.474Z",
+    "ch": "influencefranco",
+    "artists": "Xavier Euphory",
+    "title": "Maison"
+  },
+  {
+    "id": "2c99eaf7-5808-d6ab-ecc7-96c2c9b09b1e",
+    "ts": "2026-12-19T03:10:00.343Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "d1876c25-c1b2-7db3-b376-a6fac9ede9b9",
+    "ts": "2026-12-19T03:09:58.383Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "845d6a78-c6af-312a-a68a-edcbff7fdfc8",
     "ts": "2026-12-19T03:07:25.260Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gabrielle DesTroismaisons",
     "title": "Et Cetera (2000)"
-  },
-  {
-    "id": "0079cab5-dd43-a9fd-b888-0d173b84a765",
-    "ts": "2026-12-18T08:03:56.278Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
-  },
-  {
-    "id": "42b10823-0932-78cb-cc42-98b360226c69",
-    "ts": "2026-12-18T08:02:51.049Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "d717133e-7ecc-d317-19fc-4bd9deb51f68",
-    "ts": "2026-12-18T08:01:46.189Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "dd140a61-9c43-2179-89d3-87f33d004adb",
-    "ts": "2026-12-18T07:59:23.368Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
   }
 ]
