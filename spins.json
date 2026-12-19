@@ -1,5 +1,40 @@
 [
   {
+    "id": "a3b540f5-32fc-fe9f-7993-055a6f5c7844",
+    "ts": "2026-12-19T21:59:24.997Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "Bla bla bla"
+  },
+  {
+    "id": "52d470fc-4522-47c1-3ebe-71951aafd56b",
+    "ts": "2026-12-19T21:58:21.761Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Le premier ciel (1976)"
+  },
+  {
+    "id": "6c55fa49-3919-bc4f-bdc3-05c8ff99403a",
+    "ts": "2026-12-19T21:57:02.369Z",
+    "ch": "attitudefranco",
+    "artists": "Suzie Mc Lelove",
+    "title": "Mon Big Bang"
+  },
+  {
+    "id": "1886d366-cbfa-42ec-4ff0-ef8e5bb69d3a",
+    "ts": "2026-12-19T21:56:47.843Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Rainbow"
+  },
+  {
+    "id": "461da294-8bd3-9ed1-d6d9-b6206ea98e60",
+    "ts": "2026-12-19T21:55:21.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
     "id": "4bd4498e-3668-6043-3e91-162c912c1731",
     "ts": "2026-12-19T21:52:38.853Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Next"
-  },
-  {
-    "id": "04cf1aaf-2b38-eb02-a038-090b91c73d7a",
-    "ts": "2026-12-19T03:30:56.266Z",
-    "ch": "attitudefranco",
-    "artists": "Caelin Rivers",
-    "title": "si j'avais les mots"
-  },
-  {
-    "id": "7bb67753-db04-590a-cdd2-6706302e5bbe",
-    "ts": "2026-12-19T03:28:08.721Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "091f5bc8-6004-3385-8e0d-0ea448d86b18",
-    "ts": "2026-12-19T03:27:58.155Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "70a98dd7-2f8d-b2d0-7499-326068f9e110",
-    "ts": "2026-12-19T03:26:53.333Z",
-    "ch": "influencefranco",
-    "artists": "Koriass & St-Prince",
-    "title": "Détour"
-  },
-  {
-    "id": "af7d7974-0a0b-a311-2d1d-c93d7f3d888b",
-    "ts": "2026-12-19T03:26:01.461Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
   }
 ]
