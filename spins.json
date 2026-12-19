@@ -1,5 +1,47 @@
 [
   {
+    "id": "b4076bed-3b8c-9edd-1c03-204e38532a09",
+    "ts": "2026-12-19T05:49:32.933Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "c8c76e12-e283-e0a4-eb2d-88d567855273",
+    "ts": "2026-12-19T05:48:57.229Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "08e22bfe-d52f-4332-e8bd-8c5f6f0c0743",
+    "ts": "2026-12-19T05:46:40.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
+    "id": "04421b3b-9f7c-9f42-c3e5-7f7526689111",
+    "ts": "2026-12-19T05:45:27.048Z",
+    "ch": "attitudefranco",
+    "artists": "Rosegaze",
+    "title": "Rosegaze"
+  },
+  {
+    "id": "12d235f4-0cc2-ec84-6212-9fecdc6e015b",
+    "ts": "2026-12-19T05:45:26.797Z",
+    "ch": "influencefranco",
+    "artists": "Shreez x Peeda x Tizzo",
+    "title": "Pinata"
+  },
+  {
+    "id": "948b955b-d84e-d338-7908-f9db5c0ceb57",
+    "ts": "2026-12-19T05:43:50.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
     "id": "0680ca24-a48f-5f48-6c88-6562b4b5b682",
     "ts": "2026-12-19T05:42:48.652Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Hôtesses D'hilaire",
     "title": "Washed Up Rock Band"
-  },
-  {
-    "id": "3800b720-a0a5-a630-2325-5360edd127a2",
-    "ts": "2026-12-18T10:41:56.428Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "dcc7d563-b17a-5de0-7e81-28a1e112d99c",
-    "ts": "2026-12-18T10:41:22.198Z",
-    "ch": "influencefranco",
-    "artists": "Élage Diouf",
-    "title": "Tolouway"
-  },
-  {
-    "id": "f7e7a469-0fd1-6ba8-1229-15a381de6876",
-    "ts": "2026-12-18T10:41:21.937Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "723ce4f9-0c6e-2a2f-1185-bb7dba2bfd00",
-    "ts": "2026-12-18T10:38:13.758Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "fad53c43-501f-f342-756a-32c902e64552",
-    "ts": "2026-12-18T10:38:06.098Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "7b525abd-bc80-728b-ce87-f4179a25ba48",
-    "ts": "2026-12-18T10:37:30.719Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
   }
 ]
