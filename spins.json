@@ -1,5 +1,33 @@
 [
   {
+    "id": "53341a11-5161-1510-e810-c023dc47fe42",
+    "ts": "2026-12-19T00:49:20.433Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Danser la nuit"
+  },
+  {
+    "id": "fd8831b6-ecb1-b5f5-3204-e7d7fc63f725",
+    "ts": "2026-12-19T00:48:54.762Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "2c0bf0a2-0142-23e7-d84c-5106da645f1c",
+    "ts": "2026-12-19T00:46:10.144Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice",
+    "title": "Face A Face"
+  },
+  {
+    "id": "d9003b66-25b3-4454-1627-649da95f6634",
+    "ts": "2026-12-19T00:45:24.900Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
     "id": "a22334d6-d70d-dcf6-6be9-ee3b51b63de8",
     "ts": "2026-12-19T00:43:54.041Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Joe Bocan",
     "title": "Apocalypso (1991)"
-  },
-  {
-    "id": "c4c8a105-5cce-a10c-c8ac-39baa713bb76",
-    "ts": "2026-12-18T06:20:14.285Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "46b6d1a1-6492-318b-7560-19214895f398",
-    "ts": "2026-12-18T06:18:46.300Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Phenomenal"
-  },
-  {
-    "id": "258dcc9a-e38f-8582-e333-b4c683522b23",
-    "ts": "2026-12-18T06:17:03.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "abd66c45-a99f-85e7-f7c2-c46ef80a141a",
-    "ts": "2026-12-18T06:17:01.557Z",
-    "ch": "influencefranco",
-    "artists": "Catherine Jeanne-D'arc",
-    "title": "Comme les garçons"
   }
 ]
