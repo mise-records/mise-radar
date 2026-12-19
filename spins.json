@@ -1,5 +1,40 @@
 [
   {
+    "id": "16674c1d-b2be-41f6-3bfe-b83d3a4af8b3",
+    "ts": "2026-12-19T06:28:55.199Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "e4ad32c3-5e45-7152-2ebc-6879ac5216ea",
+    "ts": "2026-12-19T06:28:08.618Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Orchidees"
+  },
+  {
+    "id": "07c1d744-5e28-2dc1-e045-cc1bb5e2d892",
+    "ts": "2026-12-19T06:27:58.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "667db56b-6456-4811-44bd-bdcd15f35ae9",
+    "ts": "2026-12-19T06:25:49.220Z",
+    "ch": "attitudefranco",
+    "artists": "VioleTT Pi",
+    "title": "Produit dérivé"
+  },
+  {
+    "id": "a37852e2-a79f-5553-a9a5-667e3f1bd9ee",
+    "ts": "2026-12-19T06:25:20.137Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
     "id": "44fe6007-2734-758d-04c5-9a6dacb18a97",
     "ts": "2026-12-19T06:23:13.541Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luan Larobina",
     "title": "Voz de mi vida"
-  },
-  {
-    "id": "a563d03e-37c9-51ab-0509-94c6934d18bf",
-    "ts": "2026-12-18T11:20:15.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "17a347d8-4f2d-fa74-dbab-6531e2921256",
-    "ts": "2026-12-18T11:20:11.233Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "2c1a5d1d-75c9-cc81-97ad-6dee312bda0f",
-    "ts": "2026-12-18T11:17:15.687Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "c4c0490a-4d07-da86-ce7e-444bcf9f4442",
-    "ts": "2026-12-18T11:16:49.967Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
-  },
-  {
-    "id": "69d742c6-dd02-ac99-e0c5-2c09f2dd0b8f",
-    "ts": "2026-12-18T11:16:23.454Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
   }
 ]
