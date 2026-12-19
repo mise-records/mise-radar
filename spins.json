@@ -1,5 +1,40 @@
 [
   {
+    "id": "fc9cfc9e-a31e-a9fc-7a42-11d7a42e9fbb",
+    "ts": "2026-12-19T11:48:54.314Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "d38a18a6-dec6-097a-cff7-51a9092391f4",
+    "ts": "2026-12-19T11:48:18.322Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "87dbf9b2-520b-e968-234e-4fb9dd495eea",
+    "ts": "2026-12-19T11:46:19.050Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "6774d85c-ca51-aa53-5375-5509cf6828d9",
+    "ts": "2026-12-19T11:45:29.321Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Degaine (ft Damso)"
+  },
+  {
+    "id": "421cb90e-b822-2eaf-2b13-2bf7273c389c",
+    "ts": "2026-12-19T11:45:20.568Z",
+    "ch": "attitudefranco",
+    "artists": "Valérie Carpentier",
+    "title": "Comme de l'eau"
+  },
+  {
     "id": "33fb3768-32c5-ad6c-c328-62de59e1bf3f",
     "ts": "2026-12-19T11:42:40.915Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "HarpeDiem",
     "title": "Comme ça"
-  },
-  {
-    "id": "27777be7-2403-50c2-d20d-6a598364d5ba",
-    "ts": "2026-12-18T16:32:03.585Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "28c2d452-ce41-00e5-5e3b-292d2bfb9f04",
-    "ts": "2026-12-18T16:31:29.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "52ac22d4-3f07-b887-9187-f7918568467b",
-    "ts": "2026-12-18T16:30:44.198Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "cd8ce167-524c-4e26-46cc-ff98e0367148",
-    "ts": "2026-12-18T16:27:50.525Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "96c35123-6db2-2dbf-7a57-6a476fe16f0f",
-    "ts": "2026-12-18T16:27:26.052Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
   }
 ]
