@@ -1,5 +1,40 @@
 [
   {
+    "id": "bbfc8572-ddd1-59ce-e5c6-2decee4f867b",
+    "ts": "2026-12-19T06:03:30.146Z",
+    "ch": "influencefranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "233ff4a8-a7d3-2010-5963-0942e70cbd8c",
+    "ts": "2026-12-19T06:03:13.007Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Seff",
+    "title": "Repartons a zero (1982)"
+  },
+  {
+    "id": "9f66eef1-050e-e209-3f9b-c42e12d72258",
+    "ts": "2026-12-19T06:02:17.406Z",
+    "ch": "attitudefranco",
+    "artists": "Les Shirley",
+    "title": "La barricade (feat. Ariane Moffatt)"
+  },
+  {
+    "id": "6c200cc7-5c80-ae3e-8a7c-02c5c9af532c",
+    "ts": "2026-12-19T05:59:59.193Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "3e969098-5cf0-d36d-dc65-53f9f89f0463",
+    "ts": "2026-12-19T05:59:53.764Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
     "id": "e1b6af3e-0bc6-5310-d242-19b061ae89d2",
     "ts": "2026-12-19T05:58:08.757Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "La Ou Tu Iras"
-  },
-  {
-    "id": "e0c100bb-cf7f-4ec4-7e42-2d7e306b7acb",
-    "ts": "2026-12-18T10:57:01.551Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "18a71c98-ddfd-cb5b-f1df-416ed2f477c4",
-    "ts": "2026-12-18T10:56:06.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "bb64e903-2dc9-2ac7-3232-0aad5bd1c0f6",
-    "ts": "2026-12-18T10:54:26.293Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "f362a471-143c-3415-0d6d-8fda8650b9cc",
-    "ts": "2026-12-18T10:54:08.900Z",
-    "ch": "attitudefranco",
-    "artists": "Mike Paul",
-    "title": "Ilnu Utapelitamun"
-  },
-  {
-    "id": "1b5c0969-2f33-3df6-1262-3e55eb17e033",
-    "ts": "2026-12-18T10:53:33.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
   }
 ]
