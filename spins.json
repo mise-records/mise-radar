@@ -1,5 +1,47 @@
 [
   {
+    "id": "971e252b-7a48-a1d0-33ab-17d1de04ff63",
+    "ts": "2026-12-19T06:49:20.425Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Je tire sur la lune"
+  },
+  {
+    "id": "f1751620-463f-ad80-ad1b-44844f67f4b6",
+    "ts": "2026-12-19T06:48:53.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "c53b80e9-42ef-33d3-a540-29b34a03f9fa",
+    "ts": "2026-12-19T06:48:20.590Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Cote passager (feat. Souldia)"
+  },
+  {
+    "id": "0e7e6544-965d-a595-d388-7c10411d61e1",
+    "ts": "2026-12-19T06:46:35.048Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "CAPITAINE, ON A UN PROBLEME. (SOS Suicide Jeunesse 1-800-595-5580)"
+  },
+  {
+    "id": "4f1fdd25-30ba-49e8-4631-41f1b83e3223",
+    "ts": "2026-12-19T06:45:43.203Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "0aed71e4-cbc0-46be-63b0-e05e86a1c611",
+    "ts": "2026-12-19T06:45:04.833Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
     "id": "7de391d6-ad58-37c2-dcc6-e0d90d93680e",
     "ts": "2026-12-19T06:42:34.048Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naisha Azor",
     "title": "Bye Bye"
-  },
-  {
-    "id": "9c79e5c1-3241-6e8c-d582-8c4735fcebd2",
-    "ts": "2026-12-18T11:37:25.557Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "9b05842c-0ef1-427c-4502-7c60608b4387",
-    "ts": "2026-12-18T11:36:17.552Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Tout recommence"
-  },
-  {
-    "id": "369ac224-7d3f-ad2c-6951-99adabf2c7c2",
-    "ts": "2026-12-18T11:33:52.764Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
-  },
-  {
-    "id": "8cbc6ce3-a989-cc77-b438-5d469db6a885",
-    "ts": "2026-12-18T11:33:43.660Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "05c5d3d7-8866-a713-f6bf-94a2ad803be1",
-    "ts": "2026-12-18T11:33:16.436Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
-  },
-  {
-    "id": "deb4dd60-5a8a-e320-b899-23de5f7f9416",
-    "ts": "2026-12-18T11:30:41.740Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
