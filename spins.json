@@ -1,5 +1,47 @@
 [
   {
+    "id": "2c8f7be5-cbea-8334-1bb5-83044981e48d",
+    "ts": "2026-12-19T07:49:19.661Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandre Désilets",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "599bfcd6-6e6c-eddc-ef40-27780fd42b68",
+    "ts": "2026-12-19T07:48:36.352Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "13e3ca17-748a-fab9-b466-5ca785c193a3",
+    "ts": "2026-12-19T07:47:46.179Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (CRi Remix) (2016)"
+  },
+  {
+    "id": "4f7d7be5-cf35-22e6-70e8-056e0a413448",
+    "ts": "2026-12-19T07:46:37.184Z",
+    "ch": "attitudefranco",
+    "artists": "Rosemarie Gauthier, Kourage",
+    "title": "Chambre Noire"
+  },
+  {
+    "id": "9c25b938-cb31-3f84-93e1-ec96717f7030",
+    "ts": "2026-12-19T07:46:20.713Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "e8524519-3100-e08f-0e38-9dc324f5d37e",
+    "ts": "2026-12-19T07:45:13.017Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin et Lysandre Nadeau",
+    "title": "Parenthese"
+  },
+  {
     "id": "5a397412-0d45-c4ee-7233-0082149e7283",
     "ts": "2026-12-19T07:43:26.489Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ca Cloche De Noel",
     "title": "Ton Retour Pour Noel"
-  },
-  {
-    "id": "30b570e4-3778-6fd7-7c58-ad3048a6e7f6",
-    "ts": "2026-12-18T12:39:11.337Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "ee580ae1-2bfa-9b6e-3969-1d8dbd602fdf",
-    "ts": "2026-12-18T12:37:47.519Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "cfb94d58-1b2d-9dfb-a3eb-d5b9d40116d0",
-    "ts": "2026-12-18T12:37:00.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "d04280ea-415f-7771-4755-727bc0584307",
-    "ts": "2026-12-18T12:35:22.447Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "bc346ce5-8df9-143f-ef06-b7c47a9f795f",
-    "ts": "2026-12-18T12:34:29.429Z",
-    "ch": "attitudefranco",
-    "artists": "Rive Nord",
-    "title": "Le pacte"
-  },
-  {
-    "id": "d339bf54-e3a5-5881-caf2-da6a1d22dbf3",
-    "ts": "2026-12-18T12:33:17.794Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Comment j'pourrais te l'dire (2000)"
   }
 ]
