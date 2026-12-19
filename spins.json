@@ -1,5 +1,33 @@
 [
   {
+    "id": "ae5d854c-82d3-73e6-73f9-552b60eedf78",
+    "ts": "2026-12-19T04:08:44.496Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "5be16309-9514-e737-b9c5-acedf4a50f91",
+    "ts": "2026-12-19T04:06:23.903Z",
+    "ch": "attitudefranco",
+    "artists": "Ian Kelly",
+    "title": "Noel sur Terre"
+  },
+  {
+    "id": "df536631-196d-5bf2-2081-3d0e7145840b",
+    "ts": "2026-12-19T04:05:44.093Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Vle Ale"
+  },
+  {
+    "id": "0549153f-16f6-6fcd-56bc-c96c363f0e27",
+    "ts": "2026-12-19T04:05:34.282Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
     "id": "ba6688b8-79dc-5c3a-8b4b-0142dc139ebc",
     "ts": "2026-12-19T04:03:58.405Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Claire Pelletier",
     "title": "Ca Bergers"
-  },
-  {
-    "id": "127e0dd6-0485-dda1-bb03-1b594698bd71",
-    "ts": "2026-12-18T08:59:45.689Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "8d45e161-0297-5709-dd05-da52b40d6cad",
-    "ts": "2026-12-18T08:57:54.497Z",
-    "ch": "attitudefranco",
-    "artists": "Cesar Schmidt",
-    "title": "A chaque fois (PROBLEME)"
-  },
-  {
-    "id": "6dc64c51-76a3-0787-3df8-6cad725b5be7",
-    "ts": "2026-12-18T08:57:51.027Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "a9791dd6-621f-08c1-c464-320074b7a7a4",
-    "ts": "2026-12-18T08:55:29.787Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
   }
 ]
