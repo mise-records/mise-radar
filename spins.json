@@ -1,5 +1,26 @@
 [
   {
+    "id": "094e8be8-277d-4d40-2dce-ce8cb0110fad",
+    "ts": "2026-12-19T07:26:47.189Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "7130bd82-c5ad-3d68-c0cd-12abdfa79ba0",
+    "ts": "2026-12-19T07:26:31.548Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha",
+    "title": "Avant elle"
+  },
+  {
+    "id": "65174c82-f032-6ba9-3fce-b07bcef3242d",
+    "ts": "2026-12-19T07:25:53.185Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
     "id": "071d352f-d0f4-5ba9-4ecf-8fb9d50cfe2a",
     "ts": "2026-12-19T07:23:56.860Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gerry Boulet et Marjo",
     "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "84bd7e2f-adac-918c-f2be-bf22a111e562",
-    "ts": "2026-12-18T12:17:11.474Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "78d5c0bd-76ed-8d27-5ad8-a0a9d2f7d697",
-    "ts": "2026-12-18T12:15:33.607Z",
-    "ch": "attitudefranco",
-    "artists": "Cat Dio",
-    "title": "Reves si reels"
-  },
-  {
-    "id": "77cfe423-1637-c90b-faab-57f58f1b0b68",
-    "ts": "2026-12-18T12:14:59.023Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
   }
 ]
