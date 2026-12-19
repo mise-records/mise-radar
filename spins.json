@@ -1,5 +1,19 @@
 [
   {
+    "id": "7c3884d4-d27b-021b-463f-1ad0cfc3fa23",
+    "ts": "2026-12-19T03:56:01.074Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Lili"
+  },
+  {
+    "id": "e8689537-f802-fdb7-e3f8-1f012be2bd63",
+    "ts": "2026-12-19T03:55:08.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
     "id": "7e26f04c-84ae-dd3c-cc2f-0bdecde20cc8",
     "ts": "2026-12-19T03:54:57.850Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "JF Pauze",
     "title": "Ballon-sonde"
-  },
-  {
-    "id": "0786a0ad-fd36-1a2f-54df-d00a98fb77d7",
-    "ts": "2026-12-18T08:47:30.781Z",
-    "ch": "influencefranco",
-    "artists": "Claude Bégin",
-    "title": "J'aime comment tu bouges"
-  },
-  {
-    "id": "db841b06-91fd-1008-b54f-87706557edab",
-    "ts": "2026-12-18T08:46:49.522Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "coucou, comment ca va?"
   }
 ]
