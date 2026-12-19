@@ -1,5 +1,40 @@
 [
   {
+    "id": "4465bc07-0002-540c-56f7-af6dad32b027",
+    "ts": "2026-12-19T03:34:34.519Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "0a4f7247-075f-438f-17b5-3225d83705f6",
+    "ts": "2026-12-19T03:34:01.377Z",
+    "ch": "influencefranco",
+    "artists": "Seba",
+    "title": "BBQ"
+  },
+  {
+    "id": "90a8fdf4-60ee-4793-3b5f-fe7280837b10",
+    "ts": "2026-12-19T03:31:45.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Irresponsable (2000)"
+  },
+  {
+    "id": "535f7338-9ce8-e4d9-6abc-608705d46fca",
+    "ts": "2026-12-19T03:31:02.657Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "04cf1aaf-2b38-eb02-a038-090b91c73d7a",
+    "ts": "2026-12-19T03:30:56.266Z",
+    "ch": "attitudefranco",
+    "artists": "Caelin Rivers",
+    "title": "si j'avais les mots"
+  },
+  {
     "id": "7bb67753-db04-590a-cdd2-6706302e5bbe",
     "ts": "2026-12-19T03:28:08.721Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lily Thibodeau",
     "title": "Des saisons de toi"
-  },
-  {
-    "id": "8161e44b-f98b-390f-ff4b-a9e86274e2b9",
-    "ts": "2026-12-18T08:26:22.342Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "a648f985-beb6-08dc-e9be-2fd02a89835b",
-    "ts": "2026-12-18T08:25:06.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Drop",
-    "title": "T'oublier"
-  },
-  {
-    "id": "1daf34f0-253b-fd14-6923-ca21a4e3d980",
-    "ts": "2026-12-18T08:23:01.154Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "c30f94af-8c20-f95d-5ec7-b04c51e9b3df",
-    "ts": "2026-12-18T08:22:52.190Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "878256a2-0a09-ea9c-61e6-d0bd78dec11e",
-    "ts": "2026-12-18T08:21:13.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Pendant que les champs brulent"
   }
 ]
