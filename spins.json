@@ -1,5 +1,26 @@
 [
   {
+    "id": "c0a1a648-efe9-b6a6-6040-ceec71ceb0fe",
+    "ts": "2026-12-19T16:42:16.585Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
+    "id": "cf9d76a2-1234-77f8-e266-e271571392c5",
+    "ts": "2026-12-19T16:41:57.740Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "94602faf-ac37-26ab-6b03-9bafbfd23fcf",
+    "ts": "2026-12-19T16:41:38.936Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
     "id": "c2e28b75-84cc-125e-c21b-9c540f4fafa4",
     "ts": "2026-12-19T16:39:59.928Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "117b7843-ba1e-1453-1e22-13f9582c5cab",
-    "ts": "2026-12-18T21:22:41.218Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
-  },
-  {
-    "id": "45384d8b-5e84-7416-c699-767e94fa8564",
-    "ts": "2026-12-18T21:22:24.912Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
-  },
-  {
-    "id": "514f4f79-f859-1751-15ad-94b77ea3353c",
-    "ts": "2026-12-18T21:20:12.032Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
