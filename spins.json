@@ -1,5 +1,68 @@
 [
   {
+    "id": "911ccec1-a72a-44cb-a4cb-dc386e08a1a4",
+    "ts": "2026-12-19T08:09:34.575Z",
+    "ch": "influencefranco",
+    "artists": "BB PUMA",
+    "title": "Besoin de personne"
+  },
+  {
+    "id": "482211c7-fd0b-b62e-fdeb-88ba8e50dbd8",
+    "ts": "2026-12-19T08:07:41.538Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
+    "id": "f873b28a-1811-06a3-56ac-0a4ce96200ee",
+    "ts": "2026-12-19T08:07:33.484Z",
+    "ch": "influencefranco",
+    "artists": "Greezy, Jgamalielz Official",
+    "title": "MOOD"
+  },
+  {
+    "id": "5610383f-a4ff-b94b-0b55-469f51ed7031",
+    "ts": "2026-12-19T08:06:29.095Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "5e8c8021-6280-e1ec-581d-870984000078",
+    "ts": "2026-12-19T08:04:35.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Femme de reve (1973)"
+  },
+  {
+    "id": "9f32ec1a-5f46-5f0c-f708-938a37e5a468",
+    "ts": "2026-12-19T08:04:00.752Z",
+    "ch": "influencefranco",
+    "artists": "Gustafson",
+    "title": "Full Sentimental"
+  },
+  {
+    "id": "6934b89c-8be8-1a25-c669-cb9d9daa8ca1",
+    "ts": "2026-12-19T08:01:57.057Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "a077338c-1b6d-5427-1f47-06e6f75af8fa",
+    "ts": "2026-12-19T08:01:23.210Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "6d0c1716-0353-ac0e-0d9d-322a74cd591c",
+    "ts": "2026-12-19T08:01:04.986Z",
+    "ch": "influencefranco",
+    "artists": "Clay & Friends",
+    "title": "Bouge ton thang"
+  },
+  {
     "id": "dcb8e46c-b7ca-6738-cd95-f47d44f61eb9",
     "ts": "2026-12-19T07:59:17.910Z",
     "ch": "attitudefranco",
@@ -6935,68 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jimmy Hunt",
     "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "4a1215c4-e91c-7115-ddf4-a5f9b5529fd6",
-    "ts": "2026-12-18T12:56:37.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "aae63445-6037-6946-0021-28b73521dc18",
-    "ts": "2026-12-18T12:56:27.852Z",
-    "ch": "influencefranco",
-    "artists": "ROSEMIKA",
-    "title": "Brisé"
-  },
-  {
-    "id": "ef575d7f-6fc4-35bf-3978-ef13415e94ff",
-    "ts": "2026-12-18T12:56:05.208Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "d1f34067-bede-b317-1a0f-2b32f3d1c697",
-    "ts": "2026-12-18T12:53:22.862Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "aee23941-6f6f-5992-9f61-57948d9a11d7",
-    "ts": "2026-12-18T12:53:20.458Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "4ff977cc-1f44-44a2-8c63-ac19d11ebc0d",
-    "ts": "2026-12-18T12:52:41.939Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "3a6cc253-b767-5b0b-5627-6ce8456b490e",
-    "ts": "2026-12-18T12:51:03.968Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "f4b6efc2-f263-d367-6f50-a72d37257a07",
-    "ts": "2026-12-18T12:49:49.169Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "f7ea4758-b4a4-a8e3-2fa3-247957ab90cd",
-    "ts": "2026-12-18T12:49:28.980Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
   }
 ]
