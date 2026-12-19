@@ -1,5 +1,40 @@
 [
   {
+    "id": "9bf70013-eb4e-b11f-1450-a0a985ab6c29",
+    "ts": "2026-12-19T17:58:28.540Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "fc307cd4-4544-4c93-caf8-0c1a702bdba8",
+    "ts": "2026-12-19T17:58:20.666Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "fa64209b-1c75-ede1-5046-63b33d6c6666",
+    "ts": "2026-12-19T17:56:35.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "c2159bab-b0ef-4edb-0076-09eb815bc0ad",
+    "ts": "2026-12-19T17:55:16.246Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "2b586ba9-7313-0520-fd33-5f40105d97e8",
+    "ts": "2026-12-19T17:54:54.363Z",
+    "ch": "influencefranco",
+    "artists": "Zaz & Leo Rizzi",
+    "title": "Serendipia"
+  },
+  {
     "id": "51125259-5360-f152-e177-628ba891d7f3",
     "ts": "2026-12-19T17:53:10.087Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "Je cours après Marie (2014)"
-  },
-  {
-    "id": "c2d8a60e-9218-4861-599c-e03059f1a27d",
-    "ts": "2026-12-18T22:44:06.580Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "f2ef0381-6e0c-28a4-71a1-40af5c161c01",
-    "ts": "2026-12-18T22:43:06.654Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "18bb086a-5062-2473-0881-03d802c01893",
-    "ts": "2026-12-18T22:42:21.950Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "3511931e-9c02-c1c8-d41d-4f400e540882",
-    "ts": "2026-12-18T22:41:35.342Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "b52d0f8f-b298-d958-b095-b3cf9e7f807c",
-    "ts": "2026-12-18T22:39:29.440Z",
-    "ch": "attitudefranco",
-    "artists": "Alphonse Bisaillon",
-    "title": "l'avenir et moi"
   }
 ]
