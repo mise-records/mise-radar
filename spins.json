@@ -1,5 +1,26 @@
 [
   {
+    "id": "aff0aa66-9220-7ea4-aa3f-3656bb931100",
+    "ts": "2026-12-19T23:32:21.740Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "b95eba6d-718f-f0b8-b717-ac7b100fff4c",
+    "ts": "2026-12-19T23:31:25.746Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "94c45d17-2aae-735e-82ec-454c2f77c2d1",
+    "ts": "2026-12-19T23:31:17.312Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Nectar",
+    "title": "Même Vase Qu'hier"
+  },
+  {
     "id": "50ec3c12-226d-75d8-3588-023699cdb4d6",
     "ts": "2026-12-19T23:29:32.204Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgio & Coeur de Pirate",
     "title": "Concept flou"
-  },
-  {
-    "id": "31c430cf-a59c-77a9-d4da-0229b76758ce",
-    "ts": "2026-12-19T05:02:20.481Z",
-    "ch": "attitudefranco",
-    "artists": "Nick Neo",
-    "title": "Astrale"
-  },
-  {
-    "id": "7bbb037c-1fe0-988e-5501-404c2b57426d",
-    "ts": "2026-12-19T05:00:04.637Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "18cad7e3-a8b0-596a-0135-825bcb8c4d8c",
-    "ts": "2026-12-19T05:00:03.094Z",
-    "ch": "attitudefranco",
-    "artists": "PUST",
-    "title": "Y a pas d'pantoute"
   }
 ]
