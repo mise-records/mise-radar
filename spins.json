@@ -1,5 +1,33 @@
 [
   {
+    "id": "3503fa26-dbe7-3455-5348-da4210921235",
+    "ts": "2026-12-19T23:13:48.370Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
+    "id": "ac72b5b1-c507-f99d-2ec8-a44c61ca4f0c",
+    "ts": "2026-12-19T23:12:37.027Z",
+    "ch": "lestubesfranco",
+    "artists": "Rock Et Belles Oreilles",
+    "title": "Ca rend rap (1986)"
+  },
+  {
+    "id": "ce77d42c-b48c-9bad-2c53-7be4d59901cf",
+    "ts": "2026-12-19T23:11:38.453Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "6f2879b1-aae3-c8b8-daf7-dc77b0f45d49",
+    "ts": "2026-12-19T23:09:59.698Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Mon voisin (1997)"
+  },
+  {
     "id": "16849f1b-2eec-c2b7-5e88-e0d948762b1e",
     "ts": "2026-12-19T23:09:32.542Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Jalbert",
     "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "aacf4aa3-9a3c-6947-f4eb-1fadf02f3e22",
-    "ts": "2026-12-19T04:40:49.734Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "61b79996-ae2c-4055-1f67-81192a33907c",
-    "ts": "2026-12-19T04:39:29.237Z",
-    "ch": "influencefranco",
-    "artists": "Hurch",
-    "title": "Balloon"
-  },
-  {
-    "id": "7be98776-93fd-ba3a-c436-a2cf6e8ebb60",
-    "ts": "2026-12-19T04:38:34.165Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "6985c12c-6ee4-c72c-de55-aa933ca43d12",
-    "ts": "2026-12-19T04:36:12.948Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
   }
 ]
