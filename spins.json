@@ -1,5 +1,33 @@
 [
   {
+    "id": "1c156f01-ae6e-5b52-1979-db71db419d93",
+    "ts": "2026-12-19T00:33:32.574Z",
+    "ch": "attitudefranco",
+    "artists": "Attitude Franco",
+    "title": "Attitude Franco"
+  },
+  {
+    "id": "b2c116e2-d418-c832-23f6-bd9c76d990f5",
+    "ts": "2026-12-19T00:33:03.739Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "bc6a8731-2fee-d455-66fa-5aadbee6f40a",
+    "ts": "2026-12-19T00:31:39.095Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "51c52dd2-1636-a35c-b22c-aeb30fe105d3",
+    "ts": "2026-12-19T00:30:31.656Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
     "id": "f7ea9a72-dadc-16ba-4f3c-46148f494029",
     "ts": "2026-12-19T00:28:05.603Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "6967afec-8bda-7729-9fe1-a11b7fb642f6",
-    "ts": "2026-12-18T06:08:02.303Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "9b316787-a784-c240-3b1a-f7811ada57e9",
-    "ts": "2026-12-18T06:07:51.248Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "16b840ea-88fa-7725-35af-adc0e95e2695",
-    "ts": "2026-12-18T06:06:58.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "fda85a48-51fe-de15-f678-8f96b67b94fa",
-    "ts": "2026-12-18T06:04:27.646Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1980)"
   }
 ]
