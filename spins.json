@@ -1,5 +1,47 @@
 [
   {
+    "id": "060c9fdd-766c-c399-cd61-10aff202170f",
+    "ts": "2026-12-19T18:08:12.576Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "fb05a86f-3570-d152-b905-bf227a68544a",
+    "ts": "2026-12-19T18:08:02.214Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
+    "id": "7f6861b2-7aa2-18fe-a623-8422273294e8",
+    "ts": "2026-12-19T18:07:57.714Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "4d0084a4-827c-0a26-24ba-45884417923c",
+    "ts": "2026-12-19T18:06:05.013Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "14f894ed-4dc9-0944-da19-aef5d48089d7",
+    "ts": "2026-12-19T18:05:23.301Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "e2fa1fe7-9346-22cb-de8a-c8ae916736ad",
+    "ts": "2026-12-19T18:05:08.799Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
     "id": "7420d2c7-8be0-0358-8527-b88ec1c9ce62",
     "ts": "2026-12-19T18:02:44.780Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marie-mai",
     "title": "Sur Le Plancher"
-  },
-  {
-    "id": "8af62b15-e738-a1dc-1338-b2bc6504f390",
-    "ts": "2026-12-18T22:56:28.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "e30a8018-d19b-16d6-705a-894ddac02afb",
-    "ts": "2026-12-18T22:55:33.753Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Tout pour plaire (radio edit)"
-  },
-  {
-    "id": "cb6172a6-2742-7daf-b44d-b8e51533f70a",
-    "ts": "2026-12-18T22:55:19.690Z",
-    "ch": "attitudefranco",
-    "artists": "Thomas Fersen",
-    "title": "Deux pieds (2003)"
-  },
-  {
-    "id": "f6e7c8fb-1f70-2105-322d-ed17706dd5f5",
-    "ts": "2026-12-18T22:53:02.698Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "448ec5d8-5b38-eefe-997c-cdc28464b546",
-    "ts": "2026-12-18T22:52:08.080Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "d633c720-9416-d636-3963-c55b8cb10b02",
-    "ts": "2026-12-18T22:51:28.993Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
   }
 ]
