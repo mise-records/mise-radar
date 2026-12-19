@@ -1,5 +1,40 @@
 [
   {
+    "id": "a5e5bc12-5960-f870-11fa-f341ad9651ab",
+    "ts": "2026-12-19T21:43:28.892Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "6e92f334-1671-b617-8a20-2d2795b92adc",
+    "ts": "2026-12-19T21:43:09.005Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "9309cbf7-9e5e-d991-8d9d-bce4ed39026d",
+    "ts": "2026-12-19T21:41:27.356Z",
+    "ch": "influencefranco",
+    "artists": "6ODEM3",
+    "title": "Hedi Dior"
+  },
+  {
+    "id": "35ab3fc5-12df-f7f1-c3c5-cb22c4421397",
+    "ts": "2026-12-19T21:40:48.906Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "61c7394c-32be-b0d8-5160-394897c3ecf3",
+    "ts": "2026-12-19T21:40:28.559Z",
+    "ch": "attitudefranco",
+    "artists": "Lendemain de veille",
+    "title": "La game (Buddés)"
+  },
+  {
     "id": "9b2a08e5-8e69-10a6-1efc-ed216a03f8cf",
     "ts": "2026-12-19T21:38:05.408Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Salebarbes",
     "title": "Good Lord"
-  },
-  {
-    "id": "ca4d212e-50ec-c60b-7b62-d93d7ddee17e",
-    "ts": "2026-12-19T03:16:57.361Z",
-    "ch": "attitudefranco",
-    "artists": "P3",
-    "title": "MTL 3 BUF 4"
-  },
-  {
-    "id": "038ebfc3-17a2-661d-a35d-365aef08d0c5",
-    "ts": "2026-12-19T03:16:26.155Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "PAS MA FAUTE"
-  },
-  {
-    "id": "1c11a0e9-fdbe-4bb6-5fb7-7ea67af80cf4",
-    "ts": "2026-12-19T03:14:04.013Z",
-    "ch": "lestubesfranco",
-    "artists": "Edith Butler",
-    "title": "Paquetville (1980)"
-  },
-  {
-    "id": "c61ec2b5-d65b-c0dc-13de-ddc11a71f3fd",
-    "ts": "2026-12-19T03:12:44.474Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
-  },
-  {
-    "id": "2c99eaf7-5808-d6ab-ecc7-96c2c9b09b1e",
-    "ts": "2026-12-19T03:10:00.343Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
   }
 ]
