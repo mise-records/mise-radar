@@ -1,5 +1,47 @@
 [
   {
+    "id": "cfa98ca3-4b07-0a68-d551-49439ebb4dd7",
+    "ts": "2026-12-19T15:59:31.045Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, chérie",
+    "title": "Les avions"
+  },
+  {
+    "id": "8367519d-a27a-ad36-7b4b-5a7d08cea83c",
+    "ts": "2026-12-19T15:57:51.211Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
+    "id": "e2fb733b-3205-9429-06e3-96704199ed7a",
+    "ts": "2026-12-19T15:57:41.912Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "bedfdf91-ab4e-bce8-0e11-73c96eb93643",
+    "ts": "2026-12-19T15:56:44.509Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Léo (rentre à la maison)"
+  },
+  {
+    "id": "c9e07941-8ad1-4d90-3e13-6d6a6dd09e0d",
+    "ts": "2026-12-19T15:55:42.331Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "be019750-6b98-de7b-8bb0-1f85e33edc12",
+    "ts": "2026-12-19T15:54:21.207Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Mauvais reve"
+  },
+  {
     "id": "06b63580-0669-9391-dc02-3c2aaac77ebe",
     "ts": "2026-12-19T15:53:56.083Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Patrick Watson",
     "title": "Je te laisserai des mots"
-  },
-  {
-    "id": "faa9b219-5001-f758-05f4-41d1133efe4c",
-    "ts": "2026-12-18T20:40:08.855Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "2cdf6e48-61ea-075b-ed3f-1c34084a11fc",
-    "ts": "2026-12-18T20:39:33.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Signe (avec Statzz)"
-  },
-  {
-    "id": "eba1aeeb-2058-e2f5-8609-b71a42dd8738",
-    "ts": "2026-12-18T20:37:47.990Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "dcc82bcb-3a70-8874-e16e-8648c9d847de",
-    "ts": "2026-12-18T20:37:07.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "d00c2aa3-a153-c64a-b307-125414ff8dda",
-    "ts": "2026-12-18T20:36:42.632Z",
-    "ch": "influencefranco",
-    "artists": "Joé Dwèt Filé & Burna Boy",
-    "title": "4 Kampé II"
-  },
-  {
-    "id": "e3cf1544-88df-d2b6-beed-a51f7ddffc28",
-    "ts": "2026-12-18T20:34:32.704Z",
-    "ch": "influencefranco",
-    "artists": "Phil Rxcket",
-    "title": "Jealous (VF) [feat. William Cloutier]"
   }
 ]
