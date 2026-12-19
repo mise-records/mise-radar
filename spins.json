@@ -1,5 +1,40 @@
 [
   {
+    "id": "4b3a46ae-3696-dd98-4760-5a95d331bd63",
+    "ts": "2026-12-19T08:59:55.323Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Scott",
+    "title": "Woodstock"
+  },
+  {
+    "id": "545aacfd-cfc0-d271-203c-3babbba85a9e",
+    "ts": "2026-12-19T08:58:27.490Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "f7901049-2f4e-86e9-d31b-dcc9d519c12f",
+    "ts": "2026-12-19T08:57:59.273Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "383b8883-8bf6-0c0e-ddea-32b76a26fd05",
+    "ts": "2026-12-19T08:57:14.451Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "0233e06a-23a7-46ee-f9e5-1e4ac67067ef",
+    "ts": "2026-12-19T08:56:50.858Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
     "id": "b5ae614c-a5f3-5b0a-872d-5755b8495487",
     "ts": "2026-12-19T08:55:22.495Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Salgrimo, Le Ice",
     "title": "Collimateur"
-  },
-  {
-    "id": "516d88f2-45ae-abc7-0832-e89096b5baa0",
-    "ts": "2026-12-18T13:44:12.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "c14a2229-62d7-4e51-3a8c-5dbcd24b5bb1",
-    "ts": "2026-12-18T13:42:31.941Z",
-    "ch": "attitudefranco",
-    "artists": "FUUDGE",
-    "title": "La honte"
-  },
-  {
-    "id": "5b0112a6-b500-cce4-06db-d9d836ad4d68",
-    "ts": "2026-12-18T13:42:23.370Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "105329e9-c5bb-b4e8-5ef4-cfae575981ff",
-    "ts": "2026-12-18T13:40:03.658Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "9a556feb-5961-4a6c-7bb9-186adad5d54e",
-    "ts": "2026-12-18T13:39:35.464Z",
-    "ch": "influencefranco",
-    "artists": "Nikki Yanofsky",
-    "title": "Big Mouth (version Française)"
   }
 ]
