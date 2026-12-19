@@ -1,5 +1,26 @@
 [
   {
+    "id": "5ba82f3d-2a17-d759-9ee6-5eae34833226",
+    "ts": "2026-12-19T20:07:56.217Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "0bf3d939-7024-90fe-de92-77d63477b2cd",
+    "ts": "2026-12-19T20:06:40.346Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "09cc8c6a-8d8d-354b-f26f-3bebdcf30dae",
+    "ts": "2026-12-19T20:06:29.023Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "32e6d9c0-2055-9553-4ee3-ea69b5b07658",
     "ts": "2026-12-19T20:04:10.892Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "61d75c79-d49d-8016-c387-ef6235900f56",
-    "ts": "2026-12-19T01:04:51.764Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Heaven Sent"
-  },
-  {
-    "id": "357e7c92-d20d-c1a2-1f25-dcf62f5e0c08",
-    "ts": "2026-12-19T01:02:51.203Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "bd0a90ae-1a58-80ad-a4d6-5ad691a0b8f0",
-    "ts": "2026-12-19T01:02:44.301Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "Dans ma tête"
   }
 ]
