@@ -1,5 +1,40 @@
 [
   {
+    "id": "e8d9591c-609c-d3ec-f67f-46be4680add5",
+    "ts": "2026-12-19T09:20:00.611Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "8196e118-4dc9-1d84-8b42-6e1269f24599",
+    "ts": "2026-12-19T09:19:12.221Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "19b8a10b-0d40-b78c-40d6-97fee7640ba3",
+    "ts": "2026-12-19T09:17:32.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Lara Fabian",
+    "title": "Leila (1995)"
+  },
+  {
+    "id": "b3e08250-a7a1-67b3-822f-63bcdbdf7d1c",
+    "ts": "2026-12-19T09:16:02.732Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "3b4f28e9-fdae-8366-0203-81b6357a3596",
+    "ts": "2026-12-19T09:15:59.861Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Feu de paille (2003)"
+  },
+  {
     "id": "f552074a-70b1-d57b-0e98-267ce20d1a31",
     "ts": "2026-12-19T09:13:55.944Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bohemienne",
     "title": "Marjo a propos de"
-  },
-  {
-    "id": "16f4f454-20d7-ad21-4432-3e864a6771a5",
-    "ts": "2026-12-18T14:03:41.584Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "f55a7194-8753-ff18-8133-279f18032f85",
-    "ts": "2026-12-18T14:02:29.860Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "0ea6cbec-fd80-711a-5321-e1aac3ed4b25",
-    "ts": "2026-12-18T14:01:54.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "1b5e1c4e-f60b-c2a9-430c-cd746ab95584",
-    "ts": "2026-12-18T14:01:09.987Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
-  },
-  {
-    "id": "0ff234e0-ebf5-4eb8-dba8-04d31c2857c4",
-    "ts": "2026-12-18T13:59:37.650Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Clio",
-    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
   }
 ]
