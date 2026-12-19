@@ -1,5 +1,26 @@
 [
   {
+    "id": "54d6d519-e32e-21b2-afb1-dcc40c52c1b3",
+    "ts": "2026-12-19T15:49:02.286Z",
+    "ch": "attitudefranco",
+    "artists": "France D'amour",
+    "title": "Mon frere (1994)"
+  },
+  {
+    "id": "5b2f230b-70c5-5758-2e40-fd51c43e458f",
+    "ts": "2026-12-19T15:48:38.526Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "038477ae-5592-6f6c-0702-ed35660e237d",
+    "ts": "2026-12-19T15:48:20.848Z",
+    "ch": "influencefranco",
+    "artists": "Disskidz",
+    "title": "Vagabond"
+  },
+  {
     "id": "9da1e30a-e6cb-b6a9-5f28-7cb5ab9a527f",
     "ts": "2026-12-19T15:46:13.988Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "67929ee2-ddd4-47df-04c8-377be60af654",
-    "ts": "2026-12-18T20:29:29.220Z",
-    "ch": "attitudefranco",
-    "artists": "Les Hay Babies",
-    "title": "Entre le chien et le loup"
-  },
-  {
-    "id": "a61d2027-a316-c4a1-a16c-5f3b2fd457e3",
-    "ts": "2026-12-18T20:28:53.469Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "2b0d7bb8-9ad9-6465-197b-49e6777e1bce",
-    "ts": "2026-12-18T20:27:38.680Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
   }
 ]
