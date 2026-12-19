@@ -1,5 +1,33 @@
 [
   {
+    "id": "9efb20f1-992c-e7ce-aed5-67690dd5ffeb",
+    "ts": "2026-12-19T18:38:06.501Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "9d5b0f5f-d085-045b-65f6-ba591397d862",
+    "ts": "2026-12-19T18:35:52.398Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "2e62cdd5-0c95-a9e7-f425-46c8975f15ed",
+    "ts": "2026-12-19T18:35:27.620Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Le feu de chaque jour (2014)"
+  },
+  {
+    "id": "5212b144-479c-ab50-f7a8-08fe2e267e6b",
+    "ts": "2026-12-19T18:35:09.801Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
     "id": "a59f6b39-6ece-3ce7-5446-e4e962c14481",
     "ts": "2026-12-19T18:32:56.226Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "b25b4593-f23e-a2ed-3d02-0f5a3271f0b2",
-    "ts": "2026-12-18T23:26:33.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "5e5328ff-1f1d-5576-aea0-080e8b0289f3",
-    "ts": "2026-12-18T23:25:10.017Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "27881b9c-2960-5fc1-f31d-c096c7041053",
-    "ts": "2026-12-18T23:24:01.929Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "8a22a23c-c560-cba9-36e1-7cb2550cdf7e",
-    "ts": "2026-12-18T23:22:25.451Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
