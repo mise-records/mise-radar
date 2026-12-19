@@ -1,10 +1,31 @@
 [
   {
+    "id": "de21acb5-46eb-ac1b-474b-6a45e0cb2900",
+    "ts": "2026-12-19T15:31:58.686Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "0767254b-3b54-64fe-3dfb-752c9d8cde9e",
+    "ts": "2026-12-19T15:30:39.994Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
     "id": "1c9d1b18-1dc8-ee55-c37c-52f8ee6ed963",
     "ts": "2026-12-19T15:28:57.785Z",
     "ch": "attitudefranco",
     "artists": "Bel And Quinn",
     "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "e10a3e0a-fdfb-b227-5b7d-707432d23c7f",
+    "ts": "2026-12-19T15:28:13.364Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
   },
   {
     "id": "2aeda59d-d79c-facf-d737-d2c68139b935",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "c9d901a7-4091-5b71-0fca-80d294f82c8f",
-    "ts": "2026-12-18T20:12:40.566Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "0eafeb1b-ce13-93d5-51c9-63f7ca4f3244",
-    "ts": "2026-12-18T20:10:40.910Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Domino"
-  },
-  {
-    "id": "d5c0ddd7-5933-6919-7af8-10ed95dd8d8b",
-    "ts": "2026-12-18T20:10:05.689Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Spread Love"
   }
 ]
