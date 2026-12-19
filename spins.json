@@ -1,5 +1,33 @@
 [
   {
+    "id": "8f7614b5-3a4b-6cb5-dcae-6664194ad5cb",
+    "ts": "2026-12-19T12:49:00.893Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "e876877c-8747-2856-069e-222ef7d68842",
+    "ts": "2026-12-19T12:47:33.225Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "7cc3b28c-717b-0d0d-902d-8023f8850b5e",
+    "ts": "2026-12-19T12:47:31.471Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "f6fdc348-5aca-2a3c-9f83-6cb93d8bc62c",
+    "ts": "2026-12-19T12:46:35.876Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Hawaienne (2004)"
+  },
+  {
     "id": "2baca25e-c7ea-59c5-f5f6-327fa549ff0f",
     "ts": "2026-12-19T12:44:50.759Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Katrine Sansregret",
     "title": "Dans un elan"
-  },
-  {
-    "id": "dc22ba77-a87d-4739-6c26-a314b23b38ac",
-    "ts": "2026-12-18T17:31:46.173Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "efa8ee56-445d-9058-fb98-71e0614262ff",
-    "ts": "2026-12-18T17:29:52.726Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Brokie"
-  },
-  {
-    "id": "0b123939-c0b5-d306-cf77-46889c3ab9ca",
-    "ts": "2026-12-18T17:28:54.750Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "2a44713c-8b42-b4db-d636-e1661c595a84",
-    "ts": "2026-12-18T17:28:29.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
   }
 ]
