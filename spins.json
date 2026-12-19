@@ -1,5 +1,68 @@
 [
   {
+    "id": "4bddd08e-aa82-b188-9cc8-8501a2b348dc",
+    "ts": "2026-12-19T17:27:49.849Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "1a102a7b-8655-1b49-1321-a0525a1bc261",
+    "ts": "2026-12-19T17:27:29.732Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "453d59a9-1315-d890-1a84-4b242e8af5fd",
+    "ts": "2026-12-19T17:26:50.376Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "2abf3eff-f2b0-03be-3d39-4e21b5d555eb",
+    "ts": "2026-12-19T17:24:48.395Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "38358ed1-cd16-43c2-7c21-854309ce007f",
+    "ts": "2026-12-19T17:24:13.119Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
+    "id": "5a2a2896-341c-2ad7-bdb8-b64ec8a16baf",
+    "ts": "2026-12-19T17:22:16.558Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "2b6ca964-9a30-8ee3-82a9-8c2be30057bc",
+    "ts": "2026-12-19T17:21:19.452Z",
+    "ch": "influencefranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "953e3224-f4a8-8aea-edfc-144c98aa017c",
+    "ts": "2026-12-19T17:19:48.691Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "8c091209-6e78-b614-23eb-6ea68e7f56e1",
+    "ts": "2026-12-19T17:19:23.142Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Entre partout et nulle part (2009)"
+  },
+  {
     "id": "21b3e6e6-20e5-f169-126a-4e10b7724776",
     "ts": "2026-12-19T17:17:30.612Z",
     "ch": "influencefranco",
@@ -6935,68 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Misteur Valaire feat. Karim Ouellet",
     "title": "L'amour est un monstre (2014)"
-  },
-  {
-    "id": "561d7c4c-f212-6542-6d70-328324363d46",
-    "ts": "2026-12-18T22:10:22.507Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "191cdcaf-3e5a-d33f-2423-3b32305fcd4e",
-    "ts": "2026-12-18T22:09:20.932Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "La fin d'une époque"
-  },
-  {
-    "id": "13c1ebcc-95a4-de08-1a74-0b0dd434ce83",
-    "ts": "2026-12-18T22:08:23.650Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "cf71be75-137c-1324-94a0-81109b04c8e1",
-    "ts": "2026-12-18T22:06:32.365Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "3ba8294d-6a56-65bf-ceef-7cd0509eb36d",
-    "ts": "2026-12-18T22:04:54.697Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott",
-    "title": "Noel chez nous"
-  },
-  {
-    "id": "1c0cc5b3-81e1-ad84-eebc-596e017c4595",
-    "ts": "2026-12-18T22:03:57.049Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "868be1ca-97ea-f075-5414-611614e5850d",
-    "ts": "2026-12-18T22:02:49.630Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "44e3057e-c3c1-a1e8-610a-a271ce3d5dda",
-    "ts": "2026-12-18T21:59:59.111Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "10dade6b-ad70-8046-7db8-f424fc4a581d",
-    "ts": "2026-12-18T21:59:47.430Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
   }
 ]
