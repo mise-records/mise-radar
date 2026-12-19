@@ -1,5 +1,26 @@
 [
   {
+    "id": "0144d3ea-1032-23d9-d447-6b58c506ffcc",
+    "ts": "2026-12-19T01:48:36.393Z",
+    "ch": "influencefranco",
+    "artists": "Laurence St-martin, Adamo",
+    "title": "Premier Rodeo"
+  },
+  {
+    "id": "13fe778e-fb7e-6a7f-e6f7-e903ef219f56",
+    "ts": "2026-12-19T01:46:32.883Z",
+    "ch": "influencefranco",
+    "artists": "Nikolas Anka",
+    "title": "Plus loin"
+  },
+  {
+    "id": "0901b09a-8cee-d25e-a381-af733538422b",
+    "ts": "2026-12-19T01:45:23.686Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
     "id": "f59139cd-f80f-38b2-305c-54bec2748e72",
     "ts": "2026-12-19T01:43:44.798Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "c2790e3c-b2c1-c4ea-2840-8af7abbcd290",
-    "ts": "2026-12-18T07:01:16.090Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "58715ac5-075c-24f6-8641-90f71b476e06",
-    "ts": "2026-12-18T06:59:57.625Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "3cec9a49-fe44-44e7-1415-033bfcad11df",
-    "ts": "2026-12-18T06:58:25.011Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
   }
 ]
