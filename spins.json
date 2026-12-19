@@ -1,5 +1,12 @@
 [
   {
+    "id": "9a47c419-9b16-6663-85b6-42de3497a369",
+    "ts": "2026-12-19T01:39:37.946Z",
+    "ch": "attitudefranco",
+    "artists": "P2",
+    "title": "MTL 2 BUF 0"
+  },
+  {
     "id": "3b46a050-066c-5b41-0e07-a076d8fa57c8",
     "ts": "2026-12-19T01:37:53.033Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les soeurs Boulay",
     "title": "Mappemonde"
-  },
-  {
-    "id": "954a9b74-09c2-f790-b736-10920d7ac3e1",
-    "ts": "2026-12-18T06:55:12.631Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Desastre"
   }
 ]
