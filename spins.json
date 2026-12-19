@@ -1,5 +1,26 @@
 [
   {
+    "id": "485e9e1c-0d76-44fe-0428-0069b56f04b3",
+    "ts": "2026-12-19T02:48:27.905Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Quitte ou double"
+  },
+  {
+    "id": "55450c8e-1128-b780-30cc-38c09f3a2371",
+    "ts": "2026-12-19T02:47:52.842Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
+    "id": "85cb15d0-653d-244a-d1e5-e3c4ca357847",
+    "ts": "2026-12-19T02:45:16.980Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
     "id": "b804c4fe-a6e6-8d02-bf7f-4098d8ddd998",
     "ts": "2026-12-19T02:44:44.867Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lous and The Yakuza",
     "title": "Dilemme"
-  },
-  {
-    "id": "fb20087c-5975-3504-6462-ffa4d1151c2c",
-    "ts": "2026-12-18T07:43:36.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "0603b23c-8036-3873-c1ba-7be75d84df7f",
-    "ts": "2026-12-18T07:43:19.464Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Fous de nous deux"
-  },
-  {
-    "id": "c963a026-ff35-76f7-a03a-32d916d84eba",
-    "ts": "2026-12-18T07:41:58.420Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Pas le temps de jouer"
   }
 ]
