@@ -1,5 +1,40 @@
 [
   {
+    "id": "e321c40b-46c5-4fe8-9af5-03f964c3541c",
+    "ts": "2026-12-19T13:14:47.837Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
+    "id": "5255c6f3-606e-c4fa-bc45-4f9e40465e55",
+    "ts": "2026-12-19T13:13:39.253Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est notre fete aujourd'hui"
+  },
+  {
+    "id": "ffb62a2c-e075-91b6-36b3-eab991b3a487",
+    "ts": "2026-12-19T13:10:49.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "0d2b18c4-0084-c9fb-0f98-1bb241b36547",
+    "ts": "2026-12-19T13:10:38.674Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "23d2d13a-073a-7904-75e0-612f8484ad86",
+    "ts": "2026-12-19T13:10:32.128Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
     "id": "7765b766-31fc-3bef-44c8-a895cd94b843",
     "ts": "2026-12-19T13:07:52.392Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "France D'Amour",
     "title": "Animal (1992)"
-  },
-  {
-    "id": "b14c54a9-4c3e-81c8-0f26-dcb1bd8ee51e",
-    "ts": "2026-12-18T17:53:39.772Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "1bcad25d-f0e8-7e94-6677-e41879a61d00",
-    "ts": "2026-12-18T17:52:22.883Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "08a2ecb7-7adf-be5a-c891-d0fcb6cb06b0",
-    "ts": "2026-12-18T17:52:06.284Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "208bb1ed-0fe1-8f6c-b793-d5967f1340d9",
-    "ts": "2026-12-18T17:50:44.802Z",
-    "ch": "influencefranco",
-    "artists": "Sky Lier",
-    "title": "Faire du mal (feat. Aurèle)"
-  },
-  {
-    "id": "03def3e2-ffd4-08d0-055d-616d916db63b",
-    "ts": "2026-12-18T17:49:31.017Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
   }
 ]
