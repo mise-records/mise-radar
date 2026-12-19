@@ -1,5 +1,33 @@
 [
   {
+    "id": "dc58986d-ec84-fce0-fea1-2cbc6ef9505e",
+    "ts": "2026-12-19T09:43:54.806Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "c4d7771b-cf98-7e92-bca1-7384cfcd810f",
+    "ts": "2026-12-19T09:43:34.650Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "c8c5ab1e-2cc3-84d5-6c6a-54192948db15",
+    "ts": "2026-12-19T09:43:30.404Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "3e0e4b3f-a073-5d68-48fa-f62105fabad7",
+    "ts": "2026-12-19T09:40:51.093Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
     "id": "a30fa1e4-473b-edfb-4a91-f475de6e0949",
     "ts": "2026-12-19T09:40:13.524Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "0def8daf-5087-5df2-7980-1d29d8849eca",
-    "ts": "2026-12-18T14:28:15.472Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Harmonie du soir a Chateauguay"
-  },
-  {
-    "id": "a3624fc3-ab25-c033-621f-19b21c94db30",
-    "ts": "2026-12-18T14:27:54.167Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "7a361041-bc10-cb2f-b40a-dc9ced0f1df0",
-    "ts": "2026-12-18T14:25:52.406Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "30f4a774-0db9-a816-78d8-54c5f6c058a3",
-    "ts": "2026-12-18T14:24:36.463Z",
-    "ch": "attitudefranco",
-    "artists": "Djou",
-    "title": "Immobile"
   }
 ]
