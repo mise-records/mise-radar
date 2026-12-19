@@ -1,5 +1,33 @@
 [
   {
+    "id": "071d352f-d0f4-5ba9-4ecf-8fb9d50cfe2a",
+    "ts": "2026-12-19T07:23:56.860Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "2458cd0e-655d-f925-0221-5c2a22be1d03",
+    "ts": "2026-12-19T07:23:05.389Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "77892b87-c1f1-06e6-e6c9-4c187aa1cc08",
+    "ts": "2026-12-19T07:22:50.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Camille",
+    "title": "Baby Carni Bird"
+  },
+  {
+    "id": "2961fb1b-4680-b35e-63d5-55eb0ec20cc2",
+    "ts": "2026-12-19T07:21:06.346Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
     "id": "d383c6ba-192d-5729-b594-257ffea5f60d",
     "ts": "2026-12-19T07:20:00.505Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "9ed90db8-4851-48fd-b118-612aa8d4f226",
-    "ts": "2026-12-18T12:12:53.511Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "d0209e9a-d69c-19ed-b315-11ea64fd7093",
-    "ts": "2026-12-18T12:12:50.410Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "cad75235-dd43-84cd-9c7b-cf8fe82329ec",
-    "ts": "2026-12-18T12:09:53.381Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "53171dc3-2870-dad8-ff3c-5bef41db8b83",
-    "ts": "2026-12-18T12:09:51.292Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
