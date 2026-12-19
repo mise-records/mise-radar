@@ -1,5 +1,40 @@
 [
   {
+    "id": "50ec3c12-226d-75d8-3588-023699cdb4d6",
+    "ts": "2026-12-19T23:29:32.204Z",
+    "ch": "influencefranco",
+    "artists": "ZorroSlice",
+    "title": "Last Dance"
+  },
+  {
+    "id": "d701611f-3112-f4de-d81c-51c9c328a988",
+    "ts": "2026-12-19T23:28:50.685Z",
+    "ch": "attitudefranco",
+    "artists": "Amylie",
+    "title": "Les filles (2012)"
+  },
+  {
+    "id": "831259fe-6940-0827-f31d-3883dbcf9cec",
+    "ts": "2026-12-19T23:28:08.514Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "0e75d85d-c7d7-474f-3a10-eff523904ed9",
+    "ts": "2026-12-19T23:26:06.002Z",
+    "ch": "influencefranco",
+    "artists": "Joé Dwèt Filé & Burna Boy",
+    "title": "4 Kampé II"
+  },
+  {
+    "id": "429be45c-dc5b-a097-7312-a3dd9d695062",
+    "ts": "2026-12-19T23:24:35.216Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Merci Ben!"
+  },
+  {
     "id": "61248c02-01a3-baf0-7252-c8af9eb70676",
     "ts": "2026-12-19T23:23:38.803Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "PUST",
     "title": "Y a pas d'pantoute"
-  },
-  {
-    "id": "f3755e4a-b788-ddd8-ae68-6a31c7533f09",
-    "ts": "2026-12-19T04:58:29.022Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "253e72dc-eda2-2706-82cb-b27109b4b750",
-    "ts": "2026-12-19T04:56:54.411Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "f0ee233e-c724-b30f-5659-5988a1788673",
-    "ts": "2026-12-19T04:55:07.759Z",
-    "ch": "influencefranco",
-    "artists": "Petit Roi",
-    "title": "Labyrinthe"
-  },
-  {
-    "id": "fd30767e-ae30-c77a-c6c7-396c87fdb912",
-    "ts": "2026-12-19T04:52:03.073Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "04d71820-f190-e3b9-5b87-0dd712e2131a",
-    "ts": "2026-12-19T04:51:39.707Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
   }
 ]
