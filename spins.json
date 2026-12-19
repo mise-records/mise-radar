@@ -1,5 +1,33 @@
 [
   {
+    "id": "7b652f32-d176-bb5a-c02b-ddc0a398fcd2",
+    "ts": "2026-12-19T11:59:01.749Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "17541756-f237-853d-50dd-981ac51ad5be",
+    "ts": "2026-12-19T11:58:14.971Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "033d86bc-345d-3634-cf2d-ebc764774814",
+    "ts": "2026-12-19T11:55:54.535Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "7f0bf8dd-4364-0b45-dad0-5b74e657f5b3",
+    "ts": "2026-12-19T11:55:35.511Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
     "id": "6e754237-1af2-2344-f882-9027e52fe401",
     "ts": "2026-12-19T11:52:40.432Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loco Locass",
     "title": "Groove grave (2004)"
-  },
-  {
-    "id": "2d3e5c9a-dc7b-d13e-3214-5a26c0698665",
-    "ts": "2026-12-18T16:39:01.936Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "7d875eab-d761-85b5-38c2-783cbd24aeb0",
-    "ts": "2026-12-18T16:38:12.621Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "bc89ccea-523d-05dc-4b1e-3139ea7492ca",
-    "ts": "2026-12-18T16:36:57.327Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "72bc187e-590c-9b9d-0846-0329f56b5508",
-    "ts": "2026-12-18T16:36:01.156Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
   }
 ]
