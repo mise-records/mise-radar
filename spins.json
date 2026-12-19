@@ -1,5 +1,40 @@
 [
   {
+    "id": "0cd238c4-ea84-49f2-d857-7c1691da418d",
+    "ts": "2026-12-19T00:09:32.928Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
+    "id": "a8330f8e-f2b2-f504-4e41-d5ba3209d35b",
+    "ts": "2026-12-19T00:08:53.828Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
+    "id": "f12a1f24-c87e-c3d0-f2f7-bb224b43f783",
+    "ts": "2026-12-19T00:07:13.172Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "SQ Remix"
+  },
+  {
+    "id": "761edaa6-6735-4556-de84-4dac163614e7",
+    "ts": "2026-12-19T00:05:17.090Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le geant beaupre (1974)"
+  },
+  {
+    "id": "38732a21-32b3-8369-3d2d-b8e90ab0c6e8",
+    "ts": "2026-12-19T00:04:29.386Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
     "id": "b6012a06-71e7-346d-5161-00958599dfe0",
     "ts": "2026-12-19T00:01:45.322Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "66a8a21b-b147-a8b5-fab2-8ce93e35af61",
-    "ts": "2026-12-18T05:43:54.892Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "La bataille"
-  },
-  {
-    "id": "4129316d-fc1e-e7eb-cc9e-4825129ce86a",
-    "ts": "2026-12-18T05:43:26.222Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo & Shreez",
-    "title": "Chill?"
-  },
-  {
-    "id": "e6515822-9701-6e9c-6e3b-5854bbfe2c55",
-    "ts": "2026-12-18T05:40:55.037Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Resistence"
-  },
-  {
-    "id": "ce45a1b5-c6dd-aca2-6d8b-51e3a8eea865",
-    "ts": "2026-12-18T05:40:51.415Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "de4a7076-5535-d517-330d-032e6317012b",
-    "ts": "2026-12-18T05:40:34.277Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
   }
 ]
