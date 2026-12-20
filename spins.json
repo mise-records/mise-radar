@@ -1,5 +1,68 @@
 [
   {
+    "id": "6b61c3cc-0981-7dd0-6798-cc45d2812628",
+    "ts": "2026-12-20T18:03:10.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "529c711c-4bbb-4289-eb91-7671d4af34ae",
+    "ts": "2026-12-20T18:02:47.343Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "49f3293f-aba5-fb5e-d16b-ae2d2b98c57a",
+    "ts": "2026-12-20T18:02:29.566Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "b4eafb28-7f4a-a5dc-be77-37220b7f2bf4",
+    "ts": "2026-12-20T18:00:48.674Z",
+    "ch": "lestubesfranco",
+    "artists": "Angele Arsenault",
+    "title": "Paniquez pas pour rien"
+  },
+  {
+    "id": "c1c85b76-6cd8-f65c-1062-98081f6650f7",
+    "ts": "2026-12-20T17:59:37.661Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
+    "id": "f13c2949-49ff-0513-b14e-664bb77eb90b",
+    "ts": "2026-12-20T17:59:19.512Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Si ton coeur bat"
+  },
+  {
+    "id": "8565df36-4fae-6cdc-c736-23c62026e9d5",
+    "ts": "2026-12-20T17:56:29.504Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
+    "id": "0e5f3efa-064b-fa13-5a75-23da22952c71",
+    "ts": "2026-12-20T17:56:24.727Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "f70c5b8d-e887-9e33-aacd-b8160b1185a6",
+    "ts": "2026-12-20T17:56:12.012Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
     "id": "86b9b381-0ca9-a8ae-6689-138ee1b181e4",
     "ts": "2026-12-20T17:52:41.882Z",
     "ch": "lestubesfranco",
@@ -6935,68 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louve",
     "title": "laplusbelle"
-  },
-  {
-    "id": "d77dc5dd-190e-dce6-0842-f9ba8aec5962",
-    "ts": "2026-12-19T22:35:03.920Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Bélanger",
-    "title": "Pour le réveillon"
-  },
-  {
-    "id": "aa41607b-fd34-4276-b72d-b7f98b106f5b",
-    "ts": "2026-12-19T22:34:46.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "3cb6c9f6-1d1f-bba1-c56f-762cf1d57966",
-    "ts": "2026-12-19T22:34:25.315Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "88255dcd-58ad-9238-9c61-d296923786a9",
-    "ts": "2026-12-19T22:31:01.221Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "970584a4-d82b-c253-897b-e2b7ad4dff4e",
-    "ts": "2026-12-19T22:30:20.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Angela (1988)"
-  },
-  {
-    "id": "d348ddee-33ca-5b8f-cbef-63237793ca0f",
-    "ts": "2026-12-19T22:30:11.812Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
-  },
-  {
-    "id": "17ee9235-35f6-5969-0195-f88a59942819",
-    "ts": "2026-12-19T22:27:35.540Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "2677f529-1484-41b1-8a37-da7fa1c25f92",
-    "ts": "2026-12-19T22:26:33.243Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "f5d09b77-a665-09f7-ef77-fdf9723a1af8",
-    "ts": "2026-12-19T22:26:14.204Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
   }
 ]
