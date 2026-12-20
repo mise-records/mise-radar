@@ -1,5 +1,40 @@
 [
   {
+    "id": "49e7ae3f-231c-682e-564c-6a5c86a30de3",
+    "ts": "2026-12-20T12:48:27.711Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "J'irai ou tu iras (1995)"
+  },
+  {
+    "id": "31969725-acb2-275e-19be-1d25c64e590e",
+    "ts": "2026-12-20T12:47:25.694Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "53fdce89-dd46-77d3-fdca-cc0a473f0e4b",
+    "ts": "2026-12-20T12:47:19.118Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Arseneau",
+    "title": "Guerir les murs"
+  },
+  {
+    "id": "135fbbde-2541-878a-8f50-90e32d6dc38e",
+    "ts": "2026-12-20T12:44:47.101Z",
+    "ch": "attitudefranco",
+    "artists": "Emilie-Claire Barlow",
+    "title": "Dans les rues de Quebec"
+  },
+  {
+    "id": "cf56c0c8-b69a-3bce-3127-dfd42b0671af",
+    "ts": "2026-12-20T12:44:38.111Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
     "id": "2ec1364a-23a0-b549-e2a6-94bfc501b1e6",
     "ts": "2026-12-20T12:43:07.481Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Salome Leclerc",
     "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "2abf3eff-f2b0-03be-3d39-4e21b5d555eb",
-    "ts": "2026-12-19T17:24:48.395Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "38358ed1-cd16-43c2-7c21-854309ce007f",
-    "ts": "2026-12-19T17:24:13.119Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "5a2a2896-341c-2ad7-bdb8-b64ec8a16baf",
-    "ts": "2026-12-19T17:22:16.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "2b6ca964-9a30-8ee3-82a9-8c2be30057bc",
-    "ts": "2026-12-19T17:21:19.452Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "953e3224-f4a8-8aea-edfc-144c98aa017c",
-    "ts": "2026-12-19T17:19:48.691Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
   }
 ]
