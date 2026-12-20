@@ -1,5 +1,12 @@
 [
   {
+    "id": "1d9b5120-fa9b-749e-4fa5-af92945a76ae",
+    "ts": "2026-12-20T02:14:01.379Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Burn out"
+  },
+  {
     "id": "c4c84267-6f65-e9ee-1e2c-27732d3d96a0",
     "ts": "2026-12-20T02:11:03.285Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eli Rose",
     "title": "Elle tient debout"
-  },
-  {
-    "id": "deeb661a-7a10-42b1-2cc3-2d514276248c",
-    "ts": "2026-12-19T07:07:02.849Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
   }
 ]
