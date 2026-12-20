@@ -1,5 +1,26 @@
 [
   {
+    "id": "80977c73-fe84-249a-292c-74bdf284fc02",
+    "ts": "2026-12-20T14:59:31.633Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "bf942f93-2b13-84ee-0e4a-c5b42ac1bd0e",
+    "ts": "2026-12-20T14:59:06.290Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "38282114-51de-1a3c-4756-43eb47fb695d",
+    "ts": "2026-12-20T14:58:55.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
     "id": "fbc03938-2e9a-8614-bd1c-1abd629057f9",
     "ts": "2026-12-20T14:56:40.052Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marilou",
     "title": "Néant ordinaire"
-  },
-  {
-    "id": "a89ddba2-c16d-4101-d633-bbfde491f9ae",
-    "ts": "2026-12-19T19:35:23.045Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "e0e7559d-aa50-e7bf-95a8-1eab59e68553",
-    "ts": "2026-12-19T19:35:06.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "2be428e2-af29-fc2c-f280-8544b783fb31",
-    "ts": "2026-12-19T19:32:48.235Z",
-    "ch": "influencefranco",
-    "artists": "Aaricia",
-    "title": "Tout va bien"
   }
 ]
