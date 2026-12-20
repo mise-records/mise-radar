@@ -1,5 +1,40 @@
 [
   {
+    "id": "f5dad699-9b4d-56b5-b1a8-6f9cb8f282c0",
+    "ts": "2026-12-20T18:33:52.990Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "b52e4e02-d662-7e84-c1e8-93d501969085",
+    "ts": "2026-12-20T18:33:38.188Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
+    "id": "5fcadf24-b101-6b07-c071-d24150be5c9f",
+    "ts": "2026-12-20T18:32:20.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "ebcbcec2-67d6-5703-82bf-bdcd01dd9006",
+    "ts": "2026-12-20T18:30:33.019Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "f2aa07c0-93e7-b16f-c733-25c495209a72",
+    "ts": "2026-12-20T18:29:18.902Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Minuit, chrétiens"
+  },
+  {
     "id": "2c66cc83-738c-765a-4647-4137f475bbab",
     "ts": "2026-12-20T18:28:53.097Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "4fa46e52-5b53-e937-96c6-c3a6fad143c2",
-    "ts": "2026-12-19T23:06:34.973Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "57941fd8-d78b-f339-925e-3bf5b346d17d",
-    "ts": "2026-12-19T23:05:35.314Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "1ce5a79b-d883-dbb8-0f1c-f393a948d713",
-    "ts": "2026-12-19T23:03:26.949Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "fb79e206-3a50-fcb1-5098-c132635fd68b",
-    "ts": "2026-12-19T23:03:16.416Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "High On Life"
-  },
-  {
-    "id": "0c02a020-4d43-786c-8fc6-7d41b33f2380",
-    "ts": "2026-12-19T23:02:58.544Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
