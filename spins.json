@@ -1,5 +1,26 @@
 [
   {
+    "id": "9723a70a-137e-fa75-ecc5-aafa735fe16f",
+    "ts": "2026-12-20T07:42:14.078Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "39619ffe-21d0-811f-16d0-a5d8aaa5ed3c",
+    "ts": "2026-12-20T07:41:20.892Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "63b7d796-eac4-6fb1-5baf-06b398d71101",
+    "ts": "2026-12-20T07:40:43.375Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
     "id": "242992e9-7361-7583-a251-158b02c65cca",
     "ts": "2026-12-20T07:38:57.365Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Ou je m'en vais"
-  },
-  {
-    "id": "f50a0173-74c7-9e70-bb5c-b42aec04f72a",
-    "ts": "2026-12-19T12:15:21.867Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
-  },
-  {
-    "id": "1629114f-3642-3bea-fa7c-dde75d6ebc5f",
-    "ts": "2026-12-19T12:13:05.211Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "7574ed0c-bb4d-a798-13a1-cef5b95f506d",
-    "ts": "2026-12-19T12:12:30.136Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
   }
 ]
