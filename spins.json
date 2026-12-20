@@ -1,5 +1,33 @@
 [
   {
+    "id": "4b4cc68e-6488-9544-904e-18be820b6b19",
+    "ts": "2026-12-20T11:34:26.001Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "e9f40639-8946-f734-85f3-4f86f84c9c37",
+    "ts": "2026-12-20T11:32:55.581Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
+    "id": "c7d58482-53fb-b630-defc-389b2dbab948",
+    "ts": "2026-12-20T11:32:12.238Z",
+    "ch": "attitudefranco",
+    "artists": "Cat Dio",
+    "title": "Reves si reels"
+  },
+  {
+    "id": "54f9735a-f909-eb2c-fac9-5d738f74eee1",
+    "ts": "2026-12-20T11:31:58.474Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
     "id": "e9054046-a7bf-c051-cce3-f31f80d06a03",
     "ts": "2026-12-20T11:29:10.699Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manu Chao",
     "title": "La vie à 2 (Demaya remix)"
-  },
-  {
-    "id": "ebacf39e-1b43-f97f-a2cc-0ab7d4a905d1",
-    "ts": "2026-12-19T16:08:03.671Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
-  },
-  {
-    "id": "8546704a-d0a6-c653-c613-1829293a07a2",
-    "ts": "2026-12-19T16:06:40.459Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "242cd4e7-f65a-38bf-1bf5-b80720a20a62",
-    "ts": "2026-12-19T16:05:12.885Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "1f49cf16-8e53-ceb8-3d3a-3e36738ccdf0",
-    "ts": "2026-12-19T16:05:04.225Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
   }
 ]
