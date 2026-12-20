@@ -1,5 +1,33 @@
 [
   {
+    "id": "9bcff47d-bbcb-96fc-053a-4710455542c5",
+    "ts": "2026-12-20T08:38:24.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
+    "id": "fe1a570b-399e-a5be-016f-8c628134febd",
+    "ts": "2026-12-20T08:37:15.692Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "fc248908-86b4-9ccb-0bb4-1ebbeaa6a4a0",
+    "ts": "2026-12-20T08:36:02.827Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "4b6a6dc4-007e-7f16-a9df-e4c4a424f90d",
+    "ts": "2026-12-20T08:36:02.153Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "4ed3cb4b-b87a-6b2d-7c28-d28a882adedd",
     "ts": "2026-12-20T08:33:51.267Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Claude",
     "title": "C'est notre fete aujourd'hui"
-  },
-  {
-    "id": "ffb62a2c-e075-91b6-36b3-eab991b3a487",
-    "ts": "2026-12-19T13:10:49.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "0d2b18c4-0084-c9fb-0f98-1bb241b36547",
-    "ts": "2026-12-19T13:10:38.674Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "23d2d13a-073a-7904-75e0-612f8484ad86",
-    "ts": "2026-12-19T13:10:32.128Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "7765b766-31fc-3bef-44c8-a895cd94b843",
-    "ts": "2026-12-19T13:07:52.392Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
   }
 ]
