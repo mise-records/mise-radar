@@ -1,5 +1,40 @@
 [
   {
+    "id": "fc203a05-40d9-c9ad-9926-c498baad6aa1",
+    "ts": "2026-12-20T10:33:16.551Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
+    "id": "45b2d186-4dbc-c659-661f-81ae7f897862",
+    "ts": "2026-12-20T10:33:10.736Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "0033764b-fd4c-781c-9620-bac636b27fea",
+    "ts": "2026-12-20T10:31:30.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "eca27e9a-93c6-7284-a672-0b140eebb81d",
+    "ts": "2026-12-20T10:30:55.533Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "d9228dce-946b-6f47-7265-4aff3bb4ab07",
+    "ts": "2026-12-20T10:30:31.293Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "a7f20063-3651-4648-0dc3-2e33f1f774c3",
     "ts": "2026-12-20T10:28:57.143Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "0a7de640-cc96-c4cf-df18-63e5bba4f994",
-    "ts": "2026-12-19T15:04:24.376Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "9d5f9d28-1dd0-b5dd-a65f-b0a0d88c46ae",
-    "ts": "2026-12-19T15:04:19.090Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "6a0c6171-9970-96ef-2840-443ed8e0d23a",
-    "ts": "2026-12-19T15:02:11.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "59a2b193-0553-bfcb-80fe-caa4ab169d62",
-    "ts": "2026-12-19T15:01:40.188Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "ccd067e9-8f71-3e27-4338-34d29a9636e5",
-    "ts": "2026-12-19T15:01:24.551Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
