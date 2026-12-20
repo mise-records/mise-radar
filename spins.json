@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d2f4789-374e-937e-520e-9c6bd7a80423",
+    "ts": "2026-12-20T06:23:35.104Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Souffle Sur Moi"
+  },
+  {
+    "id": "270358f0-2fc0-48c9-1b60-506c31931d11",
+    "ts": "2026-12-20T06:22:13.120Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "ad8e3bac-1266-7a59-8ff2-703f73d73d25",
+    "ts": "2026-12-20T06:21:44.533Z",
+    "ch": "attitudefranco",
+    "artists": "Thick Glasses",
+    "title": "Mon accalmie"
+  },
+  {
     "id": "e12a00ca-e081-8976-e8ea-3a2df37ef708",
     "ts": "2026-12-20T06:19:49.783Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de Pirate",
     "title": "Ne m'appelle pas"
-  },
-  {
-    "id": "a56a2a19-b4d0-8ce4-0d89-93030e793a2d",
-    "ts": "2026-12-19T10:53:02.326Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "2d83d8e2-7047-e9ad-a18a-38eb85cff7d8",
-    "ts": "2026-12-19T10:51:34.028Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "12b9a1e3-271d-c9ba-2874-492a212a20d4",
-    "ts": "2026-12-19T10:50:10.314Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
