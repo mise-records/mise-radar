@@ -1,5 +1,47 @@
 [
   {
+    "id": "4b9ee267-7a63-e4b7-3018-50f6793cc22a",
+    "ts": "2026-12-20T06:38:56.155Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "1366279c-54c7-8ad4-1c23-cd95395a529a",
+    "ts": "2026-12-20T06:38:55.500Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Vive le Quebec"
+  },
+  {
+    "id": "4a9d7e99-ea37-8adc-40c2-cdce01fb8304",
+    "ts": "2026-12-20T06:37:48.433Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "e1b9cd4c-975c-5b3d-c95d-308e2ce3185d",
+    "ts": "2026-12-20T06:36:26.763Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
+    "id": "d57e46f2-b1ea-9c1e-f5c6-3a2e809ac9cd",
+    "ts": "2026-12-20T06:35:48.762Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "b3df6856-adf8-c87c-0a15-3b501f253e5c",
+    "ts": "2026-12-20T06:35:36.154Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Signe (avec Statzz)"
+  },
+  {
     "id": "a66f6fef-a02f-96d6-a4d9-504c49a560d7",
     "ts": "2026-12-20T06:33:01.256Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Solitude (1995)"
-  },
-  {
-    "id": "d09e1866-b20c-5171-25c7-005f847840ad",
-    "ts": "2026-12-19T11:10:29.919Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "c4a84fef-a238-9129-8f2a-1ae60963796c",
-    "ts": "2026-12-19T11:07:55.762Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Le delire"
-  },
-  {
-    "id": "ea3c4a27-146d-31fe-70a7-681799bae3a3",
-    "ts": "2026-12-19T11:07:53.908Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "AFROKEB"
-  },
-  {
-    "id": "421ad7b4-f8a1-c542-ef0e-d04a827a40b9",
-    "ts": "2026-12-19T11:07:40.039Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "e8eb1a2c-53bc-d9c4-2f4c-fffa7389adc6",
-    "ts": "2026-12-19T11:05:40.517Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "1ffeba7c-b49a-4dbd-4834-170b70f8e594",
-    "ts": "2026-12-19T11:04:16.275Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Martel",
-    "title": "Cow-girl doree (1975)"
   }
 ]
