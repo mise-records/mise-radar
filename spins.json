@@ -1,5 +1,61 @@
 [
   {
+    "id": "e5b0807b-db18-c246-fbd5-416afd71e137",
+    "ts": "2026-12-20T23:17:28.767Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "98c459a0-bad3-88fd-e197-2b5757d47fc2",
+    "ts": "2026-12-20T23:17:21.497Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Breastfeeders",
+    "title": "Amoureux solitaires (2004)"
+  },
+  {
+    "id": "aeabc456-91f1-6534-8068-d0f66919a216",
+    "ts": "2026-12-20T23:16:03.014Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
+    "id": "8cc81191-1c67-7e93-00c1-300199b46d88",
+    "ts": "2026-12-20T23:14:41.509Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "c412d839-c657-3256-d1dd-71fe24c08511",
+    "ts": "2026-12-20T23:13:03.049Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "81c10504-2709-0454-1b40-a922ec1877ab",
+    "ts": "2026-12-20T23:12:46.091Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Pelletier",
+    "title": "La riviere"
+  },
+  {
+    "id": "122f8b83-9855-4364-5243-d084f647bb83",
+    "ts": "2026-12-20T23:11:30.143Z",
+    "ch": "lestubesfranco",
+    "artists": "Angele Arsenault",
+    "title": "Paniquez pas pour rien"
+  },
+  {
+    "id": "deeaf5ef-022a-1a92-06a6-56fa3011c151",
+    "ts": "2026-12-20T23:11:00.717Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
     "id": "f8b2cbc1-56ed-597a-a19c-70989d87c866",
     "ts": "2026-12-20T23:08:29.073Z",
     "ch": "attitudefranco",
@@ -6942,61 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Feuilles de gui (1962)"
-  },
-  {
-    "id": "1403af1e-543c-76b5-8017-21873b594499",
-    "ts": "2026-12-20T04:43:15.223Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "52bab9a7-0455-2251-ac81-e4acabcf1421",
-    "ts": "2026-12-20T04:43:08.673Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott X Smitty Bacalley",
-    "title": "Winnebago"
-  },
-  {
-    "id": "fa4130f6-f56c-7aab-3445-5cb356b84fd0",
-    "ts": "2026-12-20T04:40:17.367Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "5b5546c2-4c05-3bcc-1f07-ccd753b72621",
-    "ts": "2026-12-20T04:39:32.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "4cf07194-7d2b-57cd-74f4-439996d2d85f",
-    "ts": "2026-12-20T04:38:32.198Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Chenous"
-  },
-  {
-    "id": "26bcb7ce-7bfb-a6cd-5a10-bf9c7cfa2b8c",
-    "ts": "2026-12-20T04:37:27.851Z",
-    "ch": "attitudefranco",
-    "artists": "Alice Bro",
-    "title": "Six-pack"
-  },
-  {
-    "id": "97017536-a567-63e1-5447-3d500822e874",
-    "ts": "2026-12-20T04:36:18.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "b03a1279-ea43-a554-3f4a-68544423c393",
-    "ts": "2026-12-20T04:35:03.655Z",
-    "ch": "influencefranco",
-    "artists": "20Some",
-    "title": "I Know"
   }
 ]
