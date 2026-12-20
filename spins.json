@@ -1,5 +1,47 @@
 [
   {
+    "id": "af820824-f1a3-a75a-1e66-01e695e45faf",
+    "ts": "2026-12-20T11:14:02.837Z",
+    "ch": "attitudefranco",
+    "artists": "Claude Dubois",
+    "title": "En voyage (1974)"
+  },
+  {
+    "id": "1d158c98-1ac5-b50e-0b07-48f591e63120",
+    "ts": "2026-12-20T11:12:45.511Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "9c7d36e2-669f-adec-e198-4ddf3b1a2569",
+    "ts": "2026-12-20T11:12:04.072Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "b1dd5c7d-885d-cd8d-dd53-b4d1082e32e4",
+    "ts": "2026-12-20T11:10:53.224Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "fc04ab61-b2d4-bfbf-9feb-ec0f68f71a6f",
+    "ts": "2026-12-20T11:09:31.967Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "36d5cd4d-78c2-cb7f-0ea3-633034a11c36",
+    "ts": "2026-12-20T11:09:30.395Z",
+    "ch": "lestubesfranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
     "id": "aec593f5-cc95-1915-7710-158684897691",
     "ts": "2026-12-20T11:07:28.330Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plastic Bertrand",
     "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "038477ae-5592-6f6c-0702-ed35660e237d",
-    "ts": "2026-12-19T15:48:20.848Z",
-    "ch": "influencefranco",
-    "artists": "Disskidz",
-    "title": "Vagabond"
-  },
-  {
-    "id": "9da1e30a-e6cb-b6a9-5f28-7cb5ab9a527f",
-    "ts": "2026-12-19T15:46:13.988Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "f6347988-b556-c1b4-3153-d9dca28b2c60",
-    "ts": "2026-12-19T15:46:05.051Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
-  },
-  {
-    "id": "5ed0507c-4c37-42cd-7b43-ba4a18171404",
-    "ts": "2026-12-19T15:45:38.171Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "bf71bd10-6a0f-1794-bdbc-3b4243728d22",
-    "ts": "2026-12-19T15:42:24.818Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "733d1768-3af0-7745-5544-d084cd4b911d",
-    "ts": "2026-12-19T15:42:17.890Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
   }
 ]
