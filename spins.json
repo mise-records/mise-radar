@@ -1,5 +1,33 @@
 [
   {
+    "id": "f366d8fc-9c83-69f2-0cd8-bc3109f5facb",
+    "ts": "2026-12-20T18:17:17.621Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Mentir (2007)"
+  },
+  {
+    "id": "89fcb22b-4b5d-fb8f-a949-92b7c19adb6c",
+    "ts": "2026-12-20T18:17:16.176Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "5970c1c6-330d-f75a-8ea6-a3c03c39fca8",
+    "ts": "2026-12-20T18:16:21.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "e8226381-c8b7-505c-a1b6-144ad4c00c93",
+    "ts": "2026-12-20T18:15:38.044Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
     "id": "7f97f02c-6a1d-736d-2128-f7c72a96a869",
     "ts": "2026-12-20T18:14:13.596Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Corridor",
     "title": "Mourir Demain"
-  },
-  {
-    "id": "f452ecb3-6027-6f5c-042e-c406f34271ff",
-    "ts": "2026-12-19T22:53:02.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Tchiki Boum (1985)"
-  },
-  {
-    "id": "85e832ec-4604-0e28-7f35-28b6041b4e00",
-    "ts": "2026-12-19T22:52:54.831Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Down with you"
-  },
-  {
-    "id": "77eea343-be4e-9a5d-300b-1bd1cf524c31",
-    "ts": "2026-12-19T22:50:31.785Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "2d6e4b56-db8f-8489-22d6-be15253e5f07",
-    "ts": "2026-12-19T22:49:34.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Formidable (2013)"
   }
 ]
