@@ -1,5 +1,26 @@
 [
   {
+    "id": "7422af97-03e3-22d6-fdbc-f3ba563dd867",
+    "ts": "2026-12-20T10:56:45.943Z",
+    "ch": "influencefranco",
+    "artists": "Vietotale",
+    "title": "Toile boréale"
+  },
+  {
+    "id": "ffb3297f-435e-9715-931d-3b7910641c00",
+    "ts": "2026-12-20T10:56:44.953Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "8a475fda-ee74-31c3-c276-a43dbe457134",
+    "ts": "2026-12-20T10:56:39.228Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "b9755674-3059-288b-74e4-620af27b13aa",
     "ts": "2026-12-20T10:53:11.696Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bel And Quinn",
     "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "e10a3e0a-fdfb-b227-5b7d-707432d23c7f",
-    "ts": "2026-12-19T15:28:13.364Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "2aeda59d-d79c-facf-d737-d2c68139b935",
-    "ts": "2026-12-19T15:27:07.761Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariel",
-    "title": "Apres le crime"
-  },
-  {
-    "id": "ba62a1f2-a679-cbcc-1fd6-3f03114c6850",
-    "ts": "2026-12-19T15:26:03.999Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
-    "title": "La riviere de Cassis"
   }
 ]
