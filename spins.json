@@ -1,5 +1,19 @@
 [
   {
+    "id": "01ff3dc7-2c8d-fed7-22e4-bed159f90485",
+    "ts": "2026-12-20T01:16:25.028Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "83cfa8d0-afed-7540-61a0-e9bd8178aaaa",
+    "ts": "2026-12-20T01:14:56.470Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
     "id": "97a023a5-5aaa-9a5d-eb8a-f200cd9dca59",
     "ts": "2026-12-20T01:13:59.320Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Catherine Lara",
     "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "7efa4c21-4682-759e-c130-f0ac2ea59dd3",
-    "ts": "2026-12-19T06:23:10.174Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Les Olympiques"
-  },
-  {
-    "id": "27d302ef-835a-6a0c-1fc6-fbc11e5045ed",
-    "ts": "2026-12-19T06:22:14.513Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Type"
   }
 ]
