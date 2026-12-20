@@ -1,5 +1,33 @@
 [
   {
+    "id": "8343a978-1157-607b-61ac-5ff6f97f1dd9",
+    "ts": "2026-12-20T19:48:19.147Z",
+    "ch": "attitudefranco",
+    "artists": "Julien Clerc",
+    "title": "Coeur de rocker (1982)"
+  },
+  {
+    "id": "27fc1e71-c108-3f61-82d1-46b5fb92af60",
+    "ts": "2026-12-20T19:46:55.053Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "3296c23f-eaf0-334b-1cc3-052cc29bded0",
+    "ts": "2026-12-20T19:46:50.785Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "d3054d73-5cb2-7840-6075-adc8447fe31b",
+    "ts": "2026-12-20T19:45:39.060Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
     "id": "7025d0c3-5f12-d234-7913-6dc5a400b521",
     "ts": "2026-12-20T19:45:11.122Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "P1",
     "title": "MTL 2 MIN 0"
-  },
-  {
-    "id": "db42f894-3a2f-0792-3361-990dc300a226",
-    "ts": "2026-12-20T00:37:03.884Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "e297c6a5-1212-4cbd-4b79-38ff08981bca",
-    "ts": "2026-12-20T00:36:48.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "d0aa7aac-1adf-2078-9ef8-084fb596a8a0",
-    "ts": "2026-12-20T00:32:46.506Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "e3c669fb-0634-b027-2889-2324dfd69645",
-    "ts": "2026-12-20T00:32:30.366Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
   }
 ]
