@@ -1,5 +1,61 @@
 [
   {
+    "id": "7148477f-3b93-1813-8acd-e1702485b4b7",
+    "ts": "2026-12-20T21:21:46.046Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "2f3f89fb-0a42-51f5-a58d-48ab27d1693c",
+    "ts": "2026-12-20T21:21:44.786Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "136a6a70-df70-e4ce-3287-7bb36e525aaa",
+    "ts": "2026-12-20T21:20:05.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "2608e47c-bf10-7a2f-2c61-d9afd2de65b1",
+    "ts": "2026-12-20T21:19:30.328Z",
+    "ch": "attitudefranco",
+    "artists": "Le Clan de la Savate",
+    "title": "Grandi dans l'ombre (Radio Edit)"
+  },
+  {
+    "id": "1b50e1da-82ac-8d48-6570-d9e7f75d71e9",
+    "ts": "2026-12-20T21:17:35.466Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "59a2ece8-2c86-cde2-1990-e5eb0d4e9391",
+    "ts": "2026-12-20T21:16:04.424Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
+    "id": "2829952c-5511-f6b7-c084-68c9f1f0f5d2",
+    "ts": "2026-12-20T21:15:42.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "bb30b40e-f8b0-4f89-65bb-aeb1731d7513",
+    "ts": "2026-12-20T21:14:01.274Z",
+    "ch": "influencefranco",
+    "artists": "Georgio & Coeur de Pirate",
+    "title": "Concept flou"
+  },
+  {
     "id": "73ab1850-c286-3c43-8d8a-987577465821",
     "ts": "2026-12-20T21:12:54.864Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "801f3f41-d602-6b9b-1d97-5a689f29e25d",
-    "ts": "2026-12-20T02:39:55.382Z",
-    "ch": "influencefranco",
-    "artists": "Pascale",
-    "title": "Fou de moi"
-  },
-  {
-    "id": "f4c6c5ec-e3e6-a63e-d197-2aaa994e8290",
-    "ts": "2026-12-20T02:37:43.356Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "3ed45f60-4124-7a17-406d-0e96f8721880",
-    "ts": "2026-12-20T02:36:55.888Z",
-    "ch": "influencefranco",
-    "artists": "Veronique Bilodeau",
-    "title": "Ecran"
-  },
-  {
-    "id": "ebd67b39-0f6e-242e-b5d7-523dbaf932cb",
-    "ts": "2026-12-20T02:34:27.322Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "bb9d1ba5-b027-d58a-9081-ee0e93bac5db",
-    "ts": "2026-12-20T02:34:24.658Z",
-    "ch": "influencefranco",
-    "artists": "Oliver Twist X Oliver Orange",
-    "title": "Soleil"
-  },
-  {
-    "id": "555b5c99-aa2f-7bc8-4801-b69f114d22da",
-    "ts": "2026-12-20T02:31:42.282Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "86d38c45-2863-657f-a6c0-8036e00e48ee",
-    "ts": "2026-12-20T02:31:27.297Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "8ab2df09-74e9-1b17-3e34-ec7dcd2e6d4d",
-    "ts": "2026-12-20T02:27:48.035Z",
-    "ch": "lestubesfranco",
-    "artists": "Hubert Lenoir",
-    "title": "Fille de personne II (2018)"
   }
 ]
