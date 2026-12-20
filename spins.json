@@ -1,5 +1,33 @@
 [
   {
+    "id": "e51b0061-e9af-14fa-91b1-107f8f78cbcd",
+    "ts": "2026-12-20T20:39:11.677Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Comme Chartrand (1973)"
+  },
+  {
+    "id": "ba188c66-684e-53ab-1f72-8d7f404d14fb",
+    "ts": "2026-12-20T20:38:10.004Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang",
+    "title": "Premiere Classe"
+  },
+  {
+    "id": "9319add8-4c45-78ac-1b89-c12c1dd9b66f",
+    "ts": "2026-12-20T20:36:42.229Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "63173ab0-9ef7-579c-36d7-78a2d567d505",
+    "ts": "2026-12-20T20:35:45.336Z",
+    "ch": "influencefranco",
+    "artists": "Gnino",
+    "title": "7/7"
+  },
+  {
     "id": "fa61f5ba-b570-308b-3107-ac8a5c751540",
     "ts": "2026-12-20T20:34:29.570Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "P2",
     "title": "MTL 2 MIN 1"
-  },
-  {
-    "id": "5655f118-4e45-07f6-f0ff-022144c9bd41",
-    "ts": "2026-12-20T01:41:43.294Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "b6ddc495-3410-0b33-23c9-a73ec4ef9ed7",
-    "ts": "2026-12-20T01:41:00.396Z",
-    "ch": "influencefranco",
-    "artists": "Matthiew mak Laurence",
-    "title": "Mes racines"
-  },
-  {
-    "id": "1021feef-6275-4b17-7fe5-007b21567a6e",
-    "ts": "2026-12-20T01:38:30.505Z",
-    "ch": "lestubesfranco",
-    "artists": "Chinatown",
-    "title": "Apprendre à danser"
-  },
-  {
-    "id": "898ce74d-df90-fd83-a230-9ce328c7404e",
-    "ts": "2026-12-20T01:37:48.572Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Mtl me deteste"
   }
 ]
