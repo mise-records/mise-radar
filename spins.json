@@ -1,5 +1,33 @@
 [
   {
+    "id": "e12eb584-b43c-7f23-688c-b843817637da",
+    "ts": "2026-12-20T12:29:31.305Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "ef7bae34-ec62-be95-78ac-ab94c3c9b0a9",
+    "ts": "2026-12-20T12:28:49.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "b0beca6a-e4c8-dca9-0500-88b0bc098af5",
+    "ts": "2026-12-20T12:25:58.003Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Craquer les coeurs"
+  },
+  {
+    "id": "494ddaac-d603-d0f1-6963-e9a3026985ff",
+    "ts": "2026-12-20T12:25:49.896Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
     "id": "379dea8e-4c95-32db-6061-bca3f3ec533b",
     "ts": "2026-12-20T12:25:21.814Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "6f7910c6-3a6c-c51b-f5af-b91d077eeac8",
-    "ts": "2026-12-19T17:03:05.013Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "bc850589-f733-e92c-2897-8d85a22132ae",
-    "ts": "2026-12-19T17:02:17.215Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "08a67cd5-56d5-e042-06b0-31d07d169666",
-    "ts": "2026-12-19T16:59:58.935Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "d3b38efc-3bf1-5298-d5c2-2b4f5a50c88c",
-    "ts": "2026-12-19T16:59:52.609Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
