@@ -1,5 +1,47 @@
 [
   {
+    "id": "c62290ab-7c65-4cd2-de34-49063039e72a",
+    "ts": "2026-12-20T18:44:00.083Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "d40e84eb-ae36-dcfd-0a96-e1ba562ba4b7",
+    "ts": "2026-12-20T18:43:47.282Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "79ccddc3-8fe1-280b-2a9e-f07746ebfd66",
+    "ts": "2026-12-20T18:42:08.057Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & Dumis9ne I",
+    "title": "Imagine"
+  },
+  {
+    "id": "923ae3e7-55f8-3f27-5963-7c9bac8fa46e",
+    "ts": "2026-12-20T18:40:23.060Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
+    "id": "a65e2047-ecb4-6533-981c-e2163d3146bf",
+    "ts": "2026-12-20T18:39:46.368Z",
+    "ch": "influencefranco",
+    "artists": "Cunnila",
+    "title": "Il ment"
+  },
+  {
+    "id": "eb805d15-ff40-5ae5-e23f-37bfc2d5344a",
+    "ts": "2026-12-20T18:39:42.475Z",
+    "ch": "attitudefranco",
+    "artists": "Charlie Juste",
+    "title": "Lanterne"
+  },
+  {
     "id": "ca20a269-cc81-6339-3f2b-dcae9a271687",
     "ts": "2026-12-20T18:38:21.510Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "2224fcad-d5c3-9ab3-965d-d781391dc61b",
-    "ts": "2026-12-19T23:17:51.782Z",
-    "ch": "influencefranco",
-    "artists": "Noemie Element",
-    "title": "Mon coeur en decembre"
-  },
-  {
-    "id": "61827a5e-ac7c-9c9d-0d3f-02e8d097a0cf",
-    "ts": "2026-12-19T23:17:20.561Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "5d732a11-c072-8fdc-d700-1312d8b90735",
-    "ts": "2026-12-19T23:16:26.444Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacqueline Taieb",
-    "title": "La plus belle chanson (1967)"
-  },
-  {
-    "id": "c5b1e153-6330-2ca4-145a-9c38af17b28d",
-    "ts": "2026-12-19T23:14:15.411Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "3503fa26-dbe7-3455-5348-da4210921235",
-    "ts": "2026-12-19T23:13:48.370Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
-  },
-  {
-    "id": "ac72b5b1-c507-f99d-2ec8-a44c61ca4f0c",
-    "ts": "2026-12-19T23:12:37.027Z",
-    "ch": "lestubesfranco",
-    "artists": "Rock Et Belles Oreilles",
-    "title": "Ca rend rap (1986)"
   }
 ]
