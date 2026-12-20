@@ -1,10 +1,38 @@
 [
   {
+    "id": "a36a58e5-3694-ebd4-d85c-1a56f5d0b684",
+    "ts": "2026-12-20T10:18:09.577Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "3eee27db-1c25-fb1d-5a78-dc578b04cc32",
+    "ts": "2026-12-20T10:17:52.146Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "142a596b-3ebf-48c8-4323-fd1349315ad8",
+    "ts": "2026-12-20T10:15:38.740Z",
+    "ch": "influencefranco",
+    "artists": "Theo Feels & Mayfly",
+    "title": "favorite shade (Version Française)"
+  },
+  {
     "id": "29386288-003f-a567-b334-dab0a0b6fae7",
     "ts": "2026-12-20T10:14:43.131Z",
     "ch": "attitudefranco",
     "artists": "Jonquille",
     "title": "Tu prendras des detours"
+  },
+  {
+    "id": "b090f681-a7a2-6f0f-5faa-ff4008bc317d",
+    "ts": "2026-12-20T10:14:25.485Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
   },
   {
     "id": "483ce825-dd51-51f5-baac-63dcb599893e",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "D'ou je viens"
-  },
-  {
-    "id": "9d762433-14f9-7781-17b5-517feb71e263",
-    "ts": "2026-12-19T14:47:29.519Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Cyr Deschênes",
-    "title": "Appelle-moi"
-  },
-  {
-    "id": "30c56443-bf3d-d6e1-a794-3da0d5ba47b4",
-    "ts": "2026-12-19T14:45:55.496Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "60c6027b-44bc-d51d-59d7-4f4c2f0af42d",
-    "ts": "2026-12-19T14:45:49.232Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "dc6d057b-95a9-5082-e3a7-2f1ec7fc7305",
-    "ts": "2026-12-19T14:43:53.232Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
   }
 ]
