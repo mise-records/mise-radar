@@ -1,5 +1,26 @@
 [
   {
+    "id": "068f2bcf-a026-9fdd-cf07-1361346c69bd",
+    "ts": "2026-12-20T10:37:40.784Z",
+    "ch": "attitudefranco",
+    "artists": "Nathalie Simard",
+    "title": "L'amour a pris son temps"
+  },
+  {
+    "id": "2a394cf0-4878-6f97-c592-b4c770125969",
+    "ts": "2026-12-20T10:37:00.742Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
+    "id": "8ca336e1-ebc7-6de9-6af9-b6d7540e92b8",
+    "ts": "2026-12-20T10:35:24.473Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
     "id": "fc203a05-40d9-c9ad-9926-c498baad6aa1",
     "ts": "2026-12-20T10:33:16.551Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "Trois nuits par semaine (1985)"
-  },
-  {
-    "id": "899a785f-639d-2036-5b94-75eeeb7b9e6c",
-    "ts": "2026-12-19T15:07:18.722Z",
-    "ch": "attitudefranco",
-    "artists": "Signee florence",
-    "title": "Donne-moi"
-  },
-  {
-    "id": "f6ae72fd-0822-23e3-af33-703fa377c22e",
-    "ts": "2026-12-19T15:06:28.543Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "faf9ad1a-313f-3070-7c12-f7020f392365",
-    "ts": "2026-12-19T15:05:54.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
