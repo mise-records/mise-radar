@@ -1,5 +1,26 @@
 [
   {
+    "id": "638b8905-641f-4c25-81fc-e20a87ed83a4",
+    "ts": "2026-12-20T04:51:20.773Z",
+    "ch": "lestubesfranco",
+    "artists": "Anne Anderssen",
+    "title": "Romeo et Julianne (1974)"
+  },
+  {
+    "id": "bb249c6e-b0d9-c9e5-e62c-34ba1c4030f6",
+    "ts": "2026-12-20T04:50:39.345Z",
+    "ch": "influencefranco",
+    "artists": "S.B., St-Saoul & Madizm",
+    "title": "Chats sauvages"
+  },
+  {
+    "id": "c75947b9-36b2-fb3c-b1a1-6d81c03fd08c",
+    "ts": "2026-12-20T04:50:11.037Z",
+    "ch": "attitudefranco",
+    "artists": "Déjà vu",
+    "title": "Darlin"
+  },
+  {
     "id": "a15492b5-c1a2-dd8f-0fdb-5ae72b752fd0",
     "ts": "2026-12-20T04:47:56.450Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "e25d55b5-0884-9e35-3027-67e308ba22c8",
-    "ts": "2026-12-19T09:27:31.803Z",
-    "ch": "influencefranco",
-    "artists": "possibles",
-    "title": "accalmie"
-  },
-  {
-    "id": "7eeca9a7-a7b9-95f4-ddbf-ce5ff61367b5",
-    "ts": "2026-12-19T09:25:42.808Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "d5e1ded1-cddd-65fc-ec78-4a21aba106a0",
-    "ts": "2026-12-19T09:25:16.635Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "J'COURS APRES LE TROUBLE"
   }
 ]
