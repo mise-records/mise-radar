@@ -1,5 +1,40 @@
 [
   {
+    "id": "7eb3da7f-1524-2406-0b39-e6ac1a6c9d47",
+    "ts": "2026-12-20T17:28:38.584Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "bbe30067-3fb0-2e6e-6102-dd4244c608f2",
+    "ts": "2026-12-20T17:28:23.912Z",
+    "ch": "lestubesfranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "f86eec67-1d6c-ef2c-d011-8f093742037f",
+    "ts": "2026-12-20T17:27:02.622Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "b78a88b3-2b5d-6be1-2a2f-cf77a90ddf83",
+    "ts": "2026-12-20T17:25:46.737Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "f86c33b4-f596-7636-5ccf-0f726eef9f05",
+    "ts": "2026-12-20T17:25:34.765Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Plattsburgh Drive-In Blues (1969)"
+  },
+  {
     "id": "3826dfec-2bfe-6eec-48a9-b096e609b8df",
     "ts": "2026-12-20T17:23:50.190Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "France D'Amour",
     "title": "Bla bla bla"
-  },
-  {
-    "id": "52d470fc-4522-47c1-3ebe-71951aafd56b",
-    "ts": "2026-12-19T21:58:21.761Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Le premier ciel (1976)"
-  },
-  {
-    "id": "6c55fa49-3919-bc4f-bdc3-05c8ff99403a",
-    "ts": "2026-12-19T21:57:02.369Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "1886d366-cbfa-42ec-4ff0-ef8e5bb69d3a",
-    "ts": "2026-12-19T21:56:47.843Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Rainbow"
-  },
-  {
-    "id": "461da294-8bd3-9ed1-d6d9-b6206ea98e60",
-    "ts": "2026-12-19T21:55:21.506Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "4bd4498e-3668-6043-3e91-162c912c1731",
-    "ts": "2026-12-19T21:52:38.853Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
   }
 ]
