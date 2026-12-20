@@ -1,5 +1,47 @@
 [
   {
+    "id": "1d61a95a-7b28-e107-ed70-0fd0d59fbd04",
+    "ts": "2026-12-20T16:00:10.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "65318878-f6b5-8103-5995-06fc2d28cf96",
+    "ts": "2026-12-20T15:59:17.544Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
+    "id": "fea3662b-5c43-5658-00f7-46d6092251a8",
+    "ts": "2026-12-20T15:58:52.955Z",
+    "ch": "influencefranco",
+    "artists": "Colin Léo",
+    "title": "Rideaux blancs"
+  },
+  {
+    "id": "5540cef5-08cc-e0e8-47c7-052dbbd11a7d",
+    "ts": "2026-12-20T15:57:00.339Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "20800bc2-9fe3-3797-3998-3495932d876b",
+    "ts": "2026-12-20T15:55:55.341Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Képinski",
+    "title": "Graal"
+  },
+  {
+    "id": "94c1e188-ca7f-361b-46f8-a4d5eaa09a04",
+    "ts": "2026-12-20T15:55:08.664Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
     "id": "e4f4c968-f537-11da-dbc8-b0c5177426b7",
     "ts": "2026-12-20T15:52:28.347Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "9e3984de-8997-b394-ded7-82e03f1dd167",
-    "ts": "2026-12-19T20:33:25.837Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "ed9be75f-74b1-11ca-622c-9795c478ecd4",
-    "ts": "2026-12-19T20:31:19.760Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "d022d181-5d62-01e1-f27e-260eebf1c3e0",
-    "ts": "2026-12-19T20:30:53.137Z",
-    "ch": "lestubesfranco",
-    "artists": "Caravane",
-    "title": "Bleu sang (2016)"
-  },
-  {
-    "id": "bdea4987-4a9f-f4b2-b69e-a9566ece5841",
-    "ts": "2026-12-19T20:30:19.583Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "db561203-94bc-ddb6-9cf0-a37dba6a0a2e",
-    "ts": "2026-12-19T20:27:08.640Z",
-    "ch": "attitudefranco",
-    "artists": "Roch Voisine",
-    "title": "Darlin' (1990)"
-  },
-  {
-    "id": "263b95b2-6a71-2e73-4269-522ec2696ee4",
-    "ts": "2026-12-19T20:26:48.598Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
   }
 ]
