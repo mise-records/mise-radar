@@ -1,5 +1,33 @@
 [
   {
+    "id": "4e4eab45-bb4f-4665-e8fe-fb7170ad4c98",
+    "ts": "2026-12-20T06:43:38.525Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
+    "id": "0e2e322d-212b-c07d-b777-1c54b40be8ff",
+    "ts": "2026-12-20T06:43:03.135Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "L'amour existe encore (1991)"
+  },
+  {
+    "id": "4650ac75-0fc4-6200-6859-b58e56b86e70",
+    "ts": "2026-12-20T06:41:48.036Z",
+    "ch": "attitudefranco",
+    "artists": "Pust",
+    "title": "La faute de la boite"
+  },
+  {
+    "id": "a05635d4-3be3-7f14-3d60-105f3f94f1be",
+    "ts": "2026-12-20T06:40:31.870Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
     "id": "4b9ee267-7a63-e4b7-3018-50f6793cc22a",
     "ts": "2026-12-20T06:38:56.155Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Classe Moyenne",
     "title": "Autour du feu"
-  },
-  {
-    "id": "3062f854-aef4-d221-52dd-9d92370f4299",
-    "ts": "2026-12-19T11:15:05.067Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "Si j'etais un homme (1980)"
-  },
-  {
-    "id": "e3573518-029c-331e-dc81-f1235ec35571",
-    "ts": "2026-12-19T11:13:38.389Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "1728619f-fa67-006f-5535-89ada5d8ca25",
-    "ts": "2026-12-19T11:11:31.734Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "661d21fb-3341-f66f-5354-1de6e54d17ed",
-    "ts": "2026-12-19T11:11:08.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Solitude (1995)"
   }
 ]
