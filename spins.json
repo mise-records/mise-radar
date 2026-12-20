@@ -1,5 +1,26 @@
 [
   {
+    "id": "7d49c58d-913a-6812-275d-a3675dc8a6ea",
+    "ts": "2026-12-20T12:51:57.395Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "Ovni"
+  },
+  {
+    "id": "60f96143-ac09-035a-1209-e29f611a9eab",
+    "ts": "2026-12-20T12:51:43.236Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
+    "id": "a0ff5c3c-fc44-775b-0bd7-9d3501b8fc36",
+    "ts": "2026-12-20T12:51:12.896Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
     "id": "49e7ae3f-231c-682e-564c-6a5c86a30de3",
     "ts": "2026-12-20T12:48:27.711Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wahlee",
     "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "4bddd08e-aa82-b188-9cc8-8501a2b348dc",
-    "ts": "2026-12-19T17:27:49.849Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
-  },
-  {
-    "id": "1a102a7b-8655-1b49-1321-a0525a1bc261",
-    "ts": "2026-12-19T17:27:29.732Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "453d59a9-1315-d890-1a84-4b242e8af5fd",
-    "ts": "2026-12-19T17:26:50.376Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
   }
 ]
