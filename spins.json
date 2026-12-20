@@ -1,5 +1,19 @@
 [
   {
+    "id": "b26fe26a-6b5c-bb6a-977b-47826147579a",
+    "ts": "2026-12-20T15:03:06.734Z",
+    "ch": "influencefranco",
+    "artists": "Milli & Bob",
+    "title": "My Little Drum"
+  },
+  {
+    "id": "329fbce3-f968-d355-d2a0-184b5dd1dfad",
+    "ts": "2026-12-20T15:01:14.210Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
     "id": "80977c73-fe84-249a-292c-74bdf284fc02",
     "ts": "2026-12-20T14:59:31.633Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Jay",
     "title": "SCOTT"
-  },
-  {
-    "id": "6314586f-f8a1-9318-a0d6-f69c27526d30",
-    "ts": "2026-12-19T19:38:10.985Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Chinatown Blues (1988)"
-  },
-  {
-    "id": "2174df2a-acc8-0ad4-6f94-2e9d7a11b906",
-    "ts": "2026-12-19T19:35:54.015Z",
-    "ch": "influencefranco",
-    "artists": "Marilou",
-    "title": "Néant ordinaire"
   }
 ]
