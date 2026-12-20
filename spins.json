@@ -1,5 +1,33 @@
 [
   {
+    "id": "0a35032e-9fc7-755b-b015-e14df3bd5929",
+    "ts": "2026-12-20T20:18:20.569Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "d5871816-992e-8621-ac39-c8794f9e11ef",
+    "ts": "2026-12-20T20:16:35.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
+    "id": "27839f06-c950-820e-ef6e-00c6a1a9e6e7",
+    "ts": "2026-12-20T20:15:27.078Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
+  },
+  {
+    "id": "207bc1b3-ce50-2ebc-487b-6c59d84625b7",
+    "ts": "2026-12-20T20:14:34.487Z",
+    "ch": "attitudefranco",
+    "artists": "BAAB",
+    "title": "Cherche-moi"
+  },
+  {
     "id": "45936650-a8e3-a633-b152-e42b0e30ea0a",
     "ts": "2026-12-20T20:12:37.416Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Rivard",
     "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "97a023a5-5aaa-9a5d-eb8a-f200cd9dca59",
-    "ts": "2026-12-20T01:13:59.320Z",
-    "ch": "influencefranco",
-    "artists": "Thais et Lucill",
-    "title": "Si j'etais toi"
-  },
-  {
-    "id": "08fdc04f-672e-7121-7521-d03ca7d9c3fe",
-    "ts": "2026-12-20T01:12:03.810Z",
-    "ch": "attitudefranco",
-    "artists": "Attitude Franco",
-    "title": "Attitude Franco"
-  },
-  {
-    "id": "231a8a9f-9eed-739e-8f35-bc48522298e6",
-    "ts": "2026-12-20T01:11:36.951Z",
-    "ch": "influencefranco",
-    "artists": "Rieau, Ketsmy",
-    "title": "Ansanm"
-  },
-  {
-    "id": "ed4378eb-1db1-422f-1e5d-25193bb76d23",
-    "ts": "2026-12-20T01:10:40.711Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
   }
 ]
