@@ -1,5 +1,33 @@
 [
   {
+    "id": "b07eb92f-71c5-f936-52e9-f19b56761e6b",
+    "ts": "2026-12-20T14:53:47.057Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "5e20d89f-dddd-833d-729d-4b7c76049f88",
+    "ts": "2026-12-20T14:53:01.570Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "82e35ac2-4a9a-c386-40d9-f9e1ce7dc041",
+    "ts": "2026-12-20T14:52:40.701Z",
+    "ch": "attitudefranco",
+    "artists": "Victorien",
+    "title": "Mieux comme ça"
+  },
+  {
+    "id": "64090e0d-8008-7511-9f71-b70bef2ca51b",
+    "ts": "2026-12-20T14:50:40.522Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "de15b077-7cbe-7c97-bfe2-6993fbc9ba00",
     "ts": "2026-12-20T14:49:40.341Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "ZZ, SativaMusic",
     "title": "TOUT MAINTENANT"
-  },
-  {
-    "id": "56b37a50-f88b-39c0-166f-55df4e538ef8",
-    "ts": "2026-12-19T19:28:26.091Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "5cf75096-dd9f-5d01-3343-310bd5a488f3",
-    "ts": "2026-12-19T19:27:05.150Z",
-    "ch": "influencefranco",
-    "artists": "Miro Feat. Ariane Moffatt",
-    "title": "Quitter la ville"
-  },
-  {
-    "id": "726bdfb9-db40-82b1-095b-44e989a2928a",
-    "ts": "2026-12-19T19:25:52.252Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
-  },
-  {
-    "id": "9013271d-dad8-55c3-b724-82fcf67dd29b",
-    "ts": "2026-12-19T19:25:30.566Z",
-    "ch": "lestubesfranco",
-    "artists": "Madiba King",
-    "title": "Je R'viendrai D'main"
   }
 ]
