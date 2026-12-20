@@ -1,5 +1,40 @@
 [
   {
+    "id": "52b09606-729d-1bdb-d56d-9144be93600f",
+    "ts": "2026-12-20T04:04:33.827Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
+    "id": "8f1497e5-9372-8a12-ad8f-412105036f7b",
+    "ts": "2026-12-20T04:03:10.748Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "778c3741-e788-8bca-f742-8657b701d62a",
+    "ts": "2026-12-20T04:02:28.683Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "La Chaise"
+  },
+  {
+    "id": "f5194769-93a7-9843-b285-26e25c39c9e7",
+    "ts": "2026-12-20T04:00:43.365Z",
+    "ch": "influencefranco",
+    "artists": "Movezerbe",
+    "title": "Le Loop"
+  },
+  {
+    "id": "bf5f2ec2-f610-bc7b-2404-272fcc8d80f6",
+    "ts": "2026-12-20T04:00:17.429Z",
+    "ch": "attitudefranco",
+    "artists": "Diamond Day",
+    "title": "Quitter La Pièce"
+  },
+  {
     "id": "f4e0de14-dd7c-5a2e-6544-a1b77d3f34e3",
     "ts": "2026-12-20T03:58:42.660Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Radiant Baby",
     "title": "Une image en couleur"
-  },
-  {
-    "id": "d182d39e-fc12-fc2b-4e2d-d60036072e6c",
-    "ts": "2026-12-19T08:43:41.632Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "1c5b18cb-047c-33c0-7554-4d1450a0ebdd",
-    "ts": "2026-12-19T08:42:42.508Z",
-    "ch": "influencefranco",
-    "artists": "Souldia",
-    "title": "Diablo (feat.Tronel)"
-  },
-  {
-    "id": "3f17fc4f-1d5f-c55a-48d5-af0a482cb0b0",
-    "ts": "2026-12-19T08:41:56.801Z",
-    "ch": "attitudefranco",
-    "artists": "Les Culs-de-sac",
-    "title": "Noel en caravane"
-  },
-  {
-    "id": "3328e357-b384-327e-71d9-2fa1d458b59b",
-    "ts": "2026-12-19T08:40:31.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
-  },
-  {
-    "id": "cf66263b-ee7d-dd6c-95d7-5d92b1a95177",
-    "ts": "2026-12-19T08:38:25.815Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
