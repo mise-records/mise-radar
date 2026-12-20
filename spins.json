@@ -1,5 +1,19 @@
 [
   {
+    "id": "d0aa7aac-1adf-2078-9ef8-084fb596a8a0",
+    "ts": "2026-12-20T00:32:46.506Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "e3c669fb-0634-b027-2889-2324dfd69645",
+    "ts": "2026-12-20T00:32:30.366Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
     "id": "f026ea3f-3972-371c-1efb-352be9e8acd4",
     "ts": "2026-12-20T00:29:15.944Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "c8c76e12-e283-e0a4-eb2d-88d567855273",
-    "ts": "2026-12-19T05:48:57.229Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Le Stade"
-  },
-  {
-    "id": "08e22bfe-d52f-4332-e8bd-8c5f6f0c0743",
-    "ts": "2026-12-19T05:46:40.019Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
   }
 ]
