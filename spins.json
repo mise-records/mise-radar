@@ -1,5 +1,33 @@
 [
   {
+    "id": "8199d4c2-0c31-3588-1fa5-a61ef09059eb",
+    "ts": "2026-12-20T22:43:36.245Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "a904373d-de57-980e-241f-c2487920343e",
+    "ts": "2026-12-20T22:41:18.976Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "3a8d84bd-de4a-c0d1-b68d-6f82805b221f",
+    "ts": "2026-12-20T22:41:10.212Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "68850d5f-ef61-bc68-9b32-44b2a2aa8e75",
+    "ts": "2026-12-20T22:41:07.656Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "La vie d'un garcon"
+  },
+  {
     "id": "152b5352-e9df-0c5c-9983-04f13b801ee1",
     "ts": "2026-12-20T22:38:53.922Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lous and The Yakuza",
     "title": "Dilemme"
-  },
-  {
-    "id": "57c317c4-61a3-9fcd-962f-01658312cbd9",
-    "ts": "2026-12-20T04:05:53.812Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "84e676fd-2ddc-7b82-3c66-49522e429d7d",
-    "ts": "2026-12-20T04:05:42.187Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "52b09606-729d-1bdb-d56d-9144be93600f",
-    "ts": "2026-12-20T04:04:33.827Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
-    "title": "Angel Dust"
-  },
-  {
-    "id": "8f1497e5-9372-8a12-ad8f-412105036f7b",
-    "ts": "2026-12-20T04:03:10.748Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
   }
 ]
