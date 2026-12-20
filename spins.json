@@ -1,5 +1,68 @@
 [
   {
+    "id": "f685e2bb-6f9a-102e-443f-58ea2cb3c5d0",
+    "ts": "2026-12-20T17:03:35.301Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Magnifique"
+  },
+  {
+    "id": "270dee41-48b8-0acf-af9c-edf0dccfbc36",
+    "ts": "2026-12-20T17:03:35.082Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "66862f8f-06f1-401f-8459-b39923785ca9",
+    "ts": "2026-12-20T17:02:58.940Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "32e1aeab-03ff-4c46-23be-367b96e4b2e1",
+    "ts": "2026-12-20T17:01:18.773Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "57d88e16-09fb-b8da-584f-4da5c980a723",
+    "ts": "2026-12-20T17:00:33.671Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "06a41c82-137d-6234-adce-67fb32c28b6c",
+    "ts": "2026-12-20T16:59:33.732Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "ad1dd449-c403-b775-092d-1035e47fa6f8",
+    "ts": "2026-12-20T16:58:26.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "4c715e3f-1807-5085-2a9d-fc8c768b9fa7",
+    "ts": "2026-12-20T16:57:13.828Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "59f15547-48f6-459b-05b2-d2d228323c39",
+    "ts": "2026-12-20T16:56:42.266Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "PLAYLIST"
+  },
+  {
     "id": "e5d068d5-984d-dac5-004b-222b6fcd4576",
     "ts": "2026-12-20T16:54:16.408Z",
     "ch": "lestubesfranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "95092648-213e-0ab3-9df2-8161dad98125",
-    "ts": "2026-12-19T21:34:03.683Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "690703f5-b114-c332-05bf-48208349ac3c",
-    "ts": "2026-12-19T21:31:56.454Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Dernière fois"
-  },
-  {
-    "id": "e067220d-6239-aa93-9edd-774620e83c6b",
-    "ts": "2026-12-19T21:31:50.181Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
-  },
-  {
-    "id": "8c96811e-7c38-60e2-09dc-14d42539e2ae",
-    "ts": "2026-12-19T21:31:04.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "5b08a8eb-9e81-c441-378e-599e12ac336d",
-    "ts": "2026-12-19T21:29:33.030Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "9786e7b1-3e6c-84c0-5d43-9952d276603c",
-    "ts": "2026-12-19T21:29:02.315Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "I Lost My Baby"
-  },
-  {
-    "id": "dd0f6fad-8052-ecea-143b-8efc3d4b7572",
-    "ts": "2026-12-19T21:26:53.654Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "63e9d974-d05e-2e07-064b-8f6aa59ead29",
-    "ts": "2026-12-19T21:26:05.850Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "e3250455-9488-9990-469c-4ef0a206c637",
-    "ts": "2026-12-19T21:25:58.223Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
   }
 ]
