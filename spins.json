@@ -1,5 +1,33 @@
 [
   {
+    "id": "023fbefc-5cff-9796-4c1d-828b5233e243",
+    "ts": "2026-12-20T06:57:25.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "53b2435e-f23d-48ae-d845-feedb3218bbc",
+    "ts": "2026-12-20T06:57:14.523Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Un peu plus fort (2010)"
+  },
+  {
+    "id": "7b66b9a4-e649-3c6b-1373-08950408bf9c",
+    "ts": "2026-12-20T06:57:13.554Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "L'amour, le danger"
+  },
+  {
+    "id": "5121abf7-4cce-9ae8-77f3-c2baaf9590d1",
+    "ts": "2026-12-20T06:55:03.223Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "Drapeau noir"
+  },
+  {
     "id": "f26af0b7-c118-bd0a-d416-71b88d5f6452",
     "ts": "2026-12-20T06:53:13.712Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Celine Dion",
     "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
-  },
-  {
-    "id": "c6f0feea-de6e-6300-8990-2ac85ce60dac",
-    "ts": "2026-12-19T11:30:25.094Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "8d3506d8-d281-9092-0e6b-f453dab378f8",
-    "ts": "2026-12-19T11:29:18.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
-  },
-  {
-    "id": "8e37401b-03ce-ebdd-7bcd-6554fba8d4b7",
-    "ts": "2026-12-19T11:27:50.946Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "f30d58dd-0dd9-b885-e928-ebcfab176ec0",
-    "ts": "2026-12-19T11:26:32.381Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
   }
 ]
