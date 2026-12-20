@@ -1,5 +1,47 @@
 [
   {
+    "id": "1bcd301f-884f-ea31-971c-116cb34f9313",
+    "ts": "2026-12-20T04:23:09.134Z",
+    "ch": "influencefranco",
+    "artists": "Caracol X High Klassified",
+    "title": "Tout Est Different (remix)"
+  },
+  {
+    "id": "1ef2b0f2-5a39-1710-c07b-c3a607ca2a8e",
+    "ts": "2026-12-20T04:23:01.931Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
+    "id": "a46bd6fa-20f4-f5e4-8913-f21c5b092c7b",
+    "ts": "2026-12-20T04:22:47.869Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "e567cf5a-7eb7-c772-f0f8-e4aa6457fe3f",
+    "ts": "2026-12-20T04:20:55.041Z",
+    "ch": "influencefranco",
+    "artists": "Soraï",
+    "title": "GRHOE UP"
+  },
+  {
+    "id": "24047091-2f65-f530-f52b-b5fd94aac7ec",
+    "ts": "2026-12-20T04:20:10.066Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "fddcb5a6-d3d8-ffc4-c3e8-27a3328f16de",
+    "ts": "2026-12-20T04:19:50.927Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "13b9f3d8-0d27-0072-3f82-ba1b67d2de8a",
     "ts": "2026-12-20T04:18:13.836Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gawbé",
     "title": "Eczéma"
-  },
-  {
-    "id": "ea28255d-6db9-6676-3f07-fe50eceb1418",
-    "ts": "2026-12-19T09:01:41.363Z",
-    "ch": "influencefranco",
-    "artists": "Zara Larrson",
-    "title": "Only you (feat. Olivier DIon) (2017)"
-  },
-  {
-    "id": "1b079500-6284-394d-06b5-dc5986ea0bdd",
-    "ts": "2026-12-19T09:01:02.048Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "4b3a46ae-3696-dd98-4760-5a95d331bd63",
-    "ts": "2026-12-19T08:59:55.323Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
-  },
-  {
-    "id": "545aacfd-cfc0-d271-203c-3babbba85a9e",
-    "ts": "2026-12-19T08:58:27.490Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "f7901049-2f4e-86e9-d31b-dcc9d519c12f",
-    "ts": "2026-12-19T08:57:59.273Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "383b8883-8bf6-0c0e-ddea-32b76a26fd05",
-    "ts": "2026-12-19T08:57:14.451Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
   }
 ]
