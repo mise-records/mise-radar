@@ -1,5 +1,40 @@
 [
   {
+    "id": "ff70816a-0009-d372-06fe-f430bbfd2e8f",
+    "ts": "2026-12-20T05:29:05.656Z",
+    "ch": "attitudefranco",
+    "artists": "Palais",
+    "title": "Fuyons!"
+  },
+  {
+    "id": "6df1e934-b917-1bb9-63a7-92154396bd4a",
+    "ts": "2026-12-20T05:27:16.229Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "85ad16e1-2d3b-e890-de8f-3c9bf2bb9dc6",
+    "ts": "2026-12-20T05:26:03.224Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "46719258-1259-ee7a-7b97-dbacb8c1ed5f",
+    "ts": "2026-12-20T05:25:58.191Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Bouette"
+  },
+  {
+    "id": "8d3d6fd6-51cb-420c-dfa5-e47e68b147dd",
+    "ts": "2026-12-20T05:24:59.065Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
     "id": "b6b01123-8eef-69b8-3ff4-2e0d17086b16",
     "ts": "2026-12-20T05:22:26.630Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "d4ed82be-eb0f-c448-654f-520ff3915ce7",
-    "ts": "2026-12-19T10:00:28.667Z",
-    "ch": "influencefranco",
-    "artists": "Orange Lessard",
-    "title": "Un jour sur deux"
-  },
-  {
-    "id": "c7b6c954-6108-be3f-64e1-f532e83d2330",
-    "ts": "2026-12-19T09:59:35.360Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "a8875d90-cf12-111c-ce6d-b84e97c93166",
-    "ts": "2026-12-19T09:59:15.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "d2f14694-4b66-920f-bca5-e90fc79fc0ab",
-    "ts": "2026-12-19T09:58:03.509Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "d6f2c667-b269-8350-63dc-29d6d2c5b60e",
-    "ts": "2026-12-19T09:56:47.313Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
   }
 ]
