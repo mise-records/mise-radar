@@ -1,5 +1,47 @@
 [
   {
+    "id": "020bff80-d720-42fe-7a9e-139c02a58ba9",
+    "ts": "2026-12-20T18:24:59.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "8b9499e4-c221-c988-44b3-d1912a489e81",
+    "ts": "2026-12-20T18:24:19.806Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
+    "id": "0097b3f5-6170-4b25-4f40-ed7848a31677",
+    "ts": "2026-12-20T18:22:03.443Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "15bf2e46-3489-a923-5bec-6d9fc82343a0",
+    "ts": "2026-12-20T18:21:06.401Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "b6bd4ba4-08cf-be4f-3f5f-e77feb47dcb9",
+    "ts": "2026-12-20T18:20:47.336Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "3fdf0e41-42a2-3113-1761-75a670eebba6",
+    "ts": "2026-12-20T18:19:44.532Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
     "id": "f366d8fc-9c83-69f2-0cd8-bc3109f5facb",
     "ts": "2026-12-20T18:17:17.621Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "avec Bermuda",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "b7e79bd8-346d-5d90-a37b-2150ebfddb5a",
-    "ts": "2026-12-19T22:59:18.950Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "fd834136-d162-b149-ce23-cc202e2a53ab",
-    "ts": "2026-12-19T22:58:49.083Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "4ecc8aa0-0ffd-df88-5571-3aeefe20f84b",
-    "ts": "2026-12-19T22:57:10.580Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "2d717766-5831-a208-3277-b92b30075902",
-    "ts": "2026-12-19T22:56:27.967Z",
-    "ch": "lestubesfranco",
-    "artists": "Muguette",
-    "title": "Tu ne comprends rien aux filles"
-  },
-  {
-    "id": "1abf0175-8bef-e954-ee6d-dc04f144386c",
-    "ts": "2026-12-19T22:55:52.843Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "85408665-c8a8-3fd1-c513-731bcbdbff10",
-    "ts": "2026-12-19T22:53:46.418Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Mourir Demain"
   }
 ]
