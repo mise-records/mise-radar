@@ -1,5 +1,47 @@
 [
   {
+    "id": "5ee16aa1-98b3-038a-ab2b-4b4b80083a41",
+    "ts": "2026-12-20T15:43:45.549Z",
+    "ch": "attitudefranco",
+    "artists": "Roy Davis",
+    "title": "Mirage"
+  },
+  {
+    "id": "65aedbb8-8f04-3ada-b1b7-f014fb21b786",
+    "ts": "2026-12-20T15:43:40.863Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
+    "id": "dc5734b4-2c23-4e36-0b6b-799345f18977",
+    "ts": "2026-12-20T15:41:36.602Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "0b27be64-1c08-c040-9c72-d65084bc79b3",
+    "ts": "2026-12-20T15:40:41.615Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Chinatown (1974)"
+  },
+  {
+    "id": "2767eddc-ba29-63e0-0b58-9cb6fdd98a36",
+    "ts": "2026-12-20T15:40:32.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "0d597556-1485-fc23-1a34-5ebde3aba5a5",
+    "ts": "2026-12-20T15:40:24.867Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
     "id": "d644167d-41da-d5bc-7627-11d0f41bdc77",
     "ts": "2026-12-20T15:38:04.928Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Sans Toi (2003)"
-  },
-  {
-    "id": "68f47fa4-6942-ca10-1d57-4d289d9e1d5a",
-    "ts": "2026-12-19T20:17:27.488Z",
-    "ch": "attitudefranco",
-    "artists": "Eric Charland",
-    "title": "Lyon"
-  },
-  {
-    "id": "0a44fb98-de0e-70c6-5b1e-f6746755ccf2",
-    "ts": "2026-12-19T20:17:25.705Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "23a0250c-4566-b88f-4f30-eb38a8249312",
-    "ts": "2026-12-19T20:14:38.516Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "fe4e1ed1-417d-fa9e-b994-413ed6c9b033",
-    "ts": "2026-12-19T20:14:15.103Z",
-    "ch": "attitudefranco",
-    "artists": "Laviolette",
-    "title": "Duel"
-  },
-  {
-    "id": "e8d37332-8c12-65b2-abf7-8af953ccc14d",
-    "ts": "2026-12-19T20:13:14.356Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
-  },
-  {
-    "id": "f5b71bc1-120a-489f-0b64-d78b1edcb1fd",
-    "ts": "2026-12-19T20:12:53.391Z",
-    "ch": "attitudefranco",
-    "artists": "avec Laviolette",
-    "title": "@siriusxmfranco"
   }
 ]
