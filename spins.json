@@ -1,5 +1,19 @@
 [
   {
+    "id": "b6d80294-5f31-44f3-229f-080c2f53b270",
+    "ts": "2026-12-20T01:46:58.786Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Passion Poire"
+  },
+  {
+    "id": "4add80a3-0232-a1bc-928e-aae9f2c089f3",
+    "ts": "2026-12-20T01:45:56.289Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
     "id": "c7db729b-0db0-2c42-bc08-bc39f18914ad",
     "ts": "2026-12-20T01:44:11.199Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mardi Noir",
     "title": "Je tire sur la lune"
-  },
-  {
-    "id": "f1751620-463f-ad80-ad1b-44844f67f4b6",
-    "ts": "2026-12-19T06:48:53.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "c53b80e9-42ef-33d3-a540-29b34a03f9fa",
-    "ts": "2026-12-19T06:48:20.590Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
   }
 ]
