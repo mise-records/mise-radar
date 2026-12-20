@@ -1,5 +1,33 @@
 [
   {
+    "id": "d909121a-4ed9-1c39-079a-591fbab82ed7",
+    "ts": "2026-12-20T18:58:13.307Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "L’amour et c’est tout"
+  },
+  {
+    "id": "bd79b938-ad56-d663-70df-bdc78ae3a003",
+    "ts": "2026-12-20T18:57:31.886Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "fcf0935a-85ee-8a40-dbbc-3ce688e6c639",
+    "ts": "2026-12-20T18:57:23.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "688bbbe6-3bbe-e840-035c-c297669c68cc",
+    "ts": "2026-12-20T18:55:33.049Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
     "id": "a47405ca-23ee-5eed-d4a2-89943c4f959a",
     "ts": "2026-12-20T18:54:23.346Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia & Cupidon",
     "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "aff0aa66-9220-7ea4-aa3f-3656bb931100",
-    "ts": "2026-12-19T23:32:21.740Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "b95eba6d-718f-f0b8-b717-ac7b100fff4c",
-    "ts": "2026-12-19T23:31:25.746Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "94c45d17-2aae-735e-82ec-454c2f77c2d1",
-    "ts": "2026-12-19T23:31:17.312Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Nectar",
-    "title": "Même Vase Qu'hier"
-  },
-  {
-    "id": "50ec3c12-226d-75d8-3588-023699cdb4d6",
-    "ts": "2026-12-19T23:29:32.204Z",
-    "ch": "influencefranco",
-    "artists": "ZorroSlice",
-    "title": "Last Dance"
   }
 ]
