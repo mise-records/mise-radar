@@ -1,5 +1,26 @@
 [
   {
+    "id": "c4c84267-6f65-e9ee-1e2c-27732d3d96a0",
+    "ts": "2026-12-20T02:11:03.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "80ad52a7-5984-86fc-5c11-63575b8d9dfb",
+    "ts": "2026-12-20T02:10:39.055Z",
+    "ch": "influencefranco",
+    "artists": "En Stereo",
+    "title": "Clair-obscur"
+  },
+  {
+    "id": "6c5e91e9-104c-aab0-2d1a-8fbfc3d6181c",
+    "ts": "2026-12-20T02:10:06.385Z",
+    "ch": "attitudefranco",
+    "artists": "P3",
+    "title": "MTL 2 MIN 1"
+  },
+  {
     "id": "be53a5fc-5fb0-ea9e-b19b-3df1b7984023",
     "ts": "2026-12-20T02:07:44.460Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Bottine Souriante",
     "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "11c05075-03d9-4c96-2aa1-6af24f8c99db",
-    "ts": "2026-12-19T07:05:34.224Z",
-    "ch": "influencefranco",
-    "artists": "Izzy-S",
-    "title": "Corleone"
-  },
-  {
-    "id": "f52496b1-30c8-b4dc-153d-2227c3295c1b",
-    "ts": "2026-12-19T07:04:51.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "76662f0f-8543-c4ea-8efc-1ae284c6eef9",
-    "ts": "2026-12-19T07:03:46.954Z",
-    "ch": "attitudefranco",
-    "artists": "Jesuslesfilles",
-    "title": "Tete de mort (reprise)"
   }
 ]
