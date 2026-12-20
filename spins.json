@@ -1,5 +1,26 @@
 [
   {
+    "id": "2c887b0b-851d-b228-8f9e-3750c85bf58a",
+    "ts": "2026-12-20T06:03:33.747Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "909ac1f3-12a6-7f31-ab05-17fbc33b922c",
+    "ts": "2026-12-20T06:00:33.996Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "d0f75611-db04-6992-f050-e77d9ef25055",
+    "ts": "2026-12-20T06:00:21.123Z",
+    "ch": "attitudefranco",
+    "artists": "Thrash La Reine",
+    "title": "Derrière Le Masque"
+  },
+  {
     "id": "6c43ee5e-9142-813f-6ce3-3f439f88cb64",
     "ts": "2026-12-20T05:59:45.801Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lost, Georgio",
     "title": "Flash"
-  },
-  {
-    "id": "be80d9be-acc9-eb0b-1bef-f9f36c748b5a",
-    "ts": "2026-12-19T10:34:55.529Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "c9176fe2-e522-0a54-d64f-4196c88691f4",
-    "ts": "2026-12-19T10:34:14.968Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "c0d39b2e-e0a0-34f7-d696-b6eff6de491f",
-    "ts": "2026-12-19T10:33:14.731Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
   }
 ]
