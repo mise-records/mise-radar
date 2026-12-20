@@ -1,5 +1,40 @@
 [
   {
+    "id": "c4f8da51-eda2-446b-48ad-023bf77c2a27",
+    "ts": "2026-12-20T15:50:06.969Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "a8c8edc6-1c99-027b-dae8-e14e4be072b0",
+    "ts": "2026-12-20T15:50:04.799Z",
+    "ch": "attitudefranco",
+    "artists": "Sylvie Dumontier",
+    "title": "Tout revient"
+  },
+  {
+    "id": "0bcf266f-0f71-0300-2af5-ac4a125be87c",
+    "ts": "2026-12-20T15:48:13.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "7a49c936-ec1f-a32a-fcd1-229036a5b88e",
+    "ts": "2026-12-20T15:46:49.274Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "5a7bd158-3cd4-fa83-d946-20152d621e07",
+    "ts": "2026-12-20T15:45:34.852Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "5ee16aa1-98b3-038a-ab2b-4b4b80083a41",
     "ts": "2026-12-20T15:43:45.549Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-pierre Arthur",
     "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "68919f12-bf32-82ab-bd5f-2d2381fb6048",
-    "ts": "2026-12-19T20:23:08.381Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "48a13e34-99f1-20ba-f197-f7c70f8b6fa1",
-    "ts": "2026-12-19T20:21:18.614Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "9aba9a69-51ac-745c-0cbf-5b61df5734fc",
-    "ts": "2026-12-19T20:20:46.241Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "2ac95251-1ff9-d1e2-9ca9-fb8266c23426",
-    "ts": "2026-12-19T20:20:18.775Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "a4615d65-0549-2b29-87d8-74e6895d89ff",
-    "ts": "2026-12-19T20:17:45.071Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Sans Toi (2003)"
   }
 ]
