@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5ab8465-e780-7ede-4b96-94439879cb58",
+    "ts": "2026-12-20T07:23:52.182Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
+    "id": "977afe22-0695-3b69-b528-de0050b31e06",
+    "ts": "2026-12-20T07:23:21.191Z",
+    "ch": "lestubesfranco",
+    "artists": "Teri Moise",
+    "title": "Les Poemes De Michelle"
+  },
+  {
+    "id": "223fabe4-2a67-359f-40ad-3142d50abaeb",
+    "ts": "2026-12-20T07:23:01.734Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Solo Night (version francaise)"
+  },
+  {
     "id": "e3a6ecf3-c0aa-bbcd-4225-7d4d7b5db554",
     "ts": "2026-12-20T07:19:58.148Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lisa LeBlanc",
     "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
-  },
-  {
-    "id": "033d86bc-345d-3634-cf2d-ebc764774814",
-    "ts": "2026-12-19T11:55:54.535Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
-  },
-  {
-    "id": "7f0bf8dd-4364-0b45-dad0-5b74e657f5b3",
-    "ts": "2026-12-19T11:55:35.511Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "6e754237-1af2-2344-f882-9027e52fe401",
-    "ts": "2026-12-19T11:52:40.432Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Je marche comme on tombe"
   }
 ]
