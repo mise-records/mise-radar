@@ -1,5 +1,47 @@
 [
   {
+    "id": "6c3e6d2d-3de8-e57a-b6a1-8098f3febbec",
+    "ts": "2026-12-20T11:44:08.563Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "2aaead38-1087-8a52-950d-96f4a3f35172",
+    "ts": "2026-12-20T11:43:57.910Z",
+    "ch": "attitudefranco",
+    "artists": "Alex Burger",
+    "title": "Ca fait ben l'affaire"
+  },
+  {
+    "id": "6d847c7c-4f73-2ef9-9d3b-d35c229c0ea4",
+    "ts": "2026-12-20T11:43:47.588Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "62ae27ee-f4ac-f2e8-09f7-994db4ddb40f",
+    "ts": "2026-12-20T11:40:24.134Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "07ff4114-6bed-bda9-e07a-c87ddd6fff9b",
+    "ts": "2026-12-20T11:39:38.571Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "6bf1ad7c-011a-228d-f8b8-72957431f0a2",
+    "ts": "2026-12-20T11:39:35.976Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "5949566f-e6ac-949c-beae-e77d92331ca3",
     "ts": "2026-12-20T11:36:20.434Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "dbe8f716-0dcc-e4fe-7ff2-5a48f2c5ad8a",
-    "ts": "2026-12-19T16:17:32.075Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "dc4dcdcb-b830-b922-e93a-007506430668",
-    "ts": "2026-12-19T16:15:28.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "53ad1241-f49e-f4c5-8820-c9e918312863",
-    "ts": "2026-12-19T16:15:09.098Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "ada7f7bf-bd12-0228-5bcf-5c52197b4d01",
-    "ts": "2026-12-19T16:14:32.318Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "b0f5421f-52f1-b4ca-167b-8df6648a694d",
-    "ts": "2026-12-19T16:12:46.979Z",
-    "ch": "attitudefranco",
-    "artists": "Douance",
-    "title": "Tranquillité I"
-  },
-  {
-    "id": "8c7f4c39-f464-e33b-5976-821b6f038071",
-    "ts": "2026-12-19T16:11:33.033Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
   }
 ]
