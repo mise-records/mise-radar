@@ -1,5 +1,26 @@
 [
   {
+    "id": "d2236519-ca58-a78a-97fb-338cdacb6324",
+    "ts": "2026-12-20T20:08:57.035Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "165a0b8b-a2cb-8efd-6680-15681dd9156a",
+    "ts": "2026-12-20T20:08:10.587Z",
+    "ch": "influencefranco",
+    "artists": "Christine and the Queens",
+    "title": "Christine"
+  },
+  {
+    "id": "4761a662-21c9-95b5-23da-f98b56c4bd79",
+    "ts": "2026-12-20T20:07:11.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
     "id": "756ec67f-69fe-a12c-f16c-e93d17479da0",
     "ts": "2026-12-20T20:05:05.343Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "79238c8a-7aec-48e4-2220-ca668e0ccc56",
-    "ts": "2026-12-20T01:02:16.838Z",
-    "ch": "influencefranco",
-    "artists": "Les Freres Petra",
-    "title": "L'hiver en Crocs"
-  },
-  {
-    "id": "6001bd4f-da2f-2e6d-d311-d85dc8e7575a",
-    "ts": "2026-12-20T00:59:54.792Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
-  },
-  {
-    "id": "acd48feb-04f6-7d0f-3e79-55bfbe21e838",
-    "ts": "2026-12-20T00:58:54.835Z",
-    "ch": "influencefranco",
-    "artists": "Sabz",
-    "title": "Deja Vu"
   }
 ]
