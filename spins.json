@@ -1,5 +1,33 @@
 [
   {
+    "id": "c7db729b-0db0-2c42-bc08-bc39f18914ad",
+    "ts": "2026-12-20T01:44:11.199Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Salut, ça va, je t'aime"
+  },
+  {
+    "id": "64f523dd-7b6d-c551-3ab9-ee9c0b2a3b45",
+    "ts": "2026-12-20T01:42:53.033Z",
+    "ch": "attitudefranco",
+    "artists": "P2",
+    "title": "MTL 2 MIN 1"
+  },
+  {
+    "id": "5655f118-4e45-07f6-f0ff-022144c9bd41",
+    "ts": "2026-12-20T01:41:43.294Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "b6ddc495-3410-0b33-23c9-a73ec4ef9ed7",
+    "ts": "2026-12-20T01:41:00.396Z",
+    "ch": "influencefranco",
+    "artists": "Matthiew mak Laurence",
+    "title": "Mes racines"
+  },
+  {
     "id": "1021feef-6275-4b17-7fe5-007b21567a6e",
     "ts": "2026-12-20T01:38:30.505Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "0e7e6544-965d-a595-d388-7c10411d61e1",
-    "ts": "2026-12-19T06:46:35.048Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "CAPITAINE, ON A UN PROBLEME. (SOS Suicide Jeunesse 1-800-595-5580)"
-  },
-  {
-    "id": "4f1fdd25-30ba-49e8-4631-41f1b83e3223",
-    "ts": "2026-12-19T06:45:43.203Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "0aed71e4-cbc0-46be-63b0-e05e86a1c611",
-    "ts": "2026-12-19T06:45:04.833Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "7de391d6-ad58-37c2-dcc6-e0d90d93680e",
-    "ts": "2026-12-19T06:42:34.048Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
   }
 ]
