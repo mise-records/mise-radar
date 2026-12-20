@@ -1,5 +1,40 @@
 [
   {
+    "id": "eda53d1f-396c-01be-3bb0-d2c5da9710ab",
+    "ts": "2026-12-20T04:14:36.157Z",
+    "ch": "influencefranco",
+    "artists": "Less",
+    "title": "Chaque fois"
+  },
+  {
+    "id": "1f52857e-fc44-da82-f343-dd62fa96193f",
+    "ts": "2026-12-20T04:14:30.340Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "81219ff6-47b7-9699-6b9f-5cb40079e665",
+    "ts": "2026-12-20T04:12:51.611Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "fcfb2a27-7815-eda0-dac0-08e422b5bfd2",
+    "ts": "2026-12-20T04:12:23.583Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "b5240213-6689-efa0-a685-07d9a066c8d3",
+    "ts": "2026-12-20T04:11:11.990Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
     "id": "3dddb4a9-f9b1-4343-d1c4-3015544b93a1",
     "ts": "2026-12-20T04:09:13.698Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "IRMA",
     "title": "Le noir dans les yeux"
-  },
-  {
-    "id": "bf712785-e0f3-ba28-ab3a-8830ad0ae802",
-    "ts": "2026-12-19T08:52:36.889Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Camille Schlybeurt",
-    "title": "Fuir la fin"
-  },
-  {
-    "id": "8cf70af7-7086-dcd9-6fe8-5817f0860ca8",
-    "ts": "2026-12-19T08:51:41.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "938e43ea-82de-f57b-e13f-b05740001e8d",
-    "ts": "2026-12-19T08:51:22.784Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Magouilleux"
-  },
-  {
-    "id": "6d0e2fb9-5578-e4ba-931e-ea968f475e10",
-    "ts": "2026-12-19T08:49:15.534Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "46cad7db-37a9-ac31-c590-56c6c59be56a",
-    "ts": "2026-12-19T08:48:39.068Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Une version améliorée de la tristesse"
   }
 ]
