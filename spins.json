@@ -1,5 +1,33 @@
 [
   {
+    "id": "862a0bb9-f65c-8a5b-3675-86a53698ff45",
+    "ts": "2026-12-20T00:43:53.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "e00dd6c8-b6de-fb20-1561-7880acaaa311",
+    "ts": "2026-12-20T00:43:41.961Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "3df3eebb-d6ad-097e-4fa1-97ad64a3db34",
+    "ts": "2026-12-20T00:40:44.695Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
+    "id": "b36d3730-e9ee-d3b8-e1e3-63f51af0b651",
+    "ts": "2026-12-20T00:40:37.207Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
     "id": "ea96f709-cc86-bce7-21cf-3b45952df3a0",
     "ts": "2026-12-20T00:37:46.585Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Calamine",
     "title": "Backlash"
-  },
-  {
-    "id": "191366f8-cb0c-8b2f-81b5-a4d18d96cd6f",
-    "ts": "2026-12-19T05:56:11.797Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "098620ce-2f5c-a451-7291-8a257ab7ea67",
-    "ts": "2026-12-19T05:55:48.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "030c44b5-1b25-5f18-2d5d-ddde5f83068f",
-    "ts": "2026-12-19T05:53:55.544Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "C'EST CHAUD (+HOT)"
-  },
-  {
-    "id": "349f3dcb-6102-ab83-9696-c1982da4bfe3",
-    "ts": "2026-12-19T05:53:38.419Z",
-    "ch": "attitudefranco",
-    "artists": "Trop Belle",
-    "title": "Va Viens"
   }
 ]
