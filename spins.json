@@ -1,5 +1,40 @@
 [
   {
+    "id": "5b6c7e75-c717-7316-1e2a-5551446fff4b",
+    "ts": "2026-12-20T08:54:32.695Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "f3b8a5b0-12fb-a01d-72c3-82758f4d5756",
+    "ts": "2026-12-20T08:52:01.027Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
+    "id": "a5221a40-fe08-d92d-851a-6af7bbde3352",
+    "ts": "2026-12-20T08:50:38.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Andreanne A. Malette",
+    "title": "Fou (2017)"
+  },
+  {
+    "id": "67de977b-63a5-760a-0f4e-44d1a23e95b0",
+    "ts": "2026-12-20T08:50:33.331Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "a33b635c-c567-5dbc-1583-4b4829cc4af1",
+    "ts": "2026-12-20T08:48:31.494Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Camion de Fruits"
+  },
+  {
     "id": "67e10214-729e-ee56-81e6-a550b41be29c",
     "ts": "2026-12-20T08:47:07.142Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "MARCH",
     "title": "New Desires [VF]"
-  },
-  {
-    "id": "fa123e9c-b746-257c-3fc0-7a4616cf2f24",
-    "ts": "2026-12-19T13:27:32.654Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "135861cd-fa3a-f4b1-7977-129562df6663",
-    "ts": "2026-12-19T13:26:14.235Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "50890725-dbd3-b606-4949-14623f028829",
-    "ts": "2026-12-19T13:25:28.326Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "be4550fa-572f-5ba8-97a8-0a912fb7f857",
-    "ts": "2026-12-19T13:24:30.589Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Illegal"
-  },
-  {
-    "id": "934a07ca-ec94-b903-2b7b-e4507e44c180",
-    "ts": "2026-12-19T13:23:02.200Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
   }
 ]
