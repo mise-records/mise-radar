@@ -1,5 +1,40 @@
 [
   {
+    "id": "6d64231a-df15-b54c-c57a-7fb6375c8db8",
+    "ts": "2026-12-20T00:23:54.880Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "b6145045-b783-a134-4c79-0e09a1a78924",
+    "ts": "2026-12-20T00:23:28.620Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "b7386d9c-3d51-4964-4418-ca6cb70cafcf",
+    "ts": "2026-12-20T00:21:07.315Z",
+    "ch": "attitudefranco",
+    "artists": "P1",
+    "title": "MTL 0 MIN 0"
+  },
+  {
+    "id": "fa311128-2a0b-811d-1518-9117d75c4a54",
+    "ts": "2026-12-20T00:20:43.513Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
+    "id": "d23b5b31-2522-c8cb-c868-764c117a7832",
+    "ts": "2026-12-20T00:20:39.967Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha",
+    "title": "Avant elle"
+  },
+  {
     "id": "eae6ac01-d216-5a36-8be1-d82db19d8a32",
     "ts": "2026-12-20T00:19:28.849Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence-Anne",
     "title": "Accident"
-  },
-  {
-    "id": "118a99a1-b206-8223-5caa-cf3f4c590ddb",
-    "ts": "2026-12-19T05:41:42.195Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "10ae962a-5368-2446-b329-e7c012923ba3",
-    "ts": "2026-12-19T05:40:03.790Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "0ceae45b-7e57-467b-76a8-7991f8ce5552",
-    "ts": "2026-12-19T05:38:17.914Z",
-    "ch": "attitudefranco",
-    "artists": "Fokyoushima",
-    "title": "Comment ca coute"
-  },
-  {
-    "id": "70f25c4b-42e0-60df-14fe-31fd4f223632",
-    "ts": "2026-12-19T05:37:43.935Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "8088e56e-9498-d735-b1c6-f71b43c13715",
-    "ts": "2026-12-19T05:37:01.186Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
   }
 ]
