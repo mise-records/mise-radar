@@ -1,5 +1,26 @@
 [
   {
+    "id": "bce66a9f-7ea3-fcfb-b0df-484a70c9066f",
+    "ts": "2026-12-20T10:07:10.924Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "fb604be7-dfd1-fd62-6e1a-3cb44cc48931",
+    "ts": "2026-12-20T10:06:51.131Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "a9aeb975-7617-ad80-d106-afd4e8375638",
+    "ts": "2026-12-20T10:06:23.635Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
     "id": "c328620f-974c-d9d9-9473-ba69c1103e24",
     "ts": "2026-12-20T10:04:29.492Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "1dd30306-6e39-5ad8-f944-86728267337f",
-    "ts": "2026-12-19T14:37:55.060Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Déry",
-    "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "3d06c8ab-3e60-0d7f-b0a1-93ca241b9668",
-    "ts": "2026-12-19T14:37:04.311Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "fe815e83-2523-7e6d-fca4-d5e044e47719",
-    "ts": "2026-12-19T14:35:05.290Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
