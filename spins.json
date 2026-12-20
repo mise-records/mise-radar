@@ -1,5 +1,40 @@
 [
   {
+    "id": "c00ffbea-a716-295f-4c29-c7985b4db466",
+    "ts": "2026-12-20T06:49:50.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "6b7bfd9e-ddd6-7619-01f0-e5333b071ac8",
+    "ts": "2026-12-20T06:49:04.009Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Juste pour toi (Live chez Moune)"
+  },
+  {
+    "id": "a220fac2-5486-7001-b109-54ea0bfd5ee7",
+    "ts": "2026-12-20T06:47:11.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "60c7e20e-0125-f0e4-869f-7b4f35b53112",
+    "ts": "2026-12-20T06:46:51.865Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
+    "id": "08064fd1-b8c6-e5b1-2248-441d4746a2c2",
+    "ts": "2026-12-20T06:44:08.192Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Le the est pret"
+  },
+  {
     "id": "4e4eab45-bb4f-4665-e8fe-fb7170ad4c98",
     "ts": "2026-12-20T06:43:38.525Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mantisse",
     "title": "Le nom d'un chien"
-  },
-  {
-    "id": "bc4864b1-fabc-5a58-245d-9bcc87959927",
-    "ts": "2026-12-19T11:21:46.350Z",
-    "ch": "lestubesfranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
-  },
-  {
-    "id": "e2c71790-a616-ab8d-c8f7-c2ed1f2c7e3d",
-    "ts": "2026-12-19T11:19:45.923Z",
-    "ch": "attitudefranco",
-    "artists": "Albert Asselin",
-    "title": "Sauter dans le vide"
-  },
-  {
-    "id": "4abb6f67-b0d7-871c-082b-bb62c8d35a38",
-    "ts": "2026-12-19T11:19:24.100Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "f8ababdf-8580-7832-8473-543c705b375a",
-    "ts": "2026-12-19T11:18:11.297Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "942b2c0c-36aa-2712-91dd-eeb4772aa7c7",
-    "ts": "2026-12-19T11:16:45.112Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
   }
 ]
