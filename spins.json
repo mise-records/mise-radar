@@ -1,5 +1,19 @@
 [
   {
+    "id": "8655e8bf-3ed0-4c6f-c2db-54509c8ad9e4",
+    "ts": "2026-12-20T05:42:49.286Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "f406b5e7-135e-74c3-89a0-0289da2a1ad9",
+    "ts": "2026-12-20T05:42:45.119Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Appelby",
+    "title": "Immobile"
+  },
+  {
     "id": "134d84b7-1ec0-2f37-41ca-b2bac2f59279",
     "ts": "2026-12-20T05:39:30.803Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marc Hamilton",
     "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "69da31da-8825-dbd9-f83e-0be9855a0531",
-    "ts": "2026-12-19T10:16:19.487Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Un Peu Moins Que Nous"
-  },
-  {
-    "id": "0d0e3b7c-d25e-d3d5-965b-a6ded6164a39",
-    "ts": "2026-12-19T10:14:57.115Z",
-    "ch": "influencefranco",
-    "artists": "Khaled",
-    "title": "C'est la vie (2012)"
   }
 ]
