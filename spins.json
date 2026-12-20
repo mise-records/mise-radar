@@ -1,5 +1,40 @@
 [
   {
+    "id": "dded61f7-2066-2c50-b36a-fd9a079e4b70",
+    "ts": "2026-12-20T02:53:52.761Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "ba086c33-740c-cd1e-7b28-a8222d67775b",
+    "ts": "2026-12-20T02:50:31.554Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "a824adaa-355b-b2cb-349c-6097047c2f3e",
+    "ts": "2026-12-20T02:50:27.868Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "Rien ne sert de courir (2014)"
+  },
+  {
+    "id": "4b6344b2-d513-9f9a-2fc7-0aa7013bbcdc",
+    "ts": "2026-12-20T02:50:10.117Z",
+    "ch": "attitudefranco",
+    "artists": "Final",
+    "title": "MTL 4 MIN 3"
+  },
+  {
+    "id": "ae646627-da54-81ff-fbce-337baf8fbd81",
+    "ts": "2026-12-20T02:49:58.916Z",
+    "ch": "attitudefranco",
+    "artists": "P3",
+    "title": "MTL 4 MIN 3"
+  },
+  {
     "id": "9ad7919d-62ae-6477-395c-4512fd02ada1",
     "ts": "2026-12-20T02:47:34.961Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
-  },
-  {
-    "id": "11b3f80f-2706-4ca0-ce4d-161300caef25",
-    "ts": "2026-12-19T07:37:19.208Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "cb30d1ba-6145-545e-4e56-bfc08857b980",
-    "ts": "2026-12-19T07:36:58.666Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "15dcc400-1884-4ba3-13e3-8fe508d2c528",
-    "ts": "2026-12-19T07:34:45.650Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "511545ef-278e-a388-523e-92b5bc0fe0dd",
-    "ts": "2026-12-19T07:33:28.802Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
-  },
-  {
-    "id": "71a08778-62a8-3a6b-4bee-5809392ac1f2",
-    "ts": "2026-12-19T07:32:33.843Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
   }
 ]
