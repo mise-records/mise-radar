@@ -1,5 +1,33 @@
 [
   {
+    "id": "b3913adb-0b2c-9682-cbeb-88761e0748a4",
+    "ts": "2026-12-20T19:55:25.072Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "83c2aa9d-fb50-6e61-e39b-0a06c8949bee",
+    "ts": "2026-12-20T19:55:03.793Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "d7ea6b82-f0a8-2a64-e169-32437c0f87f3",
+    "ts": "2026-12-20T19:54:20.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "7f5108f3-a77c-4fec-00b1-2ac48991be0c",
+    "ts": "2026-12-20T19:52:06.188Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
     "id": "1e032161-615b-4220-018e-77813e87387b",
     "ts": "2026-12-20T19:50:49.044Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "c318be25-d0dd-8429-073a-fce70fa2dad9",
-    "ts": "2026-12-20T00:46:57.364Z",
-    "ch": "influencefranco",
-    "artists": "Avril Jensen",
-    "title": "Karoshi (feat Sarahmee)"
-  },
-  {
-    "id": "862a0bb9-f65c-8a5b-3675-86a53698ff45",
-    "ts": "2026-12-20T00:43:53.612Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "e00dd6c8-b6de-fb20-1561-7880acaaa311",
-    "ts": "2026-12-20T00:43:41.961Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "3df3eebb-d6ad-097e-4fa1-97ad64a3db34",
-    "ts": "2026-12-20T00:40:44.695Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
   }
 ]
