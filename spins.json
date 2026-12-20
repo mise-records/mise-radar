@@ -1,5 +1,33 @@
 [
   {
+    "id": "3c02e416-d0b9-612a-c6df-ea680b6819c5",
+    "ts": "2026-12-20T21:43:23.911Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "ddf40b79-cde5-8c49-3c32-e2e215c60b8b",
+    "ts": "2026-12-20T21:42:56.904Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "56a7aee7-19f8-1eca-f9dc-d0fa03391dbe",
+    "ts": "2026-12-20T21:42:41.447Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
+    "id": "defb24fa-d194-6f45-db06-f18192598b88",
+    "ts": "2026-12-20T21:40:55.619Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
     "id": "550ecf7e-e50a-2cdd-3cd9-b19c851916b2",
     "ts": "2026-12-20T21:38:57.986Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "0135ee43-4038-9d21-cfa6-3aff81854319",
-    "ts": "2026-12-20T03:03:16.134Z",
-    "ch": "influencefranco",
-    "artists": "Buzzy Bwoy",
-    "title": "J'souhaite juste"
-  },
-  {
-    "id": "73320964-32b8-7ecb-45e3-909d60a043bc",
-    "ts": "2026-12-20T03:02:56.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "e2c0f9d4-d390-447f-408d-aa0b154c09eb",
-    "ts": "2026-12-20T03:00:11.909Z",
-    "ch": "influencefranco",
-    "artists": "hrshie",
-    "title": "phenix"
-  },
-  {
-    "id": "c625f9e6-5fbf-3959-8664-afcf326c675e",
-    "ts": "2026-12-20T02:59:02.002Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
   }
 ]
