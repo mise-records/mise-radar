@@ -1,5 +1,33 @@
 [
   {
+    "id": "a66f6fef-a02f-96d6-a4d9-504c49a560d7",
+    "ts": "2026-12-20T06:33:01.256Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "9301cd42-d883-ef28-5106-29af34abb936",
+    "ts": "2026-12-20T06:32:38.981Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Les Temps Sont Durs"
+  },
+  {
+    "id": "f3ad9c8d-e6d3-4842-f0cf-a9d85c48c9b7",
+    "ts": "2026-12-20T06:32:34.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "c171e01b-c2db-e9b3-5fb3-f996b7e348f9",
+    "ts": "2026-12-20T06:30:39.939Z",
+    "ch": "attitudefranco",
+    "artists": "NOFX",
+    "title": "Champs Elysees (1997)"
+  },
+  {
     "id": "6eb2bf5d-c00e-8200-cdd6-155277aa425c",
     "ts": "2026-12-20T06:29:54.442Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Martel",
     "title": "Cow-girl doree (1975)"
-  },
-  {
-    "id": "46d88fa8-dae5-95e7-9b37-a40ef0afcbe5",
-    "ts": "2026-12-19T11:03:45.542Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "6574e913-310d-3b27-a257-4ce7565af993",
-    "ts": "2026-12-19T11:03:24.409Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "d8b9362c-de19-1f06-a201-96643180c59b",
-    "ts": "2026-12-19T11:01:10.456Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "ca50a912-9e62-fdbd-2e7f-efa99e83bc90",
-    "ts": "2026-12-19T11:00:47.572Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
   }
 ]
