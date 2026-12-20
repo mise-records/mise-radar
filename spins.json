@@ -1,5 +1,33 @@
 [
   {
+    "id": "c82ef716-318b-e420-f76a-562dddf9294b",
+    "ts": "2026-12-20T22:18:28.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Chantal Toupin",
+    "title": "Cette melodie (2005)"
+  },
+  {
+    "id": "cffd9ac0-0e4e-e189-1eea-9b406350c111",
+    "ts": "2026-12-20T22:16:22.799Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "ce1839e7-e5ca-fdf9-fb78-855fe3e08807",
+    "ts": "2026-12-20T22:16:08.252Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "a4c51d2c-c0d8-7b76-eb8d-9c28378e574b",
+    "ts": "2026-12-20T22:14:28.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
     "id": "ae5f8d11-bb1e-8d9b-7484-5fda4452309f",
     "ts": "2026-12-20T22:13:36.777Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Meryl, Theodora",
     "title": "Paparazzi"
-  },
-  {
-    "id": "8b747dec-0702-6c5c-6be8-c56ad29175ed",
-    "ts": "2026-12-20T03:42:02.514Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
-  },
-  {
-    "id": "2a2c35e8-54fa-3d85-0627-ff3ebc7d7836",
-    "ts": "2026-12-20T03:41:07.276Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "8ee1d9b5-01fb-30b0-57ec-7d0b64f48b3c",
-    "ts": "2026-12-20T03:40:19.507Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Mon Zion"
-  },
-  {
-    "id": "1a1acd2c-ad09-1624-18c5-898e7d7ff08f",
-    "ts": "2026-12-20T03:37:41.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
   }
 ]
