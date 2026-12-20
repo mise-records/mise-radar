@@ -1,5 +1,33 @@
 [
   {
+    "id": "b9755674-3059-288b-74e4-620af27b13aa",
+    "ts": "2026-12-20T10:53:11.696Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
+    "id": "2493ad3b-d5ec-c93e-bc51-2a2020bb41e1",
+    "ts": "2026-12-20T10:53:05.921Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "3047ce3f-bd04-30a1-2970-a35490508946",
+    "ts": "2026-12-20T10:51:30.771Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "d66b2242-f589-4553-89d5-f14ea1a0c598",
+    "ts": "2026-12-20T10:50:17.666Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
     "id": "066df62f-0200-fe5e-80ca-85b7ef0ad291",
     "ts": "2026-12-20T10:48:19.979Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
     "title": "La riviere de Cassis"
-  },
-  {
-    "id": "994c901a-9a4f-dd9b-ef8b-75b7f449a514",
-    "ts": "2026-12-19T15:24:27.614Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "e0c95adb-1005-539b-f1ca-bf2d3d23ce9f",
-    "ts": "2026-12-19T15:24:12.535Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "ab710103-95c8-4146-063a-366a5d9d21d0",
-    "ts": "2026-12-19T15:22:34.206Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "e482ec36-a369-c8fb-f179-e7030420704c",
-    "ts": "2026-12-19T15:21:50.856Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
