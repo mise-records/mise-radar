@@ -1,5 +1,26 @@
 [
   {
+    "id": "7bad2742-2bb6-4663-9e8b-48e1269b680c",
+    "ts": "2026-12-20T05:00:05.822Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "f60b1d3e-6d7c-b64b-0bee-29a9490f718a",
+    "ts": "2026-12-20T05:00:01.439Z",
+    "ch": "attitudefranco",
+    "artists": "Méchant colosse",
+    "title": "Que Dieu blesse l'Amérique"
+  },
+  {
+    "id": "00062e78-1559-6f34-c219-b8ff6b4a39ee",
+    "ts": "2026-12-20T04:59:36.179Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Y'a d'la haine (1993)"
+  },
+  {
     "id": "9fbfb0e0-4907-8640-6522-7eb0c2eaddb7",
     "ts": "2026-12-20T04:57:28.683Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "53d6e4b1-5f46-036b-ebb2-6b307a08a267",
-    "ts": "2026-12-19T09:37:38.493Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "9e22e295-cbdd-3a68-7d23-cb0eced2eadc",
-    "ts": "2026-12-19T09:37:18.269Z",
-    "ch": "attitudefranco",
-    "artists": "Jacques Dutronc",
-    "title": "La fille du Pere Noel"
-  },
-  {
-    "id": "6a0f443a-d22c-0204-9ed8-57a649ccf9f7",
-    "ts": "2026-12-19T09:35:25.059Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
   }
 ]
