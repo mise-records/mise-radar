@@ -1,5 +1,33 @@
 [
   {
+    "id": "3dbb47fb-4673-324b-90b0-e7caac0c1e93",
+    "ts": "2026-12-20T09:38:07.202Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "8e299bb2-f60d-3fa2-50b5-0fdc716aa04e",
+    "ts": "2026-12-20T09:36:57.364Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "24c18389-5c03-214b-2872-961198001d55",
+    "ts": "2026-12-20T09:36:43.347Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "7f26e6b2-37cf-7fb7-dd56-3abd8710f8ea",
+    "ts": "2026-12-20T09:35:01.277Z",
+    "ch": "lestubesfranco",
+    "artists": "Clement Jacques",
+    "title": "Ariane (2011)"
+  },
+  {
     "id": "86c759ea-e783-b884-7a74-6dadb7fff42f",
     "ts": "2026-12-20T09:34:40.674Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jules & Naomi",
     "title": "Karma"
-  },
-  {
-    "id": "6845c239-5d28-a86d-fde7-b1bb0b8520c4",
-    "ts": "2026-12-19T14:09:35.710Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "1d605a5e-35c8-3fba-3a99-1355023f5d2e",
-    "ts": "2026-12-19T14:06:45.394Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "159fbb9e-3f62-bcb2-5ec6-927f73cc9d22",
-    "ts": "2026-12-19T14:06:35.971Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "899fa6c3-d4cc-8f2f-9ded-4f6c96bbea84",
-    "ts": "2026-12-19T14:04:53.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Kashtin",
-    "title": "Tipatshimun (1989)"
   }
 ]
