@@ -1,5 +1,47 @@
 [
   {
+    "id": "990f3df4-d224-eb75-b6e0-98098314830a",
+    "ts": "2026-12-20T08:30:01.340Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "d7f8dc9c-0d1f-6aec-e3da-37e072d33b5f",
+    "ts": "2026-12-20T08:29:19.836Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "907a3493-b9c2-c7bf-e47a-61632aa650ab",
+    "ts": "2026-12-20T08:27:29.872Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "5d15a500-76d3-5afe-9993-655cbe44cd4b",
+    "ts": "2026-12-20T08:27:15.138Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Irresponsable (2000)"
+  },
+  {
+    "id": "45258117-574b-14b2-6d73-854659cfad04",
+    "ts": "2026-12-20T08:26:08.122Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "e01fb498-d1eb-f681-3e56-aab7306d8be7",
+    "ts": "2026-12-20T08:24:51.676Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
     "id": "0316ef02-5a41-559b-3cfb-2ca4617e5004",
     "ts": "2026-12-20T08:23:28.877Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Romie",
     "title": "Recommencer"
-  },
-  {
-    "id": "70f1d294-cad0-8ce8-8407-4679a5bdbc3e",
-    "ts": "2026-12-19T13:02:09.046Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "19fbde6b-deb0-080b-c8e4-f949a7b26832",
-    "ts": "2026-12-19T13:01:01.325Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Promenade en traineau"
-  },
-  {
-    "id": "7a794159-c05d-2d59-434c-8ace89e0dc67",
-    "ts": "2026-12-19T13:00:57.307Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "8f3d077b-c3ee-f8da-f467-2dc2003b4034",
-    "ts": "2026-12-19T12:59:56.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "437da17e-bd73-a907-81ae-3e7c52c5aa59",
-    "ts": "2026-12-19T12:58:22.645Z",
-    "ch": "influencefranco",
-    "artists": "Milli & Bob",
-    "title": "My Little Drum"
-  },
-  {
-    "id": "7c64fd5b-06cb-42be-f48d-f7b4b9110709",
-    "ts": "2026-12-19T12:56:50.405Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
   }
 ]
