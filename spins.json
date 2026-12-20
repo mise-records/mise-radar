@@ -1,5 +1,47 @@
 [
   {
+    "id": "c30fede6-b785-e89a-d6b4-d581f5e5e060",
+    "ts": "2026-12-20T03:13:21.791Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "1ee62707-e388-e4e2-9781-5c3c6fd76b68",
+    "ts": "2026-12-20T03:12:57.295Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "5d4f73dc-f755-0327-cea8-daa9730b0136",
+    "ts": "2026-12-20T03:12:06.957Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "e86719ee-82e9-8b83-ab01-3326bba4308a",
+    "ts": "2026-12-20T03:10:37.006Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "389c2e8e-d4c1-bc80-1f2b-adf4b3fcb8d5",
+    "ts": "2026-12-20T03:09:12.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "3237e1f2-acf2-0a30-f3e0-febd0fa2dad4",
+    "ts": "2026-12-20T03:08:48.116Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
     "id": "47b692d1-1ab3-7e34-fe4a-8eab14f418fb",
     "ts": "2026-12-20T03:07:32.331Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Catboot & Xela Edna",
     "title": "Apocalips"
-  },
-  {
-    "id": "19aa20fd-92e1-f2ee-776b-646edbc4042e",
-    "ts": "2026-12-19T07:52:57.882Z",
-    "ch": "attitudefranco",
-    "artists": "Kain",
-    "title": "Adam et Ève (2005)"
-  },
-  {
-    "id": "2360a6ab-3b22-c165-93ae-7b4c6bf3fbbf",
-    "ts": "2026-12-19T07:51:23.098Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "2c8f7be5-cbea-8334-1bb5-83044981e48d",
-    "ts": "2026-12-19T07:49:19.661Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandre Désilets",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "599bfcd6-6e6c-eddc-ef40-27780fd42b68",
-    "ts": "2026-12-19T07:48:36.352Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "13e3ca17-748a-fab9-b466-5ca785c193a3",
-    "ts": "2026-12-19T07:47:46.179Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (CRi Remix) (2016)"
-  },
-  {
-    "id": "4f7d7be5-cf35-22e6-70e8-056e0a413448",
-    "ts": "2026-12-19T07:46:37.184Z",
-    "ch": "attitudefranco",
-    "artists": "Rosemarie Gauthier, Kourage",
-    "title": "Chambre Noire"
   }
 ]
