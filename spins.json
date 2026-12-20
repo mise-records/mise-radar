@@ -1,5 +1,33 @@
 [
   {
+    "id": "5a9d3a12-7adc-cbbb-2903-7612303f0349",
+    "ts": "2026-12-20T16:04:25.237Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
+    "id": "06eb2a13-b55e-fc07-fb00-7ffba10de1d0",
+    "ts": "2026-12-20T16:04:22.648Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "d151be6c-d0ad-8fda-9202-b39b2176e440",
+    "ts": "2026-12-20T16:04:18.952Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "aa58b2db-dae6-441a-437f-5ec30e258923",
+    "ts": "2026-12-20T16:02:14.368Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
     "id": "1d61a95a-7b28-e107-ed70-0fd0d59fbd04",
     "ts": "2026-12-20T16:00:10.003Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Yannick",
     "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "d6e1f863-617c-4f04-7de6-2463c421ccf1",
-    "ts": "2026-12-19T20:36:55.442Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "ba2b0d1c-9499-4f7f-ae5a-81345cf50dc7",
-    "ts": "2026-12-19T20:36:44.069Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "ad463935-abbb-52af-757b-6d86a9f40fc0",
-    "ts": "2026-12-19T20:34:47.082Z",
-    "ch": "attitudefranco",
-    "artists": "Francois Perusse",
-    "title": "Pot pourri de Noel (1992)"
-  },
-  {
-    "id": "8cc69d01-c37c-df2d-da4c-36b1f1f68d3f",
-    "ts": "2026-12-19T20:33:50.893Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
   }
 ]
