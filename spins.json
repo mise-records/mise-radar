@@ -1,5 +1,40 @@
 [
   {
+    "id": "a2a1c0d0-7576-d5f1-f8e2-ed83fe58557b",
+    "ts": "2026-12-20T17:13:12.413Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "d1740859-b041-f4dc-52e3-34db4fce03ec",
+    "ts": "2026-12-20T17:12:54.311Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "9900af42-61fe-2cc9-77f8-561638dcd544",
+    "ts": "2026-12-20T17:11:03.973Z",
+    "ch": "influencefranco",
+    "artists": "MARCH",
+    "title": "New Desires [VF]"
+  },
+  {
+    "id": "6a64317e-1cad-f660-5b67-148297688cf6",
+    "ts": "2026-12-20T17:09:54.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "75273cad-3276-0bcc-8a41-0f832f2cba76",
+    "ts": "2026-12-20T17:08:50.701Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
     "id": "dc4440d3-ba21-ca71-c342-b550d47304ea",
     "ts": "2026-12-20T17:08:25.052Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "6e92f334-1671-b617-8a20-2d2795b92adc",
-    "ts": "2026-12-19T21:43:09.005Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
-  },
-  {
-    "id": "9309cbf7-9e5e-d991-8d9d-bce4ed39026d",
-    "ts": "2026-12-19T21:41:27.356Z",
-    "ch": "influencefranco",
-    "artists": "6ODEM3",
-    "title": "Hedi Dior"
-  },
-  {
-    "id": "35ab3fc5-12df-f7f1-c3c5-cb22c4421397",
-    "ts": "2026-12-19T21:40:48.906Z",
-    "ch": "lestubesfranco",
-    "artists": "Jay Scott",
-    "title": "Broken"
-  },
-  {
-    "id": "61c7394c-32be-b0d8-5160-394897c3ecf3",
-    "ts": "2026-12-19T21:40:28.559Z",
-    "ch": "attitudefranco",
-    "artists": "Lendemain de veille",
-    "title": "La game (Buddés)"
-  },
-  {
-    "id": "9b2a08e5-8e69-10a6-1efc-ed216a03f8cf",
-    "ts": "2026-12-19T21:38:05.408Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
   }
 ]
