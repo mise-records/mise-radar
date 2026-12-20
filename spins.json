@@ -1,5 +1,26 @@
 [
   {
+    "id": "550ecf7e-e50a-2cdd-3cd9-b19c851916b2",
+    "ts": "2026-12-20T21:38:57.986Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "456faa31-7a16-78ce-6838-1d3b4e66554f",
+    "ts": "2026-12-20T21:38:35.933Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "91173c0e-9ad3-b6f3-f443-a608609a4c3e",
+    "ts": "2026-12-20T21:38:03.723Z",
+    "ch": "influencefranco",
+    "artists": "Eva Rosa",
+    "title": "Missile"
+  },
+  {
     "id": "1c8971ca-7ee3-8bb9-778d-5a744b2cc630",
     "ts": "2026-12-20T21:35:18.877Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Malajube",
     "title": "Pate filo (2006)"
-  },
-  {
-    "id": "63cdb93f-8d6f-6a57-f9ae-2ff1b48e8470",
-    "ts": "2026-12-20T02:56:17.098Z",
-    "ch": "influencefranco",
-    "artists": "Sankofa",
-    "title": "J'aime"
-  },
-  {
-    "id": "a5545437-bc1c-5b62-c612-a069889e96c3",
-    "ts": "2026-12-20T02:55:57.996Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "dded61f7-2066-2c50-b36a-fd9a079e4b70",
-    "ts": "2026-12-20T02:53:52.761Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
   }
 ]
