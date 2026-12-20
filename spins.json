@@ -1,5 +1,68 @@
 [
   {
+    "id": "3826dfec-2bfe-6eec-48a9-b096e609b8df",
+    "ts": "2026-12-20T17:23:50.190Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "9ee9c6bc-06b2-109f-ad88-61f37a2f6b58",
+    "ts": "2026-12-20T17:23:23.019Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Hawaienne (2004)"
+  },
+  {
+    "id": "7ade7efc-ebe3-373b-34f6-40e89bca2ce1",
+    "ts": "2026-12-20T17:21:46.414Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "bf4e5847-8cdb-7016-73aa-622021d7ff87",
+    "ts": "2026-12-20T17:21:03.473Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "2b4f6989-160e-44aa-a19c-6b770aed54a2",
+    "ts": "2026-12-20T17:19:33.758Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "39db4bf3-127e-6bdf-2ea6-6bf6c3b8d00c",
+    "ts": "2026-12-20T17:17:58.463Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "4a17ac23-a1b7-a321-2e94-aa93c81b5419",
+    "ts": "2026-12-20T17:17:42.700Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "728eb041-41c0-d916-f1b2-13c95eaa26f8",
+    "ts": "2026-12-20T17:16:30.692Z",
+    "ch": "attitudefranco",
+    "artists": "Phil Murray",
+    "title": "On reviendra de loin"
+  },
+  {
+    "id": "0297f1dc-be28-1a1f-a849-b54d18993849",
+    "ts": "2026-12-20T17:15:20.025Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
     "id": "a2a1c0d0-7576-d5f1-f8e2-ed83fe58557b",
     "ts": "2026-12-20T17:13:12.413Z",
     "ch": "influencefranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'amour",
     "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "bd3723ad-6bc5-05ef-67f5-d33e0be902f7",
-    "ts": "2026-12-19T21:51:54.013Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "1ec6c4d8-5863-bf95-80fc-51f3ef32d9ff",
-    "ts": "2026-12-19T21:51:47.310Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "774108c0-5b84-573a-9f0d-91376cf42c45",
-    "ts": "2026-12-19T21:50:31.363Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "98ed3731-0403-52cf-d28a-85f9a7a64bed",
-    "ts": "2026-12-19T21:48:14.671Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "4d64c1b4-5f63-f41c-a07f-b1d30381c069",
-    "ts": "2026-12-19T21:47:49.049Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "b804f0da-68ae-ced0-52da-7d875cb14460",
-    "ts": "2026-12-19T21:47:11.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Delpech",
-    "title": "Pour un flirt (1971)"
-  },
-  {
-    "id": "3342519d-f6f2-4ba6-51a5-6c8ff2794992",
-    "ts": "2026-12-19T21:46:37.320Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "27f38f50-4d3d-5e71-0617-063c9f503ae7",
-    "ts": "2026-12-19T21:44:40.474Z",
-    "ch": "influencefranco",
-    "artists": "Phil Rxcket",
-    "title": "Jealous (VF) [feat. William Cloutier]"
-  },
-  {
-    "id": "a5e5bc12-5960-f870-11fa-f341ad9651ab",
-    "ts": "2026-12-19T21:43:28.892Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
