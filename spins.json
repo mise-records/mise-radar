@@ -1,5 +1,33 @@
 [
   {
+    "id": "2c3c1033-7655-ac59-242a-d414bf10d977",
+    "ts": "2026-12-20T02:44:18.544Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Desormais (1969)"
+  },
+  {
+    "id": "8324c164-e2bc-8bc5-0cfa-ba3343b65a7c",
+    "ts": "2026-12-20T02:42:59.346Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Cowgirl (Feat. Mitsou)"
+  },
+  {
+    "id": "4b07c146-7199-e47f-184a-58e517603af8",
+    "ts": "2026-12-20T02:40:35.513Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "801f3f41-d602-6b9b-1d97-5a689f29e25d",
+    "ts": "2026-12-20T02:39:55.382Z",
+    "ch": "influencefranco",
+    "artists": "Pascale",
+    "title": "Fou de moi"
+  },
+  {
     "id": "f4c6c5ec-e3e6-a63e-d197-2aaa994e8290",
     "ts": "2026-12-20T02:37:43.356Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence-anne",
     "title": "Polymorphe"
-  },
-  {
-    "id": "094e8be8-277d-4d40-2dce-ce8cb0110fad",
-    "ts": "2026-12-19T07:26:47.189Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "7130bd82-c5ad-3d68-c0cd-12abdfa79ba0",
-    "ts": "2026-12-19T07:26:31.548Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "65174c82-f032-6ba9-3fce-b07bcef3242d",
-    "ts": "2026-12-19T07:25:53.185Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "071d352f-d0f4-5ba9-4ecf-8fb9d50cfe2a",
-    "ts": "2026-12-19T07:23:56.860Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
   }
 ]
