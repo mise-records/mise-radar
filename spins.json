@@ -1,5 +1,26 @@
 [
   {
+    "id": "eb01dd16-6c39-8b58-5d1f-08d2d147fb36",
+    "ts": "2026-12-20T07:13:22.661Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "b7a9b555-da19-f6fe-1c8f-84af3c95e825",
+    "ts": "2026-12-20T07:12:26.557Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "98a74715-1a25-fddf-3e25-fa2237a14784",
+    "ts": "2026-12-20T07:11:00.124Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
     "id": "d84f4f6f-e061-9452-5798-58d65b0bb11f",
     "ts": "2026-12-20T07:09:18.473Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "421cb90e-b822-2eaf-2b13-2bf7273c389c",
-    "ts": "2026-12-19T11:45:20.568Z",
-    "ch": "attitudefranco",
-    "artists": "Valérie Carpentier",
-    "title": "Comme de l'eau"
-  },
-  {
-    "id": "33fb3768-32c5-ad6c-c328-62de59e1bf3f",
-    "ts": "2026-12-19T11:42:40.915Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "ONE LOVE"
-  },
-  {
-    "id": "7cd9ce87-d9ea-469d-dc22-33c5536e2871",
-    "ts": "2026-12-19T11:42:15.070Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Pierre",
-    "title": "Les enfants de l'avenir (1970)"
   }
 ]
