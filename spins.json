@@ -1,5 +1,33 @@
 [
   {
+    "id": "54d53ba8-78fb-b6e7-f08d-80be90db132f",
+    "ts": "2026-12-20T16:30:02.087Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Piaf chanterait du rock (1989)"
+  },
+  {
+    "id": "39ffabdb-c7b3-cf87-f680-85de3fdf6f07",
+    "ts": "2026-12-20T16:29:38.010Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "9ea543fc-f63f-bb18-65ef-cc147d0cd454",
+    "ts": "2026-12-20T16:27:56.402Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Camping Ste-Germaine (2004)"
+  },
+  {
+    "id": "3462c67e-35b5-4d7c-332c-cadebf06bc40",
+    "ts": "2026-12-20T16:27:14.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
     "id": "351c7e3a-f6e3-7325-a528-57341098fb5c",
     "ts": "2026-12-20T16:25:58.090Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom, Valaire",
     "title": "Joyeux Noel"
-  },
-  {
-    "id": "00d939e9-4b6b-4afe-d093-cecd2f59ccf7",
-    "ts": "2026-12-19T21:02:00.998Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "6955977b-70fe-e57e-4b31-5e4e0332ffb5",
-    "ts": "2026-12-19T21:02:00.425Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "e969eb9d-7a86-b753-5ddc-b7aac0beb0a0",
-    "ts": "2026-12-19T20:58:57.489Z",
-    "ch": "influencefranco",
-    "artists": "Eadse",
-    "title": "Le corbeau"
-  },
-  {
-    "id": "2e256b82-7df0-900e-dabe-8252d3fa3d4d",
-    "ts": "2026-12-19T20:58:27.332Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
   }
 ]
