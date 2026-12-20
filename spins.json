@@ -1,5 +1,26 @@
 [
   {
+    "id": "17badd6a-7fe0-e436-9649-f93c0b4992f3",
+    "ts": "2026-12-20T00:53:23.353Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "da4a29dd-5cd6-2551-0efd-bef82cff1029",
+    "ts": "2026-12-20T00:52:51.274Z",
+    "ch": "attitudefranco",
+    "artists": "Attitude Franco",
+    "title": "Attitude Franco"
+  },
+  {
+    "id": "462e855e-1e35-f084-cfb9-ce6d1a434329",
+    "ts": "2026-12-20T00:52:42.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Fiori",
+    "title": "Le monde est virtuel"
+  },
+  {
     "id": "b4fd2c69-93a0-3adc-b5dc-d2503a678d27",
     "ts": "2026-12-20T00:49:35.042Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les B.B.",
     "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "233ff4a8-a7d3-2010-5963-0942e70cbd8c",
-    "ts": "2026-12-19T06:03:13.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Seff",
-    "title": "Repartons a zero (1982)"
-  },
-  {
-    "id": "9f66eef1-050e-e209-3f9b-c42e12d72258",
-    "ts": "2026-12-19T06:02:17.406Z",
-    "ch": "attitudefranco",
-    "artists": "Les Shirley",
-    "title": "La barricade (feat. Ariane Moffatt)"
-  },
-  {
-    "id": "6c200cc7-5c80-ae3e-8a7c-02c5c9af532c",
-    "ts": "2026-12-19T05:59:59.193Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
   }
 ]
