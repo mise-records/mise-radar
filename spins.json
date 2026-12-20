@@ -1,10 +1,38 @@
 [
   {
+    "id": "959b23b0-e87f-f901-2409-f9b82973a1df",
+    "ts": "2026-12-20T23:03:32.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "7366f591-a709-137b-7345-a85d142ada75",
+    "ts": "2026-12-20T23:03:10.200Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "30bab568-d5cd-b7e3-4bb5-5a6a38321e2c",
+    "ts": "2026-12-20T23:03:08.979Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Promenade en traineau"
+  },
+  {
     "id": "281f01b5-3728-6f86-c4cc-f56108b66e05",
     "ts": "2026-12-20T22:59:58.980Z",
     "ch": "lestubesfranco",
     "artists": "Mika",
     "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "25d2dd3d-0a61-d11d-dc69-523c35802563",
+    "ts": "2026-12-20T22:59:58.880Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
   },
   {
     "id": "947e5da8-d471-ec60-e215-b0ff87057b34",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Dales Hawerchuk",
     "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "74cb0bbd-1146-719c-b254-3da2e185919a",
-    "ts": "2026-12-20T04:29:05.924Z",
-    "ch": "influencefranco",
-    "artists": "Sky Lier",
-    "title": "Faire du mal (feat. Aurèle)"
-  },
-  {
-    "id": "d16cc778-806c-b2df-08e0-5ac5be655a9f",
-    "ts": "2026-12-20T04:28:57.613Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le geant beaupre (1974)"
-  },
-  {
-    "id": "916cdbdf-fb4e-9c27-ad3e-f0a8349716e7",
-    "ts": "2026-12-20T04:26:35.099Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
-  },
-  {
-    "id": "44324a71-dd9a-b911-d65e-67fd2674dab0",
-    "ts": "2026-12-20T04:26:17.756Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Nous ne sommes pas des anges (1966)"
   }
 ]
