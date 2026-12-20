@@ -1,5 +1,40 @@
 [
   {
+    "id": "04eeafea-0559-750d-b38e-866dd58614ad",
+    "ts": "2026-12-20T20:23:29.913Z",
+    "ch": "attitudefranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "88437b13-e535-1ef1-4085-1d855bbf6b92",
+    "ts": "2026-12-20T20:23:22.299Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "9c9fd123-0227-dd09-b9a6-0dd282a27917",
+    "ts": "2026-12-20T20:20:42.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "52b0dadc-bc76-6e28-71bb-a1ea475363a3",
+    "ts": "2026-12-20T20:20:29.788Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Dufresne",
+    "title": "Rien"
+  },
+  {
+    "id": "593cc573-ccbc-beca-4ed9-74e4c11d738a",
+    "ts": "2026-12-20T20:19:40.048Z",
+    "ch": "influencefranco",
+    "artists": "Xavier Euphory",
+    "title": "Maison"
+  },
+  {
     "id": "0a35032e-9fc7-755b-b015-e14df3bd5929",
     "ts": "2026-12-20T20:18:20.569Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Parle-Moi (2000)"
-  },
-  {
-    "id": "4e1c8703-6e81-3a58-bb30-6bc60b0d2372",
-    "ts": "2026-12-20T01:22:42.487Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Clio & Richy Jay",
-    "title": "Ou tout a commence"
-  },
-  {
-    "id": "0cd83982-d724-3e5b-4c1b-04abc7487c1c",
-    "ts": "2026-12-20T01:20:46.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "0746fdb5-8c6a-6130-ce3b-08300fb2b59d",
-    "ts": "2026-12-20T01:19:55.001Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice",
-    "title": "Avec Toi (Radio Edit)"
-  },
-  {
-    "id": "01ff3dc7-2c8d-fed7-22e4-bed159f90485",
-    "ts": "2026-12-20T01:16:25.028Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "C'est moi (2009)"
-  },
-  {
-    "id": "83cfa8d0-afed-7540-61a0-e9bd8178aaaa",
-    "ts": "2026-12-20T01:14:56.470Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
   }
 ]
