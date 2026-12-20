@@ -1,5 +1,68 @@
 [
   {
+    "id": "88ca293d-0292-6a82-8731-6082abeb485a",
+    "ts": "2026-12-20T19:29:11.731Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "f6ac3403-b00e-3951-593c-f0bebfee399e",
+    "ts": "2026-12-20T19:27:53.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "697da048-2426-59f9-526c-da26d3c092ce",
+    "ts": "2026-12-20T19:27:07.699Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "3a7615c3-048e-f00c-0876-b1126ea6b1b8",
+    "ts": "2026-12-20T19:25:57.333Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "b473ad12-2ebe-4507-2114-8aa706e4d0a0",
+    "ts": "2026-12-20T19:24:35.727Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "facac279-4b42-57a6-7434-6cac6c276b40",
+    "ts": "2026-12-20T19:24:30.834Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
+    "id": "1b295efd-c78e-d35a-0d3f-198d0c9924fe",
+    "ts": "2026-12-20T19:21:45.499Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "22906a17-b992-e991-c88e-6c6c16fff3b7",
+    "ts": "2026-12-20T19:21:20.950Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "4e2b075f-5747-19d0-77e2-9241541e37ad",
+    "ts": "2026-12-20T19:20:48.732Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Loin d'ici (2004)"
+  },
+  {
     "id": "8a41a5e9-2430-0135-910d-e8c563e0a676",
     "ts": "2026-12-20T19:18:16.685Z",
     "ch": "attitudefranco",
@@ -6935,68 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "3904b316-e5c5-9d38-6f9c-5cecd0c9165d",
-    "ts": "2026-12-20T00:11:48.522Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "625fbe35-b845-bc0c-c3d6-074e20882851",
-    "ts": "2026-12-20T00:09:20.199Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "3ef48e99-b5f8-dc30-0a61-0867ad3881c2",
-    "ts": "2026-12-20T00:08:37.538Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "2aae2a9a-f8be-17cd-0fb4-d173a3225c9d",
-    "ts": "2026-12-20T00:05:24.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "23cbf293-6406-c391-4578-a5f725131f47",
-    "ts": "2026-12-20T00:04:33.727Z",
-    "ch": "influencefranco",
-    "artists": "Claude Bégin",
-    "title": "Avant de disparaître"
-  },
-  {
-    "id": "63dd02db-9356-ff78-fb1b-219ec41c4050",
-    "ts": "2026-12-20T00:01:42.297Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
-  },
-  {
-    "id": "32b339b5-24b2-509b-dbb4-45ef4bb098de",
-    "ts": "2026-12-20T00:01:22.934Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "b0a9a7c2-2c3d-5667-0bec-8f9be56b244b",
-    "ts": "2026-12-19T23:58:30.598Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Decembre"
-  },
-  {
-    "id": "ffabbe7b-95ec-6a09-f2ad-589eba40e76a",
-    "ts": "2026-12-19T23:57:13.684Z",
-    "ch": "attitudefranco",
-    "artists": "Attitude Franco",
-    "title": "Attitude Franco"
   }
 ]
