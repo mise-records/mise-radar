@@ -1,5 +1,40 @@
 [
   {
+    "id": "d439f20d-fd00-cf2f-4a29-07f5ba6a4bcf",
+    "ts": "2026-12-20T22:09:34.151Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "68d328fc-85d6-df6c-113c-0df2b205bece",
+    "ts": "2026-12-20T22:07:22.713Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "3121ed61-8f15-fa19-0b85-5e90a8b2bf0c",
+    "ts": "2026-12-20T22:07:15.476Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "0b318855-dc51-86b8-9408-567931ce9294",
+    "ts": "2026-12-20T22:06:46.001Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Soleil (1970)"
+  },
+  {
+    "id": "3cb17d00-843f-d2d9-6e66-f1b5a3eca227",
+    "ts": "2026-12-20T22:04:27.730Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Noel Encore"
+  },
+  {
     "id": "a372a610-03c2-371c-65c6-300c908f46c5",
     "ts": "2026-12-20T22:03:37.520Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valence",
     "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "531c00d7-3d4d-3082-1eb3-08963be5124d",
-    "ts": "2026-12-20T03:32:31.446Z",
-    "ch": "influencefranco",
-    "artists": "3 heures prod",
-    "title": "Goudron (ft. Raccoon)"
-  },
-  {
-    "id": "ec453225-53b6-3084-8d71-937e72e2d9fa",
-    "ts": "2026-12-20T03:30:40.687Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "2516e370-7449-d561-6322-14ec5bf4fd3a",
-    "ts": "2026-12-20T03:30:14.316Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Rocky IV"
-  },
-  {
-    "id": "a9ebcdfd-be44-9cf5-844c-8a30f650927c",
-    "ts": "2026-12-20T03:29:29.091Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Les nuits entieres"
-  },
-  {
-    "id": "a3c3ba6f-a1cc-edb2-0d30-d8037ddbd088",
-    "ts": "2026-12-20T03:27:43.851Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
   }
 ]
