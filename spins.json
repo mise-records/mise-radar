@@ -1,5 +1,33 @@
 [
   {
+    "id": "a372a610-03c2-371c-65c6-300c908f46c5",
+    "ts": "2026-12-20T22:03:37.520Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "4d72cc37-f6cb-6304-c122-a8ef09cfce9e",
+    "ts": "2026-12-20T22:02:38.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "540198e5-3c54-3b03-049a-78c28487ada4",
+    "ts": "2026-12-20T22:01:00.478Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "7dbb69fb-880f-bb29-18f9-63c6724430f5",
+    "ts": "2026-12-20T21:59:56.309Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "48e9e661-e42a-8896-8024-0f31cc6e2e51",
     "ts": "2026-12-20T21:59:36.295Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Soupir",
     "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "b98ff6bc-0bc9-61ab-3d59-5bbfce2bd82d",
-    "ts": "2026-12-20T03:26:05.691Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "fcead59d-aadd-b453-1e0b-ddea5c467fce",
-    "ts": "2026-12-20T03:24:41.864Z",
-    "ch": "influencefranco",
-    "artists": "Webster & 5 for Trio",
-    "title": "Summertime ( feat. Valerie Clio)"
-  },
-  {
-    "id": "62876fa0-221f-32e5-9b37-6e9c99c9625c",
-    "ts": "2026-12-20T03:22:55.076Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "f6d25c97-b90f-1bfa-46db-312f9d6b6f0c",
-    "ts": "2026-12-20T03:22:22.628Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
   }
 ]
