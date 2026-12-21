@@ -1,5 +1,40 @@
 [
   {
+    "id": "1a77e7be-e7bd-7dc9-ef31-1f463d736f7d",
+    "ts": "2026-12-21T17:45:23.869Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Willie"
+  },
+  {
+    "id": "74f7ba19-2213-8fb9-7e07-e4b3e1d923d4",
+    "ts": "2026-12-21T17:43:49.343Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "8a46f0aa-9552-acf0-d442-80eea5864132",
+    "ts": "2026-12-21T17:42:35.646Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "25aa2799-9942-fb7a-6f3e-119b66c36a8b",
+    "ts": "2026-12-21T17:41:11.389Z",
+    "ch": "attitudefranco",
+    "artists": "Beatrice Deer",
+    "title": "The Fog"
+  },
+  {
+    "id": "0f905178-5b79-0f9c-db3a-851995f0c7e2",
+    "ts": "2026-12-21T17:40:42.698Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
     "id": "e3995334-f90d-01a2-aecc-ef09e3957ef6",
     "ts": "2026-12-21T17:38:37.396Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jay Scott",
     "title": "Broken"
-  },
-  {
-    "id": "c412d839-c657-3256-d1dd-71fe24c08511",
-    "ts": "2026-12-20T23:13:03.049Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "81c10504-2709-0454-1b40-a922ec1877ab",
-    "ts": "2026-12-20T23:12:46.091Z",
-    "ch": "attitudefranco",
-    "artists": "Sophie Pelletier",
-    "title": "La riviere"
-  },
-  {
-    "id": "122f8b83-9855-4364-5243-d084f647bb83",
-    "ts": "2026-12-20T23:11:30.143Z",
-    "ch": "lestubesfranco",
-    "artists": "Angele Arsenault",
-    "title": "Paniquez pas pour rien"
-  },
-  {
-    "id": "deeaf5ef-022a-1a92-06a6-56fa3011c151",
-    "ts": "2026-12-20T23:11:00.717Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Ce soir je danse"
-  },
-  {
-    "id": "f8b2cbc1-56ed-597a-a19c-70989d87c866",
-    "ts": "2026-12-20T23:08:29.073Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Seulement qu'une aventure (1985)"
   }
 ]
