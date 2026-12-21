@@ -1,5 +1,47 @@
 [
   {
+    "id": "a545eb3f-6818-fe1c-ad02-a70c7f61fcd4",
+    "ts": "2026-12-21T12:28:53.180Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "1c3687ab-a0c6-dcf2-f58c-f299261e9946",
+    "ts": "2026-12-21T12:28:52.489Z",
+    "ch": "influencefranco",
+    "artists": "Cyrano de Montreal",
+    "title": "G.O.A.T. de Pierrefonds"
+  },
+  {
+    "id": "857e64e2-7512-bcde-5d06-403b6e05841c",
+    "ts": "2026-12-21T12:28:04.147Z",
+    "ch": "attitudefranco",
+    "artists": "Arthur Petiquay",
+    "title": "Miro Kicikaw"
+  },
+  {
+    "id": "9344d2a0-1bef-94ce-18cf-d7fab96e6e1f",
+    "ts": "2026-12-21T12:25:53.144Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "aedba72a-edd0-e366-ae69-87bcc678a12e",
+    "ts": "2026-12-21T12:25:33.145Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
+    "id": "2e44ef00-4964-0582-7524-01cf51cdbf9d",
+    "ts": "2026-12-21T12:24:32.350Z",
+    "ch": "attitudefranco",
+    "artists": "Andreanne A. Malette",
+    "title": "Alaska"
+  },
+  {
     "id": "70d64e2d-ae45-9c35-7086-767892ed5d05",
     "ts": "2026-12-21T12:22:53.188Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Si ton coeur bat"
-  },
-  {
-    "id": "8565df36-4fae-6cdc-c736-23c62026e9d5",
-    "ts": "2026-12-20T17:56:29.504Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "0e5f3efa-064b-fa13-5a75-23da22952c71",
-    "ts": "2026-12-20T17:56:24.727Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
-  },
-  {
-    "id": "f70c5b8d-e887-9e33-aacd-b8160b1185a6",
-    "ts": "2026-12-20T17:56:12.012Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "86b9b381-0ca9-a8ae-6689-138ee1b181e4",
-    "ts": "2026-12-20T17:52:41.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "e75ca333-4c62-a6b1-3e29-cbac26679d0e",
-    "ts": "2026-12-20T17:52:11.166Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "97d79054-8d08-7f15-ba19-5e7cbbee0ff8",
-    "ts": "2026-12-20T17:52:09.168Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
   }
 ]
