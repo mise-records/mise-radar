@@ -1,5 +1,26 @@
 [
   {
+    "id": "1c5f36f8-20ea-99b3-57dd-558b753f944d",
+    "ts": "2026-12-21T01:18:51.997Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "c339729e-b098-e1cb-cd91-447677021bc0",
+    "ts": "2026-12-21T01:18:32.015Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "1aa21086-0efd-9306-3d97-8bdfe13165c3",
+    "ts": "2026-12-21T01:17:25.357Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Francois"
+  },
+  {
     "id": "dcb8106e-f182-5213-7611-180789b879c2",
     "ts": "2026-12-21T01:15:58.164Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "60c7e20e-0125-f0e4-869f-7b4f35b53112",
-    "ts": "2026-12-20T06:46:51.865Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
-  },
-  {
-    "id": "08064fd1-b8c6-e5b1-2248-441d4746a2c2",
-    "ts": "2026-12-20T06:44:08.192Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Le the est pret"
-  },
-  {
-    "id": "4e4eab45-bb4f-4665-e8fe-fb7170ad4c98",
-    "ts": "2026-12-20T06:43:38.525Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
   }
 ]
