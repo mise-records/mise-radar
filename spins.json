@@ -1,5 +1,47 @@
 [
   {
+    "id": "bd3fd27c-3f66-8bad-b966-1ede2db5535b",
+    "ts": "2026-12-21T05:29:28.927Z",
+    "ch": "attitudefranco",
+    "artists": "Nuage Flou",
+    "title": "La vie des rois"
+  },
+  {
+    "id": "bb141f09-a930-e19b-d938-0e993e742168",
+    "ts": "2026-12-21T05:29:01.517Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "3d01b739-d564-df64-712c-5a0012537d43",
+    "ts": "2026-12-21T05:26:49.053Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "acda9b97-6e85-5a1e-a02f-a1e89294716f",
+    "ts": "2026-12-21T05:26:41.381Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "38292193-9c63-b1d8-4226-4164f123f545",
+    "ts": "2026-12-21T05:26:20.631Z",
+    "ch": "attitudefranco",
+    "artists": "Drogue",
+    "title": "Pas vrai"
+  },
+  {
+    "id": "4f8ddf23-329b-a715-e272-a2e68f51d45a",
+    "ts": "2026-12-21T05:23:49.518Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
     "id": "edaa3b4f-83b7-0382-8568-db3b4894c827",
     "ts": "2026-12-21T05:23:17.532Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jacques Michel",
     "title": "Amene-toi chez nous (1970)"
-  },
-  {
-    "id": "99f5c0e3-f292-23ed-f1fb-36349835931e",
-    "ts": "2026-12-20T10:59:48.816Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Clio",
-    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
-  },
-  {
-    "id": "7422af97-03e3-22d6-fdbc-f3ba563dd867",
-    "ts": "2026-12-20T10:56:45.943Z",
-    "ch": "influencefranco",
-    "artists": "Vietotale",
-    "title": "Toile boréale"
-  },
-  {
-    "id": "ffb3297f-435e-9715-931d-3b7910641c00",
-    "ts": "2026-12-20T10:56:44.953Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "8a475fda-ee74-31c3-c276-a43dbe457134",
-    "ts": "2026-12-20T10:56:39.228Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "b9755674-3059-288b-74e4-620af27b13aa",
-    "ts": "2026-12-20T10:53:11.696Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "2493ad3b-d5ec-c93e-bc51-2a2020bb41e1",
-    "ts": "2026-12-20T10:53:05.921Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
   }
 ]
