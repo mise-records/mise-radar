@@ -1,5 +1,26 @@
 [
   {
+    "id": "7a140a15-9b4c-3e61-168c-dd230f4c05e9",
+    "ts": "2026-12-21T21:01:43.387Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "a7eb8333-4bf2-e2a8-76a6-c38c7c7781f5",
+    "ts": "2026-12-21T21:01:22.805Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "eeebb2f6-5dbd-7cae-184d-0bb117df1a60",
+    "ts": "2026-12-21T21:01:20.752Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
     "id": "6c32ee0f-a565-91b6-155b-9a0213fc2cd9",
     "ts": "2026-12-21T20:58:49.186Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Isabelle (1990)"
-  },
-  {
-    "id": "20637442-bdfa-4eb1-1161-75ab1eaef27b",
-    "ts": "2026-12-21T02:33:49.781Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Leclerc",
-    "title": "Moi, mes souliers (1950)"
-  },
-  {
-    "id": "2ccca318-7f05-0618-4e9d-515ff0c57b8e",
-    "ts": "2026-12-21T02:33:42.975Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Disco Serge"
-  },
-  {
-    "id": "cf829ce7-9f42-55c1-cc34-15e1f36778ac",
-    "ts": "2026-12-21T02:33:41.689Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Andy (1986)"
   }
 ]
