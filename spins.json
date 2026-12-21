@@ -1,5 +1,40 @@
 [
   {
+    "id": "c075d379-2260-8846-3a91-97f271ee3a5b",
+    "ts": "2026-12-21T03:13:59.482Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "1a11795e-a301-e62a-5e62-59bb2a5ec776",
+    "ts": "2026-12-21T03:13:20.174Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "2abe7852-7ad0-b701-9ccc-a228b6377480",
+    "ts": "2026-12-21T03:11:26.704Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
+    "id": "9db7dc72-75ad-fefa-16b4-b72834b4f188",
+    "ts": "2026-12-21T03:10:36.387Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "ee935b27-51fa-7a96-7f11-d0481a483919",
+    "ts": "2026-12-21T03:10:36.093Z",
+    "ch": "attitudefranco",
+    "artists": "Beat Sexü",
+    "title": "Ouais"
+  },
+  {
     "id": "ad26f457-cfa0-2ccf-ca1a-d3754e15e9f5",
     "ts": "2026-12-21T03:07:45.572Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Pagliaro",
     "title": "Pour toi, pour toi (1970)"
-  },
-  {
-    "id": "3a2dd663-a7f9-054b-602a-323454a77e5e",
-    "ts": "2026-12-20T08:40:19.686Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "53d50f03-7088-a4b1-5d55-dac294f5ea96",
-    "ts": "2026-12-20T08:39:28.096Z",
-    "ch": "attitudefranco",
-    "artists": "Les Charbonniers de l'enfer",
-    "title": "Les jours de la semaine"
-  },
-  {
-    "id": "9bcff47d-bbcb-96fc-053a-4710455542c5",
-    "ts": "2026-12-20T08:38:24.344Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "fe1a570b-399e-a5be-016f-8c628134febd",
-    "ts": "2026-12-20T08:37:15.692Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "fc248908-86b4-9ccb-0bb4-1ebbeaa6a4a0",
-    "ts": "2026-12-20T08:36:02.827Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
   }
 ]
