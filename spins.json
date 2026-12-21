@@ -1,5 +1,26 @@
 [
   {
+    "id": "03efc993-9e0b-c54b-dc03-459e616bf2f2",
+    "ts": "2026-12-21T23:28:33.764Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "2777da4a-fe55-8e44-5468-075642641c15",
+    "ts": "2026-12-21T23:27:18.470Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lépine",
+    "title": "Silence"
+  },
+  {
+    "id": "150f9f03-2398-9787-432e-cf0629b4a8fb",
+    "ts": "2026-12-21T23:26:23.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
     "id": "727b6acb-e62a-4391-8cb9-4524ac5c791b",
     "ts": "2026-12-21T23:25:04.822Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "J'irai ou tu iras (1995)"
-  },
-  {
-    "id": "9b8d353e-176a-a6fc-3998-79303c7f49cc",
-    "ts": "2026-12-21T05:00:29.459Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Ne me laisse pas tomber (2015)"
-  },
-  {
-    "id": "e603c97a-2922-0544-9c19-2fc7b06df6d7",
-    "ts": "2026-12-21T05:00:03.301Z",
-    "ch": "attitudefranco",
-    "artists": "Hate It Too",
-    "title": "Rien a faire"
-  },
-  {
-    "id": "4905528e-14fe-59e7-a0a4-ad94d7eba17d",
-    "ts": "2026-12-21T04:57:59.606Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
