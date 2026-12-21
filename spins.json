@@ -1,5 +1,33 @@
 [
   {
+    "id": "c62c619e-6682-5431-72fd-5efacfabddcd",
+    "ts": "2026-12-21T07:12:44.032Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
+    "id": "3ad59c16-9fdf-375d-9fb7-5f4c827b1ea4",
+    "ts": "2026-12-21T07:11:40.767Z",
+    "ch": "attitudefranco",
+    "artists": "Gaston Mandeville (1989)",
+    "title": "Ou sont passes les vrais rebelles"
+  },
+  {
+    "id": "4d851c8a-21d7-10af-37d3-b7180fa2825b",
+    "ts": "2026-12-21T07:11:29.889Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "7b23f47f-03b1-5057-bd40-9ac4caaff7e5",
+    "ts": "2026-12-21T07:10:27.923Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "10d225bf-f5fb-27ea-0237-617edd5d700f",
     "ts": "2026-12-21T07:08:39.333Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Willie"
-  },
-  {
-    "id": "c8e8831b-c439-16fb-ed4f-fa4398644bda",
-    "ts": "2026-12-20T12:40:40.524Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "58fd1062-3d05-0887-5dbb-0a75a054e176",
-    "ts": "2026-12-20T12:39:15.997Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "97a04a22-b5f9-c880-42fa-d04b407b4160",
-    "ts": "2026-12-20T12:38:03.672Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "467a6b9c-62b3-ad22-0072-f664979ea3dd",
-    "ts": "2026-12-20T12:37:38.867Z",
-    "ch": "attitudefranco",
-    "artists": "Lauriane Morel",
-    "title": "Elegie Hivernale"
   }
 ]
