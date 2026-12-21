@@ -1,5 +1,47 @@
 [
   {
+    "id": "b92d5de2-2320-cd17-ab26-8af1e50c0cd6",
+    "ts": "2026-12-21T15:48:57.985Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "de81e124-e50c-3659-672a-aa8fee3f79c2",
+    "ts": "2026-12-21T15:48:44.271Z",
+    "ch": "attitudefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Mensonge"
+  },
+  {
+    "id": "da46b774-4847-f145-7e81-5281cfccf1c8",
+    "ts": "2026-12-21T15:48:14.496Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "576ee231-b06d-ef66-fea2-bc070abceea2",
+    "ts": "2026-12-21T15:46:17.552Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "Pas fait en chocolat (2007)"
+  },
+  {
+    "id": "bcc15e64-ecaa-2054-49be-f6071d8d2564",
+    "ts": "2026-12-21T15:45:44.179Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "d6cbc867-8ead-8271-162a-4a2f03259377",
+    "ts": "2026-12-21T15:45:12.279Z",
+    "ch": "attitudefranco",
+    "artists": "Ellemetue",
+    "title": "Oublier tout ça"
+  },
+  {
     "id": "b3cf63dd-d560-9aac-b58f-1a0be47e4902",
     "ts": "2026-12-21T15:43:30.769Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Le Clan de la Savate",
     "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "1b50e1da-82ac-8d48-6570-d9e7f75d71e9",
-    "ts": "2026-12-20T21:17:35.466Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
-  },
-  {
-    "id": "59a2ece8-2c86-cde2-1990-e5eb0d4e9391",
-    "ts": "2026-12-20T21:16:04.424Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "2829952c-5511-f6b7-c084-68c9f1f0f5d2",
-    "ts": "2026-12-20T21:15:42.700Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "bb30b40e-f8b0-4f89-65bb-aeb1731d7513",
-    "ts": "2026-12-20T21:14:01.274Z",
-    "ch": "influencefranco",
-    "artists": "Georgio & Coeur de Pirate",
-    "title": "Concept flou"
-  },
-  {
-    "id": "73ab1850-c286-3c43-8d8a-987577465821",
-    "ts": "2026-12-20T21:12:54.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "878165e0-5426-2be0-efab-30b5417b6b37",
-    "ts": "2026-12-20T21:12:30.112Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
