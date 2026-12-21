@@ -1,5 +1,33 @@
 [
   {
+    "id": "b6c89bca-5640-6d3a-90bf-92ca4b9b7617",
+    "ts": "2026-12-21T15:03:41.064Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "9bdd224d-ee2f-f034-6c58-cb53dc378ca4",
+    "ts": "2026-12-21T15:03:29.431Z",
+    "ch": "influencefranco",
+    "artists": "Magistral Beats, David Campana, MAJOSTY",
+    "title": "My ex"
+  },
+  {
+    "id": "9305fd60-105a-5f82-07dd-4b54da48464e",
+    "ts": "2026-12-21T15:03:10.734Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "818f2576-cb45-2fd4-a024-b9f7960fb52a",
+    "ts": "2026-12-21T15:02:08.048Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
     "id": "48a358c2-af19-4832-5878-2b2d38d790da",
     "ts": "2026-12-21T15:00:01.070Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "4cdbe8c7-55d1-47c1-6a57-be8608c8b095",
-    "ts": "2026-12-20T20:29:15.638Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "b7e65b08-41bd-45ce-dd71-b3e66ef125f5",
-    "ts": "2026-12-20T20:26:46.368Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "bb583c91-43f4-b258-e575-4a3a7ee1ada5",
-    "ts": "2026-12-20T20:26:45.088Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "fabb66b6-6733-88de-ecc6-a9adb501e488",
-    "ts": "2026-12-20T20:26:02.595Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
   }
 ]
