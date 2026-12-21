@@ -1,5 +1,40 @@
 [
   {
+    "id": "6492be80-e1f7-a5af-ce87-a8c197f3a66d",
+    "ts": "2026-12-21T22:34:53.149Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "4886cbb5-814c-2baa-3c28-0c7ed718154c",
+    "ts": "2026-12-21T22:33:19.295Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "bb843f14-a7ad-4f1d-d4af-168803ce1ad7",
+    "ts": "2026-12-21T22:32:23.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Cacher l'hiver"
+  },
+  {
+    "id": "54d224a6-0526-3ee3-0d84-fcaf5abd6149",
+    "ts": "2026-12-21T22:31:56.768Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "799f7f83-2b31-746f-9b50-79c29a5729b4",
+    "ts": "2026-12-21T22:30:05.539Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
     "id": "ae0e1cb0-4bd4-ef95-ed9a-65f60d53efb4",
     "ts": "2026-12-21T22:27:47.232Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Maxou (1988)"
-  },
-  {
-    "id": "96f2c315-db1b-8865-57e6-9ebe9aa43c08",
-    "ts": "2026-12-21T04:06:05.900Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "888bb24f-334a-273f-a061-fa68195008e7",
-    "ts": "2026-12-21T04:03:38.599Z",
-    "ch": "attitudefranco",
-    "artists": "Meggie Lennon",
-    "title": "Actress (v.f)"
-  },
-  {
-    "id": "32241789-ae4a-cc83-71ea-70dabe171433",
-    "ts": "2026-12-21T04:01:58.861Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "60afb044-c2e9-ae1a-0d43-63c6b69f492a",
-    "ts": "2026-12-21T04:01:50.039Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "6139dba6-6e07-3c05-082f-c2d27e0efded",
-    "ts": "2026-12-21T04:00:42.578Z",
-    "ch": "attitudefranco",
-    "artists": "Les Handclaps",
-    "title": "Besoin De Personne"
   }
 ]
