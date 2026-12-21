@@ -1,5 +1,33 @@
 [
   {
+    "id": "0bc2ee9f-9b36-433f-2e83-2ca86ac704ba",
+    "ts": "2026-12-21T11:38:34.844Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "e48caa03-9b4f-0946-c98c-cf5e6151016c",
+    "ts": "2026-12-21T11:37:56.586Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
+    "id": "aa5ccb75-632d-2a89-fee8-7d6ec87c420f",
+    "ts": "2026-12-21T11:36:23.056Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "For me, for me, formidable (1964)"
+  },
+  {
+    "id": "58174cbb-ae49-7a29-f5ad-52b4fed14c86",
+    "ts": "2026-12-21T11:36:18.453Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "9b60915d-d992-a9ed-a262-a35b9c9c4f02",
     "ts": "2026-12-21T11:34:16.024Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Hiver"
-  },
-  {
-    "id": "3b05b16a-62f1-c4ab-e66e-834f553fb44b",
-    "ts": "2026-12-20T17:05:52.266Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "f685e2bb-6f9a-102e-443f-58ea2cb3c5d0",
-    "ts": "2026-12-20T17:03:35.301Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "270dee41-48b8-0acf-af9c-edf0dccfbc36",
-    "ts": "2026-12-20T17:03:35.082Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "66862f8f-06f1-401f-8459-b39923785ca9",
-    "ts": "2026-12-20T17:02:58.940Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
   }
 ]
