@@ -1,5 +1,26 @@
 [
   {
+    "id": "0fa7233d-6696-f595-1709-d2397907af5f",
+    "ts": "2026-12-21T06:52:57.471Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "9a9923fa-ce0a-df9d-79e6-4f4970f5f9fb",
+    "ts": "2026-12-21T06:52:52.915Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "caf3e4cc-bc27-37c1-c5af-763ec5ba7505",
+    "ts": "2026-12-21T06:52:32.697Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Corrine"
+  },
+  {
     "id": "a3943cbc-177f-e66c-07ee-33b3a3d7572e",
     "ts": "2026-12-21T06:49:16.267Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Paruline",
     "title": "Immobile"
-  },
-  {
-    "id": "f51347f3-fd90-c41e-da9a-e562d2d9884b",
-    "ts": "2026-12-20T12:21:31.633Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "ed039b97-70b6-4025-1d6e-1dca8195df44",
-    "ts": "2026-12-20T12:19:34.255Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres Petra",
-    "title": "Mes Chums De Boys"
-  },
-  {
-    "id": "d08a9c94-0922-3d7c-3206-bc08deb0465f",
-    "ts": "2026-12-20T12:19:09.007Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
   }
 ]
