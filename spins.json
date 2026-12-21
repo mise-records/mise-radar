@@ -1,5 +1,33 @@
 [
   {
+    "id": "dbf106e2-f711-2809-359d-86f1eebbffc2",
+    "ts": "2026-12-21T11:28:24.753Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
+    "id": "727e8f11-02bf-c1ee-3dda-f81273b3639e",
+    "ts": "2026-12-21T11:27:45.663Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "f43179e8-fd41-f9a3-df6a-ab34797612a2",
+    "ts": "2026-12-21T11:26:14.675Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
+    "id": "f35a07bd-930b-8207-c915-52b738badc56",
+    "ts": "2026-12-21T11:25:50.026Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Lachance",
+    "title": "Cargo"
+  },
+  {
     "id": "bed34840-6358-967e-bd62-68e90543f5a9",
     "ts": "2026-12-21T11:24:24.491Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chenier",
     "title": "Dans les cendres"
-  },
-  {
-    "id": "59f15547-48f6-459b-05b2-d2d228323c39",
-    "ts": "2026-12-20T16:56:42.266Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "PLAYLIST"
-  },
-  {
-    "id": "e5d068d5-984d-dac5-004b-222b6fcd4576",
-    "ts": "2026-12-20T16:54:16.408Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Soleil D'Hiver (1988)"
-  },
-  {
-    "id": "20ffc600-f666-81fc-9045-5d9a9693c756",
-    "ts": "2026-12-20T16:54:14.087Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "8284aa04-e864-23a5-4516-c0b7602e51a0",
-    "ts": "2026-12-20T16:53:46.104Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "Elle m'a dit (2003)"
   }
 ]
