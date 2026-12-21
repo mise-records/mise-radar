@@ -1,5 +1,40 @@
 [
   {
+    "id": "f87c4465-1304-e559-03d3-27c83a661f7b",
+    "ts": "2026-12-21T22:58:38.019Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "65b22eac-8c23-87e0-de2a-4dd5026c852f",
+    "ts": "2026-12-21T22:58:34.925Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "94a26c44-fb9c-ae07-2302-c239729cba72",
+    "ts": "2026-12-21T22:57:01.718Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
+    "id": "5fda2055-cc72-0853-6b8e-16e9debaead9",
+    "ts": "2026-12-21T22:56:51.784Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Million"
+  },
+  {
+    "id": "107c20f5-8775-f0e8-db80-139cb02bbc22",
+    "ts": "2026-12-21T22:54:56.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
     "id": "63dad7b1-711c-8b07-f1f6-b8aae101ef6d",
     "ts": "2026-12-21T22:54:14.013Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur De Pirate",
     "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "c12ba5bc-bdb4-1fac-92a1-a4720e486f82",
-    "ts": "2026-12-21T04:30:10.258Z",
-    "ch": "attitudefranco",
-    "artists": "Conifère & Bayta",
-    "title": "Tant mieux"
-  },
-  {
-    "id": "e8bdf174-9f01-88d2-89a9-33fd5eae107b",
-    "ts": "2026-12-21T04:30:01.112Z",
-    "ch": "influencefranco",
-    "artists": "Brown Family",
-    "title": "5 Am"
-  },
-  {
-    "id": "df122f23-6df1-b07e-a55b-4787921b302e",
-    "ts": "2026-12-21T04:27:30.204Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "bb6707c9-5085-5cc7-2ba3-34049681cbe6",
-    "ts": "2026-12-21T04:26:23.106Z",
-    "ch": "attitudefranco",
-    "artists": "Anis",
-    "title": "Tour Eiffel"
-  },
-  {
-    "id": "0a91f1b7-747c-4309-3009-b1a0a591f7b5",
-    "ts": "2026-12-21T04:25:21.159Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
   }
 ]
