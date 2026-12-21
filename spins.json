@@ -1,5 +1,33 @@
 [
   {
+    "id": "731c5f4e-005a-cc9b-4524-f937e69363af",
+    "ts": "2026-12-21T22:24:42.295Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "2c8d7868-5c86-bdcc-374a-6fa1f739c8e3",
+    "ts": "2026-12-21T22:23:40.822Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Plattsburg (1997)"
+  },
+  {
+    "id": "8dea9488-7173-a552-3f1c-17f7cf931096",
+    "ts": "2026-12-21T22:23:35.936Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "5727c7e8-dc86-de3a-d224-9d1266134666",
+    "ts": "2026-12-21T22:22:06.724Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
     "id": "42bc26d5-afce-b4b8-615a-bf3484b32dd3",
     "ts": "2026-12-21T22:18:32.632Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Will Verreault",
     "title": "Feu de foret"
-  },
-  {
-    "id": "2115da19-67d6-5b69-d57d-4890a37706e1",
-    "ts": "2026-12-21T03:56:05.561Z",
-    "ch": "influencefranco",
-    "artists": "Souldia, Blynk",
-    "title": "Le coeur à la bonne place"
-  },
-  {
-    "id": "a248165f-cd93-b8e9-2459-ede451fc4515",
-    "ts": "2026-12-21T03:54:25.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "f6fa94a4-c42c-5e68-4fc6-bb6911c6f36c",
-    "ts": "2026-12-21T03:53:00.640Z",
-    "ch": "attitudefranco",
-    "artists": "Camille",
-    "title": "Baby Carni Bird"
-  },
-  {
-    "id": "53a3dfd7-b7d5-61bd-38b2-ee4d0c2845a2",
-    "ts": "2026-12-21T03:52:06.249Z",
-    "ch": "influencefranco",
-    "artists": "Nomadic Massive",
-    "title": "Quoi te dire"
   }
 ]
