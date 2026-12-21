@@ -1,5 +1,47 @@
 [
   {
+    "id": "4c674691-2226-0345-4a0d-8ed6096fa2f9",
+    "ts": "2026-12-21T19:39:17.340Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "ececef23-7c94-a5cd-c968-367226a984af",
+    "ts": "2026-12-21T19:38:30.623Z",
+    "ch": "attitudefranco",
+    "artists": "Marion Lamontagne",
+    "title": "Je veux encore"
+  },
+  {
+    "id": "47a8c119-02ce-c9e7-8c78-038ca6518776",
+    "ts": "2026-12-21T19:36:55.941Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "cde0d4a0-a552-9693-0d1a-4cb1ac318b50",
+    "ts": "2026-12-21T19:36:48.879Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "c532cee9-20b0-c98a-9f7e-eaf58719107f",
+    "ts": "2026-12-21T19:35:31.788Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "0f0b7772-3e6d-587d-7d67-a15e6143925f",
+    "ts": "2026-12-21T19:34:53.281Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
     "id": "a7227295-e266-2334-df36-6bbc297a73ee",
     "ts": "2026-12-21T19:32:09.547Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "58acc530-5121-308d-df0c-a8faf53d0464",
-    "ts": "2026-12-21T01:09:58.743Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "a8adeb5a-c782-623a-1899-c452a2ad76ef",
-    "ts": "2026-12-21T01:09:30.194Z",
-    "ch": "influencefranco",
-    "artists": "K.Maro",
-    "title": "Rêver mieux"
-  },
-  {
-    "id": "8cb34fc5-d2e7-ceaf-2588-d03066d751c3",
-    "ts": "2026-12-21T01:08:25.010Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Gros Bison & Yves Lambert",
-    "title": "La legende du tapeux d'pieds"
-  },
-  {
-    "id": "275a187c-9fb7-9171-782c-a78b5309b4cd",
-    "ts": "2026-12-21T01:06:33.025Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "d8969c18-3575-1cd8-e57f-cde06d767c89",
-    "ts": "2026-12-21T01:05:52.911Z",
-    "ch": "influencefranco",
-    "artists": "Maze",
-    "title": "YO Y YA (feat. Gabriella Olivo)"
-  },
-  {
-    "id": "07859562-35a0-9dac-19d1-0e4ad5587a5e",
-    "ts": "2026-12-21T01:04:48.850Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
   }
 ]
