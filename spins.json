@@ -1,5 +1,33 @@
 [
   {
+    "id": "3f033e5e-dd8d-a901-5314-2ead30b8b365",
+    "ts": "2026-12-21T01:14:09.891Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "32d38630-86c4-de10-1976-709f29a5f3bb",
+    "ts": "2026-12-21T01:13:00.197Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Maladie d'amour (1982)"
+  },
+  {
+    "id": "fb774b7d-4770-a087-01c0-758086258d53",
+    "ts": "2026-12-21T01:12:51.418Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "De trop"
+  },
+  {
+    "id": "448f5427-a293-0200-e2b7-99d6ca295169",
+    "ts": "2026-12-21T01:11:35.956Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
     "id": "58acc530-5121-308d-df0c-a8faf53d0464",
     "ts": "2026-12-21T01:09:58.743Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "L'amour existe encore (1991)"
-  },
-  {
-    "id": "4650ac75-0fc4-6200-6859-b58e56b86e70",
-    "ts": "2026-12-20T06:41:48.036Z",
-    "ch": "attitudefranco",
-    "artists": "Pust",
-    "title": "La faute de la boite"
-  },
-  {
-    "id": "a05635d4-3be3-7f14-3d60-105f3f94f1be",
-    "ts": "2026-12-20T06:40:31.870Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "4b9ee267-7a63-e4b7-3018-50f6793cc22a",
-    "ts": "2026-12-20T06:38:56.155Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "1366279c-54c7-8ad4-1c23-cd95395a529a",
-    "ts": "2026-12-20T06:38:55.500Z",
-    "ch": "attitudefranco",
-    "artists": "Bad Skin",
-    "title": "Vive le Quebec"
   }
 ]
