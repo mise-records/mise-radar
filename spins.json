@@ -1,5 +1,26 @@
 [
   {
+    "id": "b9fcada6-bde6-3640-3552-abb1c73def36",
+    "ts": "2026-12-21T15:56:34.983Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
+    "id": "a190e20f-9714-95b9-a4a3-d9530fa8a42b",
+    "ts": "2026-12-21T15:56:26.266Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "5bc64f60-3e18-0946-b5a1-29e388a5b031",
+    "ts": "2026-12-21T15:56:07.230Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
     "id": "c11d0da3-5c85-6b5c-018e-f70ab53cf3eb",
     "ts": "2026-12-21T15:53:41.692Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marc Déry",
     "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "2103b1b5-fa37-000c-e932-ede8edd29bb8",
-    "ts": "2026-12-20T21:26:02.894Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "2d7b9092-c135-993a-ec0a-c4d658a0b5b4",
-    "ts": "2026-12-20T21:24:46.665Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "9a6ab6bd-4383-c08e-2f17-448bef86b3f1",
-    "ts": "2026-12-20T21:24:42.672Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
   }
 ]
