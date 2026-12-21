@@ -1,5 +1,26 @@
 [
   {
+    "id": "965b7f46-e8a8-235b-dbb3-c7d5debe247e",
+    "ts": "2026-12-21T18:22:50.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "f0ab0392-93c5-e3fe-57c4-f5546b696395",
+    "ts": "2026-12-21T18:21:26.701Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Mademoiselle"
+  },
+  {
+    "id": "659d46d0-b54d-0a52-af77-e34d7e28edf9",
+    "ts": "2026-12-21T18:20:04.018Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
     "id": "e8052c8a-e444-765c-fe01-511c37e767ed",
     "ts": "2026-12-21T18:18:30.393Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Sonier",
     "title": "Demi-tour"
-  },
-  {
-    "id": "05da8803-413d-6c94-4416-136d953a85a5",
-    "ts": "2026-12-20T23:50:24.725Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "ccfe1650-6151-ba8f-cec2-caec898d9057",
-    "ts": "2026-12-20T23:49:02.335Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "60147c17-129d-1878-5ff9-31a219edf1ca",
-    "ts": "2026-12-20T23:47:45.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
