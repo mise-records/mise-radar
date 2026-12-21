@@ -1,5 +1,26 @@
 [
   {
+    "id": "126ddf03-24de-a854-63da-0410b71a8e42",
+    "ts": "2026-12-21T05:41:49.438Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "0ee49eeb-8fdf-bf94-62d3-7350c5083287",
+    "ts": "2026-12-21T05:41:46.797Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Nightclub (Live chez Moune)"
+  },
+  {
+    "id": "268cc86c-3554-f6b7-55d9-f7c1e89027b0",
+    "ts": "2026-12-21T05:40:39.236Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
     "id": "e78288f2-7bbd-1701-3b29-c184e23e4b12",
     "ts": "2026-12-21T05:38:33.041Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "fc04ab61-b2d4-bfbf-9feb-ec0f68f71a6f",
-    "ts": "2026-12-20T11:09:31.967Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "36d5cd4d-78c2-cb7f-0ea3-633034a11c36",
-    "ts": "2026-12-20T11:09:30.395Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "aec593f5-cc95-1915-7710-158684897691",
-    "ts": "2026-12-20T11:07:28.330Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
   }
 ]
