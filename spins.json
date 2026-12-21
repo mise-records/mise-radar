@@ -1,5 +1,33 @@
 [
   {
+    "id": "c11d0da3-5c85-6b5c-018e-f70ab53cf3eb",
+    "ts": "2026-12-21T15:53:41.692Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "c86d1bb3-7abb-b5a1-5885-4e7e2037b819",
+    "ts": "2026-12-21T15:53:20.110Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'Arc",
+    "title": "Je ne veux pas"
+  },
+  {
+    "id": "7892b870-a1fc-e659-608e-385a675c4e07",
+    "ts": "2026-12-21T15:52:20.864Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le retour du flaneur (1994)"
+  },
+  {
+    "id": "dfc39b9c-a625-a174-c8a3-5dd8370dbd8b",
+    "ts": "2026-12-21T15:50:47.693Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
     "id": "b92d5de2-2320-cd17-ab26-8af1e50c0cd6",
     "ts": "2026-12-21T15:48:57.985Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence-anne",
     "title": "Polymorphe"
-  },
-  {
-    "id": "7148477f-3b93-1813-8acd-e1702485b4b7",
-    "ts": "2026-12-20T21:21:46.046Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "2f3f89fb-0a42-51f5-a58d-48ab27d1693c",
-    "ts": "2026-12-20T21:21:44.786Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "136a6a70-df70-e4ce-3287-7bb36e525aaa",
-    "ts": "2026-12-20T21:20:05.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "2608e47c-bf10-7a2f-2c61-d9afd2de65b1",
-    "ts": "2026-12-20T21:19:30.328Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
   }
 ]
