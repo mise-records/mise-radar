@@ -1,5 +1,33 @@
 [
   {
+    "id": "5f01b10b-8a50-788b-8cb4-d13211eb72a0",
+    "ts": "2026-12-21T11:23:08.959Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Il y rêve encore"
+  },
+  {
+    "id": "90c5e261-ca8d-6a32-b59a-889352982067",
+    "ts": "2026-12-21T11:23:00.860Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "1d25887b-99e0-ceee-b5c8-4bf9c4fccbd3",
+    "ts": "2026-12-21T11:20:58.011Z",
+    "ch": "attitudefranco",
+    "artists": "Naima Frank",
+    "title": "Joue de mon corps (Version acoustique)"
+  },
+  {
+    "id": "c9225db8-027a-e359-3c44-8051e7f53805",
+    "ts": "2026-12-21T11:20:32.039Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
     "id": "c4e22443-5ff6-72b7-5a05-3da52897c0da",
     "ts": "2026-12-21T11:18:37.092Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Izzy-S",
     "title": "Corleone"
-  },
-  {
-    "id": "e9f29040-3849-5e3e-9f70-317f9f5bf601",
-    "ts": "2026-12-20T16:50:49.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "1431b56a-b4f7-29d9-c074-ba2fe4316fae",
-    "ts": "2026-12-20T16:50:00.144Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Calliari",
-    "title": "GRAND BISON (feat. Beatrice Deer & Paul Cargnello)"
-  },
-  {
-    "id": "1ce26f37-0b04-bcf3-68cb-ffc958772315",
-    "ts": "2026-12-20T16:48:34.837Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "233d5b98-605f-509b-ccc5-e6bd17b0a53e",
-    "ts": "2026-12-20T16:47:10.298Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Cookie (1990)"
   }
 ]
