@@ -1,5 +1,47 @@
 [
   {
+    "id": "78615a8f-b224-525a-63c5-1699030a19ed",
+    "ts": "2026-12-21T23:04:46.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
+    "id": "418dc0b3-1cce-f6a9-fb5c-ca63272dae33",
+    "ts": "2026-12-21T23:03:24.197Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "725f477e-8da5-4e14-fb50-197da1af08a7",
+    "ts": "2026-12-21T23:01:41.306Z",
+    "ch": "influencefranco",
+    "artists": "Glass Tiger & Brigitte Boisjoli",
+    "title": "Joyeux Noel / Happy Xmas (War Is Over)"
+  },
+  {
+    "id": "e2d50340-6e44-2607-807e-a29681015fda",
+    "ts": "2026-12-21T23:01:17.163Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "e34fa0fe-12a1-84b3-1abf-cac6ad164fd8",
+    "ts": "2026-12-21T23:01:12.098Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "8749c187-a9bb-4dca-0fc2-048040a694c0",
+    "ts": "2026-12-21T22:59:58.891Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "f87c4465-1304-e559-03d3-27c83a661f7b",
     "ts": "2026-12-21T22:58:38.019Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian",
     "title": "Enfant de la terre (Feat. H'Sao)"
-  },
-  {
-    "id": "5d70b866-5a1a-77c8-0744-e0318581601f",
-    "ts": "2026-12-21T04:36:46.505Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Attiser le dilemme"
-  },
-  {
-    "id": "9402ce5c-4f49-cc1c-d405-ca3f5859a22a",
-    "ts": "2026-12-21T04:35:52.894Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "fabfaf11-d0d7-07a4-5084-ebcc4d7a9a34",
-    "ts": "2026-12-21T04:33:45.680Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
-  },
-  {
-    "id": "b95f518a-8d96-a168-44b1-0d7e729e5690",
-    "ts": "2026-12-21T04:33:30.514Z",
-    "ch": "influencefranco",
-    "artists": "Litige",
-    "title": "Tu dates"
-  },
-  {
-    "id": "4b5fc14b-5247-3fb6-13a1-66f6c37e2258",
-    "ts": "2026-12-21T04:33:28.985Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "dd4a44ee-468e-0c6d-0c52-dfd875d3ff8e",
-    "ts": "2026-12-21T04:30:23.036Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
   }
 ]
