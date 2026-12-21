@@ -1,5 +1,47 @@
 [
   {
+    "id": "f913f832-3c6f-8db6-0da6-a4bcaf257fc4",
+    "ts": "2026-12-21T17:15:02.012Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "b773c140-21c2-057a-a0f7-da07969db505",
+    "ts": "2026-12-21T17:13:51.040Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "e41e4a80-10b8-cab7-a4f8-994f805fdcb9",
+    "ts": "2026-12-21T17:13:40.744Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "e34f8307-ef2a-4751-9a8e-f7f25b50c93e",
+    "ts": "2026-12-21T17:11:42.399Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "af3aa720-b731-5be5-0788-f210a7cfacd7",
+    "ts": "2026-12-21T17:11:01.338Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Hors du temps"
+  },
+  {
+    "id": "fe975cab-71c0-7642-b9e8-476a36f6cb88",
+    "ts": "2026-12-21T17:09:41.150Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
     "id": "2649883b-a056-3085-262d-32786c42709d",
     "ts": "2026-12-21T17:08:19.932Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "7d80ca20-5258-38bb-5a90-833f1fa396e4",
-    "ts": "2026-12-20T22:44:37.539Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "b25ec555-231c-d0b6-1423-58c648e54c33",
-    "ts": "2026-12-20T22:44:20.407Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "8199d4c2-0c31-3588-1fa5-a61ef09059eb",
-    "ts": "2026-12-20T22:43:36.245Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "a904373d-de57-980e-241f-c2487920343e",
-    "ts": "2026-12-20T22:41:18.976Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "3a8d84bd-de4a-c0d1-b68d-6f82805b221f",
-    "ts": "2026-12-20T22:41:10.212Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
-  },
-  {
-    "id": "68850d5f-ef61-bc68-9b32-44b2a2aa8e75",
-    "ts": "2026-12-20T22:41:07.656Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "La vie d'un garcon"
   }
 ]
