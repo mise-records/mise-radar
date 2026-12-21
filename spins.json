@@ -1,5 +1,26 @@
 [
   {
+    "id": "c6e23b1b-76bb-9a54-9a8e-a4048193deb9",
+    "ts": "2026-12-21T00:02:22.405Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "3891c52e-ab23-aef2-e89b-229457f857cd",
+    "ts": "2026-12-21T00:02:16.900Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "c6a44e01-b46d-0342-e9b1-d3d9a8cd9978",
+    "ts": "2026-12-21T00:00:13.417Z",
+    "ch": "lestubesfranco",
+    "artists": "Air",
+    "title": "Sexy Boy (1998)"
+  },
+  {
     "id": "2324067d-cc0b-0202-9be6-242f7db3843b",
     "ts": "2026-12-20T23:58:30.344Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Imposs",
     "title": "KET"
-  },
-  {
-    "id": "903a3895-2fba-82d8-ba5b-df0397145ef2",
-    "ts": "2026-12-20T05:31:02.798Z",
-    "ch": "attitudefranco",
-    "artists": "Ultramarine",
-    "title": "Abyssal"
-  },
-  {
-    "id": "312416ea-6813-00d1-44a9-cc683dc833ea",
-    "ts": "2026-12-20T05:30:16.933Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "ef93e9ae-e201-7fe9-a733-38f347ceb410",
-    "ts": "2026-12-20T05:30:05.280Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
   }
 ]
