@@ -1,5 +1,26 @@
 [
   {
+    "id": "fe2cc914-79ad-38be-3afa-940e6e03fd5c",
+    "ts": "2026-12-21T18:52:54.428Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "40e2d7d2-954d-473a-640f-6bdd7b94fb69",
+    "ts": "2026-12-21T18:52:44.657Z",
+    "ch": "attitudefranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "7399d97a-ac20-d310-9d41-43e07c918795",
+    "ts": "2026-12-21T18:51:15.211Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
     "id": "6fac60da-5f30-4764-148f-29f97d4638c0",
     "ts": "2026-12-21T18:48:44.247Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Veronique Sanson",
     "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "91b5dfb7-b2ce-0631-7e88-82f480a4562f",
-    "ts": "2026-12-21T00:23:20.472Z",
-    "ch": "attitudefranco",
-    "artists": "Armoire",
-    "title": "C'est de ma faute"
-  },
-  {
-    "id": "6bb4859c-3deb-927d-9e4e-9ddc37b9886c",
-    "ts": "2026-12-21T00:23:13.295Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "94ddbf6d-8b4e-00d0-51fc-263353c2deb3",
-    "ts": "2026-12-21T00:20:31.266Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
   }
 ]
