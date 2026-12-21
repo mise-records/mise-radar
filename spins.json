@@ -1,5 +1,40 @@
 [
   {
+    "id": "1ffc5409-6f59-c7fc-e19b-0c1cd7c14958",
+    "ts": "2026-12-21T14:18:51.659Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "65aae3f4-0e59-405d-b642-ddf174d0320b",
+    "ts": "2026-12-21T14:18:23.675Z",
+    "ch": "lestubesfranco",
+    "artists": "Prototypes",
+    "title": "Danse sur la merde (2004)"
+  },
+  {
+    "id": "261894e9-89bd-0345-e2e4-3a1ebbbe6414",
+    "ts": "2026-12-21T14:17:30.140Z",
+    "ch": "attitudefranco",
+    "artists": "Flot",
+    "title": "Fuir"
+  },
+  {
+    "id": "38ec2f9a-bfd6-4414-097a-95a6a309fca2",
+    "ts": "2026-12-21T14:16:16.812Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "8f22718a-0425-fde0-8b6e-29c5da72f403",
+    "ts": "2026-12-21T14:14:57.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Mexico (2005)"
+  },
+  {
     "id": "e5b95f6e-6207-7f99-a10f-3edf0890c935",
     "ts": "2026-12-21T14:13:57.618Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Zaz",
     "title": "Mon sourire"
-  },
-  {
-    "id": "3d5ba813-2467-c79a-ca3c-59d98ad1b369",
-    "ts": "2026-12-20T19:43:20.772Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "3fc1d7ae-ecc8-cbd4-1fdc-5066e9ce1857",
-    "ts": "2026-12-20T19:42:18.257Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "b228fcd6-8ad3-f858-662d-8b9dd6e9329b",
-    "ts": "2026-12-20T19:41:00.684Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "fde5d578-a7aa-8c2d-d822-c4b739ff4cf0",
-    "ts": "2026-12-20T19:38:39.354Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "fb72d42b-418d-93f8-cc7d-d5858944134b",
-    "ts": "2026-12-20T19:38:22.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
