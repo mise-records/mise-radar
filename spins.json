@@ -1,5 +1,47 @@
 [
   {
+    "id": "6fac60da-5f30-4764-148f-29f97d4638c0",
+    "ts": "2026-12-21T18:48:44.247Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "e6f006a7-986c-b661-b71b-416b0738394b",
+    "ts": "2026-12-21T18:48:41.104Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "0c4940bd-9ec5-b94a-6b6f-15fd20126c0b",
+    "ts": "2026-12-21T18:47:43.604Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
+    "id": "986d622c-b0b6-51a4-6b0a-2813aa3cd3d4",
+    "ts": "2026-12-21T18:45:56.128Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "ab14c206-9e56-6def-4f3b-4ccaf60595a7",
+    "ts": "2026-12-21T18:45:22.219Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "fd8c1590-3f8f-6243-4cb4-8affdd885ae9",
+    "ts": "2026-12-21T18:44:39.399Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
     "id": "0b8ef834-eb55-8960-4846-e83c48026ce7",
     "ts": "2026-12-21T18:43:04.523Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marco Ema, Rose Perron",
     "title": "Tarot"
-  },
-  {
-    "id": "1fc17eed-74b3-81c1-f8d4-4577bacf4279",
-    "ts": "2026-12-21T00:20:07.629Z",
-    "ch": "influencefranco",
-    "artists": "Angele & Justice",
-    "title": "What You Want"
-  },
-  {
-    "id": "f758c0d0-a4c1-cd1f-107d-4312a72449bb",
-    "ts": "2026-12-21T00:18:56.876Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "8bd89b4c-bbf2-f164-ebe0-c972e59dcfb3",
-    "ts": "2026-12-21T00:17:37.393Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "acddb23c-831c-4e96-f4d0-7ebcaea9f02a",
-    "ts": "2026-12-21T00:15:52.029Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Fantome"
-  },
-  {
-    "id": "e1257762-71db-2e01-2b3f-af806549bad1",
-    "ts": "2026-12-21T00:15:16.484Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "70f0fdc1-76e5-2fa8-5e0d-e3d76d43b3d6",
-    "ts": "2026-12-21T00:13:03.844Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Umami"
   }
 ]
