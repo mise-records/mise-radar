@@ -1,5 +1,33 @@
 [
   {
+    "id": "4f844f29-5605-dd5f-7ce1-688555b5c986",
+    "ts": "2026-12-21T13:03:31.774Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "6c3e56c6-b1df-2a62-bc57-ba10aa68d7f7",
+    "ts": "2026-12-21T13:02:09.243Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "318661b1-2175-6988-d016-5490d5ffe358",
+    "ts": "2026-12-21T13:01:26.310Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "4d66e137-6b6d-af3b-e242-6cdef1d532ae",
+    "ts": "2026-12-21T12:59:47.142Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
     "id": "1cff1964-d727-5236-c8ea-95e9446384e3",
     "ts": "2026-12-21T12:58:19.751Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Jouer"
-  },
-  {
-    "id": "f2aa07c0-93e7-b16f-c733-25c495209a72",
-    "ts": "2026-12-20T18:29:18.902Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Minuit, chrétiens"
-  },
-  {
-    "id": "2c66cc83-738c-765a-4647-4137f475bbab",
-    "ts": "2026-12-20T18:28:53.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "f93137b1-089d-e0c1-1128-8437edb2c5ab",
-    "ts": "2026-12-20T18:27:53.888Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
-  },
-  {
-    "id": "5fa2bffb-6b01-0551-3d69-bc7ba57ce571",
-    "ts": "2026-12-20T18:25:54.229Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
