@@ -1,5 +1,26 @@
 [
   {
+    "id": "8068a02e-b22c-615f-3971-a57827023f00",
+    "ts": "2026-12-21T13:23:20.696Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "b95c5e14-fec8-c185-bcfb-d57d22ea4349",
+    "ts": "2026-12-21T13:20:57.707Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Le delire"
+  },
+  {
+    "id": "8b669828-d717-fe94-ed3a-4d808b91810b",
+    "ts": "2026-12-21T13:20:44.916Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "b0948bed-f7a6-44a4-0096-7cd1b84f6d52",
     "ts": "2026-12-21T13:19:45.504Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "4f465827-8e4b-bef5-f536-9cf637da081b",
-    "ts": "2026-12-20T18:46:44.741Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "254b5e43-8f9c-c4a5-377f-84204b4440ea",
-    "ts": "2026-12-20T18:46:38.729Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Place de la République (2011)"
-  },
-  {
-    "id": "5fc319f7-0eaa-da33-f159-c4930c50b591",
-    "ts": "2026-12-20T18:45:35.998Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
