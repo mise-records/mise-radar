@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c7ed5e7-e948-3640-60eb-d5786ed2f3f6",
+    "ts": "2026-12-21T05:48:05.925Z",
+    "ch": "attitudefranco",
+    "artists": "Bolduc tout croche",
+    "title": "Année de repêchage (Alt)"
+  },
+  {
+    "id": "eefc804e-1a6f-1868-dfef-329989ad18d1",
+    "ts": "2026-12-21T05:47:47.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "a8151b84-64c0-5188-21ff-08965a170b1b",
+    "ts": "2026-12-21T05:47:35.379Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "KIA RIO"
+  },
+  {
+    "id": "2a1ecdf9-717d-ddcf-bcd4-b702ca615c1e",
+    "ts": "2026-12-21T05:44:58.680Z",
+    "ch": "attitudefranco",
+    "artists": "Thick Glasses",
+    "title": "MVP"
+  },
+  {
+    "id": "7a046c36-ae0d-e4f1-14b7-1d91f6b412e4",
+    "ts": "2026-12-21T05:44:20.900Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Golden Baby (2012)"
+  },
+  {
+    "id": "105eadd3-939f-cb88-d4b4-af0db402fb29",
+    "ts": "2026-12-21T05:44:05.220Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "126ddf03-24de-a854-63da-0410b71a8e42",
     "ts": "2026-12-21T05:41:49.438Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Flora Luna",
     "title": "Trop peu trop tard"
-  },
-  {
-    "id": "93170803-4f70-da9b-9640-5bbddbababf9",
-    "ts": "2026-12-20T11:16:07.653Z",
-    "ch": "lestubesfranco",
-    "artists": "Gillian Hills",
-    "title": "Zou bisou bisou (1961)"
-  },
-  {
-    "id": "22f57516-c591-f06b-dace-cff5eed15dee",
-    "ts": "2026-12-20T11:16:00.415Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "af820824-f1a3-a75a-1e66-01e695e45faf",
-    "ts": "2026-12-20T11:14:02.837Z",
-    "ch": "attitudefranco",
-    "artists": "Claude Dubois",
-    "title": "En voyage (1974)"
-  },
-  {
-    "id": "1d158c98-1ac5-b50e-0b07-48f591e63120",
-    "ts": "2026-12-20T11:12:45.511Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "9c7d36e2-669f-adec-e198-4ddf3b1a2569",
-    "ts": "2026-12-20T11:12:04.072Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "b1dd5c7d-885d-cd8d-dd53-b4d1082e32e4",
-    "ts": "2026-12-20T11:10:53.224Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
   }
 ]
