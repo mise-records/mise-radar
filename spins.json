@@ -1,5 +1,26 @@
 [
   {
+    "id": "b228fb90-f027-31c9-a57d-f925d116c2cf",
+    "ts": "2026-12-21T08:26:47.002Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "2daeef35-07dc-d9c4-4ae3-1cb51a257d0e",
+    "ts": "2026-12-21T08:26:19.640Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "b0918d12-430e-1a94-9908-c294ef807754",
+    "ts": "2026-12-21T08:24:32.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
     "id": "27749e77-5126-9279-fcd1-8eff10031c54",
     "ts": "2026-12-21T08:23:58.307Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Claude",
     "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "bfbdacb3-7704-73ea-7632-b1f2da843a2a",
-    "ts": "2026-12-20T13:59:49.678Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "30202f89-4249-8fba-0cb9-181a173e7039",
-    "ts": "2026-12-20T13:57:26.390Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "e7666b27-537a-6d57-51fc-1b7b04583bf7",
-    "ts": "2026-12-20T13:56:58.206Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
   }
 ]
