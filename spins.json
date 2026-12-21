@@ -1,5 +1,33 @@
 [
   {
+    "id": "d42b2f2e-7d0f-bc1f-00dd-43e8435cc90c",
+    "ts": "2026-12-21T06:13:13.358Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "56317e26-348c-0061-82a0-e50088b8b910",
+    "ts": "2026-12-21T06:12:58.672Z",
+    "ch": "influencefranco",
+    "artists": "Mario McFly",
+    "title": "Sans retour"
+  },
+  {
+    "id": "51ca2051-eb88-456b-1d05-21d384677f71",
+    "ts": "2026-12-21T06:12:12.226Z",
+    "ch": "attitudefranco",
+    "artists": "Grosse Montagne",
+    "title": "Retombe"
+  },
+  {
+    "id": "627d3945-26fd-7c58-cceb-4bc27e4c6494",
+    "ts": "2026-12-21T06:10:59.292Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "67fee807-d442-3c72-5143-a032e787068c",
     "ts": "2026-12-21T06:09:44.783Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott & Jeunes rêveurs",
     "title": "Bien Ensemble"
-  },
-  {
-    "id": "2aaead38-1087-8a52-950d-96f4a3f35172",
-    "ts": "2026-12-20T11:43:57.910Z",
-    "ch": "attitudefranco",
-    "artists": "Alex Burger",
-    "title": "Ca fait ben l'affaire"
-  },
-  {
-    "id": "6d847c7c-4f73-2ef9-9d3b-d35c229c0ea4",
-    "ts": "2026-12-20T11:43:47.588Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "62ae27ee-f4ac-f2e8-09f7-994db4ddb40f",
-    "ts": "2026-12-20T11:40:24.134Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "07ff4114-6bed-bda9-e07a-c87ddd6fff9b",
-    "ts": "2026-12-20T11:39:38.571Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
   }
 ]
