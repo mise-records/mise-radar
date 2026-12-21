@@ -1,5 +1,19 @@
 [
   {
+    "id": "3fc8bc41-46bd-4ffa-790c-127199cd13cf",
+    "ts": "2026-12-21T10:26:57.731Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "71a55dbd-f99a-8a68-786e-32bcb4bc8ba5",
+    "ts": "2026-12-21T10:26:19.828Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
     "id": "fb55408f-4a22-565b-ba04-e46bf01427bf",
     "ts": "2026-12-21T10:24:40.760Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "c4f8da51-eda2-446b-48ad-023bf77c2a27",
-    "ts": "2026-12-20T15:50:06.969Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "a8c8edc6-1c99-027b-dae8-e14e4be072b0",
-    "ts": "2026-12-20T15:50:04.799Z",
-    "ch": "attitudefranco",
-    "artists": "Sylvie Dumontier",
-    "title": "Tout revient"
   }
 ]
