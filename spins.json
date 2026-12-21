@@ -1,5 +1,26 @@
 [
   {
+    "id": "6e4f4b21-7830-5ff6-33f1-76db59da9042",
+    "ts": "2026-12-21T14:52:15.569Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "a8402f78-71e4-7edd-74de-e4e3dbef0872",
+    "ts": "2026-12-21T14:52:03.698Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Les coeurs sur la plage"
+  },
+  {
+    "id": "3f051920-a662-1c44-bef6-eec5fe445ac5",
+    "ts": "2026-12-21T14:50:53.926Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
     "id": "f5db7837-389a-a273-612d-d2faff62f212",
     "ts": "2026-12-21T14:49:59.388Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Xavier Euphory",
     "title": "Maison"
-  },
-  {
-    "id": "0a35032e-9fc7-755b-b015-e14df3bd5929",
-    "ts": "2026-12-20T20:18:20.569Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "d5871816-992e-8621-ac39-c8794f9e11ef",
-    "ts": "2026-12-20T20:16:35.028Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "27839f06-c950-820e-ef6e-00c6a1a9e6e7",
-    "ts": "2026-12-20T20:15:27.078Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
   }
 ]
