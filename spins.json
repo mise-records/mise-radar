@@ -1,5 +1,40 @@
 [
   {
+    "id": "cd1df257-3afe-1f93-64d5-655158325c0c",
+    "ts": "2026-12-21T05:53:24.080Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "5708da0a-9c7d-4ec2-45ff-c8f56ac16641",
+    "ts": "2026-12-21T05:53:21.490Z",
+    "ch": "attitudefranco",
+    "artists": "Minatore",
+    "title": "La banlieue (Chateauguay)"
+  },
+  {
+    "id": "266eeaef-a6bd-5548-568a-51f65d45f0b4",
+    "ts": "2026-12-21T05:53:09.646Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Des milliards de choses"
+  },
+  {
+    "id": "ac85efc6-c3c1-3918-c8ad-7c6065bf0b0f",
+    "ts": "2026-12-21T05:50:41.817Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "Ecofeministe"
+  },
+  {
+    "id": "6248fce2-153c-d873-58f1-532606aae191",
+    "ts": "2026-12-21T05:50:37.654Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Gold",
+    "title": "C'est qui la boss"
+  },
+  {
     "id": "1c7ed5e7-e948-3640-60eb-d5786ed2f3f6",
     "ts": "2026-12-21T05:48:05.925Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gab Bouchard",
     "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "83254c9f-4bd4-d8ff-eb2e-01a212a7a206",
-    "ts": "2026-12-20T11:22:16.972Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "be03c70d-d024-368c-f2d7-af17e3343c1f",
-    "ts": "2026-12-20T11:22:10.777Z",
-    "ch": "attitudefranco",
-    "artists": "Shauit",
-    "title": "Eku nimushum"
-  },
-  {
-    "id": "e747e1e1-0341-18c9-dd56-e1609fb985ae",
-    "ts": "2026-12-20T11:19:32.797Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "Coffee (feat. Dub Silence et Adamo)"
-  },
-  {
-    "id": "1289906b-2c95-1539-def6-0072c0bc4b3a",
-    "ts": "2026-12-20T11:18:20.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "dc4e3c48-d68c-c67d-6dc0-764b600f78bf",
-    "ts": "2026-12-20T11:17:55.289Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
   }
 ]
