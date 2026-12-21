@@ -1,5 +1,26 @@
 [
   {
+    "id": "ad26f457-cfa0-2ccf-ca1a-d3754e15e9f5",
+    "ts": "2026-12-21T03:07:45.572Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "b52488bd-56d5-7f94-9fab-7467b16ffa9d",
+    "ts": "2026-12-21T03:07:44.742Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Un homme sentimental"
+  },
+  {
+    "id": "996cf1cd-a37d-ddca-2cb3-ff393b8c4260",
+    "ts": "2026-12-21T03:07:05.186Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "L'amour ici"
+  },
+  {
     "id": "827f8562-cc14-a876-9194-7b82baccb9de",
     "ts": "2026-12-21T03:04:04.885Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Connaisseur",
     "title": "A Montreal"
-  },
-  {
-    "id": "4b6a6dc4-007e-7f16-a9df-e4c4a424f90d",
-    "ts": "2026-12-20T08:36:02.153Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "4ed3cb4b-b87a-6b2d-7c28-d28a882adedd",
-    "ts": "2026-12-20T08:33:51.267Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "4b1ff7ea-e8fa-889e-1a6c-aedcbbcb7a3c",
-    "ts": "2026-12-20T08:33:03.388Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
