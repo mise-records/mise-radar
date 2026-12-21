@@ -1,5 +1,26 @@
 [
   {
+    "id": "0b8ef834-eb55-8960-4846-e83c48026ce7",
+    "ts": "2026-12-21T18:43:04.523Z",
+    "ch": "influencefranco",
+    "artists": "Tove Lo & Stromae",
+    "title": "des fleurs x stromae"
+  },
+  {
+    "id": "5056d79b-811b-92ac-1770-2b3016a3ba79",
+    "ts": "2026-12-21T18:42:30.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "ENCORE ENCORE"
+  },
+  {
+    "id": "fdc3aaad-94cc-ddd8-8850-1376e1542ce3",
+    "ts": "2026-12-21T18:41:59.751Z",
+    "ch": "attitudefranco",
+    "artists": "Anthony Roussel",
+    "title": "Figure de style"
+  },
+  {
     "id": "d07e6873-0d2a-852b-6883-75e18b777f69",
     "ts": "2026-12-21T18:39:40.329Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Umami"
-  },
-  {
-    "id": "19641a51-6f17-06cc-97d1-96f512eadae5",
-    "ts": "2026-12-21T00:12:45.646Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "6ccac98d-4fa6-6f76-903a-e29b4cb60d0f",
-    "ts": "2026-12-21T00:12:14.831Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "e964a7d8-f5c4-fabf-0f39-833cac766678",
-    "ts": "2026-12-21T00:10:05.049Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
