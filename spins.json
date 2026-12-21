@@ -1,5 +1,26 @@
 [
   {
+    "id": "4dfce9e1-fce8-4003-7d48-7a0ddcd598e1",
+    "ts": "2026-12-21T03:28:51.164Z",
+    "ch": "attitudefranco",
+    "artists": "RORI",
+    "title": "La Verité"
+  },
+  {
+    "id": "2baec1b5-000b-5c2e-c3c1-6c59e5fb1a6f",
+    "ts": "2026-12-21T03:28:17.362Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Mistral Gagnant (1985)"
+  },
+  {
+    "id": "e9c85653-cd43-6c16-bdcb-bffceddf81f5",
+    "ts": "2026-12-21T03:27:14.304Z",
+    "ch": "influencefranco",
+    "artists": "Original Gros Bonnet",
+    "title": "Glace noire"
+  },
+  {
     "id": "3e3ad123-3730-079e-1373-36e2d4a2128b",
     "ts": "2026-12-21T03:25:13.767Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Myriam Dufour",
     "title": "People Pleaser"
-  },
-  {
-    "id": "11ec938e-231a-2390-2c95-13a1432178bc",
-    "ts": "2026-12-20T08:54:42.803Z",
-    "ch": "influencefranco",
-    "artists": "Nic Boulay",
-    "title": "Un peu plus longtemps (av. Caro Dupont)"
-  },
-  {
-    "id": "5b6c7e75-c717-7316-1e2a-5551446fff4b",
-    "ts": "2026-12-20T08:54:32.695Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "f3b8a5b0-12fb-a01d-72c3-82758f4d5756",
-    "ts": "2026-12-20T08:52:01.027Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Diva"
   }
 ]
