@@ -1,5 +1,47 @@
 [
   {
+    "id": "827f8562-cc14-a876-9194-7b82baccb9de",
+    "ts": "2026-12-21T03:04:04.885Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "2468d0f9-6658-0cba-99cf-c2e311ece91e",
+    "ts": "2026-12-21T03:03:50.173Z",
+    "ch": "influencefranco",
+    "artists": "Lildeuce24k & Yung Blues",
+    "title": "Nimetau feat. Shauit"
+  },
+  {
+    "id": "1f9b4e25-12b8-8bcc-44a7-ca1b32b42444",
+    "ts": "2026-12-21T03:03:41.032Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "30d0f3cc-1356-c45f-98db-675ec8e0047a",
+    "ts": "2026-12-21T03:00:19.690Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "La Malinche (2015)"
+  },
+  {
+    "id": "7ddea9a7-53bc-bc70-81ab-9e3f08ef4f37",
+    "ts": "2026-12-21T03:00:02.076Z",
+    "ch": "lestubesfranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "591d7aa4-5316-958e-0b8d-39050fa8ff01",
+    "ts": "2026-12-21T02:59:53.094Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "Amadit"
+  },
+  {
     "id": "c81ffa9a-4bcd-fe74-8cd7-23e771b6ad43",
     "ts": "2026-12-21T02:57:13.483Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "PRINCESSES",
     "title": "On s'en fout"
-  },
-  {
-    "id": "8df8b4ec-708c-1943-cdf0-7e63ac7881d5",
-    "ts": "2026-12-20T08:32:52.042Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "e9b98e3f-c20f-b091-cbcd-8cb3ca3cd752",
-    "ts": "2026-12-20T08:31:38.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "990f3df4-d224-eb75-b6e0-98098314830a",
-    "ts": "2026-12-20T08:30:01.340Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "d7f8dc9c-0d1f-6aec-e3da-37e072d33b5f",
-    "ts": "2026-12-20T08:29:19.836Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "907a3493-b9c2-c7bf-e47a-61632aa650ab",
-    "ts": "2026-12-20T08:27:29.872Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
-  },
-  {
-    "id": "5d15a500-76d3-5afe-9993-655cbe44cd4b",
-    "ts": "2026-12-20T08:27:15.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
   }
 ]
