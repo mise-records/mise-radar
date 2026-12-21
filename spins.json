@@ -1,5 +1,33 @@
 [
   {
+    "id": "0f3b0766-0f1f-5f02-0823-4752ae68bc40",
+    "ts": "2026-12-21T08:13:58.387Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "1bbefb75-5ea5-3277-e932-8d6e5a962dbf",
+    "ts": "2026-12-21T08:13:53.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Inna Modja",
+    "title": "La Fille Du Lido (2011)"
+  },
+  {
+    "id": "0dd70815-e9bb-1778-3a9d-cb98918c8f3a",
+    "ts": "2026-12-21T08:12:17.175Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Le grand rendez-vous"
+  },
+  {
+    "id": "bdec9af0-c565-d466-5f83-892ea8f53465",
+    "ts": "2026-12-21T08:11:17.774Z",
+    "ch": "attitudefranco",
+    "artists": "Rosemarie Gauthier, Kourage",
+    "title": "Chambre Noire"
+  },
+  {
     "id": "fcbdc92b-6f5c-440a-1aeb-ecc0b80cf1e7",
     "ts": "2026-12-21T08:08:35.396Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mehdi Cayenne",
     "title": "Cupidon"
-  },
-  {
-    "id": "335e9a6f-105c-5e95-4d95-10b63b176d0e",
-    "ts": "2026-12-20T13:45:15.207Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Pt. III avec Melvin"
-  },
-  {
-    "id": "02cd4671-42ea-bdf1-e665-ea51cf019a7e",
-    "ts": "2026-12-20T13:43:59.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "b41f7361-0148-bb12-18dc-522d4a3e6869",
-    "ts": "2026-12-20T13:43:49.360Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Tout viendra s'effacer"
-  },
-  {
-    "id": "7db30054-7ce6-ea90-caaf-1960badca7ec",
-    "ts": "2026-12-20T13:43:41.394Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
   }
 ]
