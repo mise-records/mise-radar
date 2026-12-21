@@ -1,5 +1,26 @@
 [
   {
+    "id": "70d64e2d-ae45-9c35-7086-767892ed5d05",
+    "ts": "2026-12-21T12:22:53.188Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "d9720401-a8e4-c231-9aea-07bb2809cf96",
+    "ts": "2026-12-21T12:22:10.377Z",
+    "ch": "attitudefranco",
+    "artists": "Olivier Bergeron & Rick Pagano",
+    "title": "Avant de partir"
+  },
+  {
+    "id": "8c90f10c-9c5e-54e3-8069-872d66805736",
+    "ts": "2026-12-21T12:21:42.435Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
     "id": "48b46c7d-3094-8ca8-4274-fff3953ce3cf",
     "ts": "2026-12-21T12:19:23.210Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grand Public",
     "title": "CAPS LOCK"
-  },
-  {
-    "id": "c454d196-f33d-e8e1-5c50-9432917b90f8",
-    "ts": "2026-12-20T17:48:56.170Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "4092f8f7-16f3-eca2-ab8a-0faf64c899a1",
-    "ts": "2026-12-20T17:48:39.874Z",
-    "ch": "attitudefranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
-  },
-  {
-    "id": "39a0b0c1-b543-527d-214d-26dd081a8201",
-    "ts": "2026-12-20T17:48:33.964Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
