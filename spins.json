@@ -1,5 +1,47 @@
 [
   {
+    "id": "2945d81d-c06f-2a58-58ba-ff067bd0acda",
+    "ts": "2026-12-21T06:59:37.738Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Next"
+  },
+  {
+    "id": "684aa1b9-c20a-9f01-9f0a-42cdc6ea0f7b",
+    "ts": "2026-12-21T06:59:09.785Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "5f3c7ddd-bb08-9892-f227-f3df097bb70f",
+    "ts": "2026-12-21T06:58:51.940Z",
+    "ch": "attitudefranco",
+    "artists": "RoseGarage",
+    "title": "Tu es ailleurs"
+  },
+  {
+    "id": "a441b641-7812-e774-af17-07d0e4af0bc1",
+    "ts": "2026-12-21T06:56:44.682Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
+    "id": "98856629-3679-14b5-5174-a2dfe3d7e984",
+    "ts": "2026-12-21T06:56:05.870Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "50682bfb-00e6-2bd5-3e37-7d54ece6e991",
+    "ts": "2026-12-21T06:55:32.567Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Nourrir Les Loups"
+  },
+  {
     "id": "0fa7233d-6696-f595-1709-d2397907af5f",
     "ts": "2026-12-21T06:52:57.471Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Printemps"
-  },
-  {
-    "id": "ef7bae34-ec62-be95-78ac-ab94c3c9b0a9",
-    "ts": "2026-12-20T12:28:49.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "b0beca6a-e4c8-dca9-0500-88b0bc098af5",
-    "ts": "2026-12-20T12:25:58.003Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Craquer les coeurs"
-  },
-  {
-    "id": "494ddaac-d603-d0f1-6963-e9a3026985ff",
-    "ts": "2026-12-20T12:25:49.896Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "379dea8e-4c95-32db-6061-bca3f3ec533b",
-    "ts": "2026-12-20T12:25:21.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "b1bae18a-6810-56ad-d833-16155b9496fe",
-    "ts": "2026-12-20T12:22:59.187Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "28b23570-0543-6d2c-0d8c-9664df8f59c3",
-    "ts": "2026-12-20T12:22:03.262Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
   }
 ]
