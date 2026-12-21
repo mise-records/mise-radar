@@ -1,5 +1,47 @@
 [
   {
+    "id": "23ba71c5-390f-3e41-167c-73f0d78df8f4",
+    "ts": "2026-12-21T15:30:15.342Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le Secret"
+  },
+  {
+    "id": "0eb90aa9-e6ff-82c6-e669-b925c4b86694",
+    "ts": "2026-12-21T15:30:04.605Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "e487253a-95f1-bbf8-77ca-33a03a36ec51",
+    "ts": "2026-12-21T15:29:06.743Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
+    "id": "2ce9e33a-764a-e00f-1a3e-2a4dbbcec0ed",
+    "ts": "2026-12-21T15:26:48.415Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "48fdde65-3518-c435-363f-2f5d0f4e0040",
+    "ts": "2026-12-21T15:26:44.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "ecf5dade-e9dc-4d69-f766-23ca98992199",
+    "ts": "2026-12-21T15:26:11.612Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "dd2ff552-c491-d8a9-e6b4-e38f7dfcf191",
     "ts": "2026-12-21T15:24:04.664Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Nibi704",
     "title": "Pas la peine"
-  },
-  {
-    "id": "7a7f9b9e-7461-acbf-0e96-3f0b0d5109c6",
-    "ts": "2026-12-20T20:57:13.028Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
-  },
-  {
-    "id": "35fd8893-e5c3-62ca-83de-f0c20224d263",
-    "ts": "2026-12-20T20:56:31.703Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "0cf69c6d-e84e-5a37-ee59-038cb95a131e",
-    "ts": "2026-12-20T20:54:11.163Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "93c9b914-47b5-16a6-7341-c6a4b53288fe",
-    "ts": "2026-12-20T20:53:43.854Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "70124fdb-4f12-75e1-81d0-a8f3361c8cf3",
-    "ts": "2026-12-20T20:53:19.419Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "24603a32-58ab-154a-63d9-ff4bcd5124d2",
-    "ts": "2026-12-20T20:51:20.648Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
   }
 ]
