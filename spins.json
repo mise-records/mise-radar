@@ -1,5 +1,47 @@
 [
   {
+    "id": "ed20528a-0468-7819-5f5c-fa040951850e",
+    "ts": "2026-12-21T15:40:00.468Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "82a9d19b-2d6b-3ad7-611d-a13a6862fe3c",
+    "ts": "2026-12-21T15:38:55.750Z",
+    "ch": "attitudefranco",
+    "artists": "Bellerive",
+    "title": "Decembre"
+  },
+  {
+    "id": "71748e7e-41b6-0f48-10cc-9df62624cd5b",
+    "ts": "2026-12-21T15:37:46.379Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "47eba702-c074-d29f-2e89-61d7eac8a31b",
+    "ts": "2026-12-21T15:35:47.504Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "6f4ef963-8043-8b67-c81a-b0818b862f92",
+    "ts": "2026-12-21T15:35:27.450Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "10b3f5d5-0b6a-02d4-a438-08a63a8f7b1d",
+    "ts": "2026-12-21T15:35:17.780Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
     "id": "d9b67a3a-4e9d-d732-90e2-11b1f5f24127",
     "ts": "2026-12-21T15:33:15.766Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Clay",
     "title": "Magnifique"
-  },
-  {
-    "id": "9196333a-3fe6-0680-4487-962be6532a55",
-    "ts": "2026-12-20T21:06:18.612Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel devant"
-  },
-  {
-    "id": "39b3d736-fb4a-75a7-cdab-39825be62360",
-    "ts": "2026-12-20T21:05:52.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Andie Duquette",
-    "title": "Contraire"
-  },
-  {
-    "id": "fc98776b-b36d-f4a2-b3c1-99bcba536bc3",
-    "ts": "2026-12-20T21:04:13.453Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Souhait"
-  },
-  {
-    "id": "5e98db91-2c0a-9925-a8e4-7f673a7e1130",
-    "ts": "2026-12-20T21:03:39.226Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "b0ab6499-b72b-a0c9-5f0b-adcf0bed0619",
-    "ts": "2026-12-20T21:01:55.567Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "3535fc11-1ed2-ee27-d1b5-c85f91b41872",
-    "ts": "2026-12-20T21:00:36.215Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
   }
 ]
