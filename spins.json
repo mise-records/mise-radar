@@ -1,5 +1,26 @@
 [
   {
+    "id": "893edfd1-1eb8-d82c-fe0b-a48b8944e72f",
+    "ts": "2026-12-21T09:06:45.981Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Wake Up Call"
+  },
+  {
+    "id": "78e34ce9-ffb2-b710-f134-e009719cef48",
+    "ts": "2026-12-21T09:05:44.526Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
+    "id": "2a623cee-dd17-1971-7c69-b27f61ed6416",
+    "ts": "2026-12-21T09:05:09.200Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
     "id": "cd257a3d-a328-f7ba-7e11-0edc86589081",
     "ts": "2026-12-21T09:04:09.015Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Piste et Pelouse",
     "title": "Le goût d'exister"
-  },
-  {
-    "id": "86672547-3265-6944-1f94-944d4e373f96",
-    "ts": "2026-12-20T14:32:12.572Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "a0ad15dc-1b72-c248-5a4a-77c91634d420",
-    "ts": "2026-12-20T14:30:29.629Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Et tu marches (1988)"
-  },
-  {
-    "id": "32c59044-5f68-2927-e094-889228ca4c47",
-    "ts": "2026-12-20T14:30:21.612Z",
-    "ch": "attitudefranco",
-    "artists": "Avril Jensen",
-    "title": "La mer (feat. Simon Duchesne)"
   }
 ]
