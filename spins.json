@@ -1,5 +1,33 @@
 [
   {
+    "id": "62b0528a-2f02-8fef-2ca4-63f0f68456fe",
+    "ts": "2026-12-21T08:53:32.772Z",
+    "ch": "attitudefranco",
+    "artists": "Mitaine",
+    "title": "Béluga"
+  },
+  {
+    "id": "b7099ca2-10d3-74bf-77fd-8b2ef58786ec",
+    "ts": "2026-12-21T08:50:58.730Z",
+    "ch": "influencefranco",
+    "artists": "Samian & Loco Locass",
+    "title": "La paix des braves"
+  },
+  {
+    "id": "65f68fc7-69fd-b647-c542-019d473a7ef1",
+    "ts": "2026-12-21T08:50:02.779Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "9aa3cff7-e817-efbd-5a22-af02d700b327",
+    "ts": "2026-12-21T08:49:57.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Ca fait du bien (1978)"
+  },
+  {
     "id": "f542b8ab-6d51-1959-546a-bc66a4f0328b",
     "ts": "2026-12-21T08:47:17.199Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sophie Grenier",
     "title": "Fermer les yeux"
-  },
-  {
-    "id": "0b4938c8-a044-a502-fb6b-6007e2a7d060",
-    "ts": "2026-12-20T14:19:40.787Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "2bc8785c-8e42-19a2-fa05-8e8aef1505c7",
-    "ts": "2026-12-20T14:18:25.490Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Pour toi"
-  },
-  {
-    "id": "bf72cfbd-56a0-050b-f9a7-ee90c3eefe08",
-    "ts": "2026-12-20T14:16:43.307Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "9124951c-83cd-75a5-94b1-da1148a61b55",
-    "ts": "2026-12-20T14:16:19.280Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
