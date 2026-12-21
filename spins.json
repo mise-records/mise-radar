@@ -1,5 +1,26 @@
 [
   {
+    "id": "0e8e6cd6-0488-5853-8309-03d4cb46dec4",
+    "ts": "2026-12-21T17:58:09.228Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Le bon choix"
+  },
+  {
+    "id": "1b3b58e3-c17e-7ded-e26b-f85165941b5c",
+    "ts": "2026-12-21T17:56:31.053Z",
+    "ch": "attitudefranco",
+    "artists": "Animal Skin",
+    "title": "Chacals"
+  },
+  {
+    "id": "3972c5c7-6316-da2e-928c-b7cdc5f3b9e3",
+    "ts": "2026-12-21T17:55:56.644Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
     "id": "576b21f1-b163-ff3d-e1a2-b158f9cb1dec",
     "ts": "2026-12-21T17:54:53.515Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Corridor",
     "title": "Domino"
-  },
-  {
-    "id": "657a1ef4-3208-9c2b-9f90-cf3df282615d",
-    "ts": "2026-12-20T23:25:56.684Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "effdf995-4956-904f-ac7b-4cd58989f2c9",
-    "ts": "2026-12-20T23:24:15.194Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "0b387e70-448e-82fe-663a-bb2148b3e8a5",
-    "ts": "2026-12-20T23:23:52.094Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
   }
 ]
