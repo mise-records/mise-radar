@@ -1,5 +1,40 @@
 [
   {
+    "id": "e2e9ca46-7bbd-cc80-f785-f83dbef5c08d",
+    "ts": "2026-12-21T01:48:21.802Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Tornade"
+  },
+  {
+    "id": "55459d85-8de7-210a-3aba-362e0ebd1c85",
+    "ts": "2026-12-21T01:48:15.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
+    "id": "e7d72c17-ea60-7c0a-22fd-95add1d12905",
+    "ts": "2026-12-21T01:46:20.506Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "La vie, la mort"
+  },
+  {
+    "id": "00b99123-ca4c-2004-4d25-be57fab9a3cf",
+    "ts": "2026-12-21T01:45:45.253Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "bc5ed7f4-3272-f1f9-3b92-4b04bc853a85",
+    "ts": "2026-12-21T01:44:49.526Z",
+    "ch": "influencefranco",
+    "artists": "Sarah Justine",
+    "title": "Blanc et noir"
+  },
+  {
     "id": "0aacc196-b199-502b-32dd-d23642d774cb",
     "ts": "2026-12-21T01:44:13.105Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "7b44247c-a3ff-e0d3-823c-030e0fba518c",
-    "ts": "2026-12-20T07:16:12.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "7bfbc708-16d1-04f5-92e0-6a60517ad9a9",
-    "ts": "2026-12-20T07:16:09.198Z",
-    "ch": "influencefranco",
-    "artists": "3 Heures prod, Ya Cetidon, Shreez",
-    "title": "Ronneda"
-  },
-  {
-    "id": "4dcbd296-1828-b705-efa6-3385ccd90d9b",
-    "ts": "2026-12-20T07:14:22.894Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Yeux Rouges"
-  },
-  {
-    "id": "eb01dd16-6c39-8b58-5d1f-08d2d147fb36",
-    "ts": "2026-12-20T07:13:22.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "b7a9b555-da19-f6fe-1c8f-84af3c95e825",
-    "ts": "2026-12-20T07:12:26.557Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
   }
 ]
