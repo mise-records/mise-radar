@@ -1,5 +1,26 @@
 [
   {
+    "id": "1de66574-3c30-2c19-1e07-1fd55ada1d70",
+    "ts": "2026-12-21T04:08:12.056Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "2e102610-d93a-b6d7-2edc-0a6cf20afbaa",
+    "ts": "2026-12-21T04:07:19.512Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Maxou (1988)"
+  },
+  {
+    "id": "96f2c315-db1b-8865-57e6-9ebe9aa43c08",
+    "ts": "2026-12-21T04:06:05.900Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
     "id": "888bb24f-334a-273f-a061-fa68195008e7",
     "ts": "2026-12-21T04:03:38.599Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sir Pathétik",
     "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "7f26e6b2-37cf-7fb7-dd56-3abd8710f8ea",
-    "ts": "2026-12-20T09:35:01.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "86c759ea-e783-b884-7a74-6dadb7fff42f",
-    "ts": "2026-12-20T09:34:40.674Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "5aa8911a-759b-79b3-0bfa-cdd58d417c39",
-    "ts": "2026-12-20T09:34:04.425Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
