@@ -1,5 +1,47 @@
 [
   {
+    "id": "dde587f0-f732-9b66-bbab-8ac582123373",
+    "ts": "2026-12-21T10:43:49.674Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "e729d61f-cff1-cd71-9d29-e6de4fede79e",
+    "ts": "2026-12-21T10:43:13.196Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "acdf71f2-64fd-2f03-75bd-9f9dc97df4e3",
+    "ts": "2026-12-21T10:42:53.366Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "4570b4cb-aead-1a11-3163-5b3e2cef32ed",
+    "ts": "2026-12-21T10:41:11.798Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "251c069c-86f9-2149-6b63-d1d193af3154",
+    "ts": "2026-12-21T10:39:41.683Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Vivre avec celui qu'on aime (1987)"
+  },
+  {
+    "id": "2aae306d-7efb-080f-ab6b-8b0048036ebe",
+    "ts": "2026-12-21T10:39:35.993Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "0f0cb967-e1b1-a612-09d3-aa813e293d0b",
     "ts": "2026-12-21T10:37:53.885Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thierry Larose",
     "title": "Les Amants De Pompei"
-  },
-  {
-    "id": "ea948e5d-4453-7e42-bb4e-c0982005389a",
-    "ts": "2026-12-20T16:09:31.721Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
-  },
-  {
-    "id": "79942203-c518-5f7b-e4df-798e9035f832",
-    "ts": "2026-12-20T16:08:21.090Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "26f25106-f20e-41a1-35c6-394cae6c22d1",
-    "ts": "2026-12-20T16:07:26.177Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Quitter ton ile (1982)"
-  },
-  {
-    "id": "cb2c28b9-cfb4-547e-8145-90ba6a1b5f53",
-    "ts": "2026-12-20T16:06:53.235Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "5a9d3a12-7adc-cbbb-2903-7612303f0349",
-    "ts": "2026-12-20T16:04:25.237Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "06eb2a13-b55e-fc07-fb00-7ffba10de1d0",
-    "ts": "2026-12-20T16:04:22.648Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
   }
 ]
