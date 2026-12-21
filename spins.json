@@ -1,5 +1,40 @@
 [
   {
+    "id": "e9492427-6f26-b63a-ebef-b02ed522fb7c",
+    "ts": "2026-12-21T02:24:27.299Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "18e8ff6f-166b-ced3-22e8-cb8e3fa65adf",
+    "ts": "2026-12-21T02:24:26.934Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "73fd68a3-7b72-4534-0308-995cf21633e4",
+    "ts": "2026-12-21T02:22:35.501Z",
+    "ch": "influencefranco",
+    "artists": "Tristan Guay",
+    "title": "Prévu d'avance"
+  },
+  {
+    "id": "56d65f7a-34e3-5c78-ed04-3bf584e7d669",
+    "ts": "2026-12-21T02:21:36.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "0bb379aa-ab8a-448b-3141-3b81e0abef37",
+    "ts": "2026-12-21T02:21:17.732Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
     "id": "865538f3-dea9-60dd-c756-6dd40408e14d",
     "ts": "2026-12-21T02:20:07.732Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lou-adriane Cassidy",
     "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "1c4482df-0096-03e5-92ed-e554428bbbe7",
-    "ts": "2026-12-20T07:55:00.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "00bafe01-871f-926d-bb70-353c9da5d940",
-    "ts": "2026-12-20T07:54:56.704Z",
-    "ch": "attitudefranco",
-    "artists": "Jérôme 50",
-    "title": "Plainte de bruit"
-  },
-  {
-    "id": "b95dd168-8546-9ac3-bc28-0bbd431ecdfe",
-    "ts": "2026-12-20T07:54:18.677Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
-  },
-  {
-    "id": "e7e21ee6-502c-f8fc-530e-277cf5264c7c",
-    "ts": "2026-12-20T07:52:56.464Z",
-    "ch": "attitudefranco",
-    "artists": "Les Baronets",
-    "title": "Voila que revient le Pere Noel"
-  },
-  {
-    "id": "a3131a9b-656c-e2ae-e6a9-bffcbbf6c2c2",
-    "ts": "2026-12-20T07:51:44.460Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo & Shreez",
-    "title": "Chill?"
   }
 ]
