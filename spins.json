@@ -1,5 +1,40 @@
 [
   {
+    "id": "7987fe27-1a08-004a-100f-04da098e6793",
+    "ts": "2026-12-21T21:54:20.330Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "62babbc3-36af-7784-ff7a-500eaead2ded",
+    "ts": "2026-12-21T21:52:28.875Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "9a9c98c3-6af4-ea1c-0339-1b0b8e9565f6",
+    "ts": "2026-12-21T21:52:06.984Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "5b4cf613-032a-c151-5c90-53ea5858a185",
+    "ts": "2026-12-21T21:51:07.747Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "648f0cdd-7c66-b724-43fb-90d30cb4ae4f",
+    "ts": "2026-12-21T21:49:01.623Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
     "id": "9e4c7421-6ea7-9108-ea92-85e68671040f",
     "ts": "2026-12-21T21:48:18.758Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "RORI",
     "title": "La Verité"
-  },
-  {
-    "id": "2baec1b5-000b-5c2e-c3c1-6c59e5fb1a6f",
-    "ts": "2026-12-21T03:28:17.362Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Mistral Gagnant (1985)"
-  },
-  {
-    "id": "e9c85653-cd43-6c16-bdcb-bffceddf81f5",
-    "ts": "2026-12-21T03:27:14.304Z",
-    "ch": "influencefranco",
-    "artists": "Original Gros Bonnet",
-    "title": "Glace noire"
-  },
-  {
-    "id": "3e3ad123-3730-079e-1373-36e2d4a2128b",
-    "ts": "2026-12-21T03:25:13.767Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Thomas",
-    "title": "PARATONNERRE"
-  },
-  {
-    "id": "eb3156eb-aa1d-0cbb-2e14-cd62906a5f3f",
-    "ts": "2026-12-21T03:24:18.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "e89fd97b-b9d1-3890-03bb-adc64a77ad75",
-    "ts": "2026-12-21T03:24:11.669Z",
-    "ch": "influencefranco",
-    "artists": "Jamcrew",
-    "title": "Kraken"
   }
 ]
