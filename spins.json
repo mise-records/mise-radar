@@ -1,5 +1,47 @@
 [
   {
+    "id": "8078c1d0-fad2-4d4b-2c27-e0967abf41e3",
+    "ts": "2026-12-21T04:18:58.967Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
+  },
+  {
+    "id": "860cdd9a-dca3-d923-bef9-b1bcf178c82b",
+    "ts": "2026-12-21T04:17:57.620Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "16b136ad-152c-7594-f32e-a974bb931f4d",
+    "ts": "2026-12-21T04:17:29.930Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "80bad1da-2420-a78a-309d-fee250db861e",
+    "ts": "2026-12-21T04:15:32.343Z",
+    "ch": "influencefranco",
+    "artists": "Sensei H",
+    "title": "L'amour du troisieme couplet"
+  },
+  {
+    "id": "99882fb5-0dd4-bf6b-3ea1-a01cb69b85c9",
+    "ts": "2026-12-21T04:14:48.883Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur, Olivier Langevin, François Lafontaine",
+    "title": "Tout Recommence"
+  },
+  {
+    "id": "f3c57336-cfa1-d5c7-693f-e7b4ecd40775",
+    "ts": "2026-12-21T04:14:34.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
     "id": "45340d5c-3ada-65ee-6df9-d6367e352f86",
     "ts": "2026-12-21T04:13:04.106Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Burna Boy & Stromae",
     "title": "Pardon"
-  },
-  {
-    "id": "eb05e620-8b45-370e-d9bc-1479542c8dd4",
-    "ts": "2026-12-20T09:46:22.276Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "a61b99aa-231a-2225-e5ef-9cb6f09fdd80",
-    "ts": "2026-12-20T09:45:41.345Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "0526c9ef-f0a3-b70e-5a0a-fe8d36ee4e69",
-    "ts": "2026-12-20T09:44:43.207Z",
-    "ch": "influencefranco",
-    "artists": "Souldia",
-    "title": "Vilain"
-  },
-  {
-    "id": "84cb1ea7-3e59-ac6e-39ba-3928022e8902",
-    "ts": "2026-12-20T09:43:04.528Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "3ecbd6c3-850a-bf11-d8ca-555f54d5c909",
-    "ts": "2026-12-20T09:41:54.184Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "b410d9e2-ff98-41bd-3fb5-fd014b06ee1f",
-    "ts": "2026-12-20T09:40:32.993Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
   }
 ]
