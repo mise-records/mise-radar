@@ -1,5 +1,47 @@
 [
   {
+    "id": "08e6a6c7-cfcf-588c-c3c3-510d489bb79c",
+    "ts": "2026-12-21T04:49:36.022Z",
+    "ch": "attitudefranco",
+    "artists": "Nushu",
+    "title": "J'ai des opinions arretees..."
+  },
+  {
+    "id": "be4cb89c-70b9-680b-73c1-29dc5b6a42fd",
+    "ts": "2026-12-21T04:49:18.083Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Zafèyayo"
+  },
+  {
+    "id": "b8a80130-070c-4645-c7bc-831f21bc4a0c",
+    "ts": "2026-12-21T04:49:03.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "07472352-ef05-f1b7-ea41-82bac6159a20",
+    "ts": "2026-12-21T04:46:57.396Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Ah ouin (2016)"
+  },
+  {
+    "id": "5b56f44b-9bbf-de6e-6a6f-c18802b97f42",
+    "ts": "2026-12-21T04:46:19.697Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "542aa1c3-dc59-4ae0-3628-19ed973340f9",
+    "ts": "2026-12-21T04:45:59.021Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
     "id": "c9bd90a5-0a28-8af9-a1f4-7dcc2c4472ae",
     "ts": "2026-12-21T04:42:56.115Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Evelyne Brochu",
     "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "3eee27db-1c25-fb1d-5a78-dc578b04cc32",
-    "ts": "2026-12-20T10:17:52.146Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "142a596b-3ebf-48c8-4323-fd1349315ad8",
-    "ts": "2026-12-20T10:15:38.740Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "29386288-003f-a567-b334-dab0a0b6fae7",
-    "ts": "2026-12-20T10:14:43.131Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "b090f681-a7a2-6f0f-5faa-ff4008bc317d",
-    "ts": "2026-12-20T10:14:25.485Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "483ce825-dd51-51f5-baac-63dcb599893e",
-    "ts": "2026-12-20T10:12:13.135Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "3445debf-b00e-bcb0-3c54-b06a494aac89",
-    "ts": "2026-12-20T10:10:57.541Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Telephone a telephone (1978)"
   }
 ]
