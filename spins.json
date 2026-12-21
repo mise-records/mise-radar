@@ -1,5 +1,33 @@
 [
   {
+    "id": "ffe9004b-e401-8e99-8801-92fb7423d564",
+    "ts": "2026-12-21T16:33:24.709Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Clio",
+    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
+  },
+  {
+    "id": "6c5adf27-bc4a-fe40-195a-38ca9689c12a",
+    "ts": "2026-12-21T16:31:50.550Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "94cecd6a-9831-af6e-e0c5-c58158cf5d76",
+    "ts": "2026-12-21T16:30:37.969Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "154ed7f1-4566-7861-7ba5-b82aaa34e797",
+    "ts": "2026-12-21T16:29:49.588Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
     "id": "1a3b69d5-1a89-a1dd-2a38-9c427354d7fa",
     "ts": "2026-12-21T16:27:44.434Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Claire Pelletier",
     "title": "Ca Bergers"
-  },
-  {
-    "id": "4d72cc37-f6cb-6304-c122-a8ef09cfce9e",
-    "ts": "2026-12-20T22:02:38.450Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "540198e5-3c54-3b03-049a-78c28487ada4",
-    "ts": "2026-12-20T22:01:00.478Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "7dbb69fb-880f-bb29-18f9-63c6724430f5",
-    "ts": "2026-12-20T21:59:56.309Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "48e9e661-e42a-8896-8024-0f31cc6e2e51",
-    "ts": "2026-12-20T21:59:36.295Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
   }
 ]
