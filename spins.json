@@ -1,5 +1,47 @@
 [
   {
+    "id": "3b9b32f9-407a-5d48-52d6-db8b94953c2a",
+    "ts": "2026-12-21T18:29:28.962Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "da9be08d-d125-1fc7-8f6c-b2b875bc82e4",
+    "ts": "2026-12-21T18:28:24.486Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scøtt",
+    "title": "Buzzé"
+  },
+  {
+    "id": "e17460e1-33a0-a7e8-cae5-5b76f8c7c40e",
+    "ts": "2026-12-21T18:27:08.232Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "5e57cb62-bb20-a528-9d1b-25fac9c5304f",
+    "ts": "2026-12-21T18:26:11.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "b75a705b-df16-5fbf-41fc-25027d06b8ec",
+    "ts": "2026-12-21T18:25:03.423Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "aeb980c8-02e2-a7c5-cccc-1fb3d6058921",
+    "ts": "2026-12-21T18:23:53.478Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
     "id": "965b7f46-e8a8-235b-dbb3-c7d5debe247e",
     "ts": "2026-12-21T18:22:50.113Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "a22f6a06-445a-7afc-69b8-e854e7e1e4a2",
-    "ts": "2026-12-20T23:56:41.705Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "de8ef666-6a27-0b9f-16d0-d508d6d108a6",
-    "ts": "2026-12-20T23:54:56.192Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Rouler en août"
-  },
-  {
-    "id": "21e07da0-e82d-3421-4652-c8bfb76a8454",
-    "ts": "2026-12-20T23:54:06.372Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Rome"
-  },
-  {
-    "id": "68d9b2b5-eaa4-c918-8b2d-c2e437d468f7",
-    "ts": "2026-12-20T23:53:53.098Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "820658b0-cba0-0fdd-dcf3-e85a26082f49",
-    "ts": "2026-12-20T23:51:48.083Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "8a1dcbd7-9b99-b4f1-3de5-8c21d7d4085f",
-    "ts": "2026-12-20T23:51:39.858Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
   }
 ]
