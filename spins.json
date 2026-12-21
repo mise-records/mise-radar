@@ -1,5 +1,47 @@
 [
   {
+    "id": "d73b0482-0a64-47d9-13a2-a6cbefdfd4ac",
+    "ts": "2026-12-21T11:04:22.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Michel",
+    "title": "Soleil Soleil (1982)"
+  },
+  {
+    "id": "02c59a2b-0f41-ffbd-05c4-a1ea1d85c575",
+    "ts": "2026-12-21T11:03:16.807Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "High On Life"
+  },
+  {
+    "id": "9b61fe22-3a1b-8246-d5bd-8246eadebaaa",
+    "ts": "2026-12-21T11:03:05.927Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "6808a045-c828-0c20-7bcb-e05d01ab1c75",
+    "ts": "2026-12-21T11:02:12.203Z",
+    "ch": "influencefranco",
+    "artists": "@siriusxmfranco, @mariemeqc",
+    "title": "Joyeuses fetes avec Marieme"
+  },
+  {
+    "id": "742eb7c0-7378-faef-7487-3de5289bf5ce",
+    "ts": "2026-12-21T11:00:17.352Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "d95c9770-bc96-e463-87e3-c4820b17916e",
+    "ts": "2026-12-21T10:59:37.065Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
     "id": "23d2f06f-ee78-02b4-690e-dcfbf647a87e",
     "ts": "2026-12-21T10:58:48.349Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Romance"
-  },
-  {
-    "id": "79899aad-bfbb-65dc-9e8e-8345a0aa0b91",
-    "ts": "2026-12-20T16:31:50.643Z",
-    "ch": "attitudefranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "54d53ba8-78fb-b6e7-f08d-80be90db132f",
-    "ts": "2026-12-20T16:30:02.087Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Piaf chanterait du rock (1989)"
-  },
-  {
-    "id": "39ffabdb-c7b3-cf87-f680-85de3fdf6f07",
-    "ts": "2026-12-20T16:29:38.010Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "9ea543fc-f63f-bb18-65ef-cc147d0cd454",
-    "ts": "2026-12-20T16:27:56.402Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Camping Ste-Germaine (2004)"
-  },
-  {
-    "id": "3462c67e-35b5-4d7c-332c-cadebf06bc40",
-    "ts": "2026-12-20T16:27:14.720Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "351c7e3a-f6e3-7325-a528-57341098fb5c",
-    "ts": "2026-12-20T16:25:58.090Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
   }
 ]
