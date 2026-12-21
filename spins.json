@@ -1,5 +1,47 @@
 [
   {
+    "id": "b91e40e2-8ddf-512f-8298-bafe2a7055e4",
+    "ts": "2026-12-21T10:04:39.707Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "54de88bc-4688-1a45-60c9-ec73702b4758",
+    "ts": "2026-12-21T10:03:31.209Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "113b24a3-0bf5-c0ff-4ff4-265a9bac771d",
+    "ts": "2026-12-21T10:03:03.239Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Cote passager (feat. Souldia)"
+  },
+  {
+    "id": "0fac4688-fd1b-af57-263c-1e5d573c6cde",
+    "ts": "2026-12-21T10:01:44.436Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "acf7c284-2b1a-eb7f-6e6a-dd7d704d93a8",
+    "ts": "2026-12-21T10:00:20.671Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "af4e3022-a389-d32b-1dc5-f62f9994c47b",
+    "ts": "2026-12-21T09:59:21.301Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
     "id": "83f9073c-7817-f695-df0c-824969efca44",
     "ts": "2026-12-21T09:57:40.205Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jeanne Côté",
     "title": "Nos routes pleines de branches"
-  },
-  {
-    "id": "06d7c8fc-59ac-f932-b2e6-316204c401c6",
-    "ts": "2026-12-20T15:28:16.029Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Cauchemar (1995)"
-  },
-  {
-    "id": "c59a5691-249e-05d6-c5b2-a36befee8154",
-    "ts": "2026-12-20T15:27:57.880Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "70eecb6c-c58d-565a-551a-4f8a33b7993c",
-    "ts": "2026-12-20T15:26:26.125Z",
-    "ch": "attitudefranco",
-    "artists": "Caelin Rivers",
-    "title": "si j'avais les mots"
-  },
-  {
-    "id": "a7c859c4-672d-da4f-0e76-bc225e84b9ea",
-    "ts": "2026-12-20T15:25:28.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "5600a272-915b-eb47-8fe3-6d0576d59703",
-    "ts": "2026-12-20T15:24:51.617Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "505c9b77-04a9-beaa-9288-e9afb148dfd1",
-    "ts": "2026-12-20T15:23:01.271Z",
-    "ch": "attitudefranco",
-    "artists": "Carla Chanelle",
-    "title": "26.06"
   }
 ]
