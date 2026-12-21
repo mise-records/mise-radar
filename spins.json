@@ -1,5 +1,26 @@
 [
   {
+    "id": "1a3b69d5-1a89-a1dd-2a38-9c427354d7fa",
+    "ts": "2026-12-21T16:27:44.434Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "ab7204cf-ddae-382e-b89c-9315c0c4433e",
+    "ts": "2026-12-21T16:26:37.995Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "30c1b20d-9a20-4aed-c8d6-de595178bda2",
+    "ts": "2026-12-21T16:26:30.125Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
     "id": "92259999-9b93-57a2-5fc5-81ffa4ec89ea",
     "ts": "2026-12-21T16:23:23.331Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "de1bb446-e8f8-7053-a654-a16aa4c5a1b9",
-    "ts": "2026-12-20T21:57:40.034Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "17a2f02e-1db4-6356-b8bb-471c27e68373",
-    "ts": "2026-12-20T21:56:46.835Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "75265fd1-ba7b-7fe4-7300-e74d0eba1beb",
-    "ts": "2026-12-20T21:55:53.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Te quitter (2001)"
   }
 ]
