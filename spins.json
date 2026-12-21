@@ -1,5 +1,61 @@
 [
   {
+    "id": "be18b572-14f8-8250-ecfb-a2bf8e0b39d4",
+    "ts": "2026-12-21T12:04:50.539Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Doudou"
+  },
+  {
+    "id": "ddccccdb-5bbf-8896-1835-f0997eb3fd37",
+    "ts": "2026-12-21T12:04:01.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "4e21434b-c849-3c74-5737-991d2edbc4c9",
+    "ts": "2026-12-21T12:03:22.871Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "e8b17ab3-09b9-2bcb-52a5-fdc11fb768d4",
+    "ts": "2026-12-21T12:01:32.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "0dc6c5a4-a559-7dde-c4d7-0c6c3c40106d",
+    "ts": "2026-12-21T12:01:08.237Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "74e6249b-81b1-a794-bdcd-f1e2934004ae",
+    "ts": "2026-12-21T12:00:52.544Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "1bc17df1-9205-a214-279b-9c4b815c0d08",
+    "ts": "2026-12-21T11:59:55.193Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "991a27b6-8e22-fd07-1668-196ac8ca8973",
+    "ts": "2026-12-21T11:59:36.939Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "6a037288-7ed9-4929-3cea-ce6ad759115f",
     "ts": "2026-12-21T11:58:53.426Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Après Tout",
     "title": "On fera briller le ciel"
-  },
-  {
-    "id": "087d5619-560b-0ab3-b22d-f5649e99b21c",
-    "ts": "2026-12-20T17:31:18.310Z",
-    "ch": "attitudefranco",
-    "artists": "Les Charbonniers de l'Enfer",
-    "title": "La pointe du jour"
-  },
-  {
-    "id": "e8c39f46-4df0-ee17-0dfa-9c9ac78cbb7f",
-    "ts": "2026-12-20T17:31:12.178Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Pres de toi (2009)"
-  },
-  {
-    "id": "0d17827d-8de7-56b0-405f-db61818a2717",
-    "ts": "2026-12-20T17:29:41.159Z",
-    "ch": "influencefranco",
-    "artists": "Marlow",
-    "title": "Trappe à Rats"
-  },
-  {
-    "id": "7eb3da7f-1524-2406-0b39-e6ac1a6c9d47",
-    "ts": "2026-12-20T17:28:38.584Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "bbe30067-3fb0-2e6e-6102-dd4244c608f2",
-    "ts": "2026-12-20T17:28:23.912Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "f86eec67-1d6c-ef2c-d011-8f093742037f",
-    "ts": "2026-12-20T17:27:02.622Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "b78a88b3-2b5d-6be1-2a2f-cf77a90ddf83",
-    "ts": "2026-12-20T17:25:46.737Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "f86c33b4-f596-7636-5ccf-0f726eef9f05",
-    "ts": "2026-12-20T17:25:34.765Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Plattsburgh Drive-In Blues (1969)"
   }
 ]
