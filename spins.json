@@ -1,5 +1,26 @@
 [
   {
+    "id": "0f0cb967-e1b1-a612-09d3-aa813e293d0b",
+    "ts": "2026-12-21T10:37:53.885Z",
+    "ch": "influencefranco",
+    "artists": "Bigflo et Oli",
+    "title": "Karma"
+  },
+  {
+    "id": "9d508789-19a8-41e9-8adc-e53992816134",
+    "ts": "2026-12-21T10:36:57.955Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "da99b764-0c6a-9458-f182-0b77ea9d743d",
+    "ts": "2026-12-21T10:35:53.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "97a49b10-e3fe-9409-7936-9d0b3620fee6",
     "ts": "2026-12-21T10:34:41.281Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TJ DTS",
     "title": "BORA BORA"
-  },
-  {
-    "id": "d151be6c-d0ad-8fda-9202-b39b2176e440",
-    "ts": "2026-12-20T16:04:18.952Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "aa58b2db-dae6-441a-437f-5ec30e258923",
-    "ts": "2026-12-20T16:02:14.368Z",
-    "ch": "influencefranco",
-    "artists": "Kingdom Street",
-    "title": "Pour Noel"
-  },
-  {
-    "id": "1d61a95a-7b28-e107-ed70-0fd0d59fbd04",
-    "ts": "2026-12-20T16:00:10.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
   }
 ]
