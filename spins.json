@@ -1,5 +1,33 @@
 [
   {
+    "id": "45340d5c-3ada-65ee-6df9-d6367e352f86",
+    "ts": "2026-12-21T04:13:04.106Z",
+    "ch": "influencefranco",
+    "artists": "A.M.IOR",
+    "title": "Something"
+  },
+  {
+    "id": "70e65c0f-aff6-1877-feda-4d72170c1a36",
+    "ts": "2026-12-21T04:11:50.387Z",
+    "ch": "attitudefranco",
+    "artists": "Mat Vezio",
+    "title": "A l'avenir"
+  },
+  {
+    "id": "e30be2f3-78f2-349d-e95d-f2cf519257ef",
+    "ts": "2026-12-21T04:10:57.484Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
+    "id": "4255f04f-b2b9-1a04-dea2-d4dcbd12db13",
+    "ts": "2026-12-21T04:09:30.513Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Pourquoi"
+  },
+  {
     "id": "1de66574-3c30-2c19-1e07-1fd55ada1d70",
     "ts": "2026-12-21T04:08:12.056Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de Pirate",
     "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "cf58ade9-c991-13dc-66b9-da4138a022f9",
-    "ts": "2026-12-20T09:39:40.449Z",
-    "ch": "attitudefranco",
-    "artists": "Le Reve du Diable",
-    "title": "La famille Latour"
-  },
-  {
-    "id": "3dbb47fb-4673-324b-90b0-e7caac0c1e93",
-    "ts": "2026-12-20T09:38:07.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "8e299bb2-f60d-3fa2-50b5-0fdc716aa04e",
-    "ts": "2026-12-20T09:36:57.364Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "24c18389-5c03-214b-2872-961198001d55",
-    "ts": "2026-12-20T09:36:43.347Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
   }
 ]
