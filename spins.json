@@ -1,5 +1,33 @@
 [
   {
+    "id": "b56cabf5-13a2-ae7a-0cbf-2cd2df50270c",
+    "ts": "2026-12-21T09:48:53.824Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "e01395cc-1633-1181-c039-d5cb760a9d02",
+    "ts": "2026-12-21T09:48:34.462Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Je cours plus vite que toi"
+  },
+  {
+    "id": "b0093c9a-18cc-81f3-19f5-1dd97347ea0a",
+    "ts": "2026-12-21T09:47:33.547Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "6c57c069-1835-0ccf-ec25-cc0cc7e96c5a",
+    "ts": "2026-12-21T09:46:19.183Z",
+    "ch": "influencefranco",
+    "artists": "Hansom Eli",
+    "title": "Oumamie"
+  },
+  {
     "id": "620fe6ab-79b5-39a1-3a2c-07e462d29377",
     "ts": "2026-12-21T09:44:08.348Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Celine Dion",
     "title": "Je danse dans ma tete (1991)"
-  },
-  {
-    "id": "513265de-2bba-0412-38ee-1906fba6073c",
-    "ts": "2026-12-20T15:12:39.509Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Noir Eden"
-  },
-  {
-    "id": "aa0baca7-3937-5a08-2c67-9662cffcbf8e",
-    "ts": "2026-12-20T15:11:52.129Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "f19b2d0e-bbbd-e76c-1460-b269387cafe4",
-    "ts": "2026-12-20T15:11:05.930Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
-  },
-  {
-    "id": "745998b7-19cd-941f-a4cf-1150f45d9436",
-    "ts": "2026-12-20T15:09:05.317Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
   }
 ]
