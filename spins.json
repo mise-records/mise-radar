@@ -1,5 +1,40 @@
 [
   {
+    "id": "67313b87-21d7-db68-750f-8c10a516091b",
+    "ts": "2026-12-21T07:23:54.607Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "eef937ea-f26c-4310-e2c8-dac8580933e0",
+    "ts": "2026-12-21T07:23:43.949Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
+    "id": "851de3b8-6a1e-0914-ec58-08d4b71cc62a",
+    "ts": "2026-12-21T07:23:21.317Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "769b636c-6507-9ddb-ceff-c1a89799f337",
+    "ts": "2026-12-21T07:21:36.580Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
+    "id": "65feb5b1-e540-7ed0-4d43-970bd893551d",
+    "ts": "2026-12-21T07:21:02.431Z",
+    "ch": "attitudefranco",
+    "artists": "Aliocha Schneider",
+    "title": "Julia"
+  },
+  {
     "id": "66a3a7cc-46e1-3244-f88b-a175b96ca7c9",
     "ts": "2026-12-21T07:19:17.106Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "62aaa05a-2041-c9e2-da27-c74cfe3aa782",
-    "ts": "2026-12-20T12:54:26.259Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "7d49c58d-913a-6812-275d-a3675dc8a6ea",
-    "ts": "2026-12-20T12:51:57.395Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe B",
-    "title": "Ovni"
-  },
-  {
-    "id": "60f96143-ac09-035a-1209-e29f611a9eab",
-    "ts": "2026-12-20T12:51:43.236Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "a0ff5c3c-fc44-775b-0bd7-9d3501b8fc36",
-    "ts": "2026-12-20T12:51:12.896Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "49e7ae3f-231c-682e-564c-6a5c86a30de3",
-    "ts": "2026-12-20T12:48:27.711Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "J'irai ou tu iras (1995)"
   }
 ]
