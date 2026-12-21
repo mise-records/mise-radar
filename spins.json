@@ -1,5 +1,40 @@
 [
   {
+    "id": "bce8baaa-276f-3e64-88aa-e1b554485692",
+    "ts": "2026-12-21T15:19:41.274Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Schembri",
+    "title": "Elle danse"
+  },
+  {
+    "id": "aeedf54d-dff5-f9fe-5631-7af50373363f",
+    "ts": "2026-12-21T15:19:40.889Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "637ae13b-9f54-1810-7ce0-d39ceca4b85a",
+    "ts": "2026-12-21T15:17:56.434Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "cf52d47c-7b10-4323-f443-686883bd7a35",
+    "ts": "2026-12-21T15:17:12.591Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "4dd7b663-70d2-8998-8774-056f7a8388ef",
+    "ts": "2026-12-21T15:15:52.942Z",
+    "ch": "attitudefranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Nous apres nous"
+  },
+  {
     "id": "b3e502f9-940c-35ef-84f0-544878b495cb",
     "ts": "2026-12-21T15:13:44.230Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Bottine Souriante",
     "title": "Trinque l'amourette"
-  },
-  {
-    "id": "18b08736-ee34-28b7-a921-a325a1be24b9",
-    "ts": "2026-12-20T20:46:05.744Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "72a80ef5-57e5-5594-7a85-ea59b631b599",
-    "ts": "2026-12-20T20:45:01.559Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "feee3ae7-b2ca-ab2c-c3ca-020fd326640c",
-    "ts": "2026-12-20T20:44:05.151Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "9ff15cc0-e48f-23b5-86de-80f4d3723bc7",
-    "ts": "2026-12-20T20:43:23.937Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "3e8dea92-7db9-32b1-1b84-5daadfc7e61a",
-    "ts": "2026-12-20T20:41:48.666Z",
-    "ch": "influencefranco",
-    "artists": "Xela Edna",
-    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
   }
 ]
