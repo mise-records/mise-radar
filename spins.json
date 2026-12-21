@@ -1,5 +1,26 @@
 [
   {
+    "id": "10e34434-a340-1b86-67ca-0b4521527ab8",
+    "ts": "2026-12-21T01:57:15.987Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Carpentier",
+    "title": "Cheri"
+  },
+  {
+    "id": "9e830e43-0b83-1e21-3961-97f7d544d9fc",
+    "ts": "2026-12-21T01:57:06.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "4b5247f9-336c-1d1d-0d66-a2eafd9364d4",
+    "ts": "2026-12-21T01:56:02.698Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
     "id": "cfc32625-228a-facd-3f9d-401f1bafbbad",
     "ts": "2026-12-21T01:54:03.563Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Pi si o moins (1998)"
-  },
-  {
-    "id": "5384fd23-066a-8a09-ef68-9dcbb7a72312",
-    "ts": "2026-12-20T07:26:51.573Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "7d516418-4c16-5577-6cd0-fc55dc7e7047",
-    "ts": "2026-12-20T07:26:22.358Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "a5ab8465-e780-7ede-4b96-94439879cb58",
-    "ts": "2026-12-20T07:23:52.182Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Correct"
   }
 ]
