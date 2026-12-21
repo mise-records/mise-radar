@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8d70d06-6313-5cd7-5739-e3ff973533fb",
+    "ts": "2026-12-21T06:23:52.216Z",
+    "ch": "lestubesfranco",
+    "artists": "Claire Lepage",
+    "title": "L'amour est la (1970)"
+  },
+  {
+    "id": "00344b08-192f-27a7-93df-ef6727aa7230",
+    "ts": "2026-12-21T06:23:38.204Z",
+    "ch": "attitudefranco",
+    "artists": "Rose Fargo",
+    "title": "Willy Wonka"
+  },
+  {
+    "id": "17677774-7b96-3240-60a2-838d3a8f2119",
+    "ts": "2026-12-21T06:23:03.121Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay, Marvin & The Shynerz",
+    "title": "Ba ba bakshot"
+  },
+  {
+    "id": "d55fc895-0421-a8bf-62da-402a3b2b3d77",
+    "ts": "2026-12-21T06:20:06.442Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
     "id": "26b06b44-ec66-212e-54da-9da04f8c0fbd",
     "ts": "2026-12-21T06:19:25.378Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "La nuit est a nous"
-  },
-  {
-    "id": "639e17bd-a2f2-0318-3adb-4f6756680eb6",
-    "ts": "2026-12-20T11:53:26.983Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Niquay",
-    "title": "Nicto Kicko"
-  },
-  {
-    "id": "de3a9a65-7f95-cb5e-7a13-20061fee1fe6",
-    "ts": "2026-12-20T11:52:01.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "c7a2fd12-3ca4-a1e7-81e0-ac8b51e88081",
-    "ts": "2026-12-20T11:51:23.886Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "75c8c1a8-299c-0a10-e0bc-6ff11bf328a5",
-    "ts": "2026-12-20T11:51:06.555Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "Le mauvais temps"
   }
 ]
