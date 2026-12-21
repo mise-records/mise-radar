@@ -1,5 +1,40 @@
 [
   {
+    "id": "e7df8ba3-a0d3-777c-f10a-88cbbc3ad87b",
+    "ts": "2026-12-21T20:24:13.571Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "48736b26-8bb5-c667-6535-ca5e6f03f985",
+    "ts": "2026-12-21T20:23:45.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "879802c2-4c4d-14da-8c59-5f28fbd3f3f9",
+    "ts": "2026-12-21T20:22:02.629Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "163bc695-3ba4-88ee-11a7-442040177aaa",
+    "ts": "2026-12-21T20:21:05.107Z",
+    "ch": "influencefranco",
+    "artists": "jgamalielz, Greezy",
+    "title": "Vaisseau"
+  },
+  {
+    "id": "d06b3417-024c-e26b-5691-a6760deddfbd",
+    "ts": "2026-12-21T20:20:22.317Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
     "id": "77bd3d4d-092d-d701-9738-b30474fad5a2",
     "ts": "2026-12-21T20:17:52.060Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Valerie Carpentier",
     "title": "Cheri"
-  },
-  {
-    "id": "9e830e43-0b83-1e21-3961-97f7d544d9fc",
-    "ts": "2026-12-21T01:57:06.347Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "4b5247f9-336c-1d1d-0d66-a2eafd9364d4",
-    "ts": "2026-12-21T01:56:02.698Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "cfc32625-228a-facd-3f9d-401f1bafbbad",
-    "ts": "2026-12-21T01:54:03.563Z",
-    "ch": "influencefranco",
-    "artists": "DVinyle",
-    "title": "Liasses Roses"
-  },
-  {
-    "id": "6df661d4-ffb7-34c9-7d81-4c80727a7970",
-    "ts": "2026-12-21T01:52:36.459Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "ec34304d-1f84-c1dd-1654-8076acd5a9c6",
-    "ts": "2026-12-21T01:52:35.484Z",
-    "ch": "attitudefranco",
-    "artists": "Quétiapine",
-    "title": "Parcelles"
   }
 ]
