@@ -1,5 +1,40 @@
 [
   {
+    "id": "1fc17eed-74b3-81c1-f8d4-4577bacf4279",
+    "ts": "2026-12-21T00:20:07.629Z",
+    "ch": "influencefranco",
+    "artists": "Angele & Justice",
+    "title": "What You Want"
+  },
+  {
+    "id": "f758c0d0-a4c1-cd1f-107d-4312a72449bb",
+    "ts": "2026-12-21T00:18:56.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "8bd89b4c-bbf2-f164-ebe0-c972e59dcfb3",
+    "ts": "2026-12-21T00:17:37.393Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "acddb23c-831c-4e96-f4d0-7ebcaea9f02a",
+    "ts": "2026-12-21T00:15:52.029Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Fantome"
+  },
+  {
+    "id": "e1257762-71db-2e01-2b3f-af806549bad1",
+    "ts": "2026-12-21T00:15:16.484Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
     "id": "70f0fdc1-76e5-2fa8-5e0d-e3d76d43b3d6",
     "ts": "2026-12-21T00:13:03.844Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grimskunk",
     "title": "Parfait perdant"
-  },
-  {
-    "id": "92bb78af-2e36-3d4d-5aa8-cd576ea2a6e4",
-    "ts": "2026-12-20T05:45:58.943Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Juste comme ca"
-  },
-  {
-    "id": "4860ab0f-7d6a-a58c-7501-2ed14b015795",
-    "ts": "2026-12-20T05:45:23.983Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "10644b21-0f13-8361-7abd-3d363d4bf0e7",
-    "ts": "2026-12-20T05:45:05.131Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "8655e8bf-3ed0-4c6f-c2db-54509c8ad9e4",
-    "ts": "2026-12-20T05:42:49.286Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "f406b5e7-135e-74c3-89a0-0289da2a1ad9",
-    "ts": "2026-12-20T05:42:45.119Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Appelby",
-    "title": "Immobile"
   }
 ]
