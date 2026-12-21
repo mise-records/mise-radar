@@ -1,5 +1,47 @@
 [
   {
+    "id": "48a358c2-af19-4832-5878-2b2d38d790da",
+    "ts": "2026-12-21T15:00:01.070Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "40347aa7-b068-754f-445e-4f128329a4fa",
+    "ts": "2026-12-21T14:59:59.764Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "7731d41e-224c-953d-0df0-5f87101e48f0",
+    "ts": "2026-12-21T14:59:42.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "88aa217d-2598-7534-b8cc-6e41f31cfef8",
+    "ts": "2026-12-21T14:57:09.465Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "00810db4-07a1-ae45-9534-4d80c29a7ea5",
+    "ts": "2026-12-21T14:57:07.285Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Kaleidoscope"
+  },
+  {
+    "id": "8fa19029-7ce7-f962-d244-0a04c0689e80",
+    "ts": "2026-12-21T14:55:20.771Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
     "id": "6e4f4b21-7830-5ff6-33f1-76db59da9042",
     "ts": "2026-12-21T14:52:15.569Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom",
     "title": "Piscine (2014)"
-  },
-  {
-    "id": "2d97f85e-2053-108f-03ff-81ddc0c0b6c7",
-    "ts": "2026-12-20T20:24:32.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "04eeafea-0559-750d-b38e-866dd58614ad",
-    "ts": "2026-12-20T20:23:29.913Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "88437b13-e535-1ef1-4085-1d855bbf6b92",
-    "ts": "2026-12-20T20:23:22.299Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "9c9fd123-0227-dd09-b9a6-0dd282a27917",
-    "ts": "2026-12-20T20:20:42.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "52b0dadc-bc76-6e28-71bb-a1ea475363a3",
-    "ts": "2026-12-20T20:20:29.788Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Dufresne",
-    "title": "Rien"
-  },
-  {
-    "id": "593cc573-ccbc-beca-4ed9-74e4c11d738a",
-    "ts": "2026-12-20T20:19:40.048Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
   }
 ]
