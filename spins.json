@@ -1,5 +1,40 @@
 [
   {
+    "id": "edaa3b4f-83b7-0382-8568-db3b4894c827",
+    "ts": "2026-12-21T05:23:17.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "39a1bc79-072a-38b9-3caa-33e9952bea92",
+    "ts": "2026-12-21T05:23:03.519Z",
+    "ch": "attitudefranco",
+    "artists": "Arseniq33",
+    "title": "Laâsskaoul Kashvaa!"
+  },
+  {
+    "id": "76ccc433-372c-ca71-7512-f8be006bd899",
+    "ts": "2026-12-21T05:21:00.933Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "c3035616-5502-a6fb-7348-a9123a63b513",
+    "ts": "2026-12-21T05:19:54.763Z",
+    "ch": "attitudefranco",
+    "artists": "Victime",
+    "title": "Fatigue"
+  },
+  {
+    "id": "544d2756-5571-cbf7-cbf3-1cff54f4c176",
+    "ts": "2026-12-21T05:19:45.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
     "id": "cad93a07-03cb-b3ea-0189-0d3d18fd1b61",
     "ts": "2026-12-21T05:18:06.877Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dead Obies",
     "title": "Doo Wop"
-  },
-  {
-    "id": "3047ce3f-bd04-30a1-2970-a35490508946",
-    "ts": "2026-12-20T10:51:30.771Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "d66b2242-f589-4553-89d5-f14ea1a0c598",
-    "ts": "2026-12-20T10:50:17.666Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "066df62f-0200-fe5e-80ca-85b7ef0ad291",
-    "ts": "2026-12-20T10:48:19.979Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "f864e0ac-6970-8858-e6b2-ac0a65cad0bc",
-    "ts": "2026-12-20T10:48:00.383Z",
-    "ch": "attitudefranco",
-    "artists": "oui merci",
-    "title": "Sans moi"
-  },
-  {
-    "id": "0dc9b7ab-752d-707d-d30f-015e45c0f3ff",
-    "ts": "2026-12-20T10:47:42.959Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
   }
 ]
