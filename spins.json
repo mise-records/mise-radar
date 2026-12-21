@@ -1,5 +1,26 @@
 [
   {
+    "id": "aaf6e02b-d086-79a3-f5c8-23b0398088df",
+    "ts": "2026-12-21T12:53:11.684Z",
+    "ch": "attitudefranco",
+    "artists": "Lumiere",
+    "title": "La.belle.journee 1971"
+  },
+  {
+    "id": "0d524e12-73e0-d0a7-40a5-ec85c4c557c9",
+    "ts": "2026-12-21T12:51:07.461Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "e801afc7-21a3-941d-10ba-5c91e775e760",
+    "ts": "2026-12-21T12:50:27.560Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
     "id": "8f38ccf7-b63d-0456-3f09-7e8346d1bd5f",
     "ts": "2026-12-21T12:49:03.264Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "3fdf0e41-42a2-3113-1761-75a670eebba6",
-    "ts": "2026-12-20T18:19:44.532Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "J't'ecoeuree"
-  },
-  {
-    "id": "f366d8fc-9c83-69f2-0cd8-bc3109f5facb",
-    "ts": "2026-12-20T18:17:17.621Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
-  },
-  {
-    "id": "89fcb22b-4b5d-fb8f-a949-92b7c19adb6c",
-    "ts": "2026-12-20T18:17:16.176Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
   }
 ]
