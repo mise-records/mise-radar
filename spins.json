@@ -1,5 +1,33 @@
 [
   {
+    "id": "b3e502f9-940c-35ef-84f0-544878b495cb",
+    "ts": "2026-12-21T15:13:44.230Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "23a44ea5-2487-0551-8ee5-8860c592bc8b",
+    "ts": "2026-12-21T15:12:46.139Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "e6bcf937-c5f6-2969-eeda-7be00fe0ac9b",
+    "ts": "2026-12-21T15:12:34.528Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
+    "id": "4f8b9a59-fa52-1f4c-a876-76960e3d3ef7",
+    "ts": "2026-12-21T15:10:17.576Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
     "id": "e3fc8cc2-1536-e9dd-48de-fb3377d584d3",
     "ts": "2026-12-21T15:10:11.261Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Xela Edna",
     "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
-  },
-  {
-    "id": "26a51ee5-8ea5-f377-78d5-bf8ce2cd3b09",
-    "ts": "2026-12-20T20:40:29.830Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
-  },
-  {
-    "id": "e51b0061-e9af-14fa-91b1-107f8f78cbcd",
-    "ts": "2026-12-20T20:39:11.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Comme Chartrand (1973)"
-  },
-  {
-    "id": "ba188c66-684e-53ab-1f72-8d7f404d14fb",
-    "ts": "2026-12-20T20:38:10.004Z",
-    "ch": "influencefranco",
-    "artists": "Kanda Gang",
-    "title": "Premiere Classe"
-  },
-  {
-    "id": "9319add8-4c45-78ac-1b89-c12c1dd9b66f",
-    "ts": "2026-12-20T20:36:42.229Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
   }
 ]
