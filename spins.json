@@ -1,5 +1,26 @@
 [
   {
+    "id": "17c3dd83-b9d5-26d2-b1dc-eeffc97f71b9",
+    "ts": "2026-12-21T05:33:31.067Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute Des Autres",
+    "title": "Gaspé broue"
+  },
+  {
+    "id": "73a2d2ef-6459-045c-a698-409d003f1d00",
+    "ts": "2026-12-21T05:31:40.429Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "7cb9b73c-4e4d-ccca-ae86-46504a12c340",
+    "ts": "2026-12-21T05:30:44.086Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
     "id": "bd3fd27c-3f66-8bad-b966-1ede2db5535b",
     "ts": "2026-12-21T05:29:28.927Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "c76ae1b9-b292-ae6b-af3d-b5214813189f",
-    "ts": "2026-12-20T11:02:41.022Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "7fa2135f-1ca0-4571-93d7-2f42bfb7d172",
-    "ts": "2026-12-20T11:00:33.463Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Gros Bison & Yves Lambert",
-    "title": "La legende du tapeux d'pieds"
-  },
-  {
-    "id": "c3c391e7-2d6f-f19c-693d-8f96b2f12eb3",
-    "ts": "2026-12-20T11:00:29.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Michel",
-    "title": "Amene-toi chez nous (1970)"
   }
 ]
