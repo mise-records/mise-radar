@@ -1,5 +1,12 @@
 [
   {
+    "id": "07da87ef-db37-da5a-47fa-b78c6f45d317",
+    "ts": "2026-12-21T10:27:46.805Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
     "id": "3fc8bc41-46bd-4ffa-790c-127199cd13cf",
     "ts": "2026-12-21T10:26:57.731Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EL",
     "title": "Fais semblant"
-  },
-  {
-    "id": "8a78ee6c-553a-463c-faad-170a2b28ae99",
-    "ts": "2026-12-20T15:52:24.961Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
