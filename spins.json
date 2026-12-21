@@ -1,5 +1,26 @@
 [
   {
+    "id": "ae0e1cb0-4bd4-ef95-ed9a-65f60d53efb4",
+    "ts": "2026-12-21T22:27:47.232Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "8eef81fd-4289-ab92-062c-7bfdbd142e0a",
+    "ts": "2026-12-21T22:27:41.816Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "5ef1857a-9d4a-beeb-e4f8-66009af74d5e",
+    "ts": "2026-12-21T22:27:16.158Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
     "id": "731c5f4e-005a-cc9b-4524-f937e69363af",
     "ts": "2026-12-21T22:24:42.295Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Handclaps",
     "title": "Besoin De Personne"
-  },
-  {
-    "id": "60bf4a43-77dc-fa9c-bd74-181dc1b0a561",
-    "ts": "2026-12-21T03:59:34.552Z",
-    "ch": "influencefranco",
-    "artists": "CTR",
-    "title": "Santorini"
-  },
-  {
-    "id": "42422e05-568e-6e48-6d1f-fb5151f847a0",
-    "ts": "2026-12-21T03:57:40.420Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "0a45d3b7-3d91-b0f6-29ae-a99eba26a22b",
-    "ts": "2026-12-21T03:56:53.202Z",
-    "ch": "attitudefranco",
-    "artists": "Will Verreault",
-    "title": "Feu de foret"
   }
 ]
