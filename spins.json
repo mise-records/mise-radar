@@ -1,5 +1,47 @@
 [
   {
+    "id": "1654f935-3e41-475c-fcff-691ac84e0b14",
+    "ts": "2026-12-21T08:44:09.045Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Ensemble, Sensibles"
+  },
+  {
+    "id": "08a81ec7-b1bd-25a7-11fb-05f5b50f5302",
+    "ts": "2026-12-21T08:42:39.976Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
+    "id": "ffba79c0-2c6a-f4a3-5fd1-bf3595a2a5ff",
+    "ts": "2026-12-21T08:42:14.755Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "fefcae79-5edb-b483-313e-336c6ca84cc7",
+    "ts": "2026-12-21T08:41:46.557Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Le temps"
+  },
+  {
+    "id": "dd4cd99c-b1c5-fcdd-5a19-499d43427db8",
+    "ts": "2026-12-21T08:39:15.876Z",
+    "ch": "attitudefranco",
+    "artists": "Major-Moran",
+    "title": "La coda"
+  },
+  {
+    "id": "a01dd8d7-f738-e71e-4f7d-2898cc1c4f98",
+    "ts": "2026-12-21T08:39:12.160Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
     "id": "41929645-1532-7164-06ff-a16f6ea2a780",
     "ts": "2026-12-21T08:38:30.504Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maheja",
     "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "bdfaac3c-7b8d-1476-8c7d-b172368a4735",
-    "ts": "2026-12-20T14:12:16.992Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "On a Beau (1982)"
-  },
-  {
-    "id": "20a97560-f4c0-e1e9-0394-0456bf33a951",
-    "ts": "2026-12-20T14:10:29.181Z",
-    "ch": "influencefranco",
-    "artists": "Zagata, Souldia",
-    "title": "Minuit trop tard"
-  },
-  {
-    "id": "75124a4d-6eb3-8ee6-138e-8ed297d2196c",
-    "ts": "2026-12-20T14:09:39.613Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "06183c29-07b3-3746-e86e-1e39f251c179",
-    "ts": "2026-12-20T14:09:04.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Je dois m'en aller (1986)"
-  },
-  {
-    "id": "ef1b2054-e466-c0b7-b61d-69cb54271671",
-    "ts": "2026-12-20T14:08:10.282Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "High On Life"
-  },
-  {
-    "id": "078dfcc7-428b-65f6-148b-162e83198a28",
-    "ts": "2026-12-20T14:07:05.678Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
   }
 ]
