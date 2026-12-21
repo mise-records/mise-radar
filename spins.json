@@ -1,5 +1,33 @@
 [
   {
+    "id": "5f0a81e6-4ba0-3043-4415-df0c912ef9e7",
+    "ts": "2026-12-21T10:48:14.591Z",
+    "ch": "attitudefranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "70d0c0fb-04a3-3134-1884-8b64e7d79e87",
+    "ts": "2026-12-21T10:46:59.199Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "b890992d-c24d-8e03-5987-0daa46289f77",
+    "ts": "2026-12-21T10:46:03.271Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "0b37de82-11f2-29cd-934f-2ed0f10c38e7",
+    "ts": "2026-12-21T10:45:43.203Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Politesse"
+  },
+  {
     "id": "dde587f0-f732-9b66-bbab-8ac582123373",
     "ts": "2026-12-21T10:43:49.674Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Olivier Couture",
     "title": "On peut tu s'taire (feat. Maheja)"
-  },
-  {
-    "id": "e96d0885-2c52-a719-5758-0e23ba3785f8",
-    "ts": "2026-12-20T16:13:54.035Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "58b409d3-75bd-8494-9c3c-4ad0a63a9c92",
-    "ts": "2026-12-20T16:13:07.623Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "631eb319-c0ba-36c8-6379-fa2771f65ad3",
-    "ts": "2026-12-20T16:10:50.030Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "1f260819-2d4f-bfeb-6409-b4c7769a7f51",
-    "ts": "2026-12-20T16:10:19.039Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Les Amants De Pompei"
   }
 ]
