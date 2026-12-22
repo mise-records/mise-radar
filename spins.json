@@ -1,5 +1,26 @@
 [
   {
+    "id": "8fda9e3a-869c-5e45-4071-5bbc777d5a9f",
+    "ts": "2026-12-22T16:01:50.205Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "d5ca6851-2d0a-b28e-037a-5c1b10b3865a",
+    "ts": "2026-12-22T16:01:43.415Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "a0d97260-6765-b594-902d-6f26bcfbf345",
+    "ts": "2026-12-22T16:00:43.337Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
     "id": "5c369cc3-dea3-3ff2-8b5f-e22a1628bb70",
     "ts": "2026-12-22T15:59:07.158Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandra Moreno",
     "title": "11h11 (le Chemin Mene Ici)"
-  },
-  {
-    "id": "ac507b23-1b9c-5e38-ab89-52a4c9e3354a",
-    "ts": "2026-12-21T21:15:47.554Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "f9ff42a8-f2f5-9950-f16c-05d52af17eb8",
-    "ts": "2026-12-21T21:15:38.062Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "7a2db20d-b6c2-c263-95c9-93c0ee22f37e",
-    "ts": "2026-12-21T21:14:25.060Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
   }
 ]
