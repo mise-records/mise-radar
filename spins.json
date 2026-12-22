@@ -1,5 +1,47 @@
 [
   {
+    "id": "2f75e017-b091-9167-b596-5d17113fbae8",
+    "ts": "2026-12-22T16:50:12.688Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
+    "id": "1d5c410c-8839-4ca7-8efa-43e0b1f1a7f7",
+    "ts": "2026-12-22T16:49:18.541Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "4abe504f-8ab0-f685-8272-a6d3ac631afe",
+    "ts": "2026-12-22T16:47:48.857Z",
+    "ch": "attitudefranco",
+    "artists": "Thomas Fersen",
+    "title": "Deux pieds (2003)"
+  },
+  {
+    "id": "eaba4eaa-3c38-060f-2e67-57ff87feef89",
+    "ts": "2026-12-22T16:47:01.743Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
+    "id": "68ffd941-59d2-18c0-a547-eee1ae882b09",
+    "ts": "2026-12-22T16:46:03.138Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "a69837e6-6b71-8897-2476-21c52ebd92b2",
+    "ts": "2026-12-22T16:44:42.412Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
     "id": "168f0166-a6e0-2d41-384a-3fc4fbae6ff1",
     "ts": "2026-12-22T16:43:25.301Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Jalbert",
     "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "1d5922ae-bb67-6c79-018c-2287b54333ca",
-    "ts": "2026-12-21T22:02:49.758Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Noel a l'annee longue"
-  },
-  {
-    "id": "432e21bb-a8ba-b1b7-a95a-e1153aeafb44",
-    "ts": "2026-12-21T22:02:46.167Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "524b42ef-a44e-6f52-5e40-7e242c38e878",
-    "ts": "2026-12-21T22:02:02.098Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "a732e5ce-a1cc-9bd2-3d0a-63e5e4eb928b",
-    "ts": "2026-12-21T21:59:57.589Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "8520c30f-b22f-d230-2899-c2aceb776802",
-    "ts": "2026-12-21T21:59:16.382Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "5a662fbd-628d-5c25-8613-30a452e34a08",
-    "ts": "2026-12-21T21:58:41.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
