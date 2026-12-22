@@ -1,5 +1,47 @@
 [
   {
+    "id": "5b48d8e5-dbde-4141-b482-6e5aa7f97f3d",
+    "ts": "2026-12-22T02:29:34.338Z",
+    "ch": "influencefranco",
+    "artists": "Mikalya, Izzy-S",
+    "title": "Wonder Woman"
+  },
+  {
+    "id": "72ce321e-327f-759d-9861-ffa143112d26",
+    "ts": "2026-12-22T02:28:56.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "c848b0b7-ffea-1ecc-e6ac-734f50854c3a",
+    "ts": "2026-12-22T02:28:46.398Z",
+    "ch": "attitudefranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "de5fc269-cf8b-54f4-e2ef-74e92863e5c0",
+    "ts": "2026-12-22T02:26:38.628Z",
+    "ch": "influencefranco",
+    "artists": "Rick Pagano",
+    "title": "Comment t'oublier"
+  },
+  {
+    "id": "cf3818c0-911e-862b-8b8d-302918fba57c",
+    "ts": "2026-12-22T02:26:04.904Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Emmène-moi (2012)"
+  },
+  {
+    "id": "be408cac-4d00-e22d-eaa5-cd5cdda46f01",
+    "ts": "2026-12-22T02:25:17.185Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
     "id": "b7ca8b9e-b646-3ed4-c91b-0e87703bf15a",
     "ts": "2026-12-22T02:23:34.738Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sally Folk",
     "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "182948d1-390f-861e-3750-6d72f9954653",
-    "ts": "2026-12-21T07:53:25.540Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "dd83af59-ab68-395d-de45-4184c6272499",
-    "ts": "2026-12-21T07:51:48.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "ca410adb-d634-ce77-2751-d4facd552554",
-    "ts": "2026-12-21T07:51:24.678Z",
-    "ch": "attitudefranco",
-    "artists": "La Fonte",
-    "title": "Laissez-moi dormir"
-  },
-  {
-    "id": "013fb26b-e9ed-b20b-cf1e-88522db2aad9",
-    "ts": "2026-12-21T07:51:04.932Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "426f5c14-8f12-ba2f-8860-67a384039d32",
-    "ts": "2026-12-21T07:48:19.412Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "OK"
-  },
-  {
-    "id": "8da322e9-cea6-04b8-1e5b-3c414ce10404",
-    "ts": "2026-12-21T07:48:05.990Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
   }
 ]
