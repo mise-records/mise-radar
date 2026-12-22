@@ -1,5 +1,47 @@
 [
   {
+    "id": "5511dbef-63ab-882b-a134-0df85b7c6f2d",
+    "ts": "2026-12-22T02:40:01.318Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "T'es Belle"
+  },
+  {
+    "id": "64361292-a778-746d-8d02-8f6af740500c",
+    "ts": "2026-12-22T02:39:05.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Tout nue avec toi (1999)"
+  },
+  {
+    "id": "3affcc53-cb72-11a2-a455-74e65e3ff16b",
+    "ts": "2026-12-22T02:38:36.019Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières & Mara Tremblay",
+    "title": "23 décembre"
+  },
+  {
+    "id": "082f488f-53c6-5fe4-3b15-f45103dfa0e1",
+    "ts": "2026-12-22T02:36:34.653Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "d6517bce-182c-b8d0-8898-3ea3043195aa",
+    "ts": "2026-12-22T02:35:59.532Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "c'est décidé"
+  },
+  {
+    "id": "bc8b9384-6657-a036-b22f-47ef9782d9fe",
+    "ts": "2026-12-22T02:34:58.293Z",
+    "ch": "influencefranco",
+    "artists": "Phono",
+    "title": "Point De Mire (feat. Joly)"
+  },
+  {
     "id": "f93e1eda-b78a-3877-24cf-7cbc8a58c4ba",
     "ts": "2026-12-22T02:32:13.815Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dazmo Feat Sally Folk",
     "title": "Sortez-moi de moi"
-  },
-  {
-    "id": "9fc087eb-11f2-530e-8980-18baefcb2a97",
-    "ts": "2026-12-21T08:02:24.025Z",
-    "ch": "influencefranco",
-    "artists": "HAWA B",
-    "title": "pas mes amis ii"
-  },
-  {
-    "id": "87ae3b7c-221c-8862-5c13-770651665dd4",
-    "ts": "2026-12-21T08:01:33.692Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "20a47669-7e1f-7f58-7301-9aa0f3d9e00d",
-    "ts": "2026-12-21T08:00:51.603Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "1fb0c975-468b-9810-26be-cc0ccb571e1f",
-    "ts": "2026-12-21T07:59:54.677Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "86ce31a3-5eda-8e60-a440-8c4f056ee971",
-    "ts": "2026-12-21T07:58:26.188Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "30b80f32-b5d4-467b-0bc1-e9f8da389be6",
-    "ts": "2026-12-21T07:58:02.197Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
   }
 ]
