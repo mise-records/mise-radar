@@ -1,5 +1,26 @@
 [
   {
+    "id": "71057ba3-6a51-806a-514d-300ea3005739",
+    "ts": "2026-12-22T02:53:19.126Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
+    "id": "b2d28a8a-e837-edc0-83c3-e67ab6203a33",
+    "ts": "2026-12-22T02:52:02.818Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
+    "id": "2cab4d4e-0a79-d26b-0912-4993b3f73461",
+    "ts": "2026-12-22T02:51:48.510Z",
+    "ch": "influencefranco",
+    "artists": "Marilyne Leonard",
+    "title": "Honey"
+  },
+  {
     "id": "5e44ffde-79f2-6f54-c570-9a88411bb40e",
     "ts": "2026-12-22T02:49:34.965Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Corbeau",
     "title": "Illegal (1982)"
-  },
-  {
-    "id": "c95b6ff9-b108-c787-46e5-873b02d8335b",
-    "ts": "2026-12-21T08:17:43.358Z",
-    "ch": "influencefranco",
-    "artists": "Clara Luciani",
-    "title": "Cette vie"
-  },
-  {
-    "id": "1319f7f0-5e1a-8131-87f9-46eed9347e3a",
-    "ts": "2026-12-21T08:15:26.190Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "0f3b0766-0f1f-5f02-0823-4752ae68bc40",
-    "ts": "2026-12-21T08:13:58.387Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Francois Pauze",
-    "title": "Emmele dans ses ch'veux"
   }
 ]
