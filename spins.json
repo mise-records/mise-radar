@@ -1,5 +1,54 @@
 [
   {
+    "id": "0bdafd2a-abc7-b19c-4897-19b20e5c6f82",
+    "ts": "2026-12-22T23:10:12.260Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "1586201f-2fda-0c6f-f00e-20447dc6484e",
+    "ts": "2026-12-22T23:08:40.678Z",
+    "ch": "lestubesfranco",
+    "artists": "Julien Clerc",
+    "title": "Helene (1987)"
+  },
+  {
+    "id": "ccb1e235-180c-73fc-8eca-f9e49c08852d",
+    "ts": "2026-12-22T23:07:51.509Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5137d2e6-d7a7-8c19-554b-5e13fcdbdab5",
+    "ts": "2026-12-22T23:07:44.373Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Tranquille"
+  },
+  {
+    "id": "2683642d-d96d-332e-2098-eaf0e07d60ff",
+    "ts": "2026-12-22T23:04:47.233Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "8f8f5bd1-5662-fea4-00dd-1086b85d3342",
+    "ts": "2026-12-22T23:04:42.887Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "b9953722-841c-d2b6-c6df-0e0948732d55",
+    "ts": "2026-12-22T23:04:31.028Z",
+    "ch": "influencefranco",
+    "artists": "Vendredi sur mer",
+    "title": "Les filles desir"
+  },
+  {
     "id": "57d09061-f359-8f02-bbb8-666498d347da",
     "ts": "2026-12-22T23:02:36.730Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adrien Gallo & billie",
     "title": "sarah sahara"
-  },
-  {
-    "id": "63a0e7e0-fe4c-d5d2-4c88-566221423b51",
-    "ts": "2026-12-22T04:38:40.272Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "bb3ef52a-6b48-1de2-cabf-cd4a78c8a4e5",
-    "ts": "2026-12-22T04:38:19.180Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Formidable (2013)"
-  },
-  {
-    "id": "942b1c88-0b59-cae2-63ff-bbab6f598057",
-    "ts": "2026-12-22T04:35:50.542Z",
-    "ch": "attitudefranco",
-    "artists": "Anatole",
-    "title": "Donna la folle"
-  },
-  {
-    "id": "da4ba58a-9ddc-11ba-82c0-86aa9ed2c4b2",
-    "ts": "2026-12-22T04:35:05.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "6cc1d158-d29a-f69d-43ee-d317b90a16aa",
-    "ts": "2026-12-22T04:34:49.891Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
-  },
-  {
-    "id": "5d8732eb-ffd6-c2d3-034f-0b2ba59ba3a1",
-    "ts": "2026-12-22T04:31:54.881Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "Corrina"
-  },
-  {
-    "id": "101dc15a-ecc9-ce63-15b5-1b8fa350fcfa",
-    "ts": "2026-12-22T04:31:49.041Z",
-    "ch": "lestubesfranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
   }
 ]
