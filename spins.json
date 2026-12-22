@@ -1,5 +1,40 @@
 [
   {
+    "id": "3afe6397-e94e-638c-4627-71ddbf44cf79",
+    "ts": "2026-12-22T12:44:23.315Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "8a4ab20a-235e-3d4a-2c02-2bb132678259",
+    "ts": "2026-12-22T12:42:51.562Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "c451e6d4-e81b-dcab-8b7e-26eba2e1d31b",
+    "ts": "2026-12-22T12:42:18.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "6f4cf6b3-925a-fdbe-2d1f-22a109e0b960",
+    "ts": "2026-12-22T12:40:56.170Z",
+    "ch": "attitudefranco",
+    "artists": "Beyries (ft. Albin De La Simone)",
+    "title": "Derriere Le Jour"
+  },
+  {
+    "id": "945a8d33-c5af-29e7-09bd-57288c44ade0",
+    "ts": "2026-12-22T12:39:10.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Harmonie du soir a Chateauguay"
+  },
+  {
     "id": "5b37b764-b4fc-2e5f-d10c-cfc9e5c35852",
     "ts": "2026-12-22T12:38:21.166Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "576b21f1-b163-ff3d-e1a2-b158f9cb1dec",
-    "ts": "2026-12-21T17:54:53.515Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "9b8b131e-a3b4-5383-4a89-ec1533024753",
-    "ts": "2026-12-21T17:53:28.718Z",
-    "ch": "attitudefranco",
-    "artists": "Valence, Ariane Roy",
-    "title": "Charlie"
-  },
-  {
-    "id": "5beadc24-ed1b-8abf-f38f-59cc1d90a6f1",
-    "ts": "2026-12-21T17:52:14.222Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "8d4c983b-74e7-b327-e5f9-5cb2e9d7cf18",
-    "ts": "2026-12-21T17:51:40.160Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "c8cdbe1e-0f54-7493-cc71-a43916ded474",
-    "ts": "2026-12-21T17:49:23.838Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
   }
 ]
