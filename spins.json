@@ -1,5 +1,40 @@
 [
   {
+    "id": "1d9eba30-5521-2343-8723-70d2c865d92b",
+    "ts": "2026-12-22T00:38:32.081Z",
+    "ch": "attitudefranco",
+    "artists": "Elia Laure",
+    "title": "Ca sent Noel"
+  },
+  {
+    "id": "e44702a3-e825-1941-3034-5334c0e7de3e",
+    "ts": "2026-12-22T00:37:41.174Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "9f03f8c9-a5ed-c63a-5eef-95be3b01d3e4",
+    "ts": "2026-12-22T00:35:31.367Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "b05c0b79-0ec5-0e86-f82f-43e6c7d34075",
+    "ts": "2026-12-22T00:34:23.331Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "529bcfa5-566f-62a3-cc8c-967c6be708b6",
+    "ts": "2026-12-22T00:34:19.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Et si tu n'existais pas (1975)"
+  },
+  {
     "id": "32612490-c40e-292b-95bc-e06e8ae88218",
     "ts": "2026-12-22T00:32:24.272Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Domeno, Eli Rose",
     "title": "Gratte-Ciel"
-  },
-  {
-    "id": "d2581968-ad9d-6028-4c8e-68ce25ca09d6",
-    "ts": "2026-12-21T06:07:48.121Z",
-    "ch": "attitudefranco",
-    "artists": "VNGNCE",
-    "title": "DÉSARMÉ"
-  },
-  {
-    "id": "b04298f2-512c-f87c-f6f6-025f55b23da7",
-    "ts": "2026-12-21T06:06:27.162Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "58c015f5-6e2e-0361-f2e7-39017f45666f",
-    "ts": "2026-12-21T06:06:14.706Z",
-    "ch": "influencefranco",
-    "artists": "Justin Roy",
-    "title": "Ce soir"
-  },
-  {
-    "id": "956b298c-bd90-ea1f-5721-8f3e88cd8777",
-    "ts": "2026-12-21T06:04:32.030Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Desmarets",
-    "title": "Les petites croix"
-  },
-  {
-    "id": "2853ef24-f125-a9e1-7590-f9918e281ffb",
-    "ts": "2026-12-21T06:04:14.940Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
   }
 ]
