@@ -1,5 +1,33 @@
 [
   {
+    "id": "5d8732eb-ffd6-c2d3-034f-0b2ba59ba3a1",
+    "ts": "2026-12-22T04:31:54.881Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
+    "id": "101dc15a-ecc9-ce63-15b5-1b8fa350fcfa",
+    "ts": "2026-12-22T04:31:49.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "c2798722-841a-d115-da7a-82023f334b27",
+    "ts": "2026-12-22T04:31:18.719Z",
+    "ch": "influencefranco",
+    "artists": "LMDS",
+    "title": "La belle histoire (1997)"
+  },
+  {
+    "id": "561741da-38fc-4e8a-be71-a9fc37d6c7e9",
+    "ts": "2026-12-22T04:29:12.115Z",
+    "ch": "attitudefranco",
+    "artists": "Rosie Valland",
+    "title": "Confession"
+  },
+  {
     "id": "a2de0ba4-ada1-5e67-7b88-03a269ee008e",
     "ts": "2026-12-22T04:27:52.156Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Täbi Yosha",
     "title": "Red Flag [Version francaise]"
-  },
-  {
-    "id": "62442112-6aab-9046-7fda-398c6dfcec7c",
-    "ts": "2026-12-21T09:52:13.883Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "fd8db737-60b3-2853-65b6-0880befe20cc",
-    "ts": "2026-12-21T09:52:05.719Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "1bbc58c8-8c39-3e6e-e984-eaf53a927b69",
-    "ts": "2026-12-21T09:50:31.122Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "b56cabf5-13a2-ae7a-0cbf-2cd2df50270c",
-    "ts": "2026-12-21T09:48:53.824Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
   }
 ]
