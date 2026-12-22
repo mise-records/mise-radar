@@ -1,5 +1,40 @@
 [
   {
+    "id": "e78d8638-76a0-2d5f-b493-25a3e979de47",
+    "ts": "2026-12-22T19:14:46.721Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Dery",
+    "title": "Miss Meteo"
+  },
+  {
+    "id": "de48fe3f-bc94-b240-180d-277dda8677d5",
+    "ts": "2026-12-22T19:14:16.290Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "824e6d1d-a1f6-f61a-ee4a-713eeb3f98bb",
+    "ts": "2026-12-22T19:12:39.901Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "b1f1b0b6-dd90-bd66-1666-bdc459fafae4",
+    "ts": "2026-12-22T19:11:05.340Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "10$"
+  },
+  {
+    "id": "8f649f48-8b68-afdd-85e0-35a332936255",
+    "ts": "2026-12-22T19:10:59.923Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "9b9d86f9-1d3b-73cf-c629-e7d61c2d2949",
     "ts": "2026-12-22T19:09:07.299Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "David Campana",
     "title": "Souhait"
-  },
-  {
-    "id": "b05c0b79-0ec5-0e86-f82f-43e6c7d34075",
-    "ts": "2026-12-22T00:34:23.331Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "529bcfa5-566f-62a3-cc8c-967c6be708b6",
-    "ts": "2026-12-22T00:34:19.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Et si tu n'existais pas (1975)"
-  },
-  {
-    "id": "32612490-c40e-292b-95bc-e06e8ae88218",
-    "ts": "2026-12-22T00:32:24.272Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "de9e835f-b553-c1b5-a5b1-3bdd2d1cab9b",
-    "ts": "2026-12-22T00:31:13.227Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "9c4cfb5f-b52b-f2f6-dc24-3e1bcb2ee96c",
-    "ts": "2026-12-22T00:31:03.388Z",
-    "ch": "attitudefranco",
-    "artists": "Meteo",
-    "title": "Paradis"
   }
 ]
