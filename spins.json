@@ -1,5 +1,26 @@
 [
   {
+    "id": "e398b946-8cc3-5055-145f-afe8bff7f07d",
+    "ts": "2026-12-22T18:08:23.943Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "ecb5eae9-4a7c-b7ab-4f04-3dec9fba7c65",
+    "ts": "2026-12-22T18:07:26.439Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "8fb16876-7066-0583-aa30-0383e1030854",
+    "ts": "2026-12-22T18:05:11.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
     "id": "f01cba27-a8e7-01e4-dd8f-181de3e1dc2e",
     "ts": "2026-12-22T18:04:37.511Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Alex Poulin",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "c0d3baf7-4080-01b4-34e8-2af5d66e5ef0",
-    "ts": "2026-12-21T23:29:48.106Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "03efc993-9e0b-c54b-dc03-459e616bf2f2",
-    "ts": "2026-12-21T23:28:33.764Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "2777da4a-fe55-8e44-5468-075642641c15",
-    "ts": "2026-12-21T23:27:18.470Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
   }
 ]
