@@ -1,5 +1,47 @@
 [
   {
+    "id": "c2730325-c92f-7664-36ea-0eae47401b1e",
+    "ts": "2026-12-22T10:19:54.446Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "89225ce9-0e52-93c9-a984-8869d66784e5",
+    "ts": "2026-12-22T10:19:01.532Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Je suis comme je suis"
+  },
+  {
+    "id": "938a9616-a899-3639-7a8a-8bf653aee87b",
+    "ts": "2026-12-22T10:17:51.837Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "1f323bc0-000a-65e8-323b-e06cc09591ba",
+    "ts": "2026-12-22T10:16:55.430Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "160e6d43-a6a4-dc03-77d1-d181459177fe",
+    "ts": "2026-12-22T10:15:26.235Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "d7aa07f6-8151-ef16-1cab-73b95f2758f0",
+    "ts": "2026-12-22T10:15:15.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
     "id": "3212479a-8d17-3880-d91a-64a098383f4c",
     "ts": "2026-12-22T10:13:14.709Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bellerive",
     "title": "Decembre"
-  },
-  {
-    "id": "71748e7e-41b6-0f48-10cc-9df62624cd5b",
-    "ts": "2026-12-21T15:37:46.379Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "47eba702-c074-d29f-2e89-61d7eac8a31b",
-    "ts": "2026-12-21T15:35:47.504Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Noel est arrive"
-  },
-  {
-    "id": "6f4ef963-8043-8b67-c81a-b0818b862f92",
-    "ts": "2026-12-21T15:35:27.450Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
-  },
-  {
-    "id": "10b3f5d5-0b6a-02d4-a438-08a63a8f7b1d",
-    "ts": "2026-12-21T15:35:17.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "d9b67a3a-4e9d-d732-90e2-11b1f5f24127",
-    "ts": "2026-12-21T15:33:15.766Z",
-    "ch": "attitudefranco",
-    "artists": "Aurélie",
-    "title": "Toi"
-  },
-  {
-    "id": "437e68eb-1d72-6507-484d-19032f79e1a1",
-    "ts": "2026-12-21T15:31:56.138Z",
-    "ch": "influencefranco",
-    "artists": "Souldia",
-    "title": "Valentina"
   }
 ]
