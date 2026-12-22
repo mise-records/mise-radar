@@ -1,5 +1,40 @@
 [
   {
+    "id": "bab066cb-9697-ee03-4a1c-670a2224ce4a",
+    "ts": "2026-12-22T14:04:26.078Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
+    "id": "d375aaa3-9dd2-bcf3-46ee-d221b06a1e41",
+    "ts": "2026-12-22T14:02:51.691Z",
+    "ch": "influencefranco",
+    "artists": "A caus' des garcons",
+    "title": "A caus' des garcons (1987)"
+  },
+  {
+    "id": "26a8673d-38ba-c1ee-1fce-cfffba4dc990",
+    "ts": "2026-12-22T14:01:56.851Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "42ad102a-7981-decf-1f4b-a0626e060d0a",
+    "ts": "2026-12-22T14:01:13.510Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "8b3498d0-d3a7-572f-6df8-4a7c2ff16470",
+    "ts": "2026-12-22T13:59:29.064Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "a5d4dd4c-7adb-0301-30c5-cbaae931c520",
     "ts": "2026-12-22T13:58:21.203Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "ec1cc578-0462-7266-c070-1d4a70a93c0a",
-    "ts": "2026-12-21T19:13:33.629Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "5826d5bf-1ea9-bf9d-12e8-5de10bd06dd5",
-    "ts": "2026-12-21T19:11:48.354Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
-  },
-  {
-    "id": "fedb2035-a1ae-df07-120d-47c7002d56be",
-    "ts": "2026-12-21T19:08:41.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "a0f639fc-294c-24e5-2f6d-dbe0d4c0085a",
-    "ts": "2026-12-21T19:08:39.600Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "9ba14d04-7ec9-385a-e0e5-adcd00db58d9",
-    "ts": "2026-12-21T19:08:31.360Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Un Peu Moins Que Nous"
   }
 ]
