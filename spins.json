@@ -1,5 +1,33 @@
 [
   {
+    "id": "43f3c7c2-d480-2a2b-e0ec-bb40b9326026",
+    "ts": "2026-12-22T16:13:14.590Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "58f6a8f1-3f6a-227a-29c7-fe9a4617bac3",
+    "ts": "2026-12-22T16:12:24.842Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "010a0cf6-a6e1-1f14-8c3a-22c24f398838",
+    "ts": "2026-12-22T16:11:51.576Z",
+    "ch": "lestubesfranco",
+    "artists": "Caroline",
+    "title": "Le jeu du telephone (1967)"
+  },
+  {
+    "id": "eac3533d-afef-30a6-0f2e-21dea4d35787",
+    "ts": "2026-12-22T16:10:52.301Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
     "id": "7ed90469-459a-18b7-a14f-159a61f08ff8",
     "ts": "2026-12-22T16:08:39.821Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stansky",
     "title": "Prends ton temps"
-  },
-  {
-    "id": "2596959f-bb41-14ab-a9ba-7a5bc638a02f",
-    "ts": "2026-12-21T21:26:32.364Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "a6e80458-4304-c4c3-5709-65e1c1b9ebbc",
-    "ts": "2026-12-21T21:25:51.134Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo",
-    "title": "Shewing Gum"
-  },
-  {
-    "id": "edd85a7b-8b33-2fe2-994e-fa0054281d7e",
-    "ts": "2026-12-21T21:25:26.625Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "280dfb26-4801-b807-4f50-35b9ac67894d",
-    "ts": "2026-12-21T21:22:36.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
