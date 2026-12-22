@@ -1,5 +1,33 @@
 [
   {
+    "id": "7a166e4b-6874-d99b-b233-3d154189138b",
+    "ts": "2026-12-22T01:38:56.534Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Hometown"
+  },
+  {
+    "id": "63128e9d-43f2-b5a8-e81b-6f5676dad314",
+    "ts": "2026-12-22T01:38:54.356Z",
+    "ch": "lestubesfranco",
+    "artists": "Boom Desjardins",
+    "title": "Un peu presse (2008)"
+  },
+  {
+    "id": "6e04cb72-bcce-22fe-9819-c06f21d6b6c6",
+    "ts": "2026-12-22T01:37:16.972Z",
+    "ch": "attitudefranco",
+    "artists": "Axlaustade",
+    "title": "Oui no na"
+  },
+  {
+    "id": "18ba9f1e-e108-ebb9-1b69-4cbf67626a30",
+    "ts": "2026-12-22T01:36:20.506Z",
+    "ch": "influencefranco",
+    "artists": "Jonathan Guilbault",
+    "title": "Je tombe"
+  },
+  {
     "id": "14316aaa-9108-b129-7d2c-285b916fca99",
     "ts": "2026-12-22T01:34:51.276Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cartier Prefere, Zach Chico & Adamo",
     "title": "Nuage"
-  },
-  {
-    "id": "c6e9dd07-ce8d-5adc-a1ef-6e36285513a9",
-    "ts": "2026-12-21T07:04:54.171Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "0dc27f0f-ad2c-274e-115a-d7803c9ba603",
-    "ts": "2026-12-21T07:04:36.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "df05ddf9-96c2-4b28-9974-f7d996a11e8f",
-    "ts": "2026-12-21T07:02:26.873Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "f1dd0e29-c278-d95b-6b89-a4cede91c6d4",
-    "ts": "2026-12-21T07:02:06.621Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
   }
 ]
