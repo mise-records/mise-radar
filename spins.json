@@ -1,5 +1,26 @@
 [
   {
+    "id": "b3a5db1f-4dca-e5fe-cb20-ce398cf8a986",
+    "ts": "2026-12-22T10:57:44.184Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "6987e452-1aa3-4747-2db2-9e4f8989801a",
+    "ts": "2026-12-22T10:56:59.223Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
+    "id": "c0a22895-ae6c-f474-ff47-bcd7f6e3a684",
+    "ts": "2026-12-22T10:55:42.218Z",
+    "ch": "influencefranco",
+    "artists": "Axelle Red",
+    "title": "Sensualite (1993)"
+  },
+  {
     "id": "f37f427f-09a6-b4f3-61d5-ffb6ca88d786",
     "ts": "2026-12-22T10:54:25.708Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "bombe",
     "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "31f131b8-ce35-c7e0-e88e-b88a4334f37b",
-    "ts": "2026-12-21T16:12:09.856Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "508c0d79-cbe9-3c04-b73d-0bd83ca07e02",
-    "ts": "2026-12-21T16:10:45.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "094e2fd9-9c1a-15c4-d476-5a47934e2e92",
-    "ts": "2026-12-21T16:09:12.888Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
   }
 ]
