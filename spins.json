@@ -1,5 +1,26 @@
 [
   {
+    "id": "18153cc2-ecff-7e50-36f6-b139f88f21ef",
+    "ts": "2026-12-22T07:42:37.838Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "b67d374b-88e3-7c09-e230-38c79b4bbc79",
+    "ts": "2026-12-22T07:42:16.664Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Le ziguezon (1983)"
+  },
+  {
+    "id": "e2beab8b-3494-105a-e417-748ea9789999",
+    "ts": "2026-12-22T07:42:08.581Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
     "id": "c18abae9-a198-01f1-165b-b7369c102b3a",
     "ts": "2026-12-22T07:38:40.233Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marc Dupre, Stella Dupre",
     "title": "Le plus beau Noel de tous les temps"
-  },
-  {
-    "id": "318661b1-2175-6988-d016-5490d5ffe358",
-    "ts": "2026-12-21T13:01:26.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "4d66e137-6b6d-af3b-e242-6cdef1d532ae",
-    "ts": "2026-12-21T12:59:47.142Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
-  },
-  {
-    "id": "1cff1964-d727-5236-c8ea-95e9446384e3",
-    "ts": "2026-12-21T12:58:19.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
   }
 ]
