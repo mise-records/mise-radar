@@ -1,5 +1,26 @@
 [
   {
+    "id": "ec284b4e-259d-fbd6-286d-8936b56dcca7",
+    "ts": "2026-12-22T06:08:30.223Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Ma vie"
+  },
+  {
+    "id": "fe82ff51-0d02-5d7c-56ee-91ed368594a6",
+    "ts": "2026-12-22T06:07:09.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Bundock",
+    "title": "Laisse le vent (1990)"
+  },
+  {
+    "id": "3b986878-ec9c-f725-352e-3d5b97692063",
+    "ts": "2026-12-22T06:06:22.296Z",
+    "ch": "attitudefranco",
+    "artists": "Les Batards",
+    "title": "Ramene moi"
+  },
+  {
     "id": "ada50f37-48d0-9562-5d35-ac6af104180c",
     "ts": "2026-12-22T06:03:59.934Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Theo Feels & Mayfly",
     "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "91bb0c4b-dffc-6330-e0c1-aee58af8f006",
-    "ts": "2026-12-21T11:32:04.475Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "f80e8322-dc5c-71b3-e9f0-b73b5c4383a1",
-    "ts": "2026-12-21T11:30:51.431Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "5c032fe7-d3ae-9f50-891e-77ac1eabba3d",
-    "ts": "2026-12-21T11:30:32.301Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
