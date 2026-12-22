@@ -1,5 +1,26 @@
 [
   {
+    "id": "44e6b8fe-a89d-2e66-e70e-0a25409038a3",
+    "ts": "2026-12-22T14:32:18.542Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "fedea585-e292-71ea-2adb-0f692c0707b6",
+    "ts": "2026-12-22T14:31:14.265Z",
+    "ch": "influencefranco",
+    "artists": "Rose Bonbon",
+    "title": "Ma soeur a moi"
+  },
+  {
+    "id": "b517464d-f25d-26e7-be42-a18809f1a344",
+    "ts": "2026-12-22T14:30:45.301Z",
+    "ch": "attitudefranco",
+    "artists": "Mathieu petitBIG Leduc",
+    "title": "La petite chanson"
+  },
+  {
     "id": "aeab50e6-f0ec-bbeb-3326-812e3f9668a6",
     "ts": "2026-12-22T14:28:45.141Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "ONE LOVE"
-  },
-  {
-    "id": "4ad852eb-cccd-b6f2-5570-f23dbe67cb4b",
-    "ts": "2026-12-21T19:42:28.824Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il y a tant a faire (2016)"
-  },
-  {
-    "id": "2b15d7b9-fe39-7b4a-d55d-0542d48617bc",
-    "ts": "2026-12-21T19:41:04.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "1e7df656-d4be-57a7-6a09-c43eb601108c",
-    "ts": "2026-12-21T19:40:25.804Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt, Jeycee",
-    "title": "JCOKT"
   }
 ]
