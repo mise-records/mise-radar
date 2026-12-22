@@ -1,5 +1,26 @@
 [
   {
+    "id": "78ea237c-e27b-aa3d-eebd-1f2a06ece3d3",
+    "ts": "2026-12-22T09:22:22.009Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "604304d4-e3c0-32f0-2f32-dcf238eced52",
+    "ts": "2026-12-22T09:21:47.654Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "d5ed610c-f155-e103-4251-2247c3c791df",
+    "ts": "2026-12-22T09:21:16.206Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
     "id": "1e4b0aa6-0f77-8e0d-c3bf-a3363418146e",
     "ts": "2026-12-22T09:19:34.744Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lauriane Morel",
     "title": "Elegie Hivernale"
-  },
-  {
-    "id": "752b0da3-ba6f-a07b-7e69-a3793a21cc5a",
-    "ts": "2026-12-21T14:41:44.890Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "4364cd62-857e-7778-1293-4689754f10e4",
-    "ts": "2026-12-21T14:41:19.976Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "ff079b7b-5b12-12f9-b08e-35e06b0dfa2d",
-    "ts": "2026-12-21T14:39:47.610Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
   }
 ]
