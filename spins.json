@@ -1,5 +1,47 @@
 [
   {
+    "id": "7ed90469-459a-18b7-a14f-159a61f08ff8",
+    "ts": "2026-12-22T16:08:39.821Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "92ab8472-55b9-b204-4cbe-1859a77e0f88",
+    "ts": "2026-12-22T16:08:38.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "64c99752-b0f3-24e3-bc52-bf458d978dcf",
+    "ts": "2026-12-22T16:07:58.937Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "c2485c2d-a882-8a5d-e942-d6cfd4c8444d",
+    "ts": "2026-12-22T16:05:31.776Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "bab2f7b6-37d0-d4d1-b78a-124a32932151",
+    "ts": "2026-12-22T16:05:02.200Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "cc4ebe2e-2330-9e20-6a32-65e957c1834b",
+    "ts": "2026-12-22T16:04:14.000Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
     "id": "8fda9e3a-869c-5e45-4071-5bbc777d5a9f",
     "ts": "2026-12-22T16:01:50.205Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "e0c7c351-9521-c3f1-6d3d-0873427ac0a6",
-    "ts": "2026-12-21T21:22:35.379Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Tu m'connais trop bien"
-  },
-  {
-    "id": "b31affd0-b8ba-7fef-7fed-c77c52bfbddf",
-    "ts": "2026-12-21T21:21:59.442Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "3f3ea4c1-0426-480e-2ce3-27ff8984f3cd",
-    "ts": "2026-12-21T21:19:49.623Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "5cd8abbc-eb9d-aa02-04a9-0bccf9a2d386",
-    "ts": "2026-12-21T21:19:48.058Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha Schneider",
-    "title": "Julia"
-  },
-  {
-    "id": "3fc20b49-6521-8b01-99c1-51d21052f9ec",
-    "ts": "2026-12-21T21:19:35.853Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le spaghetti de papa (1999)"
-  },
-  {
-    "id": "1de1a97f-e4aa-7101-c78c-4bb337cb3f0d",
-    "ts": "2026-12-21T21:17:09.477Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandra Moreno",
-    "title": "11h11 (le Chemin Mene Ici)"
   }
 ]
