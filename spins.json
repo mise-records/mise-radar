@@ -1,5 +1,33 @@
 [
   {
+    "id": "902488ab-cd35-b8ce-fa82-88387a2a4d53",
+    "ts": "2026-12-22T02:18:55.165Z",
+    "ch": "attitudefranco",
+    "artists": "Eric Charland",
+    "title": "Lyon"
+  },
+  {
+    "id": "bec67805-5b40-7aeb-592f-ee1bf50afd12",
+    "ts": "2026-12-22T02:17:08.188Z",
+    "ch": "lestubesfranco",
+    "artists": "Corneille",
+    "title": "Seul au monde"
+  },
+  {
+    "id": "d7c71757-b621-c74e-e70c-10dae4ef3bf6",
+    "ts": "2026-12-22T02:16:49.377Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "f5d259e7-8fff-78f6-4be7-35b864d16f5b",
+    "ts": "2026-12-22T02:14:49.047Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Tomber a l'eau (2005)"
+  },
+  {
     "id": "49e09607-0b9d-ba2a-13d6-1f6d4fddc83d",
     "ts": "2026-12-22T02:13:06.321Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Roy",
     "title": "Âmes soeurs"
-  },
-  {
-    "id": "83ab00cc-d4d4-08f2-df90-631b59a4f10e",
-    "ts": "2026-12-21T07:42:29.052Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Marche seul (1990)"
-  },
-  {
-    "id": "42e78928-fbbe-eae6-08df-38775364e490",
-    "ts": "2026-12-21T07:42:28.487Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "8510b4ed-0362-00ee-5c9f-09bf8619c445",
-    "ts": "2026-12-21T07:40:30.107Z",
-    "ch": "influencefranco",
-    "artists": "Claudelle",
-    "title": "Perle"
-  },
-  {
-    "id": "3c0befec-411c-2c11-b622-3fe63547f329",
-    "ts": "2026-12-21T07:39:24.401Z",
-    "ch": "attitudefranco",
-    "artists": "Helene Barbier",
-    "title": "Plastique Couch"
   }
 ]
