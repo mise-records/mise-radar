@@ -1,5 +1,33 @@
 [
   {
+    "id": "1ffff101-ff1f-736b-adc7-c098db556e6a",
+    "ts": "2026-12-22T17:47:25.499Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
+    "id": "d84d4a0d-94a7-99c4-4941-86798fda3f85",
+    "ts": "2026-12-22T17:46:00.352Z",
+    "ch": "attitudefranco",
+    "artists": "VioleTT Pi",
+    "title": "Plaster"
+  },
+  {
+    "id": "443ab0e3-483a-03ef-3f24-0bc916614648",
+    "ts": "2026-12-22T17:45:42.517Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "84f124e1-52d3-ef61-b1ea-bb7053f70ac9",
+    "ts": "2026-12-22T17:45:23.490Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "8c8b5316-3a53-1114-0f4d-f574b663cfb8",
     "ts": "2026-12-22T17:43:13.857Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Souvenir"
-  },
-  {
-    "id": "4d6ef194-ce5e-a41a-e98e-86984bca99ea",
-    "ts": "2026-12-21T23:07:14.099Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "511f6b31-a00b-35bb-b785-eb3f6f2a4d14",
-    "ts": "2026-12-21T23:05:59.178Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "78615a8f-b224-525a-63c5-1699030a19ed",
-    "ts": "2026-12-21T23:04:46.136Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Marilyn & John (1988)"
-  },
-  {
-    "id": "418dc0b3-1cce-f6a9-fb5c-ca63272dae33",
-    "ts": "2026-12-21T23:03:24.197Z",
-    "ch": "attitudefranco",
-    "artists": "Claire Pelletier",
-    "title": "Ca Bergers"
   }
 ]
