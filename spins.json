@@ -1,5 +1,26 @@
 [
   {
+    "id": "a1acdb7b-376e-27fa-00c4-33145bf1259a",
+    "ts": "2026-12-22T03:48:15.907Z",
+    "ch": "attitudefranco",
+    "artists": "Larynx",
+    "title": "Chu tellement jeune"
+  },
+  {
+    "id": "726cbacc-3b50-bda2-729c-15ca88c9c211",
+    "ts": "2026-12-22T03:47:12.840Z",
+    "ch": "influencefranco",
+    "artists": "Poirier",
+    "title": "Rien n'est impossible feat. Sarahmee & FXLR"
+  },
+  {
+    "id": "238d55f8-cfff-bb55-d892-d27eef2aea63",
+    "ts": "2026-12-22T03:46:44.691Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
     "id": "6202d470-cee3-44fb-6a12-b69b39c3e977",
     "ts": "2026-12-22T03:44:09.486Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "71592ca1-abba-b17b-00f9-1f5cc5bb93bc",
-    "ts": "2026-12-21T09:09:48.636Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "f8d07c06-650c-63ef-acc8-4c963441a33b",
-    "ts": "2026-12-21T09:08:50.132Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "L'oiseau-vitre"
-  },
-  {
-    "id": "893edfd1-1eb8-d82c-fe0b-a48b8944e72f",
-    "ts": "2026-12-21T09:06:45.981Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Wake Up Call"
   }
 ]
