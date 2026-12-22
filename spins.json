@@ -1,5 +1,19 @@
 [
   {
+    "id": "57d09061-f359-8f02-bbb8-666498d347da",
+    "ts": "2026-12-22T23:02:36.730Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "d80679cf-997a-fd9d-1d47-517d56a0bb56",
+    "ts": "2026-12-22T23:01:12.051Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "0117c93d-ab84-57fa-a363-94fd262a9525",
     "ts": "2026-12-22T23:00:01.990Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Simple Plan",
     "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "c2798722-841a-d115-da7a-82023f334b27",
-    "ts": "2026-12-22T04:31:18.719Z",
-    "ch": "influencefranco",
-    "artists": "LMDS",
-    "title": "La belle histoire (1997)"
-  },
-  {
-    "id": "561741da-38fc-4e8a-be71-a9fc37d6c7e9",
-    "ts": "2026-12-22T04:29:12.115Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Confession"
   }
 ]
