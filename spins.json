@@ -1,5 +1,26 @@
 [
   {
+    "id": "c9ff8caf-815f-28e6-87bb-d80518573d2a",
+    "ts": "2026-12-22T05:43:14.531Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Pars mon engin (2008)"
+  },
+  {
+    "id": "188402bf-a7df-7d60-6428-147c016da6d5",
+    "ts": "2026-12-22T05:41:58.976Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "5de453c2-0128-ed4a-f2ab-9bb98aaa71f1",
+    "ts": "2026-12-22T05:41:37.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
     "id": "e9aa6f66-4b9a-09a3-2300-b35edd727d6f",
     "ts": "2026-12-22T05:39:47.058Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jacques Dutronc",
     "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "38257e50-a457-e04d-3d47-87393961df98",
-    "ts": "2026-12-21T11:07:16.587Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
-  },
-  {
-    "id": "6fa6a585-e2ad-9fa7-45f8-db99655e863f",
-    "ts": "2026-12-21T11:05:35.705Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
-  },
-  {
-    "id": "d73b0482-0a64-47d9-13a2-a6cbefdfd4ac",
-    "ts": "2026-12-21T11:04:22.972Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Michel",
-    "title": "Soleil Soleil (1982)"
   }
 ]
