@@ -1,5 +1,33 @@
 [
   {
+    "id": "ee72b73e-fa9c-6ffb-095b-ce434e156d34",
+    "ts": "2026-12-22T08:49:35.115Z",
+    "ch": "influencefranco",
+    "artists": "Eleonore Lagace",
+    "title": "Elle s'en fout"
+  },
+  {
+    "id": "009f96b0-9c5a-bf5a-c995-7d0838f5fc16",
+    "ts": "2026-12-22T08:47:23.435Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "2bb75269-fbd6-20f5-4b35-42cf0bfea517",
+    "ts": "2026-12-22T08:46:54.273Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "2f5cef90-0e59-a709-7529-a233083ebbdf",
+    "ts": "2026-12-22T08:45:42.665Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
     "id": "622a9b79-962e-88e0-86a8-3e18cf25000e",
     "ts": "2026-12-22T08:43:11.065Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gabriel Fredette",
     "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "27fdce7d-47e0-c0e9-cf22-a8c7088c4734",
-    "ts": "2026-12-21T14:08:25.587Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "2177a1ff-49ec-dd9c-e876-eba7a023e9a6",
-    "ts": "2026-12-21T14:08:06.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Michel",
-    "title": "Soleil Soleil (1982)"
-  },
-  {
-    "id": "3faff968-21c6-e1f4-b33b-5a706d41f4b6",
-    "ts": "2026-12-21T14:05:03.318Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Pt. III avec Melvin"
-  },
-  {
-    "id": "af7e296c-aff7-101e-e99c-e62d97a00a8b",
-    "ts": "2026-12-21T14:04:58.792Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
