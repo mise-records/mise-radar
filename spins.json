@@ -1,5 +1,26 @@
 [
   {
+    "id": "69781621-f060-0c20-9a08-e07027e41529",
+    "ts": "2026-12-22T05:58:39.504Z",
+    "ch": "attitudefranco",
+    "artists": "Bottleneck Jay",
+    "title": "Bord de rue"
+  },
+  {
+    "id": "4e73e244-3881-42a6-3c48-1caf0f78eab4",
+    "ts": "2026-12-22T05:57:16.400Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Chaise Musicale (av. Rosalie Vaillancourt)"
+  },
+  {
+    "id": "0d05c01d-edac-6c41-56e3-62c3b1f665cd",
+    "ts": "2026-12-22T05:56:08.697Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Golden Age"
+  },
+  {
     "id": "cdbd77bf-3dbf-6ee6-229e-bd6117270a9e",
     "ts": "2026-12-22T05:54:33.242Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "120e rue",
     "title": "Il y rêve encore"
-  },
-  {
-    "id": "90c5e261-ca8d-6a32-b59a-889352982067",
-    "ts": "2026-12-21T11:23:00.860Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "1d25887b-99e0-ceee-b5c8-4bf9c4fccbd3",
-    "ts": "2026-12-21T11:20:58.011Z",
-    "ch": "attitudefranco",
-    "artists": "Naima Frank",
-    "title": "Joue de mon corps (Version acoustique)"
-  },
-  {
-    "id": "c9225db8-027a-e359-3c44-8051e7f53805",
-    "ts": "2026-12-21T11:20:32.039Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
   }
 ]
