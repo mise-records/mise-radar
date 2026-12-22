@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b7862ac-0378-1ed1-3210-6d9423dc6784",
+    "ts": "2026-12-22T07:32:48.168Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "2f7de9b2-3b46-a365-a652-dc890277c33d",
+    "ts": "2026-12-22T07:31:21.733Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "649b9eb5-a0f5-8131-d04b-06219e38b5ca",
+    "ts": "2026-12-22T07:30:03.395Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
+    "id": "ffc0ff07-fae4-cba7-63dd-5326b5eb3d7f",
+    "ts": "2026-12-22T07:29:41.904Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "f76ae639-f53a-0421-6675-f17244dc9bc3",
     "ts": "2026-12-22T07:28:08.538Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "e801afc7-21a3-941d-10ba-5c91e775e760",
-    "ts": "2026-12-21T12:50:27.560Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "8f38ccf7-b63d-0456-3f09-7e8346d1bd5f",
-    "ts": "2026-12-21T12:49:03.264Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Comment te dire (1988)"
-  },
-  {
-    "id": "c5c19c64-d108-d6e9-c820-2da0b5885ed9",
-    "ts": "2026-12-21T12:48:25.300Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "0898e6ae-2a7b-8791-f299-fe6c25e0b71f",
-    "ts": "2026-12-21T12:47:20.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
   }
 ]
