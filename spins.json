@@ -1,5 +1,33 @@
 [
   {
+    "id": "6b36d6f5-ddac-9708-6679-eab42416e76a",
+    "ts": "2026-12-22T21:03:18.917Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
+    "id": "0e460f07-d0df-33b8-bd3e-c51c873cb7fa",
+    "ts": "2026-12-22T21:03:17.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "772ff279-7f24-f7c3-2417-ac2a1bfda988",
+    "ts": "2026-12-22T21:01:04.409Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Aube",
+    "title": "Ma Casquette (1966)"
+  },
+  {
+    "id": "0390a816-17fa-035f-de86-efa0cc0447f7",
+    "ts": "2026-12-22T20:59:57.339Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
     "id": "50f18f53-723a-bfcb-d147-4abfb355a398",
     "ts": "2026-12-22T20:58:23.883Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "5b48d8e5-dbde-4141-b482-6e5aa7f97f3d",
-    "ts": "2026-12-22T02:29:34.338Z",
-    "ch": "influencefranco",
-    "artists": "Mikalya, Izzy-S",
-    "title": "Wonder Woman"
-  },
-  {
-    "id": "72ce321e-327f-759d-9861-ffa143112d26",
-    "ts": "2026-12-22T02:28:56.421Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "c848b0b7-ffea-1ecc-e6ac-734f50854c3a",
-    "ts": "2026-12-22T02:28:46.398Z",
-    "ch": "attitudefranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "de5fc269-cf8b-54f4-e2ef-74e92863e5c0",
-    "ts": "2026-12-22T02:26:38.628Z",
-    "ch": "influencefranco",
-    "artists": "Rick Pagano",
-    "title": "Comment t'oublier"
   }
 ]
