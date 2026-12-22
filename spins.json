@@ -1,5 +1,26 @@
 [
   {
+    "id": "9e0c6d4d-5d63-ac3e-368b-94322bb7c7e8",
+    "ts": "2026-12-22T07:52:40.054Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy & Lou-Adriane Cassidy",
+    "title": "Fille a porter"
+  },
+  {
+    "id": "299ae2b8-43df-c3ef-d290-feeb8ba1d3aa",
+    "ts": "2026-12-22T07:51:35.743Z",
+    "ch": "influencefranco",
+    "artists": "Valerie Carpentier",
+    "title": "Rosie"
+  },
+  {
+    "id": "3310e1fe-6412-9348-011e-632575dc57ab",
+    "ts": "2026-12-22T07:49:41.049Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "0259cb63-f455-4d14-accc-b7864b7640bb",
     "ts": "2026-12-22T07:49:11.575Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "bdb80fd6-ea4c-7491-bcf9-dd12e0ef8d41",
-    "ts": "2026-12-21T13:10:21.430Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "9fdf7c36-e05c-5281-0204-e6ac9ead6fa8",
-    "ts": "2026-12-21T13:08:47.658Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "e1d72de3-de78-a4f6-33de-1cb6d9791291",
-    "ts": "2026-12-21T13:08:33.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Rene & Nathalie Simard",
-    "title": "Tourne la page (1988)"
   }
 ]
