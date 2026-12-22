@@ -1,5 +1,47 @@
 [
   {
+    "id": "1e4b0aa6-0f77-8e0d-c3bf-a3363418146e",
+    "ts": "2026-12-22T09:19:34.744Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "e74c24cf-30ad-6764-3413-4712b5fca1c6",
+    "ts": "2026-12-22T09:19:13.947Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "d8ba1626-9be7-3d64-0d7c-564a96f81b68",
+    "ts": "2026-12-22T09:17:59.984Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "L'ere de glace"
+  },
+  {
+    "id": "fff7fd0a-715f-2ad5-933c-635e9dfa449e",
+    "ts": "2026-12-22T09:16:05.516Z",
+    "ch": "influencefranco",
+    "artists": "Naya Ali Feat. Connaisseur Ticaso",
+    "title": "Air Ali - Remix"
+  },
+  {
+    "id": "d3a10ae5-6bea-8c32-806b-4f1df9e5271a",
+    "ts": "2026-12-22T09:15:36.954Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "52ba6c57-e85a-e861-ff7e-f54444d87ed0",
+    "ts": "2026-12-22T09:15:09.916Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Cookie (1990)"
+  },
+  {
     "id": "68491fb8-22d9-00b2-277d-7d7faec4ffa9",
     "ts": "2026-12-22T09:13:05.248Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nathan Vanheuverzwijn",
     "title": "Marie"
-  },
-  {
-    "id": "94149b6d-bc10-a27c-ed7c-15fee1231a14",
-    "ts": "2026-12-21T14:39:01.078Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "High On Life"
-  },
-  {
-    "id": "4e9631fe-b853-7d82-e553-d5af5aae1a0f",
-    "ts": "2026-12-21T14:38:10.697Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
-  },
-  {
-    "id": "12da6972-7860-767d-4187-19916bdc85c6",
-    "ts": "2026-12-21T14:37:56.473Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "67579742-6026-f6f9-27b0-94f81cb273f8",
-    "ts": "2026-12-21T14:37:11.203Z",
-    "ch": "attitudefranco",
-    "artists": "Juste Robert",
-    "title": "Il fait toujours beau"
-  },
-  {
-    "id": "37af2320-2c1f-147a-3872-2829f16c60b6",
-    "ts": "2026-12-21T14:34:38.201Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "29835247-43f2-11a9-8182-c7f8f9b23742",
-    "ts": "2026-12-21T14:34:14.746Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
   }
 ]
