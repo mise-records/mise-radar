@@ -1,5 +1,33 @@
 [
   {
+    "id": "3cf58348-dd6a-af07-58ef-fec1295c75db",
+    "ts": "2026-12-22T05:18:34.683Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Phenomenal"
+  },
+  {
+    "id": "a339f547-0904-1001-e8da-1201cfe4dd73",
+    "ts": "2026-12-22T05:17:02.989Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "0ce07eee-b7ea-4a5f-5da2-1799819e29a5",
+    "ts": "2026-12-22T05:16:56.891Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Madone"
+  },
+  {
+    "id": "ccf6b451-c13c-e07a-c0d2-50dd8021fde9",
+    "ts": "2026-12-22T05:15:45.226Z",
+    "ch": "attitudefranco",
+    "artists": "Ska Sound System",
+    "title": "Pure Laine"
+  },
+  {
     "id": "ab55e013-927b-fa84-c844-b98ee62cfe59",
     "ts": "2026-12-22T05:14:48.281Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kat Pereira",
     "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "e729d61f-cff1-cd71-9d29-e6de4fede79e",
-    "ts": "2026-12-21T10:43:13.196Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "acdf71f2-64fd-2f03-75bd-9f9dc97df4e3",
-    "ts": "2026-12-21T10:42:53.366Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "4570b4cb-aead-1a11-3163-5b3e2cef32ed",
-    "ts": "2026-12-21T10:41:11.798Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "251c069c-86f9-2149-6b63-d1d193af3154",
-    "ts": "2026-12-21T10:39:41.683Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
   }
 ]
