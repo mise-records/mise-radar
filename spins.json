@@ -1,5 +1,26 @@
 [
   {
+    "id": "f7e0b004-e034-a71b-525c-a66fad7d3577",
+    "ts": "2026-12-22T01:01:50.135Z",
+    "ch": "influencefranco",
+    "artists": "SAM & Allen B",
+    "title": "Idiot"
+  },
+  {
+    "id": "c2ab2347-69d6-471e-fea8-1fed887a1c49",
+    "ts": "2026-12-22T01:01:08.140Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Presque rien (2000)"
+  },
+  {
+    "id": "0f2482cc-60f7-8ccc-f08d-5fbd7c8b487b",
+    "ts": "2026-12-22T00:59:37.867Z",
+    "ch": "influencefranco",
+    "artists": "Bermuda",
+    "title": "Beach Bode"
+  },
+  {
     "id": "03645951-79cc-6b42-2442-b25c62926944",
     "ts": "2026-12-22T00:59:03.750Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sir Pathétik",
     "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "cc5538ec-23a9-e2ba-0264-e9578aafd9b3",
-    "ts": "2026-12-21T06:30:14.935Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "2dd6a37f-2a58-9933-857a-324e0ce5adc4",
-    "ts": "2026-12-21T06:29:07.962Z",
-    "ch": "attitudefranco",
-    "artists": "Slater & Fils",
-    "title": "Watatatow"
-  },
-  {
-    "id": "2fea3dc4-3c78-b1ee-e331-b8a760a80bc2",
-    "ts": "2026-12-21T06:27:11.351Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
   }
 ]
