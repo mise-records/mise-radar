@@ -1,5 +1,33 @@
 [
   {
+    "id": "7f9b3b02-e3e4-5a18-741f-94adf78f7156",
+    "ts": "2026-12-22T06:23:11.064Z",
+    "ch": "attitudefranco",
+    "artists": "Tony Rust and the Mudhorses",
+    "title": "La route est longue"
+  },
+  {
+    "id": "4785f01a-d55c-8464-b13b-288c651ec491",
+    "ts": "2026-12-22T06:22:48.621Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Je ne te quitte pas"
+  },
+  {
+    "id": "cada7ed2-e6bd-2896-74bb-312bbbbbd1d2",
+    "ts": "2026-12-22T06:22:29.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "ca2c23c0-7030-c71b-05ad-c3a8ff26a838",
+    "ts": "2026-12-22T06:19:12.589Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "198d46cc-8857-a2f7-e5ec-85f671cc3bf2",
     "ts": "2026-12-22T06:18:27.249Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Romance"
-  },
-  {
-    "id": "98c74f6c-d90a-8d5b-a45e-aaaa8df8c434",
-    "ts": "2026-12-21T11:47:08.263Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "68887fc9-ae27-fe73-05aa-42892e56ff8d",
-    "ts": "2026-12-21T11:44:19.147Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "a6576830-6d4b-ab29-947f-464e2714fad1",
-    "ts": "2026-12-21T11:44:17.546Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie-Jade",
-    "title": "vous"
-  },
-  {
-    "id": "72e993a1-d526-cc68-79c8-34537ed3fca1",
-    "ts": "2026-12-21T11:43:11.117Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
   }
 ]
