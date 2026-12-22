@@ -1,5 +1,33 @@
 [
   {
+    "id": "ad22e699-a992-6dde-bb4f-2e54922105cc",
+    "ts": "2026-12-22T15:49:33.484Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "a35335bd-ba81-b457-89c7-49ee6a31c28f",
+    "ts": "2026-12-22T15:47:21.234Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "c1f36cd5-2478-3de7-274a-2efabe549475",
+    "ts": "2026-12-22T15:46:52.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "156e8f93-daee-8855-64f5-54d411f094a4",
+    "ts": "2026-12-22T15:46:39.219Z",
+    "ch": "attitudefranco",
+    "artists": "Ca Cloche De Noel",
+    "title": "Ton Retour Pour Noel"
+  },
+  {
     "id": "1aff0dec-7756-37ef-4abc-88794a90365c",
     "ts": "2026-12-22T15:43:23.125Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Statzz & Erika Rollin",
     "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "a7eb8333-4bf2-e2a8-76a6-c38c7c7781f5",
-    "ts": "2026-12-21T21:01:22.805Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "eeebb2f6-5dbd-7cae-184d-0bb117df1a60",
-    "ts": "2026-12-21T21:01:20.752Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "6c32ee0f-a565-91b6-155b-9a0213fc2cd9",
-    "ts": "2026-12-21T20:58:49.186Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "7adc6bf4-a2e9-79d4-55d0-81ef058271de",
-    "ts": "2026-12-21T20:58:27.041Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Le Stade"
   }
 ]
