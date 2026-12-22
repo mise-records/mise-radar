@@ -1,5 +1,26 @@
 [
   {
+    "id": "2520a2f9-af74-872f-c348-9b4190d33260",
+    "ts": "2026-12-22T19:59:09.088Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "ece5e096-961c-d67a-f84e-10f61b70fd1f",
+    "ts": "2026-12-22T19:58:03.600Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "81e3fdf6-cbcd-3149-388b-2dadf7067cc3",
+    "ts": "2026-12-22T19:58:02.228Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "56706e25-c5c2-dc6a-8c22-9d934182b2e7",
     "ts": "2026-12-22T19:55:13.272Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mirani Coelho",
     "title": "Caramel salé"
-  },
-  {
-    "id": "9772641e-accd-c3ac-19c6-61371acdcee9",
-    "ts": "2026-12-22T01:23:00.472Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
-  },
-  {
-    "id": "45e020cc-9491-d1e0-439a-80f4985458f5",
-    "ts": "2026-12-22T01:22:47.923Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "0bac1810-7964-4705-c73a-7f2e194c5388",
-    "ts": "2026-12-22T01:21:25.151Z",
-    "ch": "influencefranco",
-    "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
-    "title": "Rien"
   }
 ]
