@@ -1,5 +1,47 @@
 [
   {
+    "id": "0bf0f632-ef43-e42d-7aed-f4427a407d1e",
+    "ts": "2026-12-22T09:59:45.103Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "SEPTEMBRE"
+  },
+  {
+    "id": "9653b163-e5d8-abeb-916b-47cd5aac9c51",
+    "ts": "2026-12-22T09:59:02.300Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "dd2ee9de-0597-1461-e476-839b8561e3a4",
+    "ts": "2026-12-22T09:58:46.609Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Sans visage"
+  },
+  {
+    "id": "77c81fb9-d11d-1d08-2ad7-efd058500242",
+    "ts": "2026-12-22T09:57:27.314Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "1dbe267a-2ea4-c479-0634-c6c245f232e6",
+    "ts": "2026-12-22T09:56:25.673Z",
+    "ch": "attitudefranco",
+    "artists": "Le Clan de la Savate",
+    "title": "Grandi dans l'ombre (Radio Edit)"
+  },
+  {
+    "id": "64f571a6-6f68-a14c-449a-efe6bb511314",
+    "ts": "2026-12-22T09:54:44.460Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
     "id": "72a37466-be68-fdce-4b84-83bb23a427c1",
     "ts": "2026-12-22T09:53:24.095Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Connaisseur",
     "title": "A Montreal"
-  },
-  {
-    "id": "637ae13b-9f54-1810-7ce0-d39ceca4b85a",
-    "ts": "2026-12-21T15:17:56.434Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "cf52d47c-7b10-4323-f443-686883bd7a35",
-    "ts": "2026-12-21T15:17:12.591Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "4dd7b663-70d2-8998-8774-056f7a8388ef",
-    "ts": "2026-12-21T15:15:52.942Z",
-    "ch": "attitudefranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Nous apres nous"
-  },
-  {
-    "id": "b3e502f9-940c-35ef-84f0-544878b495cb",
-    "ts": "2026-12-21T15:13:44.230Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "23a44ea5-2487-0551-8ee5-8860c592bc8b",
-    "ts": "2026-12-21T15:12:46.139Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "e6bcf937-c5f6-2969-eeda-7be00fe0ac9b",
-    "ts": "2026-12-21T15:12:34.528Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
   }
 ]
