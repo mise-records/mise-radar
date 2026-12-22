@@ -1,5 +1,26 @@
 [
   {
+    "id": "03de6364-b61f-f0c3-4877-79b286ebb0a9",
+    "ts": "2026-12-22T22:18:15.478Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "d8e872b4-f5f5-af86-d185-a375552b2ef9",
+    "ts": "2026-12-22T22:17:38.601Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "930991c0-b9f7-a61a-d915-5670dade9da4",
+    "ts": "2026-12-22T22:16:16.004Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
     "id": "6d45e3a4-c2f5-f0aa-e9dd-e7931fdc2d09",
     "ts": "2026-12-22T22:15:48.429Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Larynx",
     "title": "Chu tellement jeune"
-  },
-  {
-    "id": "726cbacc-3b50-bda2-729c-15ca88c9c211",
-    "ts": "2026-12-22T03:47:12.840Z",
-    "ch": "influencefranco",
-    "artists": "Poirier",
-    "title": "Rien n'est impossible feat. Sarahmee & FXLR"
-  },
-  {
-    "id": "238d55f8-cfff-bb55-d892-d27eef2aea63",
-    "ts": "2026-12-22T03:46:44.691Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "6202d470-cee3-44fb-6a12-b69b39c3e977",
-    "ts": "2026-12-22T03:44:09.486Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "L'hiver feat. Karim Ouellet"
   }
 ]
