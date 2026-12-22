@@ -1,5 +1,33 @@
 [
   {
+    "id": "8007f08f-9084-6b9b-d9c0-fdab9bd1d571",
+    "ts": "2026-12-22T04:57:23.436Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
+    "id": "8b272821-6cf8-ea6b-77d8-e0c407fea9a3",
+    "ts": "2026-12-22T04:57:12.660Z",
+    "ch": "influencefranco",
+    "artists": "Beast & Sans Pression",
+    "title": "Saute"
+  },
+  {
+    "id": "0a851031-6dae-9c06-b6e7-8151f097be3a",
+    "ts": "2026-12-22T04:56:22.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "4fb4b24a-9d84-58fe-e472-231a70aaf517",
+    "ts": "2026-12-22T04:54:57.880Z",
+    "ch": "influencefranco",
+    "artists": "Soraï",
+    "title": "GRHOE UP"
+  },
+  {
     "id": "ea67f6f9-e7a8-2c51-a3d9-7735da12e5d4",
     "ts": "2026-12-22T04:53:34.705Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simon Kearney",
     "title": "Mes Pants"
-  },
-  {
-    "id": "e8e84307-d021-fb33-70d1-a342bbdf5ec7",
-    "ts": "2026-12-21T10:22:32.216Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "1d69661e-d816-c0a2-213c-0fff66fd918f",
-    "ts": "2026-12-21T10:20:25.553Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "d362405a-565a-0b30-4401-12b69385bc4f",
-    "ts": "2026-12-21T10:19:45.459Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "0ac35db3-485d-7e6b-e098-a971ea45481b",
-    "ts": "2026-12-21T10:17:43.180Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
   }
 ]
