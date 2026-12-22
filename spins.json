@@ -1,5 +1,26 @@
 [
   {
+    "id": "2106700b-b066-71d4-b111-5b831aba0f62",
+    "ts": "2026-12-22T09:03:36.826Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Noir Eden"
+  },
+  {
+    "id": "4dd31ca7-5f3d-b34a-a2dd-b5dfc4993f35",
+    "ts": "2026-12-22T09:02:37.816Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
+    "id": "0e366c78-f762-828f-f2b2-148dcef8307e",
+    "ts": "2026-12-22T09:02:18.551Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
     "id": "27eb78b1-1346-0396-896e-8cb4c0c13a54",
     "ts": "2026-12-22T08:59:38.585Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "59e34318-3afe-4643-a6cb-0f5bf81abc8a",
-    "ts": "2026-12-21T14:22:25.847Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "06df6810-d661-789a-0b07-91d65f6122d6",
-    "ts": "2026-12-21T14:21:54.409Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
-  },
-  {
-    "id": "57f5bad5-de1d-4087-5859-cede9553c1cd",
-    "ts": "2026-12-21T14:21:43.229Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
   }
 ]
