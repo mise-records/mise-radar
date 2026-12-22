@@ -1,5 +1,47 @@
 [
   {
+    "id": "39de9c58-0bdf-ba82-8731-16c3e24d7185",
+    "ts": "2026-12-22T18:54:56.957Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Beliveau",
+    "title": "Cover girl (1985)"
+  },
+  {
+    "id": "3a13ad78-d5d9-cd0a-ef5f-ced7ecc2de2b",
+    "ts": "2026-12-22T18:54:40.225Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "c8c12261-51e0-2e6f-cf65-0fbc73f0202e",
+    "ts": "2026-12-22T18:52:38.303Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Quelque chose"
+  },
+  {
+    "id": "c28d894e-31eb-3bf7-6c96-68162ec211e1",
+    "ts": "2026-12-22T18:51:21.041Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "b2a48925-8976-c8c4-6b56-a1881be97827",
+    "ts": "2026-12-22T18:51:07.357Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "9c79c946-baef-bbc5-b1b5-e5d938c3952b",
+    "ts": "2026-12-22T18:49:14.440Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Viens qu'on se fatigue"
+  },
+  {
     "id": "27622556-616b-8f19-72b2-5172f2c902eb",
     "ts": "2026-12-22T18:48:03.341Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bobo Ono",
     "title": "Hollywood"
-  },
-  {
-    "id": "511d48db-7b42-3ec4-b51a-7c5c11c4d11c",
-    "ts": "2026-12-22T00:13:46.201Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "2c06c74c-4c86-8e1e-5b9c-298e3c8ddb10",
-    "ts": "2026-12-22T00:13:00.418Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "8de4d302-d745-12a5-6a09-f6a1408fdb29",
-    "ts": "2026-12-22T00:12:34.998Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Smile dans face"
-  },
-  {
-    "id": "04d8c027-c846-be8b-b290-921bdc5a2c7a",
-    "ts": "2026-12-22T00:09:39.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Etienne Daho",
-    "title": "Tombe pour la France (1986)"
-  },
-  {
-    "id": "b97638ef-7547-b7e9-3d78-18bd4b07b826",
-    "ts": "2026-12-22T00:09:33.443Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La vie a 2 (1999)"
-  },
-  {
-    "id": "d7c27802-a13e-79e1-a886-256bcceebc46",
-    "ts": "2026-12-22T00:09:21.767Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
   }
 ]
