@@ -1,5 +1,33 @@
 [
   {
+    "id": "92db5c95-be23-4317-9b6c-27c2564af31a",
+    "ts": "2026-12-22T01:29:16.572Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "67cdda41-8ca7-abc2-4022-7030aaa85d51",
+    "ts": "2026-12-22T01:27:23.482Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "5c1ee22c-719f-fd32-107a-2dc65ef93644",
+    "ts": "2026-12-22T01:27:21.501Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Plus je sais, mieux je suis"
+  },
+  {
+    "id": "2800039d-5a0c-8ac7-8c1a-e4db0487fda4",
+    "ts": "2026-12-22T01:24:16.196Z",
+    "ch": "influencefranco",
+    "artists": "Mirani Coelho",
+    "title": "Caramel salé"
+  },
+  {
     "id": "9772641e-accd-c3ac-19c6-61371acdcee9",
     "ts": "2026-12-22T01:23:00.472Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fanny Bloom",
     "title": "Piscine (2014)"
-  },
-  {
-    "id": "50682bfb-00e6-2bd5-3e37-7d54ece6e991",
-    "ts": "2026-12-21T06:55:32.567Z",
-    "ch": "attitudefranco",
-    "artists": "Mardi Noir",
-    "title": "Nourrir Les Loups"
-  },
-  {
-    "id": "0fa7233d-6696-f595-1709-d2397907af5f",
-    "ts": "2026-12-21T06:52:57.471Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "9a9923fa-ce0a-df9d-79e6-4f4970f5f9fb",
-    "ts": "2026-12-21T06:52:52.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "caf3e4cc-bc27-37c1-c5af-763ec5ba7505",
-    "ts": "2026-12-21T06:52:32.697Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Corrine"
   }
 ]
