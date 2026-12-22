@@ -1,5 +1,47 @@
 [
   {
+    "id": "2ce5f614-4a2e-53d6-fbdb-a053404cc0cc",
+    "ts": "2026-12-22T06:45:07.786Z",
+    "ch": "attitudefranco",
+    "artists": "PUST",
+    "title": "Y a pas d'pantoute"
+  },
+  {
+    "id": "d826dc8d-8dce-856b-e741-9207dff86b83",
+    "ts": "2026-12-22T06:43:55.945Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
+    "id": "80529bfe-d825-6438-4e7b-9da8901d360e",
+    "ts": "2026-12-22T06:43:25.826Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "b485070e-fa73-0381-dd6a-92bd5823f487",
+    "ts": "2026-12-22T06:42:17.070Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
+    "id": "054fbf03-7f49-855c-b111-7b3313ce06b4",
+    "ts": "2026-12-22T06:40:37.487Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "5c3864bc-4d4e-ce51-3b65-4668f7bb62e6",
+    "ts": "2026-12-22T06:39:30.596Z",
+    "ch": "lestubesfranco",
+    "artists": "Ultra Orange",
+    "title": "Little Girl (Petite Fille De L'Espace)"
+  },
+  {
     "id": "2cf09bae-5464-68d9-a13b-3dd5d5ef1dda",
     "ts": "2026-12-22T06:38:29.538Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Damien Robitaille",
     "title": "Homme Autonome (2009)"
-  },
-  {
-    "id": "be18b572-14f8-8250-ecfb-a2bf8e0b39d4",
-    "ts": "2026-12-21T12:04:50.539Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Doudou"
-  },
-  {
-    "id": "ddccccdb-5bbf-8896-1835-f0997eb3fd37",
-    "ts": "2026-12-21T12:04:01.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "4e21434b-c849-3c74-5737-991d2edbc4c9",
-    "ts": "2026-12-21T12:03:22.871Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "e8b17ab3-09b9-2bcb-52a5-fdc11fb768d4",
-    "ts": "2026-12-21T12:01:32.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "0dc6c5a4-a559-7dde-c4d7-0c6c3c40106d",
-    "ts": "2026-12-21T12:01:08.237Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "74e6249b-81b1-a794-bdcd-f1e2934004ae",
-    "ts": "2026-12-21T12:00:52.544Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
   }
 ]
