@@ -1,5 +1,26 @@
 [
   {
+    "id": "58f459ed-b920-5134-bd83-2eda7c8bae3f",
+    "ts": "2026-12-22T22:12:39.106Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "8fa1c4a5-e838-db80-c184-70ce6a35d77d",
+    "ts": "2026-12-22T22:10:32.982Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "90404f12-9a4a-9bad-e9b9-0c0fd44a1739",
+    "ts": "2026-12-22T22:10:25.692Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
     "id": "bda3a71d-2d7e-12fd-5c07-d9934605d94d",
     "ts": "2026-12-22T22:09:46.460Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emile Bilodeau",
     "title": "Ca va (2016)"
-  },
-  {
-    "id": "09eeb20a-f31e-87bc-c994-bced3ec7ac3f",
-    "ts": "2026-12-22T03:41:17.061Z",
-    "ch": "influencefranco",
-    "artists": "Jo & Lazy",
-    "title": "Au Canada"
-  },
-  {
-    "id": "508220c8-03a5-50ba-3504-4b7492c993f4",
-    "ts": "2026-12-22T03:39:32.596Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "2ebc22a0-9b02-c6e9-4db5-e1322016422f",
-    "ts": "2026-12-22T03:39:08.891Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lacas",
-    "title": "Apres l'hiver"
   }
 ]
