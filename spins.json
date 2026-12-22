@@ -1,5 +1,26 @@
 [
   {
+    "id": "12be831c-7793-9611-f321-a08d672e52bf",
+    "ts": "2026-12-22T10:03:07.696Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "d094e2da-287e-70dd-91db-3b88721d711c",
+    "ts": "2026-12-22T10:02:52.920Z",
+    "ch": "attitudefranco",
+    "artists": "Laure Herno",
+    "title": "De toutes les couleurs"
+  },
+  {
+    "id": "8b5106df-9cbb-7739-fd78-424b8676fdf1",
+    "ts": "2026-12-22T10:02:18.214Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "0bf0f632-ef43-e42d-7aed-f4427a407d1e",
     "ts": "2026-12-22T09:59:45.103Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bruno Pelletier & 3 & Moi",
     "title": "L'envie de la vie"
-  },
-  {
-    "id": "0647a103-8417-3467-1a94-4bfd7c4e2780",
-    "ts": "2026-12-21T15:21:46.575Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "bce8baaa-276f-3e64-88aa-e1b554485692",
-    "ts": "2026-12-21T15:19:41.274Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Schembri",
-    "title": "Elle danse"
-  },
-  {
-    "id": "aeedf54d-dff5-f9fe-5631-7af50373363f",
-    "ts": "2026-12-21T15:19:40.889Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
   }
 ]
