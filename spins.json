@@ -1,5 +1,40 @@
 [
   {
+    "id": "4046f866-1eab-e686-9659-25640f04f92c",
+    "ts": "2026-12-22T09:08:39.560Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "f38e42bd-db19-a90b-5918-53dd3af7dccc",
+    "ts": "2026-12-22T09:08:33.677Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "89d22a79-5cc7-1bcc-9f2f-58bedd668b40",
+    "ts": "2026-12-22T09:07:11.047Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Tout est permis"
+  },
+  {
+    "id": "cf87f5d2-ef69-3fd8-fe15-f20ed1f74949",
+    "ts": "2026-12-22T09:05:30.785Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "04fc3a3a-dbeb-df50-19b7-10a9e8ead561",
+    "ts": "2026-12-22T09:05:02.224Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "2106700b-b066-71d4-b111-5b831aba0f62",
     "ts": "2026-12-22T09:03:36.826Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "550612c2-174f-a1ec-3062-2d7f04868fa8",
-    "ts": "2026-12-21T14:28:45.575Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "92e0239f-359d-6e71-9a06-ddc46929f3c6",
-    "ts": "2026-12-21T14:27:45.524Z",
-    "ch": "influencefranco",
-    "artists": "Shreez x Peeda x Tizzo",
-    "title": "Pinata"
-  },
-  {
-    "id": "46aa5e86-6938-a087-ebb3-767339434b31",
-    "ts": "2026-12-21T14:25:43.978Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "bf60bb48-0423-f5a5-03a0-fba6d8eb0583",
-    "ts": "2026-12-21T14:25:01.688Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "aa6cd5bb-a7c3-c807-e16b-e968a1564f31",
-    "ts": "2026-12-21T14:24:51.633Z",
-    "ch": "attitudefranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
