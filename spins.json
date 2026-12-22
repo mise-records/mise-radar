@@ -1,5 +1,47 @@
 [
   {
+    "id": "a94c1d6a-d68b-ad74-9f01-a17091af54c0",
+    "ts": "2026-12-22T08:19:26.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
+    "id": "9d7407c0-1811-a8ac-e1ce-fed5a3d8e75f",
+    "ts": "2026-12-22T08:18:18.788Z",
+    "ch": "attitudefranco",
+    "artists": "Chances",
+    "title": "L'heure bleue"
+  },
+  {
+    "id": "e84cdd19-62d5-bab2-b2f6-317958501e99",
+    "ts": "2026-12-22T08:17:49.862Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "a012eaa6-1c82-f052-d92e-6c0ccd4477fa",
+    "ts": "2026-12-22T08:15:59.025Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Je combats le spleen (2000)"
+  },
+  {
+    "id": "e33be08a-17e2-532d-259c-9aa9ef495c1b",
+    "ts": "2026-12-22T08:15:49.092Z",
+    "ch": "influencefranco",
+    "artists": "Laurie",
+    "title": "Tu reviendras"
+  },
+  {
+    "id": "be79f728-9ca0-c742-2d95-3ab6624864a2",
+    "ts": "2026-12-22T08:14:14.627Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Salut Salaud (1990)"
+  },
+  {
     "id": "41a7ff70-bc9d-99c1-a103-662603d50f99",
     "ts": "2026-12-22T08:13:34.591Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "@siriusxmfranco, @mariemeqc",
     "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "94e25551-e55a-eb31-72fd-c76e698a32d2",
-    "ts": "2026-12-21T13:38:42.478Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "50bb974d-144d-d5b9-de68-f15d74d46ebb",
-    "ts": "2026-12-21T13:37:38.276Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "f7ad829b-30b9-25e1-0198-d5c28fe35e6a",
-    "ts": "2026-12-21T13:36:05.441Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "b6b0aefc-7129-e43e-3fbc-958b7c415dd0",
-    "ts": "2026-12-21T13:35:33.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Youri (2006)"
-  },
-  {
-    "id": "a0a8e23c-5290-e3da-c4f2-c1a83a0bac41",
-    "ts": "2026-12-21T13:34:14.553Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Ariane Roy",
-    "title": "Champagne rubis"
-  },
-  {
-    "id": "65d28237-026b-d86a-974a-64afd389c507",
-    "ts": "2026-12-21T13:33:36.554Z",
-    "ch": "influencefranco",
-    "artists": "Maky Lavender & David Campana",
-    "title": "i was gone"
   }
 ]
