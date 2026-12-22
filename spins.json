@@ -1,5 +1,26 @@
 [
   {
+    "id": "7bd2348f-e56a-6cae-1ff1-8ff462c7bb71",
+    "ts": "2026-12-22T00:48:25.962Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Le temps passe (2003)"
+  },
+  {
+    "id": "654ac21c-863a-598b-6641-a01ab3ec4651",
+    "ts": "2026-12-22T00:46:58.034Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "cc04a557-af31-3595-f323-1d410d435e01",
+    "ts": "2026-12-22T00:46:39.300Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
     "id": "f9ae64e4-d812-a9c1-c2a9-5547ad11d836",
     "ts": "2026-12-22T00:45:17.772Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dead Obies",
     "title": "Doo Wop"
-  },
-  {
-    "id": "3e3c0dc5-2eb9-c5c3-2119-0403237e367c",
-    "ts": "2026-12-21T06:16:17.364Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "5fefa347-3211-ad7a-0f2c-da09844ffadf",
-    "ts": "2026-12-21T06:15:17.785Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Aureole"
-  },
-  {
-    "id": "d42b2f2e-7d0f-bc1f-00dd-43e8435cc90c",
-    "ts": "2026-12-21T06:13:13.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
   }
 ]
