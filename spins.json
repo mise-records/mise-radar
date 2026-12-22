@@ -1,5 +1,19 @@
 [
   {
+    "id": "984f4fb0-eb34-499c-0a11-3810e49505db",
+    "ts": "2026-12-22T17:24:18.419Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "c294e800-e97a-d883-3d2f-1e83c805f074",
+    "ts": "2026-12-22T17:22:43.462Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
     "id": "b11ff818-0fef-018e-0d72-9b4a83d411b9",
     "ts": "2026-12-22T17:22:10.482Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laura Schembri",
     "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "4fa2cec4-1982-118b-9e66-8d4223e5a25b",
-    "ts": "2026-12-21T22:43:57.367Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "f0ddfa40-f4a8-2743-2c16-31cf79298d4a",
-    "ts": "2026-12-21T22:43:51.984Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
   }
 ]
