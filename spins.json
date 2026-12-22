@@ -1,5 +1,47 @@
 [
   {
+    "id": "6e5e9996-fad2-5209-0d6b-d132091104be",
+    "ts": "2026-12-22T16:39:02.823Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "3efd214b-d685-162e-c1d6-9d8f7f5fbea6",
+    "ts": "2026-12-22T16:38:50.980Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "1f4eb733-ce55-bcdc-3f2b-9653c0be0a44",
+    "ts": "2026-12-22T16:37:59.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "2c0d662c-c0d5-98b8-3770-7a5f176ce6eb",
+    "ts": "2026-12-22T16:35:39.027Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "b96ae094-6cd6-22e1-58db-24005c920b2a",
+    "ts": "2026-12-22T16:34:45.684Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "73dac751-0d4b-121c-a3dc-c5e1ded2e0ac",
+    "ts": "2026-12-22T16:34:44.965Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
     "id": "13418703-3ec6-369a-8617-6de4276b563d",
     "ts": "2026-12-22T16:33:36.437Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daran Et Les Chaises",
     "title": "Dormir dehors (1994)"
-  },
-  {
-    "id": "7987fe27-1a08-004a-100f-04da098e6793",
-    "ts": "2026-12-21T21:54:20.330Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "62babbc3-36af-7784-ff7a-500eaead2ded",
-    "ts": "2026-12-21T21:52:28.875Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "9a9c98c3-6af4-ea1c-0339-1b0b8e9565f6",
-    "ts": "2026-12-21T21:52:06.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "5b4cf613-032a-c151-5c90-53ea5858a185",
-    "ts": "2026-12-21T21:51:07.747Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "648f0cdd-7c66-b724-43fb-90d30cb4ae4f",
-    "ts": "2026-12-21T21:49:01.623Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "9e4c7421-6ea7-9108-ea92-85e68671040f",
-    "ts": "2026-12-21T21:48:18.758Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
