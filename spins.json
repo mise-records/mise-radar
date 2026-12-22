@@ -1,5 +1,47 @@
 [
   {
+    "id": "33a29075-3fb1-9ada-4a22-343725e76786",
+    "ts": "2026-12-22T04:14:18.498Z",
+    "ch": "attitudefranco",
+    "artists": "Sébastien Tellier & COLORS",
+    "title": "Parfum Diamant - A COLORS SHOW"
+  },
+  {
+    "id": "0020a8b8-f5cf-8e07-3cd3-664641a40d6d",
+    "ts": "2026-12-22T04:14:16.725Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "42c531f9-9078-3bbb-b75e-63e411840f7f",
+    "ts": "2026-12-22T04:13:17.111Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "e0cb39c0-c282-e595-24bb-34522b5c2b42",
+    "ts": "2026-12-22T04:11:37.149Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "491bb961-e228-14e5-d309-4e9d161bce80",
+    "ts": "2026-12-22T04:10:37.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "8b64f168-5772-bfee-9214-d0b1f05d1e4c",
+    "ts": "2026-12-22T04:10:34.547Z",
+    "ch": "attitudefranco",
+    "artists": "Lucill",
+    "title": "Compte a rebours"
+  },
+  {
     "id": "d48bdf06-231b-7202-e809-a54e49606e85",
     "ts": "2026-12-22T04:08:12.225Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Benny Adam, Khadija El Warzazia",
     "title": "Mok ya mok"
-  },
-  {
-    "id": "56f82bf5-41ea-a41e-60fe-ea024fd26bbb",
-    "ts": "2026-12-21T09:35:53.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Chinatown (1974)"
-  },
-  {
-    "id": "1dce3a53-1fe2-d072-a866-1dd1ddbf484d",
-    "ts": "2026-12-21T09:33:43.115Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "1878bf23-577f-93e4-4a3d-51680cb447f4",
-    "ts": "2026-12-21T09:33:06.729Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "f34af980-a020-7ae7-82c4-245e393590aa",
-    "ts": "2026-12-21T09:32:03.397Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "642de20d-d1f9-7eb1-607d-4a552f1475d5",
-    "ts": "2026-12-21T09:30:41.100Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "2a1e8bc3-6223-5e53-ff7a-1f11fe32424b",
-    "ts": "2026-12-21T09:29:46.464Z",
-    "ch": "attitudefranco",
-    "artists": "Elia Laure",
-    "title": "Vertige De Decembre"
   }
 ]
