@@ -1,5 +1,33 @@
 [
   {
+    "id": "01c9a9f9-8a55-9071-32b9-00c1642c2cc3",
+    "ts": "2026-12-22T11:23:15.803Z",
+    "ch": "attitudefranco",
+    "artists": "Benjamin Biolay",
+    "title": "Ecran total"
+  },
+  {
+    "id": "198f6bfc-94a3-8c7a-d2bf-be4cd17b8124",
+    "ts": "2026-12-22T11:22:33.495Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "ddb708dc-2599-232d-53df-240e5b04fa61",
+    "ts": "2026-12-22T11:22:05.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "a3d0b7b7-1adb-9ccc-d305-c4001de08e8a",
+    "ts": "2026-12-22T11:20:40.736Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Les ferrofluides fleurs"
+  },
+  {
     "id": "8688fe63-adaf-b7ec-31b5-6dd8077300f2",
     "ts": "2026-12-22T11:20:03.708Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "5040b510-b6db-86a3-7781-f5de8cef5999",
-    "ts": "2026-12-21T16:38:13.903Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "265d3993-95c2-ec26-b4b3-b23932e74c4f",
-    "ts": "2026-12-21T16:36:24.854Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "Gaye"
-  },
-  {
-    "id": "e3e85372-aa20-bbb4-0db0-36c6399a193b",
-    "ts": "2026-12-21T16:35:31.271Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "af58c129-ac49-5420-3558-80c045fa835f",
-    "ts": "2026-12-21T16:35:08.129Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
   }
 ]
