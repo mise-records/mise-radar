@@ -1,5 +1,26 @@
 [
   {
+    "id": "3201f966-cf49-27d7-dafe-8e9fdc7d808d",
+    "ts": "2026-12-22T03:33:47.858Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Palestina"
+  },
+  {
+    "id": "757942a8-5613-57ec-9629-1359b8a735eb",
+    "ts": "2026-12-22T03:31:52.894Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "69b84e01-c3b6-fc0c-f10c-7d58e06b3e64",
+    "ts": "2026-12-22T03:31:48.339Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "e6a045fc-5897-ff8f-82f9-04f11641515e",
     "ts": "2026-12-22T03:29:42.133Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Statzz & Erika Rollin",
     "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "b8f716e5-a252-bed3-4e81-43bfc5477616",
-    "ts": "2026-12-21T08:58:14.957Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "2963b5df-135b-918a-6593-f03da612845d",
-    "ts": "2026-12-21T08:56:42.261Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "ed471b58-f364-8eb5-79fd-0f27e0f41e3e",
-    "ts": "2026-12-21T08:55:16.950Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Parce qu'on vient de loin (2002)"
   }
 ]
