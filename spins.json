@@ -1,5 +1,33 @@
 [
   {
+    "id": "28b3711a-2d3b-f6b7-7895-162d428ab11e",
+    "ts": "2026-12-22T23:29:58.761Z",
+    "ch": "influencefranco",
+    "artists": "Dice B",
+    "title": "Ça va marcher"
+  },
+  {
+    "id": "4f91b895-94a6-dfa2-a1fe-550400bdd64d",
+    "ts": "2026-12-22T23:27:33.319Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "e3857f78-1459-bd14-2b23-ff4f3fd97e42",
+    "ts": "2026-12-22T23:27:29.266Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "6f0dc6c5-45c1-661e-b630-bbbfdeed67d2",
+    "ts": "2026-12-22T23:26:59.864Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
     "id": "09a7aed4-cdfd-5a35-d157-764b437dfc77",
     "ts": "2026-12-22T23:25:32.238Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "4fb4b24a-9d84-58fe-e472-231a70aaf517",
-    "ts": "2026-12-22T04:54:57.880Z",
-    "ch": "influencefranco",
-    "artists": "Soraï",
-    "title": "GRHOE UP"
-  },
-  {
-    "id": "ea67f6f9-e7a8-2c51-a3d9-7735da12e5d4",
-    "ts": "2026-12-22T04:53:34.705Z",
-    "ch": "attitudefranco",
-    "artists": "Alfa Rococo",
-    "title": "Voler"
-  },
-  {
-    "id": "9869e935-cbd7-4f7d-4d53-e7be51831e05",
-    "ts": "2026-12-22T04:52:49.198Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Pour une histoire d'un soir (1987)"
-  },
-  {
-    "id": "651aa2bb-c1b7-1f50-168f-089039988b44",
-    "ts": "2026-12-22T04:52:05.844Z",
-    "ch": "influencefranco",
-    "artists": "ZorroSlice",
-    "title": "GO!"
   }
 ]
