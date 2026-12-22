@@ -1,5 +1,26 @@
 [
   {
+    "id": "0080ede6-2667-33f9-6c44-ea07f2f8933b",
+    "ts": "2026-12-22T23:23:13.726Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "89b36a35-ce2e-f75e-b878-74f1191886f4",
+    "ts": "2026-12-22T23:23:13.451Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "c18a3e25-a73c-5875-a123-d7dcbc47704d",
+    "ts": "2026-12-22T23:20:54.082Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
     "id": "0bdeb1a2-39b4-4c00-f0b7-e26f2b75c7f1",
     "ts": "2026-12-22T23:20:20.072Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "pol",
     "title": "mélodie (take 3)"
-  },
-  {
-    "id": "6a405384-91c3-dc57-faff-b4b32b80445d",
-    "ts": "2026-12-22T04:50:23.999Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "835475e9-7d8c-d24d-7fb0-2f35ef8ae91d",
-    "ts": "2026-12-22T04:50:22.751Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Emmène-moi (2012)"
-  },
-  {
-    "id": "ef5cfb30-6c28-e314-a111-8a4fb2c29410",
-    "ts": "2026-12-22T04:49:26.678Z",
-    "ch": "influencefranco",
-    "artists": "Kelzk",
-    "title": "Trop Parle (feat. Shah Frank)"
   }
 ]
