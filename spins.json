@@ -1,5 +1,26 @@
 [
   {
+    "id": "b8b2eb45-c26f-4157-b500-ab16394c69fe",
+    "ts": "2026-12-22T17:27:17.235Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "2e3201d0-da55-2c75-1edc-b8d668e5cb3a",
+    "ts": "2026-12-22T17:26:31.121Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "b6040355-5311-0690-b59c-fcb6968c6382",
+    "ts": "2026-12-22T17:26:08.065Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
     "id": "984f4fb0-eb34-499c-0a11-3810e49505db",
     "ts": "2026-12-22T17:24:18.419Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Belanger",
     "title": "Opium (1992)"
-  },
-  {
-    "id": "da1bb917-3e3f-b16c-60fe-1ee78ef936ea",
-    "ts": "2026-12-21T22:48:18.010Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "5e0c5c67-7eec-7ca8-0bd9-6765a3e05bef",
-    "ts": "2026-12-21T22:48:06.194Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "3deddb06-12b2-e2f9-083c-7abdba36d70c",
-    "ts": "2026-12-21T22:45:47.265Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
   }
 ]
