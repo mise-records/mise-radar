@@ -1,5 +1,26 @@
 [
   {
+    "id": "38b5faa1-a981-2954-f6a8-b653330833dd",
+    "ts": "2026-12-22T09:33:54.725Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
+    "id": "31d9b0c3-3f57-62c2-1ef8-0d85517ab74f",
+    "ts": "2026-12-22T09:33:05.717Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "9495f681-25d0-335c-8bdf-1571a4f973a9",
+    "ts": "2026-12-22T09:32:29.968Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
     "id": "fee23408-76e3-998d-3565-c48034431920",
     "ts": "2026-12-22T09:30:01.822Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "IRDENS EXANTUS",
     "title": "Fete"
-  },
-  {
-    "id": "6e4f4b21-7830-5ff6-33f1-76db59da9042",
-    "ts": "2026-12-21T14:52:15.569Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "a8402f78-71e4-7edd-74de-e4e3dbef0872",
-    "ts": "2026-12-21T14:52:03.698Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Les coeurs sur la plage"
-  },
-  {
-    "id": "3f051920-a662-1c44-bef6-eec5fe445ac5",
-    "ts": "2026-12-21T14:50:53.926Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
