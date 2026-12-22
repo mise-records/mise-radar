@@ -1,5 +1,26 @@
 [
   {
+    "id": "f6a484f8-538f-d488-750c-49ea5f7f990d",
+    "ts": "2026-12-22T14:17:02.417Z",
+    "ch": "attitudefranco",
+    "artists": "Rive Nord",
+    "title": "Le pacte"
+  },
+  {
+    "id": "af8b8da5-c5d3-2e25-ab48-f841c5fcbcb7",
+    "ts": "2026-12-22T14:16:41.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "7bad4c2e-21e3-3cea-50e4-d01d54fd5ecb",
+    "ts": "2026-12-22T14:15:58.536Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
     "id": "c66d82e9-216e-dff6-d31c-9bd74a3baf18",
     "ts": "2026-12-22T14:13:28.246Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "CLCTF",
     "title": "Ready For Love"
-  },
-  {
-    "id": "c3af6a07-b818-f755-0dca-e6ed653989e0",
-    "ts": "2026-12-21T19:28:30.850Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rats D'swompe",
-    "title": "Petit Cadeau"
-  },
-  {
-    "id": "969a9c81-afde-a4f4-1842-cf9970676494",
-    "ts": "2026-12-21T19:26:06.551Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "a6b745c0-46e1-16c5-949b-629a3abaaf5b",
-    "ts": "2026-12-21T19:24:58.291Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
