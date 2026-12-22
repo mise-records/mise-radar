@@ -1,5 +1,47 @@
 [
   {
+    "id": "db23818c-8e49-20fd-4268-7044b6bbbb1c",
+    "ts": "2026-12-22T14:38:28.093Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "54dbbad7-b24e-c668-9187-a81a638ae328",
+    "ts": "2026-12-22T14:37:04.170Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Le petit pain au chocolat"
+  },
+  {
+    "id": "96ada771-e9a1-33bc-f1f1-6ca9cf0a0495",
+    "ts": "2026-12-22T14:36:50.787Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "fde7df0c-480d-2860-9f9e-95f09d9f9838",
+    "ts": "2026-12-22T14:35:33.307Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "2e21ae05-bfa8-cd23-beae-df2eb275c63a",
+    "ts": "2026-12-22T14:34:17.081Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Replay"
+  },
+  {
+    "id": "b727571d-c3b2-ad00-50b6-42e66270aff6",
+    "ts": "2026-12-22T14:33:41.817Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
     "id": "44e6b8fe-a89d-2e66-e70e-0a25409038a3",
     "ts": "2026-12-22T14:32:18.542Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Après Tout",
     "title": "On fera briller le ciel"
-  },
-  {
-    "id": "6647d3b2-5d95-f6bc-f8b3-876a47fe735c",
-    "ts": "2026-12-21T19:48:24.073Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "64ea47fa-b4fd-4455-28b9-5aa9671997f6",
-    "ts": "2026-12-21T19:48:03.145Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "OK"
-  },
-  {
-    "id": "f492b2d0-f3c9-a39c-8bc5-7fedeae8ec3d",
-    "ts": "2026-12-21T19:45:38.239Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "78f818c0-4511-d32d-a21c-dd099bc8208f",
-    "ts": "2026-12-21T19:45:37.947Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "06e6c757-fb52-b2b4-ccbe-24fc040b213e",
-    "ts": "2026-12-21T19:44:14.743Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "681868b8-75de-5d8c-f933-51e711495a25",
-    "ts": "2026-12-21T19:42:47.653Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "ONE LOVE"
   }
 ]
