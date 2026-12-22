@@ -1,5 +1,33 @@
 [
   {
+    "id": "8e221ec9-b235-45da-b24f-2f4eed089b87",
+    "ts": "2026-12-22T11:58:41.131Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "e0da8d46-92fc-8f5b-0d63-f45260befbe1",
+    "ts": "2026-12-22T11:58:05.267Z",
+    "ch": "lestubesfranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
+    "id": "6bc49f28-1f8d-f6b4-7880-2e70863250ea",
+    "ts": "2026-12-22T11:57:30.480Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
+    "id": "72b76747-f742-3315-81a1-e390c3d859cb",
+    "ts": "2026-12-22T11:54:55.369Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
     "id": "2f1523dc-690d-37a0-eed5-05bc87bfe16a",
     "ts": "2026-12-22T11:54:14.777Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "af3aa720-b731-5be5-0788-f210a7cfacd7",
-    "ts": "2026-12-21T17:11:01.338Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Hors du temps"
-  },
-  {
-    "id": "fe975cab-71c0-7642-b9e8-476a36f6cb88",
-    "ts": "2026-12-21T17:09:41.150Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "2649883b-a056-3085-262d-32786c42709d",
-    "ts": "2026-12-21T17:08:19.932Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "1096e49c-96d8-7492-e345-62378696bdd6",
-    "ts": "2026-12-21T17:07:49.883Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Fou fou fou mon minou"
   }
 ]
