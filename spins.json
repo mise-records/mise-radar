@@ -1,5 +1,33 @@
 [
   {
+    "id": "c88ccf1d-d39e-84ba-ab74-2abc33ccc494",
+    "ts": "2026-12-22T01:13:30.138Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "73658d22-e352-aa33-b132-55a8d570e116",
+    "ts": "2026-12-22T01:12:14.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Comix",
+    "title": "Walkman Video (1981)"
+  },
+  {
+    "id": "3251e82a-6de3-ddac-cb14-903bafe6c147",
+    "ts": "2026-12-22T01:10:33.955Z",
+    "ch": "influencefranco",
+    "artists": "Sympa Cesar",
+    "title": "Au bout de ta langue"
+  },
+  {
+    "id": "f9a3e272-532a-1bf3-6c31-247a61e2f706",
+    "ts": "2026-12-22T01:10:15.824Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "443988cd-4ad7-ba40-5991-abb1e0e4b294",
     "ts": "2026-12-22T01:07:58.589Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sebastien Lacombe",
     "title": "Nous serons des milliers"
-  },
-  {
-    "id": "855210f4-6f90-5109-2d95-2294d3c682c1",
-    "ts": "2026-12-21T06:40:10.816Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Entre nous"
-  },
-  {
-    "id": "67136deb-8af0-b6ee-1e3a-95162e7d10c2",
-    "ts": "2026-12-21T06:37:47.159Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Mariano (Jamais je ne t’oublierai)"
-  },
-  {
-    "id": "a1ca33d7-3f61-d607-4af5-0d150e21babf",
-    "ts": "2026-12-21T06:37:36.789Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "a042a976-611f-d812-47e8-4e9068737467",
-    "ts": "2026-12-21T06:37:35.320Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
   }
 ]
