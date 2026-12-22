@@ -1,5 +1,40 @@
 [
   {
+    "id": "bda3a71d-2d7e-12fd-5c07-d9934605d94d",
+    "ts": "2026-12-22T22:09:46.460Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "95781821-d3fa-595a-fdfa-96073c535bc5",
+    "ts": "2026-12-22T22:07:35.531Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "419862e8-870f-fb13-5450-ecc7c6e646c9",
+    "ts": "2026-12-22T22:07:04.859Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "72675649-6c43-768b-5c98-6967b9f310a1",
+    "ts": "2026-12-22T22:05:42.179Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "d6846121-5414-c34b-eee7-df25bace5d30",
+    "ts": "2026-12-22T22:04:13.322Z",
+    "ch": "lestubesfranco",
+    "artists": "Philippe Brach",
+    "title": "C'est tout oublie (2014)"
+  },
+  {
     "id": "5f075fd6-5296-a59b-260c-053147ec375d",
     "ts": "2026-12-22T22:03:34.901Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simon Lacas",
     "title": "Apres l'hiver"
-  },
-  {
-    "id": "ff139ef1-5f76-6a74-a086-e7a41f55ed19",
-    "ts": "2026-12-22T03:35:04.091Z",
-    "ch": "attitudefranco",
-    "artists": "Bonjour Brumaire",
-    "title": "Prunelle"
-  },
-  {
-    "id": "caffe094-f3e8-e58e-773d-856276c4a625",
-    "ts": "2026-12-22T03:34:59.458Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "3201f966-cf49-27d7-dafe-8e9fdc7d808d",
-    "ts": "2026-12-22T03:33:47.858Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Palestina"
-  },
-  {
-    "id": "757942a8-5613-57ec-9629-1359b8a735eb",
-    "ts": "2026-12-22T03:31:52.894Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "69b84e01-c3b6-fc0c-f10c-7d58e06b3e64",
-    "ts": "2026-12-22T03:31:48.339Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
