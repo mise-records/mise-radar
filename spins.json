@@ -1,5 +1,33 @@
 [
   {
+    "id": "9b9d86f9-1d3b-73cf-c629-e7d61c2d2949",
+    "ts": "2026-12-22T19:09:07.299Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "fc3a93a7-cdb8-9cc2-d622-34b5855d9128",
+    "ts": "2026-12-22T19:08:03.365Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "J'lache pas (1981)"
+  },
+  {
+    "id": "c45aa9c2-0134-3c1f-6885-a4294a3149ce",
+    "ts": "2026-12-22T19:07:47.628Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Solo Night (version francaise)"
+  },
+  {
+    "id": "52a5858d-4fa4-93c7-ca5f-5df2f30c895e",
+    "ts": "2026-12-22T19:05:23.597Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
     "id": "f2a23e17-a3e7-1a86-7d96-4d0fc99886c4",
     "ts": "2026-12-22T19:04:42.380Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Meteo",
     "title": "Paradis"
-  },
-  {
-    "id": "49bf78b6-78ec-ac97-a3f3-88d19bdcff6c",
-    "ts": "2026-12-22T00:29:00.868Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "8abd59ed-aa77-6040-81de-104e7bf21a3f",
-    "ts": "2026-12-22T00:27:13.526Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "fe0c1eeb-1992-c789-c416-756de36f3b7b",
-    "ts": "2026-12-22T00:27:02.297Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "10eaea4d-a247-820c-43ea-1a3340e336f5",
-    "ts": "2026-12-22T00:25:22.346Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
   }
 ]
