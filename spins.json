@@ -1,5 +1,26 @@
 [
   {
+    "id": "196b6b01-9d2f-68e2-8e49-5a6c3e7bf7fa",
+    "ts": "2026-12-22T12:49:03.040Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "7e747ed4-57ce-844d-c2ff-757322cebefc",
+    "ts": "2026-12-22T12:45:43.148Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
+    "id": "5106e0dc-1848-1b5e-a4f8-da262d8bda73",
+    "ts": "2026-12-22T12:45:16.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
     "id": "3afe6397-e94e-638c-4627-71ddbf44cf79",
     "ts": "2026-12-22T12:44:23.315Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe",
     "title": "Le sentier de neige"
-  },
-  {
-    "id": "0e8e6cd6-0488-5853-8309-03d4cb46dec4",
-    "ts": "2026-12-21T17:58:09.228Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Le bon choix"
-  },
-  {
-    "id": "1b3b58e3-c17e-7ded-e26b-f85165941b5c",
-    "ts": "2026-12-21T17:56:31.053Z",
-    "ch": "attitudefranco",
-    "artists": "Animal Skin",
-    "title": "Chacals"
-  },
-  {
-    "id": "3972c5c7-6316-da2e-928c-b7cdc5f3b9e3",
-    "ts": "2026-12-21T17:55:56.644Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
   }
 ]
