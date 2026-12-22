@@ -1,5 +1,40 @@
 [
   {
+    "id": "3c48d391-fa1b-eaeb-d873-799b04566dae",
+    "ts": "2026-12-22T20:29:36.205Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "f05dbffe-014c-81e1-f141-15b2925b55c6",
+    "ts": "2026-12-22T20:27:23.547Z",
+    "ch": "influencefranco",
+    "artists": "Tifloccon",
+    "title": "ti claude"
+  },
+  {
+    "id": "6ff6fe47-17dc-f76f-2750-e2762b45c38d",
+    "ts": "2026-12-22T20:26:50.850Z",
+    "ch": "attitudefranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "03329e4b-8227-0c37-cdce-e42252c66688",
+    "ts": "2026-12-22T20:26:06.262Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Comme j'ai toujours envie d'aimer"
+  },
+  {
+    "id": "09dd218b-c410-2255-b1ed-09d468985e36",
+    "ts": "2026-12-22T20:23:51.025Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Léo (rentre à la maison)"
+  },
+  {
     "id": "8e73f65b-82f7-6739-af13-6d91b757db0a",
     "ts": "2026-12-22T20:23:26.526Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Coeur de pirate",
     "title": "Danse et danse (2012)"
-  },
-  {
-    "id": "c204b470-d7c9-4ae5-6dba-da5383b5ede5",
-    "ts": "2026-12-22T01:52:00.468Z",
-    "ch": "influencefranco",
-    "artists": "Face-T, Sans Pression",
-    "title": "Là d'où je viens"
-  },
-  {
-    "id": "069e13f9-2fa0-dfcb-dd08-ddd85f9d0b22",
-    "ts": "2026-12-22T01:51:05.035Z",
-    "ch": "lestubesfranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "e6ff9254-6a67-cf01-5f71-1a9f7779cf6b",
-    "ts": "2026-12-22T01:51:02.256Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "111ba9dc-bef4-15de-b261-72cf5db257b8",
-    "ts": "2026-12-22T01:49:26.731Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Sans voix"
-  },
-  {
-    "id": "8c9a602a-685d-4c60-3c9a-8b7a192eeced",
-    "ts": "2026-12-22T01:47:59.441Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
   }
 ]
