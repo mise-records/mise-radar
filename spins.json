@@ -1,5 +1,33 @@
 [
   {
+    "id": "20b43485-4527-f556-21d0-41f40d6135a6",
+    "ts": "2026-12-22T17:38:20.004Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "4523542c-5be7-57f2-cfc7-6a088b6fac46",
+    "ts": "2026-12-22T17:36:53.958Z",
+    "ch": "attitudefranco",
+    "artists": "Mauvais Amis",
+    "title": "Noel bleu"
+  },
+  {
+    "id": "5416f101-d861-b838-3bcb-9f1f5c1d2113",
+    "ts": "2026-12-22T17:35:48.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Genevieve Lapointe",
+    "title": "La rue Rachel"
+  },
+  {
+    "id": "4f950b62-be4f-83b9-7002-301f159ec1ea",
+    "ts": "2026-12-22T17:35:28.878Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
     "id": "812ff9b0-3dcb-e473-6c8a-d58d8d3c8632",
     "ts": "2026-12-22T17:33:39.615Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "LYXE",
     "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "65b22eac-8c23-87e0-de2a-4dd5026c852f",
-    "ts": "2026-12-21T22:58:34.925Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "94a26c44-fb9c-ae07-2302-c239729cba72",
-    "ts": "2026-12-21T22:57:01.718Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "5fda2055-cc72-0853-6b8e-16e9debaead9",
-    "ts": "2026-12-21T22:56:51.784Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Million"
-  },
-  {
-    "id": "107c20f5-8775-f0e8-db80-139cb02bbc22",
-    "ts": "2026-12-21T22:54:56.777Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
