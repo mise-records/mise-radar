@@ -1,5 +1,47 @@
 [
   {
+    "id": "10eaea4d-a247-820c-43ea-1a3340e336f5",
+    "ts": "2026-12-22T00:25:22.346Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "41e71745-4535-1372-e8b1-66f678ec9594",
+    "ts": "2026-12-22T00:24:24.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "1240277e-71ac-eec0-16f4-6352edac569b",
+    "ts": "2026-12-22T00:22:50.869Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "487ae062-2c5f-8bd3-ce21-09e055390aa6",
+    "ts": "2026-12-22T00:21:40.042Z",
+    "ch": "lestubesfranco",
+    "artists": "Philippe Brach",
+    "title": "Crystel (2015)"
+  },
+  {
+    "id": "4fc8282d-5287-b776-69f9-5c5465a4dc6b",
+    "ts": "2026-12-22T00:21:10.266Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "0f10bb00-870a-cbd6-884e-e3ff511ffa5f",
+    "ts": "2026-12-22T00:19:51.054Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
     "id": "e6bdd8cd-4b47-b822-628f-7dd84c1c8b82",
     "ts": "2026-12-22T00:17:57.231Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JORDANN",
     "title": "Dehors"
-  },
-  {
-    "id": "045ccd58-2dd1-fd0c-a15d-e6b5dad40c77",
-    "ts": "2026-12-21T05:57:19.076Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "cd1df257-3afe-1f93-64d5-655158325c0c",
-    "ts": "2026-12-21T05:53:24.080Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "5708da0a-9c7d-4ec2-45ff-c8f56ac16641",
-    "ts": "2026-12-21T05:53:21.490Z",
-    "ch": "attitudefranco",
-    "artists": "Minatore",
-    "title": "La banlieue (Chateauguay)"
-  },
-  {
-    "id": "266eeaef-a6bd-5548-568a-51f65d45f0b4",
-    "ts": "2026-12-21T05:53:09.646Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Des milliards de choses"
-  },
-  {
-    "id": "ac85efc6-c3c1-3918-c8ad-7c6065bf0b0f",
-    "ts": "2026-12-21T05:50:41.817Z",
-    "ch": "attitudefranco",
-    "artists": "La Fievre",
-    "title": "Ecofeministe"
-  },
-  {
-    "id": "6248fce2-153c-d873-58f1-532606aae191",
-    "ts": "2026-12-21T05:50:37.654Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Gold",
-    "title": "C'est qui la boss"
   }
 ]
