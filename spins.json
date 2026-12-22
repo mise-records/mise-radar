@@ -1,5 +1,26 @@
 [
   {
+    "id": "3e31c646-7c63-959b-6044-f619d5c08c52",
+    "ts": "2026-12-22T02:02:11.852Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "42004fd0-9d23-28f1-63bd-3cf58012a9dd",
+    "ts": "2026-12-22T02:01:40.453Z",
+    "ch": "influencefranco",
+    "artists": "Jaymie",
+    "title": "Ciel azur"
+  },
+  {
+    "id": "59e245db-5b49-5bab-8cd6-b87831c01c12",
+    "ts": "2026-12-22T01:59:59.770Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
     "id": "16967b5f-23c5-4914-da33-4a427261fbcf",
     "ts": "2026-12-22T01:58:20.545Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "b6ee3ecd-6b70-4c5c-5ff7-c056452c0b90",
-    "ts": "2026-12-21T07:26:58.298Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "83c37a9e-cc82-2858-da0b-ebbf1b888799",
-    "ts": "2026-12-21T07:26:15.625Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "67313b87-21d7-db68-750f-8c10a516091b",
-    "ts": "2026-12-21T07:23:54.607Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
