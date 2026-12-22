@@ -1,5 +1,26 @@
 [
   {
+    "id": "ba82db3d-2e7e-77eb-7c64-21d43da401d4",
+    "ts": "2026-12-22T03:03:53.235Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "1ad612d4-5574-b4a8-9d8a-a228d7a294f0",
+    "ts": "2026-12-22T03:03:47.815Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "d99b7366-c985-7e7c-03e0-8814a7294736",
+    "ts": "2026-12-22T03:03:26.601Z",
+    "ch": "influencefranco",
+    "artists": "IAM",
+    "title": "L'empire du cote obscur"
+  },
+  {
     "id": "9f71c105-0e79-e786-3d96-81443a05aa36",
     "ts": "2026-12-22T03:00:19.612Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alfa Rococo",
     "title": "Météore (2011)"
-  },
-  {
-    "id": "3be0b7aa-d63e-e5d6-4e13-498e24e325b9",
-    "ts": "2026-12-21T08:28:32.119Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Robert",
-    "title": "Noel comme je le vois (version revisitee)"
-  },
-  {
-    "id": "b228fb90-f027-31c9-a57d-f925d116c2cf",
-    "ts": "2026-12-21T08:26:47.002Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "2daeef35-07dc-d9c4-4ae3-1cb51a257d0e",
-    "ts": "2026-12-21T08:26:19.640Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
   }
 ]
