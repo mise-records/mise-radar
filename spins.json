@@ -1,5 +1,40 @@
 [
   {
+    "id": "e15516f1-1f21-ed62-75d9-16d109f38dcb",
+    "ts": "2026-12-22T01:19:38.608Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
+    "id": "594a9b29-7696-24cb-d6c8-2cb5402e9078",
+    "ts": "2026-12-22T01:16:57.154Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "8339abda-a0bb-9a7f-e251-54ae40176fd3",
+    "ts": "2026-12-22T01:16:52.432Z",
+    "ch": "attitudefranco",
+    "artists": "Kéö",
+    "title": "Monopoly"
+  },
+  {
+    "id": "707e32cd-c2a7-ef72-3a85-6b07d1f2a62e",
+    "ts": "2026-12-22T01:16:15.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "4a163ba9-ab5b-2fd9-46d6-b38a579b672e",
+    "ts": "2026-12-22T01:14:01.276Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Ronds"
+  },
+  {
     "id": "c88ccf1d-d39e-84ba-ab74-2abc33ccc494",
     "ts": "2026-12-22T01:13:30.138Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgette",
     "title": "Hysteria"
-  },
-  {
-    "id": "86d0be1c-a541-0347-831e-8986c4b8ea57",
-    "ts": "2026-12-21T06:45:45.545Z",
-    "ch": "attitudefranco",
-    "artists": "StJean68",
-    "title": "STOIQUE"
-  },
-  {
-    "id": "aab2cbd5-fa6c-73e9-d4b9-2a6a5a342b4a",
-    "ts": "2026-12-21T06:44:29.481Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "c667a29b-167d-b861-d666-0301a1b81961",
-    "ts": "2026-12-21T06:42:47.588Z",
-    "ch": "influencefranco",
-    "artists": "GEN1US, Imposs, Haven",
-    "title": "Tout me ramene a nous"
-  },
-  {
-    "id": "9ab8971e-6966-cda4-86c2-98754bb686bd",
-    "ts": "2026-12-21T06:42:02.293Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "La bataille"
-  },
-  {
-    "id": "b0ba8446-415d-88e3-d02c-0eda1a06e7b0",
-    "ts": "2026-12-21T06:40:43.844Z",
-    "ch": "lestubesfranco",
-    "artists": "Sebastien Lacombe",
-    "title": "Nous serons des milliers"
   }
 ]
