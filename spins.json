@@ -1,5 +1,47 @@
 [
   {
+    "id": "0da4ba60-7c38-81af-23d7-0e8bfe39d704",
+    "ts": "2026-12-22T18:14:30.733Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "3bf49015-081d-320b-ec46-27f6a895a113",
+    "ts": "2026-12-22T18:14:26.574Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "c817b8da-9a1d-2132-0a1e-5440101ebcea",
+    "ts": "2026-12-22T18:12:23.956Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "a2ec1a96-c261-9efe-43e4-11c730a27ac2",
+    "ts": "2026-12-22T18:11:53.987Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "10b49dc3-a002-fb6c-b1ba-f8411a02deb0",
+    "ts": "2026-12-22T18:11:13.813Z",
+    "ch": "attitudefranco",
+    "artists": "Guess Who",
+    "title": "Croyez-moi (1967)"
+  },
+  {
+    "id": "75bc35d1-42da-22ac-b3d4-12cfb6492f06",
+    "ts": "2026-12-22T18:09:12.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "e398b946-8cc3-5055-145f-afe8bff7f07d",
     "ts": "2026-12-22T18:08:23.943Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "91b224f1-2b39-f9e3-4346-2af15c1e8038",
-    "ts": "2026-12-21T23:33:35.309Z",
-    "ch": "attitudefranco",
-    "artists": "Arielle Soucy",
-    "title": "Trois anges"
-  },
-  {
-    "id": "9e6ef373-6ec4-c7c9-ea0e-aa5604b05765",
-    "ts": "2026-12-21T23:33:24.009Z",
-    "ch": "influencefranco",
-    "artists": "Véloce André, Sympa César",
-    "title": "A LA GUERRE"
-  },
-  {
-    "id": "6d6a0cb5-f5d0-1384-9f9e-6f75cd71bdf2",
-    "ts": "2026-12-21T23:33:02.880Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Juster",
-    "title": "Vive les roses (1974)"
-  },
-  {
-    "id": "daf78815-3be3-3502-58f3-d06e8f70a8c9",
-    "ts": "2026-12-21T23:31:10.932Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "30c7220c-e722-fbdc-28ec-bbcc0d4ceab4",
-    "ts": "2026-12-21T23:30:58.306Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "558a9057-bfd9-467d-20b1-a6c49f23e47d",
-    "ts": "2026-12-21T23:29:55.017Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
