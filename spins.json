@@ -1,5 +1,26 @@
 [
   {
+    "id": "5cb3451e-c93a-fabd-e7e1-7d47e39ab78b",
+    "ts": "2026-12-22T11:08:07.108Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "4ab6d507-431c-394f-8029-c6425852c534",
+    "ts": "2026-12-22T11:07:10.264Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "557af33f-9492-d0f3-a954-346f5b1830f9",
+    "ts": "2026-12-22T11:05:47.362Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "J'ai le blues de vous (1995)"
+  },
+  {
     "id": "809b4a5f-20be-9dcd-4288-8afdff999e06",
     "ts": "2026-12-22T11:03:59.589Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Plein gaz ! (1990)"
-  },
-  {
-    "id": "04d0b375-51c4-37de-2b00-005192a965c2",
-    "ts": "2026-12-21T16:21:19.090Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "aef32504-4407-ec1f-5212-617f4c6be910",
-    "ts": "2026-12-21T16:20:24.574Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "ab07d53b-227e-fe26-2b6c-cd0e78e7ede4",
-    "ts": "2026-12-21T16:19:29.095Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
   }
 ]
