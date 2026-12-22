@@ -1,5 +1,40 @@
 [
   {
+    "id": "60c3b7ad-4e83-7962-1679-8f9cf3340fe1",
+    "ts": "2026-12-22T07:15:21.228Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
+    "id": "3b7c9521-0269-a292-6e72-e8ad9de59eea",
+    "ts": "2026-12-22T07:15:04.637Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Ton coeur qui bat"
+  },
+  {
+    "id": "61ca5e95-56ce-1994-d8df-13efa1d797ca",
+    "ts": "2026-12-22T07:12:30.270Z",
+    "ch": "influencefranco",
+    "artists": "Laurie Darmon",
+    "title": "Creature"
+  },
+  {
+    "id": "76fafb04-d576-6d4b-5c43-a6b7beef9a5a",
+    "ts": "2026-12-22T07:12:11.307Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "14d973d1-0353-fae9-af03-cc5191ba03d2",
+    "ts": "2026-12-22T07:11:59.635Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "116d285e-a582-aa41-827d-78a3dd2e82d2",
     "ts": "2026-12-22T07:08:59.338Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lydia Kepinski",
     "title": "Vaslaw"
-  },
-  {
-    "id": "4d2e967a-84df-c305-c919-d6692093f990",
-    "ts": "2026-12-21T12:32:58.810Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "507dbac3-fc7f-0197-9f28-44a5c280f6d9",
-    "ts": "2026-12-21T12:32:16.816Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "6c5d555c-cf0a-dfaf-c680-ea250abea97f",
-    "ts": "2026-12-21T12:32:09.392Z",
-    "ch": "influencefranco",
-    "artists": "Jeremy Lachance & Amery",
-    "title": "Hot!"
-  },
-  {
-    "id": "bbc28a6f-3121-9dac-7be8-a0377ebcca35",
-    "ts": "2026-12-21T12:31:15.486Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "a545eb3f-6818-fe1c-ad02-a70c7f61fcd4",
-    "ts": "2026-12-21T12:28:53.180Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
   }
 ]
