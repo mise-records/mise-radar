@@ -1,5 +1,47 @@
 [
   {
+    "id": "ada50f37-48d0-9562-5d35-ac6af104180c",
+    "ts": "2026-12-22T06:03:59.934Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "55172a28-f5c2-ab79-a666-ad49567ea9a2",
+    "ts": "2026-12-22T06:03:57.680Z",
+    "ch": "attitudefranco",
+    "artists": "Service Conseil",
+    "title": "Royaume du roupillon"
+  },
+  {
+    "id": "f249a519-1700-e4aa-861c-48f8b7ba3b80",
+    "ts": "2026-12-22T06:03:24.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "55a34ad7-6400-739f-5fd5-6fe4260c35ca",
+    "ts": "2026-12-22T06:00:56.214Z",
+    "ch": "attitudefranco",
+    "artists": "Les Breastfeeders",
+    "title": "Trois nuits de chien"
+  },
+  {
+    "id": "94f743de-090b-b824-2962-0f41b9219c55",
+    "ts": "2026-12-22T06:00:08.755Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "2c7a25bf-1fd1-5b7c-f95d-27053056d6be",
+    "ts": "2026-12-22T05:59:14.493Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
     "id": "69781621-f060-0c20-9a08-e07027e41529",
     "ts": "2026-12-22T05:58:39.504Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cunnila",
     "title": "Il ment"
-  },
-  {
-    "id": "dbf106e2-f711-2809-359d-86f1eebbffc2",
-    "ts": "2026-12-21T11:28:24.753Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
-  },
-  {
-    "id": "727e8f11-02bf-c1ee-3dda-f81273b3639e",
-    "ts": "2026-12-21T11:27:45.663Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
-  },
-  {
-    "id": "f43179e8-fd41-f9a3-df6a-ab34797612a2",
-    "ts": "2026-12-21T11:26:14.675Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Histoires Sans Paroles"
-  },
-  {
-    "id": "f35a07bd-930b-8207-c915-52b738badc56",
-    "ts": "2026-12-21T11:25:50.026Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lachance",
-    "title": "Cargo"
-  },
-  {
-    "id": "bed34840-6358-967e-bd62-68e90543f5a9",
-    "ts": "2026-12-21T11:24:24.491Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "5f01b10b-8a50-788b-8cb4-d13211eb72a0",
-    "ts": "2026-12-21T11:23:08.959Z",
-    "ch": "attitudefranco",
-    "artists": "120e rue",
-    "title": "Il y rêve encore"
   }
 ]
