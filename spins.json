@@ -1,5 +1,47 @@
 [
   {
+    "id": "5bb6b175-5318-b15d-acdd-099fd3476f50",
+    "ts": "2026-12-22T14:23:41.075Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "58c8f406-13f3-6575-8e71-15ca885e1699",
+    "ts": "2026-12-22T14:23:30.056Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "48ffcb7d-3f85-05ee-bbda-792dae843dcf",
+    "ts": "2026-12-22T14:23:08.554Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "56f55b46-b312-54cc-ada0-0b36bc180ae0",
+    "ts": "2026-12-22T14:20:28.152Z",
+    "ch": "lestubesfranco",
+    "artists": "Me, Mom & Morgentaler",
+    "title": "Anarchie (1993)"
+  },
+  {
+    "id": "4d084714-7a4a-c407-b234-5515330cfe89",
+    "ts": "2026-12-22T14:20:02.153Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
+    "id": "485f14f0-3af4-9cb6-eba1-a6ff34207486",
+    "ts": "2026-12-22T14:19:20.473Z",
+    "ch": "influencefranco",
+    "artists": "Tyler Rich & Marie-Mai",
+    "title": "Thinkin' We're In Love (VF)"
+  },
+  {
     "id": "f6a484f8-538f-d488-750c-49ea5f7f990d",
     "ts": "2026-12-22T14:17:02.417Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeRoux",
     "title": "Toune triste"
-  },
-  {
-    "id": "0f0b7772-3e6d-587d-7d67-a15e6143925f",
-    "ts": "2026-12-21T19:34:53.281Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
-  },
-  {
-    "id": "a7227295-e266-2334-df36-6bbc297a73ee",
-    "ts": "2026-12-21T19:32:09.547Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "969cce45-41dd-fec1-ea39-b770fb97d419",
-    "ts": "2026-12-21T19:31:49.235Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "9b000d1c-adec-281d-90b1-750fabcf9f4a",
-    "ts": "2026-12-21T19:31:32.869Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "127b8662-3224-0fcc-950e-42c6caa6adf4",
-    "ts": "2026-12-21T19:29:26.390Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "ff6c2794-4db2-50f1-412b-d8316104505e",
-    "ts": "2026-12-21T19:28:41.323Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
   }
 ]
