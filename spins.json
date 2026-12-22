@@ -1,5 +1,33 @@
 [
   {
+    "id": "7bd086ed-6beb-1b60-f8e2-a36d35f55a98",
+    "ts": "2026-12-22T03:09:39.469Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "17daea0d-c442-e397-cf19-c9dfe4766be2",
+    "ts": "2026-12-22T03:07:54.397Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "bdb5e06d-83fe-7d92-892c-753b79707666",
+    "ts": "2026-12-22T03:07:39.089Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Oh Gawd"
+  },
+  {
+    "id": "a2468130-6541-051b-85b1-73a554cef4fc",
+    "ts": "2026-12-22T03:07:31.697Z",
+    "ch": "attitudefranco",
+    "artists": "Johny Couteau",
+    "title": "Autoparc 74"
+  },
+  {
     "id": "ba82db3d-2e7e-77eb-7c64-21d43da401d4",
     "ts": "2026-12-22T03:03:53.235Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Yihou"
-  },
-  {
-    "id": "b1ea6d12-a27a-921e-0282-5fe8693f2ecf",
-    "ts": "2026-12-21T08:32:38.101Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "2c0545d0-4792-1fab-f26a-9d4bd18e60d9",
-    "ts": "2026-12-21T08:32:19.110Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "b2e88eea-3b33-aad7-ccf8-5422b2c990df",
-    "ts": "2026-12-21T08:29:34.898Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "95eb0d1c-8348-0384-04c7-c58ba66b6984",
-    "ts": "2026-12-21T08:28:41.152Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Météore (2011)"
   }
 ]
