@@ -1,5 +1,26 @@
 [
   {
+    "id": "9e530657-3a33-8ac2-d577-22c7d01c6326",
+    "ts": "2026-12-22T13:17:46.600Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "536e4704-2d07-6c09-ab70-99609d9ec217",
+    "ts": "2026-12-22T13:17:38.575Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "b1f26462-9592-a0b7-af75-1eabeb64030f",
+    "ts": "2026-12-22T13:16:15.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "b610dd40-9dcb-a11c-cf94-723b4b67bdd9",
     "ts": "2026-12-22T13:14:34.095Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scøtt",
     "title": "Buzzé"
-  },
-  {
-    "id": "e17460e1-33a0-a7e8-cae5-5b76f8c7c40e",
-    "ts": "2026-12-21T18:27:08.232Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "5e57cb62-bb20-a528-9d1b-25fac9c5304f",
-    "ts": "2026-12-21T18:26:11.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "b75a705b-df16-5fbf-41fc-25027d06b8ec",
-    "ts": "2026-12-21T18:25:03.423Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
   }
 ]
