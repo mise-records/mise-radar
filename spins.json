@@ -1,5 +1,26 @@
 [
   {
+    "id": "3b990a45-91b5-a3b6-8f37-e85ff732a456",
+    "ts": "2026-12-22T17:56:02.007Z",
+    "ch": "influencefranco",
+    "artists": "Pierre de Maere",
+    "title": "Enfant de"
+  },
+  {
+    "id": "b3430120-2e87-945c-9714-12f75cab25ae",
+    "ts": "2026-12-22T17:55:39.595Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
+    "id": "83aa714c-966a-af36-09bf-0742a85e6fc0",
+    "ts": "2026-12-22T17:55:38.609Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "ae3b1396-b7e4-c8ed-8df5-2ef5d3a22d55",
     "ts": "2026-12-22T17:52:57.033Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rainmen",
     "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "c4828661-2c81-c491-29c9-055e50c35449",
-    "ts": "2026-12-21T23:16:39.812Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "154e7c43-50e9-30d1-49a7-fbf0a617a79b",
-    "ts": "2026-12-21T23:14:48.406Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "8ca15b1a-f6fe-ce11-7e50-793bf8fdaa69",
-    "ts": "2026-12-21T23:14:46.054Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
   }
 ]
