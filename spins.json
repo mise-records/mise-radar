@@ -1,5 +1,40 @@
 [
   {
+    "id": "8688fe63-adaf-b7ec-31b5-6dd8077300f2",
+    "ts": "2026-12-22T11:20:03.708Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "29f1787a-a1fa-9383-fc95-e778c8c90a37",
+    "ts": "2026-12-22T11:18:46.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Corneille",
+    "title": "Nouveau Monde"
+  },
+  {
+    "id": "dbf847bc-0c92-e0f4-c40e-63ae6d5096fe",
+    "ts": "2026-12-22T11:17:47.740Z",
+    "ch": "attitudefranco",
+    "artists": "LUMIERE",
+    "title": "Simone"
+  },
+  {
+    "id": "6bbd721d-6ab1-9170-27eb-cc960cff66ac",
+    "ts": "2026-12-22T11:16:48.384Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "018815a8-0ee7-0e3b-9cdc-c9d4182c0b27",
+    "ts": "2026-12-22T11:14:42.016Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
     "id": "67fea36a-2704-3636-e083-58c4fb0d4caf",
     "ts": "2026-12-22T11:13:34.981Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Trois Accords",
     "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "ffe9004b-e401-8e99-8801-92fb7423d564",
-    "ts": "2026-12-21T16:33:24.709Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Clio",
-    "title": "Il souffle un vent du nord (feat. Guillaume Tondreau)"
-  },
-  {
-    "id": "6c5adf27-bc4a-fe40-195a-38ca9689c12a",
-    "ts": "2026-12-21T16:31:50.550Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "94cecd6a-9831-af6e-e0c5-c58158cf5d76",
-    "ts": "2026-12-21T16:30:37.969Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "154ed7f1-4566-7861-7ba5-b82aaa34e797",
-    "ts": "2026-12-21T16:29:49.588Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "1a3b69d5-1a89-a1dd-2a38-9c427354d7fa",
-    "ts": "2026-12-21T16:27:44.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
   }
 ]
