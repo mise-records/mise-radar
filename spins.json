@@ -1,5 +1,40 @@
 [
   {
+    "id": "f09f97aa-3e49-cddb-4d42-f098d8500355",
+    "ts": "2026-12-22T13:34:40.145Z",
+    "ch": "attitudefranco",
+    "artists": "Vanille",
+    "title": "Mon petit chemin"
+  },
+  {
+    "id": "13958d2c-a23f-04e6-3fea-2a24b67160da",
+    "ts": "2026-12-22T13:34:13.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "4f8f1ce9-f46c-4c27-d435-39f3855a3447",
+    "ts": "2026-12-22T13:33:07.456Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "54204ada-80e7-bc2a-863f-cb06c6bb2911",
+    "ts": "2026-12-22T13:31:58.518Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
+    "id": "baa9b6d1-16d6-fdc6-e9bb-daaa5fbc47e3",
+    "ts": "2026-12-22T13:30:24.046Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
     "id": "97503014-90e6-d4da-6ad7-472a5eeef575",
     "ts": "2026-12-22T13:28:29.797Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tove Lo & Stromae",
     "title": "des fleurs x stromae"
-  },
-  {
-    "id": "5056d79b-811b-92ac-1770-2b3016a3ba79",
-    "ts": "2026-12-21T18:42:30.344Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "fdc3aaad-94cc-ddd8-8850-1376e1542ce3",
-    "ts": "2026-12-21T18:41:59.751Z",
-    "ch": "attitudefranco",
-    "artists": "Anthony Roussel",
-    "title": "Figure de style"
-  },
-  {
-    "id": "d07e6873-0d2a-852b-6883-75e18b777f69",
-    "ts": "2026-12-21T18:39:40.329Z",
-    "ch": "influencefranco",
-    "artists": "Rymz & Arpin Lepine",
-    "title": "Rien d'plus beau"
-  },
-  {
-    "id": "71489e42-35e6-9018-d02f-b50d4102c547",
-    "ts": "2026-12-21T18:39:22.792Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "44799a27-28f6-4630-23e2-947ed1940a54",
-    "ts": "2026-12-21T18:38:02.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
   }
 ]
