@@ -1,5 +1,47 @@
 [
   {
+    "id": "0bdeb1a2-39b4-4c00-f0b7-e26f2b75c7f1",
+    "ts": "2026-12-22T23:20:20.072Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "cd749126-9537-8fac-b71d-46109cb65935",
+    "ts": "2026-12-22T23:18:54.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Air, Francoise Hardy",
+    "title": "Jeanne (1998)"
+  },
+  {
+    "id": "52ca411a-d3e8-0059-32db-83f98e19c20b",
+    "ts": "2026-12-22T23:17:34.980Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "5b746306-bef3-c00a-a947-a2333949458e",
+    "ts": "2026-12-22T23:17:14.055Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "19af47d2-f7cf-14e7-40a8-4cac5ba334b0",
+    "ts": "2026-12-22T23:15:55.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "d42b822c-1b6b-927a-a5dc-0f47b3d66aea",
+    "ts": "2026-12-22T23:14:26.826Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Quand je danse"
+  },
+  {
     "id": "c0d8f67b-9740-8852-b700-d3992e113fc9",
     "ts": "2026-12-22T23:13:14.901Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kelzk",
     "title": "Trop Parle (feat. Shah Frank)"
-  },
-  {
-    "id": "79548354-07d8-46b3-7cbf-1c2b6971f5c7",
-    "ts": "2026-12-22T04:47:00.727Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "fe3f665d-1c2c-7fca-0be1-8c120867cb22",
-    "ts": "2026-12-22T04:46:35.852Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Quebec Libre"
-  },
-  {
-    "id": "7900c4cf-06d5-8a48-54a4-536f90cf4244",
-    "ts": "2026-12-22T04:45:36.654Z",
-    "ch": "attitudefranco",
-    "artists": "FICTION",
-    "title": "Bateau"
-  },
-  {
-    "id": "e44f92ba-d295-b9ad-fae4-519d4c72f35e",
-    "ts": "2026-12-22T04:44:59.166Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "3af52db9-d7ea-190d-76d1-25eaf334bf47",
-    "ts": "2026-12-22T04:43:17.409Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "J'fonce (Feat. Shreez)"
-  },
-  {
-    "id": "8d456dab-f090-ebd8-f306-01850aa70ae5",
-    "ts": "2026-12-22T04:42:36.409Z",
-    "ch": "attitudefranco",
-    "artists": "Alex Burger",
-    "title": "C'est pas l'Perou"
   }
 ]
