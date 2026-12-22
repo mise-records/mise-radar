@@ -1,5 +1,40 @@
 [
   {
+    "id": "aeab50e6-f0ec-bbeb-3326-812e3f9668a6",
+    "ts": "2026-12-22T14:28:45.141Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Bonjour bonsoir (1971)"
+  },
+  {
+    "id": "d75b3b67-5c25-8a4f-8599-e611fdd6b621",
+    "ts": "2026-12-22T14:27:57.371Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Sans retenue"
+  },
+  {
+    "id": "0430c37e-3b31-af49-4035-67e59cc54b7f",
+    "ts": "2026-12-22T14:27:34.770Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres Petra",
+    "title": "Mes Chums De Boys"
+  },
+  {
+    "id": "be5410fc-fa8a-34a8-bfed-cc9aae8727c0",
+    "ts": "2026-12-22T14:25:46.375Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "1edc89b0-a250-4e5a-bfd5-7c7aa1e7335f",
+    "ts": "2026-12-22T14:25:39.144Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
     "id": "5bb6b175-5318-b15d-acdd-099fd3476f50",
     "ts": "2026-12-22T14:23:41.075Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Plame Okt, Jeycee",
     "title": "JCOKT"
-  },
-  {
-    "id": "4c674691-2226-0345-4a0d-8ed6096fa2f9",
-    "ts": "2026-12-21T19:39:17.340Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "ececef23-7c94-a5cd-c968-367226a984af",
-    "ts": "2026-12-21T19:38:30.623Z",
-    "ch": "attitudefranco",
-    "artists": "Marion Lamontagne",
-    "title": "Je veux encore"
-  },
-  {
-    "id": "47a8c119-02ce-c9e7-8c78-038ca6518776",
-    "ts": "2026-12-21T19:36:55.941Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "cde0d4a0-a552-9693-0d1a-4cb1ac318b50",
-    "ts": "2026-12-21T19:36:48.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "c532cee9-20b0-c98a-9f7e-eaf58719107f",
-    "ts": "2026-12-21T19:35:31.788Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
