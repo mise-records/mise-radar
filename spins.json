@@ -1,5 +1,61 @@
 [
   {
+    "id": "56706e25-c5c2-dc6a-8c22-9d934182b2e7",
+    "ts": "2026-12-22T19:55:13.272Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "6f81db0e-54bd-c881-dda4-15e7aea6b2b8",
+    "ts": "2026-12-22T19:55:12.683Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "626e435d-ce6d-22ee-d26d-47c9fcf774f0",
+    "ts": "2026-12-22T19:55:02.078Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Crepuscule"
+  },
+  {
+    "id": "01114119-5e7a-e9b2-3f54-e761f6092e4c",
+    "ts": "2026-12-22T19:53:02.284Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "c7f19e47-7987-dfed-9f22-0128f056a491",
+    "ts": "2026-12-22T19:52:32.972Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "9b62e429-0aee-935a-c2a1-a7e188208375",
+    "ts": "2026-12-22T19:50:19.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "fb44e519-09e9-28d7-e8fb-0242a48a91a7",
+    "ts": "2026-12-22T19:49:51.655Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "1d6a06ff-a7a2-a381-e6d7-2304d04ac9e0",
+    "ts": "2026-12-22T19:49:27.125Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
     "id": "07680e68-859c-99ae-7c72-62a2e5cc5906",
     "ts": "2026-12-22T19:47:32.966Z",
     "ch": "lestubesfranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
     "title": "Rien"
-  },
-  {
-    "id": "b4224586-9af2-644a-c75f-a792ee130b12",
-    "ts": "2026-12-22T01:20:03.507Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "e15516f1-1f21-ed62-75d9-16d109f38dcb",
-    "ts": "2026-12-22T01:19:38.608Z",
-    "ch": "attitudefranco",
-    "artists": "Les Chiens",
-    "title": "Le blues des lendemains"
-  },
-  {
-    "id": "594a9b29-7696-24cb-d6c8-2cb5402e9078",
-    "ts": "2026-12-22T01:16:57.154Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "8339abda-a0bb-9a7f-e251-54ae40176fd3",
-    "ts": "2026-12-22T01:16:52.432Z",
-    "ch": "attitudefranco",
-    "artists": "Kéö",
-    "title": "Monopoly"
-  },
-  {
-    "id": "707e32cd-c2a7-ef72-3a85-6b07d1f2a62e",
-    "ts": "2026-12-22T01:16:15.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Compter les corps (2006)"
-  },
-  {
-    "id": "4a163ba9-ab5b-2fd9-46d6-b38a579b672e",
-    "ts": "2026-12-22T01:14:01.276Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Ronds"
-  },
-  {
-    "id": "c88ccf1d-d39e-84ba-ab74-2abc33ccc494",
-    "ts": "2026-12-22T01:13:30.138Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "73658d22-e352-aa33-b132-55a8d570e116",
-    "ts": "2026-12-22T01:12:14.136Z",
-    "ch": "lestubesfranco",
-    "artists": "Comix",
-    "title": "Walkman Video (1981)"
   }
 ]
