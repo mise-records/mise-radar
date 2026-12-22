@@ -1,5 +1,26 @@
 [
   {
+    "id": "d7c27802-a13e-79e1-a886-256bcceebc46",
+    "ts": "2026-12-22T00:09:21.767Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Feu de paille (2003)"
+  },
+  {
+    "id": "2af458fd-f297-b3ca-05a9-d6fac4c2547f",
+    "ts": "2026-12-22T00:06:49.729Z",
+    "ch": "influencefranco",
+    "artists": "IRMA",
+    "title": "Le noir dans les yeux"
+  },
+  {
+    "id": "342ddcd6-1994-8c9d-641d-5c4e73ae866c",
+    "ts": "2026-12-22T00:06:43.117Z",
+    "ch": "attitudefranco",
+    "artists": "Sakay Ottawa",
+    "title": "Mitcetwaw"
+  },
+  {
     "id": "0da6cdb9-d568-a8e0-2fc7-1c303a76b557",
     "ts": "2026-12-22T00:05:13.804Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "e78288f2-7bbd-1701-3b29-c184e23e4b12",
-    "ts": "2026-12-21T05:38:33.041Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Asile"
-  },
-  {
-    "id": "1a0bb357-2ad5-1350-7124-4ab10e0313b7",
-    "ts": "2026-12-21T05:38:14.636Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "a16109fc-8f20-4170-a966-d384743733e5",
-    "ts": "2026-12-21T05:35:54.126Z",
-    "ch": "attitudefranco",
-    "artists": "Canular",
-    "title": "Limonade"
   }
 ]
