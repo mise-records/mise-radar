@@ -1,5 +1,40 @@
 [
   {
+    "id": "1aff0dec-7756-37ef-4abc-88794a90365c",
+    "ts": "2026-12-22T15:43:23.125Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
+    "id": "0ab5e977-73a2-0706-cb4c-62ec3ae17d5f",
+    "ts": "2026-12-22T15:43:14.446Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "03a4d0fd-bb87-cb11-bfe7-885a11792464",
+    "ts": "2026-12-22T15:42:39.328Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "aa65593a-be0e-fa0c-1d73-65183c5c4385",
+    "ts": "2026-12-22T15:42:21.621Z",
+    "ch": "attitudefranco",
+    "artists": "de Melissa Ouimet",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "58dba4c8-967e-c476-0b0c-6bbdc0459db2",
+    "ts": "2026-12-22T15:40:38.768Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
     "id": "a4df06b8-fdeb-feb6-ea21-576698dffc09",
     "ts": "2026-12-22T15:39:41.524Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fredz",
     "title": "Le Stade"
-  },
-  {
-    "id": "d67b9700-d792-0aba-d53d-9931ba7af14f",
-    "ts": "2026-12-21T20:57:37.605Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "da99d5ff-1fd9-a562-729e-15751448ccf1",
-    "ts": "2026-12-21T20:55:14.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "f7d58b6c-ffc0-1cb7-6a21-1b5b77364aa5",
-    "ts": "2026-12-21T20:55:10.486Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "d22f360a-cfbb-7ae7-86b1-f7356ff05dc3",
-    "ts": "2026-12-21T20:54:02.719Z",
-    "ch": "attitudefranco",
-    "artists": "Oli Féra",
-    "title": "Pick-up truck"
-  },
-  {
-    "id": "5106229c-4b79-9175-bd32-23d2db3eccb0",
-    "ts": "2026-12-21T20:51:23.326Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
