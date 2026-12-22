@@ -1,5 +1,26 @@
 [
   {
+    "id": "2345c206-4a1f-a422-e904-b19626ba1cf9",
+    "ts": "2026-12-22T12:58:50.332Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Umami"
+  },
+  {
+    "id": "cb65fdb4-119e-ca7e-e79b-482f8ae9e9ed",
+    "ts": "2026-12-22T12:58:23.482Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "6c4c6058-ff21-140b-2e96-354f7bec904e",
+    "ts": "2026-12-22T12:57:39.287Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
     "id": "1c30828c-e42d-1416-59a9-c2302d07343e",
     "ts": "2026-12-22T12:54:23.025Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Jean Cormier",
     "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "ecd40ced-b96d-c940-0026-43c5fa14efb2",
-    "ts": "2026-12-21T18:08:16.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "Tu trouveras la paix dans ton coeur"
-  },
-  {
-    "id": "7fdec4bf-6eb5-e838-f09c-a3b64776beb9",
-    "ts": "2026-12-21T18:07:01.103Z",
-    "ch": "influencefranco",
-    "artists": "Eddy de Pretto",
-    "title": "sous influence"
-  },
-  {
-    "id": "67d22e99-9f8c-8de4-0b7d-33d86eda9ca8",
-    "ts": "2026-12-21T18:06:10.505Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
   }
 ]
