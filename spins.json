@@ -1,5 +1,26 @@
 [
   {
+    "id": "72a37466-be68-fdce-4b84-83bb23a427c1",
+    "ts": "2026-12-22T09:53:24.095Z",
+    "ch": "influencefranco",
+    "artists": "Tamara Weber",
+    "title": "La vague"
+  },
+  {
+    "id": "20e9669f-30cf-1b5f-f61c-f6b01ddd7b01",
+    "ts": "2026-12-22T09:52:03.335Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "24e26c4a-fd8b-d81b-37a2-23270684b0a0",
+    "ts": "2026-12-22T09:50:17.009Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur (feat. Standard Emmanuel)",
+    "title": "A la rencontre de Barbara"
+  },
+  {
     "id": "dee23a91-5f31-f17f-0de1-79c1aef3f2c0",
     "ts": "2026-12-22T09:50:10.323Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Romie",
     "title": "Recommencer"
-  },
-  {
-    "id": "4f8b9a59-fa52-1f4c-a876-76960e3d3ef7",
-    "ts": "2026-12-21T15:10:17.576Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "e3fc8cc2-1536-e9dd-48de-fb3377d584d3",
-    "ts": "2026-12-21T15:10:11.261Z",
-    "ch": "lestubesfranco",
-    "artists": "Annie Philippe",
-    "title": "Sensationnel Jeffry"
-  },
-  {
-    "id": "ed8e3af8-7236-ff05-9994-5a622941726a",
-    "ts": "2026-12-21T15:09:30.004Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
   }
 ]
