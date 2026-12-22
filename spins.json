@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c30828c-e42d-1416-59a9-c2302d07343e",
+    "ts": "2026-12-22T12:54:23.025Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
+    "id": "d29c4ed7-f6dc-d8d6-c3d0-8af6023c0a72",
+    "ts": "2026-12-22T12:54:14.583Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Au bord du lac (feat. Nadja) (2013)"
+  },
+  {
+    "id": "a196fb99-5f9d-bb91-4833-1b5098504e5b",
+    "ts": "2026-12-22T12:53:09.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "2e6c4492-d246-bdc0-f2ac-6b6bfc32a1e7",
+    "ts": "2026-12-22T12:51:45.688Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "5e596ea4-3a84-3319-e90a-26f720a8a233",
+    "ts": "2026-12-22T12:51:07.079Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "32fd13b1-7447-0b5b-c04e-b9801dbb74d9",
+    "ts": "2026-12-22T12:49:04.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
     "id": "196b6b01-9d2f-68e2-8e49-5a6c3e7bf7fa",
     "ts": "2026-12-22T12:49:03.040Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Bowie",
     "title": "'Héros' (1977)"
-  },
-  {
-    "id": "fbefcd15-14b1-8987-e1d8-9df75e4efedb",
-    "ts": "2026-12-21T18:04:47.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "fa258152-db3e-b6dd-71a6-7655ed0c63a0",
-    "ts": "2026-12-21T18:03:38.980Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "119539c9-2770-2c60-6390-8614fc34c093",
-    "ts": "2026-12-21T18:02:47.633Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "8c9b4987-20fd-97d9-e91d-2719f0885cdc",
-    "ts": "2026-12-21T18:00:25.961Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Chamaille"
-  },
-  {
-    "id": "6f91798b-9293-55d0-7dd1-b4b3480816c7",
-    "ts": "2026-12-21T18:00:05.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "732e5eaa-c323-8095-2584-39e75ab748f3",
-    "ts": "2026-12-21T17:59:58.941Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
   }
 ]
