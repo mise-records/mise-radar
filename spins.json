@@ -1,5 +1,40 @@
 [
   {
+    "id": "c6aff398-a906-d00c-6442-d56258f89968",
+    "ts": "2026-12-22T17:19:29.568Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
+    "id": "1c3e046e-f3b7-3529-2821-4de82999fb05",
+    "ts": "2026-12-22T17:18:28.024Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Everything crash"
+  },
+  {
+    "id": "2f1e8b73-d5bb-06a5-9bcc-395720822af7",
+    "ts": "2026-12-22T17:17:50.383Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "1d17864f-0678-d19f-a9eb-665ac8103db2",
+    "ts": "2026-12-22T17:17:00.573Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "AFROKEB"
+  },
+  {
+    "id": "05e7f4e9-e11a-0e3e-449a-336266deb0f5",
+    "ts": "2026-12-22T17:14:31.149Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
     "id": "9f942a80-1829-3870-3628-24c43a9a2018",
     "ts": "2026-12-22T17:13:41.059Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kingdom Street",
     "title": "Pour Noel"
-  },
-  {
-    "id": "41617623-2cc3-aa89-31c6-bbe0c7c08a83",
-    "ts": "2026-12-21T22:39:41.238Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "0eef7488-a839-883f-6c5c-baf7136bb271",
-    "ts": "2026-12-21T22:39:39.928Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "a3dfed58-d918-adf8-37aa-6e631dd12a02",
-    "ts": "2026-12-21T22:37:09.106Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "e6cf8db4-2c32-fd0d-1853-cf64f75c274b",
-    "ts": "2026-12-21T22:35:52.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "6492be80-e1f7-a5af-ce87-a8c197f3a66d",
-    "ts": "2026-12-21T22:34:53.149Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
   }
 ]
