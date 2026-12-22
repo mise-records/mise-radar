@@ -1,5 +1,47 @@
 [
   {
+    "id": "2f1523dc-690d-37a0-eed5-05bc87bfe16a",
+    "ts": "2026-12-22T11:54:14.777Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Sauvage"
+  },
+  {
+    "id": "2cc86144-4f25-046d-942e-805565208054",
+    "ts": "2026-12-22T11:54:13.697Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "33339312-0b40-0535-fc5a-c79dd7b03318",
+    "ts": "2026-12-22T11:52:06.914Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-pierre Arthur",
+    "title": "Miroir (feat. Mantisse)"
+  },
+  {
+    "id": "510669d6-99de-0ec4-3e8b-1f626d38a064",
+    "ts": "2026-12-22T11:51:21.651Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "c0bfd913-2447-86c0-7f51-8a01da9a83f1",
+    "ts": "2026-12-22T11:49:59.277Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Mon Joe (1978)"
+  },
+  {
+    "id": "4d6ab58a-58d6-647d-51e4-c4fe04b29a66",
+    "ts": "2026-12-22T11:48:36.580Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
     "id": "886385e7-a9a4-850d-0f12-8f98e2b16d49",
     "ts": "2026-12-22T11:47:53.154Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chocolat",
     "title": "Fou fou fou mon minou"
-  },
-  {
-    "id": "61cc6672-4fcb-73e9-1633-23b5775f4018",
-    "ts": "2026-12-21T17:07:48.784Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "a494905f-1352-3195-1434-e31b8896109b",
-    "ts": "2026-12-21T17:05:51.832Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "49ff1c47-da82-039f-9a15-c3c1571609e5",
-    "ts": "2026-12-21T17:05:02.222Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "a575a481-ee03-162b-9c00-48e55843e928",
-    "ts": "2026-12-21T17:03:27.135Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "e5519dfa-902e-117b-71cf-e6aaae54fefe",
-    "ts": "2026-12-21T17:03:05.181Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Tous les juke-box (1988)"
-  },
-  {
-    "id": "2adf384c-0157-2acf-6877-ad681eba7e75",
-    "ts": "2026-12-21T17:01:16.892Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
