@@ -1,5 +1,26 @@
 [
   {
+    "id": "7b838d55-19ec-cbec-d630-1a7f8a0f3f07",
+    "ts": "2026-12-22T23:46:54.432Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "a342feb9-f2fa-7c17-c1de-9f4c338033a2",
+    "ts": "2026-12-22T23:45:57.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Fiori",
+    "title": "Le monde est virtuel"
+  },
+  {
+    "id": "f6883e59-d179-d410-be01-71c18beaff44",
+    "ts": "2026-12-22T23:45:50.187Z",
+    "ch": "attitudefranco",
+    "artists": "Attitude Franco",
+    "title": "Attitude Franco"
+  },
+  {
     "id": "c8d84975-6b43-36c4-78fc-f92283a4d5ab",
     "ts": "2026-12-22T23:43:34.918Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "91534c28-244c-3d1f-5247-0fd5bee8317a",
-    "ts": "2026-12-22T05:10:14.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "0ffe9783-19dd-8ab9-bcb8-1c8fbcd78ceb",
-    "ts": "2026-12-22T05:09:49.485Z",
-    "ch": "attitudefranco",
-    "artists": "Madiba King",
-    "title": "Territoire"
-  },
-  {
-    "id": "5e9066f8-c221-9131-b7ec-c0b7f1597f70",
-    "ts": "2026-12-22T05:07:11.700Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "F*ck You"
   }
 ]
