@@ -1,5 +1,40 @@
 [
   {
+    "id": "e3eab118-f611-d49b-0d0e-cf49084f9ec1",
+    "ts": "2026-12-22T08:29:36.888Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "a67483bc-588d-635f-f82d-8a388aa6fe26",
+    "ts": "2026-12-22T08:29:19.525Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "5d18fa6f-842a-74de-dd9c-e4fb6254e575",
+    "ts": "2026-12-22T08:28:05.980Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "05815755-6447-c82e-a312-2db66a2d6f57",
+    "ts": "2026-12-22T08:27:01.207Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "99b88a45-3e4b-0e7e-4f5f-b0a16c748fbf",
+    "ts": "2026-12-22T08:25:37.401Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "a32e034e-4f3f-b149-afc9-7bb96deecc9f",
     "ts": "2026-12-22T08:23:37.624Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jim & Bertrand",
     "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "582b39e3-72d1-2646-fed2-a6e20c71fb32",
-    "ts": "2026-12-21T13:48:54.045Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "f1f94316-5dc8-daf4-4f81-73ceea7dae78",
-    "ts": "2026-12-21T13:47:04.262Z",
-    "ch": "attitudefranco",
-    "artists": "Carla Chanelle",
-    "title": "À moi-même"
-  },
-  {
-    "id": "1c023852-c2a7-52e3-26ee-c49042ec3486",
-    "ts": "2026-12-21T13:44:21.939Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "8c494d93-bf13-1451-d286-cbf98cc19620",
-    "ts": "2026-12-21T13:44:20.243Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
-  },
-  {
-    "id": "6696d185-bc52-3864-db53-c583c6d319bc",
-    "ts": "2026-12-21T13:43:51.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
   }
 ]
