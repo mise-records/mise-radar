@@ -1,5 +1,47 @@
 [
   {
+    "id": "c2e1c53c-8ab0-99ab-dc4f-79303e3cd428",
+    "ts": "2026-12-22T18:44:45.858Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "79f9b036-f676-ea7d-b8b6-68fee77b0f96",
+    "ts": "2026-12-22T18:44:31.805Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Castera",
+    "title": "La manière"
+  },
+  {
+    "id": "d2b3efd8-09c8-2e5a-792f-8036fc2e61fe",
+    "ts": "2026-12-22T18:43:26.124Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "0b4730f0-5618-c2c8-7b15-89258a3f34f4",
+    "ts": "2026-12-22T18:42:11.780Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "41fd5315-b432-3a70-e908-25942f4181e8",
+    "ts": "2026-12-22T18:41:17.211Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "b96957ed-a663-7875-23d5-cdd08312eaba",
+    "ts": "2026-12-22T18:41:05.019Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
     "id": "b90f7b4b-a3f8-1537-e263-3be11107ca45",
     "ts": "2026-12-22T18:37:59.616Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "020f1acf-3e13-3097-c4af-d5410f646428",
-    "ts": "2026-12-22T00:04:18.431Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "95b1151c-c534-3e97-c6b9-898c5fb7fed4",
-    "ts": "2026-12-22T00:04:01.820Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "ffbb2798-896a-7599-27de-56d938bd854e",
-    "ts": "2026-12-22T00:00:53.150Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "1b2e04b3-0eb5-f9a5-dc68-6323d3dfd0b5",
-    "ts": "2026-12-22T00:00:45.104Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "fff56bff-30ba-f1d8-01b0-96fe4728ee96",
-    "ts": "2026-12-22T00:00:43.176Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "5c83a34b-2b3a-4792-936b-a8b70805514a",
-    "ts": "2026-12-21T23:59:41.591Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
   }
 ]
