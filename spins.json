@@ -1,5 +1,47 @@
 [
   {
+    "id": "3dbee339-5428-fdc9-49f3-165e95680890",
+    "ts": "2026-12-22T00:15:08.016Z",
+    "ch": "attitudefranco",
+    "artists": "Bobo Ono",
+    "title": "Hollywood"
+  },
+  {
+    "id": "511d48db-7b42-3ec4-b51a-7c5c11c4d11c",
+    "ts": "2026-12-22T00:13:46.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "2c06c74c-4c86-8e1e-5b9c-298e3c8ddb10",
+    "ts": "2026-12-22T00:13:00.418Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "8de4d302-d745-12a5-6a09-f6a1408fdb29",
+    "ts": "2026-12-22T00:12:34.998Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Smile dans face"
+  },
+  {
+    "id": "04d8c027-c846-be8b-b290-921bdc5a2c7a",
+    "ts": "2026-12-22T00:09:39.661Z",
+    "ch": "lestubesfranco",
+    "artists": "Etienne Daho",
+    "title": "Tombe pour la France (1986)"
+  },
+  {
+    "id": "b97638ef-7547-b7e9-3d78-18bd4b07b826",
+    "ts": "2026-12-22T00:09:33.443Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
     "id": "d7c27802-a13e-79e1-a886-256bcceebc46",
     "ts": "2026-12-22T00:09:21.767Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Robert Robert",
     "title": "KIA RIO"
-  },
-  {
-    "id": "2a1ecdf9-717d-ddcf-bcd4-b702ca615c1e",
-    "ts": "2026-12-21T05:44:58.680Z",
-    "ch": "attitudefranco",
-    "artists": "Thick Glasses",
-    "title": "MVP"
-  },
-  {
-    "id": "7a046c36-ae0d-e4f1-14b7-1d91f6b412e4",
-    "ts": "2026-12-21T05:44:20.900Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Golden Baby (2012)"
-  },
-  {
-    "id": "105eadd3-939f-cb88-d4b4-af0db402fb29",
-    "ts": "2026-12-21T05:44:05.220Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "126ddf03-24de-a854-63da-0410b71a8e42",
-    "ts": "2026-12-21T05:41:49.438Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
-  },
-  {
-    "id": "0ee49eeb-8fdf-bf94-62d3-7350c5083287",
-    "ts": "2026-12-21T05:41:46.797Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Nightclub (Live chez Moune)"
-  },
-  {
-    "id": "268cc86c-3554-f6b7-55d9-f7c1e89027b0",
-    "ts": "2026-12-21T05:40:39.236Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
   }
 ]
