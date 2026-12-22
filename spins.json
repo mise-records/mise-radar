@@ -1,5 +1,40 @@
 [
   {
+    "id": "ffb11184-4920-d9d2-9576-ae8ee4ff0d92",
+    "ts": "2026-12-22T15:12:28.985Z",
+    "ch": "lestubesfranco",
+    "artists": "Aquaplane",
+    "title": "Les etoiles"
+  },
+  {
+    "id": "a9b6e498-d4aa-2ba1-6698-61314118d2c0",
+    "ts": "2026-12-22T15:12:24.438Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "4089db2f-f7f1-b4a7-7cdc-49cd07f191da",
+    "ts": "2026-12-22T15:10:44.779Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "c3177c76-3444-f212-4a5f-5ebd6c99252f",
+    "ts": "2026-12-22T15:10:16.636Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "01b71f81-d3f6-79f9-09dd-4e7abe983594",
+    "ts": "2026-12-22T15:09:54.112Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
     "id": "008c5f0d-0453-93cf-9ab9-e2fcc7441379",
     "ts": "2026-12-22T15:08:38.318Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "e5959865-54e3-dd99-8185-1ea8a838fb3f",
-    "ts": "2026-12-21T20:24:55.463Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "e7df8ba3-a0d3-777c-f10a-88cbbc3ad87b",
-    "ts": "2026-12-21T20:24:13.571Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "48736b26-8bb5-c667-6535-ca5e6f03f985",
-    "ts": "2026-12-21T20:23:45.371Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "879802c2-4c4d-14da-8c59-5f28fbd3f3f9",
-    "ts": "2026-12-21T20:22:02.629Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "163bc695-3ba4-88ee-11a7-442040177aaa",
-    "ts": "2026-12-21T20:21:05.107Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
   }
 ]
