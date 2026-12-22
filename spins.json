@@ -1,5 +1,26 @@
 [
   {
+    "id": "e6bdd8cd-4b47-b822-628f-7dd84c1c8b82",
+    "ts": "2026-12-22T00:17:57.231Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "1a1c2827-abab-0d20-7a0e-82c55bd9fd26",
+    "ts": "2026-12-22T00:17:50.183Z",
+    "ch": "attitudefranco",
+    "artists": "Le Rockonteur",
+    "title": "La Faisance"
+  },
+  {
+    "id": "6f7e6d2d-6b81-a228-171c-e595cf2ad5a4",
+    "ts": "2026-12-22T00:15:45.595Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
     "id": "3dbee339-5428-fdc9-49f3-165e95680890",
     "ts": "2026-12-22T00:15:08.016Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marie-Gold",
     "title": "C'est qui la boss"
-  },
-  {
-    "id": "1c7ed5e7-e948-3640-60eb-d5786ed2f3f6",
-    "ts": "2026-12-21T05:48:05.925Z",
-    "ch": "attitudefranco",
-    "artists": "Bolduc tout croche",
-    "title": "Année de repêchage (Alt)"
-  },
-  {
-    "id": "eefc804e-1a6f-1868-dfef-329989ad18d1",
-    "ts": "2026-12-21T05:47:47.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "a8151b84-64c0-5188-21ff-08965a170b1b",
-    "ts": "2026-12-21T05:47:35.379Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "KIA RIO"
   }
 ]
