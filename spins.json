@@ -1,5 +1,40 @@
 [
   {
+    "id": "e44e00b5-e636-be46-8155-61eca5fc45f1",
+    "ts": "2026-12-22T16:59:58.854Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "b7a1918f-8118-0dd6-81a7-ae45b40dae22",
+    "ts": "2026-12-22T16:59:18.108Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "2a5aefd9-1f8e-9ede-f18c-fb2764d1cbcc",
+    "ts": "2026-12-22T16:56:55.152Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "bc581cbf-076b-1e5d-96e8-87ab4c0f1e8b",
+    "ts": "2026-12-22T16:56:11.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
+    "id": "1c55278e-47cc-6925-6e9c-dc9af3af56da",
+    "ts": "2026-12-22T16:55:42.589Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Emmene-moi (Red Farrow & Slater Manzo Remix)"
+  },
+  {
     "id": "82b38d68-a107-3734-1cea-9ee3d4aced94",
     "ts": "2026-12-22T16:53:09.920Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "7baadcf6-1dc2-a73d-059b-676d916cd5f6",
-    "ts": "2026-12-21T22:16:09.277Z",
-    "ch": "influencefranco",
-    "artists": "goodgoodgood, Zach Chico, benjamiin",
-    "title": "goodgoodgood"
-  },
-  {
-    "id": "d7fed0c6-2c93-7a06-365d-900fa6a48f7c",
-    "ts": "2026-12-21T22:13:53.840Z",
-    "ch": "attitudefranco",
-    "artists": "Minou",
-    "title": "Emilie"
-  },
-  {
-    "id": "3a3bc14b-f130-c626-eed8-5ff8ba99d185",
-    "ts": "2026-12-21T22:12:36.924Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "425e5a53-5091-c50c-3473-20fb19d8d29b",
-    "ts": "2026-12-21T22:12:36.169Z",
-    "ch": "influencefranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "a2ece7e3-abef-0157-3b08-f7df9bad8c8a",
-    "ts": "2026-12-21T22:09:43.541Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup (2009)",
-    "title": "La plus belle fille de la prison"
   }
 ]
