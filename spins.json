@@ -1,5 +1,54 @@
 [
   {
+    "id": "cd93f959-4aad-0f7d-5802-248aad07337d",
+    "ts": "2026-12-23T03:29:09.973Z",
+    "ch": "influencefranco",
+    "artists": "LeMind",
+    "title": "Eveillee"
+  },
+  {
+    "id": "23e644ac-ff66-ae0f-fbe4-3a30e272f18f",
+    "ts": "2026-12-23T03:29:01.799Z",
+    "ch": "attitudefranco",
+    "artists": "Jérôme Minière",
+    "title": "Etoiles (2014)"
+  },
+  {
+    "id": "4fed1762-b89e-08e5-ef02-9de8b310177f",
+    "ts": "2026-12-23T03:28:44.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Presque rien (2000)"
+  },
+  {
+    "id": "f94937e7-fa45-0294-865c-29fb564ea4c0",
+    "ts": "2026-12-23T03:26:41.221Z",
+    "ch": "influencefranco",
+    "artists": "Sorai",
+    "title": "Rouge"
+  },
+  {
+    "id": "45e9acc8-09a6-1ca8-34ea-d1e66d234fef",
+    "ts": "2026-12-23T03:26:02.624Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Thomas",
+    "title": "PARATONNERRE"
+  },
+  {
+    "id": "98917988-f75b-4463-4ea4-cbd66d836cc7",
+    "ts": "2026-12-23T03:25:18.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Tchiki Boum (1985)"
+  },
+  {
+    "id": "b5471aae-9c2b-168e-51fb-38f3bdae218a",
+    "ts": "2026-12-23T03:23:36.136Z",
+    "ch": "influencefranco",
+    "artists": "Jo & Lazy",
+    "title": "Disparaitre (sur Un Train"
+  },
+  {
     "id": "b6a1112c-818c-e198-540c-e14c6e14416d",
     "ts": "2026-12-23T03:22:51.580Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Élyse Robineault",
     "title": "Emmène-moi"
-  },
-  {
-    "id": "a9b86cf8-a4c8-07cd-377e-c9c133d5074b",
-    "ts": "2026-12-22T08:04:30.902Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "ff0d817f-2cf8-9dec-d526-ec7dd280c9d7",
-    "ts": "2026-12-22T08:01:31.334Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "59cbb61c-62ee-eeb0-2064-57622f212f53",
-    "ts": "2026-12-22T08:01:23.871Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
-  },
-  {
-    "id": "02caf59c-b362-452e-7134-8357a9841185",
-    "ts": "2026-12-22T07:59:29.016Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "3c14cb1f-e7cf-724f-90d3-5f731fbf6bb4",
-    "ts": "2026-12-22T07:58:44.534Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
-  },
-  {
-    "id": "7a8e67e7-1956-5c98-6f23-07547d137292",
-    "ts": "2026-12-22T07:57:42.163Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ou aller (1991)"
-  },
-  {
-    "id": "3dd935ea-31c4-c25d-f478-fec8b12fa8f4",
-    "ts": "2026-12-22T07:56:57.577Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
   }
 ]
