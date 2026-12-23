@@ -1,5 +1,26 @@
 [
   {
+    "id": "8ad9590e-4f75-a96d-ce7a-abb5852a6aab",
+    "ts": "2026-12-23T16:17:59.300Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "1a8fa279-2fff-bd50-39ed-74d43cde8131",
+    "ts": "2026-12-23T16:17:05.553Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "e415c6d8-a395-472d-2c12-89c42e9e0f72",
+    "ts": "2026-12-23T16:16:50.581Z",
+    "ch": "lestubesfranco",
+    "artists": "TIBZ",
+    "title": "Nation"
+  },
+  {
     "id": "0753d807-347c-4cba-e86a-7f44b4ddbc41",
     "ts": "2026-12-23T16:14:24.423Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "a89470c8-e06f-db16-6b43-fff75115a15d",
-    "ts": "2026-12-22T20:30:45.651Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "950c8ca8-7dc2-112a-12a3-134514865254",
-    "ts": "2026-12-22T20:30:01.953Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "3c48d391-fa1b-eaeb-d873-799b04566dae",
-    "ts": "2026-12-22T20:29:36.205Z",
-    "ch": "influencefranco",
-    "artists": "Miro Feat. Ariane Moffatt",
-    "title": "Quitter la ville"
   }
 ]
