@@ -1,5 +1,26 @@
 [
   {
+    "id": "f47c9e50-4869-c608-239f-45665b606cbb",
+    "ts": "2026-12-23T16:27:58.809Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "4937eaa7-c515-990f-ef7d-bdc2ff10aa50",
+    "ts": "2026-12-23T16:26:11.618Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Junkie de toi (2005)"
+  },
+  {
+    "id": "35fd2223-0486-63a8-1bf6-e8b1cf2e3cd4",
+    "ts": "2026-12-23T16:26:00.797Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
     "id": "599f1c8e-dca2-9200-389b-22c3fa4bd092",
     "ts": "2026-12-23T16:24:57.784Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "d82014df-a9cd-85c4-f917-8a0d67984797",
-    "ts": "2026-12-22T20:37:18.155Z",
-    "ch": "influencefranco",
-    "artists": "Stansky",
-    "title": "Prends ton temps"
-  },
-  {
-    "id": "efe2e287-977e-a29d-9908-856b485adf63",
-    "ts": "2026-12-22T20:36:05.743Z",
-    "ch": "attitudefranco",
-    "artists": "Les Deuxluxes",
-    "title": "La fille du Pere-Noel"
-  },
-  {
-    "id": "993f90cf-1cf5-bc6e-6e91-46174476b937",
-    "ts": "2026-12-22T20:35:15.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
   }
 ]
