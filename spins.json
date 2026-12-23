@@ -1,5 +1,12 @@
 [
   {
+    "id": "0fb7d5fa-bdb5-7910-0322-2ecbf91db6b4",
+    "ts": "2026-12-23T01:25:57.686Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "L'autre hemisphere"
+  },
+  {
     "id": "bb7c60f5-0873-eb58-ed48-bec9509087cc",
     "ts": "2026-12-23T01:23:32.119Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "On dormira demain (2007)"
-  },
-  {
-    "id": "4709ec28-a628-d84a-9c36-72a18af20708",
-    "ts": "2026-12-22T06:18:08.730Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "R.B."
   }
 ]
