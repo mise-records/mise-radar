@@ -1,5 +1,26 @@
 [
   {
+    "id": "92bde824-09d2-4e34-1e9e-26229890d108",
+    "ts": "2026-12-23T01:57:11.898Z",
+    "ch": "influencefranco",
+    "artists": "Dee Joyce & Sandy Duperval",
+    "title": "I love you"
+  },
+  {
+    "id": "5b8e46ed-d8be-2142-859e-f6641770cc69",
+    "ts": "2026-12-23T01:56:37.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "a2c30a6c-10d4-090a-59d0-533840e98901",
+    "ts": "2026-12-23T01:55:19.198Z",
+    "ch": "influencefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Dans un elan"
+  },
+  {
     "id": "47f769eb-f045-56f5-eb1a-54d5eda87ae2",
     "ts": "2026-12-23T01:53:34.433Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Reine De France",
     "title": "Les annees 10"
-  },
-  {
-    "id": "054fbf03-7f49-855c-b111-7b3313ce06b4",
-    "ts": "2026-12-22T06:40:37.487Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "5c3864bc-4d4e-ce51-3b65-4668f7bb62e6",
-    "ts": "2026-12-22T06:39:30.596Z",
-    "ch": "lestubesfranco",
-    "artists": "Ultra Orange",
-    "title": "Little Girl (Petite Fille De L'Espace)"
-  },
-  {
-    "id": "2cf09bae-5464-68d9-a13b-3dd5d5ef1dda",
-    "ts": "2026-12-22T06:38:29.538Z",
-    "ch": "attitudefranco",
-    "artists": "Mononc Serge & Anonymus",
-    "title": "Metal Canadien Francais"
   }
 ]
