@@ -1,5 +1,40 @@
 [
   {
+    "id": "2fb26b98-67a7-db90-d55f-96d12bb3f624",
+    "ts": "2026-12-23T03:18:32.899Z",
+    "ch": "attitudefranco",
+    "artists": "Argile",
+    "title": "Anesthésie"
+  },
+  {
+    "id": "cf4925a7-45c1-b696-62b0-6dc42650dfe7",
+    "ts": "2026-12-23T03:18:00.499Z",
+    "ch": "influencefranco",
+    "artists": "NIQC",
+    "title": "Rien qui t'empeche"
+  },
+  {
+    "id": "1770ddf8-25b2-52ca-90df-0b1bdfdd0b93",
+    "ts": "2026-12-23T03:16:10.816Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "6b9d879e-090d-8b9f-b774-4b6a89a2fcf9",
+    "ts": "2026-12-23T03:15:25.274Z",
+    "ch": "attitudefranco",
+    "artists": "Projet Jacob",
+    "title": "Pas la-bas"
+  },
+  {
+    "id": "a91dfb06-d76f-15f7-a8c6-f2249846a8ac",
+    "ts": "2026-12-23T03:14:19.136Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Ennemis (avec Rymz)"
+  },
+  {
     "id": "47aca3a9-a67f-8bea-3926-7febc1f99cdc",
     "ts": "2026-12-23T03:12:44.978Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Rau_Ze",
     "title": "La dérive"
-  },
-  {
-    "id": "9e0c6d4d-5d63-ac3e-368b-94322bb7c7e8",
-    "ts": "2026-12-22T07:52:40.054Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy & Lou-Adriane Cassidy",
-    "title": "Fille a porter"
-  },
-  {
-    "id": "299ae2b8-43df-c3ef-d290-feeb8ba1d3aa",
-    "ts": "2026-12-22T07:51:35.743Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Carpentier",
-    "title": "Rosie"
-  },
-  {
-    "id": "3310e1fe-6412-9348-011e-632575dc57ab",
-    "ts": "2026-12-22T07:49:41.049Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "0259cb63-f455-4d14-accc-b7864b7640bb",
-    "ts": "2026-12-22T07:49:11.575Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "4812e59a-6157-47ec-45eb-b3e23226d5ea",
-    "ts": "2026-12-22T07:48:40.918Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Léa"
   }
 ]
