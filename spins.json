@@ -1,5 +1,26 @@
 [
   {
+    "id": "f334d36d-c8cf-069b-c2ff-f3f7bc0d648a",
+    "ts": "2026-12-23T21:17:29.421Z",
+    "ch": "influencefranco",
+    "artists": "Soleil Secret",
+    "title": "Saison des feux"
+  },
+  {
+    "id": "452ae804-158e-f300-cf5e-8429442266a8",
+    "ts": "2026-12-23T21:16:22.556Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "315c1082-66bf-725a-b72f-3369aaaaa408",
+    "ts": "2026-12-23T21:15:51.846Z",
+    "ch": "lestubesfranco",
+    "artists": "Ginette Reno",
+    "title": "Des croissants de soleil (1973)"
+  },
+  {
     "id": "ef0eee36-a6d3-9288-38e9-ea4c2dae8fa0",
     "ts": "2026-12-23T21:13:59.768Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "4f64e0be-8482-8b59-7549-cc0eaf05827e",
-    "ts": "2026-12-23T02:31:37.615Z",
-    "ch": "influencefranco",
-    "artists": "Mayaaa",
-    "title": "Le vide"
-  },
-  {
-    "id": "be60e72e-3c8b-0c90-e8a9-961f43c56dbf",
-    "ts": "2026-12-23T02:29:20.846Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "4b1da58d-b231-8937-007b-f07a52635236",
-    "ts": "2026-12-23T02:28:49.448Z",
-    "ch": "influencefranco",
-    "artists": "Wu-sen",
-    "title": "Fait Chaud (avec Seamour)"
   }
 ]
