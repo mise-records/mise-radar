@@ -1,5 +1,40 @@
 [
   {
+    "id": "12cbf0dd-0379-62d1-ec04-37fdc7305655",
+    "ts": "2026-12-23T21:03:38.847Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "b82f32c3-1982-2178-fdcc-564af1a5ceee",
+    "ts": "2026-12-23T21:03:01.352Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5ec563ef-7bc3-2683-0bbb-411e4a77132e",
+    "ts": "2026-12-23T21:01:57.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "fdb996b3-6d6d-ecc7-ad65-7b09c96b731c",
+    "ts": "2026-12-23T21:00:35.566Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "7384fd21-2cc1-8a33-a099-1d0592f48b3f",
+    "ts": "2026-12-23T21:00:13.886Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
     "id": "5b24f8b2-8217-bb78-88a1-bd67bb016db8",
     "ts": "2026-12-23T20:57:06.111Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marc Dupre",
     "title": "Tiens-moi fort"
-  },
-  {
-    "id": "339f3b3a-ea24-8fd4-4bd0-7ef57a436298",
-    "ts": "2026-12-23T02:13:24.488Z",
-    "ch": "influencefranco",
-    "artists": "ORANGE O'",
-    "title": "Tous nos rêves sont morts"
-  },
-  {
-    "id": "b64a1f2c-6aaf-5126-c10a-63b73eb6072d",
-    "ts": "2026-12-23T02:10:56.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "6fdb8d95-350c-1e0a-3b4f-51dfe73eda08",
-    "ts": "2026-12-23T02:10:46.180Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Pas Prevu"
-  },
-  {
-    "id": "eabaf646-dfdf-acae-3aee-9b0ad40ce447",
-    "ts": "2026-12-23T02:08:31.559Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "7d463330-d9d6-25a0-7691-f106e7ba76b8",
-    "ts": "2026-12-23T02:08:06.403Z",
-    "ch": "influencefranco",
-    "artists": "Dee End",
-    "title": "Star 2 Quoi"
   }
 ]
