@@ -1,5 +1,33 @@
 [
   {
+    "id": "c11f9f9d-9784-cb6e-252e-827c12d8704d",
+    "ts": "2026-12-23T11:03:41.575Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Ce qu'il reste de nous"
+  },
+  {
+    "id": "5ee5e692-e474-2f06-6666-922b3802d7bf",
+    "ts": "2026-12-23T11:03:22.807Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "4e0dc695-d495-5ad5-7eb6-0da12369632a",
+    "ts": "2026-12-23T11:01:03.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "b8dcad59-1228-effd-7377-9a92c8edde47",
+    "ts": "2026-12-23T11:00:14.192Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
     "id": "e0d5606c-9dc4-489f-2e70-7cbe93369d32",
     "ts": "2026-12-23T10:59:44.817Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wahlee",
     "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "dc07be7b-881c-1cc3-eb7a-50e4491c3439",
-    "ts": "2026-12-22T15:23:35.403Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Je cours après Marie (2014)"
-  },
-  {
-    "id": "3de38342-a6a4-b951-7bb2-92faf5408e2e",
-    "ts": "2026-12-22T15:22:39.944Z",
-    "ch": "attitudefranco",
-    "artists": "Johanne Blouin",
-    "title": "Dors Caroline (1989)"
-  },
-  {
-    "id": "f396fcc8-022d-da9b-0616-041cc4279c0f",
-    "ts": "2026-12-22T15:20:43.865Z",
-    "ch": "lestubesfranco",
-    "artists": "Philippe Brach",
-    "title": "C'est tout oublie (2014)"
-  },
-  {
-    "id": "a75c2ad9-6252-f4f5-e4f8-7aeeacca654c",
-    "ts": "2026-12-22T15:20:22.420Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
   }
 ]
