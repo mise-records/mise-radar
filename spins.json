@@ -1,5 +1,40 @@
 [
   {
+    "id": "b75dd3aa-1064-9f99-b426-cd312d01a041",
+    "ts": "2026-12-23T07:54:06.644Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "eb122579-2817-0bc9-bfb1-76f138d5b268",
+    "ts": "2026-12-23T07:53:47.965Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Baiser sale (2004)"
+  },
+  {
+    "id": "3b5231db-11de-d546-a2cd-d33ce44969f0",
+    "ts": "2026-12-23T07:51:26.493Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "9ccad3a3-1e3c-5a2b-f8e3-8a680080bd31",
+    "ts": "2026-12-23T07:49:55.514Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "c6eacab9-b77a-0e15-69d6-58264532ea29",
+    "ts": "2026-12-23T07:49:22.377Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
     "id": "32590860-8e96-7821-29f2-7dbea7512acd",
     "ts": "2026-12-23T07:48:17.100Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "b5a34ad3-f96c-d732-d807-b896190ce9d3",
-    "ts": "2026-12-22T12:24:03.267Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "ed2ef987-435c-925d-5c2b-c5751d11a836",
-    "ts": "2026-12-22T12:23:09.519Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Trop d'amour (1995)"
-  },
-  {
-    "id": "08fb5703-ff67-8315-e8b3-0f57116daff0",
-    "ts": "2026-12-22T12:22:52.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "f2cd02c6-1164-3ed7-5ddd-a929ef05f3d9",
-    "ts": "2026-12-22T12:22:07.034Z",
-    "ch": "attitudefranco",
-    "artists": "Trop d'amour",
-    "title": "Marjo a propos de"
-  },
-  {
-    "id": "e3e4c6b0-90ad-b71e-8fe4-2c430dcc8b79",
-    "ts": "2026-12-22T12:21:18.416Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
   }
 ]
