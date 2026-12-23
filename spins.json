@@ -1,5 +1,47 @@
 [
   {
+    "id": "3b90a8fd-875d-80f8-a46b-70cd04007be5",
+    "ts": "2026-12-23T05:10:04.279Z",
+    "ch": "attitudefranco",
+    "artists": "The Matchup",
+    "title": "Aimes-tu la vie"
+  },
+  {
+    "id": "ead890d9-9c1c-7008-efd4-a34c80e5bf3c",
+    "ts": "2026-12-23T05:07:57.236Z",
+    "ch": "influencefranco",
+    "artists": "HAWA B",
+    "title": "pas mes amis ii"
+  },
+  {
+    "id": "b2d6d1f3-12ce-ceca-b277-65652ee395f2",
+    "ts": "2026-12-23T05:07:35.333Z",
+    "ch": "attitudefranco",
+    "artists": "Charogne",
+    "title": "Usine a bebes"
+  },
+  {
+    "id": "2b3b2b6f-e1c0-a7f5-6d51-45bdae69d9e1",
+    "ts": "2026-12-23T05:07:13.802Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "2137d410-da87-8e7b-c4cb-09c6480be82f",
+    "ts": "2026-12-23T05:04:33.073Z",
+    "ch": "influencefranco",
+    "artists": "Vendredi sur mer",
+    "title": "La femme a la peau bleue"
+  },
+  {
+    "id": "a29f0d7c-acf0-03fa-313c-a4c22a1815f4",
+    "ts": "2026-12-23T05:04:32.217Z",
+    "ch": "attitudefranco",
+    "artists": "Saltwater Hank",
+    "title": "Xga P Isgu"
+  },
+  {
     "id": "dda41d29-9db8-eed5-4fd7-6d8621e5d845",
     "ts": "2026-12-23T05:01:40.169Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "L'amour du jour (2007)"
-  },
-  {
-    "id": "fe27da40-c3d9-808b-9d62-f58c22aa602c",
-    "ts": "2026-12-22T09:40:12.414Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "49174147-027c-d638-eaa5-bc32cb2d5745",
-    "ts": "2026-12-22T09:37:58.080Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1980)"
-  },
-  {
-    "id": "8017a175-531c-fcf5-c6cd-8de66c1b51c2",
-    "ts": "2026-12-22T09:36:16.303Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "59f791b4-a00b-90fd-e001-b2132d8eacdb",
-    "ts": "2026-12-22T09:36:08.102Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Lune de novembre (2005)"
-  },
-  {
-    "id": "ebc4a252-ad46-c767-295e-d4db17bcf198",
-    "ts": "2026-12-22T09:35:37.463Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "38b5faa1-a981-2954-f6a8-b653330833dd",
-    "ts": "2026-12-22T09:33:54.725Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
   }
 ]
