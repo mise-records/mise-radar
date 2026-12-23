@@ -50,6 +50,10 @@ jobs:
               for t in watch['tracks']:
                   found = t['id'] in uris
                   was = t['id'] in st['hits']
+                  hist = st.setdefault('history', {})
+                  if found:
+                      h = hist.setdefault(t['id'], {'title': t['title']})
+                      h.setdefault('first', now); h['last'] = now; h.pop('out', None)
                   if found and not was:
                       st['hits'].append(t['id'])
                       eid = 'pl-' + pl['id'] + '-' + t['id']
@@ -58,6 +62,7 @@ jobs:
                       print('NOUVEAU:', t['title'], 'dans', pl['name'])
                   elif was and not found:
                       st['hits'].remove(t['id'])
+                      hist.setdefault(t['id'], {'title': t['title']})['out'] = now
                       print('RETIRE:', t['title'], 'de', pl['name'])
               print(pl['name'], len(uris), 'titres lus')
           ns = sorted(ns, key=lambda x: x['ts'], reverse=True)[:3000]
