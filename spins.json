@@ -1,5 +1,61 @@
 [
   {
+    "id": "a49b9132-1c69-ddf6-76b1-afa94ff871bf",
+    "ts": "2026-12-23T12:40:06.802Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "672f7b96-8b95-bf61-99f4-7a9ce2a55b43",
+    "ts": "2026-12-23T12:40:01.642Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "6ab648f5-5c95-6a6a-d31e-290085e86b6a",
+    "ts": "2026-12-23T12:38:41.360Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "ef66337b-71a4-5d96-afcb-acc855fb1d0b",
+    "ts": "2026-12-23T12:37:12.576Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "43f14911-9380-70c3-5db9-3246c815de2e",
+    "ts": "2026-12-23T12:36:46.698Z",
+    "ch": "attitudefranco",
+    "artists": "Bellerive",
+    "title": "Decembre"
+  },
+  {
+    "id": "8107964a-fb8a-8ca4-5c4b-c4954725de49",
+    "ts": "2026-12-23T12:35:13.106Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "1d4c38ee-583c-2717-ea6a-636d334c0cf3",
+    "ts": "2026-12-23T12:34:32.390Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "bd16e8f7-519d-8623-5116-b5fedb18d4c3",
+    "ts": "2026-12-23T12:34:25.280Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
     "id": "da2b6d96-0ffc-7719-f00a-61d2af702ae6",
     "ts": "2026-12-23T12:31:54.753Z",
     "ch": "influencefranco",
@@ -6942,61 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marianne Beaulieu",
     "title": "L'art de bien parler"
-  },
-  {
-    "id": "b7a1918f-8118-0dd6-81a7-ae45b40dae22",
-    "ts": "2026-12-22T16:59:18.108Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "2a5aefd9-1f8e-9ede-f18c-fb2764d1cbcc",
-    "ts": "2026-12-22T16:56:55.152Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "bc581cbf-076b-1e5d-96e8-87ab4c0f1e8b",
-    "ts": "2026-12-22T16:56:11.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "1c55278e-47cc-6925-6e9c-dc9af3af56da",
-    "ts": "2026-12-22T16:55:42.589Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Emmene-moi (Red Farrow & Slater Manzo Remix)"
-  },
-  {
-    "id": "82b38d68-a107-3734-1cea-9ee3d4aced94",
-    "ts": "2026-12-22T16:53:09.920Z",
-    "ch": "attitudefranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "380e4aaf-42a2-aee0-acf8-469c16c13828",
-    "ts": "2026-12-22T16:53:01.274Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "c7d7ccf8-62bb-4790-ab9a-932938bfa118",
-    "ts": "2026-12-22T16:52:35.200Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "137afe84-4e0a-373d-fde3-81aeb556e8f7",
-    "ts": "2026-12-22T16:50:48.843Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Pourquoi j'écris"
   }
 ]
