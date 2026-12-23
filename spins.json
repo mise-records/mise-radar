@@ -1,5 +1,26 @@
 [
   {
+    "id": "bbd0a923-e3a5-b7da-9d73-550194ed3178",
+    "ts": "2026-12-23T06:37:57.037Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Le Shack à Hector (2000)"
+  },
+  {
+    "id": "da8f2753-5bc2-7f7e-2c9b-a1bd92488379",
+    "ts": "2026-12-23T06:36:16.294Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "691bffa1-a1c7-b0d4-b9bd-ceb7f65112e8",
+    "ts": "2026-12-23T06:34:41.074Z",
+    "ch": "attitudefranco",
+    "artists": "Fokyoushima",
+    "title": "Comment ca coute"
+  },
+  {
     "id": "f4130802-510f-79ad-bdc9-90782863e059",
     "ts": "2026-12-23T06:33:42.818Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "1214e977-e8cd-379f-bdbb-f26fbc7cb748",
-    "ts": "2026-12-22T11:13:15.346Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "009f033c-93e0-2b71-01aa-bf07fcc02392",
-    "ts": "2026-12-22T11:10:08.589Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "85ac6b14-8d12-8745-172a-b2cdb916958d",
-    "ts": "2026-12-22T11:09:48.350Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "Les contradictions"
   }
 ]
