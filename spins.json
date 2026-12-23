@@ -1,5 +1,47 @@
 [
   {
+    "id": "f962271d-ccae-3f23-9f9b-f356e89c2d53",
+    "ts": "2026-12-23T21:34:16.248Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
+    "id": "f2f2a042-0a19-d0c5-3119-81606a6dd882",
+    "ts": "2026-12-23T21:33:31.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
+    "id": "dd71bb6a-0117-6600-1bb1-086ac5a783d1",
+    "ts": "2026-12-23T21:32:22.678Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "d9b16578-c432-871f-d0de-95e2bf48a5c6",
+    "ts": "2026-12-23T21:31:15.091Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "6777ad11-c15f-6650-cd51-edb54e79127a",
+    "ts": "2026-12-23T21:31:09.633Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "03f9f1c2-9f7f-e3ec-7971-5a646cc5ab9d",
+    "ts": "2026-12-23T21:29:47.710Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
     "id": "850989f0-db8b-9874-069a-cfc5939a365a",
     "ts": "2026-12-23T21:27:49.231Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claude Begin et Lysandre Nadeau",
     "title": "Parenthese"
-  },
-  {
-    "id": "677275ae-d218-bdca-92fe-6dc827980c82",
-    "ts": "2026-12-23T02:50:29.279Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "7ce965ec-1260-e2a5-7653-b8e4793ca05e",
-    "ts": "2026-12-23T02:47:53.850Z",
-    "ch": "influencefranco",
-    "artists": "Jean-Felix",
-    "title": "Mexique"
-  },
-  {
-    "id": "3aabc11a-359b-662f-8532-2f98feb5012a",
-    "ts": "2026-12-23T02:47:38.772Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "c09d2f86-cecb-c9d1-b7ef-1251311d5579",
-    "ts": "2026-12-23T02:47:11.860Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "2fc2d4fe-1295-7658-bc96-86b7299cc6ae",
-    "ts": "2026-12-23T02:44:57.805Z",
-    "ch": "influencefranco",
-    "artists": "Blynk",
-    "title": "Heaven Sent"
-  },
-  {
-    "id": "2d9a6369-b53f-28ae-e971-edd4b39ab6e4",
-    "ts": "2026-12-23T02:44:25.489Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Scotch & poches"
   }
 ]
