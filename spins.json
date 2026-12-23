@@ -1,5 +1,54 @@
 [
   {
+    "id": "e0d5606c-9dc4-489f-2e70-7cbe93369d32",
+    "ts": "2026-12-23T10:59:44.817Z",
+    "ch": "influencefranco",
+    "artists": "Indochine",
+    "title": "La machine a ratrapper... (1988)"
+  },
+  {
+    "id": "00b35f2e-2a60-0699-fd21-52714abe2b0d",
+    "ts": "2026-12-23T10:57:56.264Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Demain l'hiver (1967)"
+  },
+  {
+    "id": "15ad34df-82f1-e26d-17b1-1a6b21e92f4d",
+    "ts": "2026-12-23T10:57:41.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "3589fa70-76ce-7198-8943-802758500053",
+    "ts": "2026-12-23T10:57:13.321Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "03712f50-074f-1222-3c31-d12bce3201ee",
+    "ts": "2026-12-23T10:54:22.752Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "9b8780d6-606b-cc55-4334-b90f0739b52c",
+    "ts": "2026-12-23T10:54:06.547Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
+    "id": "df24fd41-6e05-e8a0-6eaa-17f5782d10d5",
+    "ts": "2026-12-23T10:54:05.042Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
     "id": "36c1700e-750d-a36c-0380-1a0db1a7c6aa",
     "ts": "2026-12-23T10:52:16.903Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian & Loco Locass",
     "title": "La paix des braves"
-  },
-  {
-    "id": "bf7b293a-ca86-b319-48e7-070912277178",
-    "ts": "2026-12-22T15:19:28.245Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
-  },
-  {
-    "id": "3f1c7e68-ebdc-7748-5f77-7bdf4393b1c2",
-    "ts": "2026-12-22T15:17:18.787Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "ba59f56e-9992-ab06-166f-be04a7a4d5ca",
-    "ts": "2026-12-22T15:15:57.959Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "5da30869-e962-48a7-504f-73c1d7bfcc6b",
-    "ts": "2026-12-22T15:15:27.453Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "cdc7202d-1037-22bd-d9fc-a47c42cf0288",
-    "ts": "2026-12-22T15:13:57.333Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "On s'aimera toujours"
-  },
-  {
-    "id": "ffb11184-4920-d9d2-9576-ae8ee4ff0d92",
-    "ts": "2026-12-22T15:12:28.985Z",
-    "ch": "lestubesfranco",
-    "artists": "Aquaplane",
-    "title": "Les etoiles"
-  },
-  {
-    "id": "a9b6e498-d4aa-2ba1-6698-61314118d2c0",
-    "ts": "2026-12-22T15:12:24.438Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
   }
 ]
