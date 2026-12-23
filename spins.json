@@ -1,5 +1,26 @@
 [
   {
+    "id": "ef85a4b8-8d32-3557-ba07-e15a51941d98",
+    "ts": "2026-12-23T04:23:15.023Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "30c17812-c0fa-9677-26be-b6ec53369e5e",
+    "ts": "2026-12-23T04:21:50.749Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Capitaine"
+  },
+  {
+    "id": "64db7c9f-0c9a-a49a-867b-4ed549cfbcf7",
+    "ts": "2026-12-23T04:21:33.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
     "id": "d3184380-8ea8-f4fc-2a2f-e1e078daba4a",
     "ts": "2026-12-23T04:19:48.400Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Allo Allo",
     "title": "La Fin du Monde"
-  },
-  {
-    "id": "40dd3318-fc47-7a91-88b0-c11969fae16b",
-    "ts": "2026-12-22T08:55:53.863Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
-  },
-  {
-    "id": "4142f9b6-7897-28fd-3ada-9d9656f9d243",
-    "ts": "2026-12-22T08:54:51.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "03af8305-2fef-09b8-45c7-3bb4cbd5c528",
-    "ts": "2026-12-22T08:53:21.964Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
