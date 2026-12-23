@@ -1,5 +1,40 @@
 [
   {
+    "id": "a7a1ed63-69cd-b9d8-be8b-353df8016964",
+    "ts": "2026-12-23T01:04:51.782Z",
+    "ch": "influencefranco",
+    "artists": "Heika",
+    "title": "La derniere"
+  },
+  {
+    "id": "ab2f750f-3430-d2f3-286e-e680d2a0fb2f",
+    "ts": "2026-12-23T01:02:34.692Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "b233c407-1681-2c2a-ab87-ecbfdae91ff4",
+    "ts": "2026-12-23T01:01:56.145Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "d49079dd-bfc3-2a65-1660-f973696abaea",
+    "ts": "2026-12-23T00:59:46.374Z",
+    "ch": "lestubesfranco",
+    "artists": "La Patere Rose",
+    "title": "Decapote (2010)"
+  },
+  {
+    "id": "77ca3e11-4c08-c4ee-fb65-6180b25ae2b3",
+    "ts": "2026-12-23T00:58:57.381Z",
+    "ch": "influencefranco",
+    "artists": "Miro",
+    "title": "I lost My Baby"
+  },
+  {
     "id": "d08f3624-a8eb-cefb-a523-459fa24161dc",
     "ts": "2026-12-23T00:57:02.178Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Service Conseil",
     "title": "Royaume du roupillon"
-  },
-  {
-    "id": "f249a519-1700-e4aa-861c-48f8b7ba3b80",
-    "ts": "2026-12-22T06:03:24.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "55a34ad7-6400-739f-5fd5-6fe4260c35ca",
-    "ts": "2026-12-22T06:00:56.214Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "Trois nuits de chien"
-  },
-  {
-    "id": "94f743de-090b-b824-2962-0f41b9219c55",
-    "ts": "2026-12-22T06:00:08.755Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "2c7a25bf-1fd1-5b7c-f95d-27053056d6be",
-    "ts": "2026-12-22T05:59:14.493Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "69781621-f060-0c20-9a08-e07027e41529",
-    "ts": "2026-12-22T05:58:39.504Z",
-    "ch": "attitudefranco",
-    "artists": "Bottleneck Jay",
-    "title": "Bord de rue"
   }
 ]
