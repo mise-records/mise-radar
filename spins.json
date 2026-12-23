@@ -1,5 +1,47 @@
 [
   {
+    "id": "2fc2d4fe-1295-7658-bc96-86b7299cc6ae",
+    "ts": "2026-12-23T02:44:57.805Z",
+    "ch": "influencefranco",
+    "artists": "Blynk",
+    "title": "Heaven Sent"
+  },
+  {
+    "id": "2d9a6369-b53f-28ae-e971-edd4b39ab6e4",
+    "ts": "2026-12-23T02:44:25.489Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Scotch & poches"
+  },
+  {
+    "id": "8a41446a-ea94-244f-bef6-d7d69143a98c",
+    "ts": "2026-12-23T02:43:54.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
+    "id": "833a7e46-41f1-6dee-bd6d-67d4c106c9a4",
+    "ts": "2026-12-23T02:41:19.947Z",
+    "ch": "influencefranco",
+    "artists": "Aiza",
+    "title": "Kite"
+  },
+  {
+    "id": "84688801-7ab8-01eb-28f4-0a590a125b7a",
+    "ts": "2026-12-23T02:40:35.699Z",
+    "ch": "attitudefranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "39cf966c-b7f0-ae01-f924-eb0113a9eeb3",
+    "ts": "2026-12-23T02:40:14.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
     "id": "d4190b2f-0ca0-b478-6584-85a812bb782a",
     "ts": "2026-12-23T02:37:37.614Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "On a cree un monstre",
     "title": "Dorval"
-  },
-  {
-    "id": "ada84b91-2164-77be-32fd-a889aec19bf8",
-    "ts": "2026-12-22T07:16:07.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "60c3b7ad-4e83-7962-1679-8f9cf3340fe1",
-    "ts": "2026-12-22T07:15:21.228Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "3b7c9521-0269-a292-6e72-e8ad9de59eea",
-    "ts": "2026-12-22T07:15:04.637Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Ton coeur qui bat"
-  },
-  {
-    "id": "61ca5e95-56ce-1994-d8df-13efa1d797ca",
-    "ts": "2026-12-22T07:12:30.270Z",
-    "ch": "influencefranco",
-    "artists": "Laurie Darmon",
-    "title": "Creature"
-  },
-  {
-    "id": "76fafb04-d576-6d4b-5c43-a6b7beef9a5a",
-    "ts": "2026-12-22T07:12:11.307Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "14d973d1-0353-fae9-af03-cc5191ba03d2",
-    "ts": "2026-12-22T07:11:59.635Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
   }
 ]
