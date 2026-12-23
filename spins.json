@@ -1,5 +1,47 @@
 [
   {
+    "id": "ced99dc8-4535-757a-162b-3ff6b20408d1",
+    "ts": "2026-12-23T09:15:24.782Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "deeadd7d-5cb0-2a1d-4058-f8676eda4d00",
+    "ts": "2026-12-23T09:14:45.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "edb35b03-50cc-30b6-5a2e-4670b5c2ef64",
+    "ts": "2026-12-23T09:12:32.513Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Le pyromane (2010)"
+  },
+  {
+    "id": "a43ab4ae-6cbf-3a41-43c6-91c4190dd5d3",
+    "ts": "2026-12-23T09:11:43.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "9a3f0ace-58da-71e0-dd56-e08a6c81b17e",
+    "ts": "2026-12-23T09:11:02.664Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Ciel"
+  },
+  {
+    "id": "630427c9-a655-ee25-c449-cf26cb9bcf9f",
+    "ts": "2026-12-23T09:09:29.378Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Marche seul (1990)"
+  },
+  {
     "id": "4b3272d3-3759-81bd-3be7-4e02412f9551",
     "ts": "2026-12-23T09:07:33.953Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Weedon",
     "title": "Je m'en Christmas"
-  },
-  {
-    "id": "0f8bacc9-b93d-33c1-29ab-8164b1efee6e",
-    "ts": "2026-12-22T13:43:38.258Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "23bd5e95-28b2-0b05-4a3a-49f3e33f6791",
-    "ts": "2026-12-22T13:41:49.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "24fab068-d961-e624-b46c-c444e97ee2e1",
-    "ts": "2026-12-22T13:41:07.494Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "6f959dea-0bd8-c332-3211-aa9580ba317c",
-    "ts": "2026-12-22T13:39:40.747Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "6181da6d-fbdf-be15-3c12-cff0a050c68f",
-    "ts": "2026-12-22T13:38:15.398Z",
-    "ch": "lestubesfranco",
-    "artists": "M",
-    "title": "Qui de nous deux"
-  },
-  {
-    "id": "524916b9-e809-dd2a-9c72-7df5f8df27a3",
-    "ts": "2026-12-22T13:37:43.461Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
   }
 ]
