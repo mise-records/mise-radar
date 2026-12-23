@@ -1,5 +1,40 @@
 [
   {
+    "id": "05564767-97cf-b8c3-d032-e579b4c9d289",
+    "ts": "2026-12-23T12:17:25.283Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "e9c8a0bf-bd23-9316-9f85-0e1b144ff872",
+    "ts": "2026-12-23T12:16:59.948Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "4e908319-8b7d-1ad3-e9e9-56f21d362e6d",
+    "ts": "2026-12-23T12:15:47.211Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "67949275-a658-bac8-4fd9-796aa5473413",
+    "ts": "2026-12-23T12:14:53.926Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Paradis",
+    "title": "St. Germain"
+  },
+  {
+    "id": "80f484e0-5ae7-133e-741b-2400255ba3b8",
+    "ts": "2026-12-23T12:14:15.024Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "9a1a9aa9-c44c-0717-610e-7740f96abc89",
     "ts": "2026-12-23T12:12:15.469Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bixi Boys",
     "title": "Le ciel"
-  },
-  {
-    "id": "b96ae094-6cd6-22e1-58db-24005c920b2a",
-    "ts": "2026-12-22T16:34:45.684Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "73dac751-0d4b-121c-a3dc-c5e1ded2e0ac",
-    "ts": "2026-12-22T16:34:44.965Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "13418703-3ec6-369a-8617-6de4276b563d",
-    "ts": "2026-12-22T16:33:36.437Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "Je ne t'aime plus (1998)"
-  },
-  {
-    "id": "a391ae67-ae07-0d47-066c-39f930db470a",
-    "ts": "2026-12-22T16:31:13.981Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "a2c3d784-4b64-2054-d713-09696d85f238",
-    "ts": "2026-12-22T16:30:58.629Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
   }
 ]
