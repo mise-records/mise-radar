@@ -1,5 +1,33 @@
 [
   {
+    "id": "7a6e274c-69bf-a9a9-4a8c-dba8e41e2e99",
+    "ts": "2026-12-23T08:24:41.408Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "99529fa5-5ec3-c9f6-1d1f-3687a87fe6ef",
+    "ts": "2026-12-23T08:23:08.897Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
+    "id": "06f131d2-8e8b-1e5c-7a68-7faab2807f0e",
+    "ts": "2026-12-23T08:21:42.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel belanger",
+    "title": "Quand le jour se leve (1992)"
+  },
+  {
+    "id": "a11042a0-8113-cf52-d00e-62d848e94ec2",
+    "ts": "2026-12-23T08:19:46.135Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
     "id": "ba2d1f3e-f2b7-05cf-f2f1-ceefa5e94841",
     "ts": "2026-12-23T08:18:42.919Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "1c30828c-e42d-1416-59a9-c2302d07343e",
-    "ts": "2026-12-22T12:54:23.025Z",
-    "ch": "attitudefranco",
-    "artists": "Yan Riverin",
-    "title": "Nikaui (Nipaiamianan)"
-  },
-  {
-    "id": "d29c4ed7-f6dc-d8d6-c3d0-8af6023c0a72",
-    "ts": "2026-12-22T12:54:14.583Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Au bord du lac (feat. Nadja) (2013)"
-  },
-  {
-    "id": "a196fb99-5f9d-bb91-4833-1b5098504e5b",
-    "ts": "2026-12-22T12:53:09.169Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "2e6c4492-d246-bdc0-f2ac-6b6bfc32a1e7",
-    "ts": "2026-12-22T12:51:45.688Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
