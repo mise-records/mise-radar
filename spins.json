@@ -1,5 +1,47 @@
 [
   {
+    "id": "130fb3d2-2cbb-ba66-8499-67b75536045e",
+    "ts": "2026-12-23T10:09:36.051Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Amour ecran"
+  },
+  {
+    "id": "0b3702a5-96dd-09bb-26b5-28a787ab504c",
+    "ts": "2026-12-23T10:09:14.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "1521a5f2-441e-5bfc-0813-fad2953e849e",
+    "ts": "2026-12-23T10:07:54.401Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
+    "id": "4e4e452c-52ce-2d62-fb91-99a89f4bfeca",
+    "ts": "2026-12-23T10:06:16.718Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "81aa2906-c3b8-b4eb-3964-ee0cc29f49a4",
+    "ts": "2026-12-23T10:04:41.354Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
+    "id": "4d32fb68-bdd7-bc51-7cc0-88174961e184",
+    "ts": "2026-12-23T10:04:08.680Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "300dc898-38e3-dc47-f0d2-3ad2bdc75d2b",
     "ts": "2026-12-23T10:03:10.684Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "2e21ae05-bfa8-cd23-beae-df2eb275c63a",
-    "ts": "2026-12-22T14:34:17.081Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Replay"
-  },
-  {
-    "id": "b727571d-c3b2-ad00-50b6-42e66270aff6",
-    "ts": "2026-12-22T14:33:41.817Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "44e6b8fe-a89d-2e66-e70e-0a25409038a3",
-    "ts": "2026-12-22T14:32:18.542Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "fedea585-e292-71ea-2adb-0f692c0707b6",
-    "ts": "2026-12-22T14:31:14.265Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bonbon",
-    "title": "Ma soeur a moi"
-  },
-  {
-    "id": "b517464d-f25d-26e7-be42-a18809f1a344",
-    "ts": "2026-12-22T14:30:45.301Z",
-    "ch": "attitudefranco",
-    "artists": "Mathieu petitBIG Leduc",
-    "title": "La petite chanson"
-  },
-  {
-    "id": "aeab50e6-f0ec-bbeb-3326-812e3f9668a6",
-    "ts": "2026-12-22T14:28:45.141Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Bonjour bonsoir (1971)"
   }
 ]
