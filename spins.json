@@ -1,5 +1,47 @@
 [
   {
+    "id": "fcc5a655-4a63-39d4-a264-e411b5387f1c",
+    "ts": "2026-12-23T19:59:38.982Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "f1a97bc8-7143-9e50-7a12-14aa8c302092",
+    "ts": "2026-12-23T19:59:24.313Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "f8df6d09-d7d2-6f75-adca-d61c945fc832",
+    "ts": "2026-12-23T19:59:13.686Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "a655ec30-0668-028d-f91c-7e52289241f4",
+    "ts": "2026-12-23T19:56:49.927Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "d77cbefa-c2c0-67e6-9b8a-5c5f6a2fe277",
+    "ts": "2026-12-23T19:56:45.946Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "5f75a8b9-a2fd-f2f4-3223-b4826a36f238",
+    "ts": "2026-12-23T19:55:53.462Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
     "id": "71a3f944-e11f-c37b-4cab-6d5e6813c458",
     "ts": "2026-12-23T19:53:30.612Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loco Locass",
     "title": "Groove grave (2004)"
-  },
-  {
-    "id": "cbf2cefc-737c-e1e4-d55a-faea16746ab1",
-    "ts": "2026-12-23T00:37:23.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "41661c2d-4878-3a5d-0d9f-80a370f378da",
-    "ts": "2026-12-23T00:35:18.199Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "740d2159-e0d6-8892-c7f7-d98f4e7f7ad6",
-    "ts": "2026-12-23T00:34:17.649Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Femme de reve (1973)"
-  },
-  {
-    "id": "310041ba-9a32-89a9-a46c-c527b7e451fd",
-    "ts": "2026-12-23T00:32:24.653Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "55b885ba-a124-bf10-285e-99225658e2b9",
-    "ts": "2026-12-23T00:30:34.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "35324fc4-53ff-0780-5c57-d1ad2ce6f885",
-    "ts": "2026-12-23T00:29:38.019Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
   }
 ]
