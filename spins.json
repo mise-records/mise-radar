@@ -1,5 +1,26 @@
 [
   {
+    "id": "1c6dd2c4-1283-3eb8-e093-61a1829f9a9b",
+    "ts": "2026-12-23T14:27:45.172Z",
+    "ch": "attitudefranco",
+    "artists": "Leonie Gray",
+    "title": "Parachute"
+  },
+  {
+    "id": "037dfd3d-1d09-1c88-c2b5-ae85931a4405",
+    "ts": "2026-12-23T14:27:38.016Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
+    "id": "bd63fbf7-493b-4e22-84de-d7175d7b1b60",
+    "ts": "2026-12-23T14:27:24.166Z",
+    "ch": "influencefranco",
+    "artists": "Theo Feels & Mayfly",
+    "title": "favorite shade (Version Française)"
+  },
+  {
     "id": "09bf8142-f267-738f-4919-2668430cbee3",
     "ts": "2026-12-23T14:24:29.635Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Michel Pagliaro",
     "title": "Les bombes (1988)"
-  },
-  {
-    "id": "b1583c7f-e791-c7c7-b18c-f08a4f8f3ac0",
-    "ts": "2026-12-22T18:46:02.460Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "c2e1c53c-8ab0-99ab-dc4f-79303e3cd428",
-    "ts": "2026-12-22T18:44:45.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "79f9b036-f676-ea7d-b8b6-68fee77b0f96",
-    "ts": "2026-12-22T18:44:31.805Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Castera",
-    "title": "La manière"
   }
 ]
