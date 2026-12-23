@@ -1,5 +1,33 @@
 [
   {
+    "id": "ddee279c-63d3-349f-88f8-622a4b7c7546",
+    "ts": "2026-12-23T11:29:25.267Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "e3dc5a05-1813-afe8-c573-e94dacb798f8",
+    "ts": "2026-12-23T11:25:51.415Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "116b2228-d845-8124-0daa-850462204c8a",
+    "ts": "2026-12-23T11:25:37.708Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "61f18b62-1de8-0e66-029f-45bed22f1539",
+    "ts": "2026-12-23T11:25:29.299Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
     "id": "d3139c7a-c5b8-bccb-e2a7-61d13244c987",
     "ts": "2026-12-23T11:23:26.056Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "a35335bd-ba81-b457-89c7-49ee6a31c28f",
-    "ts": "2026-12-22T15:47:21.234Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "c1f36cd5-2478-3de7-274a-2efabe549475",
-    "ts": "2026-12-22T15:46:52.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "156e8f93-daee-8855-64f5-54d411f094a4",
-    "ts": "2026-12-22T15:46:39.219Z",
-    "ch": "attitudefranco",
-    "artists": "Ca Cloche De Noel",
-    "title": "Ton Retour Pour Noel"
-  },
-  {
-    "id": "1aff0dec-7756-37ef-4abc-88794a90365c",
-    "ts": "2026-12-22T15:43:23.125Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
