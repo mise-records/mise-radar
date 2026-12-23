@@ -1,5 +1,47 @@
 [
   {
+    "id": "03e06764-6a5e-9a4b-3cda-876dd655bcf6",
+    "ts": "2026-12-23T11:59:42.760Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "bae24563-f704-8660-aed8-a60ee5951af9",
+    "ts": "2026-12-23T11:58:30.895Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "a8fea32e-bc44-83e6-5aa6-12c8b65d97f8",
+    "ts": "2026-12-23T11:56:20.112Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
+    "id": "54345acb-b682-e511-0f85-601661bc84c4",
+    "ts": "2026-12-23T11:55:30.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "06984ce2-1818-2bc3-9655-7dad643dea24",
+    "ts": "2026-12-23T11:55:17.601Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "d579ffe4-069a-b90f-cb1b-a167a704a05b",
+    "ts": "2026-12-23T11:54:18.102Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "b9c577e2-50b7-e19a-e519-a5748d415aef",
     "ts": "2026-12-23T11:52:37.244Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "0b72e5ff-955c-46b7-cfff-7916317cc6d0",
-    "ts": "2026-12-22T16:16:49.657Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "812de3e8-7e62-a157-05b5-c4be807a0ec6",
-    "ts": "2026-12-22T16:15:05.875Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "5f265562-e29d-0a9d-3158-9684407d97cc",
-    "ts": "2026-12-22T16:14:21.834Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "43f3c7c2-d480-2a2b-e0ec-bb40b9326026",
-    "ts": "2026-12-22T16:13:14.590Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "58f6a8f1-3f6a-227a-29c7-fe9a4617bac3",
-    "ts": "2026-12-22T16:12:24.842Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
-  },
-  {
-    "id": "010a0cf6-a6e1-1f14-8c3a-22c24f398838",
-    "ts": "2026-12-22T16:11:51.576Z",
-    "ch": "lestubesfranco",
-    "artists": "Caroline",
-    "title": "Le jeu du telephone (1967)"
   }
 ]
