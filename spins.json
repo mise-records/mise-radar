@@ -1,5 +1,47 @@
 [
   {
+    "id": "b3c615d6-8eba-046f-2a5e-bd2715656e89",
+    "ts": "2026-12-23T15:44:23.409Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Les filles de mon age"
+  },
+  {
+    "id": "5ffe63f8-ff30-2bc2-76a1-091cc283bd38",
+    "ts": "2026-12-23T15:43:42.262Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "1154ffa2-e7c0-fe68-a0ca-1cf328ce3ba1",
+    "ts": "2026-12-23T15:43:34.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "96b1023e-062d-5d06-8ff0-0f46702d2d47",
+    "ts": "2026-12-23T15:40:48.612Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "a9b38901-a977-4c37-657a-856eb23c626c",
+    "ts": "2026-12-23T15:40:42.329Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "fb290725-1b0f-c3e2-445b-4ee9cafb0138",
+    "ts": "2026-12-23T15:40:21.295Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
     "id": "1cb5db13-b2be-3423-9cee-4d3410cacb40",
     "ts": "2026-12-23T15:38:24.399Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "David Campana",
     "title": "Souhait"
-  },
-  {
-    "id": "ece5e096-961c-d67a-f84e-10f61b70fd1f",
-    "ts": "2026-12-22T19:58:03.600Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "81e3fdf6-cbcd-3149-388b-2dadf7067cc3",
-    "ts": "2026-12-22T19:58:02.228Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "56706e25-c5c2-dc6a-8c22-9d934182b2e7",
-    "ts": "2026-12-22T19:55:13.272Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "6f81db0e-54bd-c881-dda4-15e7aea6b2b8",
-    "ts": "2026-12-22T19:55:12.683Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "626e435d-ce6d-22ee-d26d-47c9fcf774f0",
-    "ts": "2026-12-22T19:55:02.078Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Crepuscule"
-  },
-  {
-    "id": "01114119-5e7a-e9b2-3f54-e761f6092e4c",
-    "ts": "2026-12-22T19:53:02.284Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
   }
 ]
