@@ -1,5 +1,26 @@
 [
   {
+    "id": "8f216fea-6be9-2aee-7b2d-9e2b52fc03ec",
+    "ts": "2026-12-23T17:42:36.311Z",
+    "ch": "attitudefranco",
+    "artists": "Miro",
+    "title": "Qu'est-ce que je viens faire ici?"
+  },
+  {
+    "id": "a0d2ef4e-23ce-8c04-e8c3-8101f322eee2",
+    "ts": "2026-12-23T17:40:54.088Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
+    "id": "783a3c67-1fda-b58f-ece0-a6a03f1a7377",
+    "ts": "2026-12-23T17:39:58.745Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "eff777bf-90b6-62d2-4940-cf68f4d21bf9",
     "ts": "2026-12-23T17:39:22.973Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mc12",
     "title": "Joyeux Noel a toi mon cœur"
-  },
-  {
-    "id": "60ee6e22-dd70-e0a5-0397-4c032b109d40",
-    "ts": "2026-12-22T21:56:21.590Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Anomie"
-  },
-  {
-    "id": "eda84cb7-45fb-01d0-50f8-4790324019fc",
-    "ts": "2026-12-22T21:55:25.046Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "e232c6cb-de7f-f130-8d04-5372e07db06e",
-    "ts": "2026-12-22T21:53:16.812Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Je me seme"
   }
 ]
