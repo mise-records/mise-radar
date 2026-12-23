@@ -1,5 +1,26 @@
 [
   {
+    "id": "0a66dd99-b57c-765b-7194-3542303cdcfe",
+    "ts": "2026-12-23T19:13:03.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
+    "id": "ca0b2f05-db86-e53e-69f5-d55423927ec3",
+    "ts": "2026-12-23T19:11:58.628Z",
+    "ch": "attitudefranco",
+    "artists": "Tremblay",
+    "title": "Aime/Pardonne (2014)"
+  },
+  {
+    "id": "dbe3e914-e742-b437-bc46-d46607248964",
+    "ts": "2026-12-23T19:11:04.095Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "98bd0f39-f708-4c4b-abee-73fd280cbeb3",
     "ts": "2026-12-23T19:08:58.550Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "romie",
     "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "28b3711a-2d3b-f6b7-7895-162d428ab11e",
-    "ts": "2026-12-22T23:29:58.761Z",
-    "ch": "influencefranco",
-    "artists": "Dice B",
-    "title": "Ça va marcher"
-  },
-  {
-    "id": "4f91b895-94a6-dfa2-a1fe-550400bdd64d",
-    "ts": "2026-12-22T23:27:33.319Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "e3857f78-1459-bd14-2b23-ff4f3fd97e42",
-    "ts": "2026-12-22T23:27:29.266Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
