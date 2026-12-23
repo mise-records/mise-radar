@@ -1,5 +1,33 @@
 [
   {
+    "id": "d3139c7a-c5b8-bccb-e2a7-61d13244c987",
+    "ts": "2026-12-23T11:23:26.056Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
+    "id": "112321df-9309-fd72-3a69-0475a681bffd",
+    "ts": "2026-12-23T11:22:50.112Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Lachance & Emile Bourgeault",
+    "title": "Astronaute (Deluxe)"
+  },
+  {
+    "id": "1162057e-74f4-9939-52b2-92025b4a29f5",
+    "ts": "2026-12-23T11:20:54.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Double vie (1985)"
+  },
+  {
+    "id": "89a284f0-fde3-21f6-ca81-70a9797ee9df",
+    "ts": "2026-12-23T11:20:49.109Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
     "id": "94d26d56-dacf-45d8-30b0-f6e5fba18425",
     "ts": "2026-12-23T11:19:22.979Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Melissa Ouimet",
     "title": "Quand revient Noel"
-  },
-  {
-    "id": "0ab5e977-73a2-0706-cb4c-62ec3ae17d5f",
-    "ts": "2026-12-22T15:43:14.446Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "03a4d0fd-bb87-cb11-bfe7-885a11792464",
-    "ts": "2026-12-22T15:42:39.328Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "aa65593a-be0e-fa0c-1d73-65183c5c4385",
-    "ts": "2026-12-22T15:42:21.621Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "58dba4c8-967e-c476-0b0c-6bbdc0459db2",
-    "ts": "2026-12-22T15:40:38.768Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
   }
 ]
