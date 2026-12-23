@@ -1,5 +1,33 @@
 [
   {
+    "id": "1cb5db13-b2be-3423-9cee-4d3410cacb40",
+    "ts": "2026-12-23T15:38:24.399Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "c1278fe7-3d01-9590-0260-9a4e96fb6228",
+    "ts": "2026-12-23T15:37:58.305Z",
+    "ch": "attitudefranco",
+    "artists": "Zoey Daferuru",
+    "title": "Danser autour du sapin vert"
+  },
+  {
+    "id": "b1d63708-ab12-0b2c-3dd8-dbc3c05a2fe0",
+    "ts": "2026-12-23T15:37:03.736Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "27370669-9372-cfdc-75d2-1d2e766c0743",
+    "ts": "2026-12-23T15:35:18.908Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
     "id": "d22f325f-5e86-5906-acc9-0eebcffe851d",
     "ts": "2026-12-23T15:34:28.769Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cintho",
     "title": "Aie Aie Aie"
-  },
-  {
-    "id": "c7f19e47-7987-dfed-9f22-0128f056a491",
-    "ts": "2026-12-22T19:52:32.972Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "9b62e429-0aee-935a-c2a1-a7e188208375",
-    "ts": "2026-12-22T19:50:19.716Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "fb44e519-09e9-28d7-e8fb-0242a48a91a7",
-    "ts": "2026-12-22T19:49:51.655Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "1d6a06ff-a7a2-a381-e6d7-2304d04ac9e0",
-    "ts": "2026-12-22T19:49:27.125Z",
-    "ch": "attitudefranco",
-    "artists": "Les Respectables",
-    "title": "Ma vie a l'heure (2002)"
   }
 ]
