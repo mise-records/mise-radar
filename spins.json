@@ -1,5 +1,47 @@
 [
   {
+    "id": "7b0c06d3-d7da-54a5-2510-760e44c3240a",
+    "ts": "2026-12-23T09:35:20.331Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "3710481a-9ad2-84ac-1c74-2609d809dfa1",
+    "ts": "2026-12-23T09:33:31.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "b0a78d61-72ed-a673-d2aa-533095359b69",
+    "ts": "2026-12-23T09:33:27.683Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "2d76819a-00cc-31d6-f205-09e18e3ec987",
+    "ts": "2026-12-23T09:32:20.626Z",
+    "ch": "attitudefranco",
+    "artists": "Yvan Pion",
+    "title": "Le temps du jour de l'an"
+  },
+  {
+    "id": "fc9603da-e065-cf01-7de1-b7efc02c5a5d",
+    "ts": "2026-12-23T09:30:43.146Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo",
+    "title": "Shewing Gum"
+  },
+  {
+    "id": "78820ca5-e110-9293-e3bc-1cc2cd0bdfec",
+    "ts": "2026-12-23T09:30:05.119Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Letourneau",
+    "title": "Faut pas s'en faire avec ca"
+  },
+  {
     "id": "3c9c0f6f-4861-f01c-5dd9-7c097f87b9d5",
     "ts": "2026-12-23T09:28:44.414Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "A caus' des garcons",
     "title": "A caus' des garcons (1987)"
-  },
-  {
-    "id": "26a8673d-38ba-c1ee-1fce-cfffba4dc990",
-    "ts": "2026-12-22T14:01:56.851Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Angela (1988)"
-  },
-  {
-    "id": "42ad102a-7981-decf-1f4b-a0626e060d0a",
-    "ts": "2026-12-22T14:01:13.510Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
-  },
-  {
-    "id": "8b3498d0-d3a7-572f-6df8-4a7c2ff16470",
-    "ts": "2026-12-22T13:59:29.064Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "a5d4dd4c-7adb-0301-30c5-cbaae931c520",
-    "ts": "2026-12-22T13:58:21.203Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "Revenir"
-  },
-  {
-    "id": "61ea8542-6512-969b-c09d-23ce9c6be2a5",
-    "ts": "2026-12-22T13:58:16.025Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "5a8b87a7-3e93-a12d-a055-b480de208117",
-    "ts": "2026-12-22T13:57:02.816Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
