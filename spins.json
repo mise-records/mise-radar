@@ -1,5 +1,33 @@
 [
   {
+    "id": "3a63b10e-24a5-c74c-5aa1-e535896bb5de",
+    "ts": "2026-12-23T08:43:24.964Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "86726995-2a6f-0d98-8495-27a0f75025c3",
+    "ts": "2026-12-23T08:43:14.007Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "4efe0ae3-0026-6f62-b3b8-a6cc4c14e72a",
+    "ts": "2026-12-23T08:43:01.584Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "13598eb9-74de-ae55-1291-85adeee4183d",
+    "ts": "2026-12-23T08:39:56.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
     "id": "bfacd3b7-7cbb-2a95-e996-0662415d4573",
     "ts": "2026-12-23T08:39:00.775Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emmanuel Dubelman & Catherine Laurin",
     "title": "J'pense Sahel"
-  },
-  {
-    "id": "0cfdfaae-8817-0ffe-e93b-86303cc86aa3",
-    "ts": "2026-12-22T13:12:33.954Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Seff",
-    "title": "Je pars avec elle (1984)"
-  },
-  {
-    "id": "501a358a-4645-e72c-ec98-379aea79cd7c",
-    "ts": "2026-12-22T13:12:22.292Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Reve grand"
-  },
-  {
-    "id": "ca42efd1-860a-33f6-bb4f-0809e49013e9",
-    "ts": "2026-12-22T13:11:41.018Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "c8314816-8df1-e816-5fdd-12e32b0ece25",
-    "ts": "2026-12-22T13:08:46.337Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
   }
 ]
