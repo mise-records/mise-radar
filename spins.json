@@ -1,5 +1,26 @@
 [
   {
+    "id": "5e2dd98e-4f0a-7e27-3ca9-711a7479343e",
+    "ts": "2026-12-23T18:42:18.799Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
+    "id": "75f62729-5e6b-4a93-927a-4dabebf542a1",
+    "ts": "2026-12-23T18:42:18.507Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "eb54480d-9bdb-a33f-a2b0-96fcfccd1be1",
+    "ts": "2026-12-23T18:40:49.127Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
     "id": "e8e4b3d8-600d-8b85-513c-5f372ec89be5",
     "ts": "2026-12-23T18:39:35.910Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Vendredi sur mer",
     "title": "Les filles desir"
-  },
-  {
-    "id": "57d09061-f359-8f02-bbb8-666498d347da",
-    "ts": "2026-12-22T23:02:36.730Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "d80679cf-997a-fd9d-1d47-517d56a0bb56",
-    "ts": "2026-12-22T23:01:12.051Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "0117c93d-ab84-57fa-a363-94fd262a9525",
-    "ts": "2026-12-22T23:00:01.990Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
