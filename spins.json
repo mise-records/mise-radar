@@ -1,5 +1,47 @@
 [
   {
+    "id": "8b0f295d-926f-a71b-c0f8-4cab2842cdc8",
+    "ts": "2026-12-23T18:08:38.960Z",
+    "ch": "influencefranco",
+    "artists": "Khaled",
+    "title": "C'est la vie (2012)"
+  },
+  {
+    "id": "800ddd0f-c42e-cf92-a171-e8323eab779d",
+    "ts": "2026-12-23T18:07:40.050Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "4bf67591-39fe-ba0a-2a59-85a35d4a2004",
+    "ts": "2026-12-23T18:06:59.511Z",
+    "ch": "attitudefranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "315fcc17-6223-1759-600f-888d9ff5466e",
+    "ts": "2026-12-23T18:06:01.344Z",
+    "ch": "influencefranco",
+    "artists": "Milli & Bob",
+    "title": "My Little Drum"
+  },
+  {
+    "id": "6d1ec38e-193b-dc46-e3d4-ea0c6ce2f16f",
+    "ts": "2026-12-23T18:04:29.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "48b96f6a-c81a-aca2-e14f-a6d555a84af3",
+    "ts": "2026-12-23T18:04:01.356Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "6f4df221-6061-e04f-a890-67793a91d1b1",
     "ts": "2026-12-23T18:02:31.351Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "aa4ec2f3-b34e-5439-bec3-bcaed2ceae56",
-    "ts": "2026-12-22T22:25:30.581Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Webster",
-    "title": "Gogo Gadget"
-  },
-  {
-    "id": "643d9dc0-3e0f-5b2d-2591-013c090097d3",
-    "ts": "2026-12-22T22:24:48.416Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Nathalie (1990)"
-  },
-  {
-    "id": "09ac2f29-a1e7-e419-d2c5-87558c621a0e",
-    "ts": "2026-12-22T22:24:06.195Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "9febeb00-c36d-5897-2fbd-343d6b8a687e",
-    "ts": "2026-12-22T22:22:04.910Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "e82110be-95ef-f572-cad3-f5e4ff7d474d",
-    "ts": "2026-12-22T22:21:20.276Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "eca1e065-b3d7-e11c-9179-42573c909da1",
-    "ts": "2026-12-22T22:20:03.965Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
   }
 ]
