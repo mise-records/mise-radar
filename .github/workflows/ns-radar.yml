@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
 jobs:
   poll:
     runs-on: ubuntu-latest
@@ -17,7 +20,7 @@ jobs:
           import re, json, subprocess, datetime, zoneinfo, html, os, sys, unicodedata
           UA = 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)'
           TZ = zoneinfo.ZoneInfo('America/Montreal')
-          ICI = [('nouveauxsons', '8569', 'nouveaux-sons'), ('samedirnb', '11973', 'samedi-rnb'), ('recreation', '12989', 'la-recreation-avec'), ('cosmopolite', '12805', 'cosmopolite'), ('pogonat', '5123', 'leffetpogonat')]
+          ICI = [('nouveauxsons', '8569', 'nouveaux-sons'), ('samedirnb', '11973', 'samedi-rnb'), ('recreation', '12989', 'la-recreation-avec'), ('cosmopolite', '12805', 'cosmopolite'), ('pogonat', '5123', 'leffetpogonat'), ('nouvellevague', '13614', 'nouvelle-vague-hip-hop')]
           CISM = ['okeb', 'mix-franco', 'mix-collation', 'palmares-de-cism', 'le-radar-2']
           MOIS = {'janvier':1,'fevrier':2,'mars':3,'avril':4,'mai':5,'juin':6,'juillet':7,'aout':8,'septembre':9,'octobre':10,'novembre':11,'decembre':12}
           def get(u):
@@ -108,4 +111,11 @@ jobs:
           git config user.name radar
           git config user.email radar@users.noreply.github.com
           git add nouveaux-sons.json
-          git diff --cached --quiet || (git commit -m ns && git push)
+          if ! git diff --cached --quiet; then
+            git commit -q -m ns
+            for i in 1 2 3 4; do
+              git pull --rebase -q && git push -q && break
+              [ $i = 4 ] && echo 'push echoue apres 4 essais' && exit 1
+              sleep $((i*5))
+            done
+          fi

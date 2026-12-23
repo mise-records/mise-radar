@@ -8,6 +8,9 @@ on:
       - watch.json
 permissions:
   contents: write
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
 jobs:
   poll:
     runs-on: ubuntu-latest
