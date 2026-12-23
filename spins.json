@@ -1,5 +1,47 @@
 [
   {
+    "id": "f2afbab3-40e0-2f61-25ca-381fcb80039f",
+    "ts": "2026-12-23T22:04:17.149Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "ddbdc757-a8eb-1a40-af24-4da1a6684a0d",
+    "ts": "2026-12-23T22:04:03.308Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
+    "id": "0e388c3d-148b-4320-3dee-89608fee2495",
+    "ts": "2026-12-23T22:02:58.012Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "80c74f60-b62c-fd09-63c1-a5ff4b3489ad",
+    "ts": "2026-12-23T22:01:50.122Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "f3451fb8-e8b2-9375-5d2d-f817dfc24b70",
+    "ts": "2026-12-23T22:00:49.045Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Miami"
+  },
+  {
+    "id": "b10f0684-6ac6-ddca-b4b4-ff8ad30676b8",
+    "ts": "2026-12-23T21:59:23.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
     "id": "f7d55821-3c57-ea75-c785-895e6e0cd467",
     "ts": "2026-12-23T21:58:55.236Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "103f5497-d99b-500a-89cf-1e948c5509ef",
-    "ts": "2026-12-23T03:20:12.587Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "2fb26b98-67a7-db90-d55f-96d12bb3f624",
-    "ts": "2026-12-23T03:18:32.899Z",
-    "ch": "attitudefranco",
-    "artists": "Argile",
-    "title": "Anesthésie"
-  },
-  {
-    "id": "cf4925a7-45c1-b696-62b0-6dc42650dfe7",
-    "ts": "2026-12-23T03:18:00.499Z",
-    "ch": "influencefranco",
-    "artists": "NIQC",
-    "title": "Rien qui t'empeche"
-  },
-  {
-    "id": "1770ddf8-25b2-52ca-90df-0b1bdfdd0b93",
-    "ts": "2026-12-23T03:16:10.816Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "6b9d879e-090d-8b9f-b774-4b6a89a2fcf9",
-    "ts": "2026-12-23T03:15:25.274Z",
-    "ch": "attitudefranco",
-    "artists": "Projet Jacob",
-    "title": "Pas la-bas"
-  },
-  {
-    "id": "a91dfb06-d76f-15f7-a8c6-f2249846a8ac",
-    "ts": "2026-12-23T03:14:19.136Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Ennemis (avec Rymz)"
   }
 ]
