@@ -1,5 +1,40 @@
 [
   {
+    "id": "f7543811-d879-a42a-102d-d311f39bd0fb",
+    "ts": "2026-12-23T22:53:51.146Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "a19b042b-d253-34b7-eba9-b0c62dfbae93",
+    "ts": "2026-12-23T22:53:16.221Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
+    "id": "8f625f56-7d3b-fa10-d417-9c525ac23b55",
+    "ts": "2026-12-23T22:53:07.991Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "f110c690-d107-38f3-b685-269899902f0f",
+    "ts": "2026-12-23T22:51:13.962Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "78d1f452-1f73-e637-ab33-6722e8cc9552",
+    "ts": "2026-12-23T22:49:43.055Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "maison-chalet II"
+  },
+  {
     "id": "8693787c-9384-d2d6-f92f-62525323950d",
     "ts": "2026-12-23T22:48:51.362Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Will Verreault",
     "title": "Feu de foret"
-  },
-  {
-    "id": "01039a9d-193f-84cc-9354-2d731675b1d3",
-    "ts": "2026-12-23T04:10:39.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "dfb8d7d8-d58f-3d1c-55c7-cf21899b6508",
-    "ts": "2026-12-23T04:08:46.347Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "c661234f-a50f-3c6a-c7b7-609e500037b9",
-    "ts": "2026-12-23T04:07:59.167Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Tiens-moi mon coeur"
-  },
-  {
-    "id": "b6d883e0-107a-624c-8922-8628d0dff53f",
-    "ts": "2026-12-23T04:06:05.911Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "4db95a7a-a483-fd4b-2d9d-f51e6f723e1b",
-    "ts": "2026-12-23T04:05:11.584Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
   }
 ]
