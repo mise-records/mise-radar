@@ -1,5 +1,40 @@
 [
   {
+    "id": "1371bf47-2dcf-103a-a4c9-3d5d2c0f59e8",
+    "ts": "2026-12-23T17:14:29.536Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "d5eb7d69-5007-d823-3a15-0300023721a4",
+    "ts": "2026-12-23T17:12:42.654Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Runaway"
+  },
+  {
+    "id": "8d924108-0bf1-c142-adfd-e62fc8b88538",
+    "ts": "2026-12-23T17:12:31.669Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "9798b77e-1e40-8d3e-6764-9a083fd787ff",
+    "ts": "2026-12-23T17:10:24.021Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "High On Life"
+  },
+  {
+    "id": "635c699b-53f5-86cf-458c-4fb61a8c7072",
+    "ts": "2026-12-23T17:10:21.999Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema et Ariane Roy",
+    "title": "Funambule (tout restera pareil)"
+  },
+  {
     "id": "32636cbd-7e49-ff2c-b05a-67cebb20b70d",
     "ts": "2026-12-23T17:09:19.406Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malajube",
     "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "880c7dfe-e650-c16b-9763-6efef5a89955",
-    "ts": "2026-12-22T21:24:07.739Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "b72a326a-ab0c-b7e0-0e9f-8993d8d110c0",
-    "ts": "2026-12-22T21:23:20.154Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "a956a7fe-3ca0-ec19-1252-6a5a6d85ed30",
-    "ts": "2026-12-22T21:21:58.718Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "21f94cd5-96eb-2f7a-e1f2-83013a06facf",
-    "ts": "2026-12-22T21:21:11.438Z",
-    "ch": "influencefranco",
-    "artists": "DONALDA",
-    "title": "C FOU"
-  },
-  {
-    "id": "6e0c2a17-25d2-6af8-37e5-09fc524140d5",
-    "ts": "2026-12-22T21:20:11.468Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "L'Amour a la plage (1986)"
   }
 ]
