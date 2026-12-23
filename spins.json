@@ -1,5 +1,26 @@
 [
   {
+    "id": "22b46925-9b68-afce-bcfe-2a0cc75151cd",
+    "ts": "2026-12-23T07:28:17.003Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "c2acaa10-7147-1bab-b057-2e14108dae64",
+    "ts": "2026-12-23T07:26:04.831Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "fd369967-bda3-84fd-b6be-69329c197a51",
+    "ts": "2026-12-23T07:26:04.803Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
     "id": "5a09e375-a1ff-a6cd-c2de-be7fb3e0d41b",
     "ts": "2026-12-23T07:24:10.398Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bon enfant",
     "title": "Magie"
-  },
-  {
-    "id": "fcac1608-7ccd-f4b8-4b84-9f38000d9a5f",
-    "ts": "2026-12-22T12:01:11.732Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "fb69e219-7f25-528e-70c2-3fac4f2bad61",
-    "ts": "2026-12-22T12:00:53.479Z",
-    "ch": "attitudefranco",
-    "artists": "Villeray",
-    "title": "Joyeux Noel et bonne annee (1993)"
-  },
-  {
-    "id": "0361f5c5-5ce1-0840-74da-e963bb24885d",
-    "ts": "2026-12-22T12:00:53.085Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
