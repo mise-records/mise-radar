@@ -1,5 +1,47 @@
 [
   {
+    "id": "f17cf825-9876-137a-880a-d209dc734e76",
+    "ts": "2026-12-23T08:04:39.340Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Gros Bison & Yves Lambert",
+    "title": "La legende du tapeux d'pieds"
+  },
+  {
+    "id": "767795d0-0941-b5e8-6067-95dad4f8e03a",
+    "ts": "2026-12-23T08:04:03.159Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
+    "id": "57ac5fc9-6d84-93d7-46e3-7a74e0e6849d",
+    "ts": "2026-12-23T08:03:14.320Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "b6cf4c4e-b108-046c-e356-1929ac1e6f53",
+    "ts": "2026-12-23T08:02:00.371Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "17effee1-1e43-e10e-9718-0b5eeb67b005",
+    "ts": "2026-12-23T08:00:20.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "1d056b31-0b10-d7f7-4b62-9d3803ddf09b",
+    "ts": "2026-12-23T08:00:11.233Z",
+    "ch": "influencefranco",
+    "artists": "MCM",
+    "title": "Militante is back"
+  },
+  {
     "id": "b8cf59f0-8612-79f6-aa81-f661b40d5823",
     "ts": "2026-12-23T07:58:28.480Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
     "title": "Crepusculia"
-  },
-  {
-    "id": "02b3620b-e9fb-21c1-73d9-cdd2da6e8918",
-    "ts": "2026-12-22T12:37:13.500Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "1424efee-2bab-4868-da2a-a7278d3060e5",
-    "ts": "2026-12-22T12:34:50.922Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "e7320bc1-5783-f36b-621b-6408e7eccfe3",
-    "ts": "2026-12-22T12:33:43.973Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "77900447-e6cd-bda3-3402-e59343c1c5d8",
-    "ts": "2026-12-22T12:33:42.996Z",
-    "ch": "attitudefranco",
-    "artists": "Luan Larobina",
-    "title": "Voz de mi vida"
-  },
-  {
-    "id": "87b51f91-11a9-9d9a-296a-db41e9e986f4",
-    "ts": "2026-12-22T12:32:20.786Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "8a7d01bf-083e-f03f-c156-9143e2a47f44",
-    "ts": "2026-12-22T12:31:06.736Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Le metronome (2004)"
   }
 ]
