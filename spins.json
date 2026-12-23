@@ -1,5 +1,33 @@
 [
   {
+    "id": "7fbf542e-0331-ffe2-123f-805cd085d541",
+    "ts": "2026-12-23T01:13:23.978Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "a95af7ef-52dc-6805-0ebd-93e4f91460db",
+    "ts": "2026-12-23T01:13:10.869Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Roy et Thierry Larose",
+    "title": "Point de mire (feat. Ariane Moffatt)"
+  },
+  {
+    "id": "3db80430-33f1-953a-d2b7-88661e3ab2aa",
+    "ts": "2026-12-23T01:10:32.602Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "La femme que tu es"
+  },
+  {
+    "id": "009c5251-2c1f-29a0-21b4-01f73ed79160",
+    "ts": "2026-12-23T01:09:36.346Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "b0aec503-df0a-5e21-ed5c-d92b8013abc8",
     "ts": "2026-12-23T01:07:35.318Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Y'a des matins (1990)"
-  },
-  {
-    "id": "f86a3472-7cc6-7e88-a49d-40d636011861",
-    "ts": "2026-12-22T06:10:27.587Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "ec284b4e-259d-fbd6-286d-8936b56dcca7",
-    "ts": "2026-12-22T06:08:30.223Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Ma vie"
-  },
-  {
-    "id": "fe82ff51-0d02-5d7c-56ee-91ed368594a6",
-    "ts": "2026-12-22T06:07:09.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Bundock",
-    "title": "Laisse le vent (1990)"
-  },
-  {
-    "id": "3b986878-ec9c-f725-352e-3d5b97692063",
-    "ts": "2026-12-22T06:06:22.296Z",
-    "ch": "attitudefranco",
-    "artists": "Les Batards",
-    "title": "Ramene moi"
   }
 ]
