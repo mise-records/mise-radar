@@ -1,5 +1,33 @@
 [
   {
+    "id": "e8b85784-3d8d-508e-61b9-e62527f85bc2",
+    "ts": "2026-12-23T14:33:39.203Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "98611763-20e3-259f-98e3-3d00a6223206",
+    "ts": "2026-12-23T14:32:51.739Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "0c9fa360-cba5-37e8-2036-ada4f3bb0723",
+    "ts": "2026-12-23T14:30:03.812Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "bc3978b2-8c36-f231-258f-fd707ffc567b",
+    "ts": "2026-12-23T14:29:48.201Z",
+    "ch": "attitudefranco",
+    "artists": "Forêt Marine",
+    "title": "Je construis mon château"
+  },
+  {
     "id": "1c6dd2c4-1283-3eb8-e093-61a1829f9a9b",
     "ts": "2026-12-23T14:27:45.172Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandrine Larson",
     "title": "L'equinoxe"
-  },
-  {
-    "id": "b2a48925-8976-c8c4-6b56-a1881be97827",
-    "ts": "2026-12-22T18:51:07.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Papaoutai (2013)"
-  },
-  {
-    "id": "9c79c946-baef-bbc5-b1b5-e5d938c3952b",
-    "ts": "2026-12-22T18:49:14.440Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "27622556-616b-8f19-72b2-5172f2c902eb",
-    "ts": "2026-12-22T18:48:03.341Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "1c44627f-0896-7886-3017-8e0e9476c59f",
-    "ts": "2026-12-22T18:47:13.547Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
   }
 ]
