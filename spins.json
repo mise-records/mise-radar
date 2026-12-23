@@ -1,5 +1,47 @@
 [
   {
+    "id": "e0e4b788-8ea1-1489-da33-3f2dbc2b7a1c",
+    "ts": "2026-12-23T06:54:18.841Z",
+    "ch": "influencefranco",
+    "artists": "Léonie Gray",
+    "title": "Superwoman (Deluxe)"
+  },
+  {
+    "id": "b8f58977-9ca5-2ae4-4a27-006266dbd4ff",
+    "ts": "2026-12-23T06:52:58.523Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Mene",
+    "title": "Venus"
+  },
+  {
+    "id": "acb8ebd1-ba15-0038-27ff-274c4b3e7573",
+    "ts": "2026-12-23T06:52:50.784Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "e13aadd3-94b4-fab8-9155-6717ada9dc56",
+    "ts": "2026-12-23T06:49:44.670Z",
+    "ch": "attitudefranco",
+    "artists": "Ultramarine",
+    "title": "Abyssal"
+  },
+  {
+    "id": "5420b338-f1ae-04fe-db65-8397fd0c3ccd",
+    "ts": "2026-12-23T06:49:43.560Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "c1488663-a2c5-407d-8f25-380b62a64a0d",
+    "ts": "2026-12-23T06:49:27.858Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
     "id": "cb481110-4117-234a-723b-ff4371cce01d",
     "ts": "2026-12-23T06:47:48.480Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Yihou"
-  },
-  {
-    "id": "5bf76d73-484c-9389-876d-fb3dde252700",
-    "ts": "2026-12-22T11:28:01.275Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
-  },
-  {
-    "id": "aa2740a1-57ac-c5e3-8fa0-1306e6c3edb1",
-    "ts": "2026-12-22T11:26:59.885Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "56814552-52d7-ddaf-55e4-c70f8e4794f7",
-    "ts": "2026-12-22T11:25:35.272Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "820a42ff-1a1f-a7c5-1e46-e2f4b47e8fb2",
-    "ts": "2026-12-22T11:24:57.069Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "01c9a9f9-8a55-9071-32b9-00c1642c2cc3",
-    "ts": "2026-12-22T11:23:15.803Z",
-    "ch": "attitudefranco",
-    "artists": "Benjamin Biolay",
-    "title": "Ecran total"
-  },
-  {
-    "id": "198f6bfc-94a3-8c7a-d2bf-be4cd17b8124",
-    "ts": "2026-12-22T11:22:33.495Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
   }
 ]
