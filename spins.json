@@ -1,5 +1,33 @@
 [
   {
+    "id": "c81ac97d-cbe5-30a8-8444-549ba7b7f96b",
+    "ts": "2026-12-23T19:23:46.681Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Seulement qu'une aventure (1985)"
+  },
+  {
+    "id": "1a9656ae-e0c5-c00f-8340-6b8d8fff50a2",
+    "ts": "2026-12-23T19:22:42.133Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "993f065e-f44d-a888-9e9e-a9c91f1a06f6",
+    "ts": "2026-12-23T19:22:31.478Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Feu de paille (2003)"
+  },
+  {
+    "id": "3d8ab9d3-b3f7-8272-7d82-8c9a2f388138",
+    "ts": "2026-12-23T19:20:29.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Gillian Hills",
+    "title": "Zou bisou bisou (1961)"
+  },
+  {
     "id": "a0d305d4-f33d-05c2-0583-9e8d00bca442",
     "ts": "2026-12-23T19:20:08.448Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki",
     "title": "80s"
-  },
-  {
-    "id": "9973263a-d3ab-f915-2da5-c8d6a37194a7",
-    "ts": "2026-12-22T23:42:57.590Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "009b7900-e2fd-c500-fa82-75cea86e9fe0",
-    "ts": "2026-12-22T23:39:20.174Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "96862687-53d7-46c1-6ea0-85453b1af891",
-    "ts": "2026-12-22T23:39:03.630Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "b989084d-68b0-b93c-3b5c-c9fb43a135a5",
-    "ts": "2026-12-22T23:36:47.275Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
