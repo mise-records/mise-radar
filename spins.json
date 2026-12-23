@@ -1,5 +1,47 @@
 [
   {
+    "id": "80cae4ee-ba2e-aac7-ba86-7be1bb1723ae",
+    "ts": "2026-12-23T10:29:32.064Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Isabelle (1990)"
+  },
+  {
+    "id": "a2d3b775-7acf-75b2-5549-47f621666bc3",
+    "ts": "2026-12-23T10:29:13.529Z",
+    "ch": "influencefranco",
+    "artists": "Tove Lo & Stromae",
+    "title": "des fleurs x stromae"
+  },
+  {
+    "id": "bc733520-70f3-5f84-ff5b-a258bd4af311",
+    "ts": "2026-12-23T10:28:16.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "21a9c772-02a7-6624-a68b-ce428a0da769",
+    "ts": "2026-12-23T10:26:06.678Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "708e4641-3b14-50e3-2fab-389c99c46927",
+    "ts": "2026-12-23T10:26:04.671Z",
+    "ch": "attitudefranco",
+    "artists": "WD 40",
+    "title": "Tout pour le rock"
+  },
+  {
+    "id": "071d5662-581f-3fc4-46a2-ce30de8af796",
+    "ts": "2026-12-23T10:24:44.906Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "0f38a1fb-5c1e-9b07-984a-a393303e1ca2",
     "ts": "2026-12-23T10:22:44.215Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "79e3c54d-3a03-2b31-c339-aa2f3e25a5cd",
-    "ts": "2026-12-22T14:52:29.477Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Prends des vacances"
-  },
-  {
-    "id": "906db629-b7d5-4765-c255-6f59f0fdf2db",
-    "ts": "2026-12-22T14:51:09.126Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "e2040cad-20ac-1fa4-b173-3b734660e5fa",
-    "ts": "2026-12-22T14:49:55.589Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Paradis",
-    "title": "Divine idylle"
-  },
-  {
-    "id": "b7e90697-0f24-e378-eee6-c81d5791d3a4",
-    "ts": "2026-12-22T14:49:55.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "6a42eda4-7050-98a5-5e97-69a1e7b7418f",
-    "ts": "2026-12-22T14:48:47.009Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "26c6afb0-bd5b-5e9e-720f-842b18dec6c7",
-    "ts": "2026-12-22T14:47:21.250Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
   }
 ]
