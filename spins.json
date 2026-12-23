@@ -1,5 +1,26 @@
 [
   {
+    "id": "08fa5d4b-a43c-7f2d-5810-b4f365e92686",
+    "ts": "2026-12-23T01:32:14.112Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "a4dd928a-55a5-c16c-f363-4eda5a149766",
+    "ts": "2026-12-23T01:32:04.175Z",
+    "ch": "influencefranco",
+    "artists": "Silo Black",
+    "title": "911"
+  },
+  {
+    "id": "96ca48ad-7795-cf6b-d8f1-f6066670bed3",
+    "ts": "2026-12-23T01:29:32.197Z",
+    "ch": "influencefranco",
+    "artists": "Sarah",
+    "title": "Tu me manques"
+  },
+  {
     "id": "e7ec87bb-7e5e-4c96-43fd-c951d77e954e",
     "ts": "2026-12-23T01:28:13.346Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Tony Rust and the Mudhorses",
     "title": "La route est longue"
-  },
-  {
-    "id": "4785f01a-d55c-8464-b13b-288c651ec491",
-    "ts": "2026-12-22T06:22:48.621Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "Je ne te quitte pas"
-  },
-  {
-    "id": "cada7ed2-e6bd-2896-74bb-312bbbbbd1d2",
-    "ts": "2026-12-22T06:22:29.080Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "ca2c23c0-7030-c71b-05ad-c3a8ff26a838",
-    "ts": "2026-12-22T06:19:12.589Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
