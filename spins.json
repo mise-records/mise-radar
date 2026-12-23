@@ -1,5 +1,33 @@
 [
   {
+    "id": "fffdf9b9-b641-cd6c-b4f6-bc74192d32e6",
+    "ts": "2026-12-23T20:22:31.172Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Les ferrofluides fleurs"
+  },
+  {
+    "id": "18e0de9f-76cd-847b-a4de-e671f3c3f190",
+    "ts": "2026-12-23T20:21:48.874Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "07ec7ff0-c4cf-3012-621c-272d39ef6f59",
+    "ts": "2026-12-23T20:21:44.572Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Avant de disparaître"
+  },
+  {
+    "id": "2fdea7f1-575f-bf06-f565-098a91555647",
+    "ts": "2026-12-23T20:19:01.918Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Un peu de magie"
+  },
+  {
     "id": "e2c99ad6-c7ce-ae9a-9472-4325efddbb1f",
     "ts": "2026-12-23T20:18:28.448Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "b0aec503-df0a-5e21-ed5c-d92b8013abc8",
-    "ts": "2026-12-23T01:07:35.318Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Libre"
-  },
-  {
-    "id": "632d1d83-43e7-20cc-724f-00173eb4d627",
-    "ts": "2026-12-23T01:05:24.087Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "a7a1ed63-69cd-b9d8-be8b-353df8016964",
-    "ts": "2026-12-23T01:04:51.782Z",
-    "ch": "influencefranco",
-    "artists": "Heika",
-    "title": "La derniere"
-  },
-  {
-    "id": "ab2f750f-3430-d2f3-286e-e680d2a0fb2f",
-    "ts": "2026-12-23T01:02:34.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
   }
 ]
