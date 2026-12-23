@@ -1,5 +1,26 @@
 [
   {
+    "id": "4b1da58d-b231-8937-007b-f07a52635236",
+    "ts": "2026-12-23T02:28:49.448Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
+    "id": "329e7679-5f3b-0af8-243e-ef2a4afa355c",
+    "ts": "2026-12-23T02:26:33.830Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "C'est N'importe Quoi (oulalala)"
+  },
+  {
+    "id": "26e32981-ebde-13b5-3cc3-6cc7ce371476",
+    "ts": "2026-12-23T02:25:29.166Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
     "id": "beecd317-2bc1-db1c-eba6-5ea7bada3d1f",
     "ts": "2026-12-23T02:23:56.994Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Le picbois (1974)"
-  },
-  {
-    "id": "9013bc38-f835-0dd4-6f11-61144635b50d",
-    "ts": "2026-12-22T07:03:20.128Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Ou je m'en vais"
-  },
-  {
-    "id": "7c09945f-2f70-f0ad-624b-6f2e06928f74",
-    "ts": "2026-12-22T07:02:01.406Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "ca037bc4-ac2c-58d7-9f60-bf380aa4326f",
-    "ts": "2026-12-22T07:01:43.953Z",
-    "ch": "attitudefranco",
-    "artists": "Pataugeoire",
-    "title": "Supermonkeyball"
   }
 ]
