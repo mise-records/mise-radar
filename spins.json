@@ -1,5 +1,33 @@
 [
   {
+    "id": "3c9c0f6f-4861-f01c-5dd9-7c097f87b9d5",
+    "ts": "2026-12-23T09:28:44.414Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "bbe0f0f6-0a8c-b67d-6535-96ce4e0f0f7f",
+    "ts": "2026-12-23T09:27:18.493Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "90813cb7-ba33-e0ed-9233-7d0b53a3fbde",
+    "ts": "2026-12-23T09:26:56.409Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "57fc3b45-0e7c-e112-9c9b-4b0d9ef2b8ea",
+    "ts": "2026-12-23T09:25:56.688Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
     "id": "7af51a3b-f46d-eb79-c4d9-5167c800040e",
     "ts": "2026-12-23T09:24:19.972Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "271dc9b4-6857-3a09-5146-32299423d65a",
-    "ts": "2026-12-22T13:55:49.586Z",
-    "ch": "attitudefranco",
-    "artists": "Heïka",
-    "title": "Ça feel so right"
-  },
-  {
-    "id": "c3339267-47f9-0afa-b232-93578904d080",
-    "ts": "2026-12-22T13:54:44.692Z",
-    "ch": "influencefranco",
-    "artists": "Hrshie, Miro Chino",
-    "title": "Nouveau Prix"
-  },
-  {
-    "id": "37994eca-6d12-309c-eab6-0769b7a6139b",
-    "ts": "2026-12-22T13:53:38.502Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "a05c06d1-7c91-dba6-2c71-4bca7d2f1fe1",
-    "ts": "2026-12-22T13:53:24.718Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "Le mauvais temps"
   }
 ]
