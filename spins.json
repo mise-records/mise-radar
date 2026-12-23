@@ -1,5 +1,40 @@
 [
   {
+    "id": "e3b30dd4-d38f-e164-60ba-24260f68bf50",
+    "ts": "2026-12-23T16:03:45.448Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "c80b2cb1-d34f-1756-69b1-f4da9f0234d8",
+    "ts": "2026-12-23T16:02:52.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "19fab06a-b14c-3efb-2abd-731c2508af09",
+    "ts": "2026-12-23T16:01:09.609Z",
+    "ch": "influencefranco",
+    "artists": "Adamo",
+    "title": "Montrez-Moi (feat. Farfadet)"
+  },
+  {
+    "id": "6c0dbf1f-aa9e-1eb4-bcaf-f8417725cb6d",
+    "ts": "2026-12-23T16:00:47.403Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "d70d506e-694b-54f8-1f71-0b946a40b564",
+    "ts": "2026-12-23T16:00:22.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
     "id": "41da1d71-b8ef-28f2-d38d-e909dacae11b",
     "ts": "2026-12-23T15:58:43.786Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mitsou",
     "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "6cae5541-74df-ba40-9615-6d7bd8e46862",
-    "ts": "2026-12-22T20:17:18.278Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "913c94ce-b0b5-5088-7f56-ee00aac19070",
-    "ts": "2026-12-22T20:16:39.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "b1437d8a-054b-6d5e-3627-84912affeff7",
-    "ts": "2026-12-22T20:15:40.036Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "51106c6e-7c1d-ab12-12d7-656c6ca1dfb5",
-    "ts": "2026-12-22T20:14:12.193Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "43b12103-925c-d866-35df-34c3ca2b9d45",
-    "ts": "2026-12-22T20:13:47.022Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Rock de v'lours (1981)"
   }
 ]
