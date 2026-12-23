@@ -1,5 +1,47 @@
 [
   {
+    "id": "93ac3316-dd6a-6c99-ebfa-237fdad75130",
+    "ts": "2026-12-23T15:03:11.204Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "76f59d63-3603-757e-ede6-dc76274ae7a7",
+    "ts": "2026-12-23T15:02:43.003Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Femme like U"
+  },
+  {
+    "id": "411e255e-5392-63b4-9419-679c6a34f2a3",
+    "ts": "2026-12-23T15:01:58.508Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "aae9f4ad-4c4c-0aab-e34a-75788aa78a48",
+    "ts": "2026-12-23T15:00:08.618Z",
+    "ch": "attitudefranco",
+    "artists": "Florence K",
+    "title": "Mon joyeux Noel"
+  },
+  {
+    "id": "39507116-1f33-e968-c45c-188db4bde02b",
+    "ts": "2026-12-23T14:59:49.963Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "f7908917-8b8d-ee4f-0d73-a9d19a984fb7",
+    "ts": "2026-12-23T14:59:30.580Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
     "id": "1cf2eff7-aa6a-9599-7226-08a779de7ec7",
     "ts": "2026-12-23T14:57:43.730Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "f8697a30-0dc2-7d92-36a5-064e57404f79",
-    "ts": "2026-12-22T19:20:35.122Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "5fb7a2ad-d154-12bd-7288-6877ef48ef82",
-    "ts": "2026-12-22T19:19:00.626Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "a3eadf58-1162-47d3-ffe4-02dbc29c46b4",
-    "ts": "2026-12-22T19:18:53.461Z",
-    "ch": "lestubesfranco",
-    "artists": "Philippe Brach",
-    "title": "C'est tout oublie (2014)"
-  },
-  {
-    "id": "40738bcd-3c0d-2919-6a21-a21258126bba",
-    "ts": "2026-12-22T19:18:07.014Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "fb34c0d4-5454-6e4d-4cfc-2ffeb694c0e8",
-    "ts": "2026-12-22T19:16:44.577Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "e78d8638-76a0-2d5f-b493-25a3e979de47",
-    "ts": "2026-12-22T19:14:46.721Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Dery",
-    "title": "Miss Meteo"
   }
 ]
