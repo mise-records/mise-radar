@@ -1,5 +1,26 @@
 [
   {
+    "id": "05c622f3-dd20-71fa-81d2-c46a687a5cf9",
+    "ts": "2026-12-23T07:16:41.928Z",
+    "ch": "influencefranco",
+    "artists": "Meryem Saci",
+    "title": "Les ailes"
+  },
+  {
+    "id": "59d89562-a4e4-abf6-be56-033bff5219ab",
+    "ts": "2026-12-23T07:16:12.468Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "7db201fa-fc07-ff4a-0b3e-d5716358ee39",
+    "ts": "2026-12-23T07:16:03.900Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
     "id": "88b4aad8-1c18-740e-7fca-aa6c1cf55f54",
     "ts": "2026-12-23T07:13:24.973Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Moffatt",
     "title": "Montreal (2005)"
-  },
-  {
-    "id": "33339312-0b40-0535-fc5a-c79dd7b03318",
-    "ts": "2026-12-22T11:52:06.914Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "510669d6-99de-0ec4-3e8b-1f626d38a064",
-    "ts": "2026-12-22T11:51:21.651Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "c0bfd913-2447-86c0-7f51-8a01da9a83f1",
-    "ts": "2026-12-22T11:49:59.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Mon Joe (1978)"
   }
 ]
