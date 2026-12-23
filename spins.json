@@ -1,5 +1,26 @@
 [
   {
+    "id": "0f38a1fb-5c1e-9b07-984a-a393303e1ca2",
+    "ts": "2026-12-23T10:22:44.215Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "35a0e2f0-38cd-b304-4727-93d1a29332c5",
+    "ts": "2026-12-23T10:20:56.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "66dc605c-9250-4d2d-9a27-df5f8fc2d646",
+    "ts": "2026-12-23T10:20:18.957Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
     "id": "84026b6a-1996-b4ac-e1fb-3edeb512b006",
     "ts": "2026-12-23T10:18:41.757Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence St-Martin",
     "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "8cee05bd-5111-0e51-bdab-2d0e2964c151",
-    "ts": "2026-12-22T14:46:34.723Z",
-    "ch": "attitudefranco",
-    "artists": "Maxim Doucet",
-    "title": "C'est l'hiver"
-  },
-  {
-    "id": "e81d5cfb-3d5c-9dba-8afb-ad8fc7a9fcbd",
-    "ts": "2026-12-22T14:45:33.653Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "55b3aabc-8306-0e10-234d-ddceddd2675e",
-    "ts": "2026-12-22T14:44:01.455Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
   }
 ]
