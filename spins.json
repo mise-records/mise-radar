@@ -1,5 +1,40 @@
 [
   {
+    "id": "dfb8d7d8-d58f-3d1c-55c7-cf21899b6508",
+    "ts": "2026-12-23T04:08:46.347Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "c661234f-a50f-3c6a-c7b7-609e500037b9",
+    "ts": "2026-12-23T04:07:59.167Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "b6d883e0-107a-624c-8922-8628d0dff53f",
+    "ts": "2026-12-23T04:06:05.911Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Marine marchande (2015)"
+  },
+  {
+    "id": "4db95a7a-a483-fd4b-2d9d-f51e6f723e1b",
+    "ts": "2026-12-23T04:05:11.584Z",
+    "ch": "influencefranco",
+    "artists": "Xavier Euphory",
+    "title": "Maison"
+  },
+  {
+    "id": "2df33cb9-0d57-82dd-a344-e7b0df5db17a",
+    "ts": "2026-12-23T04:04:47.471Z",
+    "ch": "attitudefranco",
+    "artists": "Loic Lafrance",
+    "title": "400 CROIX"
+  },
+  {
     "id": "92db811e-1867-972f-07ab-c45646ef1e95",
     "ts": "2026-12-23T04:02:50.398Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lost, Georgio",
     "title": "Flash"
-  },
-  {
-    "id": "29fdb346-c059-ceaa-9b84-fa6db90bd6c7",
-    "ts": "2026-12-22T08:40:59.156Z",
-    "ch": "attitudefranco",
-    "artists": "Les Bel-Canto",
-    "title": "Nous marcherons dans la neige (1967)"
-  },
-  {
-    "id": "7d556f98-84b5-186a-4e4d-219013acb91d",
-    "ts": "2026-12-22T08:39:23.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "83128e46-ead2-0b69-f233-53c98c5cc7b8",
-    "ts": "2026-12-22T08:39:00.463Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "465bcfbe-a83e-a35c-d80e-5cdad40e7851",
-    "ts": "2026-12-22T08:38:48.707Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Bonhomme hiver"
-  },
-  {
-    "id": "618c6e59-d726-371b-ba12-268dc5313f8e",
-    "ts": "2026-12-22T08:37:36.472Z",
-    "ch": "attitudefranco",
-    "artists": "avec Bermuda",
-    "title": "Joyeux Noel"
   }
 ]
