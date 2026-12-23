@@ -1,5 +1,47 @@
 [
   {
+    "id": "ef0eee36-a6d3-9288-38e9-ea4c2dae8fa0",
+    "ts": "2026-12-23T21:13:59.768Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
+    "id": "17a93471-d0e6-f8db-14d4-193fe18e6ce6",
+    "ts": "2026-12-23T21:13:18.164Z",
+    "ch": "lestubesfranco",
+    "artists": "William Cloutier",
+    "title": "S'aimer plus fort"
+  },
+  {
+    "id": "eff4928f-e070-6be3-2699-03ed73ed4bfe",
+    "ts": "2026-12-23T21:13:04.332Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "0b0f00ac-53bd-c9e0-9e50-102a41929c2d",
+    "ts": "2026-12-23T21:11:29.612Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "1bcac5f6-a824-a91d-5189-d384913ba50b",
+    "ts": "2026-12-23T21:09:21.652Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "78d6f97b-33d9-3709-31d8-db31f0976c09",
+    "ts": "2026-12-23T21:09:05.973Z",
+    "ch": "attitudefranco",
+    "artists": "Rick Hughes",
+    "title": "Dans la Peau (feat. Robby Krieger)"
+  },
+  {
     "id": "c3bc8db4-b44c-466f-bad3-20ad08ee3e8c",
     "ts": "2026-12-23T21:08:24.638Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Wu-sen",
     "title": "Fait Chaud (avec Seamour)"
-  },
-  {
-    "id": "329e7679-5f3b-0af8-243e-ef2a4afa355c",
-    "ts": "2026-12-23T02:26:33.830Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "C'est N'importe Quoi (oulalala)"
-  },
-  {
-    "id": "26e32981-ebde-13b5-3cc3-6cc7ce371476",
-    "ts": "2026-12-23T02:25:29.166Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "beecd317-2bc1-db1c-eba6-5ea7bada3d1f",
-    "ts": "2026-12-23T02:23:56.994Z",
-    "ch": "influencefranco",
-    "artists": "Noemie Element",
-    "title": "Mon coeur en decembre"
-  },
-  {
-    "id": "5838ebbd-909e-535e-2613-5cb302b1077b",
-    "ts": "2026-12-23T02:23:02.708Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacqueline Taieb",
-    "title": "La plus belle chanson (1967)"
-  },
-  {
-    "id": "99f51830-f2bf-ade3-2b68-afeea376797f",
-    "ts": "2026-12-23T02:21:56.124Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "Dans ma tête"
-  },
-  {
-    "id": "087259d9-09f7-9502-c499-63e6654f9d5f",
-    "ts": "2026-12-23T02:19:31.034Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
   }
 ]
