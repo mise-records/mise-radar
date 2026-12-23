@@ -1,5 +1,26 @@
 [
   {
+    "id": "34e20fb1-e719-2e83-e923-c0d9d163745c",
+    "ts": "2026-12-23T14:08:03.799Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "9ba1aa13-9373-64d1-86a8-32dfafb60a65",
+    "ts": "2026-12-23T14:07:44.973Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "5866cdf9-8e4c-12bb-d3d9-74053efb46af",
+    "ts": "2026-12-23T14:06:20.577Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
     "id": "3037fe37-cb8c-6ed9-0646-72f595f307d9",
     "ts": "2026-12-23T14:04:34.079Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "283f6e88-19b6-23bc-a1f1-892c11c30c20",
-    "ts": "2026-12-22T18:27:43.007Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "7fa3e7ee-1880-5cb5-98d6-b2dc2ea45e18",
-    "ts": "2026-12-22T18:26:38.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "a6da1600-6a6b-c18d-026e-04101232dee6",
-    "ts": "2026-12-22T18:25:13.459Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
