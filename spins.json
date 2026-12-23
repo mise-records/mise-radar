@@ -1,5 +1,26 @@
 [
   {
+    "id": "8c34a181-47de-3fd7-d9c6-7873c024fbf8",
+    "ts": "2026-12-23T04:26:42.316Z",
+    "ch": "influencefranco",
+    "artists": "Anachnid, R.O, Konoba",
+    "title": "Vent du nord (feat. Gabriel Moar & Kenny Verreault)"
+  },
+  {
+    "id": "513b476f-615e-be33-9c23-ea62ab0369cb",
+    "ts": "2026-12-23T04:25:30.035Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "685f4f4c-0f9f-0823-51a9-126f018521c0",
+    "ts": "2026-12-23T04:24:50.853Z",
+    "ch": "attitudefranco",
+    "artists": "Anis",
+    "title": "Tour Eiffel"
+  },
+  {
     "id": "ef85a4b8-8d32-3557-ba07-e15a51941d98",
     "ts": "2026-12-23T04:23:15.023Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Alaclair Ensemble",
     "title": "La famille"
-  },
-  {
-    "id": "9d7173f0-ff1c-9c48-2369-bc845658001b",
-    "ts": "2026-12-22T08:59:21.872Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "Le monde est grand"
-  },
-  {
-    "id": "340b191b-69e5-a553-3417-cdc8fd4793af",
-    "ts": "2026-12-22T08:58:50.867Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "a1b078f4-f2e5-2262-6e2a-9a25b0a8517a",
-    "ts": "2026-12-22T08:56:25.529Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
   }
 ]
