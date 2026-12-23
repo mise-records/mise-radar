@@ -1,5 +1,40 @@
 [
   {
+    "id": "1f2b36d4-7de8-1bcd-f913-c917be19a70a",
+    "ts": "2026-12-23T15:28:32.229Z",
+    "ch": "attitudefranco",
+    "artists": "Tire le coyote",
+    "title": "Dynastie"
+  },
+  {
+    "id": "69a9897e-6be4-28f0-c01e-5c949667e230",
+    "ts": "2026-12-23T15:28:20.689Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "6fd8dbfe-bd3b-2acb-38d7-afd23f79aa2b",
+    "ts": "2026-12-23T15:26:21.818Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "b578b9cb-a9bd-ca69-5e21-5b66bd0f95d0",
+    "ts": "2026-12-23T15:25:23.495Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Duchel",
+    "title": "Tu l'as bien cherché"
+  },
+  {
+    "id": "ef5ba990-cb4f-cea7-bc6a-4ab467f15343",
+    "ts": "2026-12-23T15:25:08.425Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
     "id": "dc827e52-f79e-511f-2f2e-ac91fbe7b48c",
     "ts": "2026-12-23T15:23:13.795Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "ZOEY",
     "title": "STP"
-  },
-  {
-    "id": "7721cb4d-5908-7419-5800-da1b44060dd3",
-    "ts": "2026-12-22T19:43:34.680Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Celeste",
-    "title": "Ciao bye bonsoir!"
-  },
-  {
-    "id": "e10cfcd9-4d2e-f133-7aba-665103f82af5",
-    "ts": "2026-12-22T19:41:23.461Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "f5cfc90a-f03a-044f-bce4-a6c737d443eb",
-    "ts": "2026-12-22T19:40:14.413Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "50db57f6-266c-99d7-a0ca-8649946697cd",
-    "ts": "2026-12-22T19:40:02.437Z",
-    "ch": "attitudefranco",
-    "artists": "Ian Kelly",
-    "title": "Noel sur Terre"
-  },
-  {
-    "id": "ca10b3b6-59ed-5bf0-b683-1ff31631ec67",
-    "ts": "2026-12-22T19:38:24.355Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
   }
 ]
