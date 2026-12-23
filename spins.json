@@ -1,5 +1,26 @@
 [
   {
+    "id": "dda41d29-9db8-eed5-4fd7-6d8621e5d845",
+    "ts": "2026-12-23T05:01:40.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
+    "id": "cac94323-23b9-a78a-2485-975da8612012",
+    "ts": "2026-12-23T05:00:50.765Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "7a7a2a9b-c8c6-2589-cdc6-2df4d14e409c",
+    "ts": "2026-12-23T05:00:03.230Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
     "id": "ea8849c3-40ef-cfdd-bd07-7244c84f7528",
     "ts": "2026-12-23T04:59:37.726Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "31d9b0c3-3f57-62c2-1ef8-0d85517ab74f",
-    "ts": "2026-12-22T09:33:05.717Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "9495f681-25d0-335c-8bdf-1571a4f973a9",
-    "ts": "2026-12-22T09:32:29.968Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "fee23408-76e3-998d-3565-c48034431920",
-    "ts": "2026-12-22T09:30:01.822Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
   }
 ]
