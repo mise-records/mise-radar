@@ -1,5 +1,19 @@
 [
   {
+    "id": "7cb2439e-0f02-d4f1-9cd3-38b3128feea8",
+    "ts": "2026-12-23T04:29:23.566Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "e9c6701d-89bf-2ae9-71e5-ae40b356c510",
+    "ts": "2026-12-23T04:28:31.585Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Topographe"
+  },
+  {
     "id": "8c34a181-47de-3fd7-d9c6-7873c024fbf8",
     "ts": "2026-12-23T04:26:42.316Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Tricot Machine",
     "title": "L'ours (2007)"
-  },
-  {
-    "id": "0e366c78-f762-828f-f2b2-148dcef8307e",
-    "ts": "2026-12-22T09:02:18.551Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
-  },
-  {
-    "id": "27eb78b1-1346-0396-896e-8cb4c0c13a54",
-    "ts": "2026-12-22T08:59:38.585Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
