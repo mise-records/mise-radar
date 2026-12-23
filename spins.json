@@ -1,5 +1,47 @@
 [
   {
+    "id": "38f6f021-2b5e-58d3-4160-24e370715272",
+    "ts": "2026-12-23T19:40:26.439Z",
+    "ch": "attitudefranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "62064e87-21e7-68ec-15ae-8a6d214d9351",
+    "ts": "2026-12-23T19:39:43.522Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "5364a48b-752f-4f50-597f-d68f23c4e5b7",
+    "ts": "2026-12-23T19:38:04.008Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "14f68928-d265-9f0a-5db1-ec1ac5528d67",
+    "ts": "2026-12-23T19:37:23.544Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "48ad006a-a3e0-faa5-20b7-fabc3e00e757",
+    "ts": "2026-12-23T19:36:44.486Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "557914b7-91b2-d7ab-e6d7-76a3a9b610d0",
+    "ts": "2026-12-23T19:35:36.337Z",
+    "ch": "attitudefranco",
+    "artists": "Les Baronets",
+    "title": "Voila que revient le Pere Noel"
+  },
+  {
     "id": "ba5dd716-fa80-5b03-5034-681ca1b2cab2",
     "ts": "2026-12-23T19:33:54.162Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Delphine",
     "title": "TDPM"
-  },
-  {
-    "id": "7d698347-ee43-9e6e-5e13-e6ed0ce0f4e0",
-    "ts": "2026-12-23T00:05:40.459Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "79a6e3cb-91d8-4581-0fcf-6edae37a0159",
-    "ts": "2026-12-23T00:05:23.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "a6179781-599c-b565-b640-b570a4cc7f78",
-    "ts": "2026-12-23T00:02:52.563Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "5bcf412c-0167-533f-d41d-910080b2fc8e",
-    "ts": "2026-12-23T00:02:45.673Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Noel a l'annee longue"
-  },
-  {
-    "id": "67cdb29f-fd77-a6f4-11ea-1c1048cb4e1a",
-    "ts": "2026-12-22T23:59:57.526Z",
-    "ch": "influencefranco",
-    "artists": "Izuku",
-    "title": "VIP"
-  },
-  {
-    "id": "c1fb7e8d-4765-d152-a5f6-1627363c9fd4",
-    "ts": "2026-12-22T23:59:23.790Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
   }
 ]
