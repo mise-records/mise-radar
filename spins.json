@@ -1,5 +1,26 @@
 [
   {
+    "id": "1425c215-1ab9-40a7-8c39-826b9073d72d",
+    "ts": "2026-12-23T05:22:30.775Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "7251a8cb-26ee-8b4e-9f5e-6306e34ff921",
+    "ts": "2026-12-23T05:22:17.540Z",
+    "ch": "attitudefranco",
+    "artists": "Slater & Fils",
+    "title": "Surprise"
+  },
+  {
+    "id": "7aeb4088-c704-e35c-adbc-8e009c378161",
+    "ts": "2026-12-23T05:21:58.749Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Donne-toi (1991)"
+  },
+  {
     "id": "f55cb903-1250-1dde-ef28-3bc75c618b24",
     "ts": "2026-12-23T05:18:51.552Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Le Clan de la Savate",
     "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "64f571a6-6f68-a14c-449a-efe6bb511314",
-    "ts": "2026-12-22T09:54:44.460Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "72a37466-be68-fdce-4b84-83bb23a427c1",
-    "ts": "2026-12-22T09:53:24.095Z",
-    "ch": "influencefranco",
-    "artists": "Tamara Weber",
-    "title": "La vague"
-  },
-  {
-    "id": "20e9669f-30cf-1b5f-f61c-f6b01ddd7b01",
-    "ts": "2026-12-22T09:52:03.335Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le Chat du Cafe des Artistes (1970)"
   }
 ]
