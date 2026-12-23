@@ -1,5 +1,33 @@
 [
   {
+    "id": "71a3f944-e11f-c37b-4cab-6d5e6813c458",
+    "ts": "2026-12-23T19:53:30.612Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "c7eb1051-41ac-2af4-9c69-4ff8c3f920ae",
+    "ts": "2026-12-23T19:52:41.029Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "010212f9-abec-acbc-8494-a9fb4020a6ab",
+    "ts": "2026-12-23T19:51:28.703Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "cacc312b-b8b9-2344-d3d0-052be95ccdbb",
+    "ts": "2026-12-23T19:51:04.735Z",
+    "ch": "influencefranco",
+    "artists": "Plame Okt, Jeycee",
+    "title": "JCOKT"
+  },
+  {
     "id": "103608df-4787-127e-69cc-50a57e4b703d",
     "ts": "2026-12-23T19:49:56.280Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KNLO",
     "title": "C'est beau"
-  },
-  {
-    "id": "53903500-d85f-3373-47bb-0a41ea1b2a00",
-    "ts": "2026-12-23T00:26:52.912Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "6ed6c6ab-82a2-3346-1a67-94adb65ad220",
-    "ts": "2026-12-23T00:25:47.281Z",
-    "ch": "lestubesfranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "dbebd754-0f3a-8743-e822-fe2b1ec2e148",
-    "ts": "2026-12-23T00:23:58.207Z",
-    "ch": "influencefranco",
-    "artists": "Disiz & theodora",
-    "title": "melodrama"
-  },
-  {
-    "id": "df513438-6810-1870-d1bb-bd1c37e1bfcb",
-    "ts": "2026-12-23T00:22:23.428Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
   }
 ]
