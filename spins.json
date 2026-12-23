@@ -1,5 +1,47 @@
 [
   {
+    "id": "4c645c6d-606a-9fd8-031a-6e10de98853d",
+    "ts": "2026-12-23T12:04:00.609Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "43e68424-a65d-64c3-f88d-050490d9d1d5",
+    "ts": "2026-12-23T12:03:31.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "49c9f8b8-cc52-1e27-ade4-1d0073bc00d2",
+    "ts": "2026-12-23T12:03:01.718Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
+    "id": "88228fd6-7848-f6ce-dac0-e175a451d5aa",
+    "ts": "2026-12-23T12:01:52.591Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Promenade en traineau"
+  },
+  {
+    "id": "d7442678-397d-7be3-04fd-79bfb7a86cf1",
+    "ts": "2026-12-23T12:00:21.782Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "423f84b8-e726-b5d5-3ba2-83c0da29daaf",
+    "ts": "2026-12-23T12:00:14.428Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
     "id": "03e06764-6a5e-9a4b-3cda-876dd655bcf6",
     "ts": "2026-12-23T11:59:42.760Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Signee florence",
     "title": "Donne-moi"
-  },
-  {
-    "id": "0f46d77a-567f-dfa1-730f-9fc040b6f374",
-    "ts": "2026-12-22T16:22:34.284Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "aaddbeca-2257-f0d5-fcae-20de8942d6c2",
-    "ts": "2026-12-22T16:21:32.278Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "49aa879c-211d-6190-974f-527f29c9531f",
-    "ts": "2026-12-22T16:21:12.937Z",
-    "ch": "attitudefranco",
-    "artists": "Ti-Beat",
-    "title": "Parlez-moi de lui (feat. Marcie)"
-  },
-  {
-    "id": "cc17ac52-3d48-afff-4370-a59b4abfd2ec",
-    "ts": "2026-12-22T16:19:08.125Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "a25ba17d-9c52-2952-9118-a8bc466c55a1",
-    "ts": "2026-12-22T16:18:22.994Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "d25cf63d-bd2b-07db-9614-dfbdd762902f",
-    "ts": "2026-12-22T16:18:08.905Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
   }
 ]
