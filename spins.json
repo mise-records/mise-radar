@@ -1,5 +1,26 @@
 [
   {
+    "id": "22e10db5-81e2-60a3-e3e5-608d3ffb8291",
+    "ts": "2026-12-23T00:37:43.328Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
+    "id": "cbf2cefc-737c-e1e4-d55a-faea16746ab1",
+    "ts": "2026-12-23T00:37:23.984Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "41661c2d-4878-3a5d-0d9f-80a370f378da",
+    "ts": "2026-12-23T00:35:18.199Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Noel dans ton lit"
+  },
+  {
     "id": "740d2159-e0d6-8892-c7f7-d98f4e7f7ad6",
     "ts": "2026-12-23T00:34:17.649Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Miels",
     "title": "Barracuda"
-  },
-  {
-    "id": "8dd28a42-0de3-5845-e738-02370190b263",
-    "ts": "2026-12-22T05:45:11.641Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "c9ff8caf-815f-28e6-87bb-d80518573d2a",
-    "ts": "2026-12-22T05:43:14.531Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Pars mon engin (2008)"
-  },
-  {
-    "id": "188402bf-a7df-7d60-6428-147c016da6d5",
-    "ts": "2026-12-22T05:41:58.976Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
   }
 ]
