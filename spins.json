@@ -1,5 +1,12 @@
 [
   {
+    "id": "e4e5ff17-7b17-5851-d4f2-31b8d4c3e5ae",
+    "ts": "2026-12-23T19:25:23.950Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
     "id": "c81ac97d-cbe5-30a8-8444-549ba7b7f96b",
     "ts": "2026-12-23T19:23:46.681Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Attitude Franco",
     "title": "Attitude Franco"
-  },
-  {
-    "id": "c8d84975-6b43-36c4-78fc-f92283a4d5ab",
-    "ts": "2026-12-22T23:43:34.918Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
   }
 ]
