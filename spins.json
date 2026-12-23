@@ -1,5 +1,26 @@
 [
   {
+    "id": "c3bc8db4-b44c-466f-bad3-20ad08ee3e8c",
+    "ts": "2026-12-23T21:08:24.638Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "eb58c9c9-7d0e-6f9c-f861-c7809f3b07f0",
+    "ts": "2026-12-23T21:06:26.843Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "9a8db99b-6b4e-68ea-a988-85f73a67fa82",
+    "ts": "2026-12-23T21:06:15.147Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
     "id": "12cbf0dd-0379-62d1-ec04-37fdc7305655",
     "ts": "2026-12-23T21:03:38.847Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coco de cuir"
-  },
-  {
-    "id": "acf8111c-1da9-d650-fe01-cd008f6372f3",
-    "ts": "2026-12-23T02:18:43.390Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "929729ba-d966-64de-0706-4e6380740dc7",
-    "ts": "2026-12-23T02:16:09.267Z",
-    "ch": "lestubesfranco",
-    "artists": "Paparazzi",
-    "title": "Abus de vous (1988)"
-  },
-  {
-    "id": "38608835-25d9-4a82-ef4f-545dcc3a86d9",
-    "ts": "2026-12-23T02:15:50.913Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Tiens-moi fort"
   }
 ]
