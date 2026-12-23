@@ -1,5 +1,26 @@
 [
   {
+    "id": "2629b706-15d1-a561-1057-fc09c7c99b48",
+    "ts": "2026-12-23T16:07:00.322Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
+    "id": "2c52dc4a-bb3b-1313-7b51-a68c9adbac43",
+    "ts": "2026-12-23T16:06:43.141Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "dcb70b5d-d034-9e39-bdab-a83eba73eae7",
+    "ts": "2026-12-23T16:05:39.641Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Decembre"
+  },
+  {
     "id": "e3b30dd4-d38f-e164-60ba-24260f68bf50",
     "ts": "2026-12-23T16:03:45.448Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "866abf50-16e1-b854-fb80-c402f53d49a7",
-    "ts": "2026-12-22T20:21:04.889Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "7e81ec5a-1290-6a95-3fdc-d013804c803c",
-    "ts": "2026-12-22T20:18:57.576Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "c9c454b6-88ed-6696-38b2-bab6b0034509",
-    "ts": "2026-12-22T20:17:22.727Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
   }
 ]
