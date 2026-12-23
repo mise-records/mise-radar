@@ -1,5 +1,47 @@
 [
   {
+    "id": "125b5b13-2e5a-9bfa-fce1-0291c0cb87ee",
+    "ts": "2026-12-23T10:49:34.873Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "ef7cd129-9558-93d7-ec8e-71725c0fc56d",
+    "ts": "2026-12-23T10:48:56.228Z",
+    "ch": "attitudefranco",
+    "artists": "Vert Olive",
+    "title": "Rester la"
+  },
+  {
+    "id": "ec53236f-c03d-498e-9e41-431c42f4761c",
+    "ts": "2026-12-23T10:48:30.785Z",
+    "ch": "influencefranco",
+    "artists": "Izzy-S, Shreez",
+    "title": "Merite"
+  },
+  {
+    "id": "0649b3dd-fd7a-7718-68bf-f89dcae50495",
+    "ts": "2026-12-23T10:46:03.983Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "535ec6f8-e469-ad42-9d12-12eb57d45f96",
+    "ts": "2026-12-23T10:45:17.994Z",
+    "ch": "lestubesfranco",
+    "artists": "Avec pas d'casque",
+    "title": "La journee qui s'en vient est..."
+  },
+  {
+    "id": "a4c767b1-ea1f-9304-fd85-1aaad1c797cc",
+    "ts": "2026-12-23T10:45:06.923Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
     "id": "508fb5e8-af27-650c-a64e-25f2628e4d05",
     "ts": "2026-12-23T10:42:39.268Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "A ma maniere"
-  },
-  {
-    "id": "01b71f81-d3f6-79f9-09dd-4e7abe983594",
-    "ts": "2026-12-22T15:09:54.112Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "008c5f0d-0453-93cf-9ab9-e2fcc7441379",
-    "ts": "2026-12-22T15:08:38.318Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "a10fec11-a72c-ae80-2e7a-187553a13e2f",
-    "ts": "2026-12-22T15:08:06.458Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "4e8ffa83-e432-54f4-54c9-135e4cbb6b48",
-    "ts": "2026-12-22T15:06:53.593Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "f43ad3b2-84e2-78c0-0356-f55c1c6da594",
-    "ts": "2026-12-22T15:05:26.826Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "c001b45e-575c-32dc-a87e-ff8529b89ccf",
-    "ts": "2026-12-22T15:04:46.476Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
   }
 ]
