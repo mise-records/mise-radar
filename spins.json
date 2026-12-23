@@ -1,5 +1,19 @@
 [
   {
+    "id": "b0aec503-df0a-5e21-ed5c-d92b8013abc8",
+    "ts": "2026-12-23T01:07:35.318Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Libre"
+  },
+  {
+    "id": "632d1d83-43e7-20cc-724f-00173eb4d627",
+    "ts": "2026-12-23T01:05:24.087Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
     "id": "a7a1ed63-69cd-b9d8-be8b-353df8016964",
     "ts": "2026-12-23T01:04:51.782Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Batards",
     "title": "Ramene moi"
-  },
-  {
-    "id": "ada50f37-48d0-9562-5d35-ac6af104180c",
-    "ts": "2026-12-22T06:03:59.934Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "55172a28-f5c2-ab79-a666-ad49567ea9a2",
-    "ts": "2026-12-22T06:03:57.680Z",
-    "ch": "attitudefranco",
-    "artists": "Service Conseil",
-    "title": "Royaume du roupillon"
   }
 ]
