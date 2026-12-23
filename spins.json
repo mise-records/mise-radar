@@ -1,5 +1,47 @@
 [
   {
+    "id": "84026b6a-1996-b4ac-e1fb-3edeb512b006",
+    "ts": "2026-12-23T10:18:41.757Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "edbb9706-2b8a-1e38-183d-022b74e96c4d",
+    "ts": "2026-12-23T10:17:34.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "89d22b52-ab30-1578-3343-4ac84c52029a",
+    "ts": "2026-12-23T10:17:31.342Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "47dbfd45-df5a-f863-4ee0-a1ecb0b046cf",
+    "ts": "2026-12-23T10:15:38.782Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "9f2906dd-4a23-efb6-a731-7c8592d7fbcd",
+    "ts": "2026-12-23T10:14:37.566Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "f73a1059-cc81-ae74-110e-3a516ba6f4e1",
+    "ts": "2026-12-23T10:14:10.588Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "a20ae7dc-0fcb-e801-33d8-094054d8864c",
     "ts": "2026-12-23T10:12:16.918Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "23860f37-cb96-92be-c5c5-9150c0f152f1",
-    "ts": "2026-12-22T14:43:39.619Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "221073e0-fea0-5dbb-6a32-1700673462f2",
-    "ts": "2026-12-22T14:43:15.585Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "49df17f5-cc6d-b65d-483e-47ed9cba5cbc",
-    "ts": "2026-12-22T14:41:17.159Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "J'ai la tete en gigue (1977)"
-  },
-  {
-    "id": "96fb8ea0-89ec-6295-4fd3-65b0a0e09555",
-    "ts": "2026-12-22T14:39:58.685Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
-    "title": "Vendredi"
-  },
-  {
-    "id": "30c58428-793d-7f55-b581-dc0baea879c8",
-    "ts": "2026-12-22T14:39:56.122Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
-  },
-  {
-    "id": "db23818c-8e49-20fd-4268-7044b6bbbb1c",
-    "ts": "2026-12-22T14:38:28.093Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
   }
 ]
