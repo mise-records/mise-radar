@@ -1,5 +1,26 @@
 [
   {
+    "id": "cb481110-4117-234a-723b-ff4371cce01d",
+    "ts": "2026-12-23T06:47:48.480Z",
+    "ch": "attitudefranco",
+    "artists": "Sam & The Terrible News",
+    "title": "Revolver (Version francaise)"
+  },
+  {
+    "id": "900507ab-4a34-f00d-fe22-76f1e6551aa3",
+    "ts": "2026-12-23T06:46:33.034Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
+    "id": "2d1f49ca-2bbd-2b32-28cb-a1f90c52e1f0",
+    "ts": "2026-12-23T06:46:06.493Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
     "id": "d0a68827-76b2-dd18-4985-503f38763b4d",
     "ts": "2026-12-23T06:43:51.887Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "ddb708dc-2599-232d-53df-240e5b04fa61",
-    "ts": "2026-12-22T11:22:05.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "a3d0b7b7-1adb-9ccc-d305-c4001de08e8a",
-    "ts": "2026-12-22T11:20:40.736Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les ferrofluides fleurs"
-  },
-  {
-    "id": "8688fe63-adaf-b7ec-31b5-6dd8077300f2",
-    "ts": "2026-12-22T11:20:03.708Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Le Gicko",
-    "title": "Le corbeau et le renard"
   }
 ]
