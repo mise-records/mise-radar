@@ -1,5 +1,26 @@
 [
   {
+    "id": "acf8111c-1da9-d650-fe01-cd008f6372f3",
+    "ts": "2026-12-23T02:18:43.390Z",
+    "ch": "influencefranco",
+    "artists": "Corneille, Aya Nakamura, Trinix",
+    "title": "Avec classe"
+  },
+  {
+    "id": "929729ba-d966-64de-0706-4e6380740dc7",
+    "ts": "2026-12-23T02:16:09.267Z",
+    "ch": "lestubesfranco",
+    "artists": "Paparazzi",
+    "title": "Abus de vous (1988)"
+  },
+  {
+    "id": "38608835-25d9-4a82-ef4f-545dcc3a86d9",
+    "ts": "2026-12-23T02:15:50.913Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Tiens-moi fort"
+  },
+  {
     "id": "339f3b3a-ea24-8fd4-4bd0-7ef57a436298",
     "ts": "2026-12-23T02:13:24.488Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rosegaze",
     "title": "Rosegaze"
-  },
-  {
-    "id": "9dd93d3a-aaba-3f54-6b9d-fdb3f1320ae4",
-    "ts": "2026-12-22T06:52:56.909Z",
-    "ch": "influencefranco",
-    "artists": "San James X Miro X L'isle",
-    "title": "Bermudes"
-  },
-  {
-    "id": "81dca6af-5eb2-ee5b-35d0-4bb6fd150ab8",
-    "ts": "2026-12-22T06:52:07.374Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "75af6559-391d-848b-ec2a-ddac5466a709",
-    "ts": "2026-12-22T06:50:34.370Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-Anne",
-    "title": "Accident"
   }
 ]
