@@ -1,5 +1,26 @@
 [
   {
+    "id": "508fb5e8-af27-650c-a64e-25f2628e4d05",
+    "ts": "2026-12-23T10:42:39.268Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "cc2a2e3c-142e-db99-e1ed-eb92fc5b09c4",
+    "ts": "2026-12-23T10:42:04.308Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "df23a52c-e30b-787c-0423-e6cc56edff0f",
+    "ts": "2026-12-23T10:40:33.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
     "id": "b0a9a236-4bf1-5152-f24e-c8f1988dd046",
     "ts": "2026-12-23T10:39:06.663Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Micheline",
     "title": "Ballon de fete"
-  },
-  {
-    "id": "75a4d6bf-75bf-94e5-c910-b7ceb25ecf37",
-    "ts": "2026-12-22T15:04:22.747Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "02d63b69-f159-e39e-f179-f90a1d107d71",
-    "ts": "2026-12-22T15:02:49.988Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "3c66f83a-d897-09a5-5972-4202726bcbc2",
-    "ts": "2026-12-22T15:01:49.432Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Un peu de magie"
   }
 ]
