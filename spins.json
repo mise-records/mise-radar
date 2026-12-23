@@ -1,5 +1,40 @@
 [
   {
+    "id": "d61e94ad-b174-c420-07b3-019d5bd8bccc",
+    "ts": "2026-12-23T17:58:11.325Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "04d84e14-e84a-b941-d990-4775a9b77943",
+    "ts": "2026-12-23T17:57:56.637Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
+    "id": "367f1f76-38b9-c37b-0043-eb9ab0e27744",
+    "ts": "2026-12-23T17:57:08.974Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "53475f29-8c84-90d5-4fa9-36023d264cb6",
+    "ts": "2026-12-23T17:54:31.809Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Rainbow"
+  },
+  {
+    "id": "3d7b37a6-668a-9a30-3831-2243c7865533",
+    "ts": "2026-12-23T17:53:54.975Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
     "id": "5f5c7e7e-663d-199d-3e7d-aabc66dbdf11",
     "ts": "2026-12-23T17:53:43.627Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cherry Lena",
     "title": "VIE TRISTE"
-  },
-  {
-    "id": "0dbd9c80-06ca-e67d-37ed-c410df4a267f",
-    "ts": "2026-12-22T22:15:10.563Z",
-    "ch": "attitudefranco",
-    "artists": "Malaime Soleil",
-    "title": "Je t'en veux"
-  },
-  {
-    "id": "58f459ed-b920-5134-bd83-2eda7c8bae3f",
-    "ts": "2026-12-22T22:12:39.106Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "8fa1c4a5-e838-db80-c184-70ce6a35d77d",
-    "ts": "2026-12-22T22:10:32.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
-  },
-  {
-    "id": "90404f12-9a4a-9bad-e9b9-0c0fd44a1739",
-    "ts": "2026-12-22T22:10:25.692Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "bda3a71d-2d7e-12fd-5c07-d9934605d94d",
-    "ts": "2026-12-22T22:09:46.460Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
   }
 ]
