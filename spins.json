@@ -1,5 +1,33 @@
 [
   {
+    "id": "59cee37e-7486-67ec-4a6a-6d46dec264a3",
+    "ts": "2026-12-23T17:03:05.563Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Nayra",
+    "title": "Tit'souite"
+  },
+  {
+    "id": "7fd497bd-ea61-9601-7ee5-11727f44d822",
+    "ts": "2026-12-23T17:00:30.399Z",
+    "ch": "attitudefranco",
+    "artists": "La Bottine Souriante",
+    "title": "Martin de la Chasse-Galerie (1994)"
+  },
+  {
+    "id": "ccda4b4d-170b-3792-3904-be0f5e91be37",
+    "ts": "2026-12-23T17:00:05.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "f37747c1-b659-9ab7-ab3c-3463bd6289d9",
+    "ts": "2026-12-23T16:59:56.451Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
     "id": "e9d056b4-ed9a-5ed8-7172-56522897b8a6",
     "ts": "2026-12-23T16:57:18.744Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Etienne Dufresne",
     "title": "pauvre pomme"
-  },
-  {
-    "id": "0e8e7e21-26bb-2fac-961d-13cf58fe5cd1",
-    "ts": "2026-12-22T21:12:26.502Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
-  },
-  {
-    "id": "472a045c-9c60-7674-9453-009f093ddb01",
-    "ts": "2026-12-22T21:11:20.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "f58df6be-6f0e-c7f0-fc97-dc66cdba55d4",
-    "ts": "2026-12-22T21:09:23.313Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "d719557f-7dfd-81e4-e143-d8d5284a2b68",
-    "ts": "2026-12-22T21:09:11.402Z",
-    "ch": "attitudefranco",
-    "artists": "Roch Voisine",
-    "title": "Darlin' (1990)"
   }
 ]
