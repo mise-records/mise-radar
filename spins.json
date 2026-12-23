@@ -1,5 +1,26 @@
 [
   {
+    "id": "5b24f8b2-8217-bb78-88a1-bd67bb016db8",
+    "ts": "2026-12-23T20:57:06.111Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "a081cbed-7f2f-d1be-b5cb-9bcca53fa136",
+    "ts": "2026-12-23T20:56:59.894Z",
+    "ch": "influencefranco",
+    "artists": "Bel and Quinn",
+    "title": "Hommage"
+  },
+  {
+    "id": "44157bbb-76bb-2c8a-a52e-e8d0ec7441a1",
+    "ts": "2026-12-23T20:56:51.590Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "1990 (1990)"
+  },
+  {
     "id": "5498b876-17a5-6398-6f02-4dc48240633a",
     "ts": "2026-12-23T20:54:11.946Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dee End",
     "title": "Star 2 Quoi"
-  },
-  {
-    "id": "f0429549-3932-9443-20d2-2508ad5fc0d9",
-    "ts": "2026-12-23T02:04:19.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "bde1c375-ef23-a443-a397-fa8f73d6ba11",
-    "ts": "2026-12-23T02:03:38.025Z",
-    "ch": "influencefranco",
-    "artists": "Sheenah Ko",
-    "title": "Ralentir"
-  },
-  {
-    "id": "b85cd82a-6ac0-bd0c-a0a6-bdb10f577c26",
-    "ts": "2026-12-23T02:00:43.610Z",
-    "ch": "influencefranco",
-    "artists": "Alexandre Desilets",
-    "title": "Down de nos high"
   }
 ]
