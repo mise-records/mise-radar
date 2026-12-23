@@ -1,5 +1,26 @@
 [
   {
+    "id": "213d8ec1-51b0-0978-ad49-83ca3da44992",
+    "ts": "2026-12-23T20:47:55.423Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "3450bcd7-c362-6f79-ea7a-ce70d1a144a8",
+    "ts": "2026-12-23T20:47:35.569Z",
+    "ch": "attitudefranco",
+    "artists": "Signee florence",
+    "title": "Donne-moi"
+  },
+  {
+    "id": "c3bd2845-9189-65ce-4c43-ae427a083438",
+    "ts": "2026-12-23T20:46:20.827Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
     "id": "c46f3ed8-4f3e-affc-d0c1-622fc66bcbd7",
     "ts": "2026-12-23T20:43:45.348Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant XLV (1974)"
-  },
-  {
-    "id": "844de244-6c51-0df6-d897-0979bbe8ffdd",
-    "ts": "2026-12-23T01:47:21.427Z",
-    "ch": "influencefranco",
-    "artists": "Phono",
-    "title": "Point De Mire (feat. Joly)"
-  },
-  {
-    "id": "8c14b831-4b10-678f-3589-a8a48e11ffdd",
-    "ts": "2026-12-23T01:45:50.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "68449af6-9644-5746-5827-2e040098249c",
-    "ts": "2026-12-23T01:44:33.912Z",
-    "ch": "influencefranco",
-    "artists": "Queen Ka",
-    "title": "Ce soir (Poeme d'Helene Monette)"
   }
 ]
