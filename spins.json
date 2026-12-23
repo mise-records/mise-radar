@@ -1,5 +1,40 @@
 [
   {
+    "id": "2738ee38-7333-22ec-633e-007f680ed28e",
+    "ts": "2026-12-23T05:13:52.998Z",
+    "ch": "influencefranco",
+    "artists": "Hurch",
+    "title": "Balloon"
+  },
+  {
+    "id": "dcc8165a-9edb-510f-c264-825a4dede9cf",
+    "ts": "2026-12-23T05:13:39.041Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "c7617e73-6995-7c60-1bc7-b709ec234236",
+    "ts": "2026-12-23T05:11:56.291Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc' Serge & Anonymus",
+    "title": "Redoubler"
+  },
+  {
+    "id": "c4fb65c0-13fb-e070-480e-f47b37182c8a",
+    "ts": "2026-12-23T05:10:36.265Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "386e08df-8ffd-40bf-4927-d0b5bf0f2e9f",
+    "ts": "2026-12-23T05:10:21.686Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Valentina"
+  },
+  {
     "id": "3b90a8fd-875d-80f8-a46b-70cd04007be5",
     "ts": "2026-12-23T05:10:04.279Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Encore Malade",
     "title": "Claudia"
-  },
-  {
-    "id": "05f52de8-7b61-eb92-98b9-a8b73175c4d1",
-    "ts": "2026-12-22T09:45:32.355Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "114a90a5-11f4-cae2-537b-3879326e1f99",
-    "ts": "2026-12-22T09:44:43.877Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "59cb8966-17e1-f00a-2058-131b0406f0a8",
-    "ts": "2026-12-22T09:42:55.230Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "43538f25-e966-5b8b-3615-bfc93ff2e635",
-    "ts": "2026-12-22T09:42:04.921Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "f75667e7-c791-792d-94f7-ef8bf729a902",
-    "ts": "2026-12-22T09:41:13.448Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "L'amour du jour (2007)"
   }
 ]
