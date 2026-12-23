@@ -1,5 +1,47 @@
 [
   {
+    "id": "30f0f206-862a-792f-6630-a7cea53b7f81",
+    "ts": "2026-12-23T06:10:14.933Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Cacher l'hiver"
+  },
+  {
+    "id": "e8be033b-f26f-f2a6-af9e-33da445bbfa0",
+    "ts": "2026-12-23T06:09:52.028Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
+    "id": "815ecac8-920c-4e03-1c4c-e8d48ceeeb32",
+    "ts": "2026-12-23T06:09:10.880Z",
+    "ch": "attitudefranco",
+    "artists": "AutChose",
+    "title": "Le freak de Montreal (1975)"
+  },
+  {
+    "id": "ab048b95-8e83-2222-5598-9597397f163b",
+    "ts": "2026-12-23T06:07:31.767Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "ce696472-559b-3edf-03e9-60b6435b5c91",
+    "ts": "2026-12-23T06:06:58.992Z",
+    "ch": "influencefranco",
+    "artists": "PETiTOM",
+    "title": "Pas sans toi"
+  },
+  {
+    "id": "70d1ce20-63d4-2bd6-64b2-e89eea9d7101",
+    "ts": "2026-12-23T06:05:46.346Z",
+    "ch": "attitudefranco",
+    "artists": "Nick Neo",
+    "title": "Astrale"
+  },
+  {
     "id": "9fe6b6e5-d79b-2d15-9e8a-79ed5e8edb8e",
     "ts": "2026-12-23T06:04:04.233Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Quand j'aime une fois...(1990)"
-  },
-  {
-    "id": "60f8dcdd-39c4-3190-2166-8c50151c1607",
-    "ts": "2026-12-22T10:45:19.032Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Képinski",
-    "title": "Graal"
-  },
-  {
-    "id": "ba27f4d3-8df5-92fd-10e2-7bd81fae3a27",
-    "ts": "2026-12-22T10:43:50.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Air, Francoise Hardy",
-    "title": "Jeanne (1998)"
-  },
-  {
-    "id": "5c2da4e2-3b3a-d9aa-32c4-90a80f2feea1",
-    "ts": "2026-12-22T10:43:50.517Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "1fa3ddad-0884-b32c-ce08-905025c79ce4",
-    "ts": "2026-12-22T10:41:52.819Z",
-    "ch": "influencefranco",
-    "artists": "Joé Dwèt Filé & Burna Boy",
-    "title": "4 Kampé II"
-  },
-  {
-    "id": "b2717055-f7c8-0b20-431e-6fe1a81f5ef3",
-    "ts": "2026-12-22T10:40:19.037Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "d56c464f-cfeb-8414-b021-b0aa868632e2",
-    "ts": "2026-12-22T10:40:07.487Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
