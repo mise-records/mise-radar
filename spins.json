@@ -1,5 +1,33 @@
 [
   {
+    "id": "52486fbc-ef8c-c07d-b3b2-33e38f293e7e",
+    "ts": "2026-12-23T05:29:45.861Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
+    "id": "ddd07530-9801-b6e2-12c6-1c6f2d07c241",
+    "ts": "2026-12-23T05:28:17.661Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Grand champion (2006)"
+  },
+  {
+    "id": "8568c34f-26f9-8b0d-1e55-09058660c0ba",
+    "ts": "2026-12-23T05:27:12.808Z",
+    "ch": "influencefranco",
+    "artists": "Lamar, Lito",
+    "title": "Fantaisie"
+  },
+  {
+    "id": "5f843811-38be-4cca-6de5-4640e7104d90",
+    "ts": "2026-12-23T05:27:02.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "b421ae4b-eeae-1c1c-e75c-cf41f47a6ecd",
     "ts": "2026-12-23T05:25:37.755Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "8b5106df-9cbb-7739-fd78-424b8676fdf1",
-    "ts": "2026-12-22T10:02:18.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "0bf0f632-ef43-e42d-7aed-f4427a407d1e",
-    "ts": "2026-12-22T09:59:45.103Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "SEPTEMBRE"
-  },
-  {
-    "id": "9653b163-e5d8-abeb-916b-47cd5aac9c51",
-    "ts": "2026-12-22T09:59:02.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "dd2ee9de-0597-1461-e476-839b8561e3a4",
-    "ts": "2026-12-22T09:58:46.609Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Sans visage"
   }
 ]
