@@ -1,5 +1,47 @@
 [
   {
+    "id": "aecd3400-e85a-b6f2-2ccd-c105505195ac",
+    "ts": "2026-12-23T15:14:40.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "7e1124e9-7ea6-2a94-6b6b-d485a4c7d81a",
+    "ts": "2026-12-23T15:14:10.919Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "a585286c-725d-57c3-c20b-66021e8e3da3",
+    "ts": "2026-12-23T15:13:53.542Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "d041c3d7-94a3-4546-d344-fd6835edb120",
+    "ts": "2026-12-23T15:11:48.230Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "d0b63b58-f1ac-6d41-c20c-ce6662340278",
+    "ts": "2026-12-23T15:10:18.179Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
+    "id": "9cc51d9e-8a20-e070-9854-da5f9ef8d49d",
+    "ts": "2026-12-23T15:09:26.544Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "fa7d0876-b378-bcf2-a74b-6c327c2749ae",
     "ts": "2026-12-23T15:07:22.371Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Cauchemar (1973)"
-  },
-  {
-    "id": "c8a9344f-cb5d-f27b-c82e-1b327a61f754",
-    "ts": "2026-12-22T19:31:45.856Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "10670de9-c932-dcf5-c58b-3eb2d88dfc14",
-    "ts": "2026-12-22T19:29:11.310Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "b5a45703-5a39-652a-3ed6-f6590d7f9f89",
-    "ts": "2026-12-22T19:28:34.773Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "65b590f9-80c2-5769-5ed8-217094d2642c",
-    "ts": "2026-12-22T19:28:08.455Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "0c18fa3b-9cb3-e8d2-da85-b307c6b84b78",
-    "ts": "2026-12-22T19:25:52.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "5873f6e8-4194-fb4b-23a9-dc34eadcb302",
-    "ts": "2026-12-22T19:25:01.846Z",
-    "ch": "attitudefranco",
-    "artists": "Alphonse Bisaillon",
-    "title": "l'avenir et moi"
   }
 ]
