@@ -1,5 +1,33 @@
 [
   {
+    "id": "1e7c9319-2707-bb2c-0b43-1a4cb96acc6d",
+    "ts": "2026-12-23T08:13:16.876Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "cfde703c-a4b2-bd68-a85b-c9e0e1a3a80d",
+    "ts": "2026-12-23T08:11:16.896Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "b1bbb433-6eeb-4e13-38b6-6acfb42b0ced",
+    "ts": "2026-12-23T08:10:40.301Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine Marin, Komedza & Ryan Payne",
+    "title": "Elegie"
+  },
+  {
+    "id": "a44c6b17-1d41-0ca4-400b-127c66598e4a",
+    "ts": "2026-12-23T08:10:32.838Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
     "id": "7041dab1-6230-a356-dc19-7405fbb8b120",
     "ts": "2026-12-23T08:07:54.813Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Nawicha",
     "title": "xoxo"
-  },
-  {
-    "id": "5106e0dc-1848-1b5e-a4f8-da262d8bda73",
-    "ts": "2026-12-22T12:45:16.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "3afe6397-e94e-638c-4627-71ddbf44cf79",
-    "ts": "2026-12-22T12:44:23.315Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "8a4ab20a-235e-3d4a-2c02-2bb132678259",
-    "ts": "2026-12-22T12:42:51.562Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "c451e6d4-e81b-dcab-8b7e-26eba2e1d31b",
-    "ts": "2026-12-22T12:42:18.341Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
   }
 ]
