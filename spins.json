@@ -1,5 +1,33 @@
 [
   {
+    "id": "489a8947-ba1d-d013-e9fa-86f7a19a8d40",
+    "ts": "2026-12-24T21:11:52.333Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "6aa6c75e-8bd9-5950-4f93-e1322905eda4",
+    "ts": "2026-12-24T21:11:20.030Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
+    "id": "fd2107a7-ca7e-8f68-3292-57ca8a1bd1ae",
+    "ts": "2026-12-24T21:09:39.347Z",
+    "ch": "influencefranco",
+    "artists": "Yseult",
+    "title": "Corps"
+  },
+  {
+    "id": "3e4258ad-46c0-1a5e-2f52-cd9b5020094b",
+    "ts": "2026-12-24T21:09:22.315Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
     "id": "aeb29481-7aca-a211-e588-a0498583fa30",
     "ts": "2026-12-24T21:06:28.954Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "b53924cb-3fce-fbab-d905-54559890ed69",
-    "ts": "2026-12-24T02:33:18.110Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "2c8707c1-09b5-d19d-92e7-f80bb30b3173",
-    "ts": "2026-12-24T02:32:51.282Z",
-    "ch": "attitudefranco",
-    "artists": "Diamond Day",
-    "title": "Quitter La Pièce"
-  },
-  {
-    "id": "65b4acbc-366d-5eca-952f-d8415a10dc32",
-    "ts": "2026-12-24T02:32:44.692Z",
-    "ch": "influencefranco",
-    "artists": "Sarah Justine",
-    "title": "Blanc et noir"
-  },
-  {
-    "id": "6257aa4c-3791-edc1-53b6-28e7c5824e76",
-    "ts": "2026-12-24T02:29:53.087Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Premonition"
   }
 ]
