@@ -1,5 +1,26 @@
 [
   {
+    "id": "87f39e6c-3267-1c9f-f647-e2306a44d9f5",
+    "ts": "2026-12-24T03:52:32.792Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "7a482b48-c8c0-eb06-570c-e5ce0542648a",
+    "ts": "2026-12-24T03:51:59.503Z",
+    "ch": "attitudefranco",
+    "artists": "SAUF",
+    "title": "Porte à porte"
+  },
+  {
+    "id": "3ceba378-54ce-070f-c3a8-f2008d23e9cf",
+    "ts": "2026-12-24T03:51:55.977Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Premiere Ministre"
+  },
+  {
     "id": "d82ab1d0-d6fa-8074-55e1-3c7d03be2cd5",
     "ts": "2026-12-24T03:48:48.052Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emma Lepine",
     "title": "Dechire mes pages"
-  },
-  {
-    "id": "ced99dc8-4535-757a-162b-3ff6b20408d1",
-    "ts": "2026-12-23T09:15:24.782Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "deeadd7d-5cb0-2a1d-4058-f8676eda4d00",
-    "ts": "2026-12-23T09:14:45.579Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "edb35b03-50cc-30b6-5a2e-4670b5c2ef64",
-    "ts": "2026-12-23T09:12:32.513Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Le pyromane (2010)"
   }
 ]
