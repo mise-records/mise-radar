@@ -1,5 +1,47 @@
 [
   {
+    "id": "d608bc3e-e1d1-9cee-f475-0852befb4ddc",
+    "ts": "2026-12-24T22:08:43.064Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
+    "id": "93932e0c-9f2e-c238-72b5-7623126b4565",
+    "ts": "2026-12-24T22:08:24.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "453e79b8-27b4-147f-7078-d4f13b20f71a",
+    "ts": "2026-12-24T22:06:20.525Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "efde9acc-c4a5-74a1-80cf-836af6727df6",
+    "ts": "2026-12-24T22:06:13.294Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "Je ne crois plus au karma"
+  },
+  {
+    "id": "8665bc66-3f54-f8b6-2894-4ac810624ebd",
+    "ts": "2026-12-24T22:05:26.753Z",
+    "ch": "lestubesfranco",
+    "artists": "Alexandre Poulin",
+    "title": "Comme des enfants en cavale"
+  },
+  {
+    "id": "a183e0d2-ea2c-61ea-e954-ec558c778673",
+    "ts": "2026-12-24T22:05:04.812Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "29677f1d-edb4-a9b1-b1f6-e3b468f7f5e5",
     "ts": "2026-12-24T22:03:22.289Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jimmy Hunt",
     "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "60cf0171-cefa-9a9d-689f-eda262dcf50a",
-    "ts": "2026-12-24T03:37:56.055Z",
-    "ch": "influencefranco",
-    "artists": "Irdens Exantus",
-    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
-  },
-  {
-    "id": "e1de2e55-fb1f-4fb9-4624-07d68144d577",
-    "ts": "2026-12-24T03:36:03.531Z",
-    "ch": "attitudefranco",
-    "artists": "Duu",
-    "title": "Aline"
-  },
-  {
-    "id": "35e5039c-7b61-e84a-81ba-782dff19fca6",
-    "ts": "2026-12-24T03:34:59.705Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Toujours au club"
-  },
-  {
-    "id": "130970ba-0f5f-2cd5-34fa-7e45781e2157",
-    "ts": "2026-12-24T03:34:58.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "8fa67ada-a5ab-bef3-0629-bb5e5bd882e9",
-    "ts": "2026-12-24T03:31:52.698Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Chantal Toupin",
-    "title": "Cette melodie (2005)"
-  },
-  {
-    "id": "eaee8347-ee40-9397-6e3b-1c061d4e8413",
-    "ts": "2026-12-24T03:31:36.653Z",
-    "ch": "attitudefranco",
-    "artists": "El Motor",
-    "title": "Dea del sesso"
   }
 ]
