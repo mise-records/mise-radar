@@ -1,5 +1,26 @@
 [
   {
+    "id": "ecd9bd19-b2c3-a057-a23d-3f3fb0408186",
+    "ts": "2026-12-24T20:01:29.772Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "f25ab30b-a586-5618-e65e-11bc06ed4600",
+    "ts": "2026-12-24T20:00:38.552Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "cb0bc8f5-2ea6-8ade-6e66-301f50d64b0f",
+    "ts": "2026-12-24T20:00:22.596Z",
+    "ch": "influencefranco",
+    "artists": "Mylene Farmer",
+    "title": "L'Instant X (1995)"
+  },
+  {
     "id": "75312af7-1d9e-dd9f-f9f1-ce3a14f8f0f8",
     "ts": "2026-12-24T19:58:06.956Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "f3ee7dd7-fa55-1ab4-c31c-1f7b50720b19",
-    "ts": "2026-12-24T01:24:19.155Z",
-    "ch": "influencefranco",
-    "artists": "Marjolaine Morasse",
-    "title": "Courir"
-  },
-  {
-    "id": "411d2873-7b8c-0cdb-4bec-be6cfdd00019",
-    "ts": "2026-12-24T01:23:00.073Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Requiem Pour Un Con"
-  },
-  {
-    "id": "3ecf3a0a-df4b-a2be-c248-aec949357333",
-    "ts": "2026-12-24T01:22:16.669Z",
-    "ch": "attitudefranco",
-    "artists": "Valence, Ariane Roy",
-    "title": "Charlie"
   }
 ]
