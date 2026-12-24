@@ -1,5 +1,26 @@
 [
   {
+    "id": "319c8631-8f8c-046d-564a-3b706566df7c",
+    "ts": "2026-12-24T00:52:39.794Z",
+    "ch": "influencefranco",
+    "artists": "En Stereo",
+    "title": "Clair-obscur"
+  },
+  {
+    "id": "f6c4fcd7-e0c9-3d36-fcb7-9fad55b2a611",
+    "ts": "2026-12-24T00:52:33.367Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "d050a26a-6fef-5138-fa9d-cf3eb00ea03a",
+    "ts": "2026-12-24T00:51:25.460Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Merci Ben!"
+  },
+  {
     "id": "28f681f0-1b9e-59b2-3931-6ce57c1f92d0",
     "ts": "2026-12-24T00:49:48.219Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Cacher l'hiver"
-  },
-  {
-    "id": "e8be033b-f26f-f2a6-af9e-33da445bbfa0",
-    "ts": "2026-12-23T06:09:52.028Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "815ecac8-920c-4e03-1c4c-e8d48ceeeb32",
-    "ts": "2026-12-23T06:09:10.880Z",
-    "ch": "attitudefranco",
-    "artists": "AutChose",
-    "title": "Le freak de Montreal (1975)"
-  },
-  {
-    "id": "ab048b95-8e83-2222-5598-9597397f163b",
-    "ts": "2026-12-23T06:07:31.767Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
   }
 ]
