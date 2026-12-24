@@ -1,5 +1,33 @@
 [
   {
+    "id": "8b6e8ac3-33d1-b2da-ef03-331f84df29f6",
+    "ts": "2026-12-24T11:37:31.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
+    "id": "dcab5dad-9c76-2138-ac27-09cef404f820",
+    "ts": "2026-12-24T11:36:44.316Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Entre Noel et le jour de l'an"
+  },
+  {
+    "id": "a1de75ae-e3a0-6899-71be-efb77e0cb4ed",
+    "ts": "2026-12-24T11:36:18.172Z",
+    "ch": "influencefranco",
+    "artists": "Naomi, Marie-Mai",
+    "title": "Pleurer sur le dancefloor"
+  },
+  {
+    "id": "15175984-2ef6-ea0b-34d2-d33a5e8a0abd",
+    "ts": "2026-12-24T11:33:59.623Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "On es ne nu"
+  },
+  {
     "id": "e9257d44-fbb2-c6a8-d36b-6fe4f35dcc96",
     "ts": "2026-12-24T11:32:54.394Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Notre Dame",
     "title": "Lentement (1993)"
-  },
-  {
-    "id": "862a8e31-a29b-b6de-62a8-83b842860a18",
-    "ts": "2026-12-23T17:04:18.010Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "59cee37e-7486-67ec-4a6a-6d46dec264a3",
-    "ts": "2026-12-23T17:03:05.563Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Nayra",
-    "title": "Tit'souite"
-  },
-  {
-    "id": "7fd497bd-ea61-9601-7ee5-11727f44d822",
-    "ts": "2026-12-23T17:00:30.399Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "ccda4b4d-170b-3792-3904-be0f5e91be37",
-    "ts": "2026-12-23T17:00:05.321Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
   }
 ]
