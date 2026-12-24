@@ -1,5 +1,33 @@
 [
   {
+    "id": "bbda83f5-91f1-0eb5-caee-ba485adb5d1f",
+    "ts": "2026-12-24T09:03:45.568Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "c3703d4e-8d12-f5a7-5014-359a74e035a1",
+    "ts": "2026-12-24T09:02:41.069Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "3662f8d0-2237-5083-0705-26a41206a5a5",
+    "ts": "2026-12-24T09:02:29.725Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "ee979178-4f91-19f6-7ff7-9cbe19660594",
+    "ts": "2026-12-24T09:02:19.563Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
     "id": "74fa4332-03da-36bb-4906-6dac8b843be6",
     "ts": "2026-12-24T08:59:27.517Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Theo Feels & Mayfly",
     "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "09bf8142-f267-738f-4919-2668430cbee3",
-    "ts": "2026-12-23T14:24:29.635Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "dd6bac88-2c65-cc42-22d8-34e0bff0e530",
-    "ts": "2026-12-23T14:24:20.808Z",
-    "ch": "attitudefranco",
-    "artists": "Erika Hagen",
-    "title": "Anita"
-  },
-  {
-    "id": "cc134336-19f9-b85d-501a-bfaf134ece8b",
-    "ts": "2026-12-23T14:23:18.147Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Je sais, je sais (1990)"
-  },
-  {
-    "id": "093c4b55-fe63-9ec2-19b4-058eb1bcdddf",
-    "ts": "2026-12-23T14:21:22.906Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
   }
 ]
