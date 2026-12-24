@@ -1,5 +1,47 @@
 [
   {
+    "id": "e3377ef5-5d91-fce3-aab9-9cb461aa43db",
+    "ts": "2026-12-24T13:49:43.382Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "49c8f8b1-77d9-a79b-cff0-3a574e579bd9",
+    "ts": "2026-12-24T13:49:27.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "42c900f8-f6b9-f53f-b682-0b1346820050",
+    "ts": "2026-12-24T13:48:25.003Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "cd431c01-d54f-d5aa-a6d2-97762654df07",
+    "ts": "2026-12-24T13:46:29.454Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Depuis Marseille"
+  },
+  {
+    "id": "70318692-67d8-387c-3dd8-3297b193103c",
+    "ts": "2026-12-24T13:45:45.057Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "902363b4-c46e-94a0-e75a-6f193e9f64da",
+    "ts": "2026-12-24T13:44:43.258Z",
+    "ch": "lestubesfranco",
+    "artists": "La Nouvelle Frontiere",
+    "title": "Pacification (1970)"
+  },
+  {
     "id": "63fdf565-2902-5ee3-0030-22ed999a1ea7",
     "ts": "2026-12-24T13:43:40.148Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Mon Joe (1978)"
-  },
-  {
-    "id": "5ba7b6f3-859b-2ac3-bd37-cc53a110851a",
-    "ts": "2026-12-23T19:15:32.183Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "4813fb6f-229a-6a0a-5d6d-23c212b50b51",
-    "ts": "2026-12-23T19:14:49.184Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "0a66dd99-b57c-765b-7194-3542303cdcfe",
-    "ts": "2026-12-23T19:13:03.621Z",
-    "ch": "lestubesfranco",
-    "artists": "Simon Boudreau",
-    "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "ca0b2f05-db86-e53e-69f5-d55423927ec3",
-    "ts": "2026-12-23T19:11:58.628Z",
-    "ch": "attitudefranco",
-    "artists": "Tremblay",
-    "title": "Aime/Pardonne (2014)"
-  },
-  {
-    "id": "dbe3e914-e742-b437-bc46-d46607248964",
-    "ts": "2026-12-23T19:11:04.095Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "98bd0f39-f708-4c4b-abee-73fd280cbeb3",
-    "ts": "2026-12-23T19:08:58.550Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Destin (1995)"
   }
 ]
