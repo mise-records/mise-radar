@@ -1,5 +1,47 @@
 [
   {
+    "id": "1adbcb06-9b72-d407-a8e2-356fd40e7099",
+    "ts": "2026-12-24T17:19:25.174Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Y'a des matins (1990)"
+  },
+  {
+    "id": "75f25ffd-e6a8-4061-623e-ab70482df172",
+    "ts": "2026-12-24T17:18:10.589Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "cc4a6b17-02a4-5d5f-1a88-5cba75d6ed1f",
+    "ts": "2026-12-24T17:17:06.280Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "82db17b1-ce9b-7668-ef3d-2e8e38e35ad4",
+    "ts": "2026-12-24T17:15:10.625Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "b8403d4d-a9df-bf78-a337-d328cbc547cd",
+    "ts": "2026-12-24T17:14:09.839Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
+    "id": "5b715b74-1062-bec4-7f2b-00a14dd48365",
+    "ts": "2026-12-24T17:13:43.673Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
     "id": "bd8b4d31-01ce-82c9-9c17-45ffb248463a",
     "ts": "2026-12-24T17:12:09.240Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Lavoie",
     "title": "Tension attention (1984)"
-  },
-  {
-    "id": "14d9d126-ddcd-0968-778d-bd4b3a7d5ca8",
-    "ts": "2026-12-23T22:41:08.649Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "ec7ea174-26d7-dcd5-02b5-d9e8079e0d67",
-    "ts": "2026-12-23T22:41:00.132Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Noel dans ton lit"
-  },
-  {
-    "id": "52aa8202-2719-0117-e06f-d40feb3178b9",
-    "ts": "2026-12-23T22:39:37.705Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Sauvez Mon Ame (1990)"
-  },
-  {
-    "id": "d2f1cdf5-199b-5b28-a28e-222589ef1709",
-    "ts": "2026-12-23T22:38:19.491Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Plattsburgh Drive-In Blues (1969)"
-  },
-  {
-    "id": "829534b9-f7f6-de60-8af6-bf2dbc1354fc",
-    "ts": "2026-12-23T22:38:01.498Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "cdf9c751-3007-be93-f843-292f1b31a2f7",
-    "ts": "2026-12-23T22:35:56.503Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
