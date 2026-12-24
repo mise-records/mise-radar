@@ -1,5 +1,40 @@
 [
   {
+    "id": "155cbd9f-fe66-e371-50e4-d88df4283819",
+    "ts": "2026-12-24T22:33:07.889Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Noel"
+  },
+  {
+    "id": "9392d3f2-3dff-51af-47f8-1e0354fa97c4",
+    "ts": "2026-12-24T22:32:21.149Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "8841327d-19b3-22b5-e0b4-39bfb0453a6d",
+    "ts": "2026-12-24T22:31:15.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "7fa334b9-6555-27c6-532a-7d70b7272386",
+    "ts": "2026-12-24T22:30:21.953Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "089c2ebe-9930-ab06-f654-edfd6ee17766",
+    "ts": "2026-12-24T22:29:07.343Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "2034ebee-6a53-c64e-be47-6d59d0cde750",
     "ts": "2026-12-24T22:27:53.375Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "SP",
     "title": "Douce Violence ( Feat. Komo Et Sos)"
-  },
-  {
-    "id": "bc96b61d-131f-9bfe-1009-fb4cf973f292",
-    "ts": "2026-12-24T04:04:01.335Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Un jour dans notre vie (1993)"
-  },
-  {
-    "id": "a57dc928-73f5-3baf-feab-d7f01d7164df",
-    "ts": "2026-12-24T04:03:15.729Z",
-    "ch": "attitudefranco",
-    "artists": "Amylie",
-    "title": "À quoi bon"
-  },
-  {
-    "id": "ff855b95-9749-134d-abad-88ecd7e619f4",
-    "ts": "2026-12-24T04:01:32.248Z",
-    "ch": "influencefranco",
-    "artists": "gardY furY",
-    "title": "L'EGO"
-  },
-  {
-    "id": "1be3631e-802d-faa0-33fa-18e9f9706099",
-    "ts": "2026-12-24T03:59:52.632Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "a06d313a-624c-4d88-3e19-1040b76269e3",
-    "ts": "2026-12-24T03:59:44.706Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
   }
 ]
