@@ -1,5 +1,26 @@
 [
   {
+    "id": "29ae5263-03b3-1511-30af-78bc581686d1",
+    "ts": "2026-12-24T04:27:09.678Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "f048faa4-4043-0e7f-0715-d5dfb59be5f9",
+    "ts": "2026-12-24T04:26:08.008Z",
+    "ch": "attitudefranco",
+    "artists": "Enomis",
+    "title": "Insomniaque (feat. Shema)"
+  },
+  {
+    "id": "69730cc3-ae51-09ca-7090-2b36e9fd31d5",
+    "ts": "2026-12-24T04:26:03.093Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Breastfeeders",
+    "title": "Amoureux solitaires (2004)"
+  },
+  {
     "id": "fb236488-6481-ff2d-fc98-4ffe4f8a2082",
     "ts": "2026-12-24T04:24:14.612Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Futon Zebre",
     "title": "La Raison"
-  },
-  {
-    "id": "871442c7-159d-a628-a41c-71fd62ca8ab9",
-    "ts": "2026-12-23T09:48:55.851Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Ailleurs ou ici (2011)"
-  },
-  {
-    "id": "bf08952a-6098-10ca-6d8c-64dba89b7968",
-    "ts": "2026-12-23T09:46:50.264Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Beauregard",
-    "title": "De pluie et de cendres"
-  },
-  {
-    "id": "3a732641-d2dd-bd70-8765-f4d3d5fedd67",
-    "ts": "2026-12-23T09:46:01.685Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
   }
 ]
