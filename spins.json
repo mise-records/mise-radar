@@ -1,5 +1,26 @@
 [
   {
+    "id": "df9c6d30-16af-3d59-1efa-5824fbc7ec84",
+    "ts": "2026-12-24T17:52:12.408Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "48b6cb4f-b5ed-52bd-f731-7032417d0e4f",
+    "ts": "2026-12-24T17:51:46.796Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "968fb2e6-756c-e80d-e5b3-1a1ed343b1f8",
+    "ts": "2026-12-24T17:51:46.191Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Hometown"
+  },
+  {
     "id": "078e4928-189e-bb91-f200-3a31d829c285",
     "ts": "2026-12-24T17:49:07.943Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "93f967eb-a854-2b55-af3d-39a11bb4877f",
-    "ts": "2026-12-23T23:14:18.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "47c474e0-9683-46ce-e034-50230663b328",
-    "ts": "2026-12-23T23:13:26.207Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "1acd54a7-8d43-24ce-6273-1ddf498725c7",
-    "ts": "2026-12-23T23:13:22.629Z",
-    "ch": "attitudefranco",
-    "artists": "Elegie",
-    "title": "Promesse"
   }
 ]
