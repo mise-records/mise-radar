@@ -1,5 +1,26 @@
 [
   {
+    "id": "24b8a9b5-8c05-6b9f-712b-a6c384af3f38",
+    "ts": "2026-12-24T22:47:58.505Z",
+    "ch": "influencefranco",
+    "artists": "Tabi Yosha",
+    "title": "Vampire"
+  },
+  {
+    "id": "e92639a9-fb0c-b587-7d9e-6540e8432141",
+    "ts": "2026-12-24T22:45:57.356Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Quand revient Noel"
+  },
+  {
+    "id": "b1c0f2e9-1da5-c6f7-fbce-12f8daf4d826",
+    "ts": "2026-12-24T22:45:26.152Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
     "id": "a9e6d9e0-f436-05b5-d80c-1696b0edefd4",
     "ts": "2026-12-24T22:44:55.925Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "3f5364f9-3410-7f65-3304-db09782f80d3",
-    "ts": "2026-12-24T04:18:18.295Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbe",
-    "title": "Deserteur"
-  },
-  {
-    "id": "575b8dce-b3ac-1915-0f31-2671d4c4dec4",
-    "ts": "2026-12-24T04:18:04.083Z",
-    "ch": "influencefranco",
-    "artists": "Jamcrew",
-    "title": "Kraken"
-  },
-  {
-    "id": "220a7d21-1370-7489-4df1-0a0baae82d7b",
-    "ts": "2026-12-24T04:15:31.215Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
   }
 ]
