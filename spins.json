@@ -1,5 +1,47 @@
 [
   {
+    "id": "6de11c36-1b56-4489-7e84-b3c2ac3fae0c",
+    "ts": "2026-12-24T22:53:26.215Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "f2c23948-9fc7-dc68-072e-b84706fbe0c0",
+    "ts": "2026-12-24T22:53:13.649Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "08f25981-0ad4-6b68-3497-d95b108b0ff0",
+    "ts": "2026-12-24T22:52:37.448Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Montreal (1974)"
+  },
+  {
+    "id": "cd824a3a-30fd-849d-bf88-bf4ef8dee860",
+    "ts": "2026-12-24T22:50:33.162Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "D'ou je viens"
+  },
+  {
+    "id": "36a60f2e-7cfb-20b9-79b0-4217885cfd80",
+    "ts": "2026-12-24T22:49:38.933Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "bcfd7c78-7e0d-96f6-85a1-1cddf94f5100",
+    "ts": "2026-12-24T22:49:09.079Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
     "id": "24b8a9b5-8c05-6b9f-712b-a6c384af3f38",
     "ts": "2026-12-24T22:47:58.505Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Enomis",
     "title": "Insomniaque (feat. Shema)"
-  },
-  {
-    "id": "69730cc3-ae51-09ca-7090-2b36e9fd31d5",
-    "ts": "2026-12-24T04:26:03.093Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Breastfeeders",
-    "title": "Amoureux solitaires (2004)"
-  },
-  {
-    "id": "fb236488-6481-ff2d-fc98-4ffe4f8a2082",
-    "ts": "2026-12-24T04:24:14.612Z",
-    "ch": "influencefranco",
-    "artists": "Keny Arkana",
-    "title": "Quelque chose de pur"
-  },
-  {
-    "id": "4cc51387-be7a-7f12-cbf8-ae65c941609a",
-    "ts": "2026-12-24T04:23:02.919Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "45a4bf68-2f69-9812-4c3e-89fc9468be64",
-    "ts": "2026-12-24T04:21:17.890Z",
-    "ch": "attitudefranco",
-    "artists": "Johny Couteau",
-    "title": "Autoparc 74"
-  },
-  {
-    "id": "c857c933-92a3-1784-fff3-5194a4f27289",
-    "ts": "2026-12-24T04:21:10.382Z",
-    "ch": "influencefranco",
-    "artists": "LE_MIND & Sins '99",
-    "title": "Chapitre"
-  },
-  {
-    "id": "3bf59e5b-927b-108d-bb2f-da4ebf15464a",
-    "ts": "2026-12-24T04:20:00.248Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
