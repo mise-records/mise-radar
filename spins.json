@@ -1,5 +1,54 @@
 [
   {
+    "id": "24fa69c3-7819-90da-86bb-b50eaa63b178",
+    "ts": "2026-12-24T05:04:49.592Z",
+    "ch": "influencefranco",
+    "artists": "Rebecca Jean",
+    "title": "Zetwal k ap file (Les Etoiles Filante en Creole)"
+  },
+  {
+    "id": "f9f64a98-b76f-31b7-13d0-88801a7d2afa",
+    "ts": "2026-12-24T05:04:05.963Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "d73dd2e8-6f54-bc10-ef8b-1dc294cad777",
+    "ts": "2026-12-24T05:03:05.005Z",
+    "ch": "attitudefranco",
+    "artists": "Alantar",
+    "title": "Velours vulgaire"
+  },
+  {
+    "id": "2fd48be9-3adb-263a-2ee9-5dd9f446a0f6",
+    "ts": "2026-12-24T05:02:44.848Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "91dfec6c-2e73-f862-5061-9fa982885d7c",
+    "ts": "2026-12-24T05:00:03.500Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Camion",
+    "title": "Gros buck"
+  },
+  {
+    "id": "1dd69a2c-27fd-7075-027d-3388b8e8fd11",
+    "ts": "2026-12-24T04:59:55.726Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "e2e55b41-fe00-a7a2-4146-2d1600d81695",
+    "ts": "2026-12-24T04:59:55.516Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
     "id": "9f193bb8-8e32-8b0c-1baf-1931bea34980",
     "ts": "2026-12-24T04:57:10.090Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "56K"
-  },
-  {
-    "id": "708e4641-3b14-50e3-2fab-389c99c46927",
-    "ts": "2026-12-23T10:26:04.671Z",
-    "ch": "attitudefranco",
-    "artists": "WD 40",
-    "title": "Tout pour le rock"
-  },
-  {
-    "id": "071d5662-581f-3fc4-46a2-ce30de8af796",
-    "ts": "2026-12-23T10:24:44.906Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "0f38a1fb-5c1e-9b07-984a-a393303e1ca2",
-    "ts": "2026-12-23T10:22:44.215Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "35a0e2f0-38cd-b304-4727-93d1a29332c5",
-    "ts": "2026-12-23T10:20:56.534Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "66dc605c-9250-4d2d-9a27-df5f8fc2d646",
-    "ts": "2026-12-23T10:20:18.957Z",
-    "ch": "influencefranco",
-    "artists": "Cath Darbouze et Rose Adam",
-    "title": "Soulagée"
-  },
-  {
-    "id": "84026b6a-1996-b4ac-e1fb-3edeb512b006",
-    "ts": "2026-12-23T10:18:41.757Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "edbb9706-2b8a-1e38-183d-022b74e96c4d",
-    "ts": "2026-12-23T10:17:34.680Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
   }
 ]
