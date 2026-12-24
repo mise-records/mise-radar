@@ -1,5 +1,26 @@
 [
   {
+    "id": "585cb09d-8ba0-9675-51fe-868ddcf8c6db",
+    "ts": "2026-12-24T02:02:43.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "383be570-12bd-6733-68ed-bc1118db6980",
+    "ts": "2026-12-24T02:01:09.031Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "D'amour ou d'amitie (1982)"
+  },
+  {
+    "id": "cc31b325-7328-04e3-13e2-2f5798031939",
+    "ts": "2026-12-24T02:00:22.310Z",
+    "ch": "attitudefranco",
+    "artists": "Statzz & Erika Rollin",
+    "title": "Cette nuit sans toi"
+  },
+  {
     "id": "7402542c-d531-1345-9366-83c00849c54a",
     "ts": "2026-12-24T01:58:27.302Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Huriel",
     "title": "Si on allait"
-  },
-  {
-    "id": "ccf9d37b-28ab-2675-042d-418b484c8941",
-    "ts": "2026-12-23T07:20:06.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "0887186c-f305-1e2c-1847-d9cae0621f90",
-    "ts": "2026-12-23T07:19:56.975Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "05c622f3-dd20-71fa-81d2-c46a687a5cf9",
-    "ts": "2026-12-23T07:16:41.928Z",
-    "ch": "influencefranco",
-    "artists": "Meryem Saci",
-    "title": "Les ailes"
   }
 ]
