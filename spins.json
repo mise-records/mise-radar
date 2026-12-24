@@ -1,5 +1,40 @@
 [
   {
+    "id": "6192782e-e20c-4146-6bf5-fc4c99c8f055",
+    "ts": "2026-12-24T23:13:43.983Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "2b932f00-847d-8fd1-8614-0d9d7e4d8fbc",
+    "ts": "2026-12-24T23:13:20.746Z",
+    "ch": "attitudefranco",
+    "artists": "Laurie",
+    "title": "Going Down (v.f.)"
+  },
+  {
+    "id": "42ffd084-c39f-c2e3-5b2e-6cefad908a5b",
+    "ts": "2026-12-24T23:12:28.221Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "932152a4-9ae5-5170-be95-17efdcb4107a",
+    "ts": "2026-12-24T23:10:17.673Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "cb0f1ef5-ddee-da08-b0fe-0b065c4f1690",
+    "ts": "2026-12-24T23:09:31.035Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Lafontaine",
+    "title": "Coeur de loup (1989)"
+  },
+  {
     "id": "8b10ac92-4da9-33ec-6546-5e5816f0dcec",
     "ts": "2026-12-24T23:08:06.317Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "AIME CRASH TOMBE",
     "title": "Corrina"
-  },
-  {
-    "id": "2b5d0ca4-0907-b229-875a-089f8666fb9a",
-    "ts": "2026-12-24T04:46:29.448Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "6951d588-844c-4124-5eab-bb86d18b76fc",
-    "ts": "2026-12-24T04:44:41.164Z",
-    "ch": "influencefranco",
-    "artists": "Izuku",
-    "title": "VIP"
-  },
-  {
-    "id": "ee1f3559-6260-192f-a7ba-def1b04945ec",
-    "ts": "2026-12-24T04:43:52.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "8fea71b2-abe4-71d8-bff8-220329794923",
-    "ts": "2026-12-24T04:43:18.912Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "a6162e50-e960-ee47-2d93-3768678ca797",
-    "ts": "2026-12-24T04:41:12.587Z",
-    "ch": "influencefranco",
-    "artists": "Lary Kidd",
-    "title": "P'tit cochon"
   }
 ]
