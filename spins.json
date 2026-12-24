@@ -1,5 +1,47 @@
 [
   {
+    "id": "6951d588-844c-4124-5eab-bb86d18b76fc",
+    "ts": "2026-12-24T04:44:41.164Z",
+    "ch": "influencefranco",
+    "artists": "Izuku",
+    "title": "VIP"
+  },
+  {
+    "id": "ee1f3559-6260-192f-a7ba-def1b04945ec",
+    "ts": "2026-12-24T04:43:52.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "8fea71b2-abe4-71d8-bff8-220329794923",
+    "ts": "2026-12-24T04:43:18.912Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "a6162e50-e960-ee47-2d93-3768678ca797",
+    "ts": "2026-12-24T04:41:12.587Z",
+    "ch": "influencefranco",
+    "artists": "Lary Kidd",
+    "title": "P'tit cochon"
+  },
+  {
+    "id": "eeb305e7-8218-5b14-5c4d-6f3c6586d5a0",
+    "ts": "2026-12-24T04:40:48.242Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "9055988e-ba9f-3c2a-8f40-8664e459740d",
+    "ts": "2026-12-24T04:39:55.570Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "L'amour ici"
+  },
+  {
     "id": "84fbbb55-331d-cf69-2c15-ddd507fa27b6",
     "ts": "2026-12-24T04:38:40.299Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Catherine Lara",
     "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "4d32fb68-bdd7-bc51-7cc0-88174961e184",
-    "ts": "2026-12-23T10:04:08.680Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "300dc898-38e3-dc47-f0d2-3ad2bdc75d2b",
-    "ts": "2026-12-23T10:03:10.684Z",
-    "ch": "influencefranco",
-    "artists": "Caracol",
-    "title": "Moto (ft. Ragers) (Real Mind Rmx)"
-  },
-  {
-    "id": "f08cb7a6-334e-84b1-a110-3477c456c3f8",
-    "ts": "2026-12-23T10:02:14.570Z",
-    "ch": "attitudefranco",
-    "artists": "Sluice",
-    "title": "Joyeux Noël (j'veux pas fighter desoir)"
-  },
-  {
-    "id": "23186d12-0d5a-7c66-1b30-86884232cef6",
-    "ts": "2026-12-23T10:01:31.779Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "98ac49f7-975a-e8f8-00b3-5bd3e72fc6d7",
-    "ts": "2026-12-23T10:00:09.809Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Elle tient debout"
-  },
-  {
-    "id": "5696bfc5-eb01-3f4f-a4ef-27f45af5cbe8",
-    "ts": "2026-12-23T09:59:45.391Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Decembre, au bord de l’ocean"
   }
 ]
