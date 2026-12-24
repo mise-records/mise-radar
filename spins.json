@@ -1,5 +1,33 @@
 [
   {
+    "id": "642d8ef9-4944-00e1-80d6-96a4677f516a",
+    "ts": "2026-12-24T20:53:53.187Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "9ed436e2-cd1c-75da-9474-d85743b9051a",
+    "ts": "2026-12-24T20:53:42.127Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "7bb073b1-b7f6-3db6-8605-a7dba9a382d6",
+    "ts": "2026-12-24T20:51:23.824Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
+    "id": "c63115ab-731e-7a3f-a2ba-b54fd3961ce8",
+    "ts": "2026-12-24T20:50:34.735Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Nouveau Monde"
+  },
+  {
     "id": "e55b171a-48c7-529d-7a63-2fa2c3ccaa38",
     "ts": "2026-12-24T20:49:07.378Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sakay Ottawa",
     "title": "Mitcetwaw"
-  },
-  {
-    "id": "00d036be-6113-3c07-765a-8b1e22e5534a",
-    "ts": "2026-12-24T02:16:15.518Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "6c013ee2-3854-8329-1ab1-5e8f3e57e93f",
-    "ts": "2026-12-24T02:14:57.229Z",
-    "ch": "attitudefranco",
-    "artists": "Laurie",
-    "title": "Going Down (v.f.)"
-  },
-  {
-    "id": "dc5db221-2aa3-ca6f-77d1-a3d7afbf8aba",
-    "ts": "2026-12-24T02:14:22.204Z",
-    "ch": "influencefranco",
-    "artists": "possibles",
-    "title": "accalmie"
-  },
-  {
-    "id": "3322e7ac-0284-e06a-da52-fff12686b321",
-    "ts": "2026-12-24T02:12:05.718Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Cossette",
-    "title": "Reste si tu veux (1996)"
   }
 ]
