@@ -1,5 +1,19 @@
 [
   {
+    "id": "3db6832b-31ae-4e76-0a59-eb093ddd32bb",
+    "ts": "2026-12-24T16:52:45.076Z",
+    "ch": "attitudefranco",
+    "artists": "Aliocha Schneider",
+    "title": "Julia"
+  },
+  {
+    "id": "5f85e886-8d7e-ccc1-e686-052d9e03f94a",
+    "ts": "2026-12-24T16:51:42.191Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "C'est comme ça"
+  },
+  {
     "id": "c8cd90bd-771a-b61e-aecd-02a3986da6af",
     "ts": "2026-12-24T16:49:24.372Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LUMIERE",
     "title": "Simone"
-  },
-  {
-    "id": "8e1e1a25-1169-7611-725e-4a29b5ac5970",
-    "ts": "2026-12-23T22:14:02.478Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "dc860302-6f82-1a20-b88a-d49c1a748b76",
-    "ts": "2026-12-23T22:13:18.191Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
