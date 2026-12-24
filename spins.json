@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d09b786-f05a-d4bc-7289-8eee58249574",
+    "ts": "2026-12-24T00:02:17.070Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "e4ecb9eb-e0d1-3986-c54b-c0f4daaddd48",
+    "ts": "2026-12-24T00:00:38.165Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Prefere, Zach Chico & Adamo",
+    "title": "Nuage"
+  },
+  {
+    "id": "6beb609e-1cae-5ce8-4678-89431165df9c",
+    "ts": "2026-12-23T23:59:55.582Z",
+    "ch": "attitudefranco",
+    "artists": "Sally Folk",
+    "title": "Je serai sage pour Noel (2024)"
+  },
+  {
     "id": "70cfff06-aec2-8df6-7e98-2dfa17144869",
     "ts": "2026-12-23T23:59:29.346Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Slater & Fils",
     "title": "Surprise"
-  },
-  {
-    "id": "7aeb4088-c704-e35c-adbc-8e009c378161",
-    "ts": "2026-12-23T05:21:58.749Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "f55cb903-1250-1dde-ef28-3bc75c618b24",
-    "ts": "2026-12-23T05:18:51.552Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "5c530907-cb5f-9c42-56d0-1402c31e97c1",
-    "ts": "2026-12-23T05:18:40.838Z",
-    "ch": "attitudefranco",
-    "artists": "Oktoplut",
-    "title": "Rester dehors"
   }
 ]
