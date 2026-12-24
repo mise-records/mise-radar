@@ -1,5 +1,26 @@
 [
   {
+    "id": "967e6bba-d04f-b911-6260-e7e168be4b6f",
+    "ts": "2026-12-24T12:23:06.485Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Transfusion"
+  },
+  {
+    "id": "cfaa8eb5-c393-6aa3-848a-086f21df3dd9",
+    "ts": "2026-12-24T12:22:18.961Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "83ea8c29-2226-f04e-888c-13656742c55d",
+    "ts": "2026-12-24T12:22:11.707Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "La fuite (2005)"
+  },
+  {
     "id": "94ca60d6-37c2-8230-c7bf-206201518287",
     "ts": "2026-12-24T12:20:22.517Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vanessa Paradis",
     "title": "Divine idylle"
-  },
-  {
-    "id": "8512a09b-976a-6f52-1c30-f2e68cb2da50",
-    "ts": "2026-12-23T17:44:16.340Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "90705f04-fe76-029d-4735-37d4cb812cda",
-    "ts": "2026-12-23T17:43:48.880Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Verite (2003)"
-  },
-  {
-    "id": "8f216fea-6be9-2aee-7b2d-9e2b52fc03ec",
-    "ts": "2026-12-23T17:42:36.311Z",
-    "ch": "attitudefranco",
-    "artists": "Miro",
-    "title": "Qu'est-ce que je viens faire ici?"
   }
 ]
