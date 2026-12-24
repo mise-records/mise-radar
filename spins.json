@@ -1,5 +1,19 @@
 [
   {
+    "id": "0ee05d6b-5735-ca15-cb45-e5e7e8499849",
+    "ts": "2026-12-24T19:10:02.678Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "38e15e27-5731-9e77-9f1e-03e6cce416ad",
+    "ts": "2026-12-24T19:08:48.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
     "id": "f9137297-8ebb-7448-2dc7-dec1727274fe",
     "ts": "2026-12-24T19:08:01.853Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lous and The Yakuza",
     "title": "Dilemme"
-  },
-  {
-    "id": "77fedefc-4fd7-bfce-4d9a-b790c420a52b",
-    "ts": "2026-12-24T00:31:05.297Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "268364fb-7255-3e21-c281-1c0475fda2df",
-    "ts": "2026-12-24T00:30:28.782Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rats D'swompe",
-    "title": "Petit Cadeau"
   }
 ]
