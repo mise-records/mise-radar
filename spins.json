@@ -1,5 +1,26 @@
 [
   {
+    "id": "4107bac8-e382-c7c2-ed76-23b7cadf2862",
+    "ts": "2026-12-24T01:25:47.769Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "12535a05-5d5b-2608-a3eb-64707ba0b26a",
+    "ts": "2026-12-24T01:25:18.413Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "f3ee7dd7-fa55-1ab4-c31c-1f7b50720b19",
+    "ts": "2026-12-24T01:24:19.155Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Courir"
+  },
+  {
     "id": "411d2873-7b8c-0cdb-4bec-be6cfdd00019",
     "ts": "2026-12-24T01:23:00.073Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "Deliquance (1992)"
-  },
-  {
-    "id": "d0a68827-76b2-dd18-4985-503f38763b4d",
-    "ts": "2026-12-23T06:43:51.887Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "79b35cc6-5712-9ae3-e055-7dd8b2db9d3d",
-    "ts": "2026-12-23T06:42:36.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Marrakech"
-  },
-  {
-    "id": "c7b03b77-13a5-4824-8e2c-9039c26a761a",
-    "ts": "2026-12-23T06:41:23.660Z",
-    "ch": "attitudefranco",
-    "artists": "Conifère",
-    "title": "Faits d'armes en chants"
   }
 ]
