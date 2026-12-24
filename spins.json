@@ -1,5 +1,19 @@
 [
   {
+    "id": "c4a944c2-1ede-af83-4d7f-aac00fdf7b4c",
+    "ts": "2026-12-24T15:47:12.091Z",
+    "ch": "attitudefranco",
+    "artists": "Mudie",
+    "title": "Yeux Rouges"
+  },
+  {
+    "id": "54d258ea-e4b2-f4b6-c81a-5f7a15d8548f",
+    "ts": "2026-12-24T15:46:45.679Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
     "id": "2b9008ed-9942-ebf4-2909-f0d7ddfc915e",
     "ts": "2026-12-24T15:43:40.092Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "1bcac5f6-a824-a91d-5189-d384913ba50b",
-    "ts": "2026-12-23T21:09:21.652Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "78d6f97b-33d9-3709-31d8-db31f0976c09",
-    "ts": "2026-12-23T21:09:05.973Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Hughes",
-    "title": "Dans la Peau (feat. Robby Krieger)"
   }
 ]
