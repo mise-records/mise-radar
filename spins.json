@@ -1,5 +1,47 @@
 [
   {
+    "id": "f2941a78-f8f1-d172-5470-2738b051c52a",
+    "ts": "2026-12-24T07:29:45.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "a4d7db9d-1308-945f-3e4e-8fa1e3b5bb02",
+    "ts": "2026-12-24T07:29:10.555Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "5184b9e4-9d6d-7d34-cac2-b87e201d5f85",
+    "ts": "2026-12-24T07:28:08.842Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "723984b6-da9b-aa54-0eb6-76a8e6fd6743",
+    "ts": "2026-12-24T07:26:12.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
+    "id": "f6b013f8-e0a2-337b-4faf-5a20531d54c3",
+    "ts": "2026-12-24T07:26:09.178Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
+    "id": "de1166cd-a0fe-d6a3-b9c0-b63ea5d11158",
+    "ts": "2026-12-24T07:25:34.795Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
     "id": "b00d9b4d-3750-bd82-171d-b806b58a1e29",
     "ts": "2026-12-24T07:23:34.410Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Érika Zarya",
     "title": "When I'm Gone"
-  },
-  {
-    "id": "3b280c93-8061-d6c1-19a1-0714bfae448c",
-    "ts": "2026-12-23T12:49:04.938Z",
-    "ch": "lestubesfranco",
-    "artists": "Yelo Molo",
-    "title": "Gros zero (1999)"
-  },
-  {
-    "id": "d5e79a2c-e6d7-1a03-34a1-f60e66ce85ab",
-    "ts": "2026-12-23T12:48:57.608Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Bonne fête (outtake)"
-  },
-  {
-    "id": "7d528692-5e85-3003-e18d-07904eefdc61",
-    "ts": "2026-12-23T12:47:51.274Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "b59bb8e1-d6c9-52b4-c6db-dc5dcc8fcd56",
-    "ts": "2026-12-23T12:46:11.772Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
-  },
-  {
-    "id": "74199683-cc16-2511-196a-1dec121cc170",
-    "ts": "2026-12-23T12:45:53.985Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "d1deeedb-5dad-0eb3-645c-c1b400f5358b",
-    "ts": "2026-12-23T12:45:15.496Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
   }
 ]
