@@ -1,5 +1,26 @@
 [
   {
+    "id": "f65a02c3-8ae6-46b4-35b8-e5f153237b31",
+    "ts": "2026-12-24T01:13:03.937Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "7c89cb73-37d5-4fc1-0d6e-8629e8e0a797",
+    "ts": "2026-12-24T01:11:11.793Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
+    "id": "a9e10b53-ce09-c038-43e4-5029ae93d55a",
+    "ts": "2026-12-24T01:10:37.283Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "L'amour est un jeu"
+  },
+  {
     "id": "ef67c230-a056-c14c-d123-34153d84cc2b",
     "ts": "2026-12-24T01:09:40.458Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Chade Losane",
     "title": "Respirer"
-  },
-  {
-    "id": "0403ab60-3b02-85d8-6b76-75ceab3a6fb2",
-    "ts": "2026-12-23T06:29:47.087Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Juste comme ca"
-  },
-  {
-    "id": "f77f039c-b4b6-74de-c14c-5959d85d0b4e",
-    "ts": "2026-12-23T06:29:08.241Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "e26b3f82-501c-0413-2eeb-c289936803cb",
-    "ts": "2026-12-23T06:28:05.105Z",
-    "ch": "influencefranco",
-    "artists": "Burna Boy & Stromae",
-    "title": "Pardon"
   }
 ]
