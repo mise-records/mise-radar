@@ -1,5 +1,40 @@
 [
   {
+    "id": "c628061f-f19b-07d7-c8dd-7df8e34fbf04",
+    "ts": "2026-12-24T16:45:02.326Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "cadc0e7e-4da1-c8ac-e9eb-42c78ce854cc",
+    "ts": "2026-12-24T16:43:09.078Z",
+    "ch": "attitudefranco",
+    "artists": "Julie Aubé",
+    "title": "Ce que mon coeur pense"
+  },
+  {
+    "id": "6d21e835-ed2b-0f79-c291-f261e8288731",
+    "ts": "2026-12-24T16:42:17.406Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
+    "id": "b7aa9ab7-6409-054b-19c5-a60c57bc244c",
+    "ts": "2026-12-24T16:41:45.142Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "d33c880f-6524-de6c-fcc9-1bf0e02648ed",
+    "ts": "2026-12-24T16:39:40.731Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
     "id": "9a6d4026-d716-4d94-0056-b9f83733567b",
     "ts": "2026-12-24T16:37:40.618Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Jalbert",
     "title": "A toi (35e anniversaire Remasterise) (1990)"
-  },
-  {
-    "id": "0149d852-c8a4-0ed6-c1df-3760478feeaa",
-    "ts": "2026-12-23T22:05:50.497Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "f2afbab3-40e0-2f61-25ca-381fcb80039f",
-    "ts": "2026-12-23T22:04:17.149Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "ddbdc757-a8eb-1a40-af24-4da1a6684a0d",
-    "ts": "2026-12-23T22:04:03.308Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "0e388c3d-148b-4320-3dee-89608fee2495",
-    "ts": "2026-12-23T22:02:58.012Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "80c74f60-b62c-fd09-63c1-a5ff4b3489ad",
-    "ts": "2026-12-23T22:01:50.122Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
   }
 ]
