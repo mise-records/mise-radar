@@ -1,5 +1,26 @@
 [
   {
+    "id": "b53924cb-3fce-fbab-d905-54559890ed69",
+    "ts": "2026-12-24T02:33:18.110Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "2c8707c1-09b5-d19d-92e7-f80bb30b3173",
+    "ts": "2026-12-24T02:32:51.282Z",
+    "ch": "attitudefranco",
+    "artists": "Diamond Day",
+    "title": "Quitter La Pièce"
+  },
+  {
+    "id": "65b4acbc-366d-5eca-952f-d8415a10dc32",
+    "ts": "2026-12-24T02:32:44.692Z",
+    "ch": "influencefranco",
+    "artists": "Sarah Justine",
+    "title": "Blanc et noir"
+  },
+  {
     "id": "6257aa4c-3791-edc1-53b6-28e7c5824e76",
     "ts": "2026-12-24T02:29:53.087Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Andrea Prochazka",
     "title": "Hotel Anonyme"
-  },
-  {
-    "id": "9ccad3a3-1e3c-5a2b-f8e3-8a680080bd31",
-    "ts": "2026-12-23T07:49:55.514Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "c6eacab9-b77a-0e15-69d6-58264532ea29",
-    "ts": "2026-12-23T07:49:22.377Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeine",
-    "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "32590860-8e96-7821-29f2-7dbea7512acd",
-    "ts": "2026-12-23T07:48:17.100Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
   }
 ]
