@@ -1,5 +1,47 @@
 [
   {
+    "id": "a0b24fb1-4db7-a525-ce3a-d93c92ccf432",
+    "ts": "2026-12-24T11:04:19.157Z",
+    "ch": "influencefranco",
+    "artists": "Teri Moise",
+    "title": "Les Poemes De Michelle"
+  },
+  {
+    "id": "5ea01108-4cd0-e3ef-5700-6caed13bd9c4",
+    "ts": "2026-12-24T11:03:21.530Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
+    "id": "bba4cab1-c746-9303-d9c0-ad4cbf1967bc",
+    "ts": "2026-12-24T11:02:21.698Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "e78f110d-a3a4-d3c5-0427-95e313dc477b",
+    "ts": "2026-12-24T11:01:03.083Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "58f0b4eb-f906-ddc8-dffa-b46b55fefd27",
+    "ts": "2026-12-24T11:00:41.924Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "d3b9165f-3a68-cf51-21c4-d1ba942988f7",
+    "ts": "2026-12-24T10:59:50.029Z",
+    "ch": "influencefranco",
+    "artists": "avec Jay Essiambre",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
     "id": "0627c9c2-f91a-0c34-4df9-f798f014401c",
     "ts": "2026-12-24T10:58:56.183Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zagata & Rymz",
     "title": "Legendes"
-  },
-  {
-    "id": "b393ff71-bc65-181d-6f01-cba7ee6b4ee4",
-    "ts": "2026-12-23T16:33:00.083Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "130d50de-d78a-0e76-7bc9-e5c5fabcb224",
-    "ts": "2026-12-23T16:30:53.190Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "699876b5-8aa7-5df0-5f34-31ed3ef18f92",
-    "ts": "2026-12-23T16:30:24.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "52ac164f-c1f4-8fe0-a52d-6c6a1c468650",
-    "ts": "2026-12-23T16:29:14.373Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "f47c9e50-4869-c608-239f-45665b606cbb",
-    "ts": "2026-12-23T16:27:58.809Z",
-    "ch": "influencefranco",
-    "artists": "Disiz & theodora",
-    "title": "melodrama"
-  },
-  {
-    "id": "4937eaa7-c515-990f-ef7d-bdc2ff10aa50",
-    "ts": "2026-12-23T16:26:11.618Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
