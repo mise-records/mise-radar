@@ -1,5 +1,33 @@
 [
   {
+    "id": "48781bba-8185-199b-e3f6-21cb776ff760",
+    "ts": "2026-12-24T12:47:55.651Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "2a32f745-e3cc-993a-f52e-be982639b42a",
+    "ts": "2026-12-24T12:46:34.655Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "b932631b-cdb8-bfa8-75e0-b3508a09d451",
+    "ts": "2026-12-24T12:46:03.654Z",
+    "ch": "influencefranco",
+    "artists": "Stansky",
+    "title": "Prends ton temps"
+  },
+  {
+    "id": "be6fcbba-22af-1852-af85-d48f5b75e614",
+    "ts": "2026-12-24T12:43:55.441Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
     "id": "449fa6fe-0046-2bab-6ced-55bca7644a15",
     "ts": "2026-12-24T12:43:52.613Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Khaled",
     "title": "C'est la vie (2012)"
-  },
-  {
-    "id": "800ddd0f-c42e-cf92-a171-e8323eab779d",
-    "ts": "2026-12-23T18:07:40.050Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "4bf67591-39fe-ba0a-2a59-85a35d4a2004",
-    "ts": "2026-12-23T18:06:59.511Z",
-    "ch": "attitudefranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "315fcc17-6223-1759-600f-888d9ff5466e",
-    "ts": "2026-12-23T18:06:01.344Z",
-    "ch": "influencefranco",
-    "artists": "Milli & Bob",
-    "title": "My Little Drum"
-  },
-  {
-    "id": "6d1ec38e-193b-dc46-e3d4-ea0c6ce2f16f",
-    "ts": "2026-12-23T18:04:29.654Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
   }
 ]
