@@ -1,5 +1,47 @@
 [
   {
+    "id": "7f829e9c-006e-efdd-11a7-bd2d83809028",
+    "ts": "2026-12-24T20:20:10.161Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "ab78f364-ef0b-47f3-8f04-f2e36c76eecf",
+    "ts": "2026-12-24T20:19:03.063Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "89e3261d-3ad6-d4e3-482a-fd05cd2800b9",
+    "ts": "2026-12-24T20:18:26.316Z",
+    "ch": "attitudefranco",
+    "artists": "Gaston Mandeville (1989)",
+    "title": "Ou sont passes les vrais rebelles"
+  },
+  {
+    "id": "806f7696-76d2-3186-aa9e-b60d195b28ad",
+    "ts": "2026-12-24T20:16:37.195Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "c367131c-6b4d-b6e6-4511-a89b4d012ccd",
+    "ts": "2026-12-24T20:15:51.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Entre Matane et Baton Rouge (2007)"
+  },
+  {
+    "id": "96666334-4dd5-b1fe-7dc2-fc0494b99f61",
+    "ts": "2026-12-24T20:15:03.048Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
     "id": "5d876f68-e661-9760-295d-75027f85ab67",
     "ts": "2026-12-24T20:13:59.798Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "c1e35551-49e2-9457-4128-52c1dadbf4b0",
-    "ts": "2026-12-24T01:39:35.052Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "810f2e6d-c663-0070-9860-5f2dab1a498e",
-    "ts": "2026-12-24T01:39:05.252Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Chaussee"
-  },
-  {
-    "id": "771ae38f-ee74-4bde-0237-717b28d84fd1",
-    "ts": "2026-12-24T01:38:29.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "6aa74c8d-bbac-9481-f2af-57383b2201dc",
-    "ts": "2026-12-24T01:36:57.881Z",
-    "ch": "attitudefranco",
-    "artists": "Visrei",
-    "title": "A demi-croise"
-  },
-  {
-    "id": "24446d40-cab8-5874-ee62-dec0768c7aad",
-    "ts": "2026-12-24T01:36:16.465Z",
-    "ch": "influencefranco",
-    "artists": "Pascale",
-    "title": "Emmene-moi"
-  },
-  {
-    "id": "6731e0d9-4dbe-ce77-150e-390a4dedfdc7",
-    "ts": "2026-12-24T01:34:01.840Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
   }
 ]
