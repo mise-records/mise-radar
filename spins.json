@@ -1,5 +1,40 @@
 [
   {
+    "id": "f0fde746-d9b2-a3da-204f-809be090305f",
+    "ts": "2026-12-24T00:39:59.388Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott",
+    "title": "Noel chez nous"
+  },
+  {
+    "id": "b9c27906-81f3-c7a8-03fc-c469b48c9545",
+    "ts": "2026-12-24T00:38:53.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "8944847b-1f4d-2ad0-6b1b-0377879e036f",
+    "ts": "2026-12-24T00:37:12.180Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
+    "id": "7875ca49-423b-7c30-abc4-74c5ae2ae971",
+    "ts": "2026-12-24T00:36:29.962Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "1b5ea843-15c7-a17f-4212-c77a4769c8c5",
+    "ts": "2026-12-24T00:35:43.124Z",
+    "ch": "lestubesfranco",
+    "artists": "Andie Duquette",
+    "title": "Contraire"
+  },
+  {
     "id": "95949590-0ba7-06a6-693e-e2a93e9985ed",
     "ts": "2026-12-24T00:33:30.568Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Caracol X High Klassified",
     "title": "Tout Est Different (remix)"
-  },
-  {
-    "id": "0cc16bca-f7ab-ba8b-bdd0-c9b83cbf2d09",
-    "ts": "2026-12-23T05:56:57.758Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "5e28fde0-0b10-e0d0-7164-3884a64574a4",
-    "ts": "2026-12-23T05:53:29.100Z",
-    "ch": "influencefranco",
-    "artists": "Lildeuce24k & Yung Blues",
-    "title": "Nimetau feat. Shauit"
-  },
-  {
-    "id": "252e5063-0a4e-4b50-0444-fdf9b223ed3d",
-    "ts": "2026-12-23T05:52:55.930Z",
-    "ch": "attitudefranco",
-    "artists": "OrCondor",
-    "title": "Motoriste"
-  },
-  {
-    "id": "651943e4-6e93-4e94-4f49-49590ee08074",
-    "ts": "2026-12-23T05:52:54.039Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "1a72c7db-4648-c99b-9ff0-192a4beb3ac6",
-    "ts": "2026-12-23T05:50:55.054Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
   }
 ]
