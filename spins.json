@@ -1,5 +1,33 @@
 [
   {
+    "id": "d5b8d091-6ae8-3004-843d-73cb48b5f903",
+    "ts": "2026-12-24T01:33:58.805Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "6e03aaf2-edfe-7360-4a88-3a0eb9dd19c3",
+    "ts": "2026-12-24T01:33:20.561Z",
+    "ch": "influencefranco",
+    "artists": "Allen B.",
+    "title": "Pour la vie"
+  },
+  {
+    "id": "4190898b-bdb7-0655-df4c-279d595b67ff",
+    "ts": "2026-12-24T01:31:58.429Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "72cca1df-b55e-8ae1-ae12-6dbbbc156eec",
+    "ts": "2026-12-24T01:31:55.981Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
     "id": "e07dc995-38eb-280a-44e2-5c38ad0aa5c7",
     "ts": "2026-12-24T01:29:41.019Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gros Mene",
     "title": "Venus"
-  },
-  {
-    "id": "acb8ebd1-ba15-0038-27ff-274c4b3e7573",
-    "ts": "2026-12-23T06:52:50.784Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "e13aadd3-94b4-fab8-9155-6717ada9dc56",
-    "ts": "2026-12-23T06:49:44.670Z",
-    "ch": "attitudefranco",
-    "artists": "Ultramarine",
-    "title": "Abyssal"
-  },
-  {
-    "id": "5420b338-f1ae-04fe-db65-8397fd0c3ccd",
-    "ts": "2026-12-23T06:49:43.560Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "c1488663-a2c5-407d-8f25-380b62a64a0d",
-    "ts": "2026-12-23T06:49:27.858Z",
-    "ch": "influencefranco",
-    "artists": "Bran Van 3000",
-    "title": "Forest (1998)"
   }
 ]
