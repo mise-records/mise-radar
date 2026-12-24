@@ -1,5 +1,47 @@
 [
   {
+    "id": "ce280bbe-48dd-88d4-77aa-9775227f3989",
+    "ts": "2026-12-24T05:34:49.578Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
+    "id": "d35e175e-0f45-b08c-b53b-07920ee375fe",
+    "ts": "2026-12-24T05:34:13.963Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "90e09061-5983-6d02-e7f8-3bcba3f9f31a",
+    "ts": "2026-12-24T05:34:01.671Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "d58f037a-f3fe-8514-f5da-09a52f17857d",
+    "ts": "2026-12-24T05:31:12.771Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Les Temps Sont Durs"
+  },
+  {
+    "id": "bc62d368-5dde-0adc-f33e-d849e87d3ce3",
+    "ts": "2026-12-24T05:30:31.392Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "f7a89289-3d58-7b76-e8ab-fcf628d6f88b",
+    "ts": "2026-12-24T05:30:18.219Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
     "id": "91cd5c30-01a1-de38-8fd4-9d2b75b5aab7",
     "ts": "2026-12-24T05:27:24.745Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Virginie B",
     "title": "Autoportrait"
-  },
-  {
-    "id": "03712f50-074f-1222-3c31-d12bce3201ee",
-    "ts": "2026-12-23T10:54:22.752Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "9b8780d6-606b-cc55-4334-b90f0739b52c",
-    "ts": "2026-12-23T10:54:06.547Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "df24fd41-6e05-e8a0-6eaa-17f5782d10d5",
-    "ts": "2026-12-23T10:54:05.042Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "36c1700e-750d-a36c-0380-1a0db1a7c6aa",
-    "ts": "2026-12-23T10:52:16.903Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "J't'ecoeuree"
-  },
-  {
-    "id": "f76c5b7e-91d2-e9d4-a072-407e3c7069af",
-    "ts": "2026-12-23T10:51:05.462Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "125b5b13-2e5a-9bfa-fce1-0291c0cb87ee",
-    "ts": "2026-12-23T10:49:34.873Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
