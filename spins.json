@@ -1,5 +1,40 @@
 [
   {
+    "id": "e9257d44-fbb2-c6a8-d36b-6fe4f35dcc96",
+    "ts": "2026-12-24T11:32:54.394Z",
+    "ch": "influencefranco",
+    "artists": "Martin Guy",
+    "title": "Martin Guy-Coconut cafe"
+  },
+  {
+    "id": "a4597e2f-39e1-55e2-9686-69ef93d4fb18",
+    "ts": "2026-12-24T11:32:17.037Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
+    "id": "8eb95940-cc65-767a-5af9-d6ce9266a974",
+    "ts": "2026-12-24T11:30:44.585Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & YoAlain!",
+    "title": "ETOILE PIEGE"
+  },
+  {
+    "id": "5d577103-da65-c236-2008-7558b5be9b45",
+    "ts": "2026-12-24T11:30:43.590Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "c2a9095a-e0b8-805b-ea79-71bbabc984f9",
+    "ts": "2026-12-24T11:29:23.582Z",
+    "ch": "attitudefranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
     "id": "2eadb399-6d21-0f49-3c60-9fa038b0b65b",
     "ts": "2026-12-24T11:27:48.809Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "f37747c1-b659-9ab7-ab3c-3463bd6289d9",
-    "ts": "2026-12-23T16:59:56.451Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "e9d056b4-ed9a-5ed8-7172-56522897b8a6",
-    "ts": "2026-12-23T16:57:18.744Z",
-    "ch": "attitudefranco",
-    "artists": "Tes Amants",
-    "title": "Condo"
-  },
-  {
-    "id": "846c0d0a-5bfa-1fd3-feb2-d1ea076c52de",
-    "ts": "2026-12-23T16:56:50.974Z",
-    "ch": "influencefranco",
-    "artists": "Lisa Leblanc",
-    "title": "Gossip"
-  },
-  {
-    "id": "d23355b0-b583-edeb-94bd-8328aaa51e56",
-    "ts": "2026-12-23T16:55:57.100Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "7057df67-eb9a-f69f-bb42-92cec7b5e7cf",
-    "ts": "2026-12-23T16:54:07.300Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
   }
 ]
