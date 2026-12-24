@@ -1,5 +1,33 @@
 [
   {
+    "id": "6ce9a429-1238-60ba-dba7-c72a4c854fed",
+    "ts": "2026-12-24T02:07:54.927Z",
+    "ch": "influencefranco",
+    "artists": "Jayleen Mc Carty",
+    "title": "Queendom"
+  },
+  {
+    "id": "03783089-9c7e-8e19-6f37-094c07c51786",
+    "ts": "2026-12-24T02:07:22.016Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "caa5a427-91d5-bbbc-d043-a92c0ae7f35d",
+    "ts": "2026-12-24T02:06:55.349Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "572774fe-d6eb-ede6-d3ec-fd9a6215ebd7",
+    "ts": "2026-12-24T02:05:03.631Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Dommages"
+  },
+  {
     "id": "585cb09d-8ba0-9675-51fe-868ddcf8c6db",
     "ts": "2026-12-24T02:02:43.069Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Printemps"
-  },
-  {
-    "id": "5a09e375-a1ff-a6cd-c2de-be7fb3e0d41b",
-    "ts": "2026-12-23T07:24:10.398Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "4ca53b88-4be6-d7d9-4040-ede2ad55cf37",
-    "ts": "2026-12-23T07:23:12.379Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "J'essaie d'oublier"
-  },
-  {
-    "id": "82966775-4757-ac24-e0c4-b145def86f41",
-    "ts": "2026-12-23T07:23:04.177Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le spaghetti de papa (1999)"
-  },
-  {
-    "id": "7e17ef7e-8236-3a07-0119-1405a9f3b81a",
-    "ts": "2026-12-23T07:20:26.457Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Si on allait"
   }
 ]
