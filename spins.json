@@ -1,5 +1,40 @@
 [
   {
+    "id": "e83f2584-bbf0-7f58-3998-f1176d2fde85",
+    "ts": "2026-12-24T10:08:42.788Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "609f82d1-4f6c-a3a5-8213-5b1a022e1331",
+    "ts": "2026-12-24T10:08:36.041Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "46235b90-e4a5-f784-2146-4c8ad9fe5c97",
+    "ts": "2026-12-24T10:06:23.105Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "62bfede0-5ddd-0bb2-15b4-53a8865ed1d8",
+    "ts": "2026-12-24T10:06:12.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "da497ca7-add1-a6b9-5da9-94b3f1feedf3",
+    "ts": "2026-12-24T10:05:13.647Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "24c14591-1786-8dcf-6d6e-ddbfd7c0665f",
     "ts": "2026-12-24T10:03:22.684Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "C'est Noel quand tu es la"
-  },
-  {
-    "id": "d22f325f-5e86-5906-acc9-0eebcffe851d",
-    "ts": "2026-12-23T15:34:28.769Z",
-    "ch": "lestubesfranco",
-    "artists": "Kaolin",
-    "title": "Partons vite (2006)"
-  },
-  {
-    "id": "d2708bba-c202-8049-8aa2-a734317d7596",
-    "ts": "2026-12-23T15:34:02.850Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "ab52ffd9-13a0-8ca5-872b-a65e9faf5a8b",
-    "ts": "2026-12-23T15:32:12.843Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
-  },
-  {
-    "id": "37c692c2-bea1-071b-e345-f5255f909db7",
-    "ts": "2026-12-23T15:31:07.015Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Solo"
-  },
-  {
-    "id": "62facb3b-f3fa-cc9c-7fd6-9a9f301c9836",
-    "ts": "2026-12-23T15:30:19.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Bran Van 3000",
-    "title": "Forest (1998)"
   }
 ]
