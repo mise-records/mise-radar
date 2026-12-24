@@ -1,5 +1,33 @@
 [
   {
+    "id": "53558f77-2bb1-6e7d-c0ef-35de0417e85b",
+    "ts": "2026-12-24T07:03:21.402Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "dd5ec98e-110f-5b48-1ba0-80bc9145c39d",
+    "ts": "2026-12-24T07:00:34.262Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "d8930817-084a-6fcf-b0b0-1e01bdf4b349",
+    "ts": "2026-12-24T07:00:20.340Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "807ea999-44e0-3366-accd-2fdff0fe128c",
+    "ts": "2026-12-24T07:00:14.446Z",
+    "ch": "attitudefranco",
+    "artists": "Les Shirley",
+    "title": "La barricade (feat. Ariane Moffatt)"
+  },
+  {
     "id": "22867468-03ff-e95a-e9b1-8d7b15bbf4b6",
     "ts": "2026-12-24T06:57:08.310Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Éléonore Dessureault",
     "title": "Elles fanent"
-  },
-  {
-    "id": "0a60840f-b9aa-a6e1-6037-3aaced72d51e",
-    "ts": "2026-12-23T12:22:50.217Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Comme j'ai toujours envie d'aimer"
-  },
-  {
-    "id": "803621cb-6930-ba89-cf7a-0e1a5b7b596e",
-    "ts": "2026-12-23T12:22:22.251Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "ae537c28-1c44-2d6a-b389-e5cefbdf5e80",
-    "ts": "2026-12-23T12:20:44.187Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "55cabe8f-661b-c971-997f-41645c0d2d85",
-    "ts": "2026-12-23T12:19:27.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
   }
 ]
