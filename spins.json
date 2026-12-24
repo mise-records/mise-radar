@@ -1,5 +1,26 @@
 [
   {
+    "id": "5cfcab18-321e-7ac2-58db-0b3f5152347d",
+    "ts": "2026-12-24T09:27:26.653Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "01e0e8cf-ae4a-972d-8df3-80d04742aaef",
+    "ts": "2026-12-24T09:27:14.802Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "4fbbfdfe-3679-c0c7-315e-e2450008b200",
+    "ts": "2026-12-24T09:26:30.687Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
     "id": "ee4847b6-64c9-8505-50bf-007e9551579f",
     "ts": "2026-12-24T09:23:46.623Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay, Marvin & The Shynerz",
     "title": "Ba ba bakshot"
-  },
-  {
-    "id": "8eaf85d1-63dc-3575-703a-699293a7a7c1",
-    "ts": "2026-12-23T14:52:52.792Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "Miss Ecstasy (2001)"
-  },
-  {
-    "id": "0fabaa28-fc6a-7c32-3be1-edf98a4daee4",
-    "ts": "2026-12-23T14:51:11.105Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Arlon (2014)"
-  },
-  {
-    "id": "331f3099-583a-9e49-a429-a28bdd1dedd2",
-    "ts": "2026-12-23T14:50:40.269Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
