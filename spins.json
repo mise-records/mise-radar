@@ -1,5 +1,26 @@
 [
   {
+    "id": "4bbdfc79-bdfc-562f-b7e7-b2a64a63e7c6",
+    "ts": "2026-12-24T12:01:26.512Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "2468ef74-3a66-3c22-544f-8b61ac2664b3",
+    "ts": "2026-12-24T12:00:26.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "2514023a-14e8-9345-986c-010244e1d4df",
+    "ts": "2026-12-24T12:00:06.187Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
     "id": "2c2583fe-01bd-2319-c0ca-e5ca98837142",
     "ts": "2026-12-24T11:58:24.607Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Catherine van Doesburg",
     "title": "FRAGILE"
-  },
-  {
-    "id": "097d4cad-ceb4-9f2f-2a8a-349c9114fc5f",
-    "ts": "2026-12-23T17:25:01.199Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "9d43021a-4ad5-8a82-e1b7-9d11921f66e5",
-    "ts": "2026-12-23T17:24:33.499Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "34440d75-4f78-85db-dde7-a7e588c673b9",
-    "ts": "2026-12-23T17:24:25.431Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Cookie (1990)"
   }
 ]
