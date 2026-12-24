@@ -1,5 +1,40 @@
 [
   {
+    "id": "fc5e3651-54ec-b287-60f7-064280d7df9e",
+    "ts": "2026-12-24T21:29:21.468Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "6ab5af99-e2db-efa6-2545-b8dbfd1b29bb",
+    "ts": "2026-12-24T21:28:55.459Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "51627d05-b2b8-554d-6724-a36b36f178fd",
+    "ts": "2026-12-24T21:26:31.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "d28897b0-ccdf-1ef3-258d-66e81b7c544c",
+    "ts": "2026-12-24T21:26:26.970Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "5000d863-7f26-145a-4862-9c6e80a9b9c7",
+    "ts": "2026-12-24T21:26:22.873Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
     "id": "5c8ace46-0aa0-47c1-11a3-23cf767450ea",
     "ts": "2026-12-24T21:23:18.896Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Véronique Sanson",
     "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "774c1b11-d3c8-37f9-19d1-4d1118499ea0",
-    "ts": "2026-12-24T02:50:31.665Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
-  },
-  {
-    "id": "d799e217-4b08-7684-fd2e-282a52c034e4",
-    "ts": "2026-12-24T02:50:06.895Z",
-    "ch": "influencefranco",
-    "artists": "Poirier, Djely Tapa",
-    "title": "Wili"
-  },
-  {
-    "id": "990578cc-7035-07b6-9e0e-861efb688e35",
-    "ts": "2026-12-24T02:48:22.086Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
-  },
-  {
-    "id": "a830bdfb-cbd6-0269-eff7-a6192181b78a",
-    "ts": "2026-12-24T02:47:39.697Z",
-    "ch": "influencefranco",
-    "artists": "Les Freres Petra",
-    "title": "L'hiver en Crocs"
-  },
-  {
-    "id": "13fc7e85-3ad7-9be5-cef1-3a5b5faeaa42",
-    "ts": "2026-12-24T02:45:11.513Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
   }
 ]
