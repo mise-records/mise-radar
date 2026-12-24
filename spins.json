@@ -1,5 +1,26 @@
 [
   {
+    "id": "24533f5a-0276-b4ae-b813-21a5e4e1e360",
+    "ts": "2026-12-24T13:11:56.648Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "10322253-f8e6-3d97-1ca7-0922ae824df8",
+    "ts": "2026-12-24T13:11:53.674Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "415408df-ac09-dd7f-7d3b-5f38d60a31f5",
+    "ts": "2026-12-24T13:10:06.702Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
     "id": "004ce3b0-1a66-7ef8-c2f5-7f143bf13e88",
     "ts": "2026-12-24T13:08:46.501Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Clay",
     "title": "Magnifique"
-  },
-  {
-    "id": "eaba48b7-84df-c9ba-aa3e-199851e39935",
-    "ts": "2026-12-23T18:35:34.812Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Signe (avec Statzz)"
-  },
-  {
-    "id": "078e0b40-91c7-50de-d112-ffcf62b04059",
-    "ts": "2026-12-23T18:33:29.480Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "312e8a76-6470-60de-32ae-8fea808b85f9",
-    "ts": "2026-12-23T18:31:55.552Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
   }
 ]
