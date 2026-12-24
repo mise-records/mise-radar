@@ -1,5 +1,47 @@
 [
   {
+    "id": "3d7a4577-eeed-d52c-316b-372aa468d24f",
+    "ts": "2026-12-24T09:55:04.326Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "8dc0188c-603c-c0cc-ac88-91989279293e",
+    "ts": "2026-12-24T09:54:16.939Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "MTL - Paris V2"
+  },
+  {
+    "id": "f20eee70-958e-8964-6df1-8504e99de70c",
+    "ts": "2026-12-24T09:54:05.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "1e62ebdc-e4e2-7810-fd74-674da43d2b86",
+    "ts": "2026-12-24T09:53:08.275Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "6e00a33c-d92a-5ef7-5981-0ce8bb74781c",
+    "ts": "2026-12-24T09:50:54.746Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Bamboula (2012)"
+  },
+  {
+    "id": "e65ff235-6ca2-be3a-c7dd-f3564313fd61",
+    "ts": "2026-12-24T09:49:53.780Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Baert",
+    "title": "Version de toi"
+  },
+  {
     "id": "00300d87-99c2-14fd-c1f7-a4427871dc76",
     "ts": "2026-12-24T09:48:46.617Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kethe Magane",
     "title": "Downtown"
-  },
-  {
-    "id": "a3a467ee-9778-f6a5-cb43-c60a98faf42b",
-    "ts": "2026-12-23T15:19:03.184Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "f2529880-c8eb-e1a9-e393-6a2f02d944b3",
-    "ts": "2026-12-23T15:18:20.000Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "801c29ab-f9b2-b51b-ab92-92f8cc44ee8a",
-    "ts": "2026-12-23T15:16:32.369Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
-  },
-  {
-    "id": "aecd3400-e85a-b6f2-2ccd-c105505195ac",
-    "ts": "2026-12-23T15:14:40.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "7e1124e9-7ea6-2a94-6b6b-d485a4c7d81a",
-    "ts": "2026-12-23T15:14:10.919Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "a585286c-725d-57c3-c20b-66021e8e3da3",
-    "ts": "2026-12-23T15:13:53.542Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
   }
 ]
