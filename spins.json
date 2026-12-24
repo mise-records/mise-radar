@@ -1,5 +1,47 @@
 [
   {
+    "id": "48c4e921-ff91-0301-4dc8-96cf4f38ff9a",
+    "ts": "2026-12-24T13:30:03.864Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "86439b50-c6da-565f-2d00-31ce35f67c0b",
+    "ts": "2026-12-24T13:28:50.070Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "9fc994c7-d90d-5d29-a574-44cfe3919f6e",
+    "ts": "2026-12-24T13:27:09.750Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "04f76a64-2b2b-8910-d0e6-85ae16195d17",
+    "ts": "2026-12-24T13:26:05.404Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres Petra",
+    "title": "Mes Chums De Boys"
+  },
+  {
+    "id": "27a03751-798f-59cc-44e4-75e902a5913d",
+    "ts": "2026-12-24T13:24:42.582Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Le Gicko",
+    "title": "Le corbeau et le renard"
+  },
+  {
+    "id": "6cbd5ce1-c1be-82f6-37a5-ddf3e692701a",
+    "ts": "2026-12-24T13:24:22.453Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
     "id": "f0fe08d1-7631-510d-f7cc-bb9c9419dd8a",
     "ts": "2026-12-24T13:22:29.052Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "dc885c0f-e524-c388-a654-a46daa155ef8",
-    "ts": "2026-12-23T18:52:15.870Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "b6e74ec2-d4c3-3bc4-5082-5ad57e84bbe6",
-    "ts": "2026-12-23T18:49:32.872Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "59d7ca20-d46a-6b09-cf98-3ae66cc2319f",
-    "ts": "2026-12-23T18:49:11.098Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "c55c0ce1-16ff-6382-444c-7f2ec5f2fa34",
-    "ts": "2026-12-23T18:48:39.428Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "67496c04-f286-3d9b-0980-4b7d6d1425d2",
-    "ts": "2026-12-23T18:46:01.042Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "193a83e3-05d9-a30c-7645-b6edc6922376",
-    "ts": "2026-12-23T18:45:07.397Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
   }
 ]
