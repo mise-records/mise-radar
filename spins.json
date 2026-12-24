@@ -1,5 +1,26 @@
 [
   {
+    "id": "91cd5c30-01a1-de38-8fd4-9d2b75b5aab7",
+    "ts": "2026-12-24T05:27:24.745Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Le scarabée (1996)"
+  },
+  {
+    "id": "c17aa78f-d600-1257-fa0d-fad34022eaa5",
+    "ts": "2026-12-24T05:27:14.340Z",
+    "ch": "influencefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "Si je pleure c'est à cause de lui"
+  },
+  {
+    "id": "50f5b166-7413-5122-050c-43db842803a6",
+    "ts": "2026-12-24T05:27:07.264Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
     "id": "65f1e093-7819-b715-51fd-dea84596886b",
     "ts": "2026-12-24T05:24:55.107Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "ef7cd129-9558-93d7-ec8e-71725c0fc56d",
-    "ts": "2026-12-23T10:48:56.228Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "ec53236f-c03d-498e-9e41-431c42f4761c",
-    "ts": "2026-12-23T10:48:30.785Z",
-    "ch": "influencefranco",
-    "artists": "Izzy-S, Shreez",
-    "title": "Merite"
-  },
-  {
-    "id": "0649b3dd-fd7a-7718-68bf-f89dcae50495",
-    "ts": "2026-12-23T10:46:03.983Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
   }
 ]
