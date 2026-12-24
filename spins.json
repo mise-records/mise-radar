@@ -1,5 +1,40 @@
 [
   {
+    "id": "65f1e093-7819-b715-51fd-dea84596886b",
+    "ts": "2026-12-24T05:24:55.107Z",
+    "ch": "attitudefranco",
+    "artists": "The Damn Truth",
+    "title": "C'est mieux comme ça"
+  },
+  {
+    "id": "c4c1d1c9-d9ae-e013-326b-ebaeeadc99e1",
+    "ts": "2026-12-24T05:23:50.476Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
+    "id": "0788088b-f86d-b5b3-4b40-1677faca3c14",
+    "ts": "2026-12-24T05:22:49.426Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "9ecb28f0-7242-210e-d6df-8fc2d2e0b828",
+    "ts": "2026-12-24T05:21:17.695Z",
+    "ch": "attitudefranco",
+    "artists": "Le mieux de la mort",
+    "title": "Les chiens"
+  },
+  {
+    "id": "1875ba2e-6b1b-3442-9d26-6c9b68d857b8",
+    "ts": "2026-12-24T05:19:36.568Z",
+    "ch": "influencefranco",
+    "artists": "Kapois Lamort",
+    "title": "Sansarica"
+  },
+  {
     "id": "921b1135-453c-5e8f-8482-bed91d6f3bff",
     "ts": "2026-12-24T05:19:06.516Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "535ec6f8-e469-ad42-9d12-12eb57d45f96",
-    "ts": "2026-12-23T10:45:17.994Z",
-    "ch": "lestubesfranco",
-    "artists": "Avec pas d'casque",
-    "title": "La journee qui s'en vient est..."
-  },
-  {
-    "id": "a4c767b1-ea1f-9304-fd85-1aaad1c797cc",
-    "ts": "2026-12-23T10:45:06.923Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "508fb5e8-af27-650c-a64e-25f2628e4d05",
-    "ts": "2026-12-23T10:42:39.268Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "cc2a2e3c-142e-db99-e1ed-eb92fc5b09c4",
-    "ts": "2026-12-23T10:42:04.308Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "df23a52c-e30b-787c-0423-e6cc56edff0f",
-    "ts": "2026-12-23T10:40:33.458Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
   }
 ]
