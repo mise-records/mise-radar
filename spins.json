@@ -1,5 +1,26 @@
 [
   {
+    "id": "de987732-aa0c-140e-5070-f3fe050061f4",
+    "ts": "2026-12-24T19:52:51.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "bf06ecaa-0141-76b9-5f6a-8bb8bf506059",
+    "ts": "2026-12-24T19:51:55.317Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "ce77038f-636c-07bb-a2e7-1ee09b6ecbbb",
+    "ts": "2026-12-24T19:51:05.142Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
     "id": "00283b3c-4142-d979-d5a7-7e46ddd7ec2e",
     "ts": "2026-12-24T19:49:22.401Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette, Sophia Bel",
     "title": "First Date (Version francaise)"
-  },
-  {
-    "id": "1f8874dc-f452-1fe6-f03c-2a95abaeb81a",
-    "ts": "2026-12-24T01:15:12.672Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe B",
-    "title": "Ovni"
-  },
-  {
-    "id": "acf374cd-94fe-36a3-ba9c-6b8dd5b209ac",
-    "ts": "2026-12-24T01:15:05.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "f65a02c3-8ae6-46b4-35b8-e5f153237b31",
-    "ts": "2026-12-24T01:13:03.937Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
   }
 ]
