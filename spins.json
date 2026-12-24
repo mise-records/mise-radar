@@ -1,5 +1,47 @@
 [
   {
+    "id": "fad0e299-9152-e551-e1de-23cabf06346f",
+    "ts": "2026-12-24T15:24:31.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Annie Philippe",
+    "title": "Pour la gloire"
+  },
+  {
+    "id": "41d3f3ca-42d3-aa33-9645-1302c1a214e1",
+    "ts": "2026-12-24T15:22:57.875Z",
+    "ch": "attitudefranco",
+    "artists": "Aliocha Schneider",
+    "title": "Ensemble"
+  },
+  {
+    "id": "17d4b783-802c-d710-2543-e2239f5059d3",
+    "ts": "2026-12-24T15:21:35.565Z",
+    "ch": "influencefranco",
+    "artists": "La Baltringue",
+    "title": "Dansent"
+  },
+  {
+    "id": "98523cbc-865d-63d5-e5b5-f4ce6877b40b",
+    "ts": "2026-12-24T15:19:53.868Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "3ba5bc5e-a20b-9c2f-c799-e1fe15390681",
+    "ts": "2026-12-24T15:19:40.176Z",
+    "ch": "attitudefranco",
+    "artists": "Vaillance",
+    "title": "Envie de me reposer"
+  },
+  {
+    "id": "b679e719-8b3d-0a7e-38bd-eb19c3dc76e2",
+    "ts": "2026-12-24T15:19:06.628Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
     "id": "274c3911-b749-2bf3-b53d-924315442a6f",
     "ts": "2026-12-24T15:16:52.370Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "3450bcd7-c362-6f79-ea7a-ce70d1a144a8",
-    "ts": "2026-12-23T20:47:35.569Z",
-    "ch": "attitudefranco",
-    "artists": "Signee florence",
-    "title": "Donne-moi"
-  },
-  {
-    "id": "c3bd2845-9189-65ce-4c43-ae427a083438",
-    "ts": "2026-12-23T20:46:20.827Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "c46f3ed8-4f3e-affc-d0c1-622fc66bcbd7",
-    "ts": "2026-12-23T20:43:45.348Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "d7005a19-4bc8-8bd9-1c44-0e5f7098233b",
-    "ts": "2026-12-23T20:43:32.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Piaf chanterait du rock (1989)"
-  },
-  {
-    "id": "0f89ea37-03cb-90df-a4e1-7227b495b445",
-    "ts": "2026-12-23T20:43:06.684Z",
-    "ch": "influencefranco",
-    "artists": "6ODEM3",
-    "title": "Hedi Dior"
-  },
-  {
-    "id": "558055a8-218c-8e59-cd32-4a4930105300",
-    "ts": "2026-12-23T20:40:57.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
   }
 ]
