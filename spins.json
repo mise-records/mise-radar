@@ -1,5 +1,33 @@
 [
   {
+    "id": "f252265e-6732-8ccd-1c4c-f7b452f36d6c",
+    "ts": "2026-12-24T08:18:18.299Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "0515021d-cf76-e89d-11b1-3c8f9067b4f1",
+    "ts": "2026-12-24T08:18:01.674Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "f3569ffc-cbbc-4081-1b02-0f578d496670",
+    "ts": "2026-12-24T08:15:50.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Ester",
+    "title": "Oui, je l'adore (1989)"
+  },
+  {
+    "id": "87febd6a-05a5-d5a1-3e6c-0ccb14ac5047",
+    "ts": "2026-12-24T08:15:34.152Z",
+    "ch": "influencefranco",
+    "artists": "Joe Rocca",
+    "title": "Focus"
+  },
+  {
     "id": "36b0a21b-452b-e7f4-01c8-389af3defcde",
     "ts": "2026-12-24T08:13:01.828Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "413046ee-1e93-9872-f164-0ba526fd68bf",
-    "ts": "2026-12-23T13:36:32.643Z",
-    "ch": "attitudefranco",
-    "artists": "Elliot Maginot",
-    "title": "Parmi les autres"
-  },
-  {
-    "id": "3f44ab5e-6efd-a0bf-97f6-649e325aedfc",
-    "ts": "2026-12-23T13:35:59.220Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "e937898d-63dc-a6c2-65d9-343e346d4fca",
-    "ts": "2026-12-23T13:33:28.189Z",
-    "ch": "attitudefranco",
-    "artists": "Kinkead",
-    "title": "Atomic Suzie"
-  },
-  {
-    "id": "38ad9d3e-2075-17ca-81f3-f5fa94b3e4b1",
-    "ts": "2026-12-23T13:33:02.626Z",
-    "ch": "influencefranco",
-    "artists": "jgamalielz, Greezy",
-    "title": "Vaisseau"
   }
 ]
