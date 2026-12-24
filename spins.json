@@ -1,5 +1,47 @@
 [
   {
+    "id": "c61daa1e-9bc2-6c3b-feee-2d5e6e108ed6",
+    "ts": "2026-12-24T09:34:35.195Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "2c061fdf-c7c4-2d3e-6989-47da4ecc068f",
+    "ts": "2026-12-24T09:33:40.730Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
+    "id": "892cde9a-eea4-2e8e-d5e5-4211bc2c272f",
+    "ts": "2026-12-24T09:33:08.563Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "341925aa-ebc1-4c0a-9f4c-2ca43746a50c",
+    "ts": "2026-12-24T09:31:08.901Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
+    "id": "39517fc1-b7ea-a3c5-140d-bea2cf0523d7",
+    "ts": "2026-12-24T09:30:38.354Z",
+    "ch": "lestubesfranco",
+    "artists": "Claire Lepage",
+    "title": "L'amour est la (1970)"
+  },
+  {
+    "id": "7657d991-06fc-70b3-71db-eba7b7311534",
+    "ts": "2026-12-24T09:29:14.862Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
     "id": "5cfcab18-321e-7ac2-58db-0b3f5152347d",
     "ts": "2026-12-24T09:27:26.653Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Colin Leo",
     "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "f7908917-8b8d-ee4f-0d73-a9d19a984fb7",
-    "ts": "2026-12-23T14:59:30.580Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "1cf2eff7-aa6a-9599-7226-08a779de7ec7",
-    "ts": "2026-12-23T14:57:43.730Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "360029d8-b7f0-b9f7-5505-166b9e5ff451",
-    "ts": "2026-12-23T14:57:08.336Z",
-    "ch": "influencefranco",
-    "artists": "Meryl, Theodora",
-    "title": "Paparazzi"
-  },
-  {
-    "id": "2f525bc1-c0b8-a016-2819-df31d9d0902c",
-    "ts": "2026-12-23T14:56:44.343Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "3863bef1-fe84-03dd-27a4-a83539b16aa6",
-    "ts": "2026-12-23T14:55:18.466Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "70121335-2bcd-53ea-0d3e-a616b9a93cd3",
-    "ts": "2026-12-23T14:53:31.509Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
   }
 ]
