@@ -1,5 +1,47 @@
 [
   {
+    "id": "38f670f0-2855-744c-6bab-3da618f726b8",
+    "ts": "2026-12-24T03:03:56.215Z",
+    "ch": "influencefranco",
+    "artists": "Clay and Friends",
+    "title": "Gainsbourg"
+  },
+  {
+    "id": "9979dee1-2563-d372-20fd-2e342134ff91",
+    "ts": "2026-12-24T03:03:39.251Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "5d101b32-02df-5843-5d52-1d24f8255ea6",
+    "ts": "2026-12-24T03:02:03.038Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Je cours après Marie (2014)"
+  },
+  {
+    "id": "321f711e-aae4-ea5d-53e0-368af8252981",
+    "ts": "2026-12-24T03:00:19.738Z",
+    "ch": "attitudefranco",
+    "artists": "Bon Enfant",
+    "title": "Porcelaine"
+  },
+  {
+    "id": "66904acd-d2b2-a86d-eff0-23eed61d4480",
+    "ts": "2026-12-24T03:00:11.934Z",
+    "ch": "influencefranco",
+    "artists": "Imposs, Raccoon & Hilarious Riders",
+    "title": "GodSpeed"
+  },
+  {
+    "id": "b42e78ef-d012-b535-e47d-d9dd43ef311c",
+    "ts": "2026-12-24T02:59:01.573Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
     "id": "88df2722-1f64-eadb-8cc5-5869aa81f6ac",
     "ts": "2026-12-24T02:56:54.282Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Marie tu pleures (2010)"
-  },
-  {
-    "id": "7a6e274c-69bf-a9a9-4a8c-dba8e41e2e99",
-    "ts": "2026-12-23T08:24:41.408Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "99529fa5-5ec3-c9f6-1d1f-3687a87fe6ef",
-    "ts": "2026-12-23T08:23:08.897Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "06f131d2-8e8b-1e5c-7a68-7faab2807f0e",
-    "ts": "2026-12-23T08:21:42.809Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel belanger",
-    "title": "Quand le jour se leve (1992)"
-  },
-  {
-    "id": "a11042a0-8113-cf52-d00e-62d848e94ec2",
-    "ts": "2026-12-23T08:19:46.135Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "ba2d1f3e-f2b7-05cf-f2f1-ceefa5e94841",
-    "ts": "2026-12-23T08:18:42.919Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent Longtemps Enormement (Phono Remix)"
-  },
-  {
-    "id": "da728c55-c33d-b9fe-54af-2aa154c4ae7c",
-    "ts": "2026-12-23T08:17:35.259Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
