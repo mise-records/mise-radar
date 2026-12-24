@@ -1,5 +1,26 @@
 [
   {
+    "id": "8462e0ab-534c-6b44-3280-d19f7850138d",
+    "ts": "2026-12-24T02:42:30.433Z",
+    "ch": "influencefranco",
+    "artists": "Mc12 & Zach Chico",
+    "title": "Bruce Wayne"
+  },
+  {
+    "id": "dccca1ea-49bd-d002-9ff7-16b988be4300",
+    "ts": "2026-12-24T02:42:23.875Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "Amaro"
+  },
+  {
+    "id": "ece86c52-b22b-c18f-0537-e343af62e5e9",
+    "ts": "2026-12-24T02:42:13.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Madiba King",
+    "title": "Je R'viendrai D'main"
+  },
+  {
     "id": "edcf9fba-5392-246f-ac66-74d8517511b5",
     "ts": "2026-12-24T02:39:47.297Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Noel mille feux"
-  },
-  {
-    "id": "17effee1-1e43-e10e-9718-0b5eeb67b005",
-    "ts": "2026-12-23T08:00:20.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "1d056b31-0b10-d7f7-4b62-9d3803ddf09b",
-    "ts": "2026-12-23T08:00:11.233Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Militante is back"
-  },
-  {
-    "id": "b8cf59f0-8612-79f6-aa81-f661b40d5823",
-    "ts": "2026-12-23T07:58:28.480Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
   }
 ]
