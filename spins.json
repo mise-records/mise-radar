@@ -1,5 +1,33 @@
 [
   {
+    "id": "2b9008ed-9942-ebf4-2909-f0d7ddfc915e",
+    "ts": "2026-12-24T15:43:40.092Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "b2adbab8-3055-304c-1105-6e5dce7ce9dc",
+    "ts": "2026-12-24T15:43:10.930Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "A l'est d'Eden (2018)"
+  },
+  {
+    "id": "f92cd105-6f2d-c40b-375a-ed487c1772b0",
+    "ts": "2026-12-24T15:42:11.822Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "d7f36eb7-7190-9cfb-970a-57558b0133e3",
+    "ts": "2026-12-24T15:40:06.989Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
     "id": "ca5e90bb-d1b0-1b91-38bc-db97d8dc8e4a",
     "ts": "2026-12-24T15:38:32.363Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rick Hughes",
     "title": "Dans la Peau (feat. Robby Krieger)"
-  },
-  {
-    "id": "c3bc8db4-b44c-466f-bad3-20ad08ee3e8c",
-    "ts": "2026-12-23T21:08:24.638Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pitou"
-  },
-  {
-    "id": "eb58c9c9-7d0e-6f9c-f861-c7809f3b07f0",
-    "ts": "2026-12-23T21:06:26.843Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "9a8db99b-6b4e-68ea-a988-85f73a67fa82",
-    "ts": "2026-12-23T21:06:15.147Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "12cbf0dd-0379-62d1-ec04-37fdc7305655",
-    "ts": "2026-12-23T21:03:38.847Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
   }
 ]
