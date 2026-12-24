@@ -1,5 +1,26 @@
 [
   {
+    "id": "4be377e5-4354-b4be-43ca-0d3d5283a7d3",
+    "ts": "2026-12-24T21:54:28.162Z",
+    "ch": "influencefranco",
+    "artists": "Izzy-S",
+    "title": "Corleone"
+  },
+  {
+    "id": "acae65ea-6968-db31-29f6-6abc590f20c1",
+    "ts": "2026-12-24T21:54:22.047Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "4ea094e9-610b-b8f4-df35-97e51607ed11",
+    "ts": "2026-12-24T21:53:08.980Z",
+    "ch": "attitudefranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
     "id": "976e9ea0-5522-05d4-c6bd-b830371dc8fa",
     "ts": "2026-12-24T21:52:01.365Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Guillaume Bordel",
     "title": "Minivan"
-  },
-  {
-    "id": "2c90e16a-5e33-64d1-61e6-1800809dbf1c",
-    "ts": "2026-12-24T03:20:27.335Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Je sais, je sais (1990)"
-  },
-  {
-    "id": "c7ce6fdf-1892-b472-6ef6-b4da7a2ed1e3",
-    "ts": "2026-12-24T03:19:17.579Z",
-    "ch": "influencefranco",
-    "artists": "Hopiho",
-    "title": "Arretez de piller nos bleds (feat. Alyss Ebogo)"
-  },
-  {
-    "id": "c6120644-9a84-9836-1459-9a6fd8c14980",
-    "ts": "2026-12-24T03:18:50.826Z",
-    "ch": "attitudefranco",
-    "artists": "Tes Amants",
-    "title": "Condo"
   }
 ]
