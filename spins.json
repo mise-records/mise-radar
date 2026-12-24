@@ -1,5 +1,33 @@
 [
   {
+    "id": "921b1135-453c-5e8f-8482-bed91d6f3bff",
+    "ts": "2026-12-24T05:19:06.516Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "Drapeau noir"
+  },
+  {
+    "id": "623b71c5-8f9c-2c8a-00fb-2946fa84e588",
+    "ts": "2026-12-24T05:18:56.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "6f5c62f6-f01d-980c-2557-3e48e0fd1d67",
+    "ts": "2026-12-24T05:17:34.308Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "18329eca-0e3b-6e13-5fd8-1013ca2fdbc1",
+    "ts": "2026-12-24T05:15:18.844Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Les doigts dans les yeux"
+  },
+  {
     "id": "e96608eb-8042-35ad-a853-fddf22e4981b",
     "ts": "2026-12-24T05:14:26.449Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ingrid St-Pierre",
     "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "b0a9a236-4bf1-5152-f24e-c8f1988dd046",
-    "ts": "2026-12-23T10:39:06.663Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "bb1af684-5a01-cf82-26f6-6be62fbec0b6",
-    "ts": "2026-12-23T10:38:57.457Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "63b6ce14-4009-ae1c-4900-33b743ab834a",
-    "ts": "2026-12-23T10:36:03.760Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Je joue de la guitare (1998)"
-  },
-  {
-    "id": "e2789ebd-97bb-e2a5-5867-41b5868f6a34",
-    "ts": "2026-12-23T10:35:55.869Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
   }
 ]
