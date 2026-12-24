@@ -1,5 +1,47 @@
 [
   {
+    "id": "44a9a659-d2a4-c3c8-c5e3-348dba15cf3b",
+    "ts": "2026-12-24T14:09:56.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "61d15772-8d2c-4db1-2fc9-a0e8fc348db5",
+    "ts": "2026-12-24T14:09:19.189Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "91823ebc-3758-17b4-73c5-fa2920fb8dc8",
+    "ts": "2026-12-24T14:07:35.925Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
+    "id": "88bef029-726a-51c8-68f4-85c3febd2432",
+    "ts": "2026-12-24T14:07:31.683Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "8443ac5e-7739-cb4e-c95c-897c6906d732",
+    "ts": "2026-12-24T14:06:51.551Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "890952e8-664e-9ecc-f318-f53daa0d70f3",
+    "ts": "2026-12-24T14:04:58.421Z",
+    "ch": "influencefranco",
+    "artists": "Plame Okt",
+    "title": "OK SANS LE T"
+  },
+  {
     "id": "1a252266-72ff-5937-49b9-00061ddade40",
     "ts": "2026-12-24T14:04:18.255Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Rivard",
     "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "14f68928-d265-9f0a-5db1-ec1ac5528d67",
-    "ts": "2026-12-23T19:37:23.544Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "48ad006a-a3e0-faa5-20b7-fabc3e00e757",
-    "ts": "2026-12-23T19:36:44.486Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
-  },
-  {
-    "id": "557914b7-91b2-d7ab-e6d7-76a3a9b610d0",
-    "ts": "2026-12-23T19:35:36.337Z",
-    "ch": "attitudefranco",
-    "artists": "Les Baronets",
-    "title": "Voila que revient le Pere Noel"
-  },
-  {
-    "id": "ba5dd716-fa80-5b03-5034-681ca1b2cab2",
-    "ts": "2026-12-23T19:33:54.162Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Bardot et Serge Gainsbourg",
-    "title": "Bonnie and Clyde (1968)"
-  },
-  {
-    "id": "f68fd747-08a8-950f-b2dc-c16431aff4f4",
-    "ts": "2026-12-23T19:32:48.901Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "bf6ea723-9d53-34d5-7b3c-908cd52e9137",
-    "ts": "2026-12-23T19:32:18.129Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
