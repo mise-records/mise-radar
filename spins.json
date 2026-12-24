@@ -1,5 +1,47 @@
 [
   {
+    "id": "36f9ed76-245b-ee51-c921-5019f340d0c3",
+    "ts": "2026-12-24T10:13:44.804Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "2d34ca5e-4c07-41ff-46f5-9d3882728a22",
+    "ts": "2026-12-24T10:13:38.858Z",
+    "ch": "influencefranco",
+    "artists": "Après Tout",
+    "title": "On fera briller le ciel"
+  },
+  {
+    "id": "7bea1a7a-fb68-5cc5-df0f-ce8cc6f9b920",
+    "ts": "2026-12-24T10:13:31.426Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "c560bedb-10a8-5aec-021c-181629f882ab",
+    "ts": "2026-12-24T10:11:26.510Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "83750092-5eff-6439-4bb1-7a23e37a5b98",
+    "ts": "2026-12-24T10:10:45.119Z",
+    "ch": "attitudefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Lumiere"
+  },
+  {
+    "id": "5977c95b-aab7-2f98-0571-67cb204fc86a",
+    "ts": "2026-12-24T10:10:15.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
     "id": "e83f2584-bbf0-7f58-3998-f1176d2fde85",
     "ts": "2026-12-24T10:08:42.788Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "a9b38901-a977-4c37-657a-856eb23c626c",
-    "ts": "2026-12-23T15:40:42.329Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "fb290725-1b0f-c3e2-445b-4ee9cafb0138",
-    "ts": "2026-12-23T15:40:21.295Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "1cb5db13-b2be-3423-9cee-4d3410cacb40",
-    "ts": "2026-12-23T15:38:24.399Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "c1278fe7-3d01-9590-0260-9a4e96fb6228",
-    "ts": "2026-12-23T15:37:58.305Z",
-    "ch": "attitudefranco",
-    "artists": "Zoey Daferuru",
-    "title": "Danser autour du sapin vert"
-  },
-  {
-    "id": "b1d63708-ab12-0b2c-3dd8-dbc3c05a2fe0",
-    "ts": "2026-12-23T15:37:03.736Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "27370669-9372-cfdc-75d2-1d2e766c0743",
-    "ts": "2026-12-23T15:35:18.908Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "C'est Noel quand tu es la"
   }
 ]
