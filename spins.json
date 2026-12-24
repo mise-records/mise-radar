@@ -1,5 +1,47 @@
 [
   {
+    "id": "edcf9fba-5392-246f-ac66-74d8517511b5",
+    "ts": "2026-12-24T02:39:47.297Z",
+    "ch": "influencefranco",
+    "artists": "Loryann",
+    "title": "Gimme Some Love (VF)"
+  },
+  {
+    "id": "1ff21faa-a3f6-8206-e1f1-f8be2fe98a1c",
+    "ts": "2026-12-24T02:39:16.266Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "9488205e-9018-3bad-95e3-0510fdb7f9af",
+    "ts": "2026-12-24T02:38:44.173Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Lafontaine",
+    "title": "Coeur de loup (1989)"
+  },
+  {
+    "id": "82b64ae0-15e7-62af-5b08-0241525cc448",
+    "ts": "2026-12-24T02:36:24.413Z",
+    "ch": "influencefranco",
+    "artists": "Sunny Duval",
+    "title": "Pourquoi faire aujourd'hui - Remix (feat. Lisa LeBlanc)"
+  },
+  {
+    "id": "579312e5-4cb5-057e-e2fe-6670bedd143e",
+    "ts": "2026-12-24T02:35:44.168Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel quand tu es la"
+  },
+  {
+    "id": "cf9af021-8146-0516-f653-bdc66d7e9453",
+    "ts": "2026-12-24T02:35:43.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
     "id": "b53924cb-3fce-fbab-d905-54559890ed69",
     "ts": "2026-12-24T02:33:18.110Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Loue",
     "title": "Chrysalide"
-  },
-  {
-    "id": "921ca234-ac96-f8d6-0673-b062177aac78",
-    "ts": "2026-12-23T07:57:39.501Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "No Pain, No Game (feat. Souldia)"
-  },
-  {
-    "id": "4b93406f-2c1e-70fb-7dbd-eef6f661b312",
-    "ts": "2026-12-23T07:57:06.899Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "3dc36645-756f-6f65-a3a1-85f3584e0ff6",
-    "ts": "2026-12-23T07:55:40.812Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "b75dd3aa-1064-9f99-b426-cd312d01a041",
-    "ts": "2026-12-23T07:54:06.644Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "eb122579-2817-0bc9-bfb1-76f138d5b268",
-    "ts": "2026-12-23T07:53:47.965Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Baiser sale (2004)"
-  },
-  {
-    "id": "3b5231db-11de-d546-a2cd-d33ce44969f0",
-    "ts": "2026-12-23T07:51:26.493Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
   }
 ]
