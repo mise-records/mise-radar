@@ -1,5 +1,26 @@
 [
   {
+    "id": "cdf3cca2-2271-565b-6c13-be84fb7378f2",
+    "ts": "2026-12-24T04:47:07.281Z",
+    "ch": "influencefranco",
+    "artists": "Donzelle",
+    "title": "Genie"
+  },
+  {
+    "id": "460551c1-7f0f-4dde-820d-07e449021144",
+    "ts": "2026-12-24T04:47:02.534Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
+    "id": "2b5d0ca4-0907-b229-875a-089f8666fb9a",
+    "ts": "2026-12-24T04:46:29.448Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
     "id": "6951d588-844c-4124-5eab-bb86d18b76fc",
     "ts": "2026-12-24T04:44:41.164Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "1521a5f2-441e-5bfc-0813-fad2953e849e",
-    "ts": "2026-12-23T10:07:54.401Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
-  },
-  {
-    "id": "4e4e452c-52ce-2d62-fb91-99a89f4bfeca",
-    "ts": "2026-12-23T10:06:16.718Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "81aa2906-c3b8-b4eb-3964-ee0cc29f49a4",
-    "ts": "2026-12-23T10:04:41.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
   }
 ]
