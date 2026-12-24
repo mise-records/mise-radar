@@ -1,5 +1,26 @@
 [
   {
+    "id": "3322e7ac-0284-e06a-da52-fff12686b321",
+    "ts": "2026-12-24T02:12:05.718Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Cossette",
+    "title": "Reste si tu veux (1996)"
+  },
+  {
+    "id": "1af337d1-a422-d7f6-8644-79fef1d27d0e",
+    "ts": "2026-12-24T02:11:32.285Z",
+    "ch": "attitudefranco",
+    "artists": "Noé Talbot",
+    "title": "Va donc te trouver une job"
+  },
+  {
+    "id": "f0e71ae9-eeec-dc5e-2697-49a64f4a3c02",
+    "ts": "2026-12-24T02:11:01.121Z",
+    "ch": "influencefranco",
+    "artists": "Fouki, Soran",
+    "title": "Allez"
+  },
+  {
     "id": "6ce9a429-1238-60ba-dba7-c72a4c854fed",
     "ts": "2026-12-24T02:07:54.927Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Belanger",
     "title": "Tout viendra s'effacer"
-  },
-  {
-    "id": "22b46925-9b68-afce-bcfe-2a0cc75151cd",
-    "ts": "2026-12-23T07:28:17.003Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "c2acaa10-7147-1bab-b057-2e14108dae64",
-    "ts": "2026-12-23T07:26:04.831Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "fd369967-bda3-84fd-b6be-69329c197a51",
-    "ts": "2026-12-23T07:26:04.803Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
   }
 ]
