@@ -1,5 +1,26 @@
 [
   {
+    "id": "4e6a9a15-3a2a-e506-12c0-d6f9d8b8720f",
+    "ts": "2026-12-24T17:32:47.114Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "ca99b186-4d6f-e500-a427-21f9e2e83ab6",
+    "ts": "2026-12-24T17:31:08.157Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "ece51ddb-35fa-4ac2-ec3a-6a3184a24daa",
+    "ts": "2026-12-24T17:30:47.497Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "553a17c7-29d7-487a-03dc-6b1804b53514",
     "ts": "2026-12-24T17:29:30.630Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gustafson",
     "title": "Full Sentimental"
-  },
-  {
-    "id": "1c7939cd-2052-30e3-ea28-58658187ea1e",
-    "ts": "2026-12-23T22:55:42.079Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "f7543811-d879-a42a-102d-d311f39bd0fb",
-    "ts": "2026-12-23T22:53:51.146Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "a19b042b-d253-34b7-eba9-b0c62dfbae93",
-    "ts": "2026-12-23T22:53:16.221Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
   }
 ]
