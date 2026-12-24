@@ -1,5 +1,47 @@
 [
   {
+    "id": "0e079687-f7aa-5138-ffdc-8fe71bb73808",
+    "ts": "2026-12-24T09:14:57.403Z",
+    "ch": "attitudefranco",
+    "artists": "Benoit Rocheleau",
+    "title": "Accent gravé (2011)"
+  },
+  {
+    "id": "e3290958-738e-ba7b-bc29-fd6268e871fb",
+    "ts": "2026-12-24T09:14:11.421Z",
+    "ch": "influencefranco",
+    "artists": "Super Plage",
+    "title": "Pelicans (ft. Virginie B)"
+  },
+  {
+    "id": "72562248-528b-0876-10d5-1e823ffde6c6",
+    "ts": "2026-12-24T09:14:07.794Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "e39e6665-96d3-1fbc-9b7b-4aa8eb7d1b75",
+    "ts": "2026-12-24T09:11:43.170Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
+    "id": "83ff7126-a39d-25f0-5e3c-741eb1853089",
+    "ts": "2026-12-24T09:11:30.984Z",
+    "ch": "influencefranco",
+    "artists": "Olivia Stone",
+    "title": "Isabelle"
+  },
+  {
+    "id": "a6122fe5-5766-3f67-f083-86c894f97ba5",
+    "ts": "2026-12-24T09:10:37.398Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Voila (1967)"
+  },
+  {
     "id": "95d48564-7c08-0e59-1153-160d03d6e3c5",
     "ts": "2026-12-24T09:08:37.494Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Galaxie",
     "title": "Piste01 (2011)"
-  },
-  {
-    "id": "2f9a44f9-ee4c-7b77-b71e-06d2fbd0ed27",
-    "ts": "2026-12-23T14:39:07.396Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "649e0733-41a9-4890-7004-1a5ac15ee3f7",
-    "ts": "2026-12-23T14:38:58.648Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Dix-Iple Deca",
-    "title": "So Petty (feat. D-Baby)"
-  },
-  {
-    "id": "784538fa-04b1-90ea-dc8c-f108016e39c2",
-    "ts": "2026-12-23T14:37:41.218Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "69b4cf45-7ad1-300a-d5ab-14dfa9c527d9",
-    "ts": "2026-12-23T14:35:51.471Z",
-    "ch": "attitudefranco",
-    "artists": "Bellerive",
-    "title": "Decembre"
-  },
-  {
-    "id": "a24fc267-a354-a9c0-73ee-115d70c9c5ce",
-    "ts": "2026-12-23T14:35:46.413Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "e8b85784-3d8d-508e-61b9-e62527f85bc2",
-    "ts": "2026-12-23T14:33:39.203Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Le sentier de neige"
   }
 ]
