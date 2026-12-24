@@ -1,5 +1,26 @@
 [
   {
+    "id": "ed772c85-86c3-e7d9-86f5-29b878d6264c",
+    "ts": "2026-12-24T01:02:31.968Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "76691b90-da24-b5c5-f451-4d53fa4c33e9",
+    "ts": "2026-12-24T01:02:20.535Z",
+    "ch": "influencefranco",
+    "artists": "Miss Sassoeur",
+    "title": "Mon absence"
+  },
+  {
+    "id": "9d12fc4e-c128-7b0b-a0f3-465ca4fbbe5a",
+    "ts": "2026-12-24T01:01:10.572Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
     "id": "3fe16ee3-a0d0-887d-c413-6837a204b533",
     "ts": "2026-12-24T00:59:29.350Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "Down with you"
-  },
-  {
-    "id": "7808ff4e-4eb4-66dd-7925-968d48f8da76",
-    "ts": "2026-12-23T06:22:16.394Z",
-    "ch": "attitudefranco",
-    "artists": "La Quête",
-    "title": "Dans ton piège"
-  },
-  {
-    "id": "394fcc7f-b2c4-f0fd-2a34-decbd8689db3",
-    "ts": "2026-12-23T06:19:15.690Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "2d88469e-f94d-e761-1ec8-d577208a329e",
-    "ts": "2026-12-23T06:17:43.518Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "L'imaginaire #6 (la Resignation)"
   }
 ]
