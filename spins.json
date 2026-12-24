@@ -1,5 +1,47 @@
 [
   {
+    "id": "0df42fd6-efde-0870-dcf0-afface4fbfb4",
+    "ts": "2026-12-24T21:44:24.764Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "9fc933fe-b62d-f75d-c2c1-79f781de8fc8",
+    "ts": "2026-12-24T21:42:50.791Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "L'amour existe encore (1991)"
+  },
+  {
+    "id": "eb2cfcf6-dc6d-69e0-9820-1b07d34293f6",
+    "ts": "2026-12-24T21:41:45.616Z",
+    "ch": "attitudefranco",
+    "artists": "Mauvais Amis",
+    "title": "Noel bleu"
+  },
+  {
+    "id": "8e0f18e0-efb2-055f-2c5f-29df44ed82b6",
+    "ts": "2026-12-24T21:41:16.283Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "e7556fad-b996-096f-8a9c-db4afb5b1a60",
+    "ts": "2026-12-24T21:40:23.773Z",
+    "ch": "influencefranco",
+    "artists": "Gnino",
+    "title": "7/7"
+  },
+  {
+    "id": "fae4b0f0-be74-bc08-7e79-108189b4e56e",
+    "ts": "2026-12-24T21:39:33.868Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
     "id": "764e53bc-0fba-6f2b-247b-f53d593a10b7",
     "ts": "2026-12-24T21:38:20.704Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "RATATA"
-  },
-  {
-    "id": "5504cc6d-2b54-3271-f03e-7badbc134991",
-    "ts": "2026-12-24T03:10:08.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "e005dcd0-540d-9481-7722-8534e93876d4",
-    "ts": "2026-12-24T03:07:22.822Z",
-    "ch": "attitudefranco",
-    "artists": "Maelydee",
-    "title": "Ambre"
-  },
-  {
-    "id": "60637746-b576-0537-1bc6-01ce5f08db2a",
-    "ts": "2026-12-24T03:07:22.198Z",
-    "ch": "influencefranco",
-    "artists": "Jodo Kast, L'Gros, DJ.Horg",
-    "title": "Hard"
-  },
-  {
-    "id": "1ec39967-cd6a-5a9c-d41e-b8e8212623dd",
-    "ts": "2026-12-24T03:05:44.861Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "38f670f0-2855-744c-6bab-3da618f726b8",
-    "ts": "2026-12-24T03:03:56.215Z",
-    "ch": "influencefranco",
-    "artists": "Clay and Friends",
-    "title": "Gainsbourg"
-  },
-  {
-    "id": "9979dee1-2563-d372-20fd-2e342134ff91",
-    "ts": "2026-12-24T03:03:39.251Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
   }
 ]
