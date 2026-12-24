@@ -1,5 +1,40 @@
 [
   {
+    "id": "d515ca8c-a305-aa89-4618-434c34371534",
+    "ts": "2026-12-24T13:00:00.373Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "0687fe40-ada7-8e11-ed17-48559e71944a",
+    "ts": "2026-12-24T12:58:35.979Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
+    "id": "de663dbb-f88d-66db-8dca-d9c84e2e6f85",
+    "ts": "2026-12-24T12:57:24.076Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph Edgar",
+    "title": "Decembre, au bord de l’ocean"
+  },
+  {
+    "id": "7d4ee828-abee-cb75-df97-14084e8c39ef",
+    "ts": "2026-12-24T12:56:56.971Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "a6894711-7803-9340-d2a6-c58aef187ed4",
+    "ts": "2026-12-24T12:54:16.869Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
     "id": "1c6fce72-0f68-602d-b20c-def8c9d5542d",
     "ts": "2026-12-24T12:53:50.106Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marjo",
     "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "947968b6-6344-af13-4ac8-e4a9edc5b655",
-    "ts": "2026-12-23T18:19:56.026Z",
-    "ch": "attitudefranco",
-    "artists": "Chats Sauvages",
-    "title": "Marjo a propos de"
-  },
-  {
-    "id": "12b0c0c7-edf4-d330-47ba-639142252600",
-    "ts": "2026-12-23T18:18:56.933Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "56c7c891-a062-63da-c182-c332b85fea23",
-    "ts": "2026-12-23T18:18:46.644Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
-  },
-  {
-    "id": "7ceadba8-bd4a-2766-dc4a-88e74e20387c",
-    "ts": "2026-12-23T18:15:49.491Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "ff8cf9bb-7880-862b-58e6-33b633c55680",
-    "ts": "2026-12-23T18:15:07.552Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Sans visage"
   }
 ]
