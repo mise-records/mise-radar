@@ -1,5 +1,26 @@
 [
   {
+    "id": "411d2873-7b8c-0cdb-4bec-be6cfdd00019",
+    "ts": "2026-12-24T01:23:00.073Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Requiem Pour Un Con"
+  },
+  {
+    "id": "3ecf3a0a-df4b-a2be-c248-aec949357333",
+    "ts": "2026-12-24T01:22:16.669Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "6a9e96f6-31ec-978f-214b-26cf7bdbb228",
+    "ts": "2026-12-24T01:21:29.651Z",
+    "ch": "influencefranco",
+    "artists": "Orange Cuervo",
+    "title": "Burnout"
+  },
+  {
     "id": "c15e1c47-6640-b680-4f0b-afbaeb4ee017",
     "ts": "2026-12-24T01:19:24.121Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Conifère",
     "title": "Faits d'armes en chants"
-  },
-  {
-    "id": "98d35f66-a59a-cd44-e4b5-7659615a5b08",
-    "ts": "2026-12-23T06:40:47.432Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "71e2c8bc-166d-9dfa-b587-fd96aeb5adaf",
-    "ts": "2026-12-23T06:39:29.620Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "Mini jupe et watusi"
-  },
-  {
-    "id": "bbd0a923-e3a5-b7da-9d73-550194ed3178",
-    "ts": "2026-12-23T06:37:57.037Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Le Shack à Hector (2000)"
   }
 ]
