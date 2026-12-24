@@ -1,5 +1,26 @@
 [
   {
+    "id": "d66ffdfb-9c99-badf-99ab-48db4d6ca180",
+    "ts": "2026-12-24T13:39:33.968Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "385655ea-edc7-271a-1f61-30c118ab3638",
+    "ts": "2026-12-24T13:38:58.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "e78ae7da-224f-37c2-4c5d-e99818201827",
+    "ts": "2026-12-24T13:38:04.635Z",
+    "ch": "attitudefranco",
+    "artists": "Pilou",
+    "title": "C'est mon histoire"
+  },
+  {
     "id": "bb3014c3-2c5a-1f8d-f6f8-da2b08175d90",
     "ts": "2026-12-24T13:36:29.454Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "d55965a0-efe3-78b9-31eb-ddb3b41545a2",
-    "ts": "2026-12-23T19:02:30.258Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
-  },
-  {
-    "id": "e72b220a-f4cf-77bc-f145-acfa35a83816",
-    "ts": "2026-12-23T19:01:46.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "b774c3fd-362b-f2b0-60ca-5723102f0cae",
-    "ts": "2026-12-23T19:01:39.522Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
   }
 ]
