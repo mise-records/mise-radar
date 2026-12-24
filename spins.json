@@ -1,5 +1,33 @@
 [
   {
+    "id": "bcb5fa00-3d19-e8ef-e441-a339f077ecbb",
+    "ts": "2026-12-24T12:33:24.313Z",
+    "ch": "attitudefranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "64852c52-3526-a2e2-3208-d4a7b57d0bb2",
+    "ts": "2026-12-24T12:33:19.812Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "f0a1820b-deef-2a17-cea1-e0e3d1fd1d42",
+    "ts": "2026-12-24T12:32:09.643Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "49428071-ccac-1148-b108-491af18dafdc",
+    "ts": "2026-12-24T12:30:29.629Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Si je rampe"
+  },
+  {
     "id": "2f3a6bcc-31b0-e720-7378-82c805f5aefc",
     "ts": "2026-12-24T12:29:36.481Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Rainbow"
-  },
-  {
-    "id": "3d7b37a6-668a-9a30-3831-2243c7865533",
-    "ts": "2026-12-23T17:53:54.975Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "5f5c7e7e-663d-199d-3e7d-aabc66dbdf11",
-    "ts": "2026-12-23T17:53:43.627Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "ecb93f80-c12b-c1af-f860-ff16973aa4ce",
-    "ts": "2026-12-23T17:51:14.036Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "2d5d16cd-a0db-21ce-078b-6af20c013ca4",
-    "ts": "2026-12-23T17:50:56.370Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Correct"
   }
 ]
