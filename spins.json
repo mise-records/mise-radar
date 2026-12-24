@@ -1,5 +1,26 @@
 [
   {
+    "id": "61cd89d2-fee9-8f1a-ddff-5533009f5d37",
+    "ts": "2026-12-24T09:58:17.479Z",
+    "ch": "attitudefranco",
+    "artists": "Mitaine",
+    "title": "Béluga"
+  },
+  {
+    "id": "e9aa8b2b-dbda-ef99-0338-fe249112a848",
+    "ts": "2026-12-24T09:56:36.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "fb3e6205-3258-894e-4d88-bfc25759e807",
+    "ts": "2026-12-24T09:56:06.796Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Rien ne m'etonne"
+  },
+  {
     "id": "3d7a4577-eeed-d52c-316b-372aa468d24f",
     "ts": "2026-12-24T09:55:04.326Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "9de4f8f2-5f54-1ec0-c563-f6e2e5a253de",
-    "ts": "2026-12-23T15:22:24.099Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "811fc121-3a52-2268-7a6e-ba45465ee98c",
-    "ts": "2026-12-23T15:21:53.791Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Dyotte, Vanille",
-    "title": "Mon hirondelle"
-  },
-  {
-    "id": "a2287629-3ae6-9572-dc7a-5192a412fda1",
-    "ts": "2026-12-23T15:19:07.920Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
   }
 ]
