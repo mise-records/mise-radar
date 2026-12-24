@@ -1,5 +1,26 @@
 [
   {
+    "id": "812830b0-6b69-6410-36af-4198ccaf915b",
+    "ts": "2026-12-24T11:08:48.883Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "b214beeb-d5ff-4030-6527-6f948353d2b1",
+    "ts": "2026-12-24T11:08:03.809Z",
+    "ch": "influencefranco",
+    "artists": "Moses Belanger",
+    "title": "A la mer (Ft. thais Sala)"
+  },
+  {
+    "id": "423f3e03-1e9d-d963-bd0d-54d4c7b8e61b",
+    "ts": "2026-12-24T11:05:45.238Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
     "id": "a0b24fb1-4db7-a525-ce3a-d93c92ccf432",
     "ts": "2026-12-24T11:04:19.157Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Umami"
-  },
-  {
-    "id": "d0d41d16-9f40-84a7-075c-53cc51c2ebf9",
-    "ts": "2026-12-23T16:34:13.308Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "aa39e9a6-81a1-e916-4b24-068b5254ea0e",
-    "ts": "2026-12-23T16:34:12.277Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "On ne change pas (1998)"
-  },
-  {
-    "id": "fc21beba-1c11-1c04-9a52-2d2f98fac9d1",
-    "ts": "2026-12-23T16:33:28.331Z",
-    "ch": "influencefranco",
-    "artists": "Zagata & Rymz",
-    "title": "Legendes"
   }
 ]
