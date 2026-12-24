@@ -1,5 +1,26 @@
 [
   {
+    "id": "29a5967b-3b11-1e0e-d2ed-c900f4e321d5",
+    "ts": "2026-12-24T14:26:38.789Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Candy"
+  },
+  {
+    "id": "8c95c464-d6ca-20fb-df87-9cd7af08ec2f",
+    "ts": "2026-12-24T14:26:38.716Z",
+    "ch": "attitudefranco",
+    "artists": "La Grosse Équipe",
+    "title": "Ma Yaris"
+  },
+  {
+    "id": "5cf15c7b-ed27-9218-5ab4-77e7cd8cdeac",
+    "ts": "2026-12-24T14:26:33.161Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
     "id": "28cab91f-f6c9-97a5-c517-05f12782fcbc",
     "ts": "2026-12-24T14:24:05.558Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Navet Confit",
     "title": "Encore"
-  },
-  {
-    "id": "010212f9-abec-acbc-8494-a9fb4020a6ab",
-    "ts": "2026-12-23T19:51:28.703Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "cacc312b-b8b9-2344-d3d0-052be95ccdbb",
-    "ts": "2026-12-23T19:51:04.735Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt, Jeycee",
-    "title": "JCOKT"
-  },
-  {
-    "id": "103608df-4787-127e-69cc-50a57e4b703d",
-    "ts": "2026-12-23T19:49:56.280Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
   }
 ]
