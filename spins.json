@@ -1,5 +1,40 @@
 [
   {
+    "id": "e5751430-a1cb-7276-07f2-b9f4c8c5c4db",
+    "ts": "2026-12-24T20:29:08.713Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "1880b872-9ec2-b89b-95b2-581623e78fa3",
+    "ts": "2026-12-24T20:28:21.916Z",
+    "ch": "attitudefranco",
+    "artists": "A.Roy, T. Larose, L-A. Cassidy",
+    "title": "Le Roy, La Rose Et Lou[p]"
+  },
+  {
+    "id": "5b722aa8-ea04-c63f-5c91-e25975e008be",
+    "ts": "2026-12-24T20:27:03.363Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Reve grand"
+  },
+  {
+    "id": "c57d5eeb-8636-de13-7381-1dd1cdb107ea",
+    "ts": "2026-12-24T20:27:00.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "A toutes les fois (1974)"
+  },
+  {
+    "id": "16cb1d49-3775-b4ef-73a4-0536239ec6fd",
+    "ts": "2026-12-24T20:25:19.102Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
     "id": "f2320adc-f6ee-258c-e939-93eee7184439",
     "ts": "2026-12-24T20:23:29.944Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marie-Mai",
     "title": "COMBIEN DE TEMPS"
-  },
-  {
-    "id": "2db7c6e8-5e1b-3461-a98f-9ab2eb35e5a3",
-    "ts": "2026-12-24T01:49:22.455Z",
-    "ch": "attitudefranco",
-    "artists": "Lucill",
-    "title": "Dimanche matin"
-  },
-  {
-    "id": "7dc91e40-f8f3-e193-a0ae-55b5f9508591",
-    "ts": "2026-12-24T01:47:48.293Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Everyday"
-  },
-  {
-    "id": "b95cb5c0-302f-97de-3517-5f94d4684a17",
-    "ts": "2026-12-24T01:46:34.469Z",
-    "ch": "attitudefranco",
-    "artists": "Nathalie Simard",
-    "title": "Marie-Noel"
-  },
-  {
-    "id": "3d43e781-a39d-7148-dded-8f76d28d4dad",
-    "ts": "2026-12-24T01:45:10.080Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "74fd2003-0b4b-f24d-d2e5-9b444f66ff68",
-    "ts": "2026-12-24T01:44:20.106Z",
-    "ch": "influencefranco",
-    "artists": "Marie-France Lantin",
-    "title": "Enfin"
   }
 ]
