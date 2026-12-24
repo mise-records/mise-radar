@@ -1,5 +1,33 @@
 [
   {
+    "id": "d82ab1d0-d6fa-8074-55e1-3c7d03be2cd5",
+    "ts": "2026-12-24T03:48:48.052Z",
+    "ch": "influencefranco",
+    "artists": "Tha Juice, Deeh Boii & Greezy",
+    "title": "D.K.S (Dous Kon Sa)"
+  },
+  {
+    "id": "ed7564ac-bb24-1df9-9d4c-3daed58dd541",
+    "ts": "2026-12-24T03:48:05.493Z",
+    "ch": "attitudefranco",
+    "artists": "Les Lunatiques",
+    "title": "Sudation"
+  },
+  {
+    "id": "fe074c45-380f-2289-a1b3-b1379a3b9f8b",
+    "ts": "2026-12-24T03:46:56.550Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelierre",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "ab34f1e9-b8fc-6381-cfcc-6584c79def48",
+    "ts": "2026-12-24T03:46:12.064Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Nonchalante"
+  },
+  {
     "id": "7c862a9c-cc90-c5c5-cf1b-6adfb4178c52",
     "ts": "2026-12-24T03:44:06.037Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Karkwa",
     "title": "Le pyromane (2010)"
-  },
-  {
-    "id": "a43ab4ae-6cbf-3a41-43c6-91c4190dd5d3",
-    "ts": "2026-12-23T09:11:43.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "9a3f0ace-58da-71e0-dd56-e08a6c81b17e",
-    "ts": "2026-12-23T09:11:02.664Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Ciel"
-  },
-  {
-    "id": "630427c9-a655-ee25-c449-cf26cb9bcf9f",
-    "ts": "2026-12-23T09:09:29.378Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Marche seul (1990)"
-  },
-  {
-    "id": "4b3272d3-3759-81bd-3be7-4e02412f9551",
-    "ts": "2026-12-23T09:07:33.953Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
   }
 ]
