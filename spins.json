@@ -1,5 +1,33 @@
 [
   {
+    "id": "63fdf565-2902-5ee3-0030-22ed999a1ea7",
+    "ts": "2026-12-24T13:43:40.148Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "All Right"
+  },
+  {
+    "id": "f093355e-d0d3-fbfc-a90e-68eef64fd89f",
+    "ts": "2026-12-24T13:42:04.995Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "157a7d4c-a71c-aa12-bf73-5515d1794d18",
+    "ts": "2026-12-24T13:42:04.982Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "e6d9cb26-cef5-b2d4-3b05-ccd8d3395370",
+    "ts": "2026-12-24T13:40:55.611Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
     "id": "d66ffdfb-9c99-badf-99ab-48db4d6ca180",
     "ts": "2026-12-24T13:39:33.968Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Destin (1995)"
-  },
-  {
-    "id": "a39aae88-933c-8d05-6e79-f8e965a22938",
-    "ts": "2026-12-23T19:08:10.807Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "22ed624a-4d55-c84a-8513-1b96b8679aa2",
-    "ts": "2026-12-23T19:07:05.845Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "0105d442-ffcf-fbd2-ac3e-9d0d682865c8",
-    "ts": "2026-12-23T19:05:54.112Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "a3eed443-9082-53a0-1664-4d0be4a6817d",
-    "ts": "2026-12-23T19:05:22.128Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
