@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3856e10-d999-3e79-e669-10b9d1cdbbc4",
+    "ts": "2026-12-24T17:09:11.626Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "5f9f24bb-8c95-24bf-ccc3-04e5ed5ba2c7",
+    "ts": "2026-12-24T17:08:05.449Z",
+    "ch": "lestubesfranco",
+    "artists": "Hugues Aufray",
+    "title": "Celine (1966)"
+  },
+  {
+    "id": "a92e5085-8160-18c8-696f-850f6bdf0051",
+    "ts": "2026-12-24T17:07:59.106Z",
+    "ch": "attitudefranco",
+    "artists": "Les Wampas",
+    "title": "Manu Chaos"
+  },
+  {
     "id": "08bc8360-9ba9-22de-96b3-52a24d25d832",
     "ts": "2026-12-24T17:05:14.700Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nicole Martin",
     "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "ce198622-732b-b387-c3fa-989b739d92c5",
-    "ts": "2026-12-23T22:31:27.941Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "0448f739-4196-8f7b-4a30-1cdebe827c6d",
-    "ts": "2026-12-23T22:30:55.194Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "7b9c0dcd-52fd-b3f4-15ee-f3c9e45ba6b2",
-    "ts": "2026-12-23T22:28:36.699Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Ariane Roy",
-    "title": "Champagne rubis"
   }
 ]
