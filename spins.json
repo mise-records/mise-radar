@@ -1,5 +1,33 @@
 [
   {
+    "id": "c159e88a-44ef-49cc-321e-7d3aa0cd5188",
+    "ts": "2026-12-24T07:49:51.153Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo, Ramon Chicharron",
+    "title": "Apres la pluie"
+  },
+  {
+    "id": "0eaec899-c1de-4164-69a5-a8509f5bd6c5",
+    "ts": "2026-12-24T07:48:51.398Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "0b8f8248-303c-77ff-13cf-852ae088c811",
+    "ts": "2026-12-24T07:47:13.612Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
+    "id": "ff3afe62-2cd4-257a-c6b5-decba8ab24f6",
+    "ts": "2026-12-24T07:46:35.413Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
     "id": "b971e5ca-6245-1f2f-8f9b-ce9e24261b1e",
     "ts": "2026-12-24T07:44:47.860Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "f8a5a7cc-2e69-bca0-9ae2-cff19e1aaa94",
-    "ts": "2026-12-23T13:07:51.322Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "8738b665-cdea-f72e-7fed-b1fe60849913",
-    "ts": "2026-12-23T13:06:51.303Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "ec4f02bb-8af2-647c-4b84-19cc13ed4c6f",
-    "ts": "2026-12-23T13:05:35.715Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
-  },
-  {
-    "id": "49891bd2-69a1-de6b-4858-a7acde8241f1",
-    "ts": "2026-12-23T13:05:01.791Z",
-    "ch": "influencefranco",
-    "artists": "Guessmi",
-    "title": "L$D"
   }
 ]
