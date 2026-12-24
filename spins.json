@@ -1,5 +1,26 @@
 [
   {
+    "id": "e07dc995-38eb-280a-44e2-5c38ad0aa5c7",
+    "ts": "2026-12-24T01:29:41.019Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "8e4e3d51-289e-ec41-2d6e-228151a87814",
+    "ts": "2026-12-24T01:28:51.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
+    "id": "5ce837ac-baef-a4dc-336f-e0ec190d44d0",
+    "ts": "2026-12-24T01:27:01.662Z",
+    "ch": "influencefranco",
+    "artists": "Meghan Oak",
+    "title": "Safe and Sexy"
+  },
+  {
     "id": "4107bac8-e382-c7c2-ed76-23b7cadf2862",
     "ts": "2026-12-24T01:25:47.769Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Bran Van 3000",
     "title": "Forest (1998)"
-  },
-  {
-    "id": "cb481110-4117-234a-723b-ff4371cce01d",
-    "ts": "2026-12-23T06:47:48.480Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "900507ab-4a34-f00d-fe22-76f1e6551aa3",
-    "ts": "2026-12-23T06:46:33.034Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Léa"
-  },
-  {
-    "id": "2d1f49ca-2bbd-2b32-28cb-a1f90c52e1f0",
-    "ts": "2026-12-23T06:46:06.493Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
   }
 ]
