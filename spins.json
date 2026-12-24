@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c6fce72-0f68-602d-b20c-def8c9d5542d",
+    "ts": "2026-12-24T12:53:50.106Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "becac72f-fbd7-44fd-f4f4-27d2095f168f",
+    "ts": "2026-12-24T12:53:04.138Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Habite"
+  },
+  {
+    "id": "2269787e-b7c0-e0ee-fd3b-bc7a7a10c5a7",
+    "ts": "2026-12-24T12:51:30.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "0d1e8418-b642-033d-7b7d-a1caebcc6d56",
+    "ts": "2026-12-24T12:51:02.099Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "45a7065e-b7c1-1e63-38ae-8ed7ea6f3ea2",
+    "ts": "2026-12-24T12:50:05.771Z",
+    "ch": "attitudefranco",
+    "artists": "Suzie Mc Lelove",
+    "title": "Mon Big Bang"
+  },
+  {
+    "id": "e34eca23-3ee1-8b0a-957d-afbf7bd2665a",
+    "ts": "2026-12-24T12:48:24.282Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
     "id": "48781bba-8185-199b-e3f6-21cb776ff760",
     "ts": "2026-12-24T12:47:55.651Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Sans visage"
-  },
-  {
-    "id": "eea1c8b4-793d-5fc7-0405-73959ef8f220",
-    "ts": "2026-12-23T18:14:35.545Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "22334764-ddb9-47f1-e4d0-cc9aee6b6e08",
-    "ts": "2026-12-23T18:12:23.282Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "1c0d5f13-2f19-c70e-29b6-6926349d7a05",
-    "ts": "2026-12-23T18:12:04.665Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "41039405-0771-bea0-52db-9cd0ee478836",
-    "ts": "2026-12-23T18:11:27.031Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "d5600160-e90e-03af-ca36-0cbf386b4a58",
-    "ts": "2026-12-23T18:09:50.567Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "8b0f295d-926f-a71b-c0f8-4cab2842cdc8",
-    "ts": "2026-12-23T18:08:38.960Z",
-    "ch": "influencefranco",
-    "artists": "Khaled",
-    "title": "C'est la vie (2012)"
   }
 ]
