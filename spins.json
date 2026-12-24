@@ -1,5 +1,47 @@
 [
   {
+    "id": "e0b5a06f-9682-e57d-4a35-23ed3c6f99a5",
+    "ts": "2026-12-24T01:49:49.027Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "COMBIEN DE TEMPS"
+  },
+  {
+    "id": "2db7c6e8-5e1b-3461-a98f-9ab2eb35e5a3",
+    "ts": "2026-12-24T01:49:22.455Z",
+    "ch": "attitudefranco",
+    "artists": "Lucill",
+    "title": "Dimanche matin"
+  },
+  {
+    "id": "7dc91e40-f8f3-e193-a0ae-55b5f9508591",
+    "ts": "2026-12-24T01:47:48.293Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Everyday"
+  },
+  {
+    "id": "b95cb5c0-302f-97de-3517-5f94d4684a17",
+    "ts": "2026-12-24T01:46:34.469Z",
+    "ch": "attitudefranco",
+    "artists": "Nathalie Simard",
+    "title": "Marie-Noel"
+  },
+  {
+    "id": "3d43e781-a39d-7148-dded-8f76d28d4dad",
+    "ts": "2026-12-24T01:45:10.080Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "74fd2003-0b4b-f24d-d2e5-9b444f66ff68",
+    "ts": "2026-12-24T01:44:20.106Z",
+    "ch": "influencefranco",
+    "artists": "Marie-France Lantin",
+    "title": "Enfin"
+  },
+  {
     "id": "8c87ad69-a6bf-f04b-e7c7-5b8dd712fba5",
     "ts": "2026-12-24T01:42:23.499Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "Plus rien (Live)"
-  },
-  {
-    "id": "c9acdfd3-1c4a-a21a-58f6-5a2ae6085abd",
-    "ts": "2026-12-23T07:06:49.395Z",
-    "ch": "attitudefranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
-  },
-  {
-    "id": "80bd7548-6ec1-3d1e-3526-368671ae275d",
-    "ts": "2026-12-23T07:06:47.300Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sous le soleil"
-  },
-  {
-    "id": "dd09cfb8-2669-1291-e652-75e117059507",
-    "ts": "2026-12-23T07:06:44.986Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Mexico (2005)"
-  },
-  {
-    "id": "06c9303c-3b63-2890-4f69-dd2bfe489413",
-    "ts": "2026-12-23T07:03:35.734Z",
-    "ch": "influencefranco",
-    "artists": "JORDANN",
-    "title": "Dehors"
-  },
-  {
-    "id": "bc7814b1-3a75-1d91-e514-98326dc3227d",
-    "ts": "2026-12-23T07:03:29.192Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "68b400aa-678b-aa41-1551-8c224799711a",
-    "ts": "2026-12-23T07:03:10.783Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
