@@ -1,5 +1,33 @@
 [
   {
+    "id": "ca8cc57d-cb06-7bc6-aa71-44a469837fe9",
+    "ts": "2026-12-24T23:53:08.110Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
+    "id": "679c3abc-f46d-3a36-13d2-4eec11ff9c25",
+    "ts": "2026-12-24T23:52:08.941Z",
+    "ch": "influencefranco",
+    "artists": "Vanessa Paradis & Julien Jabre",
+    "title": "Les épines du coeur (Julien Jabre Remix)"
+  },
+  {
+    "id": "90746a71-7f4d-f22b-418f-2fe54a16ef1b",
+    "ts": "2026-12-24T23:51:44.879Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "6defe7c6-9ff6-305c-b6a3-4b1ff02eddfb",
+    "ts": "2026-12-24T23:50:04.586Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
     "id": "5a03737a-3430-d42a-a089-5d5a0bda4c39",
     "ts": "2026-12-24T23:49:22.455Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "The Damn Truth",
     "title": "C'est mieux comme ça"
-  },
-  {
-    "id": "c4c1d1c9-d9ae-e013-326b-ebaeeadc99e1",
-    "ts": "2026-12-24T05:23:50.476Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "0788088b-f86d-b5b3-4b40-1677faca3c14",
-    "ts": "2026-12-24T05:22:49.426Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "9ecb28f0-7242-210e-d6df-8fc2d2e0b828",
-    "ts": "2026-12-24T05:21:17.695Z",
-    "ch": "attitudefranco",
-    "artists": "Le mieux de la mort",
-    "title": "Les chiens"
-  },
-  {
-    "id": "1875ba2e-6b1b-3442-9d26-6c9b68d857b8",
-    "ts": "2026-12-24T05:19:36.568Z",
-    "ch": "influencefranco",
-    "artists": "Kapois Lamort",
-    "title": "Sansarica"
   }
 ]
