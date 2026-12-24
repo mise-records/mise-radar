@@ -1,5 +1,33 @@
 [
   {
+    "id": "71e16d16-1286-aa46-86bf-17fc692159f4",
+    "ts": "2026-12-24T19:18:30.916Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "77fdf706-023e-b101-3799-9c050a42cfa7",
+    "ts": "2026-12-24T19:17:36.545Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "7b6d8662-8893-befa-f1d1-f73d325f004f",
+    "ts": "2026-12-24T19:15:43.804Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
+    "id": "c2a3f3c0-ed54-58d7-5cde-cfdcec3e8eaf",
+    "ts": "2026-12-24T19:14:56.883Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
     "id": "27951753-ac7b-b7fe-c880-428272714238",
     "ts": "2026-12-24T19:13:52.504Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Hier encore (1964)"
-  },
-  {
-    "id": "f0fde746-d9b2-a3da-204f-809be090305f",
-    "ts": "2026-12-24T00:39:59.388Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott",
-    "title": "Noel chez nous"
-  },
-  {
-    "id": "f54b0615-9f39-9e03-a0a1-33c6962ee738",
-    "ts": "2026-12-24T00:39:59.246Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandre Désilets",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "b9c27906-81f3-c7a8-03fc-c469b48c9545",
-    "ts": "2026-12-24T00:38:53.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "8944847b-1f4d-2ad0-6b1b-0377879e036f",
-    "ts": "2026-12-24T00:37:12.180Z",
-    "ch": "attitudefranco",
-    "artists": "Meteo",
-    "title": "Paradis"
   }
 ]
