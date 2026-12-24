@@ -1,5 +1,26 @@
 [
   {
+    "id": "b00d9b4d-3750-bd82-171d-b806b58a1e29",
+    "ts": "2026-12-24T07:23:34.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "2c8ed238-a9d3-c420-b399-86a3e0261842",
+    "ts": "2026-12-24T07:22:52.779Z",
+    "ch": "influencefranco",
+    "artists": "Farfadet",
+    "title": "Funambule (avec Souldia)"
+  },
+  {
+    "id": "a19216af-764c-1be3-dffa-ca5513d58514",
+    "ts": "2026-12-24T07:22:04.888Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "d754969b-d887-825c-3a8b-e6f8ce2a91a9",
     "ts": "2026-12-24T07:20:02.232Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "9bc3671f-08c7-ab54-d44d-1def5a72e895",
-    "ts": "2026-12-23T12:43:24.916Z",
-    "ch": "attitudefranco",
-    "artists": "Mélina Lequy",
-    "title": "Sous la neige"
-  },
-  {
-    "id": "aca21080-ee71-8051-121d-3a04c03bf3d8",
-    "ts": "2026-12-23T12:42:25.031Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "1c0b3801-425f-4a4d-5d23-b16ee14d921a",
-    "ts": "2026-12-23T12:42:23.886Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
