@@ -1,5 +1,26 @@
 [
   {
+    "id": "75312af7-1d9e-dd9f-f9f1-ce3a14f8f0f8",
+    "ts": "2026-12-24T19:58:06.956Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "4686fa07-4a4e-4183-885f-9cef9dc2fd5f",
+    "ts": "2026-12-24T19:56:41.214Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "2880bac9-1615-755e-4f95-329db1544043",
+    "ts": "2026-12-24T19:56:35.736Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
     "id": "0064fdbf-e75c-ec4e-9710-09b16952022f",
     "ts": "2026-12-24T19:55:16.270Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valence, Ariane Roy",
     "title": "Charlie"
-  },
-  {
-    "id": "6a9e96f6-31ec-978f-214b-26cf7bdbb228",
-    "ts": "2026-12-24T01:21:29.651Z",
-    "ch": "influencefranco",
-    "artists": "Orange Cuervo",
-    "title": "Burnout"
-  },
-  {
-    "id": "c15e1c47-6640-b680-4f0b-afbaeb4ee017",
-    "ts": "2026-12-24T01:19:24.121Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "3189ab3e-d350-f731-e709-0b6fc76e4607",
-    "ts": "2026-12-24T01:18:44.256Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
