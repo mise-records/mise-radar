@@ -1,5 +1,33 @@
 [
   {
+    "id": "1e2917b1-77d0-992e-894b-02e5b4a827e8",
+    "ts": "2026-12-24T18:23:40.341Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "27e8f413-bd00-1e05-4ec7-0a33d0db45b4",
+    "ts": "2026-12-24T18:21:33.720Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
+    "id": "3d564fb5-fa28-4fc6-4306-016fa1a5980c",
+    "ts": "2026-12-24T18:20:43.565Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
+    "id": "d4e0c13c-8d02-8767-fce2-ba0795e5a103",
+    "ts": "2026-12-24T18:20:23.838Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
     "id": "da9b75fe-32b0-b098-3140-61375c436699",
     "ts": "2026-12-24T18:18:17.456Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daran",
     "title": "JE N'AI JAMAIS VU PERSONNE"
-  },
-  {
-    "id": "7f53c45e-01b3-8c04-1605-8db67d771efe",
-    "ts": "2026-12-23T23:42:34.446Z",
-    "ch": "influencefranco",
-    "artists": "Gladysse",
-    "title": "Dysphorie"
-  },
-  {
-    "id": "7308e3e8-9f8e-e002-909b-f0e11f02a330",
-    "ts": "2026-12-23T23:40:55.465Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "84f39126-6c9f-ba36-7553-1ba9b4389769",
-    "ts": "2026-12-23T23:40:11.400Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "43ec07c0-4388-eb69-eeb8-a95b766f2851",
-    "ts": "2026-12-23T23:38:59.384Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
   }
 ]
