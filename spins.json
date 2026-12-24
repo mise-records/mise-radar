@@ -1,5 +1,47 @@
 [
   {
+    "id": "ee4847b6-64c9-8505-50bf-007e9551579f",
+    "ts": "2026-12-24T09:23:46.623Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "eb795054-1ae3-35c6-0842-c295c0d87fea",
+    "ts": "2026-12-24T09:23:27.489Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
+    "id": "846c0472-37c5-780e-2bbc-5c6ae2383c45",
+    "ts": "2026-12-24T09:22:21.086Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
+    "id": "d16a3024-3da2-8b3a-2c33-5fd63e02b4f0",
+    "ts": "2026-12-24T09:20:39.564Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Souffle Sur Moi"
+  },
+  {
+    "id": "c28d2325-142b-3311-373a-e17345389f60",
+    "ts": "2026-12-24T09:20:23.366Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "705a59aa-4050-2dca-000d-57cacfde57f7",
+    "ts": "2026-12-24T09:18:49.036Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Le monde tourne mal (1995)"
+  },
+  {
     "id": "59712393-4360-b60d-fb26-0706229e5405",
     "ts": "2026-12-24T09:17:43.189Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Salgrimo, Le Ice",
     "title": "Collimateur"
-  },
-  {
-    "id": "33747268-65e8-0972-c2f3-5691b048f281",
-    "ts": "2026-12-23T14:48:48.072Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "c23da4fa-75f5-4b10-a4e2-8b69c43b0445",
-    "ts": "2026-12-23T14:48:23.255Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "fb21671a-dd5b-d9ae-af51-8b39e9d76236",
-    "ts": "2026-12-23T14:47:02.777Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie-Jade",
-    "title": "vous"
-  },
-  {
-    "id": "49fd7178-5f39-5cce-e71d-15e7b78925fd",
-    "ts": "2026-12-23T14:44:57.408Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "1fc9bc2a-b44d-5d7c-4c3a-09ad5f6ed1e5",
-    "ts": "2026-12-23T14:44:10.885Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "2e7fd8b5-a576-cbf1-7007-cdcff0f1e276",
-    "ts": "2026-12-23T14:43:03.176Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Aube (feat. Nanette Workman)"
   }
 ]
