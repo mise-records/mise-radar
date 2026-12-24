@@ -1,5 +1,26 @@
 [
   {
+    "id": "00300d87-99c2-14fd-c1f7-a4427871dc76",
+    "ts": "2026-12-24T09:48:46.617Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "6ef41609-2a3c-bf25-a541-126dac06baa0",
+    "ts": "2026-12-24T09:47:06.702Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "b2e2f3b1-73a4-d62d-274e-c766005d9751",
+    "ts": "2026-12-24T09:46:08.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
     "id": "24a5e8f7-f944-5988-38bf-3508afbcd529",
     "ts": "2026-12-24T09:42:51.454Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Classe Moyenne",
     "title": "Autour du feu"
-  },
-  {
-    "id": "d041c3d7-94a3-4546-d344-fd6835edb120",
-    "ts": "2026-12-23T15:11:48.230Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "d0b63b58-f1ac-6d41-c20c-ce6662340278",
-    "ts": "2026-12-23T15:10:18.179Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "9cc51d9e-8a20-e070-9854-da5f9ef8d49d",
-    "ts": "2026-12-23T15:09:26.544Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
