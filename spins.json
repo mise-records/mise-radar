@@ -1,5 +1,12 @@
 [
   {
+    "id": "9bfd45dd-bfcd-dbca-7993-451d5f1abccc",
+    "ts": "2026-12-24T10:28:00.842Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
     "id": "94536d0b-61af-2cef-24a5-15ea3b66625e",
     "ts": "2026-12-24T10:25:12.838Z",
     "ch": "attitudefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "La Chicane",
     "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "e9f95bc6-12b4-c887-d391-be280e833498",
-    "ts": "2026-12-23T15:54:34.313Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
   }
 ]
