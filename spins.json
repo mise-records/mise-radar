@@ -1,5 +1,33 @@
 [
   {
+    "id": "5d876f68-e661-9760-295d-75027f85ab67",
+    "ts": "2026-12-24T20:13:59.798Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
+    "id": "ba3b876e-f7dc-cc13-6a69-400d1c8eee14",
+    "ts": "2026-12-24T20:11:49.158Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "1ef75259-d82b-aac3-dc52-f71ffd1c6680",
+    "ts": "2026-12-24T20:11:46.531Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "894a5da4-ab24-2766-1f0c-d686c3dd5ae8",
+    "ts": "2026-12-24T20:11:26.922Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
     "id": "f9b382f7-5c50-98e6-af30-0b3e6857b2d5",
     "ts": "2026-12-24T20:08:41.714Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "d5b8d091-6ae8-3004-843d-73cb48b5f903",
-    "ts": "2026-12-24T01:33:58.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "6e03aaf2-edfe-7360-4a88-3a0eb9dd19c3",
-    "ts": "2026-12-24T01:33:20.561Z",
-    "ch": "influencefranco",
-    "artists": "Allen B.",
-    "title": "Pour la vie"
-  },
-  {
-    "id": "4190898b-bdb7-0655-df4c-279d595b67ff",
-    "ts": "2026-12-24T01:31:58.429Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
-  },
-  {
-    "id": "72cca1df-b55e-8ae1-ae12-6dbbbc156eec",
-    "ts": "2026-12-24T01:31:55.981Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "J't'ecoeuree"
   }
 ]
