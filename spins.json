@@ -1,5 +1,33 @@
 [
   {
+    "id": "214d838c-e6b1-99dc-a367-1144ecb69662",
+    "ts": "2026-12-24T19:23:39.830Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "c35981b4-4f71-2880-3c29-d5ac03b723aa",
+    "ts": "2026-12-24T19:21:35.236Z",
+    "ch": "attitudefranco",
+    "artists": "Phil Murray",
+    "title": "On reviendra de loin"
+  },
+  {
+    "id": "ee861294-b8de-b806-2af5-10f8919eedcd",
+    "ts": "2026-12-24T19:21:26.351Z",
+    "ch": "influencefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Dans un elan"
+  },
+  {
+    "id": "a4de707a-2725-d8ae-54a6-1d468dbc564f",
+    "ts": "2026-12-24T19:21:17.439Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
     "id": "71e16d16-1286-aa46-86bf-17fc692159f4",
     "ts": "2026-12-24T19:18:30.916Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Paruline",
     "title": "Immobile"
-  },
-  {
-    "id": "892e7a9a-800e-1dc0-ade1-c7140c87b223",
-    "ts": "2026-12-24T00:43:36.588Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "092d8ae1-2348-51d6-1f43-939719f90009",
-    "ts": "2026-12-24T00:43:36.350Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "6c4f3e97-42a0-7c7f-4184-b88cd6161464",
-    "ts": "2026-12-24T00:43:26.782Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "dbcc55c2-68d5-b4df-5f84-b3f4fa4ae7a2",
-    "ts": "2026-12-24T00:41:05.608Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
   }
 ]
