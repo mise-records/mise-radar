@@ -1,5 +1,47 @@
 [
   {
+    "id": "88cf608e-bb3c-cf35-ab18-362cd601e6e9",
+    "ts": "2026-12-24T23:34:58.890Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "b99c43d1-d224-2ef0-1f0e-021c33797966",
+    "ts": "2026-12-24T23:33:51.632Z",
+    "ch": "influencefranco",
+    "artists": "MADRiiNA",
+    "title": "TRANKiiLA"
+  },
+  {
+    "id": "cdf0f20d-5b48-918f-43d5-8c8dd3d3c8ee",
+    "ts": "2026-12-24T23:33:44.422Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "79fff255-b2f8-8b65-d480-eaa9854f63d0",
+    "ts": "2026-12-24T23:31:49.135Z",
+    "ch": "attitudefranco",
+    "artists": "Raffy & King Melrose",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "bb90886e-0af3-ccc6-8982-28e33854ab0a",
+    "ts": "2026-12-24T23:31:17.586Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "1b769a43-c8d9-7db4-da73-d7abe7c923af",
+    "ts": "2026-12-24T23:30:03.864Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "J'en ai plein mon cass (2016)"
+  },
+  {
     "id": "5871e025-5f19-f2d0-6da6-b292ccb4d919",
     "ts": "2026-12-24T23:29:09.367Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Corbeau",
     "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "24fa69c3-7819-90da-86bb-b50eaa63b178",
-    "ts": "2026-12-24T05:04:49.592Z",
-    "ch": "influencefranco",
-    "artists": "Rebecca Jean",
-    "title": "Zetwal k ap file (Les Etoiles Filante en Creole)"
-  },
-  {
-    "id": "f9f64a98-b76f-31b7-13d0-88801a7d2afa",
-    "ts": "2026-12-24T05:04:05.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "d73dd2e8-6f54-bc10-ef8b-1dc294cad777",
-    "ts": "2026-12-24T05:03:05.005Z",
-    "ch": "attitudefranco",
-    "artists": "Alantar",
-    "title": "Velours vulgaire"
-  },
-  {
-    "id": "2fd48be9-3adb-263a-2ee9-5dd9f446a0f6",
-    "ts": "2026-12-24T05:02:44.848Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Ce soir je danse"
-  },
-  {
-    "id": "91dfec6c-2e73-f862-5061-9fa982885d7c",
-    "ts": "2026-12-24T05:00:03.500Z",
-    "ch": "attitudefranco",
-    "artists": "Gros Camion",
-    "title": "Gros buck"
-  },
-  {
-    "id": "1dd69a2c-27fd-7075-027d-3388b8e8fd11",
-    "ts": "2026-12-24T04:59:55.726Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
   }
 ]
