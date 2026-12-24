@@ -1,5 +1,26 @@
 [
   {
+    "id": "449fa6fe-0046-2bab-6ced-55bca7644a15",
+    "ts": "2026-12-24T12:43:52.613Z",
+    "ch": "attitudefranco",
+    "artists": "David Thibault",
+    "title": "Mon Amour, Mon Cadeau"
+  },
+  {
+    "id": "4f0677b9-5853-b95e-9d0c-e87f69c33ba2",
+    "ts": "2026-12-24T12:43:04.809Z",
+    "ch": "influencefranco",
+    "artists": "Rose Bouche et FAB",
+    "title": "Noel sous les cocottiers"
+  },
+  {
+    "id": "0300c985-fbce-b8b5-478d-d64fa4558563",
+    "ts": "2026-12-24T12:41:46.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Te v'la (1969)"
+  },
+  {
     "id": "7dd5d6ac-4144-259e-f787-819110587e54",
     "ts": "2026-12-24T12:39:55.681Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alexandre Poulin",
     "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "48b96f6a-c81a-aca2-e14f-a6d555a84af3",
-    "ts": "2026-12-23T18:04:01.356Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "6f4df221-6061-e04f-a890-67793a91d1b1",
-    "ts": "2026-12-23T18:02:31.351Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "La Ou Tu Iras"
-  },
-  {
-    "id": "68b24595-135e-45ce-62d9-a605c3b9f937",
-    "ts": "2026-12-23T18:01:09.860Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
   }
 ]
