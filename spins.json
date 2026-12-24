@@ -1,5 +1,47 @@
 [
   {
+    "id": "8bd81272-6705-da2e-6ae6-ec8b8ce7bea9",
+    "ts": "2026-12-24T06:15:22.798Z",
+    "ch": "influencefranco",
+    "artists": "Calamine",
+    "title": "Mona Lise"
+  },
+  {
+    "id": "668d0cef-27d9-127e-cc4f-ad62d92634b1",
+    "ts": "2026-12-24T06:13:44.045Z",
+    "ch": "attitudefranco",
+    "artists": "Major Lee",
+    "title": "Les Guerriers Du Dimanche"
+  },
+  {
+    "id": "0777f519-6da7-ff59-2a6c-6ec8e03c3c5e",
+    "ts": "2026-12-24T06:12:27.563Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
+    "id": "80aa9820-2937-a9c6-53af-89ccfa051ef5",
+    "ts": "2026-12-24T06:12:12.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Bobepine (1975)"
+  },
+  {
+    "id": "20a35b53-dee2-0ec5-9659-d1ce44694ff9",
+    "ts": "2026-12-24T06:12:04.874Z",
+    "ch": "attitudefranco",
+    "artists": "PasMort",
+    "title": "Homme-rat"
+  },
+  {
+    "id": "b363267c-7e0d-664b-86f0-0fc03e075019",
+    "ts": "2026-12-24T06:09:57.705Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
     "id": "8909c53b-4466-d602-ff8a-06b2928b519d",
     "ts": "2026-12-24T06:08:49.210Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lost, Georgio",
     "title": "Flash"
-  },
-  {
-    "id": "d92c8c03-6c0f-166b-2c84-d79b6c252ac3",
-    "ts": "2026-12-23T11:36:04.966Z",
-    "ch": "attitudefranco",
-    "artists": "Lauriane Morel",
-    "title": "Elegie Hivernale"
-  },
-  {
-    "id": "f093a4d2-19b0-5573-a3cb-34a8b669b2a9",
-    "ts": "2026-12-23T11:33:24.509Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Quand j'aime une fois...(1990)"
-  },
-  {
-    "id": "9b132d37-b670-2cda-2550-696a35a39423",
-    "ts": "2026-12-23T11:32:42.073Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "9298c4e4-f5bf-6f49-fcc7-032d1b4a16b0",
-    "ts": "2026-12-23T11:32:31.092Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "1b506a9d-d797-75e1-05c8-582a19222dce",
-    "ts": "2026-12-23T11:30:15.535Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "J'ai mal a l'amour (1998)"
-  },
-  {
-    "id": "760c8ed0-7dc6-616b-576d-b3df3c87d397",
-    "ts": "2026-12-23T11:30:08.375Z",
-    "ch": "attitudefranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
   }
 ]
