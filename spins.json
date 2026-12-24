@@ -1,5 +1,40 @@
 [
   {
+    "id": "3fe964d4-7963-9f36-007b-21acedf1cd54",
+    "ts": "2026-12-24T14:39:37.856Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Magnifique"
+  },
+  {
+    "id": "36724610-313e-e776-6d52-3e4ec051af85",
+    "ts": "2026-12-24T14:39:15.917Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "a6c0b4cc-e3c6-7724-688e-997e6c493237",
+    "ts": "2026-12-24T14:36:55.369Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
+    "id": "6bab92b9-c632-9bc9-f9cb-52e3b8c04123",
+    "ts": "2026-12-24T14:36:17.191Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
+    "id": "975b7212-bd19-2939-7a56-55d1be3c9238",
+    "ts": "2026-12-24T14:35:53.365Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
     "id": "688a8455-bc20-34d0-f8ba-60ed947e4d0f",
     "ts": "2026-12-24T14:34:09.693Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Respectables",
     "title": "Amalgame (1999)"
-  },
-  {
-    "id": "78391356-830b-21f8-c052-9d55ca5f430f",
-    "ts": "2026-12-23T20:03:16.385Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "ffe76a4e-8b00-acb6-3956-258b226e6a16",
-    "ts": "2026-12-23T20:02:35.567Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "0e784fb1-597e-0982-a232-2a20dcf55451",
-    "ts": "2026-12-23T20:02:02.633Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "fcc5a655-4a63-39d4-a264-e411b5387f1c",
-    "ts": "2026-12-23T19:59:38.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "f1a97bc8-7143-9e50-7a12-14aa8c302092",
-    "ts": "2026-12-23T19:59:24.313Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
