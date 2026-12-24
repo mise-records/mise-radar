@@ -1,5 +1,26 @@
 [
   {
+    "id": "c74ccffc-4031-aef7-289c-df23951dc32e",
+    "ts": "2026-12-24T22:57:16.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "ca43cfc9-1711-fdb7-f283-e0a1be8fb509",
+    "ts": "2026-12-24T22:56:42.468Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "ca19caf9-01d5-c8c9-25c6-9aaafceee2e0",
+    "ts": "2026-12-24T22:55:31.938Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Numba One (ft. Aiza)"
+  },
+  {
     "id": "6de11c36-1b56-4489-7e84-b3c2ac3fae0c",
     "ts": "2026-12-24T22:53:26.215Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les 2 Tom, CEA",
     "title": "Cabaret"
-  },
-  {
-    "id": "e3418611-f54b-c7d6-59e5-5756dcea072e",
-    "ts": "2026-12-24T04:28:55.694Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "29ae5263-03b3-1511-30af-78bc581686d1",
-    "ts": "2026-12-24T04:27:09.678Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "f048faa4-4043-0e7f-0715-d5dfb59be5f9",
-    "ts": "2026-12-24T04:26:08.008Z",
-    "ch": "attitudefranco",
-    "artists": "Enomis",
-    "title": "Insomniaque (feat. Shema)"
   }
 ]
