@@ -1,5 +1,26 @@
 [
   {
+    "id": "2eadb399-6d21-0f49-3c60-9fa038b0b65b",
+    "ts": "2026-12-24T11:27:48.809Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "a19e2d7a-192b-ca0d-3758-5d5820db494f",
+    "ts": "2026-12-24T11:27:44.773Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "20618bc1-005a-7a0c-6387-f14e74effd1a",
+    "ts": "2026-12-24T11:26:00.458Z",
+    "ch": "attitudefranco",
+    "artists": "VINCENT FORD",
+    "title": "CAFÉ"
+  },
+  {
     "id": "93d817a3-7c94-e336-18a7-77a4baaf1d43",
     "ts": "2026-12-24T11:25:10.423Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vaillance",
     "title": "Envie de me reposer"
-  },
-  {
-    "id": "291469ae-49b4-ce42-fe9d-5b78bcc6fad6",
-    "ts": "2026-12-23T16:53:52.180Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "d2a787c8-6aa3-dfa5-9634-0e48853d9563",
-    "ts": "2026-12-23T16:51:47.811Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "6b4060ea-59e8-4801-5da9-f5ef1897781c",
-    "ts": "2026-12-23T16:50:56.355Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Je marche comme on tombe"
   }
 ]
