@@ -1,5 +1,47 @@
 [
   {
+    "id": "82754c5c-493a-5bcf-49d0-31ee3dc3b920",
+    "ts": "2026-12-24T22:23:38.017Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "7d6976d8-4062-5b16-2f5c-442ab4500e76",
+    "ts": "2026-12-24T22:23:19.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "c67006d6-64fb-af14-1ab3-5637eb2c7f37",
+    "ts": "2026-12-24T22:22:47.335Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "J’arrive à la ville"
+  },
+  {
+    "id": "2fd562a4-dc48-bc56-b0c6-b87b100ef95c",
+    "ts": "2026-12-24T22:20:33.514Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "efe27aac-a7f5-4461-9fea-abc5d0cb3f72",
+    "ts": "2026-12-24T22:19:56.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "6d3c4ae9-4de5-dc98-1c91-b021c08122fd",
+    "ts": "2026-12-24T22:19:09.818Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Gallaway Road"
+  },
+  {
     "id": "be66216c-7b2a-8046-ab18-70fd4b8da615",
     "ts": "2026-12-24T22:17:46.537Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de pirate",
     "title": "Melancolie"
-  },
-  {
-    "id": "2bd83e31-a316-8a23-4a85-e9b9744bc484",
-    "ts": "2026-12-24T03:55:59.046Z",
-    "ch": "attitudefranco",
-    "artists": "Le Couleur",
-    "title": "L'amour le jour"
-  },
-  {
-    "id": "38fab8d1-fc26-afda-c88b-218550e18116",
-    "ts": "2026-12-24T03:54:39.953Z",
-    "ch": "influencefranco",
-    "artists": "Veda",
-    "title": "Trop jeune"
-  },
-  {
-    "id": "87f39e6c-3267-1c9f-f647-e2306a44d9f5",
-    "ts": "2026-12-24T03:52:32.792Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "7a482b48-c8c0-eb06-570c-e5ce0542648a",
-    "ts": "2026-12-24T03:51:59.503Z",
-    "ch": "attitudefranco",
-    "artists": "SAUF",
-    "title": "Porte à porte"
-  },
-  {
-    "id": "3ceba378-54ce-070f-c3a8-f2008d23e9cf",
-    "ts": "2026-12-24T03:51:55.977Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Premiere Ministre"
-  },
-  {
-    "id": "d82ab1d0-d6fa-8074-55e1-3c7d03be2cd5",
-    "ts": "2026-12-24T03:48:48.052Z",
-    "ch": "influencefranco",
-    "artists": "Tha Juice, Deeh Boii & Greezy",
-    "title": "D.K.S (Dous Kon Sa)"
   }
 ]
