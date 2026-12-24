@@ -1,5 +1,40 @@
 [
   {
+    "id": "5bff2408-adb6-c3b5-fd6c-6cdf7acba8e3",
+    "ts": "2026-12-24T16:34:59.406Z",
+    "ch": "influencefranco",
+    "artists": "Milli & Bob",
+    "title": "My Little Drum"
+  },
+  {
+    "id": "11ea898e-807f-11d9-053c-571aef4d9ce0",
+    "ts": "2026-12-24T16:34:02.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Zara Larrson",
+    "title": "Only you (feat. Olivier DIon) (2017)"
+  },
+  {
+    "id": "fc80500e-0028-2c38-a5c2-6fd48e4c5c66",
+    "ts": "2026-12-24T16:31:59.980Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
+    "id": "d554a06d-45d9-d030-5020-d9ebac691836",
+    "ts": "2026-12-24T16:31:59.055Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "C'est Noel et je m'en fous"
+  },
+  {
+    "id": "b02a26af-d637-ddff-13d8-781f46ec2fe7",
+    "ts": "2026-12-24T16:30:48.653Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
     "id": "d004d807-09fb-6082-29d5-1a6cd1cee1da",
     "ts": "2026-12-24T16:28:53.436Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Klo Pelgag",
     "title": "Toute seule pour Noel"
-  },
-  {
-    "id": "3ac03d1e-2cc8-d075-93d0-55882a2e6fce",
-    "ts": "2026-12-23T21:58:03.618Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle & Benny Adam",
-    "title": "Ses dents"
-  },
-  {
-    "id": "704ed8a7-274e-ec7d-2c93-2e9a1dcc1c87",
-    "ts": "2026-12-23T21:56:45.406Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "1a14a330-6674-7244-5345-b0ca8f6ddac1",
-    "ts": "2026-12-23T21:55:35.470Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "a198b32f-e31f-fecd-3821-87f30eb67f2e",
-    "ts": "2026-12-23T21:55:34.823Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
-  },
-  {
-    "id": "6018c7f8-c264-0b24-8dcc-9f2477fe7627",
-    "ts": "2026-12-23T21:54:05.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
