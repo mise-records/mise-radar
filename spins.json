@@ -1,5 +1,33 @@
 [
   {
+    "id": "1bc5dec2-2c3d-e402-365a-4af4a7dd83e8",
+    "ts": "2026-12-24T11:14:24.347Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Vle Ale"
+  },
+  {
+    "id": "fb686e53-4682-ad7d-074a-b8f43eaa62d6",
+    "ts": "2026-12-24T11:12:00.880Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "ac435ccc-43d9-6d5f-4bd2-04097a1f6f80",
+    "ts": "2026-12-24T11:11:07.193Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "9bb48beb-f7e8-a48d-7f3e-3e556c6f00c4",
+    "ts": "2026-12-24T11:09:30.202Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Le stomp de l'accidente"
+  },
+  {
     "id": "812830b0-6b69-6410-36af-4198ccaf915b",
     "ts": "2026-12-24T11:08:48.883Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Glass Tiger & Brigitte Boisjoli",
     "title": "Joyeux Noel / Happy Xmas (War Is Over)"
-  },
-  {
-    "id": "771bb4fb-af3f-f7e4-f10e-58ba216c9cf1",
-    "ts": "2026-12-23T16:39:16.522Z",
-    "ch": "attitudefranco",
-    "artists": "Saints Martyrs",
-    "title": "Enfants de choeur (feat. Margaret Tracteur)"
-  },
-  {
-    "id": "1ff1c729-4c0b-e4a4-521f-cb0eb18ad1b3",
-    "ts": "2026-12-23T16:38:21.886Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "7e576fe4-4808-e4fa-2970-65c3ce2ef9c0",
-    "ts": "2026-12-23T16:37:05.833Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "eeef5173-01ba-cfe5-70e3-2d94fb3cab52",
-    "ts": "2026-12-23T16:36:27.787Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Umami"
   }
 ]
