@@ -1,10 +1,45 @@
 [
   {
+    "id": "892e7a9a-800e-1dc0-ade1-c7140c87b223",
+    "ts": "2026-12-24T00:43:36.588Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "092d8ae1-2348-51d6-1f43-939719f90009",
+    "ts": "2026-12-24T00:43:36.350Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "6c4f3e97-42a0-7c7f-4184-b88cd6161464",
+    "ts": "2026-12-24T00:43:26.782Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
+    "id": "dbcc55c2-68d5-b4df-5f84-b3f4fa4ae7a2",
+    "ts": "2026-12-24T00:41:05.608Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
     "id": "f0fde746-d9b2-a3da-204f-809be090305f",
     "ts": "2026-12-24T00:39:59.388Z",
     "ch": "influencefranco",
     "artists": "Zach Scott",
     "title": "Noel chez nous"
+  },
+  {
+    "id": "f54b0615-9f39-9e03-a0a1-33c6962ee738",
+    "ts": "2026-12-24T00:39:59.246Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandre Désilets",
+    "title": "Fais semblant"
   },
   {
     "id": "b9c27906-81f3-c7a8-03fc-c469b48c9545",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Montréal XO"
-  },
-  {
-    "id": "6fd5c5fa-20ae-6601-5cf4-75b3e5be29ad",
-    "ts": "2026-12-23T06:02:36.123Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Appelby",
-    "title": "Immobile"
-  },
-  {
-    "id": "b70f4713-8d01-d6e5-2709-abfb8c6d1c01",
-    "ts": "2026-12-23T06:01:27.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "79dc0f52-95f1-9b50-88b7-cdc68e1891d1",
-    "ts": "2026-12-23T06:00:26.865Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "0bb7aaa0-e78e-5ba9-2602-77334873fd4c",
-    "ts": "2026-12-23T05:59:21.968Z",
-    "ch": "attitudefranco",
-    "artists": "Trop Belle",
-    "title": "Lolita Gangnam style"
-  },
-  {
-    "id": "f1d1fdb2-a4c7-696f-390e-088b7d20f42b",
-    "ts": "2026-12-23T05:57:33.050Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
   }
 ]
