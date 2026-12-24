@@ -1,5 +1,26 @@
 [
   {
+    "id": "c3eade02-9473-761c-3d04-916d9ae727af",
+    "ts": "2026-12-24T18:03:26.408Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "a2627c44-4109-7a96-39da-4e7c6300bf62",
+    "ts": "2026-12-24T18:02:13.899Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre, Stella Dupre",
+    "title": "Le plus beau Noel de tous les temps"
+  },
+  {
+    "id": "8a7bf523-5d79-293a-d60b-b0b97f9c6549",
+    "ts": "2026-12-24T18:02:10.658Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
     "id": "9c984d13-de27-4af2-74b3-83e3e67b9dcd",
     "ts": "2026-12-24T17:59:20.903Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fabienne Thibeault",
     "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "d30609b7-3d5f-2d50-d9a1-4024bd267b9e",
-    "ts": "2026-12-23T23:22:24.336Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "En berne (2002)"
-  },
-  {
-    "id": "1f4ea54c-bee4-b841-406a-9b69b6de1574",
-    "ts": "2026-12-23T23:20:58.023Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Ne me laisse pas tomber (2015)"
-  },
-  {
-    "id": "f080858e-8b8a-3367-4753-977f5efac398",
-    "ts": "2026-12-23T23:19:09.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
   }
 ]
