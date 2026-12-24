@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d752b40-aeb4-e293-9041-9156a142168c",
+    "ts": "2026-12-24T06:42:58.304Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "de9d3919-0951-be58-07a3-f14fcf0ef5db",
+    "ts": "2026-12-24T06:42:04.936Z",
+    "ch": "attitudefranco",
+    "artists": "Steel Bridges",
+    "title": "Pour jamais oublier"
+  },
+  {
+    "id": "6f78b4f3-3241-6a2a-d5ba-20f57e0ccb71",
+    "ts": "2026-12-24T06:40:00.565Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Fous n'importe ou (2001)"
+  },
+  {
     "id": "377cd551-87f5-1c79-914b-d3d681dc3ee8",
     "ts": "2026-12-24T06:39:27.209Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Hubert Lenoir",
     "title": "Fille de personne II (2018)"
-  },
-  {
-    "id": "49c9f8b8-cc52-1e27-ade4-1d0073bc00d2",
-    "ts": "2026-12-23T12:03:01.718Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
-  },
-  {
-    "id": "88228fd6-7848-f6ce-dac0-e175a451d5aa",
-    "ts": "2026-12-23T12:01:52.591Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Promenade en traineau"
-  },
-  {
-    "id": "d7442678-397d-7be3-04fd-79bfb7a86cf1",
-    "ts": "2026-12-23T12:00:21.782Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
   }
 ]
