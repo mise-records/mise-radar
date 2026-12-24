@@ -1,5 +1,26 @@
 [
   {
+    "id": "7eb0d0df-39b2-59c0-b1ab-bfcc68b2c1c8",
+    "ts": "2026-12-24T05:38:12.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "778eefbe-6747-e6e8-a8cf-f23819d782e4",
+    "ts": "2026-12-24T05:37:36.445Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Le vice et le culte"
+  },
+  {
+    "id": "a23d242d-8c1b-ac5a-2b9f-d07553ed6a23",
+    "ts": "2026-12-24T05:37:21.468Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Gaye"
+  },
+  {
     "id": "ce280bbe-48dd-88d4-77aa-9775227f3989",
     "ts": "2026-12-24T05:34:49.578Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Indochine",
     "title": "La machine a ratrapper... (1988)"
-  },
-  {
-    "id": "00b35f2e-2a60-0699-fd21-52714abe2b0d",
-    "ts": "2026-12-23T10:57:56.264Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Demain l'hiver (1967)"
-  },
-  {
-    "id": "15ad34df-82f1-e26d-17b1-1a6b21e92f4d",
-    "ts": "2026-12-23T10:57:41.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "3589fa70-76ce-7198-8943-802758500053",
-    "ts": "2026-12-23T10:57:13.321Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
   }
 ]
