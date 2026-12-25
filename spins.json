@@ -1,5 +1,47 @@
 [
   {
+    "id": "136b2a6b-e2da-cbe8-5aed-2c76c6c47f2f",
+    "ts": "2026-12-25T01:48:46.981Z",
+    "ch": "attitudefranco",
+    "artists": "Thomas Fersen",
+    "title": "Deux pieds (2003)"
+  },
+  {
+    "id": "8d92bea1-42a9-8dfb-5c80-267d3e248166",
+    "ts": "2026-12-25T01:48:15.492Z",
+    "ch": "influencefranco",
+    "artists": "marguerite",
+    "title": "les filles, les meufs"
+  },
+  {
+    "id": "d1425ac0-aad2-4328-d510-55caf8d0dc7d",
+    "ts": "2026-12-25T01:47:44.713Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "a23e4414-9c9f-2fe6-4968-83cad4925f8f",
+    "ts": "2026-12-25T01:45:21.157Z",
+    "ch": "attitudefranco",
+    "artists": "Jérôme Minière",
+    "title": "Pensées sans calcul (feat. Salomé Leclerc)"
+  },
+  {
+    "id": "66cf2071-0044-700c-fd0c-2bcf86b34047",
+    "ts": "2026-12-25T01:45:10.078Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
+    "id": "6a0aa620-d2e1-b60c-caa5-2dcbf6a4a5a7",
+    "ts": "2026-12-25T01:43:46.221Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
     "id": "8554e4b0-83f0-3137-8bbe-888b113fc39b",
     "ts": "2026-12-25T01:42:35.940Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chaude Chaleur",
     "title": "Chambre noire"
-  },
-  {
-    "id": "706bcbd4-d510-f91a-07bb-25afaffe3bcc",
-    "ts": "2026-12-24T07:16:51.179Z",
-    "ch": "influencefranco",
-    "artists": "Catherine Jeanne-D'arc",
-    "title": "Comme les garçons"
-  },
-  {
-    "id": "3631138a-5232-82a8-4c3a-fa990aa39b8b",
-    "ts": "2026-12-24T07:16:32.830Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "6b6f570a-f5c1-2e53-4630-446618caed66",
-    "ts": "2026-12-24T07:14:19.896Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le geant beaupre (1974)"
-  },
-  {
-    "id": "dad7ef92-d538-d38f-8698-be89c8b790bb",
-    "ts": "2026-12-24T07:13:44.164Z",
-    "ch": "influencefranco",
-    "artists": "Eddy de Pretto",
-    "title": "sous influence"
-  },
-  {
-    "id": "413b7eb5-c78b-b9d3-6129-4f52963aef14",
-    "ts": "2026-12-24T07:11:57.198Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "757cd4c0-cd6f-d5f4-c598-d5761ba7c9a1",
-    "ts": "2026-12-24T07:11:08.954Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Fou fou fou mon minou"
   }
 ]
