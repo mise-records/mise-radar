@@ -1,5 +1,33 @@
 [
   {
+    "id": "a280ea7c-f4d5-89ad-e3b3-5e1907f633ca",
+    "ts": "2026-12-25T14:48:38.596Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Octobre"
+  },
+  {
+    "id": "073185e6-f8ba-9a5c-e756-56ddb231e7ad",
+    "ts": "2026-12-25T14:47:47.997Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "e6a098ba-b2e1-fd63-1376-a876fb3509a3",
+    "ts": "2026-12-25T14:47:30.533Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "e273d96b-c4e7-b12a-cc0c-0a63ac96fc3d",
+    "ts": "2026-12-25T14:45:18.279Z",
+    "ch": "influencefranco",
+    "artists": "Gnino",
+    "title": "7/7"
+  },
+  {
     "id": "3b919890-adef-34e9-ebc9-55fc0417bec9",
     "ts": "2026-12-25T14:45:05.344Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Régis Niquay",
     "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "f2320adc-f6ee-258c-e939-93eee7184439",
-    "ts": "2026-12-24T20:23:29.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "b2e2872b-0959-c751-56a6-858680d211d9",
-    "ts": "2026-12-24T20:22:34.786Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
-  },
-  {
-    "id": "437e1049-0e7b-e20d-8b9d-efbe16312247",
-    "ts": "2026-12-24T20:22:32.216Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "7f829e9c-006e-efdd-11a7-bd2d83809028",
-    "ts": "2026-12-24T20:20:10.161Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
   }
 ]
