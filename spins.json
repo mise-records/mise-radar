@@ -1,5 +1,33 @@
 [
   {
+    "id": "f1daf26a-dc4f-d9b7-6786-40686ccab8e3",
+    "ts": "2026-12-25T02:54:11.234Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck, Doohdead, Boutot",
+    "title": "Accro a moi"
+  },
+  {
+    "id": "79225536-b203-27aa-e881-c7e87c05e918",
+    "ts": "2026-12-25T02:53:13.827Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Feels (1997)"
+  },
+  {
+    "id": "99b82dca-4190-9c9b-8c48-7622144efd9a",
+    "ts": "2026-12-25T02:52:06.449Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
+    "id": "7d0f69f5-4221-0fe6-c16f-e0cc324bc674",
+    "ts": "2026-12-25T02:51:10.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
     "id": "1e5d013b-2dcf-ad5a-c775-5d4b8d830038",
     "ts": "2026-12-25T02:49:49.532Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Jamais Jamais"
-  },
-  {
-    "id": "d087ee12-b2d6-6a4f-875d-3d7d64fc79a2",
-    "ts": "2026-12-24T08:23:55.944Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "827cd5ba-b355-9f2d-3909-d11a44f79296",
-    "ts": "2026-12-24T08:23:00.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
-  },
-  {
-    "id": "4a97f7c0-85d1-4d5e-ba13-0b61e8405d88",
-    "ts": "2026-12-24T08:21:24.836Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Touchee-Coulee (R.E.)"
-  },
-  {
-    "id": "42a86cec-e3bc-ecd2-9a0d-8266c333cdf2",
-    "ts": "2026-12-24T08:20:52.849Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
   }
 ]
