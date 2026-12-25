@@ -1,5 +1,26 @@
 [
   {
+    "id": "2beb5a4e-d2a7-2725-9067-0fcb0c1b4786",
+    "ts": "2026-12-25T20:17:48.181Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "41e14772-bf19-63b3-5381-53db140fb6c3",
+    "ts": "2026-12-25T20:16:30.274Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "b4ed9adf-3bdf-7326-90a8-ec6c21c7c209",
+    "ts": "2026-12-25T20:16:01.166Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
     "id": "43b35067-34ca-89c7-360d-2e3c5b97f642",
     "ts": "2026-12-25T20:14:27.046Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zach Scott",
     "title": "Noel chez nous"
-  },
-  {
-    "id": "7ce5fdf0-1704-ce37-11c0-f35b8f3b9bf5",
-    "ts": "2026-12-25T01:57:39.448Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "4a946e58-3b04-367d-b989-c873ea41ee1e",
-    "ts": "2026-12-25T01:56:59.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "ba114ce6-e5e6-add1-8c3d-0915aeaa2305",
-    "ts": "2026-12-25T01:56:01.070Z",
-    "ch": "influencefranco",
-    "artists": "Salimo",
-    "title": "Dans mon delire"
   }
 ]
