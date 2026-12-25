@@ -1,5 +1,47 @@
 [
   {
+    "id": "4a21a87e-685a-29bc-cf1f-affee7f39d82",
+    "ts": "2026-12-25T05:44:14.122Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "a2292e7c-0afd-a536-486b-c7fee046a90e",
+    "ts": "2026-12-25T05:43:53.078Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "8bc6a75c-a363-8527-3e6f-b2045198fe98",
+    "ts": "2026-12-25T05:43:20.537Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Pere Noel arrive ce soir (1967)"
+  },
+  {
+    "id": "29030366-bf3f-f036-194c-847b1abf04f9",
+    "ts": "2026-12-25T05:40:50.909Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "859d68be-6008-d5d0-b518-b786e45585e9",
+    "ts": "2026-12-25T05:40:40.213Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
+    "id": "37db8db5-2814-bda0-0421-9d0aae78d4f4",
+    "ts": "2026-12-25T05:39:55.204Z",
+    "ch": "attitudefranco",
+    "artists": "John Lennon & Yoko Ono",
+    "title": "Happy Christmas (War Is Over)"
+  },
+  {
     "id": "01ca3ae7-fbac-d68d-a2f3-0636f16d4487",
     "ts": "2026-12-25T05:37:52.984Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki",
     "title": "80s"
-  },
-  {
-    "id": "9bb48beb-f7e8-a48d-7f3e-3e556c6f00c4",
-    "ts": "2026-12-24T11:09:30.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Le stomp de l'accidente"
-  },
-  {
-    "id": "812830b0-6b69-6410-36af-4198ccaf915b",
-    "ts": "2026-12-24T11:08:48.883Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "b214beeb-d5ff-4030-6527-6f948353d2b1",
-    "ts": "2026-12-24T11:08:03.809Z",
-    "ch": "influencefranco",
-    "artists": "Moses Belanger",
-    "title": "A la mer (Ft. thais Sala)"
-  },
-  {
-    "id": "423f3e03-1e9d-d963-bd0d-54d4c7b8e61b",
-    "ts": "2026-12-24T11:05:45.238Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "a0b24fb1-4db7-a525-ce3a-d93c92ccf432",
-    "ts": "2026-12-24T11:04:19.157Z",
-    "ch": "influencefranco",
-    "artists": "Teri Moise",
-    "title": "Les Poemes De Michelle"
-  },
-  {
-    "id": "5ea01108-4cd0-e3ef-5700-6caed13bd9c4",
-    "ts": "2026-12-24T11:03:21.530Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Gavin",
-    "title": "San Jose pour Noel"
   }
 ]
