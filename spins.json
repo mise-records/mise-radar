@@ -1,5 +1,33 @@
 [
   {
+    "id": "e8fbecb8-eb25-9dec-25ea-5d302fd7f17e",
+    "ts": "2026-12-25T17:33:17.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
+    "id": "e228fa13-00bc-f007-7fc2-a9057c80ac5d",
+    "ts": "2026-12-25T17:30:58.177Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "b8b9de53-083d-20e2-5def-a25b11adc047",
+    "ts": "2026-12-25T17:30:57.760Z",
+    "ch": "influencefranco",
+    "artists": "Fleau Dicaprio, Lary Kidd",
+    "title": "Etat d'urgence (avec Lary Kidd)"
+  },
+  {
+    "id": "8bd38537-e957-c840-7bb6-6d81b3577751",
+    "ts": "2026-12-25T17:30:02.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Gazoline",
+    "title": "L'amour veritable est aux rebelles"
+  },
+  {
     "id": "b48c7f9a-ef86-ff3c-6253-24a7640e1bd0",
     "ts": "2026-12-25T17:28:00.182Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Le blues du businessman (1979)"
-  },
-  {
-    "id": "a2d1e629-377e-a5c6-6fee-610da2c38432",
-    "ts": "2026-12-24T23:03:11.378Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Pt. III avec Melvin"
-  },
-  {
-    "id": "af78d083-a3cf-a00c-e25c-8bae1fe82435",
-    "ts": "2026-12-24T23:01:37.556Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "35a48228-14b9-8ec8-5bea-08d8a6a91174",
-    "ts": "2026-12-24T23:00:30.049Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "c38a1a87-49df-35cf-ab3c-2b5bdfa978a8",
-    "ts": "2026-12-24T23:00:03.877Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
   }
 ]
