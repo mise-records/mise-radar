@@ -1,5 +1,47 @@
 [
   {
+    "id": "5c0a27d3-4bad-6ff4-5239-c19b24e8ed5e",
+    "ts": "2026-12-25T15:35:13.225Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
+    "id": "5fde6689-b816-d619-923a-9304b588ef49",
+    "ts": "2026-12-25T15:32:36.610Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "6a46b5ec-ec02-ed87-853c-ec2750d1d25d",
+    "ts": "2026-12-25T15:32:01.660Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "363793bc-ada1-a31e-1b78-e8b761d895af",
+    "ts": "2026-12-25T15:31:56.902Z",
+    "ch": "lestubesfranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "11ecb037-5387-14d3-f7ca-dd5c8dc4927c",
+    "ts": "2026-12-25T15:29:40.583Z",
+    "ch": "influencefranco",
+    "artists": "THA DUNDUNZ INFAMOUS",
+    "title": "Navette"
+  },
+  {
+    "id": "dcc16063-9d1f-bb60-2602-2abca1a331a1",
+    "ts": "2026-12-25T15:29:36.014Z",
+    "ch": "attitudefranco",
+    "artists": "Steven & Steeven",
+    "title": "Asteur"
+  },
+  {
     "id": "d05ec764-79ac-f7dc-2d78-ce694044b1ea",
     "ts": "2026-12-25T15:26:05.380Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "aeb29481-7aca-a211-e588-a0498583fa30",
-    "ts": "2026-12-24T21:06:28.954Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "1676154a-67cd-970f-3935-c67bbe655d80",
-    "ts": "2026-12-24T21:06:01.956Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "a06a6974-2d45-ed1b-88e4-9e3e20e877d6",
-    "ts": "2026-12-24T21:05:56.263Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "409e0ef7-b50a-46bf-4b8d-9b184c0c70bc",
-    "ts": "2026-12-24T21:03:15.261Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "50d396ec-4443-9928-efc7-9e898b454ff0",
-    "ts": "2026-12-24T21:02:27.793Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "19861fc1-e0b8-1535-da79-56207ec6ac49",
-    "ts": "2026-12-24T21:02:22.970Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
   }
 ]
