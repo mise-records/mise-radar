@@ -1,5 +1,33 @@
 [
   {
+    "id": "3ff369f1-0e34-f538-7d3b-1dd8cf852975",
+    "ts": "2026-12-25T08:08:43.022Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "e561b712-2fe0-9dba-39ce-d016125795e6",
+    "ts": "2026-12-25T08:06:53.616Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Comme je suis (2000)"
+  },
+  {
+    "id": "b4b4a0ed-d410-fd75-821a-2be85ab8df0d",
+    "ts": "2026-12-25T08:06:49.865Z",
+    "ch": "influencefranco",
+    "artists": "Plame Okt",
+    "title": "OK SANS LE T"
+  },
+  {
+    "id": "a8b9d321-7a4f-b1e9-7b00-2cb5836b0d74",
+    "ts": "2026-12-25T08:05:53.674Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Mon voisin (1997)"
+  },
+  {
     "id": "17fd8b94-7a26-bc9c-e6b0-f3b97460f613",
     "ts": "2026-12-25T08:04:28.452Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francoise Hardy",
     "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "e78ae7da-224f-37c2-4c5d-e99818201827",
-    "ts": "2026-12-24T13:38:04.635Z",
-    "ch": "attitudefranco",
-    "artists": "Pilou",
-    "title": "C'est mon histoire"
-  },
-  {
-    "id": "bb3014c3-2c5a-1f8d-f6f8-da2b08175d90",
-    "ts": "2026-12-24T13:36:29.454Z",
-    "ch": "influencefranco",
-    "artists": "Kethe Magane",
-    "title": "Downtown"
-  },
-  {
-    "id": "8bf8e8ef-4e95-74de-5259-3798b7735d2d",
-    "ts": "2026-12-24T13:34:48.912Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "c3936582-2ebf-d4d6-3910-50a2f1e203f3",
-    "ts": "2026-12-24T13:34:32.018Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Coppee",
-    "title": "Demain il fera beau"
   }
 ]
