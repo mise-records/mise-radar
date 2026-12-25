@@ -1,5 +1,26 @@
 [
   {
+    "id": "d33673ef-4276-228a-f342-36aca5f1821d",
+    "ts": "2026-12-25T00:08:21.767Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "e08a6e74-5b40-c770-4511-ee419b2806d7",
+    "ts": "2026-12-25T00:07:25.070Z",
+    "ch": "attitudefranco",
+    "artists": "Diamond Day",
+    "title": "Quitter La Pièce"
+  },
+  {
+    "id": "e4d795e9-bf97-1c1a-dc46-05d54d836ba8",
+    "ts": "2026-12-25T00:06:58.648Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
     "id": "441a9d95-1f28-20aa-f883-02ed38ddf6e4",
     "ts": "2026-12-25T00:04:52.450Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pust",
     "title": "La faute de la boite"
-  },
-  {
-    "id": "7eb0d0df-39b2-59c0-b1ab-bfcc68b2c1c8",
-    "ts": "2026-12-24T05:38:12.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
-  },
-  {
-    "id": "778eefbe-6747-e6e8-a8cf-f23819d782e4",
-    "ts": "2026-12-24T05:37:36.445Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Le vice et le culte"
-  },
-  {
-    "id": "a23d242d-8c1b-ac5a-2b9f-d07553ed6a23",
-    "ts": "2026-12-24T05:37:21.468Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "Gaye"
   }
 ]
