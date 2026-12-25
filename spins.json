@@ -1,5 +1,47 @@
 [
   {
+    "id": "51ad9b6d-fba9-7266-6c48-23242908b574",
+    "ts": "2026-12-25T07:54:46.091Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "69c0be85-e463-c294-47bf-6edd48ae0c2a",
+    "ts": "2026-12-25T07:53:23.929Z",
+    "ch": "attitudefranco",
+    "artists": "Joseph",
+    "title": "Le Pere Nowell c't'un Quebecois"
+  },
+  {
+    "id": "f1c02d42-64d3-7b2d-5b9c-ef9f334d5e04",
+    "ts": "2026-12-25T07:52:44.202Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "427cd602-c6ae-cf4c-cd9e-8e1c6f0d78f6",
+    "ts": "2026-12-25T07:52:07.568Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "fa1f270d-3fd9-d3ae-afef-126429ff7b6d",
+    "ts": "2026-12-25T07:50:00.455Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "f80b8821-637b-c261-35c3-86f1fee5a23a",
+    "ts": "2026-12-25T07:49:33.156Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
     "id": "89fc789e-d77a-89af-d7ed-6d861bde8460",
     "ts": "2026-12-25T07:48:37.206Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "33bcdb3b-01b6-2f05-abf5-bb31667324a0",
-    "ts": "2026-12-24T13:22:13.245Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "1ff6712d-3d24-8f14-0941-3520a03bcebd",
-    "ts": "2026-12-24T13:20:59.740Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "91233c2d-aa9c-3854-26a4-d62a198925af",
-    "ts": "2026-12-24T13:19:14.270Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "4c95997d-66b1-999b-2d02-7995f1d5f531",
-    "ts": "2026-12-24T13:18:11.443Z",
-    "ch": "attitudefranco",
-    "artists": "Matiu",
-    "title": "Jack Monoloy"
-  },
-  {
-    "id": "8b2044fb-6450-b65c-2890-0cd6ec942628",
-    "ts": "2026-12-24T13:17:19.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Jacques Goldman",
-    "title": "Bout de Mes Reves"
-  },
-  {
-    "id": "af7472ac-cae9-3782-e7db-4d8e6e869e58",
-    "ts": "2026-12-24T13:15:20.748Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
   }
 ]
