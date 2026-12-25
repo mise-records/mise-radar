@@ -1,5 +1,33 @@
 [
   {
+    "id": "c85ec319-43f3-bfae-d9d8-824239c6f739",
+    "ts": "2026-12-25T12:03:51.210Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
+    "id": "b4419adb-8775-e9d5-72f6-7429ce55dc43",
+    "ts": "2026-12-25T12:02:32.341Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
+    "id": "49dfd643-852f-c848-35e9-5d53e1f2d8d9",
+    "ts": "2026-12-25T12:01:16.358Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "c3024797-53c0-0ed2-bc33-45c56f43c2bd",
+    "ts": "2026-12-25T12:00:38.102Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Il neige (feat. Marc Papillon)"
+  },
+  {
     "id": "06f807b3-2490-9d04-fc0e-b472efbd712e",
     "ts": "2026-12-25T11:59:47.000Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muhoza & Carson",
     "title": "Take the time"
-  },
-  {
-    "id": "35066dde-8bd0-66a9-bcf9-1ae7d609e4d2",
-    "ts": "2026-12-24T17:33:54.022Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "4e6a9a15-3a2a-e506-12c0-d6f9d8b8720f",
-    "ts": "2026-12-24T17:32:47.114Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Bientot ce sera Noel"
-  },
-  {
-    "id": "ca99b186-4d6f-e500-a427-21f9e2e83ab6",
-    "ts": "2026-12-24T17:31:08.157Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "ece51ddb-35fa-4ac2-ec3a-6a3184a24daa",
-    "ts": "2026-12-24T17:30:47.497Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
