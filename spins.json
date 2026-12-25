@@ -1,5 +1,47 @@
 [
   {
+    "id": "ebc298aa-7f73-bba6-3aad-cfb271a0286f",
+    "ts": "2026-12-25T02:29:55.178Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
+    "id": "4a655862-47cd-ad2a-1b53-59e421e6f400",
+    "ts": "2026-12-25T02:28:46.302Z",
+    "ch": "influencefranco",
+    "artists": "Silo Black",
+    "title": "911"
+  },
+  {
+    "id": "486de8ea-2c17-dde1-cd18-04d539c3d85e",
+    "ts": "2026-12-25T02:27:59.416Z",
+    "ch": "lestubesfranco",
+    "artists": "Rainmen",
+    "title": "Pas d'chilling (feat. Skandal) (1998)"
+  },
+  {
+    "id": "ed50d9e9-2d25-5808-1793-4a9add6631b8",
+    "ts": "2026-12-25T02:26:22.126Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Rouler en août"
+  },
+  {
+    "id": "1a65c441-933b-2314-cd4d-ace328f5eccd",
+    "ts": "2026-12-25T02:25:47.747Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "d30d7c15-340e-fc50-f444-9c0e1396f6fc",
+    "ts": "2026-12-25T02:25:27.998Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "e9352247-2cf6-69a1-93c3-00201b6b9e0d",
     "ts": "2026-12-25T02:23:07.670Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "35fb9b2e-46b9-71b6-63ee-11f5de449950",
-    "ts": "2026-12-24T07:57:59.993Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "d7924bbc-c308-6e46-68f6-024aa4e52630",
-    "ts": "2026-12-24T07:57:04.645Z",
-    "ch": "influencefranco",
-    "artists": "Le Couleur",
-    "title": "Discolombo"
-  },
-  {
-    "id": "ae4bc7fc-8a8b-1893-d8d8-4a5d60767aad",
-    "ts": "2026-12-24T07:55:06.181Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "ed70c7df-71b7-e2c9-df0e-82e9afe02f19",
-    "ts": "2026-12-24T07:54:01.961Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "cc510d2f-145e-1b34-c330-5c84d8a78bbe",
-    "ts": "2026-12-24T07:53:30.091Z",
-    "ch": "influencefranco",
-    "artists": "King Fali",
-    "title": "T'as Capté ? (feat. Shreez)"
-  },
-  {
-    "id": "963451e1-e510-f09e-382c-4d8bddb99bf4",
-    "ts": "2026-12-24T07:50:56.848Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
