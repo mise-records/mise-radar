@@ -1,5 +1,47 @@
 [
   {
+    "id": "0aa84b1b-709c-8c1a-de6f-2aa51cc3e0a1",
+    "ts": "2026-12-25T22:34:30.203Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "8c6cf90c-f093-38f4-276f-f1f7b239bd91",
+    "ts": "2026-12-25T22:33:15.669Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom, Valaire",
+    "title": "Joyeux Noel"
+  },
+  {
+    "id": "44ca415b-31fb-b0e9-822e-fd528fb9c49d",
+    "ts": "2026-12-25T22:32:42.552Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "9b7d0b6c-a0f0-2f1f-931c-29411f0c29f6",
+    "ts": "2026-12-25T22:30:49.387Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "6bbed820-c520-4e9a-a120-bb95848cde8c",
+    "ts": "2026-12-25T22:29:50.208Z",
+    "ch": "influencefranco",
+    "artists": "Kamilou",
+    "title": "Paranormal"
+  },
+  {
+    "id": "90a5c509-e0f6-36fe-ec12-29fdf2df93a9",
+    "ts": "2026-12-25T22:29:27.778Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
     "id": "f64e734b-847f-7b72-6972-9ac04a90583e",
     "ts": "2026-12-25T22:28:24.478Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "ONE LOVE"
-  },
-  {
-    "id": "0cf2b2cb-c507-37a3-8193-bfa63aadfcf6",
-    "ts": "2026-12-25T04:14:55.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "48a8311e-c33d-9baf-bb87-d8be9e1a73a2",
-    "ts": "2026-12-25T04:14:20.943Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt, Jeycee",
-    "title": "JCOKT"
-  },
-  {
-    "id": "dc180789-736a-5bfe-0994-fba2640855cc",
-    "ts": "2026-12-25T04:13:12.478Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "5f91697b-aa94-3c9c-952a-09a248be743d",
-    "ts": "2026-12-25T04:13:04.226Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Stéphanie"
-  },
-  {
-    "id": "eb1b8fba-b7ec-e63c-6f1f-43b3a48807e5",
-    "ts": "2026-12-25T04:10:36.482Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Nonchalante"
-  },
-  {
-    "id": "2eaabc19-8e48-314c-7c94-8d90e84aaf56",
-    "ts": "2026-12-25T04:09:44.288Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
   }
 ]
