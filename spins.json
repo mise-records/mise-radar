@@ -1,5 +1,40 @@
 [
   {
+    "id": "c6a9d802-341d-3086-2df6-dcd286bc1135",
+    "ts": "2026-12-25T19:13:58.900Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Blouin",
+    "title": "Le temps de la grippe"
+  },
+  {
+    "id": "8af14308-ed47-945c-f395-a28250854a43",
+    "ts": "2026-12-25T19:13:31.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "d9b1cc5c-fe56-b520-210a-26bf51333188",
+    "ts": "2026-12-25T19:12:58.469Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "786cf062-2c84-9110-e3a9-09d25bf4b385",
+    "ts": "2026-12-25T19:10:56.745Z",
+    "ch": "lestubesfranco",
+    "artists": "Annie Philippe",
+    "title": "Sensationnel Jeffry"
+  },
+  {
+    "id": "678227d2-e117-18d2-fe34-bba2fd4b7586",
+    "ts": "2026-12-25T19:10:31.075Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
     "id": "c7d90225-5674-b7d6-39f3-7c8caef48919",
     "ts": "2026-12-25T19:10:26.943Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rouge Pompier",
     "title": "Transfusion"
-  },
-  {
-    "id": "2ec39b7b-f553-17b4-756a-0a54c9f00d73",
-    "ts": "2026-12-25T00:51:32.667Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "7304f372-c8ac-8b76-bb33-b7e756518738",
-    "ts": "2026-12-25T00:51:14.203Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "3749ed34-14c5-69e3-5173-ac7faeac1cd2",
-    "ts": "2026-12-25T00:49:30.677Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
-  },
-  {
-    "id": "0a4aa7e3-0e20-7e31-4b46-a73d63a9bc5e",
-    "ts": "2026-12-25T00:48:40.510Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "7a06d6b2-ac8f-f0b4-2359-179ab5b2e912",
-    "ts": "2026-12-25T00:46:51.491Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
