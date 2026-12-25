@@ -1,5 +1,40 @@
 [
   {
+    "id": "3cab43d4-8054-48d4-ae8b-4eac84a82979",
+    "ts": "2026-12-25T17:19:49.863Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "bd87c9ea-7652-9d20-ee00-e55333e1542b",
+    "ts": "2026-12-25T17:19:09.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "daf6d188-3e22-eaf3-7f30-b093056ca0ca",
+    "ts": "2026-12-25T17:19:00.286Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Uber (feat. Tizzo)"
+  },
+  {
+    "id": "532cc470-9ddb-896f-2b6c-a184ce0d17f5",
+    "ts": "2026-12-25T17:16:49.788Z",
+    "ch": "attitudefranco",
+    "artists": "Zaz",
+    "title": "Mon sourire"
+  },
+  {
+    "id": "875ea2bf-468f-0782-651e-4bd2cadb0d7d",
+    "ts": "2026-12-25T17:16:28.699Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
     "id": "ed000035-1d64-ad23-a046-cf3eab4d858a",
     "ts": "2026-12-25T17:15:14.628Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Montreal (1974)"
-  },
-  {
-    "id": "cd824a3a-30fd-849d-bf88-bf4ef8dee860",
-    "ts": "2026-12-24T22:50:33.162Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "D'ou je viens"
-  },
-  {
-    "id": "36a60f2e-7cfb-20b9-79b0-4217885cfd80",
-    "ts": "2026-12-24T22:49:38.933Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "bcfd7c78-7e0d-96f6-85a1-1cddf94f5100",
-    "ts": "2026-12-24T22:49:09.079Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "24b8a9b5-8c05-6b9f-712b-a6c384af3f38",
-    "ts": "2026-12-24T22:47:58.505Z",
-    "ch": "influencefranco",
-    "artists": "Tabi Yosha",
-    "title": "Vampire"
-  },
-  {
-    "id": "e92639a9-fb0c-b587-7d9e-6540e8432141",
-    "ts": "2026-12-24T22:45:57.356Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
   }
 ]
