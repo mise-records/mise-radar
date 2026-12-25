@@ -1,5 +1,40 @@
 [
   {
+    "id": "3fb50b99-bd5f-1e50-7da2-6d0b3f7e0990",
+    "ts": "2026-12-25T04:34:17.066Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Chanson pour Odile"
+  },
+  {
+    "id": "782888ab-1681-b46a-419a-2d8fb4372c73",
+    "ts": "2026-12-25T04:33:53.770Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "a090cf8d-9e33-e417-38c8-4a58e7706b5e",
+    "ts": "2026-12-25T04:31:30.576Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "c993e14a-69e9-e6f3-61eb-18f3ae7edc34",
+    "ts": "2026-12-25T04:30:45.382Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5a5dea14-7219-648e-d728-f89de36cac4b",
+    "ts": "2026-12-25T04:29:51.539Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
     "id": "8b6a77ab-1b96-4910-30d9-82a1e8d9a764",
     "ts": "2026-12-25T04:27:48.668Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mitaine",
     "title": "Béluga"
-  },
-  {
-    "id": "e9aa8b2b-dbda-ef99-0338-fe249112a848",
-    "ts": "2026-12-24T09:56:36.279Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "fb3e6205-3258-894e-4d88-bfc25759e807",
-    "ts": "2026-12-24T09:56:06.796Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Rien ne m'etonne"
-  },
-  {
-    "id": "3d7a4577-eeed-d52c-316b-372aa468d24f",
-    "ts": "2026-12-24T09:55:04.326Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "8dc0188c-603c-c0cc-ac88-91989279293e",
-    "ts": "2026-12-24T09:54:16.939Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "MTL - Paris V2"
-  },
-  {
-    "id": "f20eee70-958e-8964-6df1-8504e99de70c",
-    "ts": "2026-12-24T09:54:05.421Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
   }
 ]
