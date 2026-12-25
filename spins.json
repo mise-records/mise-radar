@@ -1,5 +1,47 @@
 [
   {
+    "id": "2eaabc19-8e48-314c-7c94-8d90e84aaf56",
+    "ts": "2026-12-25T04:09:44.288Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
+    "id": "fd710047-89cc-d9e5-5959-a781dd0ec62e",
+    "ts": "2026-12-25T04:08:11.254Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Tu choisis comment tu aimes"
+  },
+  {
+    "id": "19b859db-9218-b4b2-ac0a-51748fd9e9ca",
+    "ts": "2026-12-25T04:07:14.460Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Hou-Lops",
+    "title": "Oh non (1967)"
+  },
+  {
+    "id": "0b266410-405e-1dd8-e67f-292b6883e7c1",
+    "ts": "2026-12-25T04:06:52.181Z",
+    "ch": "influencefranco",
+    "artists": "Valérie Clio",
+    "title": "Poudre d'or"
+  },
+  {
+    "id": "37537cf6-4ecb-36df-92f7-949bd21bccab",
+    "ts": "2026-12-25T04:05:37.597Z",
+    "ch": "attitudefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Pourquoi j'écris"
+  },
+  {
+    "id": "7b9ec903-52f9-e8dd-df22-d915817e2baf",
+    "ts": "2026-12-25T04:04:50.671Z",
+    "ch": "influencefranco",
+    "artists": "St-Prince",
+    "title": "COMPAGNIE"
+  },
+  {
     "id": "ec35ee5a-ba6c-bcd3-c53e-0a9d119df0b0",
     "ts": "2026-12-25T04:02:53.826Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Darren Vaudreuil",
     "title": "Mauvais garçon"
-  },
-  {
-    "id": "39517fc1-b7ea-a3c5-140d-bea2cf0523d7",
-    "ts": "2026-12-24T09:30:38.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Claire Lepage",
-    "title": "L'amour est la (1970)"
-  },
-  {
-    "id": "7657d991-06fc-70b3-71db-eba7b7311534",
-    "ts": "2026-12-24T09:29:14.862Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "5cfcab18-321e-7ac2-58db-0b3f5152347d",
-    "ts": "2026-12-24T09:27:26.653Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "01e0e8cf-ae4a-972d-8df3-80d04742aaef",
-    "ts": "2026-12-24T09:27:14.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "4fbbfdfe-3679-c0c7-315e-e2450008b200",
-    "ts": "2026-12-24T09:26:30.687Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "ee4847b6-64c9-8505-50bf-007e9551579f",
-    "ts": "2026-12-24T09:23:46.623Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
   }
 ]
