@@ -1,5 +1,26 @@
 [
   {
+    "id": "ad02bee3-c7a9-6a60-7919-99c1ef02810f",
+    "ts": "2026-12-25T05:58:19.125Z",
+    "ch": "attitudefranco",
+    "artists": "Alain-Francois",
+    "title": "C'est comme ca ca se passe"
+  },
+  {
+    "id": "0223fc2e-c2a2-92e0-1718-7fc87c48bf41",
+    "ts": "2026-12-25T05:56:12.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "7984939b-429e-e718-0e7f-9f17ba23d5b1",
+    "ts": "2026-12-25T05:56:01.483Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "6b12feda-f9e7-e1bd-f5fd-290d1af695b7",
     "ts": "2026-12-25T05:54:38.842Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "VINCENT FORD",
     "title": "CAFÉ"
-  },
-  {
-    "id": "93d817a3-7c94-e336-18a7-77a4baaf1d43",
-    "ts": "2026-12-24T11:25:10.423Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "496b4b0e-d2d9-8aa2-6076-e7acd97817dd",
-    "ts": "2026-12-24T11:22:35.454Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
-  },
-  {
-    "id": "23756a32-7fc8-4146-79f9-2b097760d5bc",
-    "ts": "2026-12-24T11:22:14.210Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
   }
 ]
