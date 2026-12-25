@@ -1,5 +1,26 @@
 [
   {
+    "id": "85105522-c008-00c8-9865-7e44fcdc9e01",
+    "ts": "2026-12-25T15:53:08.326Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "8be930e2-5ed5-f6af-a020-c4fca7f316d5",
+    "ts": "2026-12-25T15:51:51.739Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "77f6a07b-1b37-df02-96e0-0539d843e4d0",
+    "ts": "2026-12-25T15:50:17.213Z",
+    "ch": "attitudefranco",
+    "artists": "Geneviève Bilodeau",
+    "title": "La famille"
+  },
+  {
     "id": "950f4ca1-2073-e4cb-07bd-ea9e5b871ccc",
     "ts": "2026-12-25T15:49:29.584Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Navet Confit",
     "title": "Encore"
-  },
-  {
-    "id": "51627d05-b2b8-554d-6724-a36b36f178fd",
-    "ts": "2026-12-24T21:26:31.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "d28897b0-ccdf-1ef3-258d-66e81b7c544c",
-    "ts": "2026-12-24T21:26:26.970Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "5000d863-7f26-145a-4862-9c6e80a9b9c7",
-    "ts": "2026-12-24T21:26:22.873Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
   }
 ]
