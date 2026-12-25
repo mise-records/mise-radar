@@ -1,5 +1,47 @@
 [
   {
+    "id": "2b0f6792-04d0-6ea0-be66-54bf43a8087a",
+    "ts": "2026-12-25T06:44:23.768Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "a58efa71-07a8-058e-b366-73d0e362bac0",
+    "ts": "2026-12-25T06:43:14.793Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
+    "id": "399a9ee3-9605-3faa-2d4e-60cadc466f40",
+    "ts": "2026-12-25T06:43:13.128Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "36c73d1e-37eb-38d4-9e38-9220ab4f131c",
+    "ts": "2026-12-25T06:40:34.622Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier & 3 & Moi",
+    "title": "L'envie de la vie"
+  },
+  {
+    "id": "1e362d16-d7ac-7afa-e92f-6b312928540e",
+    "ts": "2026-12-25T06:40:18.531Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "1a3059f4-0598-b07c-916a-d3358ceda53a",
+    "ts": "2026-12-25T06:39:27.302Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
     "id": "b504c234-546c-c3b0-bb08-c4380c672369",
     "ts": "2026-12-25T06:37:15.852Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Thx4Crying, Yoa & Safia Nolin",
     "title": "Bizarre"
-  },
-  {
-    "id": "658e40e7-3790-c26a-2985-357ab9728037",
-    "ts": "2026-12-24T12:12:48.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "b24dbcd4-5407-bc59-9edf-1b9ab9cb5858",
-    "ts": "2026-12-24T12:10:36.764Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "Bloc Boy"
-  },
-  {
-    "id": "591fbb36-f993-a92f-a741-16dd7800f804",
-    "ts": "2026-12-24T12:10:28.468Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Salut Salaud (1990)"
-  },
-  {
-    "id": "4d830b86-dd29-5ce0-3b21-714c1cef689b",
-    "ts": "2026-12-24T12:08:42.064Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "3b091470-c0b9-7613-1959-f52769777345",
-    "ts": "2026-12-24T12:08:01.379Z",
-    "ch": "attitudefranco",
-    "artists": "2Freres",
-    "title": "Carolane"
-  },
-  {
-    "id": "3c746c2a-939e-e948-91aa-4c88d265e3f4",
-    "ts": "2026-12-24T12:06:39.320Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
