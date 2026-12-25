@@ -1,5 +1,40 @@
 [
   {
+    "id": "67f16e43-28c9-6234-86c0-eea55ac2d893",
+    "ts": "2026-12-25T12:52:44.028Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "8ad20079-ffd6-9541-4503-a1ebe46b74f1",
+    "ts": "2026-12-25T12:52:29.011Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "86179e36-fbf1-196c-0c96-1b762db47e2c",
+    "ts": "2026-12-25T12:52:26.117Z",
+    "ch": "attitudefranco",
+    "artists": "Jérôme 50",
+    "title": "Plainte de bruit"
+  },
+  {
+    "id": "1b516c4b-b8f0-ef28-989b-b69d8661d230",
+    "ts": "2026-12-25T12:49:44.821Z",
+    "ch": "attitudefranco",
+    "artists": "Kate et Anna McGarrigle",
+    "title": "Complainte pour Ste-Catherine (1980)"
+  },
+  {
+    "id": "2d99654c-bfc0-9fb7-9bc0-5c8fad7f462d",
+    "ts": "2026-12-25T12:49:28.379Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "1757a4e6-0c7d-e3a5-8041-de4959a35dd5",
     "ts": "2026-12-25T12:47:50.844Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ginette Reno",
     "title": "Pere Noel arrive ce soir (1967)"
-  },
-  {
-    "id": "bbad27e1-c389-efc0-12ed-7eec9661207f",
-    "ts": "2026-12-24T18:26:29.948Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "d93134de-e8e5-9a5a-4c90-5737e864c270",
-    "ts": "2026-12-24T18:26:29.625Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "f76c0a36-8476-2604-c684-b95cb99ee426",
-    "ts": "2026-12-24T18:25:41.870Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Le temps de m'y faire (1996)"
-  },
-  {
-    "id": "6809dd9e-ade2-d5fa-f42a-52eac2b529f2",
-    "ts": "2026-12-24T18:23:58.608Z",
-    "ch": "attitudefranco",
-    "artists": "Renee Martel",
-    "title": "As-tu vu le Pere Noel (1968)"
-  },
-  {
-    "id": "1e2917b1-77d0-992e-894b-02e5b4a827e8",
-    "ts": "2026-12-24T18:23:40.341Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
   }
 ]
