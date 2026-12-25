@@ -1,5 +1,26 @@
 [
   {
+    "id": "8b6a77ab-1b96-4910-30d9-82a1e8d9a764",
+    "ts": "2026-12-25T04:27:48.668Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "dd3de7d3-d19f-dcd9-b3af-15c61c83271f",
+    "ts": "2026-12-25T04:27:16.319Z",
+    "ch": "influencefranco",
+    "artists": "Webster, Marieme",
+    "title": "Retour a LLand"
+  },
+  {
+    "id": "080a8b52-49c6-00bc-e8ea-1babd807d999",
+    "ts": "2026-12-25T04:26:12.797Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
     "id": "8a38ed1a-63d8-3b1b-1f3e-86d3f5888afb",
     "ts": "2026-12-25T04:23:18.058Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vulgaires Machins",
     "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "1e62ebdc-e4e2-7810-fd74-674da43d2b86",
-    "ts": "2026-12-24T09:53:08.275Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "6e00a33c-d92a-5ef7-5981-0ce8bb74781c",
-    "ts": "2026-12-24T09:50:54.746Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Bamboula (2012)"
-  },
-  {
-    "id": "e65ff235-6ca2-be3a-c7dd-f3564313fd61",
-    "ts": "2026-12-24T09:49:53.780Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Baert",
-    "title": "Version de toi"
   }
 ]
