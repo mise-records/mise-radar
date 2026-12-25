@@ -1,5 +1,47 @@
 [
   {
+    "id": "edd0342a-9abe-2478-a661-203d5155b65c",
+    "ts": "2026-12-25T16:48:17.540Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "5343b641-4c8e-0188-f9b4-50373dfc59d7",
+    "ts": "2026-12-25T16:47:54.701Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "104eae0d-649b-c7ac-ec39-75de740eec9b",
+    "ts": "2026-12-25T16:47:34.762Z",
+    "ch": "attitudefranco",
+    "artists": "Maryse Letarte",
+    "title": "Cages"
+  },
+  {
+    "id": "35e19288-d685-309b-05b1-e38eb852bc2a",
+    "ts": "2026-12-25T16:45:40.584Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "c7c42769-bc75-6e40-67c0-231b8e87f1f1",
+    "ts": "2026-12-25T16:44:54.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "2c0ba7e2-1d50-1bc4-88d2-55bab6a453c1",
+    "ts": "2026-12-25T16:44:31.236Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
     "id": "8ce1e3d3-5640-b444-e094-36852d758dbd",
     "ts": "2026-12-25T16:41:50.231Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Maude Audet",
     "title": "Gallaway Road"
-  },
-  {
-    "id": "be66216c-7b2a-8046-ab18-70fd4b8da615",
-    "ts": "2026-12-24T22:17:46.537Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "90bcc21d-df02-3ba9-925a-28dd1a2a6f9b",
-    "ts": "2026-12-24T22:15:44.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "5a1fbf4a-6ea0-9659-3b24-399eaad39948",
-    "ts": "2026-12-24T22:14:49.994Z",
-    "ch": "attitudefranco",
-    "artists": "Tire le coyote",
-    "title": "Calfeutrer les failles (2013)"
-  },
-  {
-    "id": "8d778f54-01b7-1a48-53cf-b9958ca87553",
-    "ts": "2026-12-24T22:14:31.214Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "7faa98e1-de6a-9e1c-2687-7fa8c43f1853",
-    "ts": "2026-12-24T22:12:21.994Z",
-    "ch": "influencefranco",
-    "artists": "goodgoodgood, Zach Chico, benjamiin",
-    "title": "goodgoodgood"
-  },
-  {
-    "id": "8239e1eb-d1f5-82c8-a20d-fe8c3b73fde0",
-    "ts": "2026-12-24T22:11:48.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerard Lenorman",
-    "title": "Voici les clefs (1976)"
   }
 ]
