@@ -1,5 +1,47 @@
 [
   {
+    "id": "6688d720-4b09-7b33-09d3-9355f92d19e4",
+    "ts": "2026-12-25T11:39:32.394Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "5f86d832-2e87-98bb-2c62-b15143ff6a3a",
+    "ts": "2026-12-25T11:38:43.052Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "L'amour dans le désert (2003)"
+  },
+  {
+    "id": "465e5639-0269-a218-9592-6caae079bce4",
+    "ts": "2026-12-25T11:38:18.971Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "f4e8fbab-2867-0122-dc39-7225027284ea",
+    "ts": "2026-12-25T11:37:30.768Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "f5a5152b-0aad-6589-bbf3-18067e4f4345",
+    "ts": "2026-12-25T11:34:41.942Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "be043f9f-abec-52cd-0130-f44fc54ec6df",
+    "ts": "2026-12-25T11:34:19.620Z",
+    "ch": "attitudefranco",
+    "artists": "Mahéja",
+    "title": "Eau saline"
+  },
+  {
     "id": "29b762a5-7053-8e24-3471-2230c939c189",
     "ts": "2026-12-25T11:33:44.238Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Hugues Aufray",
     "title": "Celine (1966)"
-  },
-  {
-    "id": "a92e5085-8160-18c8-696f-850f6bdf0051",
-    "ts": "2026-12-24T17:07:59.106Z",
-    "ch": "attitudefranco",
-    "artists": "Les Wampas",
-    "title": "Manu Chaos"
-  },
-  {
-    "id": "08bc8360-9ba9-22de-96b3-52a24d25d832",
-    "ts": "2026-12-24T17:05:14.700Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "e68f24b9-d030-88f1-7ffd-a0b9fc58bf77",
-    "ts": "2026-12-24T17:04:56.220Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "5b3a2b13-9009-c43e-5075-d5a465ea8cea",
-    "ts": "2026-12-24T17:04:48.047Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "25ac9a63-6ff9-7e7e-95c2-d10476990fd9",
-    "ts": "2026-12-24T17:02:48.191Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Promenade en traineau"
-  },
-  {
-    "id": "cf31cc06-9427-1e99-8cc6-9353cb0870f3",
-    "ts": "2026-12-24T17:02:41.218Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
   }
 ]
