@@ -1,5 +1,19 @@
 [
   {
+    "id": "2a37a26a-18a1-f49d-2931-4dcb85721aa6",
+    "ts": "2026-12-25T14:57:54.145Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Le grand rendez-vous"
+  },
+  {
+    "id": "1c034b93-0bcf-9ead-1c19-f5a72d8ed32e",
+    "ts": "2026-12-25T14:57:51.341Z",
+    "ch": "attitudefranco",
+    "artists": "Quétiapine",
+    "title": "Parcelles"
+  },
+  {
     "id": "a92135bf-a18a-c813-90bb-2d193d757c21",
     "ts": "2026-12-25T14:55:19.193Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "46066d60-7472-9564-808d-12d748b687d8",
-    "ts": "2026-12-24T20:31:53.358Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "ed473f12-193e-48d9-f4a4-c1769089547c",
-    "ts": "2026-12-24T20:31:14.417Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
