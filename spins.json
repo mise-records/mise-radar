@@ -1,5 +1,26 @@
 [
   {
+    "id": "3998cbe6-045b-4121-ef41-b453b69bc9df",
+    "ts": "2026-12-25T13:08:03.451Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
+    "title": "Vendredi"
+  },
+  {
+    "id": "e27461ea-70d2-0940-1945-35764bf124d4",
+    "ts": "2026-12-25T13:07:30.397Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "J'ai mal a l'amour (1998)"
+  },
+  {
+    "id": "1fd44ffd-b9fa-0059-fbb4-0db1fea6ccc5",
+    "ts": "2026-12-25T13:07:04.332Z",
+    "ch": "influencefranco",
+    "artists": "Zagata, Souldia",
+    "title": "Minuit trop tard"
+  },
+  {
     "id": "1128b6e9-071d-e1fa-3912-89177e2886ce",
     "ts": "2026-12-25T13:04:45.966Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "d691e5fc-5294-db9f-c7b7-b88c88f9e4ca",
-    "ts": "2026-12-24T18:44:54.534Z",
-    "ch": "attitudefranco",
-    "artists": "Alain-Francois",
-    "title": "C'est comme ca ca se passe"
-  },
-  {
-    "id": "79edd6e3-5fe3-7c95-f178-4a598344bded",
-    "ts": "2026-12-24T18:43:59.619Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
-  },
-  {
-    "id": "d6de8419-5ad9-c1bf-3909-cad0d9ebe02b",
-    "ts": "2026-12-24T18:43:27.289Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "Pas fait en chocolat (2007)"
   }
 ]
