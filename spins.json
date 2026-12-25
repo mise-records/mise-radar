@@ -1,5 +1,40 @@
 [
   {
+    "id": "6f9d9a00-8477-73f2-dc38-9c6937f10b73",
+    "ts": "2026-12-25T01:18:04.433Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "447d8223-6601-3a11-5f59-202d7b3bd803",
+    "ts": "2026-12-25T01:16:41.633Z",
+    "ch": "lestubesfranco",
+    "artists": "Eloi et Jonathan Painchaud",
+    "title": "Parle parle (2002)"
+  },
+  {
+    "id": "9c4eeccc-2e47-3a40-ae07-54b2a97e3155",
+    "ts": "2026-12-25T01:16:36.499Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
+    "id": "ffac79e3-bdf9-e209-dcc7-bcd0a8e0cd8b",
+    "ts": "2026-12-25T01:15:03.738Z",
+    "ch": "influencefranco",
+    "artists": "Véloce André, Sympa César",
+    "title": "A LA GUERRE"
+  },
+  {
+    "id": "7e9c3399-29d3-ccd3-82ad-0e3db1820241",
+    "ts": "2026-12-25T01:13:53.872Z",
+    "ch": "attitudefranco",
+    "artists": "Bobo Ono",
+    "title": "Hollywood"
+  },
+  {
     "id": "bc06398d-3ad1-44c4-eb1e-96f20ee95a14",
     "ts": "2026-12-25T01:12:40.089Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fred Fortin",
     "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "443736b1-214c-10d3-5840-0471a2114d93",
-    "ts": "2026-12-24T06:44:40.183Z",
-    "ch": "attitudefranco",
-    "artists": "Victime",
-    "title": "Fatigue"
-  },
-  {
-    "id": "100b8775-b453-04de-e962-d7eed208c4a4",
-    "ts": "2026-12-24T06:44:06.843Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "6d752b40-aeb4-e293-9041-9156a142168c",
-    "ts": "2026-12-24T06:42:58.304Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "de9d3919-0951-be58-07a3-f14fcf0ef5db",
-    "ts": "2026-12-24T06:42:04.936Z",
-    "ch": "attitudefranco",
-    "artists": "Steel Bridges",
-    "title": "Pour jamais oublier"
-  },
-  {
-    "id": "6f78b4f3-3241-6a2a-d5ba-20f57e0ccb71",
-    "ts": "2026-12-24T06:40:00.565Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Fous n'importe ou (2001)"
   }
 ]
