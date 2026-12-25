@@ -1,5 +1,19 @@
 [
   {
+    "id": "5331cbf9-5626-b487-fb33-0ab114c87f73",
+    "ts": "2026-12-25T02:43:41.396Z",
+    "ch": "influencefranco",
+    "artists": "Daria Colonna",
+    "title": "Les valises"
+  },
+  {
+    "id": "1ce33a76-5ce8-2f1e-33c3-a456e7484dcb",
+    "ts": "2026-12-25T02:42:02.718Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
     "id": "6728a017-1ee7-fe12-370a-eac12ffe9fcd",
     "ts": "2026-12-25T02:41:50.227Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Helie",
     "title": "Mes sympathies"
-  },
-  {
-    "id": "501442e3-1f79-6951-4c7a-a5abb77c7290",
-    "ts": "2026-12-24T08:12:59.499Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "e4d09063-48f6-f32f-ce46-6023d4dc9302",
-    "ts": "2026-12-24T08:12:06.910Z",
-    "ch": "influencefranco",
-    "artists": "Rymz & Arpin Lepine",
-    "title": "Rien d'plus beau"
   }
 ]
