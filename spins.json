@@ -1,5 +1,19 @@
 [
   {
+    "id": "d3aea3f4-9368-22e6-e00f-e6cc0f14025d",
+    "ts": "2026-12-25T01:02:17.963Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "6fe417e4-3e9f-fae9-bc2c-ea7fdeee745d",
+    "ts": "2026-12-25T01:01:12.504Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Gavin",
+    "title": "San Jose pour Noel"
+  },
+  {
     "id": "232dc912-66f8-045f-34c4-f274b9e3b459",
     "ts": "2026-12-25T00:59:20.664Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Grand champion (2006)"
-  },
-  {
-    "id": "04943200-a925-660b-74fe-cadfa7dc683d",
-    "ts": "2026-12-24T06:27:44.186Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "16bec96e-6a8a-bb2d-4929-c482f9e5bb7d",
-    "ts": "2026-12-24T06:26:50.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "J'ai peur j'ai peur (1983)"
   }
 ]
