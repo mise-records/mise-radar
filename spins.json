@@ -1,5 +1,47 @@
 [
   {
+    "id": "f23be714-c605-1593-99ca-a96b0298b90d",
+    "ts": "2026-12-25T08:15:10.808Z",
+    "ch": "attitudefranco",
+    "artists": "Sens Uniq",
+    "title": "Où c'qu'on s'en va?"
+  },
+  {
+    "id": "97059a1b-1fe5-bca2-e3b8-490e57849269",
+    "ts": "2026-12-25T08:14:32.589Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ping Pong (1982)"
+  },
+  {
+    "id": "8d563777-1b7e-b4ff-a2ec-f525453c7bed",
+    "ts": "2026-12-25T08:12:12.283Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "bd4b8610-2976-7023-8b97-50cf6a833eb8",
+    "ts": "2026-12-25T08:11:23.746Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
+    "id": "7cc6eb46-2865-e7ae-2141-6fd5a849968c",
+    "ts": "2026-12-25T08:10:39.058Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "4cb46ce5-d6ca-a1ca-330c-a814ebdbdc31",
+    "ts": "2026-12-25T08:09:39.695Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
     "id": "3ff369f1-0e34-f538-7d3b-1dd8cf852975",
     "ts": "2026-12-25T08:08:43.022Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "La Nouvelle Frontiere",
     "title": "Pacification (1970)"
-  },
-  {
-    "id": "63fdf565-2902-5ee3-0030-22ed999a1ea7",
-    "ts": "2026-12-24T13:43:40.148Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "All Right"
-  },
-  {
-    "id": "f093355e-d0d3-fbfc-a90e-68eef64fd89f",
-    "ts": "2026-12-24T13:42:04.995Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "157a7d4c-a71c-aa12-bf73-5515d1794d18",
-    "ts": "2026-12-24T13:42:04.982Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "e6d9cb26-cef5-b2d4-3b05-ccd8d3395370",
-    "ts": "2026-12-24T13:40:55.611Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "d66ffdfb-9c99-badf-99ab-48db4d6ca180",
-    "ts": "2026-12-24T13:39:33.968Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "385655ea-edc7-271a-1f61-30c118ab3638",
-    "ts": "2026-12-24T13:38:58.251Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
   }
 ]
