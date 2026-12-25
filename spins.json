@@ -1,5 +1,33 @@
 [
   {
+    "id": "c7d90225-5674-b7d6-39f3-7c8caef48919",
+    "ts": "2026-12-25T19:10:26.943Z",
+    "ch": "attitudefranco",
+    "artists": "Paul et Paul",
+    "title": "C'est Noel (1980)"
+  },
+  {
+    "id": "f257231f-b300-2143-9613-a5e0da7ff8f9",
+    "ts": "2026-12-25T19:07:38.630Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "3b55b7a0-333c-56f5-0fcc-7b7c9ce61861",
+    "ts": "2026-12-25T19:06:47.785Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "da689173-f462-86e2-01ae-4182b8ecdffc",
+    "ts": "2026-12-25T19:06:40.416Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
     "id": "b8d534e6-17ae-5f0c-306e-3ab7131fea34",
     "ts": "2026-12-25T19:03:53.899Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "b4f40656-6de8-1423-5bbc-89c922703828",
-    "ts": "2026-12-25T00:46:32.787Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "36162977-671c-1212-b6ff-ab58617af786",
-    "ts": "2026-12-25T00:45:04.078Z",
-    "ch": "lestubesfranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "12541567-e99d-bb29-aaf9-947f31c9878d",
-    "ts": "2026-12-25T00:43:35.042Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Kaleidoscope"
-  },
-  {
-    "id": "95a35c83-aae9-eabf-3750-1678aa115226",
-    "ts": "2026-12-25T00:42:53.241Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
