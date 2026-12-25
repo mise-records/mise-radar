@@ -1,5 +1,33 @@
 [
   {
+    "id": "1ce8c7d2-4de7-28a7-81fd-eb01504d56bb",
+    "ts": "2026-12-25T02:03:16.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "0c513594-71aa-0a05-b89c-49165cbc3d35",
+    "ts": "2026-12-25T02:02:52.402Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Love Supreme"
+  },
+  {
+    "id": "7585357c-d3eb-44ea-431b-8d9ac52e28c8",
+    "ts": "2026-12-25T02:01:11.159Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "37d74e3b-05c3-2aac-d49b-675c1539145f",
+    "ts": "2026-12-25T02:00:26.740Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
     "id": "cdfa0023-9e16-aa2a-fa90-9c143d062dc6",
     "ts": "2026-12-25T01:59:19.134Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "NYMPHE"
-  },
-  {
-    "id": "f2941a78-f8f1-d172-5470-2738b051c52a",
-    "ts": "2026-12-24T07:29:45.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "a4d7db9d-1308-945f-3e4e-8fa1e3b5bb02",
-    "ts": "2026-12-24T07:29:10.555Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "5184b9e4-9d6d-7d34-cac2-b87e201d5f85",
-    "ts": "2026-12-24T07:28:08.842Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "723984b6-da9b-aa54-0eb6-76a8e6fd6743",
-    "ts": "2026-12-24T07:26:12.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Koriass",
-    "title": "Jamais Jamais"
   }
 ]
