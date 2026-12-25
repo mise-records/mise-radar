@@ -1,5 +1,26 @@
 [
   {
+    "id": "8554e4b0-83f0-3137-8bbe-888b113fc39b",
+    "ts": "2026-12-25T01:42:35.940Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "21a7e431-bd43-1a02-259c-26fa09e6f17b",
+    "ts": "2026-12-25T01:41:42.801Z",
+    "ch": "attitudefranco",
+    "artists": "Armoire",
+    "title": "C'est de ma faute"
+  },
+  {
+    "id": "52b0a862-6d1c-23f9-5b19-04ceae4ccf37",
+    "ts": "2026-12-25T01:41:07.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "056ef4a2-2db2-9fc1-68d8-3a4c808dd817",
     "ts": "2026-12-25T01:38:55.731Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chocolat",
     "title": "Fou fou fou mon minou"
-  },
-  {
-    "id": "da297ac2-1ebb-b4a6-9432-3fa985e43a70",
-    "ts": "2026-12-24T07:10:56.489Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "3dc07a9f-db6d-f61f-32d5-b5687319f46c",
-    "ts": "2026-12-24T07:08:57.713Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "a75f36c0-4c5d-b498-6241-40321b2507ac",
-    "ts": "2026-12-24T07:08:48.292Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
   }
 ]
