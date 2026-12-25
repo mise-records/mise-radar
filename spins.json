@@ -1,5 +1,26 @@
 [
   {
+    "id": "620d6260-0a80-ea88-1f5f-ed1b8596f007",
+    "ts": "2026-12-25T19:17:04.724Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Je combats le spleen (2000)"
+  },
+  {
+    "id": "70a99d67-17f7-335b-142d-1184616744bd",
+    "ts": "2026-12-25T19:16:58.956Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "27fc73d2-7a4a-b585-3a3f-e3ca61884156",
+    "ts": "2026-12-25T19:16:36.382Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
     "id": "c6a9d802-341d-3086-2df6-dcd286bc1135",
     "ts": "2026-12-25T19:13:58.900Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LAVANDE",
     "title": "fantôme"
-  },
-  {
-    "id": "554e3c76-1fff-db62-526c-1e2f25839d37",
-    "ts": "2026-12-25T00:54:58.330Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "b3b31817-8317-84b0-9a4b-8ca190f16537",
-    "ts": "2026-12-25T00:53:32.047Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "12998ba0-0ebe-584f-3e11-2a29fbe88f10",
-    "ts": "2026-12-25T00:53:06.025Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
   }
 ]
