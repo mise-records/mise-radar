@@ -1,5 +1,33 @@
 [
   {
+    "id": "c36aaa5d-fd94-92dd-55d5-19f265fc438c",
+    "ts": "2026-12-25T06:12:41.410Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "1d20a5c7-9336-091a-9337-daba01d8c7c6",
+    "ts": "2026-12-25T06:11:49.557Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Noel est arrive"
+  },
+  {
+    "id": "07d70540-30dc-e6e8-0a31-870be3a8a267",
+    "ts": "2026-12-25T06:11:47.421Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "48abc1ab-41ca-6784-d684-2ae106afee38",
+    "ts": "2026-12-25T06:09:19.030Z",
+    "ch": "attitudefranco",
+    "artists": "Paul et Paul",
+    "title": "C'est Noel (1980)"
+  },
+  {
     "id": "953c865a-027e-63ec-92a5-a1261710232e",
     "ts": "2026-12-25T06:08:04.119Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud",
     "title": "Signe (avec Statzz)"
-  },
-  {
-    "id": "6bafe874-dd80-2c6d-7266-9b3d18574705",
-    "ts": "2026-12-24T11:39:09.404Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "8b6e8ac3-33d1-b2da-ef03-331f84df29f6",
-    "ts": "2026-12-24T11:37:31.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "dcab5dad-9c76-2138-ac27-09cef404f820",
-    "ts": "2026-12-24T11:36:44.316Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
-  },
-  {
-    "id": "a1de75ae-e3a0-6899-71be-efb77e0cb4ed",
-    "ts": "2026-12-24T11:36:18.172Z",
-    "ch": "influencefranco",
-    "artists": "Naomi, Marie-Mai",
-    "title": "Pleurer sur le dancefloor"
   }
 ]
