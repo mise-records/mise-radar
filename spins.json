@@ -1,5 +1,40 @@
 [
   {
+    "id": "7a04313a-aa16-fa6f-2f3a-e3900df63407",
+    "ts": "2026-12-25T17:48:13.584Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "f4019c12-57fd-93d1-eaf1-d36824799251",
+    "ts": "2026-12-25T17:46:51.981Z",
+    "ch": "attitudefranco",
+    "artists": "Sam Sauvage",
+    "title": "La Fin Du Monde"
+  },
+  {
+    "id": "d81df703-77e8-701a-3268-f3665ee6b631",
+    "ts": "2026-12-25T17:46:37.685Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "4bf43b02-f787-2f48-4558-a795680c7d6f",
+    "ts": "2026-12-25T17:44:49.512Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
+    "id": "102c7ec7-d265-b42f-ea77-582eb670dbc7",
+    "ts": "2026-12-25T17:44:03.544Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
     "id": "4e0514e6-6787-bf50-196f-98991e80cb4f",
     "ts": "2026-12-25T17:43:09.427Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Provocante (1990)"
-  },
-  {
-    "id": "185453a3-9535-68cb-bcf2-622f1862d9d3",
-    "ts": "2026-12-24T23:18:12.551Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "560143e4-9c99-42c1-9b03-6a29f5c23be2",
-    "ts": "2026-12-24T23:17:58.714Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "6eb6f1ca-54d6-176a-f6f8-f6b9fadd2330",
-    "ts": "2026-12-24T23:16:26.021Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "93850f4b-aa91-4cc8-7d9e-c4732e15c42b",
-    "ts": "2026-12-24T23:15:24.847Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Magog"
-  },
-  {
-    "id": "6192782e-e20c-4146-6bf5-fc4c99c8f055",
-    "ts": "2026-12-24T23:13:43.983Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
   }
 ]
