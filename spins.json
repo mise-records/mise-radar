@@ -1,5 +1,47 @@
 [
   {
+    "id": "791291af-dda8-6b0b-4bd6-5d3e5d5cc505",
+    "ts": "2026-12-25T18:04:03.765Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "4ba1eef1-bf1b-d640-0b38-223f545f3aec",
+    "ts": "2026-12-25T18:03:43.658Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "b0e9e3a2-7dee-0ebf-8605-99c3c341462b",
+    "ts": "2026-12-25T18:03:38.497Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "e9ce15b2-1766-dbee-124d-73d7da985101",
+    "ts": "2026-12-25T18:01:40.157Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Pere Noel arrive ce soir"
+  },
+  {
+    "id": "e81ea6fa-9c0e-22bd-8c5b-e808dc8888fe",
+    "ts": "2026-12-25T18:00:41.142Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dans l’temps"
+  },
+  {
+    "id": "1b14d47c-c829-63a7-bc0c-172856e77fe0",
+    "ts": "2026-12-25T18:00:33.192Z",
+    "ch": "lestubesfranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
     "id": "33a413b7-c0fe-48b0-b6aa-6bee049e5c9b",
     "ts": "2026-12-25T17:57:46.487Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sally Folk",
     "title": "Révolver"
-  },
-  {
-    "id": "acf19f9e-ff90-5c18-7ad1-066fbd14c524",
-    "ts": "2026-12-24T23:36:23.571Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "88cf608e-bb3c-cf35-ab18-362cd601e6e9",
-    "ts": "2026-12-24T23:34:58.890Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "b99c43d1-d224-2ef0-1f0e-021c33797966",
-    "ts": "2026-12-24T23:33:51.632Z",
-    "ch": "influencefranco",
-    "artists": "MADRiiNA",
-    "title": "TRANKiiLA"
-  },
-  {
-    "id": "cdf0f20d-5b48-918f-43d5-8c8dd3d3c8ee",
-    "ts": "2026-12-24T23:33:44.422Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "79fff255-b2f8-8b65-d480-eaa9854f63d0",
-    "ts": "2026-12-24T23:31:49.135Z",
-    "ch": "attitudefranco",
-    "artists": "Raffy & King Melrose",
-    "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "bb90886e-0af3-ccc6-8982-28e33854ab0a",
-    "ts": "2026-12-24T23:31:17.586Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
   }
 ]
