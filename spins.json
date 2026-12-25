@@ -1,5 +1,26 @@
 [
   {
+    "id": "1a736268-41f4-65d8-6ad9-0ee88c8eb218",
+    "ts": "2026-12-24T23:58:53.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "2c0d3c6e-4a56-ce36-fbe9-555bb3bb6311",
+    "ts": "2026-12-24T23:56:18.034Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
+    "id": "48e0dad8-c059-a56a-fafd-8485809f677c",
+    "ts": "2026-12-24T23:56:08.061Z",
+    "ch": "influencefranco",
+    "artists": "Clay and Friends",
+    "title": "Que Onda"
+  },
+  {
     "id": "ca8cc57d-cb06-7bc6-aa71-44a469837fe9",
     "ts": "2026-12-24T23:53:08.110Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Fred Fortin",
     "title": "Le scarabée (1996)"
-  },
-  {
-    "id": "c17aa78f-d600-1257-fa0d-fad34022eaa5",
-    "ts": "2026-12-24T05:27:14.340Z",
-    "ch": "influencefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "50f5b166-7413-5122-050c-43db842803a6",
-    "ts": "2026-12-24T05:27:07.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "65f1e093-7819-b715-51fd-dea84596886b",
-    "ts": "2026-12-24T05:24:55.107Z",
-    "ch": "attitudefranco",
-    "artists": "The Damn Truth",
-    "title": "C'est mieux comme ça"
   }
 ]
