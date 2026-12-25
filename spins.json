@@ -1,5 +1,33 @@
 [
   {
+    "id": "3a716550-52c1-51dc-74da-9d09eff385fc",
+    "ts": "2026-12-25T10:03:15.881Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Katrine Sansregret",
+    "title": "Aide-moi a traverser les fetes"
+  },
+  {
+    "id": "a80f8578-8f24-641e-958c-e3db7cd979aa",
+    "ts": "2026-12-25T10:01:25.477Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Te ressembler (Edit Single)"
+  },
+  {
+    "id": "17b40edd-6caf-c3c2-b67f-c69a00b41093",
+    "ts": "2026-12-25T10:01:01.729Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
+    "id": "670a80c3-ae62-8998-3e14-15410e766d42",
+    "ts": "2026-12-25T10:00:02.621Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
     "id": "3ff8d194-0a6c-79dc-993f-d4f7bb3b378b",
     "ts": "2026-12-25T09:58:19.914Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lauriane Morel",
     "title": "Elegie Hivernale"
-  },
-  {
-    "id": "d192d515-7c1e-02f9-2e47-defcbb5f6103",
-    "ts": "2026-12-24T15:29:13.962Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "f5037f1b-63e4-5892-3bb9-5f096faebbbd",
-    "ts": "2026-12-24T15:28:41.371Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "f17b3fa4-5949-1c9b-3feb-2d75bc987f97",
-    "ts": "2026-12-24T15:26:30.221Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "bc2e79d9-a8d5-80ba-9191-ea698d4de360",
-    "ts": "2026-12-24T15:25:54.605Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
   }
 ]
