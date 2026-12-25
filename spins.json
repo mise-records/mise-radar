@@ -1,5 +1,33 @@
 [
   {
+    "id": "c8436524-12ed-2e1a-83a1-7a7971e4d67e",
+    "ts": "2026-12-25T23:14:55.075Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Disco Serge"
+  },
+  {
+    "id": "0afe5cbe-d1f2-e1f6-a2ae-63b2a211d836",
+    "ts": "2026-12-25T23:12:24.513Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "L'age du Bronze"
+  },
+  {
+    "id": "7b3d1834-90b3-2eec-fdce-6d466b988a9c",
+    "ts": "2026-12-25T23:11:11.363Z",
+    "ch": "influencefranco",
+    "artists": "Tyler Rich & Marie-Mai",
+    "title": "Thinkin' We're In Love (VF)"
+  },
+  {
+    "id": "cf244693-0d8f-995b-c30d-c7eba7e8cafb",
+    "ts": "2026-12-25T23:10:23.169Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "8a374703-547c-d782-874d-97b3df6d7766",
     "ts": "2026-12-25T23:08:18.022Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "e6706c5a-2219-3ad2-eb70-302326790f2e",
-    "ts": "2026-12-25T04:54:04.406Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "67e14c37-74d6-56f9-7af5-51fa3e739c20",
-    "ts": "2026-12-25T04:53:43.610Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "8e93bc16-da50-aa26-fc58-1f13e061f320",
-    "ts": "2026-12-25T04:51:10.109Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "a0edecc4-1261-e895-73a9-947db91660a0",
-    "ts": "2026-12-25T04:50:55.736Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "L'Amour a la plage (1986)"
   }
 ]
