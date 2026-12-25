@@ -1,5 +1,47 @@
 [
   {
+    "id": "5974c71b-f723-7540-0e7b-e8fe2636da63",
+    "ts": "2026-12-25T13:14:42.697Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Saskatchewan (2004)"
+  },
+  {
+    "id": "90aa5acc-91b2-d0fa-4b6e-12bb0bc4c550",
+    "ts": "2026-12-25T13:14:42.122Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Cargnello",
+    "title": "Une rose noire (2007)"
+  },
+  {
+    "id": "a35142e9-3a4d-abda-4adf-35f20cd25eb7",
+    "ts": "2026-12-25T13:12:54.551Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "a5e71850-693d-5157-35a9-7d8e622f90f1",
+    "ts": "2026-12-25T13:11:27.764Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "f289972f-4a08-45a7-a848-ff45ec94e713",
+    "ts": "2026-12-25T13:10:39.366Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "3fd36cda-5c1e-e0b4-24cb-150a4414817c",
+    "ts": "2026-12-25T13:09:48.337Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
     "id": "3998cbe6-045b-4121-ef41-b453b69bc9df",
     "ts": "2026-12-25T13:08:03.451Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "39acde21-696b-25bf-4fb2-7ef985e4745f",
-    "ts": "2026-12-24T18:49:48.350Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "75a48484-6d08-449f-6ad6-91cf6d594686",
-    "ts": "2026-12-24T18:49:07.225Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "786fe036-6604-a239-c30d-97ae239f78a5",
-    "ts": "2026-12-24T18:48:16.038Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
-  },
-  {
-    "id": "21c73195-5968-e1bb-48ac-a5e124949590",
-    "ts": "2026-12-24T18:47:48.201Z",
-    "ch": "influencefranco",
-    "artists": "Magistral Beats, David Campana, MAJOSTY",
-    "title": "My ex"
-  },
-  {
-    "id": "f534a83c-683c-c3d9-4d90-d7d7c9e5d1f6",
-    "ts": "2026-12-24T18:46:26.807Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "460b6c9b-bce3-e728-1d19-28eddc6045cf",
-    "ts": "2026-12-24T18:45:45.622Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
   }
 ]
