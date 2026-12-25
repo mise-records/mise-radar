@@ -1,5 +1,33 @@
 [
   {
+    "id": "fc674d19-ba3f-014d-afd5-bcce7d2d5297",
+    "ts": "2026-12-25T10:53:56.529Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Dondaine"
+  },
+  {
+    "id": "5d78db46-ed18-af30-7420-a7ffbf148abb",
+    "ts": "2026-12-25T10:53:01.246Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "c52173a6-aa89-2f26-d99c-6b0dcf0d30ad",
+    "ts": "2026-12-25T10:51:44.709Z",
+    "ch": "attitudefranco",
+    "artists": "Les Classels",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "989e1736-7231-7ffd-caf9-99194080c39b",
+    "ts": "2026-12-25T10:51:18.690Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "a568c6fb-5d94-0fe7-930d-6ee704d24a8b",
     "ts": "2026-12-25T10:49:10.502Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "117562b0-d9d3-41db-1817-0ea33c847f50",
-    "ts": "2026-12-24T16:19:13.254Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "8cf589a1-0a99-9835-b8a6-284dbcb808c3",
-    "ts": "2026-12-24T16:16:38.947Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
-  },
-  {
-    "id": "08cdfead-31dd-3a8d-7785-6bce2669f428",
-    "ts": "2026-12-24T16:16:20.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "c0eb723c-f1e7-0811-940b-1b356dbaff8e",
-    "ts": "2026-12-24T16:13:53.999Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
   }
 ]
