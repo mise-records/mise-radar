@@ -1,5 +1,33 @@
 [
   {
+    "id": "3a3f8e16-6070-8748-fc52-34fd743a29b8",
+    "ts": "2026-12-25T15:13:03.530Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "296c365f-81a6-da82-be98-db477771ad7e",
+    "ts": "2026-12-25T15:12:38.278Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Dufour",
+    "title": "People Pleaser"
+  },
+  {
+    "id": "c3bfe04b-aa0a-a895-1d68-13aa73df75bb",
+    "ts": "2026-12-25T15:12:00.634Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "19b1d67c-19b5-e6d8-4a0d-e8c277158ed6",
+    "ts": "2026-12-25T15:09:18.218Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "f8a72562-7a9b-4177-6e2c-4092a0d3774f",
     "ts": "2026-12-25T15:08:28.109Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LeRoux",
     "title": "Toune triste"
-  },
-  {
-    "id": "2c10c8b2-8eaa-7206-728d-4fe04e9c14a0",
-    "ts": "2026-12-24T20:47:54.089Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "8fe47c1f-6b68-8172-815d-3eb8b57296d4",
-    "ts": "2026-12-24T20:45:47.854Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "0c40d207-ec46-d894-cffa-39d191f12f11",
-    "ts": "2026-12-24T20:45:33.469Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "44e60c8e-ffc0-a0b6-b259-aa2819fc2f6c",
-    "ts": "2026-12-24T20:44:12.560Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
