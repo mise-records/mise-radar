@@ -1,5 +1,47 @@
 [
   {
+    "id": "8111ff6d-357f-8827-ec65-b9eb8674865e",
+    "ts": "2026-12-25T05:33:53.964Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
+    "id": "0e3c1020-67fa-91ba-0fbb-97209637525e",
+    "ts": "2026-12-25T05:33:23.219Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "358b68db-4f2b-1a58-9d60-68481e28bf50",
+    "ts": "2026-12-25T05:31:44.965Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le sentier de neige"
+  },
+  {
+    "id": "1dd9d4a7-9f50-5f70-0ec0-0fbc3313792a",
+    "ts": "2026-12-25T05:30:48.029Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "5738f1c2-a545-b2b5-d0b9-f9302018e579",
+    "ts": "2026-12-25T05:29:48.756Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Je cours après Marie (2014)"
+  },
+  {
+    "id": "67efe14b-58d3-3880-ab88-85e5a0204d53",
+    "ts": "2026-12-25T05:29:34.425Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
     "id": "cfbdc9de-dc16-edd7-5715-5c6d84bbb0ac",
     "ts": "2026-12-25T05:28:21.521Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "avec Jay Essiambre",
     "title": "SPACQ-AE et SiriusXM"
-  },
-  {
-    "id": "0627c9c2-f91a-0c34-4df9-f798f014401c",
-    "ts": "2026-12-24T10:58:56.183Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Droit devant"
-  },
-  {
-    "id": "815c98a1-27ac-3fe7-049d-f9ea16456e47",
-    "ts": "2026-12-24T10:57:55.369Z",
-    "ch": "influencefranco",
-    "artists": "Kalibre",
-    "title": "500 Cigarettes"
-  },
-  {
-    "id": "33efb60d-69cf-3614-5804-e3b55504c392",
-    "ts": "2026-12-24T10:56:49.072Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "e54369d1-8f97-62a2-7fdf-0db2e77ebac6",
-    "ts": "2026-12-24T10:55:46.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "778f92f9-9f17-11bb-8983-0e689cb77f13",
-    "ts": "2026-12-24T10:53:13.499Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "a48705a8-bb2a-8e4e-adc2-82c87c429486",
-    "ts": "2026-12-24T10:52:22.326Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Sais-tu vraiment qui tu es"
   }
 ]
