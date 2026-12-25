@@ -1,5 +1,26 @@
 [
   {
+    "id": "f64e734b-847f-7b72-6972-9ac04a90583e",
+    "ts": "2026-12-25T22:28:24.478Z",
+    "ch": "attitudefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "31873251-e028-2b08-7cd4-903dc531f723",
+    "ts": "2026-12-25T22:27:10.341Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "5d2bd648-22d1-9ad7-0026-b240408df841",
+    "ts": "2026-12-25T22:25:53.085Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
     "id": "0fbdb26c-2d6b-1bd5-826d-8f2dd12b1ba9",
     "ts": "2026-12-25T22:24:30.277Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "fd710047-89cc-d9e5-5959-a781dd0ec62e",
-    "ts": "2026-12-25T04:08:11.254Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "19b859db-9218-b4b2-ac0a-51748fd9e9ca",
-    "ts": "2026-12-25T04:07:14.460Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Hou-Lops",
-    "title": "Oh non (1967)"
-  },
-  {
-    "id": "0b266410-405e-1dd8-e67f-292b6883e7c1",
-    "ts": "2026-12-25T04:06:52.181Z",
-    "ch": "influencefranco",
-    "artists": "Valérie Clio",
-    "title": "Poudre d'or"
   }
 ]
