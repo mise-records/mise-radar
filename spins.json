@@ -1,5 +1,40 @@
 [
   {
+    "id": "f59755f3-bc54-2cf7-e53c-eb202d292961",
+    "ts": "2026-12-25T16:39:16.795Z",
+    "ch": "influencefranco",
+    "artists": "Kingdom Street",
+    "title": "Pour Noel"
+  },
+  {
+    "id": "424546e8-4b09-88a6-55b2-e72f82f57c5e",
+    "ts": "2026-12-25T16:39:12.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "67397628-eaed-5f80-2c8c-c109dfbf45da",
+    "ts": "2026-12-25T16:37:20.291Z",
+    "ch": "attitudefranco",
+    "artists": "Nicole Martin",
+    "title": "Glory Glory Alleluia"
+  },
+  {
+    "id": "0427f122-ff3e-faae-bc0d-5700e5ff0ab1",
+    "ts": "2026-12-25T16:35:02.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "532032c7-832f-a49c-3ddc-ae730d192f8b",
+    "ts": "2026-12-25T16:34:38.348Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
     "id": "0cdba5fa-a6ee-6b85-fe38-fa566fe25ba8",
     "ts": "2026-12-25T16:33:38.371Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Statzz & Erika Rollin",
     "title": "Cette nuit sans toi"
-  },
-  {
-    "id": "93932e0c-9f2e-c238-72b5-7623126b4565",
-    "ts": "2026-12-24T22:08:24.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "453e79b8-27b4-147f-7078-d4f13b20f71a",
-    "ts": "2026-12-24T22:06:20.525Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "efde9acc-c4a5-74a1-80cf-836af6727df6",
-    "ts": "2026-12-24T22:06:13.294Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "Je ne crois plus au karma"
-  },
-  {
-    "id": "8665bc66-3f54-f8b6-2894-4ac810624ebd",
-    "ts": "2026-12-24T22:05:26.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "a183e0d2-ea2c-61ea-e954-ec558c778673",
-    "ts": "2026-12-24T22:05:04.812Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
