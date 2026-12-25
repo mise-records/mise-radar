@@ -1,5 +1,40 @@
 [
   {
+    "id": "089d3578-7b73-405e-27d2-66558c761a46",
+    "ts": "2026-12-25T09:39:35.095Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
+    "id": "c9da55da-bbb9-26cd-e2b0-c1718a75fa42",
+    "ts": "2026-12-25T09:38:12.501Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "ef1ad2c4-d8b0-eca8-ea02-73d5e373fdac",
+    "ts": "2026-12-25T09:37:20.015Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Hedoniste"
+  },
+  {
+    "id": "d84ca5d5-a45e-d8ef-0461-d953f8411159",
+    "ts": "2026-12-25T09:35:12.566Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
+    "id": "0ebaf905-f2d1-dcc4-2f86-04cd7fbc00f3",
+    "ts": "2026-12-25T09:34:04.976Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "8bd6b873-63dc-214b-7d6c-22969cbafc0e",
     "ts": "2026-12-25T09:32:28.810Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gabriel Desjardins & Ariane Roy",
     "title": "Champagne rubis"
-  },
-  {
-    "id": "9d4fdc3b-712a-49a1-6f2a-48882cfdab24",
-    "ts": "2026-12-24T15:03:31.806Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "136fb8c6-983d-2ffe-eb29-660a57987223",
-    "ts": "2026-12-24T15:02:47.239Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "17f2a463-4fec-33a5-ad19-0a9bb69d7280",
-    "ts": "2026-12-24T15:01:54.897Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "ee58acc2-3c22-8929-d01f-b23afdb386c5",
-    "ts": "2026-12-24T15:00:18.542Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "f0828584-9be3-b10d-70be-87fc245968de",
-    "ts": "2026-12-24T14:59:14.527Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom, Valaire",
-    "title": "Joyeux Noel"
   }
 ]
