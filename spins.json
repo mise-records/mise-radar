@@ -1,5 +1,26 @@
 [
   {
+    "id": "c68c83b0-f087-9a2d-7b55-4cec3bed872b",
+    "ts": "2026-12-25T20:56:52.132Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Garde-Malade"
+  },
+  {
+    "id": "86195d1f-ec68-0278-66a7-3e1831bf56c7",
+    "ts": "2026-12-25T20:56:50.239Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "83933dd1-c994-e4d3-e1fe-0f2a30de1799",
+    "ts": "2026-12-25T20:56:10.696Z",
+    "ch": "attitudefranco",
+    "artists": "Laure Herno",
+    "title": "De toutes les couleurs"
+  },
+  {
     "id": "ce954a2b-d922-13fd-4482-3556afd7c82e",
     "ts": "2026-12-25T20:54:01.007Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francois Perusse",
     "title": "Pot pourri de Noel (1992)"
-  },
-  {
-    "id": "7add29d0-d1f8-2593-1606-3c4ba62521f5",
-    "ts": "2026-12-25T02:39:16.140Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "325a5a3e-8bd4-6bb7-7e46-6135b8c3447a",
-    "ts": "2026-12-25T02:38:36.143Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "37bf05c7-efd6-5289-eeb5-1be81563c80c",
-    "ts": "2026-12-25T02:37:12.290Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
   }
 ]
