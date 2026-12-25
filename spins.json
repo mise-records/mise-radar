@@ -1,5 +1,33 @@
 [
   {
+    "id": "e27eaa73-a325-c7f4-c4aa-d14e300015e2",
+    "ts": "2026-12-25T12:13:36.598Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "ffa68697-9068-8d60-ae94-b6a3f8f591d1",
+    "ts": "2026-12-25T12:13:01.596Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Denise Pelletier",
+    "title": "Pour une histoire d'un soir (1987)"
+  },
+  {
+    "id": "f718a3d6-2abf-d15d-d3b6-2b7122048db0",
+    "ts": "2026-12-25T12:11:40.387Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "4e3436c0-8245-c1e0-4d4a-707f2f7792eb",
+    "ts": "2026-12-25T12:10:42.763Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
     "id": "357308b1-c149-0bb4-16f8-84421e5f7d20",
     "ts": "2026-12-25T12:09:53.821Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "4cce432c-343a-c22c-b25e-13c39c318e56",
-    "ts": "2026-12-24T17:45:08.418Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Beauregard",
-    "title": "De pluie et de cendres"
-  },
-  {
-    "id": "12b68b4b-b84f-4a2b-1b7c-a8bcd384e688",
-    "ts": "2026-12-24T17:44:13.799Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "358198ca-2bea-23bb-17a5-9a6d25301c13",
-    "ts": "2026-12-24T17:43:22.544Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le blues d'la metropole (ed. remixee) [1975]"
-  },
-  {
-    "id": "a56d2c89-1d9d-fe3a-8949-4ff4585bbf0c",
-    "ts": "2026-12-24T17:43:04.098Z",
-    "ch": "attitudefranco",
-    "artists": "Felixe",
-    "title": "Pommes"
   }
 ]
