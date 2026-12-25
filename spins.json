@@ -1,5 +1,47 @@
 [
   {
+    "id": "36fbe269-b480-8741-8b5a-9bf680740536",
+    "ts": "2026-12-25T18:49:33.039Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "da200f46-b273-71f9-2ada-f4d9478c0d04",
+    "ts": "2026-12-25T18:49:17.167Z",
+    "ch": "attitudefranco",
+    "artists": "Roland Hi Ha Tremblay",
+    "title": "Le temps d'une dinde (1988)"
+  },
+  {
+    "id": "7ea1e0eb-a4de-1c64-db19-c3cb54d10e0e",
+    "ts": "2026-12-25T18:47:11.385Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Bedard",
+    "title": "C'est l'hiver"
+  },
+  {
+    "id": "0c872e08-0554-a488-671c-27c4435e13a5",
+    "ts": "2026-12-25T18:47:05.162Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "f11c37e0-25e1-6d49-63a0-1586a75b1ca6",
+    "ts": "2026-12-25T18:45:47.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "3fd95748-a7a6-3023-2037-4a1cb03ae509",
+    "ts": "2026-12-25T18:44:17.486Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
     "id": "c09cb2e5-25cc-292c-fdde-c005b0eacd00",
     "ts": "2026-12-25T18:44:08.349Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alice Bro",
     "title": "Six-pack"
-  },
-  {
-    "id": "1d44c36c-b6c8-bace-41a3-752e526c924c",
-    "ts": "2026-12-25T00:26:33.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "fbe35219-40bc-eded-d994-435eb44afc51",
-    "ts": "2026-12-25T00:26:18.703Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "fbd4e1f7-ede8-4a73-2269-bbb7bfb65245",
-    "ts": "2026-12-25T00:25:10.322Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "083c2c7c-881d-bcfe-3a7f-792a220d9211",
-    "ts": "2026-12-25T00:23:14.718Z",
-    "ch": "influencefranco",
-    "artists": "David Paradis",
-    "title": "J'pars pas sans toi"
-  },
-  {
-    "id": "7eebe08c-ecbe-6495-6c5c-dc9fbda89ac2",
-    "ts": "2026-12-25T00:23:13.500Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Les chemins de verre (2010)"
-  },
-  {
-    "id": "31ea2839-c884-48be-8b2d-7c2ae0e0c351",
-    "ts": "2026-12-25T00:21:57.268Z",
-    "ch": "attitudefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Juste Amis [feat. Simon Proulx]"
   }
 ]
