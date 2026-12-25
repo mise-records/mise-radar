@@ -1,5 +1,26 @@
 [
   {
+    "id": "8215d907-c02e-851a-2949-e490c376e8ea",
+    "ts": "2026-12-25T17:13:09.426Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Stéphanie"
+  },
+  {
+    "id": "545fe25c-5027-455f-1232-c8f16bc15349",
+    "ts": "2026-12-25T17:11:08.546Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Recommence"
+  },
+  {
+    "id": "d3956e5d-cfc2-bbba-b199-54432829b3df",
+    "ts": "2026-12-25T17:11:03.463Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
     "id": "ceffcf79-aa4c-711d-dfe0-b8ea1e239932",
     "ts": "2026-12-25T17:08:14.369Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "7f74797a-d1f6-cd33-ba78-5a0ddafb790c",
-    "ts": "2026-12-24T22:44:43.102Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "138d2585-30bb-50f6-6db5-044cf2973970",
-    "ts": "2026-12-24T22:42:22.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "eac6e460-1ef5-0fed-a3c5-d849f0407214",
-    "ts": "2026-12-24T22:41:51.321Z",
-    "ch": "attitudefranco",
-    "artists": "Ti-Beat",
-    "title": "Parlez-moi de lui (feat. Marcie)"
   }
 ]
