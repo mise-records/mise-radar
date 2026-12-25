@@ -1,5 +1,40 @@
 [
   {
+    "id": "16c26f27-c662-dc6a-281a-d4646f87ea83",
+    "ts": "2026-12-25T18:09:48.919Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "9d26ef3f-6fd6-2eef-ce04-6c7265005d1e",
+    "ts": "2026-12-25T18:09:36.298Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "a02d2c3f-a458-4f75-a739-5a2fdf461a55",
+    "ts": "2026-12-25T18:09:33.378Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Mexico (2005)"
+  },
+  {
+    "id": "1e675b90-088d-b8e1-88fd-6480e0447581",
+    "ts": "2026-12-25T18:07:20.928Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "7872ca93-11bd-1048-0363-78fc75dc2299",
+    "ts": "2026-12-25T18:06:41.802Z",
+    "ch": "influencefranco",
+    "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
+    "title": "Rien"
+  },
+  {
     "id": "791291af-dda8-6b0b-4bd6-5d3e5d5cc505",
     "ts": "2026-12-25T18:04:03.765Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Hiver"
-  },
-  {
-    "id": "a58e59c2-9dca-1047-b728-82c6b0dd4fd8",
-    "ts": "2026-12-24T23:41:56.696Z",
-    "ch": "attitudefranco",
-    "artists": "Keith Kouna",
-    "title": "Marina"
-  },
-  {
-    "id": "30129f17-0ece-0747-dd3d-ccf4bc226c0a",
-    "ts": "2026-12-24T23:40:40.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "0bdc4a16-9891-1adb-ef96-4f1b5b3f8dab",
-    "ts": "2026-12-24T23:39:58.813Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "e9bb2b73-23f1-d53c-1294-845e8644d5d0",
-    "ts": "2026-12-24T23:38:41.817Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "943ecde9-0f6f-7c2c-769c-2a48cfbd2b6c",
-    "ts": "2026-12-24T23:37:42.433Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "Révolver"
   }
 ]
