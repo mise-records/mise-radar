@@ -1,5 +1,40 @@
 [
   {
+    "id": "4d97d230-7707-c229-dc2e-ff3023a94bfd",
+    "ts": "2026-12-25T19:30:09.121Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
+    "id": "8a1c04b6-2b49-901a-02ba-a0351ae0aff8",
+    "ts": "2026-12-25T19:29:44.338Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "3ee468f9-24f5-10df-3f6d-1d5192faae90",
+    "ts": "2026-12-25T19:28:28.250Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "a7b8a211-cacb-9f2c-c48f-64b74cdaab9b",
+    "ts": "2026-12-25T19:27:26.374Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "802dd257-ab8c-3c21-6b58-d0650ca22a2c",
+    "ts": "2026-12-25T19:26:34.068Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Passe-moe la puck (1993)"
+  },
+  {
     "id": "edd0dd96-80c2-06ee-20b0-81bb9e2a1db7",
     "ts": "2026-12-25T19:24:27.939Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jade Lessard",
     "title": "Je te quitte"
-  },
-  {
-    "id": "559220c5-7ed0-1358-9404-f8f4c749beec",
-    "ts": "2026-12-25T01:08:46.010Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "0effeff3-aeff-c1a4-7cbc-7df3ae6b07fc",
-    "ts": "2026-12-25T01:07:02.101Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Vertige de l'amour (1980)"
-  },
-  {
-    "id": "634f1ac5-0bee-6610-b9cc-7277e177d30a",
-    "ts": "2026-12-25T01:06:06.137Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "a94d2a3f-8cd0-5dd2-0528-6929ee796fd8",
-    "ts": "2026-12-25T01:05:12.248Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "733dab45-ffc3-ab92-8f57-a350e0a40fb9",
-    "ts": "2026-12-25T01:04:30.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
   }
 ]
