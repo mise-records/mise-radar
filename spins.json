@@ -1,5 +1,47 @@
 [
   {
+    "id": "fffb13cc-3b2a-a465-0429-3fa8e9d0c5fd",
+    "ts": "2026-12-25T22:03:37.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "a8d4f562-d7d7-08f1-8189-9e729ab663e3",
+    "ts": "2026-12-25T22:03:30.619Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "fbe848fd-b1de-13e1-8d43-e43fd862329b",
+    "ts": "2026-12-25T22:03:24.111Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "3e7ed127-7798-dbaa-a226-c8224ac0bcd9",
+    "ts": "2026-12-25T22:00:55.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "bd83488c-19db-1c19-7f4b-4316b174c2af",
+    "ts": "2026-12-25T22:00:26.835Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Ca commence a ressembler beaucoup a Noel"
+  },
+  {
+    "id": "3ab4acb4-f2e1-fb74-de1f-24d8db999dd7",
+    "ts": "2026-12-25T21:59:29.108Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "Souhait"
+  },
+  {
     "id": "73902ce8-1b64-cd40-a5b5-48e4888fca2a",
     "ts": "2026-12-25T21:56:51.392Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gildor Roy",
     "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "ccddde1e-914f-319a-6709-9d04760b6b68",
-    "ts": "2026-12-25T03:46:05.863Z",
-    "ch": "attitudefranco",
-    "artists": "Les Lunatiques",
-    "title": "F*ck that shit"
-  },
-  {
-    "id": "e0d10f1b-68a6-46de-c301-a96c2c34cb43",
-    "ts": "2026-12-25T03:45:34.609Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Disco Serge"
-  },
-  {
-    "id": "37c3b7cf-6cb5-bdd1-71e6-31c828309a9d",
-    "ts": "2026-12-25T03:42:30.931Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "f0c59cda-dda8-cd69-abb2-2ba994d4698b",
-    "ts": "2026-12-25T03:42:24.056Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "0b27bf79-39b0-0d5b-14ad-d71d6f8f31a6",
-    "ts": "2026-12-25T03:41:49.287Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "fd87b401-4294-04b0-8951-27185a077e21",
-    "ts": "2026-12-25T03:39:27.016Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
   }
 ]
