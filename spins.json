@@ -1,5 +1,33 @@
 [
   {
+    "id": "01ca3ae7-fbac-d68d-a2f3-0636f16d4487",
+    "ts": "2026-12-25T05:37:52.984Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "ca57cd8e-80f5-ad9e-be69-f7ea5d1a4591",
+    "ts": "2026-12-25T05:37:24.776Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Martel",
+    "title": "As-tu vu le Pere Noel (1968)"
+  },
+  {
+    "id": "990d5b1e-9db5-e114-cdf0-70309c3d0b0b",
+    "ts": "2026-12-25T05:36:54.441Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "80acb99d-da3e-7d4a-d6d7-abe914806d3f",
+    "ts": "2026-12-25T05:35:00.459Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Le Pere Noel c't'un quebecois"
+  },
+  {
     "id": "8111ff6d-357f-8827-ec65-b9eb8674865e",
     "ts": "2026-12-25T05:33:53.964Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marianne Gavin",
     "title": "San Jose pour Noel"
-  },
-  {
-    "id": "bba4cab1-c746-9303-d9c0-ad4cbf1967bc",
-    "ts": "2026-12-24T11:02:21.698Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "e78f110d-a3a4-d3c5-0427-95e313dc477b",
-    "ts": "2026-12-24T11:01:03.083Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "58f0b4eb-f906-ddc8-dffa-b46b55fefd27",
-    "ts": "2026-12-24T11:00:41.924Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "d3b9165f-3a68-cf51-21c4-d1ba942988f7",
-    "ts": "2026-12-24T10:59:50.029Z",
-    "ch": "influencefranco",
-    "artists": "avec Jay Essiambre",
-    "title": "SPACQ-AE et SiriusXM"
   }
 ]
