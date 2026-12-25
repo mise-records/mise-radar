@@ -1,5 +1,26 @@
 [
   {
+    "id": "2f8556bb-f8bf-1e1a-874f-c6bacfaf1ab4",
+    "ts": "2026-12-25T20:51:12.661Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "9bf21a6d-7dbb-e5cf-390c-1547fc2ca98e",
+    "ts": "2026-12-25T20:50:59.056Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "716505b8-fe94-6d5d-8a85-348b2799c109",
+    "ts": "2026-12-25T20:50:17.052Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
     "id": "8f81cdc0-33ca-b147-6e72-8655154d329c",
     "ts": "2026-12-25T20:48:43.202Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Fyore",
     "title": "FYORE"
-  },
-  {
-    "id": "be7c3aea-823b-6463-9797-c5994b0636f0",
-    "ts": "2026-12-25T02:31:56.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "07ecec18-1a40-bc12-edab-e9183a4c5587",
-    "ts": "2026-12-25T02:31:47.197Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "ebc298aa-7f73-bba6-3aad-cfb271a0286f",
-    "ts": "2026-12-25T02:29:55.178Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
   }
 ]
