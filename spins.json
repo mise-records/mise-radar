@@ -1,5 +1,26 @@
 [
   {
+    "id": "953c865a-027e-63ec-92a5-a1261710232e",
+    "ts": "2026-12-25T06:08:04.119Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
+    "id": "c1af0f6e-365d-7c8e-e0db-f1ac96ea708b",
+    "ts": "2026-12-25T06:07:48.284Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "36b1616b-3ad0-0a1f-b37e-d19998e327fb",
+    "ts": "2026-12-25T06:05:22.840Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Ici on s'ennuie de toi"
+  },
+  {
     "id": "32a5936a-e474-786d-00f5-39ce3d428b58",
     "ts": "2026-12-25T06:04:49.569Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naomi, Marie-Mai",
     "title": "Pleurer sur le dancefloor"
-  },
-  {
-    "id": "15175984-2ef6-ea0b-34d2-d33a5e8a0abd",
-    "ts": "2026-12-24T11:33:59.623Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "On es ne nu"
-  },
-  {
-    "id": "e9257d44-fbb2-c6a8-d36b-6fe4f35dcc96",
-    "ts": "2026-12-24T11:32:54.394Z",
-    "ch": "influencefranco",
-    "artists": "Martin Guy",
-    "title": "Martin Guy-Coconut cafe"
-  },
-  {
-    "id": "a4597e2f-39e1-55e2-9686-69ef93d4fb18",
-    "ts": "2026-12-24T11:32:17.037Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
   }
 ]
