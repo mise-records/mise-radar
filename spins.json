@@ -1,5 +1,33 @@
 [
   {
+    "id": "329cfc86-b16a-e754-5133-7f98142e9dd2",
+    "ts": "2026-12-25T08:19:15.738Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "Les contradictions"
+  },
+  {
+    "id": "7aafbede-efca-fa49-5ea0-5838f9c3189b",
+    "ts": "2026-12-25T08:17:34.980Z",
+    "ch": "attitudefranco",
+    "artists": "avec Melanie Venditti",
+    "title": "SPACQ-AE et SiriusXM"
+  },
+  {
+    "id": "01223262-d2c8-7015-800f-8f29df303a07",
+    "ts": "2026-12-25T08:17:14.755Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Te quitter (2001)"
+  },
+  {
+    "id": "38621058-8c40-cf21-2433-c757b5298db0",
+    "ts": "2026-12-25T08:15:55.364Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "f23be714-c605-1593-99ca-a96b0298b90d",
     "ts": "2026-12-25T08:15:10.808Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Sous-sol"
-  },
-  {
-    "id": "42c900f8-f6b9-f53f-b682-0b1346820050",
-    "ts": "2026-12-24T13:48:25.003Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "cd431c01-d54f-d5aa-a6d2-97762654df07",
-    "ts": "2026-12-24T13:46:29.454Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Depuis Marseille"
-  },
-  {
-    "id": "70318692-67d8-387c-3dd8-3297b193103c",
-    "ts": "2026-12-24T13:45:45.057Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "902363b4-c46e-94a0-e75a-6f193e9f64da",
-    "ts": "2026-12-24T13:44:43.258Z",
-    "ch": "lestubesfranco",
-    "artists": "La Nouvelle Frontiere",
-    "title": "Pacification (1970)"
   }
 ]
