@@ -1,5 +1,47 @@
 [
   {
+    "id": "abbe6148-63a0-5b03-3626-fb0ad823a228",
+    "ts": "2026-12-25T08:29:21.947Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "5caf4a2c-d633-a24c-6237-d2a26a41fa59",
+    "ts": "2026-12-25T08:28:10.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "174c4c1f-037e-a11c-9007-0cb45d67bfb1",
+    "ts": "2026-12-25T08:26:55.150Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "ced1a467-23ec-5e7b-eb34-e3a432e089ff",
+    "ts": "2026-12-25T08:26:45.610Z",
+    "ch": "influencefranco",
+    "artists": "Maky Lavender & David Campana",
+    "title": "i was gone"
+  },
+  {
+    "id": "059302bc-6219-435b-436a-3c208e650986",
+    "ts": "2026-12-25T08:25:59.763Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "7 heures du matin (1967)"
+  },
+  {
+    "id": "d51cff86-8994-bb56-10bb-96b77178b6dd",
+    "ts": "2026-12-25T08:23:46.866Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Noel devant"
+  },
+  {
     "id": "fc9c42a2-0ecc-ef21-614a-78d21efefd98",
     "ts": "2026-12-25T08:23:16.387Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Melissa Bedard",
     "title": "Pere Noel arrive ce soir"
-  },
-  {
-    "id": "3296a999-b3df-ce7c-30f6-f39f0311b6a4",
-    "ts": "2026-12-24T13:56:51.672Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "9dee3a6c-d96c-bd84-c6c5-fd48907922eb",
-    "ts": "2026-12-24T13:56:33.506Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "57dee65e-c823-57b9-1f9e-634627b96c1d",
-    "ts": "2026-12-24T13:55:28.239Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "58401161-3158-f0aa-19cb-2b246347c95b",
-    "ts": "2026-12-24T13:53:26.271Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "64fd73eb-6b44-8bcd-b666-3771f8e48695",
-    "ts": "2026-12-24T13:52:58.672Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "31a3e1fd-ce2d-2b6c-e901-e96e99a09391",
-    "ts": "2026-12-24T13:52:51.511Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "This Is My Life"
   }
 ]
