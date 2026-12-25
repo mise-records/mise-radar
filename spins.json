@@ -1,5 +1,47 @@
 [
   {
+    "id": "fd87b401-4294-04b0-8951-27185a077e21",
+    "ts": "2026-12-25T03:39:27.016Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "034b48c4-ea1e-9c63-596e-5dc03617a1b6",
+    "ts": "2026-12-25T03:39:24.101Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "52542c65-a946-4c37-7e55-05558b19dbf8",
+    "ts": "2026-12-25T03:37:49.947Z",
+    "ch": "influencefranco",
+    "artists": "Disskidz",
+    "title": "Vagabond"
+  },
+  {
+    "id": "72f83a91-573a-1cd5-7701-910da7043849",
+    "ts": "2026-12-25T03:37:16.595Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "4330d9ec-6422-d449-e869-7462284a8708",
+    "ts": "2026-12-25T03:36:58.008Z",
+    "ch": "attitudefranco",
+    "artists": "Ginette Reno",
+    "title": "Bonhomme hiver"
+  },
+  {
+    "id": "daed1ef2-bace-f42d-2197-14a38683d33e",
+    "ts": "2026-12-25T03:35:45.734Z",
+    "ch": "attitudefranco",
+    "artists": "avec Bermuda",
+    "title": "Joyeux Noel"
+  },
+  {
     "id": "2268226c-4ba3-d09c-e7e3-1ca06fe9f111",
     "ts": "2026-12-25T03:33:33.078Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "c3703d4e-8d12-f5a7-5014-359a74e035a1",
-    "ts": "2026-12-24T09:02:41.069Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "3662f8d0-2237-5083-0705-26a41206a5a5",
-    "ts": "2026-12-24T09:02:29.725Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "ee979178-4f91-19f6-7ff7-9cbe19660594",
-    "ts": "2026-12-24T09:02:19.563Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "74fa4332-03da-36bb-4906-6dac8b843be6",
-    "ts": "2026-12-24T08:59:27.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "c5eceee1-519e-e5e0-5ee3-dbaf48dc6a05",
-    "ts": "2026-12-24T08:58:47.828Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "9426074a-aaf0-19b4-85f4-070c68b06cfa",
-    "ts": "2026-12-24T08:58:45.713Z",
-    "ch": "attitudefranco",
-    "artists": "SCHAUENBERG",
-    "title": "L'Univers Élégant"
   }
 ]
