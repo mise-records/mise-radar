@@ -1,5 +1,26 @@
 [
   {
+    "id": "1757a4e6-0c7d-e3a5-8041-de4959a35dd5",
+    "ts": "2026-12-25T12:47:50.844Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
+    "id": "e4d8893c-a92b-20cd-acbb-a5137aca8067",
+    "ts": "2026-12-25T12:45:44.771Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "e9745cd2-0d18-33ee-a7be-fcc5945ea96b",
+    "ts": "2026-12-25T12:45:35.139Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "73323abd-b738-5664-2e14-1340d4eb328f",
     "ts": "2026-12-25T12:43:52.832Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JENNIFER-LEE",
     "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "27e8f413-bd00-1e05-4ec7-0a33d0db45b4",
-    "ts": "2026-12-24T18:21:33.720Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "3d564fb5-fa28-4fc6-4306-016fa1a5980c",
-    "ts": "2026-12-24T18:20:43.565Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "d4e0c13c-8d02-8767-fce2-ba0795e5a103",
-    "ts": "2026-12-24T18:20:23.838Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
