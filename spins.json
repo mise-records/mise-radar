@@ -1,5 +1,26 @@
 [
   {
+    "id": "9d39f2b3-2e6c-58e0-0df1-20ba8de5bf37",
+    "ts": "2026-12-25T22:48:17.309Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "Je ne t'aime plus (1998)"
+  },
+  {
+    "id": "aea725b9-419a-378f-0eba-910433780f9b",
+    "ts": "2026-12-25T22:47:26.391Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "f6b7f3d0-1f84-170d-6162-28e83b485fbb",
+    "ts": "2026-12-25T22:47:08.190Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "C'est la vie"
+  },
+  {
     "id": "75a07065-aa41-80e5-9986-03d1b57985ee",
     "ts": "2026-12-25T22:44:58.486Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thierry Larose",
     "title": "Si j'avais un clou"
-  },
-  {
-    "id": "dd3de7d3-d19f-dcd9-b3af-15c61c83271f",
-    "ts": "2026-12-25T04:27:16.319Z",
-    "ch": "influencefranco",
-    "artists": "Webster, Marieme",
-    "title": "Retour a LLand"
-  },
-  {
-    "id": "080a8b52-49c6-00bc-e8ea-1babd807d999",
-    "ts": "2026-12-25T04:26:12.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "8a38ed1a-63d8-3b1b-1f3e-86d3f5888afb",
-    "ts": "2026-12-25T04:23:18.058Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
