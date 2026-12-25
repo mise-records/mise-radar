@@ -1,5 +1,40 @@
 [
   {
+    "id": "43b35067-34ca-89c7-360d-2e3c5b97f642",
+    "ts": "2026-12-25T20:14:27.046Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "00ce611b-20f7-ab2d-17e0-ca26a50db363",
+    "ts": "2026-12-25T20:13:26.720Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
+    "id": "8248a21a-5241-accb-c4dd-9d34ed742903",
+    "ts": "2026-12-25T20:12:38.293Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Tea",
+    "title": "Les Mea Culpa"
+  },
+  {
+    "id": "53f45e72-8d05-7fa1-4c3d-a03007b2e10e",
+    "ts": "2026-12-25T20:10:25.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim Corcoran",
+    "title": "Ton amour est trop lourd (1989)"
+  },
+  {
+    "id": "f9e80790-9ff9-7f5d-9176-6a37fb18551c",
+    "ts": "2026-12-25T20:10:06.435Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
     "id": "9f2ddf04-6733-81d8-584a-4890e5a58646",
     "ts": "2026-12-25T20:08:17.599Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Salimo",
     "title": "Dans mon delire"
-  },
-  {
-    "id": "baae7ac1-1f89-5105-fbb1-6956370a8d8c",
-    "ts": "2026-12-25T01:54:52.180Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Léo (rentre à la maison)"
-  },
-  {
-    "id": "db78d375-099d-3999-a030-eab6fbae5ec1",
-    "ts": "2026-12-25T01:53:51.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "6fa0dd78-6739-e823-6bac-daca9d1caf0e",
-    "ts": "2026-12-25T01:51:55.956Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "2b6744c2-758e-d3ad-d0fc-e4dbbc155485",
-    "ts": "2026-12-25T01:51:47.617Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "136b2a6b-e2da-cbe8-5aed-2c76c6c47f2f",
-    "ts": "2026-12-25T01:48:46.981Z",
-    "ch": "attitudefranco",
-    "artists": "Thomas Fersen",
-    "title": "Deux pieds (2003)"
   }
 ]
