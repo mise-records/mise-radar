@@ -1,5 +1,40 @@
 [
   {
+    "id": "496f4ebe-ef36-c484-1a07-f0fae28fa9c4",
+    "ts": "2026-12-25T14:14:26.945Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
+    "id": "bbef511b-0aa2-db91-d844-c5fc3e888dae",
+    "ts": "2026-12-25T14:11:48.288Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "92a0031d-1e67-3032-67bd-368096bceb6d",
+    "ts": "2026-12-25T14:11:30.699Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
+    "id": "7e86ee46-4812-586b-4173-267352b49c1d",
+    "ts": "2026-12-25T14:10:44.342Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "a85774c5-e47a-2261-c586-6c6a15d4d9a9",
+    "ts": "2026-12-25T14:09:15.960Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Lutins",
+    "title": "Je cherche (1967)"
+  },
+  {
     "id": "5787b577-1337-ec7d-751a-9c3e2f43b49f",
     "ts": "2026-12-25T14:08:25.723Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "6af17a84-fd85-87fd-a197-659b8dbb9148",
-    "ts": "2026-12-24T19:48:46.554Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "200201aa-f935-71c6-0dd7-08b0849c58d5",
-    "ts": "2026-12-24T19:48:38.812Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Briller (V.F. de Golden de Huntr/x)"
-  },
-  {
-    "id": "92451edb-b90f-c91a-2d6d-2be8fe5646c7",
-    "ts": "2026-12-24T19:46:58.503Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "81ea5786-44f7-a1da-c047-3eaa08739a91",
-    "ts": "2026-12-24T19:46:05.426Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
-  },
-  {
-    "id": "d9c3caa8-88e5-005e-a41e-d1d9a024feb8",
-    "ts": "2026-12-24T19:45:39.970Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
   }
 ]
