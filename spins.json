@@ -1,5 +1,47 @@
 [
   {
+    "id": "73323abd-b738-5664-2e14-1340d4eb328f",
+    "ts": "2026-12-25T12:43:52.832Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "2e1fc76d-ccd2-656e-874f-5ca22994efad",
+    "ts": "2026-12-25T12:43:05.892Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "5fdf9002-3eba-b0dd-cc5b-bee880cef58a",
+    "ts": "2026-12-25T12:42:49.905Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Passe ton tour"
+  },
+  {
+    "id": "73687cfa-42bc-df6c-5629-7ad806ef7a2c",
+    "ts": "2026-12-25T12:40:42.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "d8c25299-d550-a464-66b6-5601d8df8b41",
+    "ts": "2026-12-25T12:40:29.055Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Magnifique"
+  },
+  {
+    "id": "5d090f60-a3ef-29fc-1467-29adde3ceb18",
+    "ts": "2026-12-25T12:38:49.335Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
     "id": "a855a81f-486d-bf33-8440-48b58a51772b",
     "ts": "2026-12-25T12:37:19.678Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Brigitte Boisjoli",
     "title": "Sans regret (2014)"
-  },
-  {
-    "id": "da9b75fe-32b0-b098-3140-61375c436699",
-    "ts": "2026-12-24T18:18:17.456Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "1821c6d5-0c06-a625-faca-b1b82e88940d",
-    "ts": "2026-12-24T18:17:39.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "24b57c54-9922-a235-9e40-b88d82aa2126",
-    "ts": "2026-12-24T18:17:09.934Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "90dba8c1-98f9-4aba-579a-25fd43d68655",
-    "ts": "2026-12-24T18:16:06.407Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "2036dd71-2e5b-f186-167a-4f9c20b03469",
-    "ts": "2026-12-24T18:15:11.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Gene Williams",
-    "title": "Elle ne m'aimait pas (1967)"
-  },
-  {
-    "id": "61d25d5f-1d4f-2ca6-d658-30b94b5038eb",
-    "ts": "2026-12-24T18:14:53.202Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
