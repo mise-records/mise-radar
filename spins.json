@@ -1,5 +1,33 @@
 [
   {
+    "id": "fbd4e1f7-ede8-4a73-2269-bbb7bfb65245",
+    "ts": "2026-12-25T00:25:10.322Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "083c2c7c-881d-bcfe-3a7f-792a220d9211",
+    "ts": "2026-12-25T00:23:14.718Z",
+    "ch": "influencefranco",
+    "artists": "David Paradis",
+    "title": "J'pars pas sans toi"
+  },
+  {
+    "id": "7eebe08c-ecbe-6495-6c5c-dc9fbda89ac2",
+    "ts": "2026-12-25T00:23:13.500Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Les chemins de verre (2010)"
+  },
+  {
+    "id": "31ea2839-c884-48be-8b2d-7c2ae0e0c351",
+    "ts": "2026-12-25T00:21:57.268Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
     "id": "471d3f91-b9b6-6484-dab8-7a69f392ffca",
     "ts": "2026-12-25T00:19:24.248Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "809e34b8-fe00-8d7f-021f-37aa9e198498",
-    "ts": "2026-12-24T05:53:39.787Z",
-    "ch": "influencefranco",
-    "artists": "Jeffrey Piton",
-    "title": "Ce qui me rend vivant"
-  },
-  {
-    "id": "d63c59c1-0567-fc33-9f1e-12d21a9e2156",
-    "ts": "2026-12-24T05:53:30.127Z",
-    "ch": "attitudefranco",
-    "artists": "Palais",
-    "title": "Las Vegas (ou rien)"
-  },
-  {
-    "id": "9f702db1-8405-db8b-8f15-9f23cd2e4ffe",
-    "ts": "2026-12-24T05:50:41.612Z",
-    "ch": "influencefranco",
-    "artists": "Nibi704",
-    "title": "WAIT A MIN"
-  },
-  {
-    "id": "43f6ad3c-4570-6155-8f81-a6eda87844aa",
-    "ts": "2026-12-24T05:50:10.073Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie Spear",
-    "title": "Plus qu'une fable"
   }
 ]
