@@ -1,5 +1,33 @@
 [
   {
+    "id": "a423c965-851e-d4d3-cbee-6659963492fc",
+    "ts": "2026-12-25T12:28:27.235Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Limousine"
+  },
+  {
+    "id": "fb0500ea-9884-a9d7-2a10-29e815bebee7",
+    "ts": "2026-12-25T12:26:46.878Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Dans la peau (1989)"
+  },
+  {
+    "id": "b5adb20c-9957-8d5e-a366-de6618bd7f85",
+    "ts": "2026-12-25T12:26:07.426Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "4245c573-5563-e9d7-7256-b427e028f953",
+    "ts": "2026-12-25T12:25:18.529Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Forest",
+    "title": "5 Minutes"
+  },
+  {
     "id": "e0c7d9f1-7a83-cc81-2784-1b3e18468cfd",
     "ts": "2026-12-25T12:24:16.031Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "a2627c44-4109-7a96-39da-4e7c6300bf62",
-    "ts": "2026-12-24T18:02:13.899Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre, Stella Dupre",
-    "title": "Le plus beau Noel de tous les temps"
-  },
-  {
-    "id": "8a7bf523-5d79-293a-d60b-b0b97f9c6549",
-    "ts": "2026-12-24T18:02:10.658Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "9c984d13-de27-4af2-74b3-83e3e67b9dcd",
-    "ts": "2026-12-24T17:59:20.903Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Forest",
-    "title": "5 Minutes"
-  },
-  {
-    "id": "5128ef19-79fe-7310-9b41-6472e41d74d1",
-    "ts": "2026-12-24T17:58:31.568Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Plan a trois"
   }
 ]
