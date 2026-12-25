@@ -1,5 +1,40 @@
 [
   {
+    "id": "5a6cea1d-766c-3f98-06a4-239a026ee07b",
+    "ts": "2026-12-25T08:49:09.899Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "d563326e-e921-7226-fef0-bea47ea738b5",
+    "ts": "2026-12-25T08:48:24.735Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "9fd7609f-c81e-3ee2-8d5b-5294b6902fb0",
+    "ts": "2026-12-25T08:46:44.911Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "b7d1eab4-d330-ba5d-8875-9c2545e16b97",
+    "ts": "2026-12-25T08:46:17.225Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "f67339b5-747f-cd6b-f16e-8eda4d08d6bc",
+    "ts": "2026-12-25T08:46:15.354Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Pt. III avec Melvin"
+  },
+  {
     "id": "657dff70-67e4-64c0-0311-b598013176a9",
     "ts": "2026-12-25T08:44:41.837Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "L'oubli"
-  },
-  {
-    "id": "f9ccc32f-69b7-7604-c8e3-9081c83201f5",
-    "ts": "2026-12-24T14:17:31.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "1c593dc7-a50f-b05b-e5ce-3c1efc123951",
-    "ts": "2026-12-24T14:15:51.173Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Comme Joe Dassin (2011)"
-  },
-  {
-    "id": "c764ec3c-4574-1dab-ce37-c22a3cb26c59",
-    "ts": "2026-12-24T14:15:35.868Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
-  },
-  {
-    "id": "66cec769-8010-05bf-add1-520c07cd4100",
-    "ts": "2026-12-24T14:14:02.841Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "d89bbc71-7620-373d-daf4-ccda1a6a4fb6",
-    "ts": "2026-12-24T14:11:29.070Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
