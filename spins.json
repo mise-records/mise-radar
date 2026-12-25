@@ -1,5 +1,26 @@
 [
   {
+    "id": "b0d53068-ba74-0d23-0e2f-f4aa36b13bfe",
+    "ts": "2026-12-25T21:22:03.404Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "6a70209f-57b6-454a-4e6a-7f583e830201",
+    "ts": "2026-12-25T21:21:10.091Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "8beccf74-7c81-5d44-1c5a-862396479cde",
+    "ts": "2026-12-25T21:21:08.860Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
     "id": "d41cf63f-f0a3-0bd1-aa59-52da6e9a2933",
     "ts": "2026-12-25T21:18:32.611Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Déjà vu",
     "title": "Darlin"
-  },
-  {
-    "id": "cd4463a5-71da-38d3-613a-e2a24e1c9870",
-    "ts": "2026-12-25T03:05:35.767Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "1b1af846-0151-ff15-eab4-eef2c2f22060",
-    "ts": "2026-12-25T03:04:11.856Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "00663f99-bacf-3589-2910-1bcb8af84059",
-    "ts": "2026-12-25T03:03:01.665Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
   }
 ]
