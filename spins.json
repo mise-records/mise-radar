@@ -1,5 +1,47 @@
 [
   {
+    "id": "412e17e1-9fbb-f083-cfa2-8eb31c9b0ce1",
+    "ts": "2026-12-25T07:15:06.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "bf37dbf5-5ed0-3572-7e34-c48f5d7de982",
+    "ts": "2026-12-25T07:14:05.891Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "L'amour au temps de la fin des temps"
+  },
+  {
+    "id": "efa1c0b4-8c36-111b-725b-23cadfafe8fd",
+    "ts": "2026-12-25T07:13:17.909Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
+    "id": "23c6a25e-b396-f0f5-7e7f-0340954278b3",
+    "ts": "2026-12-25T07:12:56.489Z",
+    "ch": "lestubesfranco",
+    "artists": "France Joel",
+    "title": "J'ai tant de peine (1966)"
+  },
+  {
+    "id": "fca32b77-652b-5f46-4b26-9c6baa15e36b",
+    "ts": "2026-12-25T07:11:00.297Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Sobre"
+  },
+  {
+    "id": "7234629f-ca5d-5152-90da-71ecc32fb94a",
+    "ts": "2026-12-25T07:09:32.646Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
     "id": "33237b0e-85f5-2525-901e-cc74f5673999",
     "ts": "2026-12-25T07:08:44.631Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Thibault",
     "title": "Mon Amour, Mon Cadeau"
-  },
-  {
-    "id": "4f0677b9-5853-b95e-9d0c-e87f69c33ba2",
-    "ts": "2026-12-24T12:43:04.809Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bouche et FAB",
-    "title": "Noel sous les cocottiers"
-  },
-  {
-    "id": "0300c985-fbce-b8b5-478d-d64fa4558563",
-    "ts": "2026-12-24T12:41:46.612Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Te v'la (1969)"
-  },
-  {
-    "id": "7dd5d6ac-4144-259e-f787-819110587e54",
-    "ts": "2026-12-24T12:39:55.681Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "3708c8bb-51e9-e35a-3e18-659a9cd4f16a",
-    "ts": "2026-12-24T12:39:50.810Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Tes Couteaux"
-  },
-  {
-    "id": "c588e7c3-407e-226c-d47d-4de8fa433474",
-    "ts": "2026-12-24T12:37:33.611Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "57252c0e-ecad-b0af-02e3-b1db332945f5",
-    "ts": "2026-12-24T12:37:23.205Z",
-    "ch": "attitudefranco",
-    "artists": "Virginie B",
-    "title": "Hana"
   }
 ]
