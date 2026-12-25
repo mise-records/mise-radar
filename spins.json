@@ -1,5 +1,26 @@
 [
   {
+    "id": "471d3f91-b9b6-6484-dab8-7a69f392ffca",
+    "ts": "2026-12-25T00:19:24.248Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "3d2be140-c34c-2005-2caf-8fab8efebf1d",
+    "ts": "2026-12-25T00:18:37.283Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Doris (1980)"
+  },
+  {
+    "id": "8bdd6a11-614c-9786-4159-726c78a18a7d",
+    "ts": "2026-12-25T00:17:27.435Z",
+    "ch": "attitudefranco",
+    "artists": "Bayta, Olivia Khoury",
+    "title": "Arrive"
+  },
+  {
     "id": "a5aef3bf-122c-54ca-ee6e-5569a13ec108",
     "ts": "2026-12-25T00:15:09.009Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Melodie Spear",
     "title": "Plus qu'une fable"
-  },
-  {
-    "id": "274668b5-66c6-57ff-cf20-3113839e3818",
-    "ts": "2026-12-24T05:49:37.889Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "1dad09cb-6109-3e0f-c51c-4263b7298038",
-    "ts": "2026-12-24T05:47:37.117Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "ee20a6db-f714-4782-b688-a093fa791af3",
-    "ts": "2026-12-24T05:45:56.404Z",
-    "ch": "attitudefranco",
-    "artists": "Thrash La Reine",
-    "title": "Derrière Le Masque"
   }
 ]
