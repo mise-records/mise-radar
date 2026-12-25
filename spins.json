@@ -1,5 +1,33 @@
 [
   {
+    "id": "43fa381f-faff-6042-9acf-85e0ffe9cabe",
+    "ts": "2026-12-25T15:19:15.819Z",
+    "ch": "influencefranco",
+    "artists": "Khaled",
+    "title": "C'est la vie (2012)"
+  },
+  {
+    "id": "bbc2f902-fab0-22b2-3367-7e242593a750",
+    "ts": "2026-12-25T15:16:08.184Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Les Vidanges du Diable"
+  },
+  {
+    "id": "0fa27e6f-f377-5e82-08bc-9ea835ae1c6b",
+    "ts": "2026-12-25T15:15:48.797Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "1cece10f-dfc5-8567-6c85-fb9c9d7e1b58",
+    "ts": "2026-12-25T15:15:39.433Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "J'aime ta grand-mère (2012)"
+  },
+  {
     "id": "3a3f8e16-6070-8748-fc52-34fd743a29b8",
     "ts": "2026-12-25T15:13:03.530Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alain Souchon",
     "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "7bb073b1-b7f6-3db6-8605-a7dba9a382d6",
-    "ts": "2026-12-24T20:51:23.824Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "c63115ab-731e-7a3f-a2ba-b54fd3961ce8",
-    "ts": "2026-12-24T20:50:34.735Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Nouveau Monde"
-  },
-  {
-    "id": "e55b171a-48c7-529d-7a63-2fa2c3ccaa38",
-    "ts": "2026-12-24T20:49:07.378Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "c1f3654b-580c-c54e-11b0-d31f97375b89",
-    "ts": "2026-12-24T20:48:22.028Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
