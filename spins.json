@@ -1,5 +1,40 @@
 [
   {
+    "id": "1d503e90-171a-52f0-c631-93725c35fdbd",
+    "ts": "2026-12-25T14:23:31.010Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Mistral Gagnant (1985)"
+  },
+  {
+    "id": "3faf70b4-927b-6848-920c-d80c45addc00",
+    "ts": "2026-12-25T14:22:34.514Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "26.06"
+  },
+  {
+    "id": "a1e30e94-9352-407f-457c-6acedfbdd24e",
+    "ts": "2026-12-25T14:22:29.622Z",
+    "ch": "influencefranco",
+    "artists": "Kethe Magane",
+    "title": "Downtown"
+  },
+  {
+    "id": "fa75306d-bc83-bfd1-83e5-a55c62d7ca4d",
+    "ts": "2026-12-25T14:19:44.968Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
+    "id": "ceb65216-1401-1dea-4dd4-ee6329f34c22",
+    "ts": "2026-12-25T14:18:59.572Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
     "id": "425c62af-d6d0-3734-d4db-d454b98b50e6",
     "ts": "2026-12-25T14:18:11.405Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "2880bac9-1615-755e-4f95-329db1544043",
-    "ts": "2026-12-24T19:56:35.736Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "0064fdbf-e75c-ec4e-9710-09b16952022f",
-    "ts": "2026-12-24T19:55:16.270Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
-  },
-  {
-    "id": "b8b00430-bc93-11ef-a6ff-f582806d6693",
-    "ts": "2026-12-24T19:54:31.075Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "de987732-aa0c-140e-5070-f3fe050061f4",
-    "ts": "2026-12-24T19:52:51.353Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "bf06ecaa-0141-76b9-5f6a-8bb8bf506059",
-    "ts": "2026-12-24T19:51:55.317Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
   }
 ]
