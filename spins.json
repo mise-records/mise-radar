@@ -1,5 +1,33 @@
 [
   {
+    "id": "b48c7f9a-ef86-ff3c-6253-24a7640e1bd0",
+    "ts": "2026-12-25T17:28:00.182Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si j'avais un clou"
+  },
+  {
+    "id": "ce0299be-be34-ae65-7bc0-d4c2f19e0467",
+    "ts": "2026-12-25T17:27:45.647Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "8399419f-afab-1800-8a69-20e37da3b972",
+    "ts": "2026-12-25T17:26:48.912Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "1f05f230-21ca-c281-acea-5c0cc3ac1a02",
+    "ts": "2026-12-25T17:25:06.105Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
     "id": "b179d690-0dab-b927-cc44-f8c0c4d9dc21",
     "ts": "2026-12-25T17:23:22.205Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Vivre avec celui qu'on aime (1987)"
-  },
-  {
-    "id": "b4c7cad6-9055-a547-e587-6ed4a24e223d",
-    "ts": "2026-12-24T22:59:22.257Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Noel Encore"
-  },
-  {
-    "id": "c74ccffc-4031-aef7-289c-df23951dc32e",
-    "ts": "2026-12-24T22:57:16.135Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "ca43cfc9-1711-fdb7-f283-e0a1be8fb509",
-    "ts": "2026-12-24T22:56:42.468Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "ca19caf9-01d5-c8c9-25c6-9aaafceee2e0",
-    "ts": "2026-12-24T22:55:31.938Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Numba One (ft. Aiza)"
   }
 ]
