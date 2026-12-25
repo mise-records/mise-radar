@@ -1,5 +1,47 @@
 [
   {
+    "id": "ac393dd6-b7bb-302a-736b-a162efb3d700",
+    "ts": "2026-12-25T10:19:39.055Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Qc History X"
+  },
+  {
+    "id": "28dcb63a-c65f-7b3f-a3b7-e6357332f427",
+    "ts": "2026-12-25T10:19:25.930Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "219b9e7f-3b92-276c-a5c1-49a49a074b3a",
+    "ts": "2026-12-25T10:17:58.866Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
+    "id": "347ddf1b-48a1-a71e-9b0e-6d37a73ebb72",
+    "ts": "2026-12-25T10:15:44.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
+    "id": "d5da5f85-0d03-b233-04ad-5ada3068c9f5",
+    "ts": "2026-12-25T10:15:22.358Z",
+    "ch": "influencefranco",
+    "artists": "JJJu",
+    "title": "LA CHUTE (feat. Miro Chino)"
+  },
+  {
+    "id": "c3e31d8c-f3cf-16c3-2c4a-b7548e5b9400",
+    "ts": "2026-12-25T10:14:58.021Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Toute seule pour Noel"
+  },
+  {
     "id": "47c97b8c-27d9-970b-d70c-e0e5e8e1465c",
     "ts": "2026-12-25T10:12:57.776Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mudie",
     "title": "Yeux Rouges"
-  },
-  {
-    "id": "54d258ea-e4b2-f4b6-c81a-5f7a15d8548f",
-    "ts": "2026-12-24T15:46:45.679Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "2b9008ed-9942-ebf4-2909-f0d7ddfc915e",
-    "ts": "2026-12-24T15:43:40.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "b2adbab8-3055-304c-1105-6e5dce7ce9dc",
-    "ts": "2026-12-24T15:43:10.930Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "A l'est d'Eden (2018)"
-  },
-  {
-    "id": "f92cd105-6f2d-c40b-375a-ed487c1772b0",
-    "ts": "2026-12-24T15:42:11.822Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "d7f36eb7-7190-9cfb-970a-57558b0133e3",
-    "ts": "2026-12-24T15:40:06.989Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "ca5e90bb-d1b0-1b91-38bc-db97d8dc8e4a",
-    "ts": "2026-12-24T15:38:32.363Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Arseneau",
-    "title": "Guerir les murs"
   }
 ]
