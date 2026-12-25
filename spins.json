@@ -1,5 +1,26 @@
 [
   {
+    "id": "ce954a2b-d922-13fd-4482-3556afd7c82e",
+    "ts": "2026-12-25T20:54:01.007Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "8ad8cb1f-b55e-0de3-f204-4a8ef4bcecd9",
+    "ts": "2026-12-25T20:53:48.912Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "e3184ffa-be25-ea3c-3462-69a33df2bfc2",
+    "ts": "2026-12-25T20:53:43.525Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
     "id": "2f8556bb-f8bf-1e1a-874f-c6bacfaf1ab4",
     "ts": "2026-12-25T20:51:12.661Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gab Bouchard",
     "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "f0459330-5cbf-6207-17c4-3e1242885984",
-    "ts": "2026-12-25T02:36:16.813Z",
-    "ch": "attitudefranco",
-    "artists": "Nicole Martin",
-    "title": "Glory Glory Alleluia"
-  },
-  {
-    "id": "1d7e47c1-02b2-952a-ccc7-d5c2cb2a22f5",
-    "ts": "2026-12-25T02:34:53.015Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "5c547a53-e65e-a49d-cc4c-f3b55788f5fa",
-    "ts": "2026-12-25T02:33:28.775Z",
-    "ch": "attitudefranco",
-    "artists": "Fyore",
-    "title": "FYORE"
   }
 ]
