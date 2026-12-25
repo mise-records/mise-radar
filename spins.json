@@ -1,5 +1,33 @@
 [
   {
+    "id": "55d6c648-de01-1748-d5d2-0b675384e184",
+    "ts": "2026-12-25T15:38:14.609Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "40c53983-adff-fac4-3f1b-d796d07496ea",
+    "ts": "2026-12-25T15:37:48.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
+    "id": "06768394-4ade-f19a-3b2b-908a6ec83c5e",
+    "ts": "2026-12-25T15:35:57.603Z",
+    "ch": "attitudefranco",
+    "artists": "Yan Riverin",
+    "title": "Nikaui (Nipaiamianan)"
+  },
+  {
+    "id": "381c95d6-c5f5-b224-ae44-105f4628a059",
+    "ts": "2026-12-25T15:35:40.548Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
     "id": "5c0a27d3-4bad-6ff4-5239-c19b24e8ed5e",
     "ts": "2026-12-25T15:35:13.225Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gaston Mandeville",
     "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "489a8947-ba1d-d013-e9fa-86f7a19a8d40",
-    "ts": "2026-12-24T21:11:52.333Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Ca commence a ressembler beaucoup a Noel"
-  },
-  {
-    "id": "6aa6c75e-8bd9-5950-4f93-e1322905eda4",
-    "ts": "2026-12-24T21:11:20.030Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "fd2107a7-ca7e-8f68-3292-57ca8a1bd1ae",
-    "ts": "2026-12-24T21:09:39.347Z",
-    "ch": "influencefranco",
-    "artists": "Yseult",
-    "title": "Corps"
-  },
-  {
-    "id": "3e4258ad-46c0-1a5e-2f52-cd9b5020094b",
-    "ts": "2026-12-24T21:09:22.315Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
   }
 ]
