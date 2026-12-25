@@ -1,5 +1,33 @@
 [
   {
+    "id": "7da659b8-7334-52b8-4825-6999f368841e",
+    "ts": "2026-12-25T00:29:06.319Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "98b67b10-d24d-39f4-68cd-e5fbb781d5b7",
+    "ts": "2026-12-25T00:28:00.279Z",
+    "ch": "attitudefranco",
+    "artists": "Alice Bro",
+    "title": "Six-pack"
+  },
+  {
+    "id": "1d44c36c-b6c8-bace-41a3-752e526c924c",
+    "ts": "2026-12-25T00:26:33.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "fbe35219-40bc-eded-d994-435eb44afc51",
+    "ts": "2026-12-25T00:26:18.703Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
     "id": "fbd4e1f7-ede8-4a73-2269-bbb7bfb65245",
     "ts": "2026-12-25T00:25:10.322Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Ordures Ioniques",
     "title": "Ma tribune"
-  },
-  {
-    "id": "ed58fabd-af78-c71e-ff45-900e1a24240c",
-    "ts": "2026-12-24T05:56:42.565Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "fc277d7a-db65-2821-eb09-90cf21d9d02f",
-    "ts": "2026-12-24T05:56:04.633Z",
-    "ch": "attitudefranco",
-    "artists": "Grimskunk",
-    "title": "Vive le Quebec libre"
-  },
-  {
-    "id": "61ffb995-6a1e-85dd-d8ab-f5353e6aec44",
-    "ts": "2026-12-24T05:56:01.395Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Eau Salée"
-  },
-  {
-    "id": "4edfc7e3-71a1-aabe-7940-f4b41710d150",
-    "ts": "2026-12-24T05:54:11.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
   }
 ]
