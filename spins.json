@@ -1,5 +1,47 @@
 [
   {
+    "id": "5ae3dbaa-d5ba-354e-2556-d488a0cf11aa",
+    "ts": "2026-12-25T03:09:59.432Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Burn out"
+  },
+  {
+    "id": "05a201ba-ce7f-18de-db4b-976b46a1045f",
+    "ts": "2026-12-25T03:09:22.918Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'hiver approche"
+  },
+  {
+    "id": "04b76a06-2281-188d-7ea6-f24de2c8c000",
+    "ts": "2026-12-25T03:07:32.378Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "91f8598c-e8a6-a340-34f2-2eb4a0249bc7",
+    "ts": "2026-12-25T03:06:45.438Z",
+    "ch": "attitudefranco",
+    "artists": "Déjà vu",
+    "title": "Darlin"
+  },
+  {
+    "id": "cd4463a5-71da-38d3-613a-e2a24e1c9870",
+    "ts": "2026-12-25T03:05:35.767Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "1b1af846-0151-ff15-eab4-eef2c2f22060",
+    "ts": "2026-12-25T03:04:11.856Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
     "id": "00663f99-bacf-3589-2910-1bcb8af84059",
     "ts": "2026-12-25T03:03:01.665Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Alaclair Ensemble",
     "title": "La famille"
-  },
-  {
-    "id": "f0d7beb7-e9f2-30d7-db0a-e2f112c6d2f9",
-    "ts": "2026-12-24T08:35:54.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "21ac5daf-a54d-b45a-b948-af72b97e48b2",
-    "ts": "2026-12-24T08:35:07.450Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "e21aedd7-fa72-fc15-5900-92174932add6",
-    "ts": "2026-12-24T08:33:54.175Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "04e5112f-6483-eb8f-ecdc-3170f0f4ecb9",
-    "ts": "2026-12-24T08:33:41.729Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "beddb709-4b1d-ff37-1825-af671e593c28",
-    "ts": "2026-12-24T08:32:30.169Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Passe-moe la puck (1993)"
-  },
-  {
-    "id": "1d964974-f2fb-6319-a626-c108948adfd9",
-    "ts": "2026-12-24T08:30:56.020Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
