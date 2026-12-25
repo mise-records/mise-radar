@@ -1,5 +1,40 @@
 [
   {
+    "id": "aa5c62d0-4af9-fbda-d050-29011daa8edb",
+    "ts": "2026-12-25T02:09:46.777Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "a27c173c-9c93-af59-3803-cafdb75e99ca",
+    "ts": "2026-12-25T02:07:48.717Z",
+    "ch": "influencefranco",
+    "artists": "Domeno",
+    "title": "Alleys (Version francaise) [feat. Kain]"
+  },
+  {
+    "id": "cf705c13-110a-2bed-4164-5499f5af60b7",
+    "ts": "2026-12-25T02:06:31.914Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "07393fef-5090-8be9-ceba-417800985dd7",
+    "ts": "2026-12-25T02:06:03.868Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "dfec9f82-f9f1-c637-0ff0-032084bc0fd2",
+    "ts": "2026-12-25T02:04:20.724Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Promenade en traineau"
+  },
+  {
     "id": "1ce8c7d2-4de7-28a7-81fd-eb01504d56bb",
     "ts": "2026-12-25T02:03:16.446Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Webster",
     "title": "Qc History X"
-  },
-  {
-    "id": "0a1430ed-59be-0d20-0de4-b19702993e61",
-    "ts": "2026-12-24T07:35:48.300Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "d7fe7028-7df1-ae71-2172-be754a3ebd12",
-    "ts": "2026-12-24T07:35:47.311Z",
-    "ch": "attitudefranco",
-    "artists": "John Lennon & Yoko Ono",
-    "title": "Happy Christmas (War Is Over)"
-  },
-  {
-    "id": "5f5bb203-f034-7760-9a7b-0b8d11d2e1ac",
-    "ts": "2026-12-24T07:33:38.586Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "De la chambre au salon (1974)"
-  },
-  {
-    "id": "457f5833-db4a-e789-14a3-3d3d65d64a04",
-    "ts": "2026-12-24T07:31:42.151Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "950e6501-b5c1-f6c4-49f3-3bfc8ccf801e",
-    "ts": "2026-12-24T07:31:14.007Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
   }
 ]
