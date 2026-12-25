@@ -1,5 +1,33 @@
 [
   {
+    "id": "2758c725-9d46-4a0b-dd0f-d3df5ef118eb",
+    "ts": "2026-12-25T16:52:52.187Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Basse Couture"
+  },
+  {
+    "id": "f0536418-8e49-20b2-173f-58608666264f",
+    "ts": "2026-12-25T16:51:33.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "e5aeeb7a-8d4a-20e5-a98b-c58ef8c7706e",
+    "ts": "2026-12-25T16:50:33.649Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "2dcfb48c-aef7-b4f7-873c-4c4158935426",
+    "ts": "2026-12-25T16:50:32.558Z",
+    "ch": "attitudefranco",
+    "artists": "Keith Kouna",
+    "title": "Oublie ça (2008)"
+  },
+  {
     "id": "edd0342a-9abe-2478-a661-203d5155b65c",
     "ts": "2026-12-25T16:48:17.540Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "c67006d6-64fb-af14-1ab3-5637eb2c7f37",
-    "ts": "2026-12-24T22:22:47.335Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "J’arrive à la ville"
-  },
-  {
-    "id": "2fd562a4-dc48-bc56-b0c6-b87b100ef95c",
-    "ts": "2026-12-24T22:20:33.514Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "efe27aac-a7f5-4461-9fea-abc5d0cb3f72",
-    "ts": "2026-12-24T22:19:56.612Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "6d3c4ae9-4de5-dc98-1c91-b021c08122fd",
-    "ts": "2026-12-24T22:19:09.818Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Gallaway Road"
   }
 ]
