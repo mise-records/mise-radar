@@ -1,5 +1,47 @@
 [
   {
+    "id": "3ff8d194-0a6c-79dc-993f-d4f7bb3b378b",
+    "ts": "2026-12-25T09:58:19.914Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "fd873934-e9ef-19e0-c55f-0c84fc294387",
+    "ts": "2026-12-25T09:58:12.862Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Eh Oh!"
+  },
+  {
+    "id": "f54bc4d6-041a-13b8-e5ba-78131c60d2cf",
+    "ts": "2026-12-25T09:57:42.033Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "723582af-1ef4-b02a-b5d3-9719d154e73c",
+    "ts": "2026-12-25T09:55:46.215Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "56aab80d-653e-e487-14aa-48628ddaee42",
+    "ts": "2026-12-25T09:54:52.609Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "ffaf647d-b3da-56e7-ead1-f1c7d520bcdb",
+    "ts": "2026-12-25T09:54:43.088Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
     "id": "79d73b3e-9751-83e3-65a9-73b29cf607dc",
     "ts": "2026-12-25T09:53:07.774Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ton Neveu",
     "title": "Tonnerre"
-  },
-  {
-    "id": "23ffc2f8-b8a8-87c7-50c8-64bfce32cee8",
-    "ts": "2026-12-24T15:25:13.147Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "fad0e299-9152-e551-e1de-23cabf06346f",
-    "ts": "2026-12-24T15:24:31.700Z",
-    "ch": "lestubesfranco",
-    "artists": "Annie Philippe",
-    "title": "Pour la gloire"
-  },
-  {
-    "id": "41d3f3ca-42d3-aa33-9645-1302c1a214e1",
-    "ts": "2026-12-24T15:22:57.875Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha Schneider",
-    "title": "Ensemble"
-  },
-  {
-    "id": "17d4b783-802c-d710-2543-e2239f5059d3",
-    "ts": "2026-12-24T15:21:35.565Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "98523cbc-865d-63d5-e5b5-f4ce6877b40b",
-    "ts": "2026-12-24T15:19:53.868Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "3ba5bc5e-a20b-9c2f-c799-e1fe15390681",
-    "ts": "2026-12-24T15:19:40.176Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
   }
 ]
