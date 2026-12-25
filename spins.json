@@ -1,5 +1,33 @@
 [
   {
+    "id": "9d6c638f-fb65-b1be-513c-ecb7ccfaf430",
+    "ts": "2026-12-25T20:28:17.246Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
+    "id": "dbcd8ad4-d727-8e4d-d308-c1b5b6a4f5b6",
+    "ts": "2026-12-25T20:26:36.368Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "6d430088-60a4-3f49-77c7-c456d3e0207d",
+    "ts": "2026-12-25T20:26:17.347Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "Mao Boy (Mix 2020) (2002)"
+  },
+  {
+    "id": "5724e1f1-f5f4-bdbe-62b2-b3810288a886",
+    "ts": "2026-12-25T20:25:17.270Z",
+    "ch": "influencefranco",
+    "artists": "David Paradis",
+    "title": "J'pars pas sans toi"
+  },
+  {
     "id": "5adc080f-846a-a293-6ab7-a042110e6342",
     "ts": "2026-12-25T20:23:14.624Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Salome Leclerc",
     "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "a27c173c-9c93-af59-3803-cafdb75e99ca",
-    "ts": "2026-12-25T02:07:48.717Z",
-    "ch": "influencefranco",
-    "artists": "Domeno",
-    "title": "Alleys (Version francaise) [feat. Kain]"
-  },
-  {
-    "id": "cf705c13-110a-2bed-4164-5499f5af60b7",
-    "ts": "2026-12-25T02:06:31.914Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "07393fef-5090-8be9-ceba-417800985dd7",
-    "ts": "2026-12-25T02:06:03.868Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "dfec9f82-f9f1-c637-0ff0-032084bc0fd2",
-    "ts": "2026-12-25T02:04:20.724Z",
-    "ch": "attitudefranco",
-    "artists": "Annie Villeneuve",
-    "title": "Promenade en traineau"
   }
 ]
