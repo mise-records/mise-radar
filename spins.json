@@ -1,5 +1,40 @@
 [
   {
+    "id": "06f807b3-2490-9d04-fc0e-b472efbd712e",
+    "ts": "2026-12-25T11:59:47.000Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "d424b58b-bcfa-4c8f-d383-b5d52fa4d32a",
+    "ts": "2026-12-25T11:57:28.346Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "56da7c01-3ac2-6663-8d17-7fd4cd4d66fc",
+    "ts": "2026-12-25T11:57:11.800Z",
+    "ch": "influencefranco",
+    "artists": "Zaz & Leo Rizzi",
+    "title": "Serendipia"
+  },
+  {
+    "id": "8d388bdc-962d-36f0-b1b8-532b9d7c43b1",
+    "ts": "2026-12-25T11:56:18.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Delpech",
+    "title": "Pour un flirt (1971)"
+  },
+  {
+    "id": "a02ee71b-9783-df35-3136-05e01fd0ee6f",
+    "ts": "2026-12-25T11:54:27.621Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "J'entends tout ce qui joue ( dans ta tete )"
+  },
+  {
     "id": "491c427e-fd3d-8407-5cc8-f2781bfe1cee",
     "ts": "2026-12-25T11:54:04.297Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "553a17c7-29d7-487a-03dc-6b1804b53514",
-    "ts": "2026-12-24T17:29:30.630Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
-  },
-  {
-    "id": "d3445a7e-9525-1cc9-0fc6-ef0ed3b5347b",
-    "ts": "2026-12-24T17:28:01.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Une derniere fois (1988)"
-  },
-  {
-    "id": "e70fffca-19a3-670b-9741-0501a0d5ecae",
-    "ts": "2026-12-24T17:27:56.711Z",
-    "ch": "influencefranco",
-    "artists": "Naisha Azor",
-    "title": "Bye Bye"
-  },
-  {
-    "id": "39402812-ccfb-babe-9055-170bce339e8a",
-    "ts": "2026-12-24T17:25:38.214Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "f65250f1-307f-c2c5-0c1b-1badd583a7b7",
-    "ts": "2026-12-24T17:25:28.635Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
   }
 ]
