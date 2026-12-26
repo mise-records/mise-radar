@@ -1,5 +1,40 @@
 [
   {
+    "id": "354c9d83-f5b5-1430-9dd5-55fbd67f337b",
+    "ts": "2026-12-26T15:29:24.389Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Pate chinois"
+  },
+  {
+    "id": "262d1a29-cc90-f6ca-afb4-9c5136102ef2",
+    "ts": "2026-12-26T15:27:50.146Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
+    "id": "251a559f-5237-f47f-590b-b0ecb2d6c065",
+    "ts": "2026-12-26T15:27:24.159Z",
+    "ch": "influencefranco",
+    "artists": "Nova Rose",
+    "title": "Still Thinking of You"
+  },
+  {
+    "id": "3f5dc507-75b4-b255-ec4a-215712645910",
+    "ts": "2026-12-26T15:25:23.699Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "d91bb26e-1b43-7606-3379-0999b79e04ce",
+    "ts": "2026-12-26T15:23:50.686Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
     "id": "73837061-6e9e-543b-f562-529f4d177b6c",
     "ts": "2026-12-26T15:23:22.466Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Clay",
     "title": "Magnifique"
-  },
-  {
-    "id": "b11d836f-1107-5c7d-e8c7-8e8e2e04f71a",
-    "ts": "2026-12-25T20:43:40.423Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "eee96fa3-1dc5-eea6-4160-79ef8848e1dc",
-    "ts": "2026-12-25T20:40:49.752Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "626272c1-1357-9a23-61f2-fc8358565224",
-    "ts": "2026-12-25T20:40:05.230Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "7e60293a-11c7-afa6-c74f-f352660c8cfb",
-    "ts": "2026-12-25T20:39:18.171Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino, Enomis",
-    "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "9f09730e-e33a-21cb-6d5a-55833b0528c0",
-    "ts": "2026-12-25T20:37:56.292Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
   }
 ]
