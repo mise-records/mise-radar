@@ -1,5 +1,33 @@
 [
   {
+    "id": "b2fac2cd-2502-a218-0340-c2f1e48cb52c",
+    "ts": "2026-12-26T05:03:36.282Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "616b2ab3-a8c2-8f7b-f11c-d371bf918452",
+    "ts": "2026-12-26T05:03:09.079Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
+    "id": "82ec6f96-29b6-a977-6d78-73eb1de99d9c",
+    "ts": "2026-12-26T05:02:45.000Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "96aeff39-3dfa-f9f6-795e-ccc82577ace2",
+    "ts": "2026-12-26T05:02:23.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim Corcoran",
+    "title": "J'vais changer le monde (1994)"
+  },
+  {
     "id": "b90f0c9b-095e-6df9-f585-8ab455750b6f",
     "ts": "2026-12-26T05:00:09.158Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "bf1dded3-e474-8445-ed50-8f932b294ff8",
-    "ts": "2026-12-25T10:37:46.527Z",
-    "ch": "influencefranco",
-    "artists": "Mylene Farmer",
-    "title": "L'Instant X (1995)"
-  },
-  {
-    "id": "c61a0220-43b7-5d0d-7785-30a5617bbe06",
-    "ts": "2026-12-25T10:37:29.099Z",
-    "ch": "attitudefranco",
-    "artists": "Fiori-Seguin",
-    "title": "Ca fait du bien (1978)"
-  },
-  {
-    "id": "41b23303-99df-c553-97b8-3c649213049d",
-    "ts": "2026-12-25T10:36:00.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Comme Chartrand (1973)"
-  },
-  {
-    "id": "41f274f7-6a00-3cc3-38a8-ed447e9a9c22",
-    "ts": "2026-12-25T10:34:59.552Z",
-    "ch": "attitudefranco",
-    "artists": "A.Roy, T. Larose, L-A. Cassidy",
-    "title": "Le Roy, La Rose Et Lou[p]"
   }
 ]
