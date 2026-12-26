@@ -1,5 +1,33 @@
 [
   {
+    "id": "7dcd6aa7-55fd-9e8f-62e9-79fb4f77f936",
+    "ts": "2026-12-26T01:28:31.785Z",
+    "ch": "influencefranco",
+    "artists": "MJE Cassettes",
+    "title": "Un mirage"
+  },
+  {
+    "id": "9bb35c5e-c432-c530-0f3f-a16fd7ad281d",
+    "ts": "2026-12-26T01:28:06.047Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "J'lache pas (1981)"
+  },
+  {
+    "id": "363dfb74-6e4a-cc22-d8c3-d866cf7209f4",
+    "ts": "2026-12-26T01:26:30.302Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Rien a faire (2015)"
+  },
+  {
+    "id": "c7eb2f34-cfff-0f66-8b01-20828e4cde56",
+    "ts": "2026-12-26T01:25:54.459Z",
+    "ch": "influencefranco",
+    "artists": "Jeffrey Piton",
+    "title": "Avant que la nuit tombe"
+  },
+  {
     "id": "0587bc86-7376-eab5-3dbc-1c0ebb264e49",
     "ts": "2026-12-26T01:23:50.066Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Kathleen",
     "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "f171268b-a187-137f-1d86-c8c973773d57",
-    "ts": "2026-12-25T07:08:00.541Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Dyotte",
-    "title": "Je cours (av. Evelyne Brochu)"
-  },
-  {
-    "id": "b0f3acff-d76d-1cf9-a014-ad6eb5e28643",
-    "ts": "2026-12-25T07:06:30.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai rencontre l'homme de ma vie"
-  },
-  {
-    "id": "d3e7b695-c2f7-01e7-7896-ea3a99e15fd4",
-    "ts": "2026-12-25T07:05:29.089Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Toxic (to Me) - French Version"
-  },
-  {
-    "id": "6cd6af99-54dd-6900-dd4f-38b3fe4ad2e7",
-    "ts": "2026-12-25T07:05:19.045Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
   }
 ]
