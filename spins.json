@@ -1,5 +1,26 @@
 [
   {
+    "id": "0263fc2a-100d-33e7-7d77-0de5db458326",
+    "ts": "2026-12-26T09:42:46.563Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "Le mauvais temps"
+  },
+  {
+    "id": "aadb8759-289f-d97e-7306-ba7df062a166",
+    "ts": "2026-12-26T09:42:30.841Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "93c54b10-e0f4-9273-faf8-3eb8a8aafe5d",
+    "ts": "2026-12-26T09:41:02.397Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
     "id": "ff9d05a4-af38-8ae5-64b4-3f47f39d8a81",
     "ts": "2026-12-26T09:39:09.641Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karim Ouellet",
     "title": "L'amour (2012)"
-  },
-  {
-    "id": "9818c9b9-f0b2-4f43-2f9a-30640802011e",
-    "ts": "2026-12-25T15:04:17.909Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "534afa30-2dfe-3595-334f-92e342a37647",
-    "ts": "2026-12-25T15:04:10.555Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Noel"
-  },
-  {
-    "id": "a83ebe98-c441-ffc5-46d6-e2becb785ff1",
-    "ts": "2026-12-25T15:04:09.997Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
   }
 ]
