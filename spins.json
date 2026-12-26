@@ -1,5 +1,40 @@
 [
   {
+    "id": "814a5fa9-fc9f-69a0-84c1-c7e34111ce3b",
+    "ts": "2026-12-26T22:24:13.754Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "648ee9ae-78f5-1ca1-27f7-09e876bbb0a1",
+    "ts": "2026-12-26T22:23:15.577Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "d89edcbb-941e-47e8-f5eb-b32ac7dbd00d",
+    "ts": "2026-12-26T22:22:56.818Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Tout viendra s'effacer"
+  },
+  {
+    "id": "2edff801-c4fc-7d30-0f24-8c5fa161046c",
+    "ts": "2026-12-26T22:19:46.655Z",
+    "ch": "influencefranco",
+    "artists": "Brown Family",
+    "title": "Nervous 2"
+  },
+  {
+    "id": "51e05346-cd63-e0f5-e297-2512842897bf",
+    "ts": "2026-12-26T22:19:43.605Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Elle"
+  },
+  {
     "id": "14100b30-cdfe-b04b-0abc-8e6147dffe27",
     "ts": "2026-12-26T22:19:19.885Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Amoue",
     "title": "L'horizon"
-  },
-  {
-    "id": "30d0ab8e-0045-e8f4-db4f-5a28eb22ded3",
-    "ts": "2026-12-26T03:28:59.610Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "L'amour est sans pitie (1990)"
-  },
-  {
-    "id": "b07158d1-6a45-0512-e1d8-324ac454ec2d",
-    "ts": "2026-12-26T03:28:46.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Echappe belle (1994)"
-  },
-  {
-    "id": "52561a53-c95f-d909-2c20-33cd189fbf43",
-    "ts": "2026-12-26T03:26:30.312Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "ff300b2c-1adf-dbed-7325-2ca536280554",
-    "ts": "2026-12-26T03:25:38.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "3cd17dea-abc4-6c6b-6340-7d6d55c59504",
-    "ts": "2026-12-26T03:25:06.299Z",
-    "ch": "influencefranco",
-    "artists": "IAM",
-    "title": "Demain c'est loin (1996)"
   }
 ]
