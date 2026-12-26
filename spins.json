@@ -1,5 +1,40 @@
 [
   {
+    "id": "cf8397bd-40ec-8108-e391-a5190494098e",
+    "ts": "2026-12-26T12:14:23.235Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
+    "id": "0b71f712-7a9a-3baa-fd91-8bd5427fa0a5",
+    "ts": "2026-12-26T12:12:54.945Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "e7309e7f-5834-fbe2-a4f0-1c3c8e69d41e",
+    "ts": "2026-12-26T12:12:05.125Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Un jour il viendra mon amour (1970)"
+  },
+  {
+    "id": "5e7b41c5-1863-eeff-a191-c02eb78172ec",
+    "ts": "2026-12-26T12:09:49.868Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "d6152fbb-b7f4-d26e-643f-d11775f53068",
+    "ts": "2026-12-26T12:09:37.911Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
     "id": "f9f447ec-f4bd-6b02-db27-0cf01b9882d7",
     "ts": "2026-12-26T12:08:03.408Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vulgaires Machins",
     "title": "Tout recommence"
-  },
-  {
-    "id": "e564216d-fe19-30c8-1de9-45a59316b393",
-    "ts": "2026-12-25T17:39:58.892Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "878ab1d0-faaa-d0d6-32a4-4771b2bf73dc",
-    "ts": "2026-12-25T17:37:44.927Z",
-    "ch": "influencefranco",
-    "artists": "Bibi Club",
-    "title": "La Nuit"
-  },
-  {
-    "id": "2fd70efc-b7c0-762b-50b6-05438c6cc8f7",
-    "ts": "2026-12-25T17:37:09.807Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
-  },
-  {
-    "id": "d9be1b85-a9f1-b73c-41f6-cdcd83cf1faa",
-    "ts": "2026-12-25T17:36:52.262Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "64d02fa6-fab9-0858-57b7-6efe1cfcf9b7",
-    "ts": "2026-12-25T17:34:45.542Z",
-    "ch": "influencefranco",
-    "artists": "The River Sun",
-    "title": "Encore"
   }
 ]
