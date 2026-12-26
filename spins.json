@@ -1,5 +1,26 @@
 [
   {
+    "id": "bbc451c7-e029-a0a0-05fb-66eaed1dd4bd",
+    "ts": "2026-12-26T04:16:52.132Z",
+    "ch": "influencefranco",
+    "artists": "Marlogang",
+    "title": "Carree"
+  },
+  {
+    "id": "1d517554-eb79-e246-c08b-50d703c9ef51",
+    "ts": "2026-12-26T04:16:35.757Z",
+    "ch": "attitudefranco",
+    "artists": "Cannelle",
+    "title": "Sunshine"
+  },
+  {
+    "id": "937c4f02-e3a7-0899-d3af-c576cf526762",
+    "ts": "2026-12-26T04:15:52.695Z",
+    "ch": "lestubesfranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
     "id": "6dac37dc-5de7-c4e4-1c8f-552271b9366b",
     "ts": "2026-12-26T04:14:05.525Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Partout"
-  },
-  {
-    "id": "79d73b3e-9751-83e3-65a9-73b29cf607dc",
-    "ts": "2026-12-25T09:53:07.774Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "ce857000-aae0-9a28-53de-9b3facf81e23",
-    "ts": "2026-12-25T09:51:55.258Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "4accb632-fbdb-b8de-93b5-b61bdd933810",
-    "ts": "2026-12-25T09:51:50.434Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
   }
 ]
