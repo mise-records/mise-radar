@@ -1,5 +1,26 @@
 [
   {
+    "id": "c7fdbc52-9464-d6d6-bbac-acbd160a680b",
+    "ts": "2026-12-26T03:03:15.288Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Maurice",
+    "title": "Le Viaduc"
+  },
+  {
+    "id": "b3e778af-a509-8f9d-61b7-d60078a988d4",
+    "ts": "2026-12-26T03:02:30.243Z",
+    "ch": "influencefranco",
+    "artists": "Lary Kidd",
+    "title": "Les palmiers brulent dans la nuit"
+  },
+  {
+    "id": "4676b2a1-ae10-66b9-bd79-e6c62662c4f9",
+    "ts": "2026-12-26T03:01:26.609Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "f47eb64d-c3fe-a5db-0e12-efb3834145c6",
     "ts": "2026-12-26T03:00:19.401Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "71c0552c-f633-d2e4-21bb-d210ee32189c",
-    "ts": "2026-12-25T08:43:08.050Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "e6581385-4777-434e-4dce-ac06fb7f8716",
-    "ts": "2026-12-25T08:41:35.379Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "610615a8-cba4-b1a9-4900-699ea371a2ad",
-    "ts": "2026-12-25T08:40:51.350Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Grand champion (2006)"
   }
 ]
