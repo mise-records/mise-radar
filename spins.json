@@ -1,5 +1,33 @@
 [
   {
+    "id": "ba1d128f-f802-47a7-47b1-9e5d39701e2d",
+    "ts": "2026-12-26T17:33:33.917Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Rocky IV"
+  },
+  {
+    "id": "b74cd19f-bae5-7017-b850-997c2267dc46",
+    "ts": "2026-12-26T17:33:19.824Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
+    "id": "dc475b72-b77c-4506-512e-5b1b036550e1",
+    "ts": "2026-12-26T17:32:01.920Z",
+    "ch": "attitudefranco",
+    "artists": "Perséide",
+    "title": "Amsterdam"
+  },
+  {
+    "id": "a646d480-36e4-b603-b521-2099fdbec880",
+    "ts": "2026-12-26T17:30:10.748Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
     "id": "1f5e515d-87c5-6c79-4520-b15c14bec2de",
     "ts": "2026-12-26T17:29:02.174Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Piscine !"
-  },
-  {
-    "id": "5e59f6f4-da3a-033c-665f-17b83b1fe8a7",
-    "ts": "2026-12-25T22:50:09.855Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Roy",
-    "title": "Âmes soeurs"
-  },
-  {
-    "id": "9d39f2b3-2e6c-58e0-0df1-20ba8de5bf37",
-    "ts": "2026-12-25T22:48:17.309Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "Je ne t'aime plus (1998)"
-  },
-  {
-    "id": "aea725b9-419a-378f-0eba-910433780f9b",
-    "ts": "2026-12-25T22:47:26.391Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "f6b7f3d0-1f84-170d-6162-28e83b485fbb",
-    "ts": "2026-12-25T22:47:08.190Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "C'est la vie"
   }
 ]
