@@ -1,5 +1,47 @@
 [
   {
+    "id": "e512125f-2b43-bdb7-09f7-6ad3158107bb",
+    "ts": "2026-12-26T08:19:34.688Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "e4e9520a-929c-6078-53fc-32574fbaf042",
+    "ts": "2026-12-26T08:17:21.308Z",
+    "ch": "influencefranco",
+    "artists": "NA$-T",
+    "title": "Hot Like That"
+  },
+  {
+    "id": "5e5369af-5197-890e-430a-735f76960031",
+    "ts": "2026-12-26T08:16:47.335Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Rock and roll sur ton chemin"
+  },
+  {
+    "id": "1f7696e0-588a-baad-0764-04e2a62dd727",
+    "ts": "2026-12-26T08:15:21.936Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Parfaits Salauds",
+    "title": "200 jours (1989)"
+  },
+  {
+    "id": "aaa36b74-ea98-360a-bab4-645e612ce35c",
+    "ts": "2026-12-26T08:14:37.947Z",
+    "ch": "attitudefranco",
+    "artists": "Les Baronets",
+    "title": "Ca recommence (1964)"
+  },
+  {
+    "id": "1698a683-4fd3-d965-dd82-f9a92c328b67",
+    "ts": "2026-12-26T08:13:56.986Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
     "id": "ba634f1c-7839-b0c5-36a0-efbca82a3d3b",
     "ts": "2026-12-26T08:12:44.057Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mel et Marie",
     "title": "J'serai toujours la"
-  },
-  {
-    "id": "00e7049d-5fb4-52de-32c3-7927fa16747d",
-    "ts": "2026-12-25T13:46:10.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "78228b14-9f9e-1ac6-dd90-0017bf504c54",
-    "ts": "2026-12-25T13:44:45.982Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "6811a767-eee4-7696-c827-3d3be3a8ef28",
-    "ts": "2026-12-25T13:43:33.316Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "af8d6c03-5bbb-d9c2-8802-41658e8f3fa4",
-    "ts": "2026-12-25T13:43:33.141Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "6d8bcb0a-e20f-815c-3396-86d6ce50883c",
-    "ts": "2026-12-25T13:40:47.732Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "3d9203fb-c9ae-4632-f104-76c3c1ddc510",
-    "ts": "2026-12-25T13:39:37.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
   }
 ]
