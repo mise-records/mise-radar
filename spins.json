@@ -1,5 +1,26 @@
 [
   {
+    "id": "0587bc86-7376-eab5-3dbc-1c0ebb264e49",
+    "ts": "2026-12-26T01:23:50.066Z",
+    "ch": "attitudefranco",
+    "artists": "A.Roy, T. Larose, L-A. Cassidy",
+    "title": "Le Roy, La Rose Et Lou[p]"
+  },
+  {
+    "id": "aeceb804-b420-33a2-1632-f11bb5abb868",
+    "ts": "2026-12-26T01:23:42.988Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "f0b18100-b11b-0604-7dd8-c4e7f13a9e88",
+    "ts": "2026-12-26T01:23:06.261Z",
+    "ch": "influencefranco",
+    "artists": "Tristan Guay",
+    "title": "Prévu d'avance"
+  },
+  {
     "id": "eb985618-d6d4-b44a-9ecb-805c5a415d26",
     "ts": "2026-12-26T01:19:53.684Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marc Belleau",
     "title": "Le vent m'emporte"
-  },
-  {
-    "id": "97fe50cd-e944-ff8d-a05d-5b7b195a195d",
-    "ts": "2026-12-25T07:03:53.304Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "d73cdbe9-f209-3e86-67fe-916e4453a661",
-    "ts": "2026-12-25T07:02:18.883Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "7a959d75-3728-d0ec-2e26-57ae0845c896",
-    "ts": "2026-12-25T07:02:01.137Z",
-    "ch": "attitudefranco",
-    "artists": "Amylie ( Feat. Alex Mcmahon )",
-    "title": "Deja-vu"
   }
 ]
