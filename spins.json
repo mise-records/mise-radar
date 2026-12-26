@@ -1,5 +1,33 @@
 [
   {
+    "id": "4341262a-f155-85d3-6388-7aee24882aba",
+    "ts": "2026-12-26T01:03:23.380Z",
+    "ch": "influencefranco",
+    "artists": "Oliver Twist X Oliver Orange",
+    "title": "Soleil"
+  },
+  {
+    "id": "e6092ff0-1aa3-04e5-f6b8-f0f7ff814797",
+    "ts": "2026-12-26T01:02:53.823Z",
+    "ch": "attitudefranco",
+    "artists": "Claire Pelletier",
+    "title": "Ca Bergers"
+  },
+  {
+    "id": "0f288c06-ae4f-ca7f-87b7-b7eed230c83e",
+    "ts": "2026-12-26T01:00:40.109Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "23 Decembre (1974)"
+  },
+  {
+    "id": "c9b4d651-5522-feb6-43ad-fe79f60123b0",
+    "ts": "2026-12-26T01:00:17.926Z",
+    "ch": "influencefranco",
+    "artists": "Seb et Jess",
+    "title": "Aimer d'amour"
+  },
+  {
     "id": "4db14db6-b5bc-66a9-4069-d90472b4e4e1",
     "ts": "2026-12-26T00:59:42.596Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oria",
     "title": "Soiree mondaine"
-  },
-  {
-    "id": "36c73d1e-37eb-38d4-9e38-9220ab4f131c",
-    "ts": "2026-12-25T06:40:34.622Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier & 3 & Moi",
-    "title": "L'envie de la vie"
-  },
-  {
-    "id": "1e362d16-d7ac-7afa-e92f-6b312928540e",
-    "ts": "2026-12-25T06:40:18.531Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "1a3059f4-0598-b07c-916a-d3358ceda53a",
-    "ts": "2026-12-25T06:39:27.302Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "b504c234-546c-c3b0-bb08-c4380c672369",
-    "ts": "2026-12-25T06:37:15.852Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
