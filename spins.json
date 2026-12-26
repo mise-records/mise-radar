@@ -1,5 +1,47 @@
 [
   {
+    "id": "dbd63843-20c5-24ae-1413-b62af795d9d0",
+    "ts": "2026-12-26T07:59:25.031Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Léo (rentre à la maison)"
+  },
+  {
+    "id": "de033751-7a06-4a0d-901d-eb194bc6ecd7",
+    "ts": "2026-12-26T07:57:47.159Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Je cours plus vite que toi"
+  },
+  {
+    "id": "758e9ac0-241f-70bb-c916-a4c6497ce63e",
+    "ts": "2026-12-26T07:57:36.882Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "05e96a0a-fb4e-f6f2-8ebd-391a7c7f1b11",
+    "ts": "2026-12-26T07:56:24.836Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "7ab78c7d-361e-5170-0d89-2ebf9bb6e2f8",
+    "ts": "2026-12-26T07:55:03.373Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
+    "id": "393eef48-f1ac-a89e-642c-aa82b81e4cd2",
+    "ts": "2026-12-26T07:54:22.107Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
     "id": "5fc6b50d-508e-969a-4734-cc3f0c55a5b2",
     "ts": "2026-12-26T07:51:38.625Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stéphanie Boulay",
     "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "46c1ef17-e0a0-a273-1ab8-77e4380d8e31",
-    "ts": "2026-12-25T13:25:14.506Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "5a00a4f1-4ae8-2f27-c89f-698360dad510",
-    "ts": "2026-12-25T13:24:17.349Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "901833de-e0f1-478b-5c95-973395f3786e",
-    "ts": "2026-12-25T13:22:51.277Z",
-    "ch": "attitudefranco",
-    "artists": "Orloge Simard",
-    "title": "L'oiseau (Live)"
-  },
-  {
-    "id": "256ba22c-bd91-51f0-1923-2c1fb5070dab",
-    "ts": "2026-12-25T13:22:36.893Z",
-    "ch": "influencefranco",
-    "artists": "Zinera",
-    "title": "Mc Laren"
-  },
-  {
-    "id": "c7a4fbc0-fb34-faad-8ef5-ebeb39dae190",
-    "ts": "2026-12-25T13:21:28.268Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "414026d8-0c47-e32b-ae92-10a3805e072d",
-    "ts": "2026-12-25T13:19:02.617Z",
-    "ch": "attitudefranco",
-    "artists": "Mia Kelly",
-    "title": "Rideau tombe"
   }
 ]
