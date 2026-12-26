@@ -1,5 +1,33 @@
 [
   {
+    "id": "f0d04ce0-d34d-fcc3-1e4b-230aca29a890",
+    "ts": "2026-12-26T22:29:23.456Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
+    "id": "34b9fad4-c682-1efd-7e2b-94ec7d23ce19",
+    "ts": "2026-12-26T22:27:02.719Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "ae9355d0-79c0-306b-7658-c2f17fd4f5f3",
+    "ts": "2026-12-26T22:26:48.670Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "88dfbf17-5a23-942b-4162-238fcfacb9ad",
+    "ts": "2026-12-26T22:26:30.370Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
     "id": "814a5fa9-fc9f-69a0-84c1-c7e34111ce3b",
     "ts": "2026-12-26T22:24:13.754Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "68cba17b-6761-5fc6-b006-ca17fab53e61",
-    "ts": "2026-12-26T03:35:47.416Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "618e8363-26af-ddaf-ac22-8ed5b1ccafde",
-    "ts": "2026-12-26T03:34:03.454Z",
-    "ch": "influencefranco",
-    "artists": "Veda",
-    "title": "Trop jeune"
-  },
-  {
-    "id": "f1753807-dd71-a788-b9d6-331a195a8f03",
-    "ts": "2026-12-26T03:33:00.974Z",
-    "ch": "lestubesfranco",
-    "artists": "Fred Fortin",
-    "title": "Moisi moe'ssi (1996)"
-  },
-  {
-    "id": "0c4ab772-caaa-5e57-7201-644b26598217",
-    "ts": "2026-12-26T03:32:27.933Z",
-    "ch": "attitudefranco",
-    "artists": "Amoue",
-    "title": "L'horizon"
   }
 ]
