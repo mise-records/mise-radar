@@ -1,5 +1,26 @@
 [
   {
+    "id": "02286d34-27eb-e95a-9d90-415a46021e92",
+    "ts": "2026-12-26T09:32:40.517Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "c3dc7451-d047-93d4-6b2e-69dec344a687",
+    "ts": "2026-12-26T09:31:54.276Z",
+    "ch": "influencefranco",
+    "artists": "Après Tout",
+    "title": "On fera briller le ciel"
+  },
+  {
+    "id": "276a5446-9b87-e1c5-fb33-8727ab0aea29",
+    "ts": "2026-12-26T09:31:38.919Z",
+    "ch": "attitudefranco",
+    "artists": "Luan Larobina",
+    "title": "Voz de mi vida"
+  },
+  {
     "id": "d2e1319f-0d0d-7805-6a07-9755192cd07b",
     "ts": "2026-12-26T09:28:09.956Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Quétiapine",
     "title": "Parcelles"
-  },
-  {
-    "id": "a92135bf-a18a-c813-90bb-2d193d757c21",
-    "ts": "2026-12-25T14:55:19.193Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Parfaite a l'ecran"
-  },
-  {
-    "id": "3b191c66-6760-6492-3fcc-7af4d49803bb",
-    "ts": "2026-12-25T14:54:55.627Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "a72b6a40-8dbe-edc0-6798-a27f6a42f91b",
-    "ts": "2026-12-25T14:54:29.023Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
   }
 ]
