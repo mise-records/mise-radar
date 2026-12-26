@@ -1,5 +1,26 @@
 [
   {
+    "id": "bc3a1ba6-e1dc-f0e5-cd49-adb2de082bc3",
+    "ts": "2026-12-26T03:56:40.473Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Ishkode"
+  },
+  {
+    "id": "ebfe220f-6f37-22e0-f51b-bd8e2e8e0133",
+    "ts": "2026-12-26T03:56:27.897Z",
+    "ch": "attitudefranco",
+    "artists": "Mara Tremblay",
+    "title": "Que la peine passe"
+  },
+  {
+    "id": "16778ad1-957d-b599-606f-dad718e3c69e",
+    "ts": "2026-12-26T03:55:19.985Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
     "id": "6e0201d3-8bd3-be50-8d99-9ad9c5bb0318",
     "ts": "2026-12-26T03:53:31.331Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "8bd6b873-63dc-214b-7d6c-22969cbafc0e",
-    "ts": "2026-12-25T09:32:28.810Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
-  },
-  {
-    "id": "c398b171-de9f-4e17-aa15-e6dddb2de5cd",
-    "ts": "2026-12-25T09:31:16.446Z",
-    "ch": "influencefranco",
-    "artists": "Clara Luciani",
-    "title": "Cette vie"
-  },
-  {
-    "id": "c855e2ca-d08f-5209-d695-ab08df8e9540",
-    "ts": "2026-12-25T09:30:26.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Deux cents nuits a l'heure (1978)"
   }
 ]
