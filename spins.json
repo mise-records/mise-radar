@@ -1,5 +1,40 @@
 [
   {
+    "id": "fcd02658-61b8-eedf-8bc5-f9db9af401e5",
+    "ts": "2026-12-26T11:44:29.567Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "41c918d5-cd85-db6f-9a20-e01383b3aace",
+    "ts": "2026-12-26T11:42:25.748Z",
+    "ch": "attitudefranco",
+    "artists": "David Bujold",
+    "title": "Donne-moe aux pauvres"
+  },
+  {
+    "id": "78dd39b7-1dcf-f9aa-008e-9c7c0080b636",
+    "ts": "2026-12-26T11:41:18.573Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "KIA RIO"
+  },
+  {
+    "id": "9b30f8cf-3199-a63c-1117-8f62825da271",
+    "ts": "2026-12-26T11:41:04.840Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "f5ab5da9-4bec-5e32-3827-2c53df89d8c0",
+    "ts": "2026-12-26T11:39:02.234Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
     "id": "7e999b42-b145-6c21-5114-6be38ea260e9",
     "ts": "2026-12-26T11:38:26.078Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valence",
     "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "757f29ae-dd31-1836-9176-dc6db0d275b8",
-    "ts": "2026-12-25T17:08:03.912Z",
-    "ch": "influencefranco",
-    "artists": "Balance ton quoi",
-    "title": "Angele"
-  },
-  {
-    "id": "2c72dfd9-c51a-82b1-ca61-8f151d95461c",
-    "ts": "2026-12-25T17:08:02.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le spaghetti de papa (1999)"
-  },
-  {
-    "id": "e7e14502-8298-4a7e-8a70-6a135180a805",
-    "ts": "2026-12-25T17:05:39.622Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Pourquoi j'écris"
-  },
-  {
-    "id": "65f4178c-dbd7-c0ba-80a6-4df0803de0c0",
-    "ts": "2026-12-25T17:04:34.990Z",
-    "ch": "lestubesfranco",
-    "artists": "Roadrunners",
-    "title": "Macadam River (1995)"
-  },
-  {
-    "id": "a2cf09d1-6d44-53c7-5844-b359e4cdb0ec",
-    "ts": "2026-12-25T17:04:22.189Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
