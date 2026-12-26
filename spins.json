@@ -1,5 +1,26 @@
 [
   {
+    "id": "52561a53-c95f-d909-2c20-33cd189fbf43",
+    "ts": "2026-12-26T03:26:30.312Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "ff300b2c-1adf-dbed-7325-2ca536280554",
+    "ts": "2026-12-26T03:25:38.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "3cd17dea-abc4-6c6b-6340-7d6d55c59504",
+    "ts": "2026-12-26T03:25:06.299Z",
+    "ch": "influencefranco",
+    "artists": "IAM",
+    "title": "Demain c'est loin (1996)"
+  },
+  {
     "id": "d84441d1-6163-0a9f-434f-cf133b45f35f",
     "ts": "2026-12-26T03:22:51.471Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Classels",
     "title": "Les soirs d'hiver"
-  },
-  {
-    "id": "66c1e643-de93-d2c2-c679-64f43d556aa9",
-    "ts": "2026-12-25T09:03:15.934Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "a8132e1b-1d4f-156c-34ea-a8a37a2045de",
-    "ts": "2026-12-25T09:02:25.223Z",
-    "ch": "influencefranco",
-    "artists": "Jace",
-    "title": "Noel dans l'pickup"
-  },
-  {
-    "id": "59ed47dc-1e20-33d5-c745-4f1425ccc2a5",
-    "ts": "2026-12-25T09:00:46.129Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
