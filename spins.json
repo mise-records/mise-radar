@@ -1,5 +1,40 @@
 [
   {
+    "id": "9be14162-35f2-7e9c-54dd-b9dc2c76bbb0",
+    "ts": "2026-12-26T01:33:11.530Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "De trop"
+  },
+  {
+    "id": "3879d208-6a5c-c65c-3c4c-2c31f08ff1b9",
+    "ts": "2026-12-26T01:32:54.182Z",
+    "ch": "attitudefranco",
+    "artists": "d'Alex Poulin",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "c8eb51f9-6f2f-8922-7f49-2e682879857e",
+    "ts": "2026-12-26T01:32:42.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
+    "id": "7bc196ee-a976-175c-0b34-ceeae0e612a3",
+    "ts": "2026-12-26T01:31:16.971Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Un peu de nous (feat. Zach Chico)"
+  },
+  {
+    "id": "39aa5387-6a96-8930-b5ed-8bd0691ad134",
+    "ts": "2026-12-26T01:30:05.905Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "7dcd6aa7-55fd-9e8f-62e9-79fb4f77f936",
     "ts": "2026-12-26T01:28:31.785Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Bilodeau",
     "title": "L'amour au temps de la fin des temps"
-  },
-  {
-    "id": "efa1c0b4-8c36-111b-725b-23cadfafe8fd",
-    "ts": "2026-12-25T07:13:17.909Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "23c6a25e-b396-f0f5-7e7f-0340954278b3",
-    "ts": "2026-12-25T07:12:56.489Z",
-    "ch": "lestubesfranco",
-    "artists": "France Joel",
-    "title": "J'ai tant de peine (1966)"
-  },
-  {
-    "id": "fca32b77-652b-5f46-4b26-9c6baa15e36b",
-    "ts": "2026-12-25T07:11:00.297Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Sobre"
-  },
-  {
-    "id": "7234629f-ca5d-5152-90da-71ecc32fb94a",
-    "ts": "2026-12-25T07:09:32.646Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "33237b0e-85f5-2525-901e-cc74f5673999",
-    "ts": "2026-12-25T07:08:44.631Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
   }
 ]
