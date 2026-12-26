@@ -1,5 +1,26 @@
 [
   {
+    "id": "80ece2b5-bdd6-026a-ba87-c00fc32e80e6",
+    "ts": "2026-12-26T15:07:44.867Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
+    "id": "95ca21c0-ce60-25a6-7155-818de716f41d",
+    "ts": "2026-12-26T15:06:31.109Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "4030f860-6cbb-e20f-e757-22fea0b24faa",
+    "ts": "2026-12-26T15:06:21.266Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "7ab6d7dc-9ba3-351f-bd4b-6b8a15b4d0cc",
     "ts": "2026-12-26T15:04:07.574Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "TIBZ",
     "title": "Nation"
-  },
-  {
-    "id": "ec70f4b3-117c-8067-1d92-66c46beb1aac",
-    "ts": "2026-12-25T20:22:40.925Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
-  },
-  {
-    "id": "08738709-3583-079d-3f5d-85708f7f6b91",
-    "ts": "2026-12-25T20:21:42.997Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
-  },
-  {
-    "id": "f0e6bd67-fc2b-326a-9478-67f424b402e2",
-    "ts": "2026-12-25T20:19:48.257Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Si on allait"
   }
 ]
