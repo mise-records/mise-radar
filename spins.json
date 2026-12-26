@@ -1,5 +1,26 @@
 [
   {
+    "id": "a9d31bc5-b675-7dc8-5f48-8fbb085e81f9",
+    "ts": "2026-12-26T09:53:09.128Z",
+    "ch": "influencefranco",
+    "artists": "Mario McFly",
+    "title": "Sans retour"
+  },
+  {
+    "id": "30e411ea-c100-9797-88b8-9e860a0015c1",
+    "ts": "2026-12-26T09:51:58.818Z",
+    "ch": "attitudefranco",
+    "artists": "Manon Lisa",
+    "title": "Seules Ensemble (Mistral Gagnant)"
+  },
+  {
+    "id": "759557cc-643e-eb12-cc30-fffb581095d0",
+    "ts": "2026-12-26T09:50:43.821Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Dans la nuit (feat. Loud)"
+  },
+  {
     "id": "8c223691-4318-8929-9656-22ab8192d5ff",
     "ts": "2026-12-26T09:49:04.867Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Khaled",
     "title": "C'est la vie (2012)"
-  },
-  {
-    "id": "bbc2f902-fab0-22b2-3367-7e242593a750",
-    "ts": "2026-12-25T15:16:08.184Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Les Vidanges du Diable"
-  },
-  {
-    "id": "0fa27e6f-f377-5e82-08bc-9ea835ae1c6b",
-    "ts": "2026-12-25T15:15:48.797Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "1cece10f-dfc5-8567-6c85-fb9c9d7e1b58",
-    "ts": "2026-12-25T15:15:39.433Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "J'aime ta grand-mère (2012)"
   }
 ]
