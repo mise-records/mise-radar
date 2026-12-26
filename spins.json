@@ -1,5 +1,19 @@
 [
   {
+    "id": "eb139bdb-8221-e43e-a69c-6f8fa800c2d7",
+    "ts": "2026-12-26T00:05:50.227Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "abc6169a-ea54-546c-b7ed-977c5ce993e2",
+    "ts": "2026-12-26T00:05:48.550Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "e6c424b2-90a0-b81f-f5c1-ac1cd441f734",
     "ts": "2026-12-26T00:03:16.499Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "a2292e7c-0afd-a536-486b-c7fee046a90e",
-    "ts": "2026-12-25T05:43:53.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "8bc6a75c-a363-8527-3e6f-b2045198fe98",
-    "ts": "2026-12-25T05:43:20.537Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Pere Noel arrive ce soir (1967)"
   }
 ]
