@@ -1,5 +1,40 @@
 [
   {
+    "id": "618e8363-26af-ddaf-ac22-8ed5b1ccafde",
+    "ts": "2026-12-26T03:34:03.454Z",
+    "ch": "influencefranco",
+    "artists": "Veda",
+    "title": "Trop jeune"
+  },
+  {
+    "id": "f1753807-dd71-a788-b9d6-331a195a8f03",
+    "ts": "2026-12-26T03:33:00.974Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "0c4ab772-caaa-5e57-7201-644b26598217",
+    "ts": "2026-12-26T03:32:27.933Z",
+    "ch": "attitudefranco",
+    "artists": "Amoue",
+    "title": "L'horizon"
+  },
+  {
+    "id": "30d0ab8e-0045-e8f4-db4f-5a28eb22ded3",
+    "ts": "2026-12-26T03:28:59.610Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "L'amour est sans pitie (1990)"
+  },
+  {
+    "id": "b07158d1-6a45-0512-e1d8-324ac454ec2d",
+    "ts": "2026-12-26T03:28:46.424Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Echappe belle (1994)"
+  },
+  {
     "id": "52561a53-c95f-d909-2c20-33cd189fbf43",
     "ts": "2026-12-26T03:26:30.312Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "RATATA"
-  },
-  {
-    "id": "021c4d6f-8c5b-9f58-6db9-31f6f2bdda98",
-    "ts": "2026-12-25T09:07:57.418Z",
-    "ch": "attitudefranco",
-    "artists": "Noé Talbot",
-    "title": "Signe vital (feat. Vanille)"
-  },
-  {
-    "id": "8a554ffe-5770-bd68-b122-c21c82ea229f",
-    "ts": "2026-12-25T09:07:37.309Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Besoin pour vivre (1972)"
-  },
-  {
-    "id": "e947ca2d-8826-4b7f-6d8a-919eb6fb432e",
-    "ts": "2026-12-25T09:06:01.982Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "High On Life"
-  },
-  {
-    "id": "86d8697d-8639-3dec-e402-0d1e31146591",
-    "ts": "2026-12-25T09:04:57.591Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "956ef6c3-9b4a-44d1-86b5-c6edf7656698",
-    "ts": "2026-12-25T09:04:55.973Z",
-    "ch": "attitudefranco",
-    "artists": "Les Classels",
-    "title": "Les soirs d'hiver"
   }
 ]
