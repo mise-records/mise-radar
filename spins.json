@@ -1,5 +1,47 @@
 [
   {
+    "id": "e743a3ef-89ea-9d61-31ca-9f487fec20f7",
+    "ts": "2026-12-26T07:19:13.488Z",
+    "ch": "influencefranco",
+    "artists": "BB PUMA",
+    "title": "Besoin de personne"
+  },
+  {
+    "id": "2716ffa2-e02f-dca8-baf4-1e3951196866",
+    "ts": "2026-12-26T07:18:21.563Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Leduc",
+    "title": "Tes sommets sont mes montagnes"
+  },
+  {
+    "id": "e94ea5d3-01fd-b2cb-540e-a2764ef09ed2",
+    "ts": "2026-12-26T07:18:21.104Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "67d0990f-c763-bb53-e68f-4cfdf3d018fd",
+    "ts": "2026-12-26T07:16:43.371Z",
+    "ch": "influencefranco",
+    "artists": "Junes",
+    "title": "Laisser aller"
+  },
+  {
+    "id": "ab56f24a-dee2-ca36-3777-df05fa7b1362",
+    "ts": "2026-12-26T07:15:06.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "La trotteuse (2015)"
+  },
+  {
+    "id": "38028242-2fed-4e69-0fef-089f03d8ab22",
+    "ts": "2026-12-26T07:13:47.306Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon & ANJXLXE",
+    "title": "Reve un peu"
+  },
+  {
     "id": "4a8f37b1-8bdf-08b5-971e-f836158c4bf4",
     "ts": "2026-12-26T07:13:09.071Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jérôme 50",
     "title": "Plainte de bruit"
-  },
-  {
-    "id": "1b516c4b-b8f0-ef28-989b-b69d8661d230",
-    "ts": "2026-12-25T12:49:44.821Z",
-    "ch": "attitudefranco",
-    "artists": "Kate et Anna McGarrigle",
-    "title": "Complainte pour Ste-Catherine (1980)"
-  },
-  {
-    "id": "2d99654c-bfc0-9fb7-9bc0-5c8fad7f462d",
-    "ts": "2026-12-25T12:49:28.379Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "1757a4e6-0c7d-e3a5-8041-de4959a35dd5",
-    "ts": "2026-12-25T12:47:50.844Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "e4d8893c-a92b-20cd-acbb-a5137aca8067",
-    "ts": "2026-12-25T12:45:44.771Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "e9745cd2-0d18-33ee-a7be-fcc5945ea96b",
-    "ts": "2026-12-25T12:45:35.139Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "73323abd-b738-5664-2e14-1340d4eb328f",
-    "ts": "2026-12-25T12:43:52.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
   }
 ]
