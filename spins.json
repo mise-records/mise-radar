@@ -1,5 +1,33 @@
 [
   {
+    "id": "14100b30-cdfe-b04b-0abc-8e6147dffe27",
+    "ts": "2026-12-26T22:19:19.885Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "a58a6549-9c32-143a-2598-c28b72986b55",
+    "ts": "2026-12-26T22:16:57.639Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "89da881f-42ac-ec45-24a1-0ec29aedae61",
+    "ts": "2026-12-26T22:16:42.079Z",
+    "ch": "attitudefranco",
+    "artists": "Visrei",
+    "title": "A demi-croise"
+  },
+  {
+    "id": "b6d81225-3358-1d22-3103-cad6e0b9fdfc",
+    "ts": "2026-12-26T22:16:15.352Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
     "id": "2478ab97-8b0f-c9b8-da4d-76bb9989fb81",
     "ts": "2026-12-26T22:14:15.183Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "IAM",
     "title": "Demain c'est loin (1996)"
-  },
-  {
-    "id": "d84441d1-6163-0a9f-434f-cf133b45f35f",
-    "ts": "2026-12-26T03:22:51.471Z",
-    "ch": "attitudefranco",
-    "artists": "Mélanie Venditti",
-    "title": "On se perd"
-  },
-  {
-    "id": "190053db-213a-9859-d4c1-fe3f7479790b",
-    "ts": "2026-12-26T03:22:16.892Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "df5af9bc-defc-38a7-d3d1-78710ecac05b",
-    "ts": "2026-12-26T03:20:07.847Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "d659897f-a65a-86b9-f950-8dbad11293ac",
-    "ts": "2026-12-26T03:19:50.295Z",
-    "ch": "influencefranco",
-    "artists": "Farfadet",
-    "title": "Un jour a la fois"
   }
 ]
