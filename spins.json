@@ -1,5 +1,26 @@
 [
   {
+    "id": "59168e7e-6211-0c28-4f76-c2dc3ce72683",
+    "ts": "2026-12-26T20:28:10.374Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
+    "id": "3a1a37f0-3e34-1e66-9ed0-c3a96ed64e0f",
+    "ts": "2026-12-26T20:26:28.404Z",
+    "ch": "influencefranco",
+    "artists": "Sky Lier",
+    "title": "Faire du mal (feat. Aurèle)"
+  },
+  {
+    "id": "a18f1b8e-7d25-adc2-84a9-84490b25719a",
+    "ts": "2026-12-26T20:25:37.245Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
     "id": "0d61691a-47a5-8687-2b4d-770f746ddaef",
     "ts": "2026-12-26T20:24:09.697Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Véronique Sanson",
     "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "21aca3b0-86f8-dab7-90ce-ae2303d34af7",
-    "ts": "2026-12-26T01:36:54.082Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "b876cfbf-f4a9-ea93-54e5-30c73bddd1b6",
-    "ts": "2026-12-26T01:36:23.224Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Quitte ou double"
-  },
-  {
-    "id": "7ffd9cd4-0384-e47e-3cac-652121d8c07d",
-    "ts": "2026-12-26T01:35:45.179Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
   }
 ]
