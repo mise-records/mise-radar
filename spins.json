@@ -1,5 +1,33 @@
 [
   {
+    "id": "c2959800-1130-8b5e-83a6-5b08cf7a85e0",
+    "ts": "2026-12-26T10:13:43.751Z",
+    "ch": "attitudefranco",
+    "artists": "Gilbert Becaud",
+    "title": "L'orange (1964)"
+  },
+  {
+    "id": "cb09e3ac-8473-a7a0-eb27-3f58e4a3397a",
+    "ts": "2026-12-26T10:13:30.907Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "6ac1ce22-75e4-cc3d-27c7-d347e68b8697",
+    "ts": "2026-12-26T10:10:48.139Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Kalash",
+    "title": "Alpha"
+  },
+  {
+    "id": "88b923df-0bcf-a972-b062-ef7350d5bb74",
+    "ts": "2026-12-26T10:10:28.497Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
     "id": "6db0163a-517d-ecb3-a2d4-8afdc2bcc07e",
     "ts": "2026-12-26T10:09:10.530Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chocolat",
     "title": "Fou fou fou mon minou"
-  },
-  {
-    "id": "55d6c648-de01-1748-d5d2-0b675384e184",
-    "ts": "2026-12-25T15:38:14.609Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "40c53983-adff-fac4-3f1b-d796d07496ea",
-    "ts": "2026-12-25T15:37:48.549Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "06768394-4ade-f19a-3b2b-908a6ec83c5e",
-    "ts": "2026-12-25T15:35:57.603Z",
-    "ch": "attitudefranco",
-    "artists": "Yan Riverin",
-    "title": "Nikaui (Nipaiamianan)"
-  },
-  {
-    "id": "381c95d6-c5f5-b224-ae44-105f4628a059",
-    "ts": "2026-12-25T15:35:40.548Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
   }
 ]
