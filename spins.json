@@ -1,5 +1,33 @@
 [
   {
+    "id": "879c374a-7a82-3793-2ebb-4b831728f3c1",
+    "ts": "2026-12-26T18:44:03.256Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Elle tient debout"
+  },
+  {
+    "id": "816a4296-6853-da65-2ed0-d9ef42bb8ed3",
+    "ts": "2026-12-26T18:43:56.953Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Claude",
+    "title": "Le monde est fou (1973)"
+  },
+  {
+    "id": "c48aceaf-6506-f706-60da-8388ffe4ec18",
+    "ts": "2026-12-26T18:42:36.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
+    "id": "c8cbfa04-8f7d-2946-8195-322990fc734b",
+    "ts": "2026-12-26T18:40:58.067Z",
+    "ch": "influencefranco",
+    "artists": "Charlene",
+    "title": "Fantomes"
+  },
+  {
     "id": "8b1385a5-3ed8-b7bc-73d8-5187479a9149",
     "ts": "2026-12-26T18:40:08.537Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marianne Gavin",
     "title": "San Jose pour Noel"
-  },
-  {
-    "id": "537a0a7f-6aef-3282-cc51-459cb62cb670",
-    "ts": "2026-12-25T23:58:09.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "bc3ede99-3bcf-8af7-9e48-5c92e5628a36",
-    "ts": "2026-12-25T23:57:07.510Z",
-    "ch": "influencefranco",
-    "artists": "Tony The Trigger",
-    "title": "Caroussel"
-  },
-  {
-    "id": "fe47c4f6-4ac8-0a7e-a434-a79b40b4afae",
-    "ts": "2026-12-25T23:55:39.769Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "maison-chalet II"
-  },
-  {
-    "id": "de5311cb-cbf7-fb37-1c5e-8e9d0bc596c8",
-    "ts": "2026-12-25T23:54:10.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Verite (2003)"
   }
 ]
