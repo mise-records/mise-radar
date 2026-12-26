@@ -1,5 +1,33 @@
 [
   {
+    "id": "cb738c01-56ce-c95b-19b7-aeac2e5f4155",
+    "ts": "2026-12-26T02:13:14.728Z",
+    "ch": "influencefranco",
+    "artists": "Jaymie",
+    "title": "Ciel azur"
+  },
+  {
+    "id": "02bf49c8-294c-73fe-9af8-224952cdac21",
+    "ts": "2026-12-26T02:12:52.514Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "b61ae203-5792-3aa7-a403-6da26961907f",
+    "ts": "2026-12-26T02:11:33.102Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Pres de toi (2009)"
+  },
+  {
+    "id": "e18b2e77-c37a-6f88-4d53-6aceb7ea39ec",
+    "ts": "2026-12-26T02:10:28.732Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good (Version Acoustique)"
+  },
+  {
     "id": "175f3749-1b63-878a-9d0e-32cddfe58e8f",
     "ts": "2026-12-26T02:10:00.518Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Chade Losane",
     "title": "Respirer"
-  },
-  {
-    "id": "69c0be85-e463-c294-47bf-6edd48ae0c2a",
-    "ts": "2026-12-25T07:53:23.929Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph",
-    "title": "Le Pere Nowell c't'un Quebecois"
-  },
-  {
-    "id": "f1c02d42-64d3-7b2d-5b9c-ef9f334d5e04",
-    "ts": "2026-12-25T07:52:44.202Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "427cd602-c6ae-cf4c-cd9e-8e1c6f0d78f6",
-    "ts": "2026-12-25T07:52:07.568Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "fa1f270d-3fd9-d3ae-afef-126429ff7b6d",
-    "ts": "2026-12-25T07:50:00.455Z",
-    "ch": "attitudefranco",
-    "artists": "PRINCESSES",
-    "title": "On s'en fout"
   }
 ]
