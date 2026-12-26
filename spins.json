@@ -1,5 +1,40 @@
 [
   {
+    "id": "e429b3d1-0061-34a9-50e6-016d2cd85a3d",
+    "ts": "2026-12-26T19:48:33.714Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "2d26434e-0638-c005-16e7-6c4ac69a20eb",
+    "ts": "2026-12-26T19:48:33.546Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Hollywood freak"
+  },
+  {
+    "id": "3eee510a-4ed2-ec00-506c-d2e7535d05e3",
+    "ts": "2026-12-26T19:46:06.465Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "f9e41a9e-afbb-b6b4-005b-dd041de2cdf4",
+    "ts": "2026-12-26T19:45:27.921Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Duchel",
+    "title": "Tu l'as bien cherché"
+  },
+  {
+    "id": "799625eb-1ef2-4742-2244-6c891e1545e9",
+    "ts": "2026-12-26T19:44:51.183Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
     "id": "2670c20d-e73f-4ad4-5112-a36a7f02f5e8",
     "ts": "2026-12-26T19:43:22.489Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Oliver Twist X Oliver Orange",
     "title": "Soleil"
-  },
-  {
-    "id": "e6092ff0-1aa3-04e5-f6b8-f0f7ff814797",
-    "ts": "2026-12-26T01:02:53.823Z",
-    "ch": "attitudefranco",
-    "artists": "Claire Pelletier",
-    "title": "Ca Bergers"
-  },
-  {
-    "id": "0f288c06-ae4f-ca7f-87b7-b7eed230c83e",
-    "ts": "2026-12-26T01:00:40.109Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "c9b4d651-5522-feb6-43ad-fe79f60123b0",
-    "ts": "2026-12-26T01:00:17.926Z",
-    "ch": "influencefranco",
-    "artists": "Seb et Jess",
-    "title": "Aimer d'amour"
-  },
-  {
-    "id": "4db14db6-b5bc-66a9-4069-d90472b4e4e1",
-    "ts": "2026-12-26T00:59:42.596Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "3452eb6a-bba9-fd7e-d44d-ab4a6e336a23",
-    "ts": "2026-12-26T00:59:25.856Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
   }
 ]
