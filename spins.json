@@ -1,5 +1,40 @@
 [
   {
+    "id": "1504a951-62bb-9454-17cf-14fd4ed783cf",
+    "ts": "2026-12-26T07:03:00.321Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
+    "id": "2f499d27-a1e4-9660-fa72-a8a9a9dbe411",
+    "ts": "2026-12-26T07:02:45.026Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Pookie"
+  },
+  {
+    "id": "141fa685-b571-e925-1447-c70fd7fbeef3",
+    "ts": "2026-12-26T07:02:29.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "532d59c7-0aa5-7d8e-1adf-9827476d4980",
+    "ts": "2026-12-26T06:59:55.765Z",
+    "ch": "attitudefranco",
+    "artists": "Lagora",
+    "title": "Entropie"
+  },
+  {
+    "id": "e30f42d7-fbf9-7f85-4b87-a5b184182f90",
+    "ts": "2026-12-26T06:59:50.150Z",
+    "ch": "influencefranco",
+    "artists": "Calamine",
+    "title": "Backlash"
+  },
+  {
     "id": "0b00a630-b635-1a68-7fd2-e9109d94ef0e",
     "ts": "2026-12-26T06:58:29.310Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "de Melissa Ouimet",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "978697e4-665e-e84b-a6c3-eb71e0775318",
-    "ts": "2026-12-25T12:33:28.505Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "5061ad7f-b411-f8a4-316f-adc3291ebed1",
-    "ts": "2026-12-25T12:32:29.652Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "dd4a2e3e-ced2-adb9-288f-93632fa2d87d",
-    "ts": "2026-12-25T12:31:27.540Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "6198da64-3169-0e31-110c-532a9c38c410",
-    "ts": "2026-12-25T12:30:01.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Formidable (2013)"
-  },
-  {
-    "id": "61dc7784-dc5c-16de-243e-2c2ba3ba5e02",
-    "ts": "2026-12-25T12:29:08.239Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
   }
 ]
