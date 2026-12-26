@@ -1,5 +1,47 @@
 [
   {
+    "id": "f3b8dbf6-27b5-1398-21a3-2642088d1b14",
+    "ts": "2026-12-26T21:44:21.958Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "6848c126-1aff-eaf2-8a3c-3bacb39d5994",
+    "ts": "2026-12-26T21:44:07.963Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
+    "id": "8459fc17-1ada-33e4-8ea0-5dd89debe2ce",
+    "ts": "2026-12-26T21:43:18.573Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "b718a302-bfa0-27cc-c5ad-c8a506bdf321",
+    "ts": "2026-12-26T21:41:40.266Z",
+    "ch": "influencefranco",
+    "artists": "Laurie Darmon",
+    "title": "Creature"
+  },
+  {
+    "id": "012c658e-67b6-a87d-d4fa-e01c83d9eed7",
+    "ts": "2026-12-26T21:40:42.696Z",
+    "ch": "lestubesfranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "8e4191ad-eda5-ca97-9092-22f32579b71d",
+    "ts": "2026-12-26T21:39:14.447Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
     "id": "1a6f832e-1746-deb9-3d1e-0feda3454121",
     "ts": "2026-12-26T21:38:43.295Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarah",
     "title": "Tu me manques"
-  },
-  {
-    "id": "09e71327-920a-0f1e-503e-872862f3a6b6",
-    "ts": "2026-12-26T02:50:12.114Z",
-    "ch": "influencefranco",
-    "artists": "Thais et Lucill",
-    "title": "Si j'etais toi"
-  },
-  {
-    "id": "27a6007d-7f51-40d2-787c-6f79e97c3108",
-    "ts": "2026-12-26T02:49:38.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "143053d6-b9d3-90a1-3a81-b678cb5f0f40",
-    "ts": "2026-12-26T02:49:02.859Z",
-    "ch": "attitudefranco",
-    "artists": "Kabir Kouba",
-    "title": "Ahsonta (ft. Joanie Picard Legare)"
-  },
-  {
-    "id": "8a0858c8-dd14-594a-5e59-bb04ea26b973",
-    "ts": "2026-12-26T02:47:53.830Z",
-    "ch": "influencefranco",
-    "artists": "Rosalie Ayotte",
-    "title": "Femme Invincible"
-  },
-  {
-    "id": "d0151e27-6c4c-5088-5c89-9d4aaf425034",
-    "ts": "2026-12-26T02:45:51.684Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il y a tant a faire (2016)"
-  },
-  {
-    "id": "d91c99d0-97c9-a7fc-298b-b5728180d9c0",
-    "ts": "2026-12-26T02:45:29.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
   }
 ]
