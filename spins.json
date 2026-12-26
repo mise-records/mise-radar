@@ -1,5 +1,47 @@
 [
   {
+    "id": "45ab1b21-b12b-a2da-06e1-3c159c7a131b",
+    "ts": "2026-12-26T15:59:22.904Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "a04ddd40-522f-eff4-7442-f5100df884b5",
+    "ts": "2026-12-26T15:57:21.670Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "6e314139-a035-24cd-6ffe-41f80845e8d4",
+    "ts": "2026-12-26T15:57:10.921Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "07d4d0b3-7e6a-731c-9d39-b68462738c45",
+    "ts": "2026-12-26T15:56:52.135Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "df77b3ad-7184-e66a-6ad3-69903c3c70e6",
+    "ts": "2026-12-26T15:54:33.653Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "f3b55597-3509-8388-7b9a-6e494dd38fa2",
+    "ts": "2026-12-26T15:54:12.723Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
     "id": "42640353-98f9-eafb-d671-92c848414dcf",
     "ts": "2026-12-26T15:53:36.200Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lili Fatale",
     "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "38c9c951-8e70-a0a4-e9eb-14d1d0e56392",
-    "ts": "2026-12-25T21:10:10.165Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "336f2277-a9b8-edc6-32a4-9c048f388bdc",
-    "ts": "2026-12-25T21:08:51.339Z",
-    "ch": "attitudefranco",
-    "artists": "BAAB",
-    "title": "Cherche-moi"
-  },
-  {
-    "id": "8ecacceb-51be-84c5-d2e9-2ad07cf2fff4",
-    "ts": "2026-12-25T21:07:54.017Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "c780466f-6d89-9b85-c5cd-0420d8f24e14",
-    "ts": "2026-12-25T21:07:16.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Christine Pilzer",
-    "title": "Cafe creme (1967)"
-  },
-  {
-    "id": "86cea769-2929-8395-1659-2b875263d2e2",
-    "ts": "2026-12-25T21:05:46.314Z",
-    "ch": "attitudefranco",
-    "artists": "Florence K",
-    "title": "Mon joyeux Noel"
-  },
-  {
-    "id": "768c2870-3357-3c6d-3c9a-747f46a3a5a4",
-    "ts": "2026-12-25T21:04:32.275Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Pt. III avec Melvin"
   }
 ]
