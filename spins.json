@@ -1,5 +1,47 @@
 [
   {
+    "id": "8a714a11-03a5-d382-f9ac-1b385e66d51c",
+    "ts": "2026-12-26T01:09:38.515Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Remora"
+  },
+  {
+    "id": "6651861a-4cf2-0c0a-d768-edc3f564d138",
+    "ts": "2026-12-26T01:08:57.702Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "A la television"
+  },
+  {
+    "id": "8ddc58ca-ce68-ff0b-fe6b-b7e69076bc6a",
+    "ts": "2026-12-26T01:08:25.673Z",
+    "ch": "lestubesfranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "ac3f448f-e472-c7ca-343b-b89cbd459387",
+    "ts": "2026-12-26T01:06:28.604Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "ac8627fe-048c-628e-54ab-7460116844ca",
+    "ts": "2026-12-26T01:05:54.168Z",
+    "ch": "influencefranco",
+    "artists": "Francis Bedard",
+    "title": "Comme on veut"
+  },
+  {
+    "id": "8492709a-7854-7c79-0129-d18297e7ce3f",
+    "ts": "2026-12-26T01:05:00.559Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
     "id": "4341262a-f155-85d3-6388-7aee24882aba",
     "ts": "2026-12-26T01:03:23.380Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ced Auger X Buzzy Bwoy",
     "title": "M'man j'lache la run"
-  },
-  {
-    "id": "4e30d047-1d56-8abf-dc93-b78f0f4b761c",
-    "ts": "2026-12-25T06:48:32.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "80696199-ea77-5908-aea2-13221384e5d2",
-    "ts": "2026-12-25T06:46:49.725Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Idiot"
-  },
-  {
-    "id": "57ddda62-03e8-cf73-dc76-f61859ff9200",
-    "ts": "2026-12-25T06:46:24.607Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "2b0f6792-04d0-6ea0-be66-54bf43a8087a",
-    "ts": "2026-12-25T06:44:23.768Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "a58efa71-07a8-058e-b366-73d0e362bac0",
-    "ts": "2026-12-25T06:43:14.793Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "399a9ee3-9605-3faa-2d4e-60cadc466f40",
-    "ts": "2026-12-25T06:43:13.128Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
