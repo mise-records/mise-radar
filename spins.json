@@ -1,5 +1,47 @@
 [
   {
+    "id": "b28be88e-5c2f-0cd8-9f7b-eddadd0e9b7f",
+    "ts": "2026-12-26T10:20:09.512Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "dbf6d85d-2c7d-5961-f99f-39b7e14698a1",
+    "ts": "2026-12-26T10:19:44.641Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Candy"
+  },
+  {
+    "id": "05714900-22fd-a12c-b5c4-0797f6626591",
+    "ts": "2026-12-26T10:18:44.712Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
+    "id": "5403cb43-f467-ef84-d68c-12b0e1b9b024",
+    "ts": "2026-12-26T10:17:29.087Z",
+    "ch": "influencefranco",
+    "artists": "Farfadet",
+    "title": "Post It"
+  },
+  {
+    "id": "40f79bd2-a3e2-c9cc-7b1e-815a1a6f7227",
+    "ts": "2026-12-26T10:16:49.116Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "064ecaa8-0732-d12f-873d-3d397b592bab",
+    "ts": "2026-12-26T10:14:57.100Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "c2959800-1130-8b5e-83a6-5b08cf7a85e0",
     "ts": "2026-12-26T10:13:43.751Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "@siriusxmfranco, @mariemeqc",
     "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "5da22857-0db2-b713-73a5-b3f97a9686fe",
-    "ts": "2026-12-25T15:44:03.850Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "5d3277bd-401b-65a7-71a5-d6e1660525b8",
-    "ts": "2026-12-25T15:43:50.884Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "3e1dfc84-00a1-0b3c-94bf-76929d6fd3b0",
-    "ts": "2026-12-25T15:43:33.076Z",
-    "ch": "attitudefranco",
-    "artists": "Mariko",
-    "title": "Sans virgule sans point"
-  },
-  {
-    "id": "96c2d693-f402-16f1-b831-cb382a4fdb25",
-    "ts": "2026-12-25T15:41:03.196Z",
-    "ch": "influencefranco",
-    "artists": "Jeanick Fournier",
-    "title": "Dans la peau"
-  },
-  {
-    "id": "7f3acd08-539a-8321-92cc-1866950507f0",
-    "ts": "2026-12-25T15:40:37.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "d53ebf6a-7d69-a931-c0fc-f6b6d4552507",
-    "ts": "2026-12-25T15:40:22.367Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Fou fou fou mon minou"
   }
 ]
