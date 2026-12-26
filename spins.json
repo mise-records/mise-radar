@@ -1,5 +1,47 @@
 [
   {
+    "id": "1d55c905-92f5-f562-0825-62f694e7b914",
+    "ts": "2026-12-26T15:38:57.787Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "572e3db8-303b-7278-ad30-30e429d83659",
+    "ts": "2026-12-26T15:38:39.082Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Douce resistance"
+  },
+  {
+    "id": "ea5efde9-e849-cddb-64a3-59381329300d",
+    "ts": "2026-12-26T15:37:26.667Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "50c9dc7b-0c2b-464a-ff30-b4fab2fbdb45",
+    "ts": "2026-12-26T15:35:58.538Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "m'enfuir d'ici"
+  },
+  {
+    "id": "172f36d1-b510-e6b7-f92e-22cf54c474c2",
+    "ts": "2026-12-26T15:35:54.547Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo",
+    "title": "Shewing Gum"
+  },
+  {
+    "id": "4d144fdf-6acb-37df-67da-8d846a8065f0",
+    "ts": "2026-12-26T15:34:15.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "24d575da-e3c8-e28e-4a71-aaffae4cf06f",
     "ts": "2026-12-26T15:32:54.382Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Allo Allo",
     "title": "La Fin du Monde"
-  },
-  {
-    "id": "e3184ffa-be25-ea3c-3462-69a33df2bfc2",
-    "ts": "2026-12-25T20:53:43.525Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "2f8556bb-f8bf-1e1a-874f-c6bacfaf1ab4",
-    "ts": "2026-12-25T20:51:12.661Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "9bf21a6d-7dbb-e5cf-390c-1547fc2ca98e",
-    "ts": "2026-12-25T20:50:59.056Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "716505b8-fe94-6d5d-8a85-348b2799c109",
-    "ts": "2026-12-25T20:50:17.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "8f81cdc0-33ca-b147-6e72-8655154d329c",
-    "ts": "2026-12-25T20:48:43.202Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "1c366a6c-7889-72a6-523d-d73ad9d02311",
-    "ts": "2026-12-25T20:47:56.221Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Freak Show"
   }
 ]
