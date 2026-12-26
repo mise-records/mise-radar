@@ -1,5 +1,40 @@
 [
   {
+    "id": "87c15c41-41c5-0a27-107b-7242eae54f0d",
+    "ts": "2026-12-26T12:23:22.263Z",
+    "ch": "attitudefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
+    "id": "279fcf84-b638-65d6-ff19-362045f5ce5e",
+    "ts": "2026-12-26T12:23:06.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "39243357-1e6b-fa6e-7c31-deaa628e4860",
+    "ts": "2026-12-26T12:21:31.653Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca",
+    "title": "Ranceuse"
+  },
+  {
+    "id": "e86e328d-2b71-ccab-179c-f79e56ae92e4",
+    "ts": "2026-12-26T12:19:20.484Z",
+    "ch": "lestubesfranco",
+    "artists": "Sebastien Lacombe",
+    "title": "Nous serons des milliers"
+  },
+  {
+    "id": "e29bfcc3-9484-8a24-15a7-b5bc1e134b68",
+    "ts": "2026-12-26T12:19:19.413Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
     "id": "beac8fea-6d49-5a5b-07e8-f702fc113eab",
     "ts": "2026-12-26T12:17:55.271Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Andreanne A. Malette",
     "title": "Fou (2017)"
-  },
-  {
-    "id": "7a04313a-aa16-fa6f-2f3a-e3900df63407",
-    "ts": "2026-12-25T17:48:13.584Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "f4019c12-57fd-93d1-eaf1-d36824799251",
-    "ts": "2026-12-25T17:46:51.981Z",
-    "ch": "attitudefranco",
-    "artists": "Sam Sauvage",
-    "title": "La Fin Du Monde"
-  },
-  {
-    "id": "d81df703-77e8-701a-3268-f3665ee6b631",
-    "ts": "2026-12-25T17:46:37.685Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "4bf43b02-f787-2f48-4558-a795680c7d6f",
-    "ts": "2026-12-25T17:44:49.512Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura & Joé Dwèt Filé",
-    "title": "Baddies"
-  },
-  {
-    "id": "102c7ec7-d265-b42f-ea77-582eb670dbc7",
-    "ts": "2026-12-25T17:44:03.544Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
   }
 ]
