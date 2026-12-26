@@ -1,5 +1,47 @@
 [
   {
+    "id": "3afe5e8c-b6af-4512-f348-582dd5fd039b",
+    "ts": "2026-12-26T07:09:10.668Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
+    "id": "ebbb9857-4756-a877-db67-76826b154db5",
+    "ts": "2026-12-26T07:08:58.001Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Dion",
+    "title": "Vraiment"
+  },
+  {
+    "id": "bbd0a2dd-a038-6f42-4d94-145297c6dbcd",
+    "ts": "2026-12-26T07:07:35.198Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
+    "id": "714ca541-29a5-90f3-1af9-97c52121a088",
+    "ts": "2026-12-26T07:05:51.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Johnny Hallyday",
+    "title": "Que je t'aime (1969)"
+  },
+  {
+    "id": "2c29d18c-4469-96cc-f05c-352a5d3faf1e",
+    "ts": "2026-12-26T07:05:51.600Z",
+    "ch": "influencefranco",
+    "artists": "King Melrose",
+    "title": "Ne me laisse pas tomber (2015)"
+  },
+  {
+    "id": "bc6ddf50-676f-ddda-f4d4-77693cc7592e",
+    "ts": "2026-12-26T07:05:43.327Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "J'espère encore que quelque part..."
+  },
+  {
     "id": "1504a951-62bb-9454-17cf-14fd4ed783cf",
     "ts": "2026-12-26T07:03:00.321Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Clay",
     "title": "Magnifique"
-  },
-  {
-    "id": "5d090f60-a3ef-29fc-1467-29adde3ceb18",
-    "ts": "2026-12-25T12:38:49.335Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "a855a81f-486d-bf33-8440-48b58a51772b",
-    "ts": "2026-12-25T12:37:19.678Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "330298bd-be5d-0453-7328-97120712ee82",
-    "ts": "2026-12-25T12:36:54.701Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "8dacfc75-2b01-6648-c3e8-c3528841e61e",
-    "ts": "2026-12-25T12:35:23.941Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Quand revient Noel"
-  },
-  {
-    "id": "db306190-8b2d-061d-a88e-bb6bada5759a",
-    "ts": "2026-12-25T12:35:10.788Z",
-    "ch": "influencefranco",
-    "artists": "Tifloccon",
-    "title": "ti claude"
-  },
-  {
-    "id": "d0875348-7fc9-6daa-9769-77a3460a7cbe",
-    "ts": "2026-12-25T12:34:22.306Z",
-    "ch": "attitudefranco",
-    "artists": "de Melissa Ouimet",
-    "title": "Des souhaits de la part"
   }
 ]
