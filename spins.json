@@ -1,5 +1,26 @@
 [
   {
+    "id": "beac8fea-6d49-5a5b-07e8-f702fc113eab",
+    "ts": "2026-12-26T12:17:55.271Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "2d0b7661-ae24-82aa-2f37-f66cb2fd558a",
+    "ts": "2026-12-26T12:15:35.501Z",
+    "ch": "attitudefranco",
+    "artists": "Will Verreault",
+    "title": "Fais-moi signe"
+  },
+  {
+    "id": "e59bce29-d455-2ba0-1a8f-4c22fc1207f6",
+    "ts": "2026-12-26T12:15:33.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
     "id": "cf8397bd-40ec-8108-e391-a5190494098e",
     "ts": "2026-12-26T12:14:23.235Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Céleste",
     "title": "Oublier encore"
-  },
-  {
-    "id": "4e0514e6-6787-bf50-196f-98991e80cb4f",
-    "ts": "2026-12-25T17:43:09.427Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "273f1fb3-0ee4-739d-4629-66620fd567c0",
-    "ts": "2026-12-25T17:41:20.539Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "dc2cff89-2212-9d26-0409-09c659ff990b",
-    "ts": "2026-12-25T17:41:04.188Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Tout recommence"
   }
 ]
