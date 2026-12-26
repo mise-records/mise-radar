@@ -1,5 +1,33 @@
 [
   {
+    "id": "df083b49-7a63-0f52-62cc-a90c73b5a6c0",
+    "ts": "2026-12-26T02:33:06.660Z",
+    "ch": "influencefranco",
+    "artists": "Yama Laurent",
+    "title": "Premieres impressions"
+  },
+  {
+    "id": "35c2b1ec-75a2-30fa-49dc-4cebadcc99a3",
+    "ts": "2026-12-26T02:31:27.954Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Noel mille feux"
+  },
+  {
+    "id": "6113be9b-9ad5-b2a1-6a94-476777d72d2e",
+    "ts": "2026-12-26T02:31:10.077Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "0b6bb034-bd94-e0b3-1dc4-ce08584e406f",
+    "ts": "2026-12-26T02:30:38.342Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Feeling Good"
+  },
+  {
     "id": "0514d1b0-f8a4-1233-38a9-85345c69960c",
     "ts": "2026-12-26T02:28:31.199Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Patrice Michaud",
     "title": "1977"
-  },
-  {
-    "id": "7cc6eb46-2865-e7ae-2141-6fd5a849968c",
-    "ts": "2026-12-25T08:10:39.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "4cb46ce5-d6ca-a1ca-330c-a814ebdbdc31",
-    "ts": "2026-12-25T08:09:39.695Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "3ff369f1-0e34-f538-7d3b-1dd8cf852975",
-    "ts": "2026-12-25T08:08:43.022Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "e561b712-2fe0-9dba-39ce-d016125795e6",
-    "ts": "2026-12-25T08:06:53.616Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Comme je suis (2000)"
   }
 ]
