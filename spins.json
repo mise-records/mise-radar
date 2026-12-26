@@ -1,5 +1,26 @@
 [
   {
+    "id": "87e7c457-55e1-ad00-462d-f9e19fea3eef",
+    "ts": "2026-12-26T08:21:36.947Z",
+    "ch": "influencefranco",
+    "artists": "Queen Ka",
+    "title": "Ca commence (Poeme de Catherine Cote)"
+  },
+  {
+    "id": "7989c3f9-8fa7-a0fd-ac89-65fcd2103823",
+    "ts": "2026-12-26T08:20:34.587Z",
+    "ch": "attitudefranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "36756e6a-3fef-0e0c-ee20-8c8984ce7e8a",
+    "ts": "2026-12-26T08:19:49.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "e512125f-2b43-bdb7-09f7-6ad3158107bb",
     "ts": "2026-12-26T08:19:34.688Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Helene Barbier",
     "title": "Plastique Couch"
-  },
-  {
-    "id": "eabf4835-ac0a-7dbf-47e8-72a4b9d45bb2",
-    "ts": "2026-12-25T13:49:26.818Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "f1b89de2-4015-283b-0977-aec0dbfb3cfc",
-    "ts": "2026-12-25T13:48:51.971Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "2a168788-ca98-9de2-abbf-8464433cfd9c",
-    "ts": "2026-12-25T13:47:14.389Z",
-    "ch": "attitudefranco",
-    "artists": "Mel et Marie",
-    "title": "J'serai toujours la"
   }
 ]
