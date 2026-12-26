@@ -1,5 +1,47 @@
 [
   {
+    "id": "1957bd3e-91fc-c628-4ae3-a49e2247343c",
+    "ts": "2026-12-26T08:09:40.132Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "9d2be81c-1643-0eac-a6a3-56d414fcb5ed",
+    "ts": "2026-12-26T08:08:38.416Z",
+    "ch": "attitudefranco",
+    "artists": "Amylie",
+    "title": "Les filles (2012)"
+  },
+  {
+    "id": "b5907f3a-a86c-369c-f2d0-2850772f456a",
+    "ts": "2026-12-26T08:08:27.002Z",
+    "ch": "influencefranco",
+    "artists": "Super Plage; Virginie B; Nectar Palace",
+    "title": "Nos Corps"
+  },
+  {
+    "id": "d71f9dbf-4caf-8f16-251e-dcf6ec992ee2",
+    "ts": "2026-12-26T08:07:07.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Lutins",
+    "title": "Je cherche (1967)"
+  },
+  {
+    "id": "986ff033-be1b-8f44-2790-21e7deb6ce2a",
+    "ts": "2026-12-26T08:05:30.522Z",
+    "ch": "attitudefranco",
+    "artists": "Maelydee",
+    "title": "Sanzaru"
+  },
+  {
+    "id": "8df356fa-134c-4bd4-b962-37bf0b09cc00",
+    "ts": "2026-12-26T08:05:13.800Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
     "id": "3f7809fc-59bd-246f-d32d-572c2b12c7aa",
     "ts": "2026-12-26T08:03:05.585Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence St-Martin",
     "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "962f2403-f48d-aa88-875a-a65f8c59e9fa",
-    "ts": "2026-12-25T13:36:34.303Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "2c76d86a-8ad8-70ce-ac45-3d2dd0e173cf",
-    "ts": "2026-12-25T13:36:13.462Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "ce9301ac-a88d-89ce-a3f5-662d9054333b",
-    "ts": "2026-12-25T13:33:48.648Z",
-    "ch": "influencefranco",
-    "artists": "Jnt",
-    "title": "Seul toi"
-  },
-  {
-    "id": "59526977-4a1e-c6ed-fdfd-c376ec9a5cee",
-    "ts": "2026-12-25T13:32:27.385Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "970e5a2c-e7be-7198-72de-4268922e4e83",
-    "ts": "2026-12-25T13:31:47.184Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
-  },
-  {
-    "id": "8776f2df-c611-6a6d-e515-4ea9f7dcbac8",
-    "ts": "2026-12-25T13:31:03.971Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
   }
 ]
