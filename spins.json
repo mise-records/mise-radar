@@ -1,5 +1,26 @@
 [
   {
+    "id": "4fd3d133-7528-0595-9a24-0d506eee8554",
+    "ts": "2026-12-26T19:56:31.712Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
+    "id": "00087b97-3481-5290-661f-9e9d5c029334",
+    "ts": "2026-12-26T19:55:42.502Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "c21827aa-470c-bdf7-b16e-b8665029f04c",
+    "ts": "2026-12-26T19:55:19.602Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
     "id": "6de2d61c-0ee1-49b3-82d6-75c014d5a0a9",
     "ts": "2026-12-26T19:52:54.630Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Élodie Orsei",
     "title": "On va loin"
-  },
-  {
-    "id": "8a714a11-03a5-d382-f9ac-1b385e66d51c",
-    "ts": "2026-12-26T01:09:38.515Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Remora"
-  },
-  {
-    "id": "6651861a-4cf2-0c0a-d768-edc3f564d138",
-    "ts": "2026-12-26T01:08:57.702Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "A la television"
-  },
-  {
-    "id": "8ddc58ca-ce68-ff0b-fe6b-b7e69076bc6a",
-    "ts": "2026-12-26T01:08:25.673Z",
-    "ch": "lestubesfranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
   }
 ]
