@@ -1,5 +1,26 @@
 [
   {
+    "id": "6bb5b7d7-b49d-3d1c-94f1-6ab4511b3872",
+    "ts": "2026-12-26T20:20:33.493Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "768a1343-4bbe-7158-8be2-4ed6eb293d61",
+    "ts": "2026-12-26T20:20:27.275Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "1f79fabc-ce80-e824-58e2-8078620d9558",
+    "ts": "2026-12-26T20:20:08.606Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
     "id": "d54f02f7-6935-421c-f5ab-a5a903f358f9",
     "ts": "2026-12-26T20:16:31.498Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Alex Poulin",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "c8eb51f9-6f2f-8922-7f49-2e682879857e",
-    "ts": "2026-12-26T01:32:42.574Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "7bc196ee-a976-175c-0b34-ceeae0e612a3",
-    "ts": "2026-12-26T01:31:16.971Z",
-    "ch": "influencefranco",
-    "artists": "King Melrose",
-    "title": "Un peu de nous (feat. Zach Chico)"
-  },
-  {
-    "id": "39aa5387-6a96-8930-b5ed-8bd0691ad134",
-    "ts": "2026-12-26T01:30:05.905Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
   }
 ]
