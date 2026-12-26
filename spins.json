@@ -1,5 +1,26 @@
 [
   {
+    "id": "2e0645b7-26ff-def8-f0cb-691ed5052518",
+    "ts": "2026-12-26T11:03:34.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Elle"
+  },
+  {
+    "id": "ea36ff6e-25be-5fd8-fdd3-56af338b9bac",
+    "ts": "2026-12-26T11:03:09.328Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "7c27a756-0047-11f8-2a36-fd8990c9f67a",
+    "ts": "2026-12-26T11:02:04.363Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
     "id": "a16bf136-e3d4-3f9c-6074-1b5f75329b0e",
     "ts": "2026-12-26T11:00:24.569Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Simard",
     "title": "Rêver trop"
-  },
-  {
-    "id": "68829ba0-6e38-84d5-9382-2b702f7d0fcb",
-    "ts": "2026-12-25T16:28:06.683Z",
-    "ch": "lestubesfranco",
-    "artists": "Possession Simple",
-    "title": "Comme un cave (1992)"
-  },
-  {
-    "id": "436bb778-4951-a434-f12d-dbdd08ccb122",
-    "ts": "2026-12-25T16:26:56.753Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Ville et mort blues (1975)"
-  },
-  {
-    "id": "c819397a-53c2-9ab7-f06b-5d2c1d6d6233",
-    "ts": "2026-12-25T16:26:21.021Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
   }
 ]
