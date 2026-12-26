@@ -1,5 +1,26 @@
 [
   {
+    "id": "ad1de966-9f14-9224-7957-d56e9288e018",
+    "ts": "2026-12-26T19:02:46.066Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "c9bb6d76-2e68-8eb2-cc51-e6005e4ea894",
+    "ts": "2026-12-26T19:02:01.537Z",
+    "ch": "influencefranco",
+    "artists": "Nic Boulay",
+    "title": "Un peu plus longtemps (av. Caro Dupont)"
+  },
+  {
+    "id": "17cecbd9-63a8-439f-290a-abe0b46d543f",
+    "ts": "2026-12-26T19:01:25.855Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "2dd34138-e840-acc1-2446-565bd9ed54d8",
     "ts": "2026-12-26T18:59:16.858Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Bun Dem"
-  },
-  {
-    "id": "4e326a8a-23b9-7ffb-9786-2ea394d54a67",
-    "ts": "2026-12-26T00:15:22.172Z",
-    "ch": "attitudefranco",
-    "artists": "Cobra Barbara",
-    "title": "Rien faire"
-  },
-  {
-    "id": "555c35e1-5c89-0eae-1e1c-806f568d48f0",
-    "ts": "2026-12-26T00:14:01.911Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "7708d09e-4db5-9666-15d4-b65eda1d6c13",
-    "ts": "2026-12-26T00:13:59.138Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Pierre",
-    "title": "Les enfants de l'avenir (1970)"
   }
 ]
