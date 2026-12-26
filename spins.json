@@ -1,5 +1,33 @@
 [
   {
+    "id": "3e2be296-bd61-c226-ac43-0f39afb6a505",
+    "ts": "2026-12-26T14:15:22.742Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "5a510e8d-94ef-a3a3-efed-9e43dfff5476",
+    "ts": "2026-12-26T14:12:25.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "a804acdc-8b20-bf87-f094-276a0a4e7814",
+    "ts": "2026-12-26T14:12:13.410Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier",
+    "title": "Ailleurs c'est comme ici (1995)"
+  },
+  {
+    "id": "5dbddfae-d9d2-b2b9-0ff8-9b599b836527",
+    "ts": "2026-12-26T14:12:00.455Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
     "id": "30915d4f-bec7-1f3e-bcb8-deaa5513257b",
     "ts": "2026-12-26T14:09:21.759Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Silo Black",
     "title": "911"
-  },
-  {
-    "id": "6b06b2a6-9c33-1da5-73ad-02e6efa5a662",
-    "ts": "2026-12-25T19:33:32.287Z",
-    "ch": "attitudefranco",
-    "artists": "Nectar Palace",
-    "title": "Lunettes roses"
-  },
-  {
-    "id": "1ca5c39e-a72b-c001-7b96-28f949f3289f",
-    "ts": "2026-12-25T19:32:31.339Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Dede (1993)"
-  },
-  {
-    "id": "b0339395-26bd-b98d-809b-42dbccd60f9f",
-    "ts": "2026-12-25T19:31:52.172Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "4d97d230-7707-c229-dc2e-ff3023a94bfd",
-    "ts": "2026-12-25T19:30:09.121Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
   }
 ]
