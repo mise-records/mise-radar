@@ -1,5 +1,33 @@
 [
   {
+    "id": "49b914e5-8828-4a85-cc49-1c9425f04d8b",
+    "ts": "2026-12-26T06:54:44.407Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "Bla bla bla"
+  },
+  {
+    "id": "dbbaefb1-ef7f-45df-fb8a-651008a90312",
+    "ts": "2026-12-26T06:52:46.731Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Rester dehors"
+  },
+  {
+    "id": "5439dd4f-d9b0-49d3-a24a-cf99f452d83a",
+    "ts": "2026-12-26T06:52:01.515Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "614fc998-ad18-4520-39d1-611e81b61c2f",
+    "ts": "2026-12-26T06:51:14.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "43458aca-437a-e44d-c5ad-8a933d246cba",
     "ts": "2026-12-26T06:49:22.028Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gab Forest",
     "title": "5 Minutes"
-  },
-  {
-    "id": "e0c7d9f1-7a83-cc81-2784-1b3e18468cfd",
-    "ts": "2026-12-25T12:24:16.031Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "2e457582-0477-ef7c-d025-38d7a8908a82",
-    "ts": "2026-12-25T12:23:37.018Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
-  },
-  {
-    "id": "e4fc843b-5ca2-5c23-5fef-fc6f8652a1c1",
-    "ts": "2026-12-25T12:23:06.921Z",
-    "ch": "attitudefranco",
-    "artists": "Naima Frank",
-    "title": "Joue de mon corps (Version acoustique)"
-  },
-  {
-    "id": "63237467-628e-d624-fb4b-694d8b8f457e",
-    "ts": "2026-12-25T12:20:46.267Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
   }
 ]
