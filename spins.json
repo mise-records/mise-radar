@@ -1,5 +1,47 @@
 [
   {
+    "id": "ea15759a-8420-5d14-8ef8-914502804f48",
+    "ts": "2026-12-26T05:44:34.371Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
+    "id": "d1ac8d50-0244-9bcb-a7ef-fdf82c1d1355",
+    "ts": "2026-12-26T05:42:46.940Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "d5b088ad-2038-780a-368a-ce09daf3e75c",
+    "ts": "2026-12-26T05:42:41.235Z",
+    "ch": "attitudefranco",
+    "artists": "Remi Chasse",
+    "title": "Phenomene Pheromonal"
+  },
+  {
+    "id": "8cb21e80-1edd-d726-086e-8d918a08e516",
+    "ts": "2026-12-26T05:41:37.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "f4016fee-dfd0-1854-30c1-c94474e6afb6",
+    "ts": "2026-12-26T05:39:53.419Z",
+    "ch": "attitudefranco",
+    "artists": "Bad Skin",
+    "title": "Vive le Quebec"
+  },
+  {
+    "id": "2a7867c3-8163-8774-5138-84c079151caa",
+    "ts": "2026-12-26T05:39:06.898Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Je suis comme je suis"
+  },
+  {
     "id": "0561ebc8-a1fe-ac49-4b4a-cac5cc134ca9",
     "ts": "2026-12-26T05:38:12.533Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Veronique Sanson",
     "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "6ff4f2bc-e76f-fc5a-a11b-8e791b7714cb",
-    "ts": "2026-12-25T11:18:55.986Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "1fb13506-7885-59ab-03a6-e93a5a38b448",
-    "ts": "2026-12-25T11:18:41.809Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "d5c5c371-53c4-2a46-bf94-acef353f0f76",
-    "ts": "2026-12-25T11:15:45.735Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "545be04d-64a3-0796-ff02-6c4574d73363",
-    "ts": "2026-12-25T11:15:24.073Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Tout nu sur la plage (2006)"
-  },
-  {
-    "id": "359ba377-0a80-6b3f-e0d0-46612c12f7e5",
-    "ts": "2026-12-25T11:15:03.151Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
-  },
-  {
-    "id": "925b33e9-b2a9-f978-63fa-a6d1ca89265b",
-    "ts": "2026-12-25T11:13:19.656Z",
-    "ch": "lestubesfranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
   }
 ]
