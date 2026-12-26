@@ -1,5 +1,26 @@
 [
   {
+    "id": "b257fbc5-00da-e4b1-de1f-e4debcd00d13",
+    "ts": "2026-12-26T05:58:37.613Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "0137f5dc-e44c-588b-1718-a0749ef43e52",
+    "ts": "2026-12-26T05:57:08.520Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vivant·e"
+  },
+  {
+    "id": "ae0aa68c-c483-a722-06b7-75526b408f0f",
+    "ts": "2026-12-26T05:57:05.434Z",
+    "ch": "attitudefranco",
+    "artists": "Teke Teke",
+    "title": "Barbara"
+  },
+  {
     "id": "49c5e67b-bd3d-2393-f858-231b50cd6a8e",
     "ts": "2026-12-26T05:54:34.032Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mahéja",
     "title": "Eau saline"
-  },
-  {
-    "id": "29b762a5-7053-8e24-3471-2230c939c189",
-    "ts": "2026-12-25T11:33:44.238Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee",
-    "title": "H2S (feat. Aldo Guizmo)"
-  },
-  {
-    "id": "1d5845b9-a9ff-d2a7-60d5-664ca2a087de",
-    "ts": "2026-12-25T11:30:59.391Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "8d4b8097-a900-e4ed-a622-660d4645ceb6",
-    "ts": "2026-12-25T11:30:54.068Z",
-    "ch": "attitudefranco",
-    "artists": "Avec pas d'casque",
-    "title": "Cardinal"
   }
 ]
