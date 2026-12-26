@@ -1,5 +1,40 @@
 [
   {
+    "id": "c85923dc-8f82-6f3e-e993-820b0fb5f05b",
+    "ts": "2026-12-26T23:18:04.247Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Cool Surf Bop"
+  },
+  {
+    "id": "083acad9-18f0-3264-73d2-b5e7bcb4c61b",
+    "ts": "2026-12-26T23:18:00.272Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
+    "id": "dd70a6e6-bec2-1ac6-47c9-d313e39d7129",
+    "ts": "2026-12-26T23:15:26.090Z",
+    "ch": "attitudefranco",
+    "artists": "Sophia Bel, Thierry Larose",
+    "title": "Dans les marguerites"
+  },
+  {
+    "id": "a7723dc0-2521-7888-9b93-826166a87422",
+    "ts": "2026-12-26T23:15:24.805Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "fca2eaca-a397-4282-3aac-69089669634f",
+    "ts": "2026-12-26T23:14:16.692Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
     "id": "aec7fad6-7b87-894c-6847-c0fd3b489136",
     "ts": "2026-12-26T23:11:48.178Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "bombe",
     "title": "côté jardin, côté cour"
-  },
-  {
-    "id": "b320c15a-0d4d-3c23-3ee9-72ff68e6784c",
-    "ts": "2026-12-26T04:23:51.796Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "9abdaf9c-0b39-6b9b-09a0-07f3dfd3e61f",
-    "ts": "2026-12-26T04:23:20.129Z",
-    "ch": "influencefranco",
-    "artists": "Poirier",
-    "title": "Rien n'est impossible feat. Sarahmee & FXLR"
-  },
-  {
-    "id": "fe29292c-d0ee-a533-f64c-5954dd4dff31",
-    "ts": "2026-12-26T04:22:54.717Z",
-    "ch": "attitudefranco",
-    "artists": "Lou Lipsker",
-    "title": "Barbie"
-  },
-  {
-    "id": "140c943e-ff61-e56d-4fbf-a7ee92bbd3ac",
-    "ts": "2026-12-26T04:20:30.220Z",
-    "ch": "influencefranco",
-    "artists": "Slim Tony",
-    "title": "SEUL AU MONDE"
-  },
-  {
-    "id": "cfbb6e8a-2b36-928c-8d4b-c02da5ecdca1",
-    "ts": "2026-12-26T04:19:21.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
