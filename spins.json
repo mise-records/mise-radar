@@ -1,5 +1,26 @@
 [
   {
+    "id": "c62f7486-4d6a-8350-ff30-746b39b42240",
+    "ts": "2026-12-26T04:26:35.402Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "b1eca5b1-db60-6585-7c80-98072a39a4ab",
+    "ts": "2026-12-26T04:26:20.143Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "f4e17ce8-67a5-5be2-15b4-de4a1bac6621",
+    "ts": "2026-12-26T04:25:40.314Z",
+    "ch": "attitudefranco",
+    "artists": "bombe",
+    "title": "côté jardin, côté cour"
+  },
+  {
     "id": "b320c15a-0d4d-3c23-3ee9-72ff68e6784c",
     "ts": "2026-12-26T04:23:51.796Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "William Cloutier & Katrine Sansregret",
     "title": "Aide-moi a traverser les fetes"
-  },
-  {
-    "id": "a80f8578-8f24-641e-958c-e3db7cd979aa",
-    "ts": "2026-12-25T10:01:25.477Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
-  },
-  {
-    "id": "17b40edd-6caf-c3c2-b67f-c69a00b41093",
-    "ts": "2026-12-25T10:01:01.729Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "670a80c3-ae62-8998-3e14-15410e766d42",
-    "ts": "2026-12-25T10:00:02.621Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "Broken"
   }
 ]
