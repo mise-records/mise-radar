@@ -1,5 +1,26 @@
 [
   {
+    "id": "3a5650a3-d553-f230-0911-18800a3ccfe0",
+    "ts": "2026-12-26T00:12:53.569Z",
+    "ch": "attitudefranco",
+    "artists": "2Freres",
+    "title": "Carolane"
+  },
+  {
+    "id": "ae1c226b-4930-d90b-16bf-8cc01127fb80",
+    "ts": "2026-12-26T00:11:04.922Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "0dd3491c-e616-56ca-787f-26f9f9ae9d2a",
+    "ts": "2026-12-26T00:10:45.142Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
     "id": "13a90d5c-a320-7450-59ba-9b6d0b54de43",
     "ts": "2026-12-26T00:08:51.414Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Noel dans ton lit"
-  },
-  {
-    "id": "c923dfa0-675e-495b-6791-404908b647dd",
-    "ts": "2026-12-25T05:48:07.674Z",
-    "ch": "attitudefranco",
-    "artists": "Roland Hi Ha Tremblay",
-    "title": "Le temps d'une dinde (1988)"
-  },
-  {
-    "id": "02aaea68-d4c2-2ea0-befa-05d702b37914",
-    "ts": "2026-12-25T05:47:36.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "320e81e3-42de-4caa-0ab4-6ccc55233d8f",
-    "ts": "2026-12-25T05:46:37.340Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
   }
 ]
