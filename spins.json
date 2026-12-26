@@ -1,5 +1,33 @@
 [
   {
+    "id": "e665d8dd-f19d-5c1c-a0f7-aa616a3a5a60",
+    "ts": "2026-12-26T05:08:10.975Z",
+    "ch": "attitudefranco",
+    "artists": "Valery Vaughn",
+    "title": "QUATRE CLOCHES"
+  },
+  {
+    "id": "2398985b-38ec-fe1e-0c1d-94d3f18ef441",
+    "ts": "2026-12-26T05:07:04.655Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "0fa8539b-3fff-148e-1775-61aca3140e63",
+    "ts": "2026-12-26T05:06:19.182Z",
+    "ch": "influencefranco",
+    "artists": "Rau_Ze",
+    "title": "Cinq minutes pile"
+  },
+  {
+    "id": "05da28a0-4d3f-8bff-9898-7c8404d4d406",
+    "ts": "2026-12-26T05:06:17.184Z",
+    "ch": "attitudefranco",
+    "artists": "Les Breastfeeders",
+    "title": "Mini jupe et watusi"
+  },
+  {
     "id": "b2fac2cd-2502-a218-0340-c2f1e48cb52c",
     "ts": "2026-12-26T05:03:36.282Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Renee Claude",
     "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "ae542eab-d230-b689-052d-75f867826ca1",
-    "ts": "2026-12-25T10:45:11.852Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "9572f316-8a19-3f9b-2b3c-7195c907026b",
-    "ts": "2026-12-25T10:43:41.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "d7f7406b-6aee-cb4e-42db-0d5092a646ee",
-    "ts": "2026-12-25T10:41:36.148Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "3e4e46f2-d5b8-8497-1d27-cd7913897340",
-    "ts": "2026-12-25T10:40:12.788Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
   }
 ]
