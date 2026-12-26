@@ -1,5 +1,33 @@
 [
   {
+    "id": "93a2a916-6f1a-11eb-cb00-35fd0e6118f4",
+    "ts": "2026-12-26T13:08:40.795Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "43831eba-12be-901f-6d64-d3440f9727c8",
+    "ts": "2026-12-26T13:08:10.784Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lalonde",
+    "title": "Attention la vie est courte (1970)"
+  },
+  {
+    "id": "f57b2a42-da0b-7971-4495-0b227b646c04",
+    "ts": "2026-12-26T13:07:41.896Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Je chante comme un coyote (1978)"
+  },
+  {
+    "id": "7edbdf3d-a767-8104-a2a5-cf9e7e705048",
+    "ts": "2026-12-26T13:06:27.882Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "eac32be2-2b19-2f20-d5f8-7f1939ac860b",
     "ts": "2026-12-26T13:04:56.163Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sara Dufour",
     "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "16659ef0-0154-82ca-bde5-d0d511e56b54",
-    "ts": "2026-12-25T18:33:11.052Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "29319de1-ea69-d04b-e2c2-b1296a3929af",
-    "ts": "2026-12-25T18:32:42.260Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Six Pieds Sur Terre (1990)"
-  },
-  {
-    "id": "41f6e328-5226-fb6d-614f-3e0b489bd837",
-    "ts": "2026-12-25T18:32:28.087Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Le sentier de neige"
-  },
-  {
-    "id": "dca7c7b1-6853-ce19-70bf-b5dfcda855b4",
-    "ts": "2026-12-25T18:30:21.996Z",
-    "ch": "influencefranco",
-    "artists": "Eva Rosa",
-    "title": "Missile"
   }
 ]
