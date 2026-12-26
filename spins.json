@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d61691a-47a5-8687-2b4d-770f746ddaef",
+    "ts": "2026-12-26T20:24:09.697Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "ce147d4b-9d8e-2d79-74f9-1cae5e26f626",
+    "ts": "2026-12-26T20:23:13.191Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "970a47ce-972e-ecf8-d8e9-1b6593415f3c",
+    "ts": "2026-12-26T20:23:03.163Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
     "id": "6bb5b7d7-b49d-3d1c-94f1-6ab4511b3872",
     "ts": "2026-12-26T20:20:33.493Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stephen Faulkner",
     "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "f0417d17-5e99-d133-954c-c6af34bfd624",
-    "ts": "2026-12-26T01:34:11.025Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "9be14162-35f2-7e9c-54dd-b9dc2c76bbb0",
-    "ts": "2026-12-26T01:33:11.530Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "De trop"
-  },
-  {
-    "id": "3879d208-6a5c-c65c-3c4c-2c31f08ff1b9",
-    "ts": "2026-12-26T01:32:54.182Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
