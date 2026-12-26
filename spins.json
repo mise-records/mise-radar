@@ -1,5 +1,26 @@
 [
   {
+    "id": "cd5e7816-7301-03d6-6935-0e94885a566f",
+    "ts": "2026-12-26T00:32:53.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "1e0e472d-d235-5a6c-8d53-9dafa41e7284",
+    "ts": "2026-12-26T00:32:32.955Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "e9765544-50ac-57c6-a86d-9f560e01e7da",
+    "ts": "2026-12-26T00:32:28.467Z",
+    "ch": "attitudefranco",
+    "artists": "Les Charbonniers de l'Enfer",
+    "title": "La pointe du jour"
+  },
+  {
     "id": "11fd337c-a97e-1d5f-8bbb-d09d3e8b9a69",
     "ts": "2026-12-26T00:29:43.751Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Noel est arrive"
-  },
-  {
-    "id": "07d70540-30dc-e6e8-0a31-870be3a8a267",
-    "ts": "2026-12-25T06:11:47.421Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "48abc1ab-41ca-6784-d684-2ae106afee38",
-    "ts": "2026-12-25T06:09:19.030Z",
-    "ch": "attitudefranco",
-    "artists": "Paul et Paul",
-    "title": "C'est Noel (1980)"
-  },
-  {
-    "id": "953c865a-027e-63ec-92a5-a1261710232e",
-    "ts": "2026-12-25T06:08:04.119Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Place de la République (2011)"
   }
 ]
