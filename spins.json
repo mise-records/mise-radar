@@ -1,5 +1,47 @@
 [
   {
+    "id": "c4fd3ad2-6081-4e36-0adc-ef8fd547c843",
+    "ts": "2026-12-26T04:04:28.400Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "649f0426-a6c9-4d94-c458-3159afb5a497",
+    "ts": "2026-12-26T04:03:15.309Z",
+    "ch": "influencefranco",
+    "artists": "D-Track",
+    "title": "Plus que beaucoup"
+  },
+  {
+    "id": "9c8fe8db-a122-8e9b-2ad6-07a7a1c04b51",
+    "ts": "2026-12-26T04:02:49.956Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "06d96187-7cba-937b-cb91-02f4edd9f0ce",
+    "ts": "2026-12-26T04:00:00.735Z",
+    "ch": "influencefranco",
+    "artists": "Ninho & SativaMusic",
+    "title": "ZODIAC"
+  },
+  {
+    "id": "026c3988-46c0-192f-5de0-970df045678b",
+    "ts": "2026-12-26T03:59:32.932Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Tu trembleras encore"
+  },
+  {
+    "id": "698a29ee-ca95-51b8-942c-c7e03b411a7b",
+    "ts": "2026-12-26T03:58:59.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
     "id": "bc3a1ba6-e1dc-f0e5-cd49-adb2de082bc3",
     "ts": "2026-12-26T03:56:40.473Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zebulon",
     "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "305ef043-fdc0-3f56-b965-7acc73f8f5a6",
-    "ts": "2026-12-25T09:40:38.358Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
-    "title": "Distortions"
-  },
-  {
-    "id": "089d3578-7b73-405e-27d2-66558c761a46",
-    "ts": "2026-12-25T09:39:35.095Z",
-    "ch": "attitudefranco",
-    "artists": "Stephanie Boulay",
-    "title": "La mauvaise question"
-  },
-  {
-    "id": "c9da55da-bbb9-26cd-e2b0-c1718a75fa42",
-    "ts": "2026-12-25T09:38:12.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "ef1ad2c4-d8b0-eca8-ea02-73d5e373fdac",
-    "ts": "2026-12-25T09:37:20.015Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "d84ca5d5-a45e-d8ef-0461-d953f8411159",
-    "ts": "2026-12-25T09:35:12.566Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "0ebaf905-f2d1-dcc4-2f86-04cd7fbc00f3",
-    "ts": "2026-12-25T09:34:04.976Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
