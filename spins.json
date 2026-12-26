@@ -1,5 +1,47 @@
 [
   {
+    "id": "ac99d914-3f6a-98fa-27ca-b9aa6a189dd2",
+    "ts": "2026-12-26T16:18:42.296Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "65e7b92f-3aa5-551c-2259-16cbd4d1bee2",
+    "ts": "2026-12-26T16:18:32.204Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "4efc1b93-9624-03de-5409-862730a86026",
+    "ts": "2026-12-26T16:17:23.676Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "b8546e6e-e873-a565-7005-5bba295b4741",
+    "ts": "2026-12-26T16:14:49.602Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "8ddb0cb2-f7e5-9222-9141-503921d39627",
+    "ts": "2026-12-26T16:14:27.976Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Destin (1995)"
+  },
+  {
+    "id": "095d09f5-800a-d956-ae2f-531c29bf180a",
+    "ts": "2026-12-26T16:14:18.170Z",
+    "ch": "attitudefranco",
+    "artists": "Les Malsains",
+    "title": "Vitamine C"
+  },
+  {
     "id": "8af19b84-e10c-423d-b2f3-2da29486f229",
     "ts": "2026-12-26T16:12:09.095Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Billie du Page",
     "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "049b6675-6c43-4c35-9c78-fb1fee805eb2",
-    "ts": "2026-12-25T21:31:02.589Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
-  },
-  {
-    "id": "aae07969-c761-7e85-552f-60d01e96de80",
-    "ts": "2026-12-25T21:29:10.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "aca82bd9-1cef-df6b-76d5-c66d193b7f4f",
-    "ts": "2026-12-25T21:28:54.219Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "3ca3d446-4586-5bab-2547-8486ddf7e3ea",
-    "ts": "2026-12-25T21:28:35.882Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "6bbbb5b1-a8ac-7088-3e55-95882051e7f5",
-    "ts": "2026-12-25T21:26:04.128Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "eca83b2d-3f79-9c2c-0c11-e8bfa1d1ccac",
-    "ts": "2026-12-25T21:25:39.268Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Continue a danser"
   }
 ]
