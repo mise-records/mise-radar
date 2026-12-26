@@ -1,5 +1,26 @@
 [
   {
+    "id": "ddee2d99-f675-0e1c-7cc4-1631bfa20e03",
+    "ts": "2026-12-26T21:28:45.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
+    "id": "3b666b46-6f47-3e6c-cbfb-3af37e0c9a7f",
+    "ts": "2026-12-26T21:27:16.038Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "05a3c53f-f4a1-bb22-19ca-da32d8e4367b",
+    "ts": "2026-12-26T21:25:57.297Z",
+    "ch": "attitudefranco",
+    "artists": "Birdie Veilleux",
+    "title": "Air Guitar"
+  },
+  {
     "id": "7ed7307f-b8b4-9a4f-38b2-e52b97d93dea",
     "ts": "2026-12-26T21:25:02.972Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nathalie Simard",
     "title": "L'amour a pris son temps"
-  },
-  {
-    "id": "df083b49-7a63-0f52-62cc-a90c73b5a6c0",
-    "ts": "2026-12-26T02:33:06.660Z",
-    "ch": "influencefranco",
-    "artists": "Yama Laurent",
-    "title": "Premieres impressions"
-  },
-  {
-    "id": "35c2b1ec-75a2-30fa-49dc-4cebadcc99a3",
-    "ts": "2026-12-26T02:31:27.954Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Noel mille feux"
-  },
-  {
-    "id": "6113be9b-9ad5-b2a1-6a94-476777d72d2e",
-    "ts": "2026-12-26T02:31:10.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
   }
 ]
