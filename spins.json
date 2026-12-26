@@ -1,5 +1,26 @@
 [
   {
+    "id": "2e1e5d26-15a6-a69d-2dfa-db79a59d932f",
+    "ts": "2026-12-26T19:37:24.398Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "5810df4a-a650-061b-b9e7-8daf18ea3f93",
+    "ts": "2026-12-26T19:35:40.139Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Déry",
+    "title": "Ostie qu'y s'lève tard (2002)"
+  },
+  {
+    "id": "971d4c1b-0f5c-8e24-e5a9-1261cca60ed9",
+    "ts": "2026-12-26T19:35:26.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "544c452c-cb9d-254f-ed2f-fd06e5cf28e1",
     "ts": "2026-12-26T19:34:29.103Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Le blues d'la metropole (ed. remixee) [1975]"
-  },
-  {
-    "id": "9771eca4-faa8-6aad-668f-4f6947cb21b6",
-    "ts": "2026-12-26T00:51:33.338Z",
-    "ch": "influencefranco",
-    "artists": "Soraï",
-    "title": "GRHOE UP"
-  },
-  {
-    "id": "853b3f58-8d10-c3da-152d-05abea9ad311",
-    "ts": "2026-12-26T00:49:16.225Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "ec7455c4-6b29-4419-1911-6261ed408af2",
-    "ts": "2026-12-26T00:47:14.307Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
   }
 ]
