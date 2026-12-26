@@ -1,5 +1,33 @@
 [
   {
+    "id": "2ca41284-4384-5b8e-0dae-239db773ccfd",
+    "ts": "2026-12-26T16:22:42.528Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "d3c2b464-faab-1bc0-f34e-e3b4be33c650",
+    "ts": "2026-12-26T16:22:39.915Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Tes yeux noirs (1985)"
+  },
+  {
+    "id": "f5c465cf-86d6-07a0-e8b5-aa888385f924",
+    "ts": "2026-12-26T16:22:17.995Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "cfd21059-89d2-27d6-5555-0598db487249",
+    "ts": "2026-12-26T16:20:08.772Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
     "id": "ac99d914-3f6a-98fa-27ca-b9aa6a189dd2",
     "ts": "2026-12-26T16:18:42.296Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "AFROKEB"
-  },
-  {
-    "id": "3960fce6-cb2a-8386-0d6b-3a915420f280",
-    "ts": "2026-12-25T21:35:32.007Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "838404fd-c3fa-5c7f-c8e9-c9a8bc428423",
-    "ts": "2026-12-25T21:34:25.294Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "4b0d2585-6a23-81e6-e409-2208991ec83d",
-    "ts": "2026-12-25T21:32:40.594Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Chu un rocker (1977)"
-  },
-  {
-    "id": "fede8a15-23fa-8542-a52a-8148bd3aaf59",
-    "ts": "2026-12-25T21:31:23.039Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
   }
 ]
