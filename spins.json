@@ -1,5 +1,47 @@
 [
   {
+    "id": "a8ec2e2e-686d-b596-aa24-44e70a37d8f2",
+    "ts": "2026-12-26T10:30:02.048Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Elle court (1993)"
+  },
+  {
+    "id": "44a23219-82b5-53f2-a979-d1559181fed0",
+    "ts": "2026-12-26T10:29:16.846Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "697b8875-e7bc-2f49-c6f4-b6d62554b5ca",
+    "ts": "2026-12-26T10:29:11.388Z",
+    "ch": "influencefranco",
+    "artists": "Â.M.IOR",
+    "title": "Mansion"
+  },
+  {
+    "id": "8cf01888-6bf8-99c7-3768-cf4f63c95a43",
+    "ts": "2026-12-26T10:26:53.150Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "63b85630-a827-f7ae-144b-f0731ba09827",
+    "ts": "2026-12-26T10:26:36.908Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Lachance & Emile Bourgeault",
+    "title": "Astronaute (Deluxe)"
+  },
+  {
+    "id": "e53fe6f3-02a7-10bd-26d7-3f03c6ac69b1",
+    "ts": "2026-12-26T10:26:18.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
     "id": "49cd346a-8f05-7745-1c63-29a60827fc6a",
     "ts": "2026-12-26T10:23:22.228Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Oxygene (1982)"
-  },
-  {
-    "id": "39c47195-a670-ca36-a265-2dc4c1fc1505",
-    "ts": "2026-12-25T15:54:15.364Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate"
-  },
-  {
-    "id": "85105522-c008-00c8-9865-7e44fcdc9e01",
-    "ts": "2026-12-25T15:53:08.326Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "8be930e2-5ed5-f6af-a020-c4fca7f316d5",
-    "ts": "2026-12-25T15:51:51.739Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "77f6a07b-1b37-df02-96e0-0539d843e4d0",
-    "ts": "2026-12-25T15:50:17.213Z",
-    "ch": "attitudefranco",
-    "artists": "Geneviève Bilodeau",
-    "title": "La famille"
-  },
-  {
-    "id": "950f4ca1-2073-e4cb-07bd-ea9e5b871ccc",
-    "ts": "2026-12-25T15:49:29.584Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "674056c6-aa37-736b-5a96-0db28b3a464a",
-    "ts": "2026-12-25T15:47:45.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Julie (1993)"
   }
 ]
