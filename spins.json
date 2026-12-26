@@ -1,5 +1,33 @@
 [
   {
+    "id": "54fbcbf5-d6e3-a771-a538-fd0a0d731ee6",
+    "ts": "2026-12-26T23:22:50.038Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Je chante comme un coyote (1978)"
+  },
+  {
+    "id": "f57d9585-7464-e0fe-dffb-e28b34843567",
+    "ts": "2026-12-26T23:22:30.181Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "454bd20e-b556-a756-42b0-982b4d5a448d",
+    "ts": "2026-12-26T23:21:58.948Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "03bd3d11-fa0a-0eb2-1476-880f0a2d06dc",
+    "ts": "2026-12-26T23:20:14.711Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "c85923dc-8f82-6f3e-e993-820b0fb5f05b",
     "ts": "2026-12-26T23:18:04.247Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eman",
     "title": "Bientot"
-  },
-  {
-    "id": "cfb6119f-99c0-2629-93cc-3ba12bdf9df9",
-    "ts": "2026-12-26T04:29:04.097Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Eve Roy",
-    "title": "Golden Bay"
-  },
-  {
-    "id": "c62f7486-4d6a-8350-ff30-746b39b42240",
-    "ts": "2026-12-26T04:26:35.402Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "b1eca5b1-db60-6585-7c80-98072a39a4ab",
-    "ts": "2026-12-26T04:26:20.143Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "f4e17ce8-67a5-5be2-15b4-de4a1bac6621",
-    "ts": "2026-12-26T04:25:40.314Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
   }
 ]
