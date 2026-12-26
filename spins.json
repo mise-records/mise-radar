@@ -1,5 +1,47 @@
 [
   {
+    "id": "8b1385a5-3ed8-b7bc-73d8-5187479a9149",
+    "ts": "2026-12-26T18:40:08.537Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
+    "id": "eeb50a03-757e-3f5b-19ac-bdf9e449fff5",
+    "ts": "2026-12-26T18:39:10.204Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "14b5f287-9d1d-1be3-2b3f-87215788b1cb",
+    "ts": "2026-12-26T18:37:57.073Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "b762f7f9-f606-1148-abf1-e624b6c1d318",
+    "ts": "2026-12-26T18:37:36.189Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Parfaite a l'ecran"
+  },
+  {
+    "id": "acd49c73-7e82-2bd6-3cff-c93ef2f52478",
+    "ts": "2026-12-26T18:34:32.590Z",
+    "ch": "influencefranco",
+    "artists": "Less",
+    "title": "Chaque fois"
+  },
+  {
+    "id": "dbad72dd-7bc9-4758-d493-1377bde19ef6",
+    "ts": "2026-12-26T18:34:28.309Z",
+    "ch": "attitudefranco",
+    "artists": "Météo",
+    "title": "Ta Langue Au Chat"
+  },
+  {
     "id": "4093b9b2-4263-2d52-f518-b0c448438b9c",
     "ts": "2026-12-26T18:33:52.759Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Verite (2003)"
-  },
-  {
-    "id": "7529481e-dbc8-0747-4027-06d23351efba",
-    "ts": "2026-12-25T23:53:58.135Z",
-    "ch": "influencefranco",
-    "artists": "HAWA B",
-    "title": "Je veux rester"
-  },
-  {
-    "id": "1567ebc5-8fc2-659c-280c-792cde4d5a8c",
-    "ts": "2026-12-25T23:53:08.002Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
-  },
-  {
-    "id": "a5243f65-7a65-eecf-d261-9364bcd7b9ef",
-    "ts": "2026-12-25T23:51:13.944Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "5bea32f7-1b4f-cc5e-6d36-24bbb7dfa99f",
-    "ts": "2026-12-25T23:50:30.243Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "14608711-b47b-0a7c-846f-e62ab9ecb965",
-    "ts": "2026-12-25T23:50:24.295Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
-  },
-  {
-    "id": "6799ab9e-dc86-4ecd-02b9-86878c041915",
-    "ts": "2026-12-25T23:48:06.389Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
   }
 ]
