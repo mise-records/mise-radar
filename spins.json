@@ -1,5 +1,33 @@
 [
   {
+    "id": "13c551c0-4922-52ab-290a-65baf2cc5322",
+    "ts": "2026-12-26T10:34:11.227Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "8d5f754a-5ea1-9ae7-b234-068b634d7fcf",
+    "ts": "2026-12-26T10:33:34.943Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Marche seul (1990)"
+  },
+  {
+    "id": "5da70365-d06f-9ac5-db46-a0eff2fb9169",
+    "ts": "2026-12-26T10:32:17.032Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'Arc",
+    "title": "Je ne veux pas"
+  },
+  {
+    "id": "486383d7-247d-ea88-3116-b9c8e2468c66",
+    "ts": "2026-12-26T10:30:57.187Z",
+    "ch": "attitudefranco",
+    "artists": "Rive Nord",
+    "title": "Le pacte"
+  },
+  {
     "id": "a8ec2e2e-686d-b596-aa24-44e70a37d8f2",
     "ts": "2026-12-26T10:30:02.048Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Cash City (1990)"
-  },
-  {
-    "id": "1612a905-f402-a8b7-5d4e-ce6a7b6acd22",
-    "ts": "2026-12-25T15:59:26.274Z",
-    "ch": "influencefranco",
-    "artists": "P'tit Belliveau",
-    "title": "Comfy Ft. Fouki (radio Edit)"
-  },
-  {
-    "id": "1b698f70-f67c-0f6a-9d80-3faf39ad4070",
-    "ts": "2026-12-25T15:56:50.310Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "fbb81640-de53-9439-06fd-51b4700e63d2",
-    "ts": "2026-12-25T15:55:40.593Z",
-    "ch": "influencefranco",
-    "artists": "Jalouse",
-    "title": "Pour eux c'est lui"
-  },
-  {
-    "id": "760f8939-9167-3007-47d3-90c471f2e9f5",
-    "ts": "2026-12-25T15:55:34.326Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
   }
 ]
