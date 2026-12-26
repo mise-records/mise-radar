@@ -1,5 +1,26 @@
 [
   {
+    "id": "0def314b-ea91-a00f-9eb3-d5034c5f157c",
+    "ts": "2026-12-26T15:43:03.103Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "4ff148db-ae82-8fb9-2392-f7a9be4daa87",
+    "ts": "2026-12-26T15:42:23.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "1c8ce74c-a19f-86bc-05fb-ce28e9d3d719",
+    "ts": "2026-12-26T15:41:32.088Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
     "id": "1d55c905-92f5-f562-0825-62f694e7b914",
     "ts": "2026-12-26T15:38:57.787Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pauline Julien",
     "title": "La Manic (1966)"
-  },
-  {
-    "id": "83933dd1-c994-e4d3-e1fe-0f2a30de1799",
-    "ts": "2026-12-25T20:56:10.696Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "ce954a2b-d922-13fd-4482-3556afd7c82e",
-    "ts": "2026-12-25T20:54:01.007Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "8ad8cb1f-b55e-0de3-f204-4a8ef4bcecd9",
-    "ts": "2026-12-25T20:53:48.912Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
   }
 ]
