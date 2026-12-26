@@ -1,5 +1,26 @@
 [
   {
+    "id": "d54f02f7-6935-421c-f5ab-a5a903f358f9",
+    "ts": "2026-12-26T20:16:31.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "45a633cd-0f5a-9701-1490-2cafe22c7898",
+    "ts": "2026-12-26T20:16:30.054Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Feu de paille (2003)"
+  },
+  {
+    "id": "4dee7a5e-c921-5e1b-02b7-e32da61e4899",
+    "ts": "2026-12-26T20:16:29.709Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
     "id": "c38edfc0-9a70-2129-c705-b74c0db272c6",
     "ts": "2026-12-26T20:14:13.465Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamilou",
     "title": "Mrs Worldwide"
-  },
-  {
-    "id": "7dcd6aa7-55fd-9e8f-62e9-79fb4f77f936",
-    "ts": "2026-12-26T01:28:31.785Z",
-    "ch": "influencefranco",
-    "artists": "MJE Cassettes",
-    "title": "Un mirage"
-  },
-  {
-    "id": "9bb35c5e-c432-c530-0f3f-a16fd7ad281d",
-    "ts": "2026-12-26T01:28:06.047Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "J'lache pas (1981)"
-  },
-  {
-    "id": "363dfb74-6e4a-cc22-d8c3-d866cf7209f4",
-    "ts": "2026-12-26T01:26:30.302Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
   }
 ]
