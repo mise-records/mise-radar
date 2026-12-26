@@ -1,5 +1,40 @@
 [
   {
+    "id": "4db14db6-b5bc-66a9-4069-d90472b4e4e1",
+    "ts": "2026-12-26T00:59:42.596Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "3452eb6a-bba9-fd7e-d44d-ab4a6e336a23",
+    "ts": "2026-12-26T00:59:25.856Z",
+    "ch": "attitudefranco",
+    "artists": "d'Emile Bilodeau",
+    "title": "Des souhaits de la part"
+  },
+  {
+    "id": "757ae7df-c199-a9ef-09b3-28757ff4093e",
+    "ts": "2026-12-26T00:57:11.501Z",
+    "ch": "influencefranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
+    "id": "b3916c71-fcd4-8756-0b77-f8b50264e752",
+    "ts": "2026-12-26T00:56:17.101Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "d83c594e-bfb6-41b9-7b39-3027f3bf7626",
+    "ts": "2026-12-26T00:56:16.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
     "id": "15675db2-3aac-2c29-58c9-ef655dc08ca1",
     "ts": "2026-12-26T00:53:47.869Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Anik Jean",
     "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "f1efb5da-5d45-f168-6dbe-77944434ec5a",
-    "ts": "2026-12-25T06:36:59.550Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "6964addd-7737-9749-ae68-2430d3884a1a",
-    "ts": "2026-12-25T06:36:27.882Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "8d4f5151-5cdf-6195-6d6b-e4a18cc5a456",
-    "ts": "2026-12-25T06:34:05.122Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Des fleurs pour Salinger (1990)"
-  },
-  {
-    "id": "1b54fcb5-d0f5-9e15-4b1e-0db0260c98f3",
-    "ts": "2026-12-25T06:33:00.953Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "L’ironie du sort"
-  },
-  {
-    "id": "5b03ce77-53da-871e-933c-f83adf959a11",
-    "ts": "2026-12-25T06:32:58.745Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
   }
 ]
