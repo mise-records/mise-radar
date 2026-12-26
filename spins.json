@@ -1,5 +1,26 @@
 [
   {
+    "id": "cfe2df24-8472-323d-f520-6460042f6d48",
+    "ts": "2026-12-26T06:45:15.810Z",
+    "ch": "influencefranco",
+    "artists": "Georgio & Coeur de Pirate",
+    "title": "Concept flou"
+  },
+  {
+    "id": "9c7fdbd7-2300-bc71-bb25-1c2f8e6746c0",
+    "ts": "2026-12-26T06:45:09.188Z",
+    "ch": "attitudefranco",
+    "artists": "Thrash La Reine",
+    "title": "Derrière Le Masque"
+  },
+  {
+    "id": "ca215cba-2ab3-b0b3-560b-623d56946127",
+    "ts": "2026-12-26T06:44:25.410Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "c8a03d9a-bbb0-bfef-7fad-00525001d7b3",
     "ts": "2026-12-26T06:41:59.673Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Love Me Again"
-  },
-  {
-    "id": "aad2c564-5e4e-c7b2-b643-76c3c2cac81e",
-    "ts": "2026-12-25T12:16:35.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "b9b9d8ca-26e4-15e0-84d0-e439d8d09658",
-    "ts": "2026-12-25T12:14:45.344Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "La lune pleure (1997)"
-  },
-  {
-    "id": "e27eaa73-a325-c7f4-c4aa-d14e300015e2",
-    "ts": "2026-12-25T12:13:36.598Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "On s'aimera toujours"
   }
 ]
