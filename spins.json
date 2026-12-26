@@ -1,5 +1,47 @@
 [
   {
+    "id": "49c5e67b-bd3d-2393-f858-231b50cd6a8e",
+    "ts": "2026-12-26T05:54:34.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "0cdf71cd-5fce-852b-98ce-6575f046a5f5",
+    "ts": "2026-12-26T05:53:34.941Z",
+    "ch": "attitudefranco",
+    "artists": "Hate It Too",
+    "title": "Manquer d'air"
+  },
+  {
+    "id": "7edcb537-9e12-0fa7-19e5-7838fc6c8b98",
+    "ts": "2026-12-26T05:53:04.188Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Baert",
+    "title": "Laisse-moi tranquille"
+  },
+  {
+    "id": "d3a2dba8-7246-bdbf-0e96-937e158a4713",
+    "ts": "2026-12-26T05:51:29.818Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "885a3ea2-21da-ff7b-3717-6ebd66e7a7ab",
+    "ts": "2026-12-26T05:49:52.030Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Fontaine",
+    "title": "Conne (1995)"
+  },
+  {
+    "id": "ab033ed4-430a-2736-29e9-14d042c8c007",
+    "ts": "2026-12-26T05:49:35.256Z",
+    "ch": "influencefranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
     "id": "60850897-b94e-a874-c2de-081e0d80626e",
     "ts": "2026-12-26T05:47:55.808Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Avec pas d'casque",
     "title": "Cardinal"
-  },
-  {
-    "id": "62c0965a-5444-db78-8cd0-5f1c5cc458f1",
-    "ts": "2026-12-25T11:30:52.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "06ed898a-cfbc-5e8b-b876-f3d3a502aa55",
-    "ts": "2026-12-25T11:28:09.366Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "c17e82fd-b85b-7f4d-2368-b63ca7726653",
-    "ts": "2026-12-25T11:27:00.446Z",
-    "ch": "attitudefranco",
-    "artists": "Kris Kinokewin",
-    "title": "Kiapatc"
-  },
-  {
-    "id": "e76c1813-4bef-4cfa-2a5c-de561e53d958",
-    "ts": "2026-12-25T11:26:30.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "b4e288cb-dee6-1b6d-d633-79dc0a6ed8f3",
-    "ts": "2026-12-25T11:25:27.259Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Extraordinaire"
-  },
-  {
-    "id": "bcd8d9b9-a761-7f7b-357f-3e520f033f3e",
-    "ts": "2026-12-25T11:23:26.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
   }
 ]
