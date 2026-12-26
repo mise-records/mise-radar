@@ -1,5 +1,33 @@
 [
   {
+    "id": "9585cbe3-1c5c-0e72-b112-df7200226e8e",
+    "ts": "2026-12-26T01:53:47.429Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "e9f28f81-b4ab-c7ab-b2b2-41864c9e75a8",
+    "ts": "2026-12-26T01:52:18.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "3b3ddcba-0622-e12c-dcd4-5088176b2be7",
+    "ts": "2026-12-26T01:51:34.808Z",
+    "ch": "influencefranco",
+    "artists": "Pascale",
+    "title": "Fou de moi"
+  },
+  {
+    "id": "0a0fb953-8b51-5e2e-ea45-a119169b756d",
+    "ts": "2026-12-26T01:50:25.565Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Couleur peau (Your Next Token Asian Friend)"
+  },
+  {
     "id": "35003d0f-e59b-b0aa-fab6-154da40e70f5",
     "ts": "2026-12-26T01:49:05.669Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naisha Azor",
     "title": "Bye Bye"
-  },
-  {
-    "id": "47d83128-b839-baf7-7bbc-04fe5c166cd0",
-    "ts": "2026-12-25T07:32:08.394Z",
-    "ch": "attitudefranco",
-    "artists": "Mat Vezio",
-    "title": "Caroline"
-  },
-  {
-    "id": "3429c021-c0ba-c057-142f-91783be37f74",
-    "ts": "2026-12-25T07:31:01.842Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "9b38e8dd-89d3-89af-d7c8-93b4bd82476b",
-    "ts": "2026-12-25T07:29:04.947Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "bb5e66eb-291a-5c57-07bd-a6f4493ea114",
-    "ts": "2026-12-25T07:28:58.980Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
   }
 ]
