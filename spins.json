@@ -1,5 +1,26 @@
 [
   {
+    "id": "70dd5130-169b-a037-0f9a-bb1ab76f25c9",
+    "ts": "2026-12-26T09:13:57.809Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "5d32328e-2eeb-bc23-ec20-01a90db6c734",
+    "ts": "2026-12-26T09:13:04.049Z",
+    "ch": "influencefranco",
+    "artists": "Corneille & Vitaa",
+    "title": "Ensemble"
+  },
+  {
+    "id": "1aa1cf1a-08a1-71bd-0cd9-02ec5a9f8c89",
+    "ts": "2026-12-26T09:10:05.097Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
     "id": "2f5020d7-00cb-78dc-a325-a2a4085d222e",
     "ts": "2026-12-26T09:09:53.264Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "36550ee7-1d23-8964-05ef-4dd5b054d0fb",
-    "ts": "2026-12-25T14:38:44.732Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "f53c6603-000b-fc45-6ce2-34819a794c00",
-    "ts": "2026-12-25T14:37:41.477Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "f2892604-4e64-5d7a-3ff0-f73f1373b673",
-    "ts": "2026-12-25T14:37:28.641Z",
-    "ch": "attitudefranco",
-    "artists": "Maryse Letarte",
-    "title": "Entre Noel et le jour de l'an"
   }
 ]
