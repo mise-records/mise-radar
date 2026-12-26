@@ -1,5 +1,33 @@
 [
   {
+    "id": "544c452c-cb9d-254f-ed2f-fd06e5cf28e1",
+    "ts": "2026-12-26T19:34:29.103Z",
+    "ch": "influencefranco",
+    "artists": "Jamcrew",
+    "title": "Kraken"
+  },
+  {
+    "id": "9e30ba9a-0b19-0bed-dbc5-7ad9aac032fc",
+    "ts": "2026-12-26T19:32:47.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Rideau (1974)"
+  },
+  {
+    "id": "fc74a6d5-61a6-69f8-bb5c-65c36107b487",
+    "ts": "2026-12-26T19:32:18.915Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
+    "id": "1c178920-2b76-56ef-c7fc-891f6fc4323b",
+    "ts": "2026-12-26T19:31:07.259Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
     "id": "95c3c30c-a904-ac07-877e-2a9e0b0a6c88",
     "ts": "2026-12-26T19:29:55.438Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "7373771a-cb70-509d-b10a-60576055e58f",
-    "ts": "2026-12-26T00:47:07.814Z",
-    "ch": "influencefranco",
-    "artists": "Sheenah Ko",
-    "title": "Ralentir"
-  },
-  {
-    "id": "65484a21-5c1d-3e1e-c2a3-fe5e8feba803",
-    "ts": "2026-12-26T00:45:26.513Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "6e0ae420-b196-8176-a4bc-fd233c00a489",
-    "ts": "2026-12-26T00:44:26.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "a93f39e9-83e9-413c-10ea-2ee44179eb56",
-    "ts": "2026-12-26T00:44:16.717Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
