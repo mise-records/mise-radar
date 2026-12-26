@@ -1,5 +1,40 @@
 [
   {
+    "id": "38a159a4-ace9-7d06-317e-574504d8a097",
+    "ts": "2026-12-26T03:42:24.724Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Insulaire"
+  },
+  {
+    "id": "81b5ef6c-3e8e-217c-705f-c8dbe422d968",
+    "ts": "2026-12-26T03:42:20.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "dcf45670-555a-24e2-fafc-533e6b0ea00c",
+    "ts": "2026-12-26T03:42:07.407Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
+    "id": "fe01bdb3-834e-8f3e-2acd-93f657d907e8",
+    "ts": "2026-12-26T03:39:32.702Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "68db1002-c374-4b8b-df1e-ba4804c928b5",
+    "ts": "2026-12-26T03:38:56.542Z",
+    "ch": "attitudefranco",
+    "artists": "Matt Moln",
+    "title": "Tragique deces d'une ame sensible"
+  },
+  {
     "id": "fe6a6f88-111b-d7a4-32ba-67bbda2e38e0",
     "ts": "2026-12-26T03:37:12.387Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Florence K",
     "title": "Mon joyeux Noel"
-  },
-  {
-    "id": "c74c38cf-e988-6691-36dd-6685aeb5b467",
-    "ts": "2026-12-25T09:16:59.077Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "9052d18c-02ff-a5e2-5f35-7b4ff860b13d",
-    "ts": "2026-12-25T09:15:36.754Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Le Pere Noel c't'un quebecois"
-  },
-  {
-    "id": "73683603-5a62-5945-f8e0-ede1e45ebe65",
-    "ts": "2026-12-25T09:14:31.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "beff1d00-d528-2306-21f7-c63142ed877c",
-    "ts": "2026-12-25T09:12:54.748Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "69ed8c82-d029-3e0f-bf58-e31e47655c95",
-    "ts": "2026-12-25T09:11:17.702Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
   }
 ]
