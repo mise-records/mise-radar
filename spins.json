@@ -1,5 +1,33 @@
 [
   {
+    "id": "02c15a0b-ae5e-eb58-7560-bc8f9ac73d0d",
+    "ts": "2026-12-26T11:58:05.567Z",
+    "ch": "influencefranco",
+    "artists": "Dope.Gng",
+    "title": "Soleil (feat. LaF)"
+  },
+  {
+    "id": "a2248d7f-ef65-13b1-94c5-8929a65eda40",
+    "ts": "2026-12-26T11:56:51.116Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "3082be76-049a-f297-460a-9223cf3a725a",
+    "ts": "2026-12-26T11:56:43.114Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Aube",
+    "title": "Ma Casquette (1966)"
+  },
+  {
+    "id": "c14b3b61-33ec-7a72-ca70-b41d58000b90",
+    "ts": "2026-12-26T11:55:51.289Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "559e639c-078b-090c-e2bb-78a8b9302c38",
     "ts": "2026-12-26T11:53:51.788Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "b179d690-0dab-b927-cc44-f8c0c4d9dc21",
-    "ts": "2026-12-25T17:23:22.205Z",
-    "ch": "attitudefranco",
-    "artists": "Luan Larobina",
-    "title": "Voz de mi vida"
-  },
-  {
-    "id": "88c7b1df-5724-4861-815a-648a52f5d40e",
-    "ts": "2026-12-25T17:23:11.249Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "9d29c4a5-e800-2d39-c8da-8349424fa7a2",
-    "ts": "2026-12-25T17:22:12.380Z",
-    "ch": "influencefranco",
-    "artists": "Nikki Yanofsky",
-    "title": "Big Mouth (version Française)"
-  },
-  {
-    "id": "3cab43d4-8054-48d4-ae8b-4eac84a82979",
-    "ts": "2026-12-25T17:19:49.863Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
   }
 ]
