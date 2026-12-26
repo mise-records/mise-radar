@@ -1,5 +1,26 @@
 [
   {
+    "id": "b90f0c9b-095e-6df9-f585-8ab455750b6f",
+    "ts": "2026-12-26T05:00:09.158Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Qc History X"
+  },
+  {
+    "id": "0b31a3a1-eddb-d8ae-0517-5ed734d73b2e",
+    "ts": "2026-12-26T05:00:03.524Z",
+    "ch": "attitudefranco",
+    "artists": "Guillaume Leclerc",
+    "title": "Neuf point cinq"
+  },
+  {
+    "id": "f339cb8e-0b09-aaaa-d121-0f464a0c1f92",
+    "ts": "2026-12-26T04:59:14.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
     "id": "bf025461-d4b5-889b-67cf-36ead1da4ec2",
     "ts": "2026-12-26T04:57:29.517Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "A.Roy, T. Larose, L-A. Cassidy",
     "title": "Le Roy, La Rose Et Lou[p]"
-  },
-  {
-    "id": "892bd15b-ee78-d554-fb83-cc2a8ef75ccb",
-    "ts": "2026-12-25T10:34:31.813Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "fbb27e4a-c393-9498-9509-68c005b569b8",
-    "ts": "2026-12-25T10:32:43.884Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "fb38b8f2-aa93-e599-5d73-0472743a03b4",
-    "ts": "2026-12-25T10:32:02.027Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
   }
 ]
