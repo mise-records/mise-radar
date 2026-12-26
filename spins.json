@@ -1,5 +1,26 @@
 [
   {
+    "id": "fe6a6f88-111b-d7a4-32ba-67bbda2e38e0",
+    "ts": "2026-12-26T03:37:12.387Z",
+    "ch": "influencefranco",
+    "artists": "Manu Militari",
+    "title": "Nouvelle vague"
+  },
+  {
+    "id": "b5a1f421-2005-698d-3679-9be0e91b3f92",
+    "ts": "2026-12-26T03:36:21.708Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "68cba17b-6761-5fc6-b006-ca17fab53e61",
+    "ts": "2026-12-26T03:35:47.416Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
     "id": "618e8363-26af-ddaf-ac22-8ed5b1ccafde",
     "ts": "2026-12-26T03:34:03.454Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fanny Bloom",
     "title": "Danse (2014)"
-  },
-  {
-    "id": "9cf8ad80-c4d9-7b20-cdef-9e6f9a0e9531",
-    "ts": "2026-12-25T09:10:48.118Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
-  },
-  {
-    "id": "bbc0d50f-a403-a8f4-c468-65aa101638be",
-    "ts": "2026-12-25T09:10:41.778Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "e7e16a5d-43e9-5048-4a6c-e5cd08b4bfb9",
-    "ts": "2026-12-25T09:08:20.461Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
   }
 ]
