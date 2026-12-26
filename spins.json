@@ -1,5 +1,26 @@
 [
   {
+    "id": "f20644e7-a135-143c-7e87-e5274f781f8f",
+    "ts": "2026-12-26T06:28:15.110Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Le scarabée (1996)"
+  },
+  {
+    "id": "d730f916-bcf3-b05b-baf7-414b0fe33790",
+    "ts": "2026-12-26T06:26:37.426Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
+    "id": "a3847a3c-bfdd-5f46-6577-94bb22bc571b",
+    "ts": "2026-12-26T06:25:36.683Z",
+    "ch": "attitudefranco",
+    "artists": "Feu Toute!",
+    "title": "Cours"
+  },
+  {
     "id": "f6179e23-f4f9-0d79-488e-e8d61101cf07",
     "ts": "2026-12-26T06:24:27.926Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "d'Alex Poulin",
     "title": "Des souhaits de la part"
-  },
-  {
-    "id": "c3024797-53c0-0ed2-bc33-45c56f43c2bd",
-    "ts": "2026-12-25T12:00:38.102Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Il neige (feat. Marc Papillon)"
-  },
-  {
-    "id": "06f807b3-2490-9d04-fc0e-b472efbd712e",
-    "ts": "2026-12-25T11:59:47.000Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "d424b58b-bcfa-4c8f-d383-b5d52fa4d32a",
-    "ts": "2026-12-25T11:57:28.346Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
   }
 ]
