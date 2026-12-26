@@ -1,5 +1,40 @@
 [
   {
+    "id": "8234461c-2911-a02e-2380-865d558c8d81",
+    "ts": "2026-12-26T05:32:30.785Z",
+    "ch": "attitudefranco",
+    "artists": "Slater & Fils",
+    "title": "Watatatow"
+  },
+  {
+    "id": "1f662c31-b473-5fc7-97f9-111e164d5b87",
+    "ts": "2026-12-26T05:32:14.112Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "e6534fab-ba59-c3c9-ffb6-8b404ea804f1",
+    "ts": "2026-12-26T05:32:13.884Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
+    "id": "df97ae9c-8a64-c6ab-0eca-eecc18d5006b",
+    "ts": "2026-12-26T05:29:20.531Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Bamboula (2012)"
+  },
+  {
+    "id": "1c230a45-8772-a63a-4a0e-bbea178b48f6",
+    "ts": "2026-12-26T05:29:14.848Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
     "id": "98a3c490-6a4f-df84-b54f-0655f4262fe6",
     "ts": "2026-12-26T05:27:03.288Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gnino",
     "title": "7/7"
-  },
-  {
-    "id": "01056078-ad58-573e-879f-e436afec208c",
-    "ts": "2026-12-25T11:07:48.544Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeine",
-    "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "3290beee-d913-eb07-0ee0-398d3c29e587",
-    "ts": "2026-12-25T11:07:06.224Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
-  },
-  {
-    "id": "38e6ac25-2c7c-20da-4f40-6e7f3cf2072e",
-    "ts": "2026-12-25T11:05:04.961Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "846c73b4-7f6d-e1c5-eb45-45c625a73b40",
-    "ts": "2026-12-25T11:04:01.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "59159016-81c9-a593-7fea-5b3218eac623",
-    "ts": "2026-12-25T11:03:48.578Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
   }
 ]
