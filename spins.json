@@ -1,5 +1,26 @@
 [
   {
+    "id": "0bc47094-f3c6-c90e-8585-79c4300d890e",
+    "ts": "2026-12-26T18:13:06.402Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Delpech",
+    "title": "Pour un flirt (1971)"
+  },
+  {
+    "id": "e3cf410c-6ab8-671e-43e3-cb13ac59b1f6",
+    "ts": "2026-12-26T18:11:24.306Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "373f9619-f802-96cc-162a-b18f44805b4a",
+    "ts": "2026-12-26T18:10:43.460Z",
+    "ch": "attitudefranco",
+    "artists": "Minuit Phosphene",
+    "title": "Reveille-moi"
+  },
+  {
     "id": "96db58bb-dc8a-04f5-03ea-18190421ca06",
     "ts": "2026-12-26T18:10:08.055Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kamilou",
     "title": "Mrs Worldwide"
-  },
-  {
-    "id": "1459a7dd-7791-127a-e3de-76e6f259821a",
-    "ts": "2026-12-25T23:28:55.376Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "78574ced-8162-8d4f-b649-940c746e11ef",
-    "ts": "2026-12-25T23:27:45.914Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "0a1e8af1-532f-0ed8-f036-e3c7d2f4ae31",
-    "ts": "2026-12-25T23:26:06.094Z",
-    "ch": "attitudefranco",
-    "artists": "Roch Voisine",
-    "title": "Darlin' (1990)"
   }
 ]
