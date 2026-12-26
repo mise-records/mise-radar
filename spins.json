@@ -1,5 +1,26 @@
 [
   {
+    "id": "91bec8cf-5df1-ba9a-dcc3-dd5496c1006b",
+    "ts": "2026-12-26T11:17:58.533Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "667989a9-5fcb-d568-cf61-4eeb03eae275",
+    "ts": "2026-12-26T11:17:06.963Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "5b41510d-2822-15de-abb3-6a45717b2ba3",
+    "ts": "2026-12-26T11:16:30.126Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres Petra",
+    "title": "Mes Chums De Boys"
+  },
+  {
     "id": "b2fe93e4-1701-3dca-7624-5995d6030fab",
     "ts": "2026-12-26T11:14:12.417Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rouge Pompier",
     "title": "Jouets"
-  },
-  {
-    "id": "8ce1e3d3-5640-b444-e094-36852d758dbd",
-    "ts": "2026-12-25T16:41:50.231Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "b2eb7a52-f253-99ca-47ed-af7ad33bf0c0",
-    "ts": "2026-12-25T16:41:24.165Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "5d903be3-8ce1-39e9-f9a8-4504ed9b1866",
-    "ts": "2026-12-25T16:40:56.424Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel dans la tete"
   }
 ]
