@@ -1,5 +1,47 @@
 [
   {
+    "id": "a16bf136-e3d4-3f9c-6074-1b5f75329b0e",
+    "ts": "2026-12-26T11:00:24.569Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "534cd0bd-2137-532e-0ac1-dee5973008ae",
+    "ts": "2026-12-26T11:00:07.603Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant XLV (1974)"
+  },
+  {
+    "id": "e5c9a0db-dbc3-5d38-f977-b5cf0a4e943a",
+    "ts": "2026-12-26T10:59:12.401Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "89e78e69-c4c6-3d98-d58f-5f68c2acd765",
+    "ts": "2026-12-26T10:57:12.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "0aebb10f-dfb5-7108-0127-cfcde26ba117",
+    "ts": "2026-12-26T10:56:56.329Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Jouets"
+  },
+  {
+    "id": "abfc0ac1-6dff-e48a-5f66-aa22f0bc27f7",
+    "ts": "2026-12-26T10:55:50.454Z",
+    "ch": "influencefranco",
+    "artists": "Noem",
+    "title": "SANS TOi"
+  },
+  {
     "id": "7f2ea44e-a4a8-da0c-6496-a74cac31939c",
     "ts": "2026-12-26T10:53:21.476Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille, Aya Nakamura, Trinix",
     "title": "Avec classe"
-  },
-  {
-    "id": "085679ec-035e-184c-b66b-94b85ab92db6",
-    "ts": "2026-12-25T16:24:06.318Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "adef1f44-d025-488c-7457-c7d95fce0412",
-    "ts": "2026-12-25T16:23:44.968Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Soeurs"
-  },
-  {
-    "id": "26f1e647-8f3d-c6b8-f457-f9d308dea5ee",
-    "ts": "2026-12-25T16:23:05.526Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "7f95f1f9-b81e-8051-4879-d7b94c09b068",
-    "ts": "2026-12-25T16:20:41.443Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
-  },
-  {
-    "id": "2bad9998-cc49-f25a-8271-34f2a40cea3d",
-    "ts": "2026-12-25T16:20:30.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Coma",
-    "title": "Une araignee au plafond (1996)"
-  },
-  {
-    "id": "d476196a-22ff-6339-2b31-0fb95c112ef0",
-    "ts": "2026-12-25T16:19:27.415Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
   }
 ]
