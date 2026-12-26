@@ -1,5 +1,47 @@
 [
   {
+    "id": "6714434a-56ba-aaed-5fb7-aa9fe6d9d885",
+    "ts": "2026-12-26T06:04:17.955Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "edb3d363-ffa6-226f-a466-f469ac7a3e80",
+    "ts": "2026-12-26T06:03:09.331Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "8b5f2be8-6482-7fd3-6050-e145f5fad6a3",
+    "ts": "2026-12-26T06:02:15.628Z",
+    "ch": "attitudefranco",
+    "artists": "Ska Sound System",
+    "title": "Pure Laine"
+  },
+  {
+    "id": "65824a99-180a-5bd6-ec4c-385d23784a5e",
+    "ts": "2026-12-26T06:01:10.820Z",
+    "ch": "lestubesfranco",
+    "artists": "Annie Philippe",
+    "title": "Pour la gloire"
+  },
+  {
+    "id": "6a9781c4-13b1-9a23-bb6d-057f11c82a9c",
+    "ts": "2026-12-26T06:00:43.086Z",
+    "ch": "attitudefranco",
+    "artists": "RIPÉ",
+    "title": "J'veux sniffer d'la colle maintenant"
+  },
+  {
+    "id": "184d2594-04f9-a652-4eb1-03e6a136169d",
+    "ts": "2026-12-26T06:00:11.455Z",
+    "ch": "influencefranco",
+    "artists": "Eadse",
+    "title": "Le corbeau"
+  },
+  {
     "id": "b257fbc5-00da-e4b1-de1f-e4debcd00d13",
     "ts": "2026-12-26T05:58:37.613Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "@siriusxmfranco, @mariemeqc",
     "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "6688d720-4b09-7b33-09d3-9355f92d19e4",
-    "ts": "2026-12-25T11:39:32.394Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "23 Decembre (1974)"
-  },
-  {
-    "id": "5f86d832-2e87-98bb-2c62-b15143ff6a3a",
-    "ts": "2026-12-25T11:38:43.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "465e5639-0269-a218-9592-6caae079bce4",
-    "ts": "2026-12-25T11:38:18.971Z",
-    "ch": "attitudefranco",
-    "artists": "d'Emile Bilodeau",
-    "title": "Des souhaits de la part"
-  },
-  {
-    "id": "f4e8fbab-2867-0122-dc39-7225027284ea",
-    "ts": "2026-12-25T11:37:30.768Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "f5a5152b-0aad-6589-bbf3-18067e4f4345",
-    "ts": "2026-12-25T11:34:41.942Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "be043f9f-abec-52cd-0130-f44fc54ec6df",
-    "ts": "2026-12-25T11:34:19.620Z",
-    "ch": "attitudefranco",
-    "artists": "Mahéja",
-    "title": "Eau saline"
   }
 ]
