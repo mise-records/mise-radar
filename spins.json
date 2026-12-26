@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b00a630-b635-1a68-7fd2-e9109d94ef0e",
+    "ts": "2026-12-26T06:58:29.310Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "62cb8361-f84f-4e92-578d-9f2f4dd23773",
+    "ts": "2026-12-26T06:57:40.197Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Danser la nuit"
+  },
+  {
+    "id": "6284ff19-9e96-86cd-fe3e-3ca036dc4034",
+    "ts": "2026-12-26T06:56:22.954Z",
+    "ch": "attitudefranco",
+    "artists": "GrimSkunk",
+    "title": "Les memes idees"
+  },
+  {
+    "id": "f79126c2-f285-bbcc-c476-0cca10975e71",
+    "ts": "2026-12-26T06:55:45.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
     "id": "49b914e5-8828-4a85-cc49-1c9425f04d8b",
     "ts": "2026-12-26T06:54:44.407Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "a423c965-851e-d4d3-cbee-6659963492fc",
-    "ts": "2026-12-25T12:28:27.235Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Limousine"
-  },
-  {
-    "id": "fb0500ea-9884-a9d7-2a10-29e815bebee7",
-    "ts": "2026-12-25T12:26:46.878Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Dans la peau (1989)"
-  },
-  {
-    "id": "b5adb20c-9957-8d5e-a366-de6618bd7f85",
-    "ts": "2026-12-25T12:26:07.426Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "4245c573-5563-e9d7-7256-b427e028f953",
-    "ts": "2026-12-25T12:25:18.529Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Forest",
-    "title": "5 Minutes"
   }
 ]
