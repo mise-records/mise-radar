@@ -1,5 +1,26 @@
 [
   {
+    "id": "b875bf3d-dc9f-5d93-4f44-f281c6775eed",
+    "ts": "2026-12-26T09:23:25.732Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "5568bb38-8f1a-eab5-efe4-b27f0ca72e58",
+    "ts": "2026-12-26T09:21:31.297Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Képinski",
+    "title": "Graal"
+  },
+  {
+    "id": "45fc8523-595a-e631-a356-c39ec8e30d09",
+    "ts": "2026-12-26T09:20:12.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
     "id": "66418f40-3d52-59c4-d669-9ba0b6619dd9",
     "ts": "2026-12-26T09:19:15.189Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "e6a098ba-b2e1-fd63-1376-a876fb3509a3",
-    "ts": "2026-12-25T14:47:30.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "e273d96b-c4e7-b12a-cc0c-0a63ac96fc3d",
-    "ts": "2026-12-25T14:45:18.279Z",
-    "ch": "influencefranco",
-    "artists": "Gnino",
-    "title": "7/7"
-  },
-  {
-    "id": "3b919890-adef-34e9-ebc9-55fc0417bec9",
-    "ts": "2026-12-25T14:45:05.344Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Tout viendra s'effacer"
   }
 ]
