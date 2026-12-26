@@ -1,5 +1,26 @@
 [
   {
+    "id": "a80f1cda-6b1a-0184-178e-cb0c62793b4d",
+    "ts": "2026-12-26T02:22:48.388Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "fb86f79c-08e1-b1e3-e8a6-e3231f42f909",
+    "ts": "2026-12-26T02:21:55.275Z",
+    "ch": "influencefranco",
+    "artists": "Rieau, Ketsmy",
+    "title": "Ansanm"
+  },
+  {
+    "id": "6aa0d13d-b486-9c91-6c8e-cebaf273d58f",
+    "ts": "2026-12-26T02:20:31.287Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Banlieue (2000)"
+  },
+  {
     "id": "afb11f4a-f073-6cff-c299-cca11b39f6f7",
     "ts": "2026-12-26T02:18:53.460Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "@siriusxmfranco, @mariemeqc",
     "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "c608890a-e2c5-a250-040e-0ae35c8356bb",
-    "ts": "2026-12-25T08:02:22.332Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "La Chaise"
-  },
-  {
-    "id": "97813e92-8ba6-d337-5fd3-95c38303619c",
-    "ts": "2026-12-25T08:00:59.064Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "60128749-4516-d50b-f9c3-70477861330c",
-    "ts": "2026-12-25T08:00:01.135Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre, Stella Dupre",
-    "title": "Le plus beau Noel de tous les temps"
   }
 ]
