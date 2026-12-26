@@ -1,5 +1,47 @@
 [
   {
+    "id": "1b07bc4d-26f9-64ee-a5db-3127949a154a",
+    "ts": "2026-12-26T06:33:40.205Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Booster",
+    "title": "Le sergent recruteur/La 153/St-Tite Express"
+  },
+  {
+    "id": "66a81fc9-1f55-c544-44fe-6cfd744d7739",
+    "ts": "2026-12-26T06:33:36.788Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "91ca9b56-3fff-b448-41a7-f76cb30d2c5f",
+    "ts": "2026-12-26T06:33:25.172Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "8baf7205-c6b3-2621-f886-388dd434ccc5",
+    "ts": "2026-12-26T06:32:26.612Z",
+    "ch": "attitudefranco",
+    "artists": "Enfants Sauvages",
+    "title": "Peau"
+  },
+  {
+    "id": "e23a6806-3377-0c3b-9539-f83b47d7ffce",
+    "ts": "2026-12-26T06:30:06.358Z",
+    "ch": "influencefranco",
+    "artists": "Shreez x Peeda x Tizzo",
+    "title": "Pinata"
+  },
+  {
+    "id": "5fb37c56-2d25-859c-22e0-02065c2f7ef6",
+    "ts": "2026-12-26T06:29:38.012Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
     "id": "f20644e7-a135-143c-7e87-e5274f781f8f",
     "ts": "2026-12-26T06:28:15.110Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coco de cuir"
-  },
-  {
-    "id": "51b6dd2c-e57f-1f54-388d-ae388eee855f",
-    "ts": "2026-12-25T12:05:49.746Z",
-    "ch": "influencefranco",
-    "artists": "Plame Okt, Jeycee",
-    "title": "JCOKT"
-  },
-  {
-    "id": "69b5bfcd-576e-b9e1-d26b-8dd5a7f9ce9b",
-    "ts": "2026-12-25T12:05:17.847Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "d5d4a6fa-f93c-11fd-b97a-6fb4f6c4139e",
-    "ts": "2026-12-25T12:04:41.282Z",
-    "ch": "influencefranco",
-    "artists": "@siriusxmfranco, @mariemeqc",
-    "title": "Joyeuses fetes avec Marieme"
-  },
-  {
-    "id": "c85ec319-43f3-bfae-d9d8-824239c6f739",
-    "ts": "2026-12-25T12:03:51.210Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "b4419adb-8775-e9d5-72f6-7429ce55dc43",
-    "ts": "2026-12-25T12:02:32.341Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Marie Noël (1967)"
-  },
-  {
-    "id": "49dfd643-852f-c848-35e9-5d53e1f2d8d9",
-    "ts": "2026-12-25T12:01:16.358Z",
-    "ch": "attitudefranco",
-    "artists": "d'Alex Poulin",
-    "title": "Des souhaits de la part"
   }
 ]
