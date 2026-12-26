@@ -1,5 +1,40 @@
 [
   {
+    "id": "7eeacd46-1911-4094-9e95-f73aedfc8b2f",
+    "ts": "2026-12-26T05:24:36.840Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "La plus belle chanson (1967)"
+  },
+  {
+    "id": "9d526007-78be-b803-d567-15c48255d6ed",
+    "ts": "2026-12-26T05:22:07.065Z",
+    "ch": "attitudefranco",
+    "artists": "Mange La Machine",
+    "title": "Ou ai-je la tete"
+  },
+  {
+    "id": "512bc215-92f5-d73f-8990-5785d6ee68e4",
+    "ts": "2026-12-26T05:21:49.775Z",
+    "ch": "influencefranco",
+    "artists": "Jenny Salgado",
+    "title": "Zafèyayo"
+  },
+  {
+    "id": "3904a91a-22bb-8720-056e-774763ba6b38",
+    "ts": "2026-12-26T05:20:32.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "e7615546-d077-945f-a6e7-69040b69a817",
+    "ts": "2026-12-26T05:19:04.950Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Aureole"
+  },
+  {
     "id": "d3c18449-bf8f-fd3f-0f35-1a3529d4642f",
     "ts": "2026-12-26T05:18:35.713Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Annie Villeneuve",
     "title": "Promenade en traineau"
-  },
-  {
-    "id": "53fee8aa-271c-491b-2ad1-704082122f20",
-    "ts": "2026-12-25T11:00:32.895Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Ouimet",
-    "title": "Noel dans la tete"
-  },
-  {
-    "id": "beaa29b1-d948-895a-34a3-f0930b28aa91",
-    "ts": "2026-12-25T10:58:15.620Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "a1270fab-95b9-f906-36c3-fb2160e0ccfc",
-    "ts": "2026-12-25T10:57:19.120Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "53204c99-e56c-cb96-333e-36ff48614ba9",
-    "ts": "2026-12-25T10:56:09.418Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "32d3ea00-b963-2ea9-5332-3ab3167d95db",
-    "ts": "2026-12-25T10:56:02.690Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
   }
 ]
