@@ -1,5 +1,54 @@
 [
   {
+    "id": "8d069e18-c0cd-8e7d-9cd9-b65cbef73aa1",
+    "ts": "2026-12-26T08:49:31.645Z",
+    "ch": "attitudefranco",
+    "artists": "Les Passagers",
+    "title": "Coca cola"
+  },
+  {
+    "id": "47c557d3-6f9b-4cd2-6040-825c08522712",
+    "ts": "2026-12-26T08:49:25.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
+    "id": "d14a5b83-a535-0518-f3f4-5896b4033907",
+    "ts": "2026-12-26T08:49:09.078Z",
+    "ch": "influencefranco",
+    "artists": "Laurie",
+    "title": "Enfant terrible"
+  },
+  {
+    "id": "bbd18909-49e9-b20c-814d-850e29a369af",
+    "ts": "2026-12-26T08:46:47.201Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "063f27a6-d3dc-3075-264f-7ae2c391c11b",
+    "ts": "2026-12-26T08:45:35.208Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "10a746f1-0e5e-e8aa-f8b6-e876687fff43",
+    "ts": "2026-12-26T08:44:46.353Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "7f160b17-20de-3db3-8c8b-683d53f61d10",
+    "ts": "2026-12-26T08:44:34.992Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
     "id": "28ab30d1-1b5b-7987-f1bc-32d010816d17",
     "ts": "2026-12-26T08:42:07.804Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian & Loco Locass",
     "title": "La paix des braves"
-  },
-  {
-    "id": "1de1971b-8dc2-0991-b85e-244439591f1d",
-    "ts": "2026-12-25T14:15:29.048Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "La legende de Jimmy (1990)"
-  },
-  {
-    "id": "496f4ebe-ef36-c484-1a07-f0fae28fa9c4",
-    "ts": "2026-12-25T14:14:26.945Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "bbef511b-0aa2-db91-d844-c5fc3e888dae",
-    "ts": "2026-12-25T14:11:48.288Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "92a0031d-1e67-3032-67bd-368096bceb6d",
-    "ts": "2026-12-25T14:11:30.699Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "7e86ee46-4812-586b-4173-267352b49c1d",
-    "ts": "2026-12-25T14:10:44.342Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "a85774c5-e47a-2261-c586-6c6a15d4d9a9",
-    "ts": "2026-12-25T14:09:15.960Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Lutins",
-    "title": "Je cherche (1967)"
-  },
-  {
-    "id": "5787b577-1337-ec7d-751a-9c3e2f43b49f",
-    "ts": "2026-12-25T14:08:25.723Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
   }
 ]
