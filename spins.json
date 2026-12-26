@@ -1,5 +1,26 @@
 [
   {
+    "id": "9aafbfc4-e0fe-018f-b472-73a6158c5f42",
+    "ts": "2026-12-26T16:02:56.421Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "c3980e26-af40-8310-51dc-32e5d86d8e6c",
+    "ts": "2026-12-26T16:00:00.676Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "577ec048-f1e4-3c12-0adf-6ee049e0169a",
+    "ts": "2026-12-26T15:59:51.960Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
     "id": "45ab1b21-b12b-a2da-06e1-3c159c7a131b",
     "ts": "2026-12-26T15:59:22.904Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bobby Bazini",
     "title": "Février et le mauve"
-  },
-  {
-    "id": "90d82a32-e652-dd99-f932-5c30dff8d3da",
-    "ts": "2026-12-25T21:13:14.360Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "4a66d517-65f8-609f-9884-c547861864bb",
-    "ts": "2026-12-25T21:12:37.460Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "6ffd5315-2f07-ea88-6beb-634e323cb123",
-    "ts": "2026-12-25T21:11:56.756Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
   }
 ]
