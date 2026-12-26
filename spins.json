@@ -1,5 +1,54 @@
 [
   {
+    "id": "c5d3113f-e709-56b7-0dae-33cb472d6010",
+    "ts": "2026-12-26T01:39:32.539Z",
+    "ch": "attitudefranco",
+    "artists": "Bon enfant",
+    "title": "Magie"
+  },
+  {
+    "id": "e2eb494d-7e9c-e9d4-7f97-9d222b1fa13d",
+    "ts": "2026-12-26T01:38:44.872Z",
+    "ch": "influencefranco",
+    "artists": "Christa Maria",
+    "title": "Le Cri"
+  },
+  {
+    "id": "8909648b-b292-3894-2f5f-3074aa8ce254",
+    "ts": "2026-12-26T01:38:14.178Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "21aca3b0-86f8-dab7-90ce-ae2303d34af7",
+    "ts": "2026-12-26T01:36:54.082Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lépine",
+    "title": "Silence"
+  },
+  {
+    "id": "b876cfbf-f4a9-ea93-54e5-30c73bddd1b6",
+    "ts": "2026-12-26T01:36:23.224Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Quitte ou double"
+  },
+  {
+    "id": "7ffd9cd4-0384-e47e-3cac-652121d8c07d",
+    "ts": "2026-12-26T01:35:45.179Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "f0417d17-5e99-d133-954c-c6af34bfd624",
+    "ts": "2026-12-26T01:34:11.025Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Marie Noël (1967)"
+  },
+  {
     "id": "9be14162-35f2-7e9c-54dd-b9dc2c76bbb0",
     "ts": "2026-12-26T01:33:11.530Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Amene pas ta gang (1975)"
-  },
-  {
-    "id": "cfdb2c5c-276f-cc1d-9aff-e0c0ab9c5fee",
-    "ts": "2026-12-25T07:20:53.569Z",
-    "ch": "attitudefranco",
-    "artists": "Sally Folk",
-    "title": "Je serai sage pour Noel (2024)"
-  },
-  {
-    "id": "9bb6e34e-d03e-058f-09b7-440a06002b49",
-    "ts": "2026-12-25T07:19:31.367Z",
-    "ch": "influencefranco",
-    "artists": "La Baltringue",
-    "title": "Dansent"
-  },
-  {
-    "id": "8391f6ed-4d7d-13db-b90b-8d88b621ed4f",
-    "ts": "2026-12-25T07:18:20.013Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "637be87a-5dd2-5fe3-0556-c201e23764e6",
-    "ts": "2026-12-25T07:16:44.880Z",
-    "ch": "attitudefranco",
-    "artists": "Caelin Rivers",
-    "title": "si j'avais les mots"
-  },
-  {
-    "id": "646afea7-c709-0542-0347-b4d90c14493e",
-    "ts": "2026-12-25T07:15:47.577Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "Gaye"
-  },
-  {
-    "id": "412e17e1-9fbb-f083-cfa2-8eb31c9b0ce1",
-    "ts": "2026-12-25T07:15:06.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Bon yeu (1995)"
-  },
-  {
-    "id": "bf37dbf5-5ed0-3572-7e34-c48f5d7de982",
-    "ts": "2026-12-25T07:14:05.891Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "L'amour au temps de la fin des temps"
   }
 ]
