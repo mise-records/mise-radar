@@ -1,5 +1,40 @@
 [
   {
+    "id": "6bca21a9-fc85-d952-5e07-c19a203389d3",
+    "ts": "2026-12-26T11:48:34.507Z",
+    "ch": "attitudefranco",
+    "artists": "Meloire",
+    "title": "L'amour des autres"
+  },
+  {
+    "id": "e0338c3b-e605-121c-d35d-f1ba15c8a571",
+    "ts": "2026-12-26T11:47:29.542Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "16c928af-b45d-75e1-2cab-b7c13d297b36",
+    "ts": "2026-12-26T11:47:20.830Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "a394e194-57da-c9de-3cd8-c33a8187be5f",
+    "ts": "2026-12-26T11:45:46.816Z",
+    "ch": "attitudefranco",
+    "artists": "Atémi",
+    "title": "Le monarque"
+  },
+  {
+    "id": "bfd9c875-f8df-ceeb-9dcd-e6eb33cd8e9a",
+    "ts": "2026-12-26T11:45:28.450Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
     "id": "fcd02658-61b8-eedf-8bc5-f9db9af401e5",
     "ts": "2026-12-26T11:44:29.567Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Capitaine Revolte",
     "title": "J'ai oublie"
-  },
-  {
-    "id": "3177ed5e-7708-dd90-a83b-491ab06f0ad0",
-    "ts": "2026-12-25T17:14:03.320Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "8215d907-c02e-851a-2949-e490c376e8ea",
-    "ts": "2026-12-25T17:13:09.426Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Stéphanie"
-  },
-  {
-    "id": "545fe25c-5027-455f-1232-c8f16bc15349",
-    "ts": "2026-12-25T17:11:08.546Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Recommence"
-  },
-  {
-    "id": "d3956e5d-cfc2-bbba-b199-54432829b3df",
-    "ts": "2026-12-25T17:11:03.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "ceffcf79-aa4c-711d-dfe0-b8ea1e239932",
-    "ts": "2026-12-25T17:08:14.369Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
   }
 ]
