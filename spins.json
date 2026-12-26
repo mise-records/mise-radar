@@ -1,5 +1,47 @@
 [
   {
+    "id": "11fd337c-a97e-1d5f-8bbb-d09d3e8b9a69",
+    "ts": "2026-12-26T00:29:43.751Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Bientot ce sera Noel"
+  },
+  {
+    "id": "23c335ea-f99a-cae5-2237-2797421dc2a3",
+    "ts": "2026-12-26T00:29:13.489Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "b1d97996-57d0-36a6-8a97-02efb59c27d3",
+    "ts": "2026-12-26T00:28:48.796Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "70f290e7-c2c5-eb15-f10e-cb3be31caae4",
+    "ts": "2026-12-26T00:26:44.756Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "11h11 (le Chemin Mene Ici)"
+  },
+  {
+    "id": "e1ddf0b2-a3c5-97d8-a6e9-a13affa5c91b",
+    "ts": "2026-12-26T00:25:40.537Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Lose It All"
+  },
+  {
+    "id": "46d4ba69-9d00-1719-67ee-5fd3e617ea47",
+    "ts": "2026-12-26T00:25:07.825Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
     "id": "741479ae-8cb0-5dd2-1c19-813eeb262dad",
     "ts": "2026-12-26T00:22:36.632Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de pirate",
     "title": "Place de la République (2011)"
-  },
-  {
-    "id": "c1af0f6e-365d-7c8e-e0db-f1ac96ea708b",
-    "ts": "2026-12-25T06:07:48.284Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "36b1616b-3ad0-0a1f-b37e-d19998e327fb",
-    "ts": "2026-12-25T06:05:22.840Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Ici on s'ennuie de toi"
-  },
-  {
-    "id": "32a5936a-e474-786d-00f5-39ce3d428b58",
-    "ts": "2026-12-25T06:04:49.569Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "a6f7bf36-2bb7-26b7-23a0-9e5223ca8cde",
-    "ts": "2026-12-25T06:03:39.021Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
-  },
-  {
-    "id": "892d1394-52ea-2721-9bd8-99fa7653143f",
-    "ts": "2026-12-25T06:01:42.654Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "6323a325-1bd8-e0ca-92df-4ed8315f301e",
-    "ts": "2026-12-25T06:01:39.858Z",
-    "ch": "attitudefranco",
-    "artists": "La Bottine Souriante",
-    "title": "Martin de la Chasse-Galerie (1994)"
   }
 ]
