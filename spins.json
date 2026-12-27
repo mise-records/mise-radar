@@ -1,5 +1,26 @@
 [
   {
+    "id": "b3a50623-fb7f-5bcb-7570-c33a5ad43799",
+    "ts": "2026-12-27T01:22:33.224Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Coffee (feat. Dub Silence et Adamo)"
+  },
+  {
+    "id": "9cc303ba-b286-fefd-4a3c-fa233d327285",
+    "ts": "2026-12-27T01:22:02.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
+    "id": "ee71da4b-2f91-016a-1c2b-b2a0cd28946d",
+    "ts": "2026-12-27T01:21:25.221Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Si tu savais (2012)"
+  },
+  {
     "id": "e1250b1a-21e4-8864-784d-417d3e0e5183",
     "ts": "2026-12-27T01:19:36.060Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Feu Toute!",
     "title": "Cours"
-  },
-  {
-    "id": "f6179e23-f4f9-0d79-488e-e8d61101cf07",
-    "ts": "2026-12-26T06:24:27.926Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Les Amants (1993)"
-  },
-  {
-    "id": "ff2160cf-a42b-c705-c7a4-cf9bc366332c",
-    "ts": "2026-12-26T06:23:46.890Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "72dc112a-ccc1-f57f-663e-ebaafaf73680",
-    "ts": "2026-12-26T06:21:22.324Z",
-    "ch": "attitudefranco",
-    "artists": "Les Psycho Riders",
-    "title": "L'exil (2007)"
   }
 ]
