@@ -1,5 +1,54 @@
 [
   {
+    "id": "08a6a1ee-f429-4c99-3aca-7a948593d5cf",
+    "ts": "2026-12-27T02:00:00.767Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Dufresne",
+    "title": "pauvre pomme"
+  },
+  {
+    "id": "c76a64fe-6f92-f1e2-e994-b17c05a2a9c1",
+    "ts": "2026-12-27T01:58:25.620Z",
+    "ch": "influencefranco",
+    "artists": "Dryone",
+    "title": "Comment te dire"
+  },
+  {
+    "id": "b328f37c-c481-ad52-2638-71249404b77c",
+    "ts": "2026-12-27T01:58:20.040Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "8de23a6a-53ad-567b-e9b4-c2a44d355b33",
+    "ts": "2026-12-27T01:57:24.294Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Si oui ou non"
+  },
+  {
+    "id": "2c646f0a-be2d-92e9-b55d-083321084f0f",
+    "ts": "2026-12-27T01:55:21.764Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "a6b4a142-a58a-10f1-7e23-d18943020946",
+    "ts": "2026-12-27T01:54:56.137Z",
+    "ch": "influencefranco",
+    "artists": "Kanda Gang feat. ANAIS., Papi Jay, ANJXLXE, Corneille",
+    "title": "100 raccourcis"
+  },
+  {
+    "id": "75e86fc2-f743-176f-6113-a47af3a1c244",
+    "ts": "2026-12-27T01:54:26.400Z",
+    "ch": "attitudefranco",
+    "artists": "Rita Rita",
+    "title": "Je suis down (1993)"
+  },
+  {
     "id": "fcab8d1e-9772-c575-1e34-1f270847b5a4",
     "ts": "2026-12-27T01:52:45.733Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Carla Chanelle",
     "title": "Lilas"
-  },
-  {
-    "id": "2f499d27-a1e4-9660-fa72-a8a9a9dbe411",
-    "ts": "2026-12-26T07:02:45.026Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
-  },
-  {
-    "id": "141fa685-b571-e925-1447-c70fd7fbeef3",
-    "ts": "2026-12-26T07:02:29.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "532d59c7-0aa5-7d8e-1adf-9827476d4980",
-    "ts": "2026-12-26T06:59:55.765Z",
-    "ch": "attitudefranco",
-    "artists": "Lagora",
-    "title": "Entropie"
-  },
-  {
-    "id": "e30f42d7-fbf9-7f85-4b87-a5b184182f90",
-    "ts": "2026-12-26T06:59:50.150Z",
-    "ch": "influencefranco",
-    "artists": "Calamine",
-    "title": "Backlash"
-  },
-  {
-    "id": "0b00a630-b635-1a68-7fd2-e9109d94ef0e",
-    "ts": "2026-12-26T06:58:29.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Gaston Mandeville",
-    "title": "Le vieux du bas-du-fleuve (1980)"
-  },
-  {
-    "id": "62cb8361-f84f-4e92-578d-9f2f4dd23773",
-    "ts": "2026-12-26T06:57:40.197Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Danser la nuit"
-  },
-  {
-    "id": "6284ff19-9e96-86cd-fe3e-3ca036dc4034",
-    "ts": "2026-12-26T06:56:22.954Z",
-    "ch": "attitudefranco",
-    "artists": "GrimSkunk",
-    "title": "Les memes idees"
   }
 ]
