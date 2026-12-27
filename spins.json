@@ -1,5 +1,33 @@
 [
   {
+    "id": "dcf5e97e-a372-6c8c-2f22-4de45ab6e6bd",
+    "ts": "2026-12-27T11:52:43.805Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "c5fd7188-e2de-6eb2-c0d5-8ede632c9b42",
+    "ts": "2026-12-27T11:51:50.848Z",
+    "ch": "influencefranco",
+    "artists": "Félix Collin & Lilou Morin",
+    "title": "Un Nouveau Chemin"
+  },
+  {
+    "id": "a255135b-0c95-13a3-5439-7948eae03da0",
+    "ts": "2026-12-27T11:51:22.728Z",
+    "ch": "attitudefranco",
+    "artists": "Cesar Schmidt",
+    "title": "A chaque fois (PROBLEME)"
+  },
+  {
+    "id": "e3faf61a-13d2-b9e6-9a85-41029dfb3552",
+    "ts": "2026-12-27T11:49:24.540Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "Le tour de la terre"
+  },
+  {
     "id": "c1375fab-5d20-ecaa-3e10-22bff811312a",
     "ts": "2026-12-27T11:48:36.988Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "4f8086ae-5cd7-edd9-d96d-e62dc06109df",
-    "ts": "2026-12-26T17:04:03.018Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "822f028b-780a-fc46-b4a6-02677915c4da",
-    "ts": "2026-12-26T17:03:10.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Impoesie (1986)"
-  },
-  {
-    "id": "f2881a92-dec4-5bf5-48dd-91643f4320e9",
-    "ts": "2026-12-26T17:03:08.679Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "4bdcc785-3e00-a1d0-0605-88c118e93c4b",
-    "ts": "2026-12-26T17:00:05.445Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Carpentier",
-    "title": "Rosie"
   }
 ]
