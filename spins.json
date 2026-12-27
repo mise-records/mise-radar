@@ -1,5 +1,40 @@
 [
   {
+    "id": "526520d6-456c-6016-af2e-a96b82b41c63",
+    "ts": "2026-12-27T01:50:23.861Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "c20d45ab-6b44-5983-2710-f631e435dfc6",
+    "ts": "2026-12-27T01:48:07.679Z",
+    "ch": "attitudefranco",
+    "artists": "Mike Paul",
+    "title": "Ilnu Utapelitamun"
+  },
+  {
+    "id": "11eed94b-01ce-504e-590b-8b2f2e07fa4b",
+    "ts": "2026-12-27T01:47:36.664Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Et si"
+  },
+  {
+    "id": "3f610bd9-5df2-a145-d0f3-b1feaaefbaa8",
+    "ts": "2026-12-27T01:46:39.567Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "085fe262-288c-64c8-e80c-a65dadbee897",
+    "ts": "2026-12-27T01:45:24.433Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbe",
+    "title": "Zigzag"
+  },
+  {
     "id": "de803152-8fe8-854b-6e0e-36871220e0db",
     "ts": "2026-12-27T01:44:01.162Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Oktoplut",
     "title": "Rester dehors"
-  },
-  {
-    "id": "5439dd4f-d9b0-49d3-a24a-cf99f452d83a",
-    "ts": "2026-12-26T06:52:01.515Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Extraordinaire"
-  },
-  {
-    "id": "614fc998-ad18-4520-39d1-611e81b61c2f",
-    "ts": "2026-12-26T06:51:14.815Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "43458aca-437a-e44d-c5ad-8a933d246cba",
-    "ts": "2026-12-26T06:49:22.028Z",
-    "ch": "attitudefranco",
-    "artists": "Max Planck",
-    "title": "Son audible"
-  },
-  {
-    "id": "7ff01773-ae48-e7d4-e29d-71bc429cd6ee",
-    "ts": "2026-12-26T06:49:02.755Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
-  },
-  {
-    "id": "9c527a53-8f5e-e056-70d3-e23a75123f95",
-    "ts": "2026-12-26T06:48:07.841Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
