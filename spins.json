@@ -1,5 +1,26 @@
 [
   {
+    "id": "f31808e6-bdc5-d440-21ff-dbf251346634",
+    "ts": "2026-12-27T23:09:17.985Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "187f436d-040d-9a19-24a4-06f58833b375",
+    "ts": "2026-12-27T23:09:14.225Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "a0fbaf27-7784-109d-8a1f-136154f46006",
+    "ts": "2026-12-27T23:08:37.606Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
     "id": "8b7fb1ab-f11b-fe53-3966-a1774472b186",
     "ts": "2026-12-27T23:07:13.885Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chaude Chaleur",
     "title": "Chambre noire"
-  },
-  {
-    "id": "e3c8ee87-8b81-f03f-6f74-6102047b8ebb",
-    "ts": "2026-12-27T04:14:23.686Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "868e3357-9692-c26d-2145-7c0b3494cf0a",
-    "ts": "2026-12-27T04:14:15.974Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Ecoute"
-  },
-  {
-    "id": "1e621856-a636-e6f9-4869-9124aad2e37c",
-    "ts": "2026-12-27T04:12:09.713Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
   }
 ]
