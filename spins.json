@@ -1,5 +1,26 @@
 [
   {
+    "id": "1d67e7d7-4a19-bf74-00cb-8d8edf685396",
+    "ts": "2026-12-27T15:13:39.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "baf05a5c-897e-969f-725d-ae21e9d4c278",
+    "ts": "2026-12-27T15:11:30.216Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Tu choisis comment tu aimes"
+  },
+  {
+    "id": "2e0bceaf-e350-85e6-c881-abe47de109f9",
+    "ts": "2026-12-27T15:10:50.923Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
     "id": "21d6a707-bcbb-b170-5e10-18f971f6b7c0",
     "ts": "2026-12-27T15:09:41.392Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "45a633cd-0f5a-9701-1490-2cafe22c7898",
-    "ts": "2026-12-26T20:16:30.054Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
-  },
-  {
-    "id": "4dee7a5e-c921-5e1b-02b7-e32da61e4899",
-    "ts": "2026-12-26T20:16:29.709Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "c38edfc0-9a70-2129-c705-b74c0db272c6",
-    "ts": "2026-12-26T20:14:13.465Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
   }
 ]
