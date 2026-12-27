@@ -1,5 +1,47 @@
 [
   {
+    "id": "7001c5fc-4fbc-5c1d-ba2e-3f963a2ba507",
+    "ts": "2026-12-27T00:09:52.623Z",
+    "ch": "attitudefranco",
+    "artists": "Paul Cargnello",
+    "title": "200 piastres"
+  },
+  {
+    "id": "109f2cfc-d669-2f5d-73af-ba3e5c09aa53",
+    "ts": "2026-12-27T00:09:02.892Z",
+    "ch": "influencefranco",
+    "artists": "Khaled",
+    "title": "C'est la vie (2012)"
+  },
+  {
+    "id": "13d6cf16-cb56-b54e-3b6e-51af3ab40838",
+    "ts": "2026-12-27T00:07:58.287Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "d8ceb387-723a-6ce5-4674-0ce2a149b30a",
+    "ts": "2026-12-27T00:06:29.710Z",
+    "ch": "influencefranco",
+    "artists": "Jules",
+    "title": "Tout pour plaire (radio edit)"
+  },
+  {
+    "id": "f1a541f1-b966-9056-ccff-bcf53c3ebc06",
+    "ts": "2026-12-27T00:06:25.159Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "257f035b-d281-b40e-328c-79c1f0e45b0e",
+    "ts": "2026-12-27T00:04:20.204Z",
+    "ch": "attitudefranco",
+    "artists": "Laurie",
+    "title": "Going Down (v.f.)"
+  },
+  {
     "id": "864a2f03-a75f-ae69-227c-0f1fee0dc4ed",
     "ts": "2026-12-27T00:03:51.148Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille",
     "title": "Notre annee (ft. Laurence Nerbonne)"
-  },
-  {
-    "id": "54d387e1-2060-74c4-997e-f69ebf86fa09",
-    "ts": "2026-12-26T05:14:07.791Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "30e35b40-d903-d375-08c6-c9f008895754",
-    "ts": "2026-12-26T05:11:39.455Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Runaway"
-  },
-  {
-    "id": "888c1bd5-a655-fe9f-a58e-fce3c3b2a742",
-    "ts": "2026-12-26T05:10:43.943Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "R.B."
-  },
-  {
-    "id": "99a6c233-9dc4-6fab-8dbd-1c84f08ff261",
-    "ts": "2026-12-26T05:10:01.211Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
-  },
-  {
-    "id": "116ed756-730d-dced-0ce4-43ccc7c13933",
-    "ts": "2026-12-26T05:09:06.818Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "e665d8dd-f19d-5c1c-a0f7-aa616a3a5a60",
-    "ts": "2026-12-26T05:08:10.975Z",
-    "ch": "attitudefranco",
-    "artists": "Valery Vaughn",
-    "title": "QUATRE CLOCHES"
   }
 ]
