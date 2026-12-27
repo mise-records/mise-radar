@@ -1,5 +1,33 @@
 [
   {
+    "id": "76d93c11-4719-35c8-fc2e-20eb27206f64",
+    "ts": "2026-12-27T12:13:41.343Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
+    "id": "fc754740-679d-1b86-3d81-c31ba4713c19",
+    "ts": "2026-12-27T12:13:02.186Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Cowgirl (Feat. Mitsou)"
+  },
+  {
+    "id": "ce601bfc-f7dc-c2e7-76d5-6eb3c2e29446",
+    "ts": "2026-12-27T12:11:59.237Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "d07f8608-6956-b630-5680-17bd68308bf4",
+    "ts": "2026-12-27T12:09:35.184Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau & Michael Buble",
+    "title": "Home (V.F.)"
+  },
+  {
     "id": "fe22a477-bb85-5859-f54c-ab8af1e3038d",
     "ts": "2026-12-27T12:09:01.695Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "4c0a20c0-a0d0-5bb3-b65d-3b19bf1c9aa4",
-    "ts": "2026-12-26T17:23:35.068Z",
-    "ch": "influencefranco",
-    "artists": "Stromae, Pomme",
-    "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "6ddfc0f6-08f1-c598-4a6a-353591074058",
-    "ts": "2026-12-26T17:20:01.645Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Bliye Sa"
-  },
-  {
-    "id": "4185edc8-1806-e1f0-831b-609f1c95c832",
-    "ts": "2026-12-26T17:19:47.669Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "a02167c0-3d9a-7738-1b49-58be629a7b16",
-    "ts": "2026-12-26T17:19:27.042Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
   }
 ]
