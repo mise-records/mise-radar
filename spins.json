@@ -1,5 +1,33 @@
 [
   {
+    "id": "75c0f3a2-24b7-05fe-a504-42c418155d8c",
+    "ts": "2026-12-27T16:42:39.042Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "4f74018f-0c58-128d-bc37-842bddb80b6b",
+    "ts": "2026-12-27T16:40:51.925Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "dfd3c0e4-f6e7-82b4-f1d7-d46981d66e88",
+    "ts": "2026-12-27T16:40:40.713Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "7eb9fe09-dde0-7009-23c2-959e7472f5dc",
+    "ts": "2026-12-27T16:40:38.166Z",
+    "ch": "influencefranco",
+    "artists": "Justin Roy",
+    "title": "Ce soir"
+  },
+  {
     "id": "6bec83f1-3d00-e0ce-46ff-fe0f379ef9df",
     "ts": "2026-12-27T16:38:55.596Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "Deliquance (1992)"
-  },
-  {
-    "id": "c7f6a07a-7362-40c8-0c75-3e58bd780915",
-    "ts": "2026-12-26T21:46:58.699Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "f3b8dbf6-27b5-1398-21a3-2642088d1b14",
-    "ts": "2026-12-26T21:44:21.958Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "6848c126-1aff-eaf2-8a3c-3bacb39d5994",
-    "ts": "2026-12-26T21:44:07.963Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Diva"
-  },
-  {
-    "id": "8459fc17-1ada-33e4-8ea0-5dd89debe2ce",
-    "ts": "2026-12-26T21:43:18.573Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
