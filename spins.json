@@ -1,5 +1,26 @@
 [
   {
+    "id": "30b6ded6-568c-a961-99ef-0542470cdf44",
+    "ts": "2026-12-27T06:52:16.217Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Je tire sur la lune"
+  },
+  {
+    "id": "8be81eae-8546-e165-4ae7-34211d393491",
+    "ts": "2026-12-27T06:51:00.816Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "L’amour et c’est tout"
+  },
+  {
+    "id": "f14642b7-1614-e840-c2f7-6ffdeded1882",
+    "ts": "2026-12-27T06:49:58.491Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
     "id": "c215104f-6a2a-6e81-89da-2c817c5c3572",
     "ts": "2026-12-27T06:49:02.885Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "db11607c-c641-5bf6-d238-8a9caadfe658",
-    "ts": "2026-12-26T12:02:17.740Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
-  },
-  {
-    "id": "157a7ac2-99e7-92e7-c0c5-ca498ffc8860",
-    "ts": "2026-12-26T12:01:39.619Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "e48ac8f8-ace0-0cc4-039d-10c18a27f079",
-    "ts": "2026-12-26T11:59:03.645Z",
-    "ch": "attitudefranco",
-    "artists": "Leonard Cohen",
-    "title": "The Partisan (1969)"
   }
 ]
