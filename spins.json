@@ -1,5 +1,26 @@
 [
   {
+    "id": "08d62cec-2405-8e1b-a260-c0cf6d107da3",
+    "ts": "2026-12-27T01:12:38.240Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "7ddb4b8d-9772-6b13-9ab0-e54349679d2f",
+    "ts": "2026-12-27T01:10:59.947Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "d260743a-278a-1e52-d61c-5565ab893277",
+    "ts": "2026-12-27T01:10:33.751Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
     "id": "ee80fc1a-ef52-56fb-dbc1-b137d0660c27",
     "ts": "2026-12-27T01:09:39.695Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "ffc33894-3cc0-934a-9a56-78781fe7848d",
-    "ts": "2026-12-26T06:15:20.084Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Les Olympiques"
-  },
-  {
-    "id": "79163bfe-7a5a-291a-4885-090fcc41ea72",
-    "ts": "2026-12-26T06:14:23.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "c9b4a5c5-a493-40d3-55f4-c446c207ab0d",
-    "ts": "2026-12-26T06:12:36.774Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha Schneider",
-    "title": "L'Ocean des Amoureux"
   }
 ]
