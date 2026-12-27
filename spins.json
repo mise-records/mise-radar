@@ -1,5 +1,47 @@
 [
   {
+    "id": "d210ee95-d246-2e93-6c85-d01e9bbc4ce8",
+    "ts": "2026-12-27T19:13:35.868Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
+    "id": "32a7feb5-fc8a-613d-ba0c-a8505ea71a5c",
+    "ts": "2026-12-27T19:12:40.759Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "10ef6d36-7996-d9a6-eff8-b94fd501d6d8",
+    "ts": "2026-12-27T19:12:35.778Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "2c7696d4-e2d8-eaab-2132-f62c807cec72",
+    "ts": "2026-12-27T19:09:53.576Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "e0b1d69c-48b8-2704-4873-329ee9cd3b7d",
+    "ts": "2026-12-27T19:09:32.385Z",
+    "ch": "attitudefranco",
+    "artists": "Les Chiens",
+    "title": "Le blues des lendemains"
+  },
+  {
+    "id": "43a277c0-de99-a93e-cd26-714ed8eb911f",
+    "ts": "2026-12-27T19:09:24.769Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
     "id": "5b299503-9fee-71fc-0d5b-b379e0324fa6",
     "ts": "2026-12-27T19:06:28.693Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Anik Jean",
     "title": "Junkie de toi (2005)"
-  },
-  {
-    "id": "77b6a9b4-e346-cbfd-d77c-a3ceb170fb2a",
-    "ts": "2026-12-27T00:15:17.921Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "2a0ce79a-4b80-9f60-aee4-12b5b1e23078",
-    "ts": "2026-12-27T00:14:33.435Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "bbc66dc2-64d0-b532-1f05-9c92e4cd2aed",
-    "ts": "2026-12-27T00:12:45.393Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "94a18a78-0ab5-d40e-548a-615d154d96b8",
-    "ts": "2026-12-27T00:12:41.699Z",
-    "ch": "attitudefranco",
-    "artists": "Late Night Drives",
-    "title": "11:11"
-  },
-  {
-    "id": "2e1ed84e-2992-8533-1e1a-7b7882160e57",
-    "ts": "2026-12-27T00:11:48.428Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "7001c5fc-4fbc-5c1d-ba2e-3f963a2ba507",
-    "ts": "2026-12-27T00:09:52.623Z",
-    "ch": "attitudefranco",
-    "artists": "Paul Cargnello",
-    "title": "200 piastres"
   }
 ]
