@@ -1,5 +1,12 @@
 [
   {
+    "id": "96d22655-1508-93d7-6684-8329c62d8df4",
+    "ts": "2026-12-27T04:41:07.832Z",
+    "ch": "attitudefranco",
+    "artists": "Bon Enfant",
+    "title": "Porcelaine"
+  },
+  {
     "id": "4d76d73f-e2b6-6d99-a882-97bd019d3b1b",
     "ts": "2026-12-27T04:38:22.101Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "ff9e557b-42ee-407c-a8bb-54746ec0eb8d",
-    "ts": "2026-12-26T09:47:41.010Z",
-    "ch": "attitudefranco",
-    "artists": "Camping Lagon",
-    "title": "Au Pire"
   }
 ]
