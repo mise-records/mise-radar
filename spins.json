@@ -1,5 +1,47 @@
 [
   {
+    "id": "6abf220e-de1e-f7f7-04d7-28afa54a36bb",
+    "ts": "2026-12-27T21:04:11.953Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "7d06c131-0acd-864f-7381-3cd9d9e261fe",
+    "ts": "2026-12-27T21:03:43.502Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "0234dcf2-4466-e482-8813-4fc5ea6787ad",
+    "ts": "2026-12-27T21:02:58.427Z",
+    "ch": "influencefranco",
+    "artists": "Mattia Pironti",
+    "title": "Il N'est Pas Trop Tard"
+  },
+  {
+    "id": "58d9c34c-5acd-4099-4044-f7b87583d644",
+    "ts": "2026-12-27T21:00:57.294Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "194050c0-8e45-5d4d-70ae-558d69be22c3",
+    "ts": "2026-12-27T21:00:32.776Z",
+    "ch": "attitudefranco",
+    "artists": "Bibi Club",
+    "title": "Le Feu"
+  },
+  {
+    "id": "2fc93dad-8db8-7fb2-bbc4-09443e8ca1e1",
+    "ts": "2026-12-27T21:00:26.739Z",
+    "ch": "influencefranco",
+    "artists": "Day Vee",
+    "title": "Mon Univers (Take Me Home)"
+  },
+  {
     "id": "59fb3b33-b9d5-b16c-e137-22d24001dff3",
     "ts": "2026-12-27T20:57:07.476Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Bowie",
     "title": "'Héros' (1977)"
-  },
-  {
-    "id": "2a332a22-aa07-c0ba-c87e-de5fc85f28a4",
-    "ts": "2026-12-27T02:06:43.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "97ad5573-cf52-0127-8a56-66c0dcf63fbd",
-    "ts": "2026-12-27T02:04:32.430Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
-  },
-  {
-    "id": "40e517d3-54c8-4a51-2df3-e0701e829f70",
-    "ts": "2026-12-27T02:03:56.463Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "2f6a5021-665d-123f-d0f4-a5d6b59d94be",
-    "ts": "2026-12-27T02:02:23.740Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "6950c2a7-30c3-f36b-e253-98fa9cb2d99f",
-    "ts": "2026-12-27T02:01:21.640Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "08a6a1ee-f429-4c99-3aca-7a948593d5cf",
-    "ts": "2026-12-27T02:00:00.767Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Dufresne",
-    "title": "pauvre pomme"
   }
 ]
