@@ -1,5 +1,26 @@
 [
   {
+    "id": "5d8f85e2-74b4-3f6a-b917-4e35d20eaed1",
+    "ts": "2026-12-27T23:33:02.278Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
+    "id": "df243fbb-b750-12f5-6798-e3bb039d6e94",
+    "ts": "2026-12-27T23:31:28.286Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "10f7fc12-a697-b3fb-af57-d149aed0fbae",
+    "ts": "2026-12-27T23:30:25.110Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "c57d0cb9-108b-c104-b997-94754a710390",
     "ts": "2026-12-27T23:29:29.183Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "5f7236b5-ff99-dbef-e963-c18c8ec47d60",
-    "ts": "2026-12-27T04:37:48.888Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "dcd43059-d27c-1736-3a1a-294dc43c9d28",
-    "ts": "2026-12-27T04:35:36.155Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Laisser tout derriere"
-  },
-  {
-    "id": "cdb5d69e-da8f-fc85-4b30-e5a575aff1e3",
-    "ts": "2026-12-27T04:35:02.521Z",
-    "ch": "attitudefranco",
-    "artists": "Claudie Letourneau",
-    "title": "La neige tombe"
   }
 ]
