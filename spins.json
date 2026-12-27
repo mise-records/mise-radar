@@ -1,5 +1,40 @@
 [
   {
+    "id": "efc8e704-d98d-530a-777f-70c02ca6d97c",
+    "ts": "2026-12-27T00:29:24.199Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "d29876a4-93a0-4351-a87e-e966a1be336c",
+    "ts": "2026-12-27T00:29:14.479Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Boston"
+  },
+  {
+    "id": "9d62032b-8e39-cff6-8ef2-b6fc49b73fc6",
+    "ts": "2026-12-27T00:27:06.189Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Piaf chanterait du rock (1989)"
+  },
+  {
+    "id": "6056f6c0-5ec6-7a43-9e2b-a4b8c8aa4cd8",
+    "ts": "2026-12-27T00:26:34.242Z",
+    "ch": "attitudefranco",
+    "artists": "Chapeaux Pointus",
+    "title": "Fini"
+  },
+  {
+    "id": "f4db7bb4-957f-56c9-929c-1883e26a514a",
+    "ts": "2026-12-27T00:26:29.254Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
     "id": "702cdee2-ef6e-6eab-4ee5-11a1294615c4",
     "ts": "2026-12-27T00:22:50.373Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "515d04a5-75a2-fa43-c585-3293f1e18a14",
-    "ts": "2026-12-26T05:35:40.695Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "8234461c-2911-a02e-2380-865d558c8d81",
-    "ts": "2026-12-26T05:32:30.785Z",
-    "ch": "attitudefranco",
-    "artists": "Slater & Fils",
-    "title": "Watatatow"
-  },
-  {
-    "id": "1f662c31-b473-5fc7-97f9-111e164d5b87",
-    "ts": "2026-12-26T05:32:14.112Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "e6534fab-ba59-c3c9-ffb6-8b404ea804f1",
-    "ts": "2026-12-26T05:32:13.884Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "df97ae9c-8a64-c6ab-0eca-eecc18d5006b",
-    "ts": "2026-12-26T05:29:20.531Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Bamboula (2012)"
   }
 ]
