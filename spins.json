@@ -1,5 +1,26 @@
 [
   {
+    "id": "49bb0c5f-5c2e-6f2a-5fad-243dd4ffd0e9",
+    "ts": "2026-12-27T09:37:27.577Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "La voix que j'ai (1979)"
+  },
+  {
+    "id": "49aa1dd0-2fbf-1e9d-41fa-7005e58340e3",
+    "ts": "2026-12-27T09:36:45.827Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Ne fais pas ca (1999)"
+  },
+  {
+    "id": "46d0295a-b7f2-716b-aad1-263c226f2ffa",
+    "ts": "2026-12-27T09:35:32.618Z",
+    "ch": "influencefranco",
+    "artists": "Tyler Rich & Marie-Mai",
+    "title": "Thinkin' We're In Love (VF)"
+  },
+  {
     "id": "eb7a10be-c33f-6ae9-7521-dd5d244895cf",
     "ts": "2026-12-27T09:34:10.742Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Offenbach",
     "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "573eec47-6f45-32df-507a-368b67ecef96",
-    "ts": "2026-12-26T14:49:09.323Z",
-    "ch": "influencefranco",
-    "artists": "Racasse, KNLO",
-    "title": "La vie d'reve"
-  },
-  {
-    "id": "c2e30dd7-1d67-c948-5cd5-9861d565dd5f",
-    "ts": "2026-12-26T14:48:30.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "21b373ca-7018-b98c-73b1-a548f304f4d9",
-    "ts": "2026-12-26T14:46:08.908Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin, Lysandre Nadeau",
-    "title": "Qu'est-ce qu'on attend"
   }
 ]
