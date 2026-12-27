@@ -1,5 +1,26 @@
 [
   {
+    "id": "7b2af1be-58b7-1742-db4d-1e6214e4b499",
+    "ts": "2026-12-27T19:17:28.738Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Lendemain"
+  },
+  {
+    "id": "2c2809c6-bb8d-ffc4-cef1-444ead65ae48",
+    "ts": "2026-12-27T19:16:36.879Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "333e8cf2-8c49-78f0-08af-2814c92eae4e",
+    "ts": "2026-12-27T19:16:35.851Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Habite"
+  },
+  {
     "id": "d210ee95-d246-2e93-6c85-d01e9bbc4ce8",
     "ts": "2026-12-27T19:13:35.868Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Litige",
     "title": "Tu dates"
-  },
-  {
-    "id": "17535755-be94-1745-7c1c-bcb2ed6b3843",
-    "ts": "2026-12-27T00:18:28.040Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "c791336c-ee56-9cd8-1640-5840f00ddd8e",
-    "ts": "2026-12-27T00:17:11.572Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "356998e9-6309-e77e-5554-868b877b0dd8",
-    "ts": "2026-12-27T00:15:25.635Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
