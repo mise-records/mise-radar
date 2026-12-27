@@ -1,5 +1,33 @@
 [
   {
+    "id": "dc6481a2-fe02-aef3-08fd-b1462832a874",
+    "ts": "2026-12-27T15:53:31.978Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Ginette (1974)"
+  },
+  {
+    "id": "3b6c58b0-6e10-341a-2997-25efa30f7a8d",
+    "ts": "2026-12-27T15:53:24.730Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "15e28716-7711-2fa9-8a83-5113b99ddc27",
+    "ts": "2026-12-27T15:53:02.144Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "89bfae0f-2e5c-f959-9fa2-7b3152867bb8",
+    "ts": "2026-12-27T15:50:11.656Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
     "id": "27b666e3-9883-6b30-f6bf-ee0b29518180",
     "ts": "2026-12-27T15:49:00.979Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Comment Debord",
     "title": "virer doux"
-  },
-  {
-    "id": "605d8694-3c9b-e9e1-d0e7-9fc5805a9144",
-    "ts": "2026-12-26T20:58:25.185Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "37dc75ab-aab1-3a57-4257-fb5b4cd4b546",
-    "ts": "2026-12-26T20:57:14.577Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "0be8e6f2-02a4-ce2e-8341-e3d9a1d140b7",
-    "ts": "2026-12-26T20:56:14.537Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "dc412e7f-f095-da5c-047b-e4af6afc7f79",
-    "ts": "2026-12-26T20:55:41.828Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
   }
 ]
