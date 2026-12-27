@@ -1,5 +1,26 @@
 [
   {
+    "id": "3eb217c3-916b-0a07-4317-8c1e75ea8bb3",
+    "ts": "2026-12-27T20:17:40.984Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Pookie"
+  },
+  {
+    "id": "f8eb5017-e467-fe15-b92e-9fb6ded0af40",
+    "ts": "2026-12-27T20:17:39.271Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "ea3d3b1b-29ce-1dfb-8412-80caccdb7b64",
+    "ts": "2026-12-27T20:17:01.180Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "bd34d4d9-b132-ef24-5e0a-0eed8f2a2cf7",
     "ts": "2026-12-27T20:14:07.086Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fuso",
     "title": "Coffee (feat. Dub Silence et Adamo)"
-  },
-  {
-    "id": "9cc303ba-b286-fefd-4a3c-fa233d327285",
-    "ts": "2026-12-27T01:22:02.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Je danse dans ma tete (1991)"
-  },
-  {
-    "id": "ee71da4b-2f91-016a-1c2b-b2a0cd28946d",
-    "ts": "2026-12-27T01:21:25.221Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "e1250b1a-21e4-8864-784d-417d3e0e5183",
-    "ts": "2026-12-27T01:19:36.060Z",
-    "ch": "influencefranco",
-    "artists": "Beast & Sans Pression",
-    "title": "Saute"
   }
 ]
