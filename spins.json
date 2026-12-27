@@ -1,5 +1,33 @@
 [
   {
+    "id": "4d76d73f-e2b6-6d99-a882-97bd019d3b1b",
+    "ts": "2026-12-27T04:38:22.101Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "5dc8c7b3-b4d6-89f3-3819-78740949cab8",
+    "ts": "2026-12-27T04:38:15.588Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "5f7236b5-ff99-dbef-e963-c18c8ec47d60",
+    "ts": "2026-12-27T04:37:48.888Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "dcd43059-d27c-1736-3a1a-294dc43c9d28",
+    "ts": "2026-12-27T04:35:36.155Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Laisser tout derriere"
+  },
+  {
     "id": "cdb5d69e-da8f-fc85-4b30-e5a575aff1e3",
     "ts": "2026-12-27T04:35:02.521Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Camping Lagon",
     "title": "Au Pire"
-  },
-  {
-    "id": "aceb5681-5a68-aae4-5d4a-7f8922b1a61f",
-    "ts": "2026-12-26T09:45:57.175Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "ed61c4fa-cfee-c7df-9ccd-355587f60969",
-    "ts": "2026-12-26T09:45:05.486Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Chiens",
-    "title": "L'attaque (2003)"
-  },
-  {
-    "id": "42f60985-6d1e-23c7-69d4-2121eea9ed20",
-    "ts": "2026-12-26T09:45:03.153Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Anthony",
-    "title": "Donne-moi ma chance (1963)"
-  },
-  {
-    "id": "0263fc2a-100d-33e7-7d77-0de5db458326",
-    "ts": "2026-12-26T09:42:46.563Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "Le mauvais temps"
   }
 ]
