@@ -1,5 +1,26 @@
 [
   {
+    "id": "0f479ae5-0768-b44d-edbe-bdd8d12d89d0",
+    "ts": "2026-12-27T06:02:03.191Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Rien pour rien"
+  },
+  {
+    "id": "2a97258e-f888-34e4-45ec-603d068b5172",
+    "ts": "2026-12-27T06:01:59.725Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Camion",
+    "title": "Gros buck"
+  },
+  {
+    "id": "44fb6ca4-f388-8bee-9291-bc7e33b3f377",
+    "ts": "2026-12-27T06:00:27.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "L'amour du jour (2007)"
+  },
+  {
     "id": "6af7720b-c11f-6c00-79e2-64dc8e0daba9",
     "ts": "2026-12-27T05:58:44.259Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francoise Hardy",
     "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "46b7d6c3-fe3a-593e-bd02-91ef707f09d4",
-    "ts": "2026-12-26T11:13:53.573Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Étienne d'aout (2006)"
-  },
-  {
-    "id": "b3444aca-b42f-2947-fced-f71286a92b25",
-    "ts": "2026-12-26T11:10:56.540Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
-  },
-  {
-    "id": "bf459c2a-b448-2d4c-d192-4e546911962e",
-    "ts": "2026-12-26T11:10:38.670Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
