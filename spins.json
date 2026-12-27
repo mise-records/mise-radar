@@ -1,5 +1,33 @@
 [
   {
+    "id": "4d441fce-8a64-0d9f-5510-dd6bba6aa439",
+    "ts": "2026-12-27T13:39:15.252Z",
+    "ch": "influencefranco",
+    "artists": "Veda",
+    "title": "Trop jeune"
+  },
+  {
+    "id": "ea010764-08d4-0965-5ac9-c3ad5815f52f",
+    "ts": "2026-12-27T13:38:01.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Ginette (1974)"
+  },
+  {
+    "id": "0ebb5b33-7b5d-2926-892a-51378aa8f064",
+    "ts": "2026-12-27T13:37:53.742Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "d9c0cdb4-5fce-51a3-34ba-05470125c32f",
+    "ts": "2026-12-27T13:36:03.308Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
     "id": "096b0f31-ed72-df75-dc8a-57053372f3ad",
     "ts": "2026-12-27T13:35:13.880Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Renee Claude",
     "title": "Le monde est fou (1973)"
-  },
-  {
-    "id": "c48aceaf-6506-f706-60da-8388ffe4ec18",
-    "ts": "2026-12-26T18:42:36.386Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "c8cbfa04-8f7d-2946-8195-322990fc734b",
-    "ts": "2026-12-26T18:40:58.067Z",
-    "ch": "influencefranco",
-    "artists": "Charlene",
-    "title": "Fantomes"
-  },
-  {
-    "id": "8b1385a5-3ed8-b7bc-73d8-5187479a9149",
-    "ts": "2026-12-26T18:40:08.537Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "eeb50a03-757e-3f5b-19ac-bdf9e449fff5",
-    "ts": "2026-12-26T18:39:10.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
