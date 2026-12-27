@@ -1,5 +1,33 @@
 [
   {
+    "id": "6af7720b-c11f-6c00-79e2-64dc8e0daba9",
+    "ts": "2026-12-27T05:58:44.259Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "6490249a-9fd6-8ff8-61f1-d238a0854d19",
+    "ts": "2026-12-27T05:57:59.485Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "La marge"
+  },
+  {
+    "id": "8612d7dd-9f81-1243-5f4f-a57663e63dda",
+    "ts": "2026-12-27T05:57:10.254Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Le bateau (1999)"
+  },
+  {
+    "id": "6349e184-9c76-b78d-25b2-5c2bceb61555",
+    "ts": "2026-12-27T05:55:55.285Z",
+    "ch": "attitudefranco",
+    "artists": "Victime",
+    "title": "Voir dans le noir"
+  },
+  {
     "id": "7b5ea930-6daf-5bfc-a0e9-cd5e77d8d776",
     "ts": "2026-12-27T05:54:46.769Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dobacaracol",
     "title": "Etrange (2004)"
-  },
-  {
-    "id": "25c2ddfd-f079-5fec-31af-599a4c936bbf",
-    "ts": "2026-12-26T11:09:54.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
-  },
-  {
-    "id": "d76ceb65-67e2-d1c1-9f84-af5a14870492",
-    "ts": "2026-12-26T11:07:33.687Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "A heure de grande ecoute"
-  },
-  {
-    "id": "e1b60608-a1e3-9584-ce0b-06b79b8e1d18",
-    "ts": "2026-12-26T11:07:20.857Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "b59528f0-4611-961e-c301-ebfd28050409",
-    "ts": "2026-12-26T11:07:06.377Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
