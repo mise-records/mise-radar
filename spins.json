@@ -1,5 +1,47 @@
 [
   {
+    "id": "bc3f5062-97a2-bf51-8a93-35d8aac17184",
+    "ts": "2026-12-27T02:43:33.341Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "0ea378fe-c744-98d9-bedb-88865e099468",
+    "ts": "2026-12-27T02:42:59.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "e2cc97eb-cbcd-0545-0f20-014f0ef885a1",
+    "ts": "2026-12-27T02:41:43.197Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "f56c8596-be21-49d2-4781-0e2b66b7e88f",
+    "ts": "2026-12-27T02:40:26.296Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "3a50ca37-f461-5f57-3837-b7d1f2d9215b",
+    "ts": "2026-12-27T02:40:16.466Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "45a8adbc-105d-152f-28e2-3dbec0f455ad",
+    "ts": "2026-12-27T02:39:00.990Z",
+    "ch": "influencefranco",
+    "artists": "PETiTOM",
+    "title": "Où aller"
+  },
+  {
     "id": "6b28d33a-0395-996a-5213-094968008697",
     "ts": "2026-12-27T02:37:21.871Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "c289f837-381d-b9df-f64e-f7fcb84ca400",
-    "ts": "2026-12-26T07:44:31.416Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "a9418572-2373-57dc-cc96-310c0535264b",
-    "ts": "2026-12-26T07:43:20.517Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Cote passager (feat. Souldia)"
-  },
-  {
-    "id": "623f7b43-1175-4fcd-a4d2-bd9eb2ece4d7",
-    "ts": "2026-12-26T07:41:51.129Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "20c0f925-d4ff-7f48-b869-911f27478c7e",
-    "ts": "2026-12-26T07:41:41.929Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "0eb08bfd-8a92-14d0-4161-9e6b47307bd3",
-    "ts": "2026-12-26T07:39:07.573Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
-  },
-  {
-    "id": "51abc895-4cc7-9dd2-0f96-df7f1f6290db",
-    "ts": "2026-12-26T07:39:06.021Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
   }
 ]
