@@ -1,5 +1,26 @@
 [
   {
+    "id": "77becc98-b171-574f-111a-3b2ae9ce95f2",
+    "ts": "2026-12-27T12:37:42.437Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "eb58a518-3db9-271f-879d-960468e349cb",
+    "ts": "2026-12-27T12:37:28.354Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "cf9da802-8fcc-a763-cffb-a222e9eac04b",
+    "ts": "2026-12-27T12:37:22.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
     "id": "ecbc9a76-3b53-20aa-f8ea-caec4d68067e",
     "ts": "2026-12-27T12:34:57.767Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Billie du Page",
     "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "1ddb20e3-9073-3941-a852-5541969bd82a",
-    "ts": "2026-12-26T17:44:26.371Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "854048f4-6815-1970-bff3-05bdda3f13af",
-    "ts": "2026-12-26T17:43:09.911Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "La fin d'une époque"
-  },
-  {
-    "id": "62f8cee8-eb88-f1cb-2f19-5bc0a803bf66",
-    "ts": "2026-12-26T17:42:47.051Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
   }
 ]
