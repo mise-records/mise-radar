@@ -1,5 +1,33 @@
 [
   {
+    "id": "5c613fa9-2313-48a2-378b-c8705b76f9d1",
+    "ts": "2026-12-27T22:33:24.905Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Zach Chico",
+    "title": "Ou on dansait autrefois"
+  },
+  {
+    "id": "bb82eaf6-0b6f-b176-a8e5-8def61c00e4a",
+    "ts": "2026-12-27T22:31:13.077Z",
+    "ch": "influencefranco",
+    "artists": "Nikolas Anka",
+    "title": "Plus loin"
+  },
+  {
+    "id": "bdd73e4b-5b16-a4d1-2447-e31ed1064971",
+    "ts": "2026-12-27T22:31:03.423Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
+    "id": "cc4e6e25-8ae8-48e8-b65e-d8b249bfddd4",
+    "ts": "2026-12-27T22:31:02.445Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
     "id": "b943bbd2-a129-9313-f297-a1a1851317c9",
     "ts": "2026-12-27T22:28:41.675Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Zaz",
     "title": "De couleurs vives"
-  },
-  {
-    "id": "26902654-5618-b91f-5ab3-03877fb50ea8",
-    "ts": "2026-12-27T03:35:52.453Z",
-    "ch": "attitudefranco",
-    "artists": "La Sécurite",
-    "title": "Nah Nah"
-  },
-  {
-    "id": "419c5e16-6828-e1d2-2bf4-badbf414801e",
-    "ts": "2026-12-27T03:34:18.413Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "L'amour enterre vivant"
-  },
-  {
-    "id": "7a1fd603-136c-0cba-7510-38119564a5d4",
-    "ts": "2026-12-27T03:32:03.503Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "80f99bd1-76bb-9d4b-7fca-1871ab1fd4bc",
-    "ts": "2026-12-27T03:31:19.765Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Fantaisie Militaire"
   }
 ]
