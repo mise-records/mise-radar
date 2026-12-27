@@ -1,5 +1,26 @@
 [
   {
+    "id": "c1e501af-2703-17d7-8160-3b3653c1d7c8",
+    "ts": "2026-12-27T07:13:35.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "00732747-72aa-3a40-6329-10af302d5ec6",
+    "ts": "2026-12-27T07:11:56.031Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Francois"
+  },
+  {
+    "id": "fae67a43-68ab-6a29-782a-106032b566b4",
+    "ts": "2026-12-27T07:11:34.523Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "C'est rendu F.U. (2000)"
+  },
+  {
     "id": "ccf967b2-5c18-cada-dfa5-33af9be53b2b",
     "ts": "2026-12-27T07:09:33.036Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme & Souldia",
     "title": "Bruler les ponts"
-  },
-  {
-    "id": "87c15c41-41c5-0a27-107b-7242eae54f0d",
-    "ts": "2026-12-26T12:23:22.263Z",
-    "ch": "attitudefranco",
-    "artists": "Jenny Salgado",
-    "title": "Artiste"
-  },
-  {
-    "id": "279fcf84-b638-65d6-ff19-362045f5ce5e",
-    "ts": "2026-12-26T12:23:06.135Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "39243357-1e6b-fa6e-7c31-deaa628e4860",
-    "ts": "2026-12-26T12:21:31.653Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca",
-    "title": "Ranceuse"
   }
 ]
