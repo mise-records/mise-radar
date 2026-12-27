@@ -1,5 +1,33 @@
 [
   {
+    "id": "d6b0c7e4-92ae-0553-c621-6536c3cbabe9",
+    "ts": "2026-12-27T17:14:06.542Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
+    "id": "7d216625-0301-fd66-5b8a-309fcc3cda06",
+    "ts": "2026-12-27T17:11:27.908Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
+  },
+  {
+    "id": "722eddf0-fb4f-f713-e741-4429036e09be",
+    "ts": "2026-12-27T17:11:25.195Z",
+    "ch": "attitudefranco",
+    "artists": "Bobo Ono",
+    "title": "Hollywood"
+  },
+  {
+    "id": "0535267a-27bf-f0b6-1a44-0e9ce9210541",
+    "ts": "2026-12-27T17:10:31.131Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
     "id": "4b870bd2-03c8-2a21-1739-2e39cebbd7db",
     "ts": "2026-12-27T17:07:54.467Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ruffneck",
     "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "89da881f-42ac-ec45-24a1-0ec29aedae61",
-    "ts": "2026-12-26T22:16:42.079Z",
-    "ch": "attitudefranco",
-    "artists": "Visrei",
-    "title": "A demi-croise"
-  },
-  {
-    "id": "b6d81225-3358-1d22-3103-cad6e0b9fdfc",
-    "ts": "2026-12-26T22:16:15.352Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "2478ab97-8b0f-c9b8-da4d-76bb9989fb81",
-    "ts": "2026-12-26T22:14:15.183Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "11ae291f-33f8-32fd-c1bf-ec9e4abbbe39",
-    "ts": "2026-12-26T22:13:01.107Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
   }
 ]
