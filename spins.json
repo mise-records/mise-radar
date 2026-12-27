@@ -1,5 +1,26 @@
 [
   {
+    "id": "63d7253b-3a90-0e13-465e-cced8ceae9c5",
+    "ts": "2026-12-27T17:42:20.023Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vaslaw"
+  },
+  {
+    "id": "270279b0-48ca-738c-0a2b-cb9bf97e00ad",
+    "ts": "2026-12-27T17:41:59.781Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "d21a8519-45bb-f58b-7ba3-4a4c31738d86",
+    "ts": "2026-12-27T17:40:28.583Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Domino"
+  },
+  {
     "id": "f06dce6a-8c63-36dc-b214-55905b6bbc9f",
     "ts": "2026-12-27T17:38:16.330Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "59b9c925-0d1f-69c1-2445-6711c42b87f8",
-    "ts": "2026-12-26T22:44:09.252Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "cb554c2d-d83c-f2ae-f544-5682c377c9ab",
-    "ts": "2026-12-26T22:42:13.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "b96cb94c-9705-ddf3-99fe-4e9648665531",
-    "ts": "2026-12-26T22:41:16.038Z",
-    "ch": "influencefranco",
-    "artists": "Serena Wu",
-    "title": "Détruit (Hate U Now)"
   }
 ]
