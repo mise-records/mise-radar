@@ -1,5 +1,33 @@
 [
   {
+    "id": "5d21e1a0-a743-1465-6ae3-30c4bb31f196",
+    "ts": "2026-12-27T19:34:45.012Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "d6212e91-e8ae-7eb3-36ec-ef5a5d1ae964",
+    "ts": "2026-12-27T19:31:50.375Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Lunettes roses"
+  },
+  {
+    "id": "0af341ab-b906-d807-7867-4bb19c5dc5a5",
+    "ts": "2026-12-27T19:31:40.207Z",
+    "ch": "influencefranco",
+    "artists": "Narcisse",
+    "title": "Icare"
+  },
+  {
+    "id": "4b5e2a61-3242-a3a3-592a-b5b367e49b5b",
+    "ts": "2026-12-27T19:30:41.310Z",
+    "ch": "lestubesfranco",
+    "artists": "Dolly",
+    "title": "Je n'veux pas rester sage"
+  },
+  {
     "id": "e16ee107-61e0-fdf5-eabf-e1143c6af31d",
     "ts": "2026-12-27T19:28:14.283Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Okoume",
     "title": "Le bruit des origines (1997)"
-  },
-  {
-    "id": "bcf1814f-8ea6-fcae-9e83-210a8c8a9acd",
-    "ts": "2026-12-27T00:35:28.149Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "ba9d0dfd-3076-512f-c440-d3e92e2b9a4c",
-    "ts": "2026-12-27T00:35:16.614Z",
-    "ch": "lestubesfranco",
-    "artists": "Clement Jacques",
-    "title": "Ariane (2011)"
-  },
-  {
-    "id": "6ab26a1d-54fc-9f0b-128c-aae1fe8adfbb",
-    "ts": "2026-12-27T00:32:54.862Z",
-    "ch": "influencefranco",
-    "artists": "Blvker",
-    "title": "POUR LA VIE"
-  },
-  {
-    "id": "74e0b436-535a-b2e9-6128-dbe9c309e8f2",
-    "ts": "2026-12-27T00:31:49.938Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
   }
 ]
