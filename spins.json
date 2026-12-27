@@ -1,5 +1,26 @@
 [
   {
+    "id": "e6cc42ac-b140-a5e8-0a13-9a9ab1a76b32",
+    "ts": "2026-12-27T21:08:29.331Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "3fa80864-90ca-f147-bf61-555e95aaf1ec",
+    "ts": "2026-12-27T21:06:57.505Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "cb7d889d-7ace-aab6-7b22-f74076e7cb9f",
+    "ts": "2026-12-27T21:06:55.257Z",
+    "ch": "influencefranco",
+    "artists": "Dadi",
+    "title": "Bah Ouais - Nouvelle École"
+  },
+  {
     "id": "6abf220e-de1e-f7f7-04d7-28afa54a36bb",
     "ts": "2026-12-27T21:04:11.953Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Navet Confit, Douance",
     "title": "Il a plu il a neige"
-  },
-  {
-    "id": "ba3afcaf-6f41-3960-55bd-996245d35f07",
-    "ts": "2026-12-27T02:10:07.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "5533279a-17d6-5adc-0bf3-803e9f1d6b90",
-    "ts": "2026-12-27T02:08:21.230Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Pour toi"
-  },
-  {
-    "id": "ad0ebed3-04a6-04af-64be-04c5792f7050",
-    "ts": "2026-12-27T02:07:30.196Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
   }
 ]
