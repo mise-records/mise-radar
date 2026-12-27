@@ -1,5 +1,47 @@
 [
   {
+    "id": "f56bb95d-a35e-a8af-bef3-b1ad8582e3f9",
+    "ts": "2026-12-27T07:49:37.201Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "Monte Mes Gardes (2007)"
+  },
+  {
+    "id": "07eaac0d-081e-8942-33ae-5d6dfe089824",
+    "ts": "2026-12-27T07:48:16.887Z",
+    "ch": "lestubesfranco",
+    "artists": "Jerome Miniere",
+    "title": "Le Vrai Le Faux (2008)"
+  },
+  {
+    "id": "d9baa6b2-ad0e-de44-7660-96fd8698a2af",
+    "ts": "2026-12-27T07:47:51.456Z",
+    "ch": "attitudefranco",
+    "artists": "Antoine Corriveau",
+    "title": "Interruption (feat. Cherry Lena)"
+  },
+  {
+    "id": "cbbd27a0-3938-edbc-8828-5c78651c31b4",
+    "ts": "2026-12-27T07:47:05.734Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "bddd886a-1195-2d1a-d0a7-d15af83f0562",
+    "ts": "2026-12-27T07:44:51.741Z",
+    "ch": "attitudefranco",
+    "artists": "Thomas Fersen",
+    "title": "Deux pieds (2003)"
+  },
+  {
+    "id": "794ceed4-f192-2980-91dd-e8d52570aabc",
+    "ts": "2026-12-27T07:43:55.508Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
     "id": "c0e9c727-f337-3cd6-5dc0-d32b9a8f3648",
     "ts": "2026-12-27T07:43:25.963Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Delphine",
     "title": "TDPM"
-  },
-  {
-    "id": "d29a774d-eed3-b6d7-8608-b37741e082a7",
-    "ts": "2026-12-26T12:55:40.755Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Pour une histoire d'un soir (1987)"
-  },
-  {
-    "id": "8ba5c4f5-42bb-0e12-d09e-2a940b02368c",
-    "ts": "2026-12-26T12:54:47.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "7f793b9a-7b66-eb50-38df-e222f6077d3f",
-    "ts": "2026-12-26T12:53:38.087Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "9da898e9-3fbe-214c-dfc2-8a7e2ce4f3df",
-    "ts": "2026-12-26T12:52:52.699Z",
-    "ch": "attitudefranco",
-    "artists": "Visrei",
-    "title": "A demi-croise"
-  },
-  {
-    "id": "87a2a52d-39dc-6c85-7fb9-eb5e963a07fe",
-    "ts": "2026-12-26T12:51:04.538Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "259b752e-e48d-40ed-b1ef-5a9cf989f6ae",
-    "ts": "2026-12-26T12:50:36.487Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
   }
 ]
