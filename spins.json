@@ -1,5 +1,40 @@
 [
   {
+    "id": "a0d5408a-9eb8-b444-2583-b7e047681430",
+    "ts": "2026-12-27T12:19:04.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "9410b299-b2c6-7420-0f43-ddbb93f6d684",
+    "ts": "2026-12-27T12:18:34.922Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
+    "id": "4e49a5af-fcca-11a0-54ee-675a1af5a46f",
+    "ts": "2026-12-27T12:16:22.570Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "5ef9f589-80d9-e095-8e8b-074196e02a90",
+    "ts": "2026-12-27T12:15:37.537Z",
+    "ch": "attitudefranco",
+    "artists": "Renaud",
+    "title": "Mistral Gagnant (1985)"
+  },
+  {
+    "id": "75f0add3-7861-d702-6ad8-1d506a84a469",
+    "ts": "2026-12-27T12:15:34.273Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
     "id": "76d93c11-4719-35c8-fc2e-20eb27206f64",
     "ts": "2026-12-27T12:13:41.343Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adieu Narcisse",
     "title": "Le monstre"
-  },
-  {
-    "id": "d0d6c24f-4b7e-306b-137e-74a853efd295",
-    "ts": "2026-12-26T17:28:16.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Pi si o moins (1998)"
-  },
-  {
-    "id": "1a12b765-4f0b-1dc6-abcd-39c3c6aa1e79",
-    "ts": "2026-12-26T17:25:57.416Z",
-    "ch": "influencefranco",
-    "artists": "JJJu",
-    "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "fe067daa-7c50-8537-d17d-80375c5c19dd",
-    "ts": "2026-12-26T17:25:54.300Z",
-    "ch": "attitudefranco",
-    "artists": "pol",
-    "title": "mélodie (take 3)"
-  },
-  {
-    "id": "1e7a9105-19c8-fbfe-8337-f91329713841",
-    "ts": "2026-12-26T17:25:10.289Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "4644cdb7-37ab-29c0-e107-a7decdeae371",
-    "ts": "2026-12-26T17:23:46.247Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
