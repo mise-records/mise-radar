@@ -1,5 +1,40 @@
 [
   {
+    "id": "ecbc9a76-3b53-20aa-f8ea-caec4d68067e",
+    "ts": "2026-12-27T12:34:57.767Z",
+    "ch": "influencefranco",
+    "artists": "PETiTOM",
+    "title": "Dans ma tete"
+  },
+  {
+    "id": "a32a1793-a165-788d-7da0-5b6fb775272b",
+    "ts": "2026-12-27T12:34:39.704Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "f2a05f73-ae0e-e66b-1255-aa5e086cd62e",
+    "ts": "2026-12-27T12:33:00.126Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Laisse tomber"
+  },
+  {
+    "id": "2eee5be3-a3c4-af46-3374-87ba7d750a64",
+    "ts": "2026-12-27T12:32:57.118Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "c9ed4be0-2310-dd32-b4ac-e234234f74e5",
+    "ts": "2026-12-27T12:31:11.630Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
     "id": "e78adf20-e566-3ebe-8c60-6f157e45755a",
     "ts": "2026-12-27T12:27:28.304Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "37078d64-889a-1d20-017d-866cd445e8a2",
-    "ts": "2026-12-26T17:41:42.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "4f80063a-73ec-d1c2-47d5-f6f2630e20b6",
-    "ts": "2026-12-26T17:39:44.826Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca & Nicky D Soundz",
-    "title": "Pran Plezi"
-  },
-  {
-    "id": "32ec15a3-7ed2-c5e6-9c6f-6401f686c78a",
-    "ts": "2026-12-26T17:38:45.244Z",
-    "ch": "attitudefranco",
-    "artists": "Charlie-Rose",
-    "title": "Echos"
-  },
-  {
-    "id": "1d700204-1288-af40-ecd8-9d1b270e78c3",
-    "ts": "2026-12-26T17:38:29.390Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "4d814f4d-6dc9-ad9f-ed3e-029997822fe8",
-    "ts": "2026-12-26T17:37:45.386Z",
-    "ch": "influencefranco",
-    "artists": "Sunny",
-    "title": "Te Quiero"
   }
 ]
