@@ -1,5 +1,47 @@
 [
   {
+    "id": "dfc16fe5-366a-9d31-45b9-0d0b3cc705cc",
+    "ts": "2026-12-27T08:29:26.771Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "411aff48-a9fb-1546-229a-526fd0ab4057",
+    "ts": "2026-12-27T08:27:57.009Z",
+    "ch": "influencefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "Si je pleure c'est à cause de lui"
+  },
+  {
+    "id": "66588f0c-2345-39f2-a413-eb862065b420",
+    "ts": "2026-12-27T08:27:51.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Elle"
+  },
+  {
+    "id": "e3f6b98c-118c-c030-4486-c5047ce84b07",
+    "ts": "2026-12-27T08:25:49.409Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Les Amours Immatures"
+  },
+  {
+    "id": "87122869-e264-016c-df41-2217fc90b280",
+    "ts": "2026-12-27T08:25:21.082Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo & Shreez",
+    "title": "Chill?"
+  },
+  {
+    "id": "60d0cca9-a9f1-6fa7-20d3-648621489a19",
+    "ts": "2026-12-27T08:24:35.014Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
     "id": "f6ac5912-b90b-a463-cde5-17504353b6f1",
     "ts": "2026-12-27T08:22:28.017Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "d98bb3c8-c092-15aa-6daf-3bc4604bb906",
-    "ts": "2026-12-26T13:37:08.630Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sous-sol"
-  },
-  {
-    "id": "0595a29f-fb0e-a746-f779-c309101af63c",
-    "ts": "2026-12-26T13:36:14.640Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
-  },
-  {
-    "id": "87a5a246-9e4b-245a-9e50-b2dd8357f279",
-    "ts": "2026-12-26T13:33:36.479Z",
-    "ch": "attitudefranco",
-    "artists": "Mélodie-Jade",
-    "title": "le monde est une femme"
-  },
-  {
-    "id": "3a2bbcc8-03cb-431c-fb74-0be4f7128792",
-    "ts": "2026-12-26T13:33:25.460Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "100c34ef-32d2-67d9-ae41-18886109a85d",
-    "ts": "2026-12-26T13:33:00.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le Chat du Cafe des Artistes (1970)"
-  },
-  {
-    "id": "d0c886c5-ec32-13eb-8e8c-052a10ac9808",
-    "ts": "2026-12-26T13:30:21.475Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
   }
 ]
