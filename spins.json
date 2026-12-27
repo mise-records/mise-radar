@@ -1,5 +1,47 @@
 [
   {
+    "id": "bc13a0ff-3200-988a-3044-a336ffa9b404",
+    "ts": "2026-12-27T11:14:35.475Z",
+    "ch": "influencefranco",
+    "artists": "Bobby Bazini",
+    "title": "Soleil d'arcane"
+  },
+  {
+    "id": "66df282c-77de-4b7e-522b-0e6613c28af3",
+    "ts": "2026-12-27T11:13:17.356Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "e444ed4f-1631-786d-8ddd-b0079f9ec109",
+    "ts": "2026-12-27T11:13:10.918Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Rockeuse (1984)"
+  },
+  {
+    "id": "2e5cb07c-b2fc-e31e-7bb8-8b7cec05cca1",
+    "ts": "2026-12-27T11:12:23.289Z",
+    "ch": "influencefranco",
+    "artists": "Alex Ricard",
+    "title": "Crepes"
+  },
+  {
+    "id": "82c0543a-bf95-22b4-48fe-86a033b926aa",
+    "ts": "2026-12-27T11:10:23.291Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "7ba91f08-240b-4010-b283-2f05e5a8a383",
+    "ts": "2026-12-27T11:10:02.101Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
     "id": "d3ad1e65-6137-cdde-2a86-e1788b218f5e",
     "ts": "2026-12-27T11:07:19.415Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shauit",
     "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "c76d642c-cc4d-8326-449a-d66c44c2331d",
-    "ts": "2026-12-26T16:27:00.175Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Comment j'pourrais te l'dire (2000)"
-  },
-  {
-    "id": "e79ab4fc-547d-bbac-c061-da05d558b5db",
-    "ts": "2026-12-26T16:26:10.635Z",
-    "ch": "influencefranco",
-    "artists": "Calamine",
-    "title": "Double Bloody Tequila Spicy"
-  },
-  {
-    "id": "ebffb597-b0b5-5ed1-a0f7-0bcae3627a1f",
-    "ts": "2026-12-26T16:25:39.684Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "2ca41284-4384-5b8e-0dae-239db773ccfd",
-    "ts": "2026-12-26T16:22:42.528Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "d3c2b464-faab-1bc0-f34e-e3b4be33c650",
-    "ts": "2026-12-26T16:22:39.915Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Tes yeux noirs (1985)"
-  },
-  {
-    "id": "f5c465cf-86d6-07a0-e8b5-aa888385f924",
-    "ts": "2026-12-26T16:22:17.995Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
   }
 ]
