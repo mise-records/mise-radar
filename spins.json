@@ -1,5 +1,26 @@
 [
   {
+    "id": "4b870bd2-03c8-2a21-1739-2e39cebbd7db",
+    "ts": "2026-12-27T17:07:54.467Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "fbe6617e-88fa-fe9a-3d8a-f14dd76f068f",
+    "ts": "2026-12-27T17:06:18.850Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
+    "id": "67fd0779-ad30-0033-6332-671eab25e42e",
+    "ts": "2026-12-27T17:06:10.571Z",
+    "ch": "lestubesfranco",
+    "artists": "La Gamic",
+    "title": "Simple cite (1997)"
+  },
+  {
     "id": "a5ba3acf-0694-62bc-de52-89ef5c35e98f",
     "ts": "2026-12-27T17:03:30.638Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "80b581bd-1802-d926-92fb-ff6e1afceb65",
-    "ts": "2026-12-26T22:11:43.175Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Pas le temps de jouer"
-  },
-  {
-    "id": "e2dd02ff-85f9-cfa9-0c35-1a620ca27f29",
-    "ts": "2026-12-26T22:11:19.225Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Meme si ce soir"
-  },
-  {
-    "id": "3c001c67-3178-e090-79cb-d27fd09b5c8d",
-    "ts": "2026-12-26T22:10:10.182Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
   }
 ]
