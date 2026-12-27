@@ -1,5 +1,40 @@
 [
   {
+    "id": "12e1e7eb-e01c-7196-4398-6e7584a42047",
+    "ts": "2026-12-27T12:24:51.331Z",
+    "ch": "attitudefranco",
+    "artists": "Juste Robert",
+    "title": "Il fait toujours beau"
+  },
+  {
+    "id": "e1f6786e-f5c3-106d-b32f-35cd47dbf7b2",
+    "ts": "2026-12-27T12:23:20.376Z",
+    "ch": "influencefranco",
+    "artists": "Chloe Doyon, Mc Grizz",
+    "title": "Pouvoir magique"
+  },
+  {
+    "id": "23f1eaef-73c9-e490-9452-65fd93c3360e",
+    "ts": "2026-12-27T12:23:12.816Z",
+    "ch": "lestubesfranco",
+    "artists": "Dan Bigras",
+    "title": "Tue-Moi (1992)"
+  },
+  {
+    "id": "591af0d1-7050-220e-eb21-29931162f567",
+    "ts": "2026-12-27T12:21:11.435Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "43c5e6c6-e251-21a8-c5bb-c96d5f3cfa3c",
+    "ts": "2026-12-27T12:20:21.071Z",
+    "ch": "influencefranco",
+    "artists": "Nik Segoya",
+    "title": "Rester avec toi"
+  },
+  {
     "id": "a0d5408a-9eb8-b444-2583-b7e047681430",
     "ts": "2026-12-27T12:19:04.126Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yvnnico",
     "title": "Kryptonite"
-  },
-  {
-    "id": "ba1d128f-f802-47a7-47b1-9e5d39701e2d",
-    "ts": "2026-12-26T17:33:33.917Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Rocky IV"
-  },
-  {
-    "id": "b74cd19f-bae5-7017-b850-997c2267dc46",
-    "ts": "2026-12-26T17:33:19.824Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai rencontre l'homme de ma vie"
-  },
-  {
-    "id": "dc475b72-b77c-4506-512e-5b1b036550e1",
-    "ts": "2026-12-26T17:32:01.920Z",
-    "ch": "attitudefranco",
-    "artists": "Perséide",
-    "title": "Amsterdam"
-  },
-  {
-    "id": "a646d480-36e4-b603-b521-2099fdbec880",
-    "ts": "2026-12-26T17:30:10.748Z",
-    "ch": "influencefranco",
-    "artists": "Samian",
-    "title": "Genocide"
-  },
-  {
-    "id": "1f5e515d-87c5-6c79-4520-b15c14bec2de",
-    "ts": "2026-12-26T17:29:02.174Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Le monstre"
   }
 ]
