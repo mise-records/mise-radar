@@ -1,5 +1,26 @@
 [
   {
+    "id": "532895b5-3dc8-79de-c826-5963419ef334",
+    "ts": "2026-12-27T01:03:22.766Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "07b8cbf8-9e3c-3230-4dcc-270a9e80b76e",
+    "ts": "2026-12-27T01:02:58.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "25613121-3152-92ca-71c2-230ff404f44b",
+    "ts": "2026-12-27T01:01:08.051Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
     "id": "92215de1-39d4-fafa-3e9b-616ea3dfe87e",
     "ts": "2026-12-27T00:59:04.407Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Faute des Autres",
     "title": "Debatis"
-  },
-  {
-    "id": "dddd9f84-5681-9373-ad8c-1ef989536629",
-    "ts": "2026-12-26T06:05:02.824Z",
-    "ch": "attitudefranco",
-    "artists": "Charogne",
-    "title": "Usine a bebes"
-  },
-  {
-    "id": "6714434a-56ba-aaed-5fb7-aa9fe6d9d885",
-    "ts": "2026-12-26T06:04:17.955Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "edb3d363-ffa6-226f-a466-f469ac7a3e80",
-    "ts": "2026-12-26T06:03:09.331Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
   }
 ]
