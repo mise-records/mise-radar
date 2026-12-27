@@ -1,5 +1,47 @@
 [
   {
+    "id": "d4f713f8-0628-0d22-2ed8-c983918a1baa",
+    "ts": "2026-12-27T17:54:17.046Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Dr. Jekyll & Mr. Hyde (1990)"
+  },
+  {
+    "id": "c835c97f-5158-6d44-7f21-ffe16309b773",
+    "ts": "2026-12-27T17:53:26.299Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "d02c151a-c36c-df00-8890-9e6392a9f30a",
+    "ts": "2026-12-27T17:52:50.369Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "fc21ac9a-6bb8-cc07-47a6-04cc2f2d3b71",
+    "ts": "2026-12-27T17:50:49.763Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "d94d0ba9-2210-b075-dc51-c0b0bd9213d7",
+    "ts": "2026-12-27T17:50:31.003Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "890212ce-100a-6f04-8a7c-0d67495d4aa8",
+    "ts": "2026-12-27T17:49:19.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Les bouts de papier (1991)"
+  },
+  {
     "id": "ff115d6e-881c-e44b-48c9-aa054596aafa",
     "ts": "2026-12-27T17:48:18.325Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kabir Kouba",
     "title": "Ahsonta (ft. Joanie Picard Legare)"
-  },
-  {
-    "id": "97ad06cb-8a8f-36b6-edec-972151b2e0f5",
-    "ts": "2026-12-26T22:54:20.945Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "4d8efd6c-0fb1-04f3-467b-ee58a09526fb",
-    "ts": "2026-12-26T22:53:38.595Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "a7625ffc-992f-d3bb-68f3-e656265f0a6c",
-    "ts": "2026-12-26T22:53:25.169Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
-  },
-  {
-    "id": "4c30e1d0-df1f-b201-7f89-bfadc5561afb",
-    "ts": "2026-12-26T22:51:10.809Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Bonne fête (outtake)"
-  },
-  {
-    "id": "f6a4c962-abc6-916f-2842-fbe5f34e981b",
-    "ts": "2026-12-26T22:50:50.420Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "83ecf9b5-032d-bc44-eda0-1e0a590252be",
-    "ts": "2026-12-26T22:50:01.837Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
   }
 ]
