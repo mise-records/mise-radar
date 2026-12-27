@@ -1,5 +1,26 @@
 [
   {
+    "id": "05f0c605-d29a-0f18-8f13-454776364cd9",
+    "ts": "2026-12-27T18:18:24.627Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "L'Americaine"
+  },
+  {
+    "id": "91c8d302-86e7-d05e-5479-fa9286832093",
+    "ts": "2026-12-27T18:18:24.143Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Bliye Sa"
+  },
+  {
+    "id": "0b5f90ff-395b-4f96-df14-f3bb416e7216",
+    "ts": "2026-12-27T18:17:22.874Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Laisse-moi la chance "
+  },
+  {
     "id": "e913c1b6-c331-5821-bb77-58d884335033",
     "ts": "2026-12-27T18:13:59.310Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Evelyne Brochu",
     "title": "Les ombres"
-  },
-  {
-    "id": "454bd20e-b556-a756-42b0-982b4d5a448d",
-    "ts": "2026-12-26T23:21:58.948Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "03bd3d11-fa0a-0eb2-1476-880f0a2d06dc",
-    "ts": "2026-12-26T23:20:14.711Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "c85923dc-8f82-6f3e-e993-820b0fb5f05b",
-    "ts": "2026-12-26T23:18:04.247Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Cool Surf Bop"
   }
 ]
