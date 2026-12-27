@@ -1,5 +1,54 @@
 [
   {
+    "id": "b644c3b5-a614-8b80-8aee-2b40c51b615b",
+    "ts": "2026-12-27T22:19:19.004Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "84d0a631-e5e7-88d4-e0f6-f9fb9b2980b9",
+    "ts": "2026-12-27T22:19:13.090Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords, Coeur de Pirate",
+    "title": "Toujours les vacances"
+  },
+  {
+    "id": "b07da236-263a-ae6a-a1a0-bdcdf2006b1d",
+    "ts": "2026-12-27T22:18:46.465Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "f15ddf94-ecb8-c81e-ed3e-b19105ab623f",
+    "ts": "2026-12-27T22:16:16.005Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "6d17201e-1bad-bec5-2530-166526191a64",
+    "ts": "2026-12-27T22:15:53.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "577f6f9e-ccac-892f-6064-ba16a98f2f86",
+    "ts": "2026-12-27T22:15:46.591Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "20k heures de solitude"
+  },
+  {
+    "id": "0d445ab2-344c-549c-71b2-14027af6ea01",
+    "ts": "2026-12-27T22:13:56.508Z",
+    "ch": "attitudefranco",
+    "artists": "Elegie",
+    "title": "Promesse"
+  },
+  {
     "id": "6bab784b-2002-1d35-a053-b3614501df33",
     "ts": "2026-12-27T22:13:33.862Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Demero, Aloe Blacc",
     "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "268c3b08-b490-2de4-bc7f-f367d4462c4a",
-    "ts": "2026-12-27T03:21:12.025Z",
-    "ch": "attitudefranco",
-    "artists": "Armoire",
-    "title": "C'est de ma faute"
-  },
-  {
-    "id": "7597e15c-b379-0fd4-656b-0d1243728830",
-    "ts": "2026-12-27T03:19:22.344Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Comme j'ai toujours envie d'aimer"
-  },
-  {
-    "id": "eb17a125-0fed-07c6-f86b-2326733c6b4a",
-    "ts": "2026-12-27T03:19:19.064Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "6615e350-5b92-f0a9-ea2c-d0a728ebad0c",
-    "ts": "2026-12-27T03:17:27.244Z",
-    "ch": "attitudefranco",
-    "artists": "Ponteix",
-    "title": "the way it is"
-  },
-  {
-    "id": "7f9c49ad-34f8-9f60-5d90-09c800a29319",
-    "ts": "2026-12-27T03:16:17.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "6763ddc9-ab50-b402-2707-a3960cf22e11",
-    "ts": "2026-12-27T03:15:21.208Z",
-    "ch": "influencefranco",
-    "artists": "3 Heures prod, Ya Cetidon, Shreez",
-    "title": "Ronneda"
-  },
-  {
-    "id": "e87442e2-21e1-91f6-2591-7861d3f61237",
-    "ts": "2026-12-27T03:15:16.694Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
   }
 ]
