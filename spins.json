@@ -1,5 +1,26 @@
 [
   {
+    "id": "e49dd106-c172-47f2-0e67-7042bf77b80f",
+    "ts": "2026-12-27T03:07:28.062Z",
+    "ch": "attitudefranco",
+    "artists": "David Lagace",
+    "title": "PASSION"
+  },
+  {
+    "id": "ac64c394-5503-4723-2f14-e2f144c5ceea",
+    "ts": "2026-12-27T03:06:59.795Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "d7dac886-5cb5-f38d-aef7-aeaba27104b2",
+    "ts": "2026-12-27T03:05:34.088Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "f8290936-df12-7cb2-2795-5792e7486ddf",
     "ts": "2026-12-27T03:03:46.267Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emmanuelle",
     "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "1957bd3e-91fc-c628-4ae3-a49e2247343c",
-    "ts": "2026-12-26T08:09:40.132Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "9d2be81c-1643-0eac-a6a3-56d414fcb5ed",
-    "ts": "2026-12-26T08:08:38.416Z",
-    "ch": "attitudefranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
-  },
-  {
-    "id": "b5907f3a-a86c-369c-f2d0-2850772f456a",
-    "ts": "2026-12-26T08:08:27.002Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage; Virginie B; Nectar Palace",
-    "title": "Nos Corps"
   }
 ]
