@@ -1,5 +1,26 @@
 [
   {
+    "id": "fcab8d1e-9772-c575-1e34-1f270847b5a4",
+    "ts": "2026-12-27T01:52:45.733Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "299a4ac7-a890-05af-707b-f07d49ff3bd0",
+    "ts": "2026-12-27T01:52:04.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Quand j'aime une fois...(1990)"
+  },
+  {
+    "id": "56453cbe-0ddc-c35b-d5c1-dfddfa1f3e3c",
+    "ts": "2026-12-27T01:51:01.756Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
     "id": "526520d6-456c-6016-af2e-a96b82b41c63",
     "ts": "2026-12-27T01:50:23.861Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "GrimSkunk",
     "title": "Les memes idees"
-  },
-  {
-    "id": "f79126c2-f285-bbcc-c476-0cca10975e71",
-    "ts": "2026-12-26T06:55:45.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "49b914e5-8828-4a85-cc49-1c9425f04d8b",
-    "ts": "2026-12-26T06:54:44.407Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "Bla bla bla"
-  },
-  {
-    "id": "dbbaefb1-ef7f-45df-fb8a-651008a90312",
-    "ts": "2026-12-26T06:52:46.731Z",
-    "ch": "attitudefranco",
-    "artists": "Oktoplut",
-    "title": "Rester dehors"
   }
 ]
