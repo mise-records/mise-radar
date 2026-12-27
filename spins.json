@@ -1,5 +1,26 @@
 [
   {
+    "id": "e78adf20-e566-3ebe-8c60-6f157e45755a",
+    "ts": "2026-12-27T12:27:28.304Z",
+    "ch": "attitudefranco",
+    "artists": "Piste et Pelouse",
+    "title": "Le goût d'exister"
+  },
+  {
+    "id": "d2b930eb-d937-aaba-1ff2-0242b97677db",
+    "ts": "2026-12-27T12:26:41.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "47c82d02-7103-5842-3ac4-20d8a5366343",
+    "ts": "2026-12-27T12:26:35.719Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Burn out"
+  },
+  {
     "id": "12e1e7eb-e01c-7196-4398-6e7584a42047",
     "ts": "2026-12-27T12:24:51.331Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sunny",
     "title": "Te Quiero"
-  },
-  {
-    "id": "d594d1f5-9547-dd7b-9309-af8d3a086353",
-    "ts": "2026-12-26T17:36:16.816Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "cb1d7c85-661f-74ae-391a-7da70be973ed",
-    "ts": "2026-12-26T17:35:42.841Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "e5bb0610-52ca-1f42-1c8b-1f027bf1efb2",
-    "ts": "2026-12-26T17:35:37.406Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
   }
 ]
