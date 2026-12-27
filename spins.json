@@ -1,5 +1,26 @@
 [
   {
+    "id": "10ef2520-3375-dee8-d7c8-84d82b3c2348",
+    "ts": "2026-12-27T19:00:44.089Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Transfusion"
+  },
+  {
+    "id": "21c3aae4-23f1-91a0-bd9b-863c1f327c5a",
+    "ts": "2026-12-27T18:59:27.589Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Dion",
+    "title": "Dopamine"
+  },
+  {
+    "id": "9ce14a00-46b1-b080-04fd-cbdf2a0f4206",
+    "ts": "2026-12-27T18:59:23.729Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
     "id": "61d1d86f-572d-b826-f8ae-5cbfeb9cc805",
     "ts": "2026-12-27T18:58:09.991Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurie",
     "title": "Going Down (v.f.)"
-  },
-  {
-    "id": "864a2f03-a75f-ae69-227c-0f1fee0dc4ed",
-    "ts": "2026-12-27T00:03:51.148Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "8d5147de-e5e7-dd32-d052-4221567cf81b",
-    "ts": "2026-12-27T00:03:04.261Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "8329d785-6944-0adb-79d8-e0d1c39c0d8b",
-    "ts": "2026-12-27T00:01:45.756Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
   }
 ]
