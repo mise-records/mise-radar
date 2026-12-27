@@ -1,5 +1,40 @@
 [
   {
+    "id": "096b0f31-ed72-df75-dc8a-57053372f3ad",
+    "ts": "2026-12-27T13:35:13.880Z",
+    "ch": "attitudefranco",
+    "artists": "Albert Asselin",
+    "title": "Sauter dans le vide"
+  },
+  {
+    "id": "be525878-7346-4dcc-7264-0690f17a6e3f",
+    "ts": "2026-12-27T13:34:18.548Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "a5d8bde7-0928-714b-1508-b52acbb9f597",
+    "ts": "2026-12-27T13:32:17.017Z",
+    "ch": "influencefranco",
+    "artists": "Sam T.",
+    "title": "Trop Tard"
+  },
+  {
+    "id": "87519aca-c80a-7e28-695c-06cd10deec40",
+    "ts": "2026-12-27T13:32:10.380Z",
+    "ch": "attitudefranco",
+    "artists": "Jessica Charlie",
+    "title": "Nuages (L'autre version)"
+  },
+  {
+    "id": "70742c45-66a1-5cf0-42ea-a19cb56fc19b",
+    "ts": "2026-12-27T13:31:00.165Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
     "id": "ee478975-36d5-726b-0f9b-1524bd7ecd4e",
     "ts": "2026-12-27T13:28:33.814Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "14b5f287-9d1d-1be3-2b3f-87215788b1cb",
-    "ts": "2026-12-26T18:37:57.073Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "b762f7f9-f606-1148-abf1-e624b6c1d318",
-    "ts": "2026-12-26T18:37:36.189Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Parfaite a l'ecran"
-  },
-  {
-    "id": "acd49c73-7e82-2bd6-3cff-c93ef2f52478",
-    "ts": "2026-12-26T18:34:32.590Z",
-    "ch": "influencefranco",
-    "artists": "Less",
-    "title": "Chaque fois"
-  },
-  {
-    "id": "dbad72dd-7bc9-4758-d493-1377bde19ef6",
-    "ts": "2026-12-26T18:34:28.309Z",
-    "ch": "attitudefranco",
-    "artists": "Météo",
-    "title": "Ta Langue Au Chat"
-  },
-  {
-    "id": "4093b9b2-4263-2d52-f518-b0c448438b9c",
-    "ts": "2026-12-26T18:33:52.759Z",
-    "ch": "lestubesfranco",
-    "artists": "Rene & Nathalie Simard",
-    "title": "Tourne la page (1988)"
   }
 ]
