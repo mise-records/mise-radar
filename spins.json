@@ -1,5 +1,40 @@
 [
   {
+    "id": "fe22a477-bb85-5859-f54c-ab8af1e3038d",
+    "ts": "2026-12-27T12:09:01.695Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "825ef53e-32a0-3135-f7f6-00a600111032",
+    "ts": "2026-12-27T12:08:33.125Z",
+    "ch": "attitudefranco",
+    "artists": "P'tit Belliveau",
+    "title": "C'est fine"
+  },
+  {
+    "id": "7a611380-ac9b-eead-4c85-92804ebc1191",
+    "ts": "2026-12-27T12:06:09.679Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "a3513789-93b1-322a-c000-7687933c0c5f",
+    "ts": "2026-12-27T12:05:46.409Z",
+    "ch": "attitudefranco",
+    "artists": "Bye Parula",
+    "title": "Still Got The Spirit (version francophone)"
+  },
+  {
+    "id": "c6d0b53a-5b5e-5b22-5a14-7b50a6eca82c",
+    "ts": "2026-12-27T12:05:28.555Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Eau Salée (Phil Murray remix) (feat. Junes)"
+  },
+  {
     "id": "b90d6b92-87e0-9158-cba1-a1acbe47dd99",
     "ts": "2026-12-27T12:01:28.649Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "521a2680-cc6b-e7ea-08bf-91a1582a7131",
-    "ts": "2026-12-26T17:17:41.112Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "309dee7a-a875-bd6b-c9d4-4f0200ebe2db",
-    "ts": "2026-12-26T17:16:43.871Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "3b8aa0f9-b3ba-d661-400b-7663402df673",
-    "ts": "2026-12-26T17:16:40.856Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Zoe sur la montagne"
-  },
-  {
-    "id": "f2f6ae34-06ee-7be7-d274-6e26fb1678a7",
-    "ts": "2026-12-26T17:14:30.663Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "dc6c70dd-8253-8afb-34a3-3c297dae0c44",
-    "ts": "2026-12-26T17:13:52.215Z",
-    "ch": "lestubesfranco",
-    "artists": "Mordicus",
-    "title": "Oh Maman"
   }
 ]
