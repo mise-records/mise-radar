@@ -1,5 +1,26 @@
 [
   {
+    "id": "f551a8dd-4b90-3052-1f27-fe98cce1ab64",
+    "ts": "2026-12-27T07:23:42.574Z",
+    "ch": "attitudefranco",
+    "artists": "King Melrose & Katrine Sansregret",
+    "title": "Pour que tu m'aimes"
+  },
+  {
+    "id": "25ae14bb-6081-480d-69dc-8a8ab53bed90",
+    "ts": "2026-12-27T07:22:38.233Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Next"
+  },
+  {
+    "id": "f1006cf3-405b-dbf5-a1fc-33f920bb454d",
+    "ts": "2026-12-27T07:21:53.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
     "id": "d5d0089e-d461-333a-cb8c-e85ad5152382",
     "ts": "2026-12-27T07:19:33.813Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Laisse tomber les filles (1964)"
-  },
-  {
-    "id": "9814cdb1-fc3a-012c-3ab1-9008292a12ea",
-    "ts": "2026-12-26T12:32:53.296Z",
-    "ch": "attitudefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Mensonge"
-  },
-  {
-    "id": "97fc5001-f365-006a-e3ff-c8e7b9193f58",
-    "ts": "2026-12-26T12:32:45.437Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "0f29031c-e942-08f0-fcbb-0659f486c873",
-    "ts": "2026-12-26T12:30:20.820Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
