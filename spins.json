@@ -1,5 +1,26 @@
 [
   {
+    "id": "ee478975-36d5-726b-0f9b-1524bd7ecd4e",
+    "ts": "2026-12-27T13:28:33.814Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "e15a513f-017c-3b45-5adc-34f71b877263",
+    "ts": "2026-12-27T13:28:05.625Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "b18ed027-94ee-a5d1-193c-bc06ee520305",
+    "ts": "2026-12-27T13:27:34.572Z",
+    "ch": "influencefranco",
+    "artists": "Irdens Exantus",
+    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
+  },
+  {
     "id": "4b1bad70-749a-2934-0cd7-344d6e5c714c",
     "ts": "2026-12-27T13:26:22.414Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Rene & Nathalie Simard",
     "title": "Tourne la page (1988)"
-  },
-  {
-    "id": "fc252144-1639-139b-9811-cd0ae2f2d935",
-    "ts": "2026-12-26T18:31:54.218Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "7afbbce4-cf17-3348-4a3a-de1e81f4de5b",
-    "ts": "2026-12-26T18:31:19.548Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "e690f734-7df4-c04c-1250-34377b4a87bf",
-    "ts": "2026-12-26T18:30:26.494Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
   }
 ]
