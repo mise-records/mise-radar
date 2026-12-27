@@ -1,5 +1,47 @@
 [
   {
+    "id": "33a1c00e-5301-9448-034d-935411a0aa9b",
+    "ts": "2026-12-27T08:39:42.431Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "a3790360-6803-4d00-a30a-00a23c543aea",
+    "ts": "2026-12-27T08:37:28.582Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le geant beaupre (1974)"
+  },
+  {
+    "id": "60f2fd79-ed39-2dda-e008-d315b8f8f986",
+    "ts": "2026-12-27T08:36:56.894Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "2bd69b21-c137-0295-6bdf-dccb19e46ae4",
+    "ts": "2026-12-27T08:36:54.083Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-pierre Arthur",
+    "title": "Miroir (feat. Mantisse)"
+  },
+  {
+    "id": "246aca05-d6e7-6c70-d6dc-0edd76949eb5",
+    "ts": "2026-12-27T08:34:17.976Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "edaee91c-9691-c6ed-a9d4-da2784528610",
+    "ts": "2026-12-27T08:34:15.512Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
     "id": "c0b0b709-9cbe-2e4e-f700-c11678425ca6",
     "ts": "2026-12-27T08:33:28.771Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Samian Feat. Shauit",
     "title": "Les nomades (2007)"
-  },
-  {
-    "id": "223674fd-22ee-3f66-f40b-e7363ad9a650",
-    "ts": "2026-12-26T13:47:16.021Z",
-    "ch": "attitudefranco",
-    "artists": "Bayta",
-    "title": "Personne après nous"
-  },
-  {
-    "id": "c242f40f-e3c3-06d0-6679-9c8c00556577",
-    "ts": "2026-12-26T13:45:29.321Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sous le soleil"
-  },
-  {
-    "id": "faff92e6-4c75-e4f2-5662-6d3369956663",
-    "ts": "2026-12-26T13:45:07.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "23e8d87e-9055-6db8-0cd1-e645500547d1",
-    "ts": "2026-12-26T13:44:22.885Z",
-    "ch": "attitudefranco",
-    "artists": "Ryan Kennedy",
-    "title": "God Bless My Hometown (Version française)"
-  },
-  {
-    "id": "45d8595c-cdfb-add7-54da-75d87a2cd9ac",
-    "ts": "2026-12-26T13:42:39.614Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "e87e250c-f813-f8b1-e3e0-7abf6810db45",
-    "ts": "2026-12-26T13:42:31.397Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
   }
 ]
