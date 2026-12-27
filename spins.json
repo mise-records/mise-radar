@@ -1,5 +1,47 @@
 [
   {
+    "id": "1b376190-a46a-df01-f8ff-fcd636cf8b2f",
+    "ts": "2026-12-27T21:43:25.567Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
+    "id": "0aa82c62-09dc-b5ee-8f66-0b68ec73d5ab",
+    "ts": "2026-12-27T21:42:49.349Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "935a3967-da2a-a5d4-7ed1-af3553dd270b",
+    "ts": "2026-12-27T21:42:25.509Z",
+    "ch": "influencefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
+    "id": "77859934-c87d-0c6a-3c27-33fd00de45b0",
+    "ts": "2026-12-27T21:41:07.479Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "b7890ab3-06b8-29e2-4d7b-8e17a3ce318a",
+    "ts": "2026-12-27T21:40:15.123Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
+    "id": "797b2b38-b3a2-cc6a-e55d-a0056ced2181",
+    "ts": "2026-12-27T21:40:02.661Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Mon cheri"
+  },
+  {
     "id": "5a4317cc-9817-1895-b932-19abbef163e9",
     "ts": "2026-12-27T21:38:04.093Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Erika Hagen",
     "title": "Anita"
-  },
-  {
-    "id": "ff0635d5-eec3-2920-8783-3e43c267f64a",
-    "ts": "2026-12-27T02:45:45.225Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "cd57c92c-a193-d95f-e7b4-43295353dcf6",
-    "ts": "2026-12-27T02:45:19.569Z",
-    "ch": "influencefranco",
-    "artists": "Eleonore Lagace",
-    "title": "Elle s'en fout"
-  },
-  {
-    "id": "bc3f5062-97a2-bf51-8a93-35d8aac17184",
-    "ts": "2026-12-27T02:43:33.341Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
-  },
-  {
-    "id": "0ea378fe-c744-98d9-bedb-88865e099468",
-    "ts": "2026-12-27T02:42:59.621Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "e2cc97eb-cbcd-0545-0f20-014f0ef885a1",
-    "ts": "2026-12-27T02:41:43.197Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "f56c8596-be21-49d2-4781-0e2b66b7e88f",
-    "ts": "2026-12-27T02:40:26.296Z",
-    "ch": "attitudefranco",
-    "artists": "Régis Niquay",
-    "title": "Nin Ka Totoman"
   }
 ]
