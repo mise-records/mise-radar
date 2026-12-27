@@ -1,5 +1,40 @@
 [
   {
+    "id": "ee512e91-167c-79ae-8d71-b9fd8d90838e",
+    "ts": "2026-12-27T06:38:50.888Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "8ffe4358-0363-a853-fa36-93e5d68dae36",
+    "ts": "2026-12-27T06:38:11.878Z",
+    "ch": "attitudefranco",
+    "artists": "Zouz",
+    "title": "Le vice et le culte"
+  },
+  {
+    "id": "603c88f3-f9a8-fe0e-890d-b85dd2ca7d8f",
+    "ts": "2026-12-27T06:37:47.252Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Chantal Toupin",
+    "title": "Cette melodie (2005)"
+  },
+  {
+    "id": "e735c35c-2661-fcd9-ca5f-9bc41229d74c",
+    "ts": "2026-12-27T06:36:21.007Z",
+    "ch": "attitudefranco",
+    "artists": "Les Breastfeeders",
+    "title": "Mini jupe et watusi"
+  },
+  {
+    "id": "a3a367d9-110c-4217-9e4a-9a31cdc0aa37",
+    "ts": "2026-12-27T06:34:34.839Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Noir Eden"
+  },
+  {
     "id": "ac20ffa7-4fef-667f-140e-da31044805ab",
     "ts": "2026-12-27T06:32:49.254Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "6bca21a9-fc85-d952-5e07-c19a203389d3",
-    "ts": "2026-12-26T11:48:34.507Z",
-    "ch": "attitudefranco",
-    "artists": "Meloire",
-    "title": "L'amour des autres"
-  },
-  {
-    "id": "e0338c3b-e605-121c-d35d-f1ba15c8a571",
-    "ts": "2026-12-26T11:47:29.542Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "16c928af-b45d-75e1-2cab-b7c13d297b36",
-    "ts": "2026-12-26T11:47:20.830Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "a394e194-57da-c9de-3cd8-c33a8187be5f",
-    "ts": "2026-12-26T11:45:46.816Z",
-    "ch": "attitudefranco",
-    "artists": "Atémi",
-    "title": "Le monarque"
-  },
-  {
-    "id": "bfd9c875-f8df-ceeb-9dcd-e6eb33cd8e9a",
-    "ts": "2026-12-26T11:45:28.450Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Tu m'manques (2000)"
   }
 ]
