@@ -1,5 +1,26 @@
 [
   {
+    "id": "1680b10e-80b0-3580-149d-c759094b6b87",
+    "ts": "2026-12-27T10:57:29.814Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Agneau"
+  },
+  {
+    "id": "3da8626e-6d72-b4e3-8a2b-1db980a22cce",
+    "ts": "2026-12-27T10:56:26.382Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "6c33b9f2-7904-3996-acc1-60f43dc05c25",
+    "ts": "2026-12-27T10:55:59.952Z",
+    "ch": "influencefranco",
+    "artists": "Dan P & Sarah Fortin",
+    "title": "Wake Me Up"
+  },
+  {
     "id": "53163f07-d9a3-1bca-9e01-6eff97fb0c93",
     "ts": "2026-12-27T10:53:00.447Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Air",
     "title": "Sexy Boy (1998)"
-  },
-  {
-    "id": "df9f4c64-1f07-1346-bdd4-1a68c13bc972",
-    "ts": "2026-12-26T16:09:14.810Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "ede57920-c622-ffd3-85b6-042d7bb89fa0",
-    "ts": "2026-12-26T16:07:02.522Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "9087bd1f-ac1a-d794-1796-bcde88a5518e",
-    "ts": "2026-12-26T16:05:37.607Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
