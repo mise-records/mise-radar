@@ -1,5 +1,33 @@
 [
   {
+    "id": "b120e187-1f4d-dde2-b22a-3fb4deb017df",
+    "ts": "2026-12-27T23:03:36.834Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Charles",
+    "title": "emo"
+  },
+  {
+    "id": "b942f011-700e-65d1-eab1-bc8f3ad43476",
+    "ts": "2026-12-27T23:02:00.514Z",
+    "ch": "lestubesfranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "b1d0c29b-a6c1-9d05-e6ba-79ec69c19fa2",
+    "ts": "2026-12-27T23:00:59.816Z",
+    "ch": "influencefranco",
+    "artists": "Loussa",
+    "title": "Vybe"
+  },
+  {
+    "id": "1a1a8310-920a-994c-9921-99c0f755f62f",
+    "ts": "2026-12-27T23:00:01.669Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Sortir de l’ordinaire"
+  },
+  {
     "id": "0c58fd01-b5f4-d0f4-2792-9e4004082ce3",
     "ts": "2026-12-27T22:57:56.294Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emma Lepine",
     "title": "Dechire mes pages"
-  },
-  {
-    "id": "fdd60186-f50f-82c0-df12-c33e356a3870",
-    "ts": "2026-12-27T04:06:09.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "8add8dd6-b7fa-4592-14ba-785260d6cf62",
-    "ts": "2026-12-27T04:05:43.662Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "56c4b265-4d9d-5f67-683e-9c3a60fe6f05",
-    "ts": "2026-12-27T04:02:53.910Z",
-    "ch": "attitudefranco",
-    "artists": "Les Lunatiques",
-    "title": "Sudation"
-  },
-  {
-    "id": "227cfe89-41b5-695d-f730-4c8ac7fa4697",
-    "ts": "2026-12-27T04:01:46.338Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Entre Matane et Baton Rouge (2007)"
   }
 ]
