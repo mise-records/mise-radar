@@ -1,5 +1,26 @@
 [
   {
+    "id": "5937f275-91c8-9d44-e4ae-f76745acb119",
+    "ts": "2026-12-27T07:53:47.779Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette",
+    "title": "Le bon choix"
+  },
+  {
+    "id": "0de2767a-03ff-34ef-bc75-11c8db574545",
+    "ts": "2026-12-27T07:51:07.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "94dc17d2-87be-bb13-2e0b-b490ac89652c",
+    "ts": "2026-12-27T07:50:47.470Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
     "id": "f56bb95d-a35e-a8af-bef3-b1ad8582e3f9",
     "ts": "2026-12-27T07:49:37.201Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "44584f69-8bf8-b762-cb7a-a3fa4709577b",
-    "ts": "2026-12-26T12:59:14.737Z",
-    "ch": "attitudefranco",
-    "artists": "Forêt Marine",
-    "title": "Je construis mon château"
-  },
-  {
-    "id": "7a596c98-00a4-0fff-c960-459d1926bfc6",
-    "ts": "2026-12-26T12:57:26.718Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "ddecedd3-2139-1e1d-5fed-8fd477466826",
-    "ts": "2026-12-26T12:56:51.435Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
   }
 ]
