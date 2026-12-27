@@ -1,5 +1,40 @@
 [
   {
+    "id": "5caff443-253d-76d3-b507-6016d7822f28",
+    "ts": "2026-12-27T23:19:31.515Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "ebf4ec6d-2a41-7a94-239c-d8001e6b0ba2",
+    "ts": "2026-12-27T23:17:47.952Z",
+    "ch": "influencefranco",
+    "artists": "Jessy-James & M2V",
+    "title": "Rien"
+  },
+  {
+    "id": "09d7720b-904e-6a6e-5677-6f8bc37d7e53",
+    "ts": "2026-12-27T23:17:36.128Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "a5573339-149a-13ba-0c12-92584529ca32",
+    "ts": "2026-12-27T23:16:13.891Z",
+    "ch": "attitudefranco",
+    "artists": "Renzo Rivolta",
+    "title": "Caroline"
+  },
+  {
+    "id": "0a4cf8fc-99b3-7e99-296e-2c3afc0dac28",
+    "ts": "2026-12-27T23:14:41.437Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "On porte pas de polo"
+  },
+  {
     "id": "1f012a16-6934-ed05-06cb-0ab537132f4c",
     "ts": "2026-12-27T23:13:13.106Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gros Big",
     "title": "Quebec Blues"
-  },
-  {
-    "id": "7874240b-a146-0312-aa3f-8208ddc70987",
-    "ts": "2026-12-27T04:23:17.003Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "58a185e7-19a2-ae1b-cecd-03b27b850c0c",
-    "ts": "2026-12-27T04:22:31.004Z",
-    "ch": "attitudefranco",
-    "artists": "Argile",
-    "title": "Anesthésie"
-  },
-  {
-    "id": "a7080beb-e076-209b-d77a-2da29fb377d6",
-    "ts": "2026-12-27T04:21:16.838Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "1c7d6ad9-695d-63a1-4090-e4d99ca7f3d2",
-    "ts": "2026-12-27T04:19:48.368Z",
-    "ch": "attitudefranco",
-    "artists": "jacob d'amour",
-    "title": "J'espere"
-  },
-  {
-    "id": "e59a5e5f-a924-1515-ccc0-061af604ee16",
-    "ts": "2026-12-27T04:19:42.649Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
   }
 ]
