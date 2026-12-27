@@ -1,5 +1,33 @@
 [
   {
+    "id": "de803152-8fe8-854b-6e0e-36871220e0db",
+    "ts": "2026-12-27T01:44:01.162Z",
+    "ch": "influencefranco",
+    "artists": "Samian Feat. Shauit",
+    "title": "Les nomades (2007)"
+  },
+  {
+    "id": "9aaf0a0c-22fa-0146-5efb-a58695b9b0b2",
+    "ts": "2026-12-27T01:42:00.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "b7dd6b5b-c571-7a6f-2453-b00a3ecbd4d3",
+    "ts": "2026-12-27T01:41:56.335Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "Elle m'a dit (2003)"
+  },
+  {
+    "id": "5bfefd64-12df-1523-ea03-5592b0d1a8e9",
+    "ts": "2026-12-27T01:40:16.626Z",
+    "ch": "influencefranco",
+    "artists": "Marilou",
+    "title": "Néant ordinaire"
+  },
+  {
     "id": "fe03f902-4d07-58f5-b36c-8086fec5f511",
     "ts": "2026-12-27T01:38:32.056Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "cfe2df24-8472-323d-f520-6460042f6d48",
-    "ts": "2026-12-26T06:45:15.810Z",
-    "ch": "influencefranco",
-    "artists": "Georgio & Coeur de Pirate",
-    "title": "Concept flou"
-  },
-  {
-    "id": "9c7fdbd7-2300-bc71-bb25-1c2f8e6746c0",
-    "ts": "2026-12-26T06:45:09.188Z",
-    "ch": "attitudefranco",
-    "artists": "Thrash La Reine",
-    "title": "Derrière Le Masque"
-  },
-  {
-    "id": "ca215cba-2ab3-b0b3-560b-623d56946127",
-    "ts": "2026-12-26T06:44:25.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "c8a03d9a-bbb0-bfef-7fad-00525001d7b3",
-    "ts": "2026-12-26T06:41:59.673Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Asile"
   }
 ]
