@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5a1f8af-97a1-90cc-726d-a21e0a416809",
+    "ts": "2026-12-27T05:07:09.822Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "3f9220b8-264e-7b1a-dda3-923e6bc4be66",
+    "ts": "2026-12-27T05:06:00.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Elle"
+  },
+  {
+    "id": "c17738ab-55ff-f3c0-1001-db3758507a33",
+    "ts": "2026-12-27T05:05:52.122Z",
+    "ch": "attitudefranco",
+    "artists": "Nuage Flou",
+    "title": "La vie des rois"
+  },
+  {
     "id": "754a9a48-4830-b167-5b16-41e8bd844377",
     "ts": "2026-12-27T05:03:55.284Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Brunet",
     "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "5403cb43-f467-ef84-d68c-12b0e1b9b024",
-    "ts": "2026-12-26T10:17:29.087Z",
-    "ch": "influencefranco",
-    "artists": "Farfadet",
-    "title": "Post It"
-  },
-  {
-    "id": "40f79bd2-a3e2-c9cc-7b1e-815a1a6f7227",
-    "ts": "2026-12-26T10:16:49.116Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "064ecaa8-0732-d12f-873d-3d397b592bab",
-    "ts": "2026-12-26T10:14:57.100Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
   }
 ]
