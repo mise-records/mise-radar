@@ -1,5 +1,47 @@
 [
   {
+    "id": "6847ef63-eaf5-e437-7c36-a05ee69f439a",
+    "ts": "2026-12-27T20:33:38.334Z",
+    "ch": "influencefranco",
+    "artists": "C-Drik, Dj Horg, Paranoize",
+    "title": "Billy"
+  },
+  {
+    "id": "1282d3f7-982d-9b5d-77c6-5ca909a9a753",
+    "ts": "2026-12-27T20:32:41.637Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
+    "id": "14337351-2fd6-2e8c-f99c-778660891d9e",
+    "ts": "2026-12-27T20:32:29.863Z",
+    "ch": "lestubesfranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "5cbfc113-cf4c-fef8-5ebd-24e1fe636618",
+    "ts": "2026-12-27T20:30:08.665Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-mai",
+    "title": "Tout le monde a ses raisons"
+  },
+  {
+    "id": "197f083c-5a78-b523-0d58-d440bc635031",
+    "ts": "2026-12-27T20:30:03.577Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
+    "id": "1bf3de13-3123-44c6-669d-8e9be5cf845f",
+    "ts": "2026-12-27T20:29:58.011Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
     "id": "0b41c0ca-44a8-3eb2-53e2-50c4942fb7b0",
     "ts": "2026-12-27T20:26:58.192Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Y'a des matins (1990)"
-  },
-  {
-    "id": "5677c110-d218-62ca-1b0f-881c837a90d4",
-    "ts": "2026-12-27T01:37:34.735Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Amour ecran"
-  },
-  {
-    "id": "0686bed6-7d96-4e1f-9986-21ea1c293f52",
-    "ts": "2026-12-27T01:35:08.147Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero, Aloe Blacc",
-    "title": "Night in Paris (avec Alexe)"
-  },
-  {
-    "id": "af8b27ef-7f2a-0754-7d1c-94c1f2929e12",
-    "ts": "2026-12-27T01:35:05.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "C'est le debut d'un temps... (1970)"
-  },
-  {
-    "id": "051ee799-c13d-ddab-8b4b-5f57e9cdd4f0",
-    "ts": "2026-12-27T01:34:50.144Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dolbeau-Mistassini"
-  },
-  {
-    "id": "e9921e20-6500-6589-a072-5c52486f638a",
-    "ts": "2026-12-27T01:32:13.115Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "0071f4e8-d332-fe57-a46b-e9f19d850fd3",
-    "ts": "2026-12-27T01:31:46.519Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
   }
 ]
