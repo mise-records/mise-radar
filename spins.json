@@ -1,5 +1,33 @@
 [
   {
+    "id": "a1a9e7f0-33fe-d5ab-44a6-ef321957c5bd",
+    "ts": "2026-12-27T16:14:02.918Z",
+    "ch": "attitudefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Lumiere"
+  },
+  {
+    "id": "8b29625f-29e8-de5c-400b-48a180575275",
+    "ts": "2026-12-27T16:11:46.238Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "fd96dd95-08ad-abfd-80b2-c7a32d81af2e",
+    "ts": "2026-12-27T16:11:21.566Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "7df65b9e-cc2a-88a4-c348-db0cdaf7bc5e",
+    "ts": "2026-12-27T16:10:54.233Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Il y a tant a faire (2016)"
+  },
+  {
     "id": "f4d91163-5d79-70ea-2142-ba03ad861919",
     "ts": "2026-12-27T16:08:39.315Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yvon Kreve",
     "title": "Le vet (2005)"
-  },
-  {
-    "id": "049b1172-da01-23f9-8505-22cb830df1d9",
-    "ts": "2026-12-26T21:19:36.543Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "71d38007-a55f-4b51-f278-2e2a514676a6",
-    "ts": "2026-12-26T21:17:44.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "e5dcbfef-1bf1-e546-5de2-777afb269d83",
-    "ts": "2026-12-26T21:16:03.725Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "10a2b4bb-75c4-29dd-889a-c03a8d0af266",
-    "ts": "2026-12-26T21:14:45.333Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
   }
 ]
