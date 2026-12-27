@@ -1,5 +1,26 @@
 [
   {
+    "id": "5b299503-9fee-71fc-0d5b-b379e0324fa6",
+    "ts": "2026-12-27T19:06:28.693Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "475b7c96-9b6e-9aaa-52b0-3d143b2f4eed",
+    "ts": "2026-12-27T19:05:03.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
+    "id": "968767d8-1349-3c72-c724-812b900594bc",
+    "ts": "2026-12-27T19:04:59.867Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
     "id": "278a4b72-4473-0c44-abe4-b8fefdc86896",
     "ts": "2026-12-27T19:04:15.483Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Paul Cargnello",
     "title": "200 piastres"
-  },
-  {
-    "id": "109f2cfc-d669-2f5d-73af-ba3e5c09aa53",
-    "ts": "2026-12-27T00:09:02.892Z",
-    "ch": "influencefranco",
-    "artists": "Khaled",
-    "title": "C'est la vie (2012)"
-  },
-  {
-    "id": "13d6cf16-cb56-b54e-3b6e-51af3ab40838",
-    "ts": "2026-12-27T00:07:58.287Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "d8ceb387-723a-6ce5-4674-0ce2a149b30a",
-    "ts": "2026-12-27T00:06:29.710Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Tout pour plaire (radio edit)"
   }
 ]
