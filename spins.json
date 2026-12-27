@@ -1,5 +1,26 @@
 [
   {
+    "id": "c7d27966-7171-ab0f-9e9a-e3f03f910ca8",
+    "ts": "2026-12-27T08:12:56.224Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Runaway"
+  },
+  {
+    "id": "cd51b8fb-8498-da97-eb53-027d00f223d9",
+    "ts": "2026-12-27T08:12:42.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "fc6c43d9-8c42-49ed-ff91-7e51e9536afc",
+    "ts": "2026-12-27T08:10:53.462Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
     "id": "db576064-f179-100f-c45e-38d70be6d972",
     "ts": "2026-12-27T08:10:08.799Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jeunes rêveurs",
     "title": "D'la misère"
-  },
-  {
-    "id": "6429e281-3efe-1d75-5e45-ca52a957893c",
-    "ts": "2026-12-26T13:19:12.799Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
-  },
-  {
-    "id": "8a1bd534-11a9-d80b-b34c-fcb5126e3664",
-    "ts": "2026-12-26T13:19:11.121Z",
-    "ch": "lestubesfranco",
-    "artists": "Kaïn",
-    "title": "Le monde à mes yeux"
-  },
-  {
-    "id": "14c405b3-77c8-0c38-9164-d6314dd7da40",
-    "ts": "2026-12-26T13:16:18.913Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Kearney",
-    "title": "Out of stock"
   }
 ]
