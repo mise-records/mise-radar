@@ -1,5 +1,40 @@
 [
   {
+    "id": "1636b56b-2ec7-0cd3-e5e7-8130c3b8b2da",
+    "ts": "2026-12-27T18:54:33.812Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "1b9a009e-2572-4d5d-cccb-521299db07e3",
+    "ts": "2026-12-27T18:53:25.599Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "dc052464-6ecd-7e86-dd0a-369bee86efaf",
+    "ts": "2026-12-27T18:51:00.836Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "73b98dac-3bbb-ef0a-7b15-22b638f45fd1",
+    "ts": "2026-12-27T18:50:35.312Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "7e0b29ab-780f-f5c4-6987-1581772f56fd",
+    "ts": "2026-12-27T18:50:33.611Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "T'es dans la lune (1989)"
+  },
+  {
     "id": "eba769b5-5fd7-445d-4a3e-a367854ff8fb",
     "ts": "2026-12-27T18:47:43.713Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "0eceec7a-91ea-0f0d-5282-fd37b24fceae",
-    "ts": "2026-12-26T23:57:58.033Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Souvenir"
-  },
-  {
-    "id": "594b89c0-67af-545d-fad6-2dba11ff23ce",
-    "ts": "2026-12-26T23:55:54.226Z",
-    "ch": "attitudefranco",
-    "artists": "Mordicus",
-    "title": "Pays des merveilles"
-  },
-  {
-    "id": "c391e42d-a71c-b45a-fc70-3910d07c2472",
-    "ts": "2026-12-26T23:54:56.299Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "AFROKEB"
-  },
-  {
-    "id": "bf843735-5f9d-a8e4-6cb7-9f682a79cd40",
-    "ts": "2026-12-26T23:53:20.699Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "fca54824-da49-d69c-3f63-a22aa92f243f",
-    "ts": "2026-12-26T23:52:32.603Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
   }
 ]
