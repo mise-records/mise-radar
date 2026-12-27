@@ -1,5 +1,40 @@
 [
   {
+    "id": "c20a8628-42f8-ebda-68e0-e2e7dd2b1de4",
+    "ts": "2026-12-27T15:18:37.984Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "Friday Night"
+  },
+  {
+    "id": "c99eead5-71d8-1d45-7976-0e9887298c55",
+    "ts": "2026-12-27T15:17:50.926Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilbert Becaud",
+    "title": "Je Reviens Te Chercher (1967)"
+  },
+  {
+    "id": "efb3c269-d764-865e-9a75-5f1c975c7a54",
+    "ts": "2026-12-27T15:17:38.895Z",
+    "ch": "attitudefranco",
+    "artists": "Matt Holubowski",
+    "title": "L'imposteur"
+  },
+  {
+    "id": "489b5ca3-78fe-4dda-e5d0-a0ff3eff28f1",
+    "ts": "2026-12-27T15:14:53.824Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Gaye"
+  },
+  {
+    "id": "f57901f4-ee8b-33bd-1d5a-5475ffe18ec7",
+    "ts": "2026-12-27T15:14:24.266Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
     "id": "1d67e7d7-4a19-bf74-00cb-8d8edf685396",
     "ts": "2026-12-27T15:13:39.896Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King",
     "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "970a47ce-972e-ecf8-d8e9-1b6593415f3c",
-    "ts": "2026-12-26T20:23:03.163Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "6bb5b7d7-b49d-3d1c-94f1-6ab4511b3872",
-    "ts": "2026-12-26T20:20:33.493Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "768a1343-4bbe-7158-8be2-4ed6eb293d61",
-    "ts": "2026-12-26T20:20:27.275Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "1f79fabc-ce80-e824-58e2-8078620d9558",
-    "ts": "2026-12-26T20:20:08.606Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "d54f02f7-6935-421c-f5ab-a5a903f358f9",
-    "ts": "2026-12-26T20:16:31.498Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
