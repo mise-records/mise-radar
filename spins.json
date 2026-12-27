@@ -1,5 +1,26 @@
 [
   {
+    "id": "56c4b265-4d9d-5f67-683e-9c3a60fe6f05",
+    "ts": "2026-12-27T04:02:53.910Z",
+    "ch": "attitudefranco",
+    "artists": "Les Lunatiques",
+    "title": "Sudation"
+  },
+  {
+    "id": "227cfe89-41b5-695d-f730-4c8ac7fa4697",
+    "ts": "2026-12-27T04:01:46.338Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Entre Matane et Baton Rouge (2007)"
+  },
+  {
+    "id": "0f0c2646-70a3-9e29-d243-4cec67d13a60",
+    "ts": "2026-12-27T04:01:23.986Z",
+    "ch": "influencefranco",
+    "artists": "Emmanuelle Querry",
+    "title": "Supersonique"
+  },
+  {
     "id": "b044331d-b679-8ca7-5911-73fc8967bf60",
     "ts": "2026-12-27T03:58:51.420Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "5d9dcc95-a980-0353-d5b2-0589f99682eb",
-    "ts": "2026-12-26T09:07:17.663Z",
-    "ch": "attitudefranco",
-    "artists": "Gilles Vigneault",
-    "title": "Pendant Que (1963)"
-  },
-  {
-    "id": "b6e5ccf5-0550-5f7c-b408-5938dd8af6f3",
-    "ts": "2026-12-26T09:06:19.762Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "L'amour du troisieme couplet"
-  },
-  {
-    "id": "4b2d2df3-f199-a73b-2843-60c068e13291",
-    "ts": "2026-12-26T09:06:02.408Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
   }
 ]
