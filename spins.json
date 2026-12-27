@@ -1,5 +1,33 @@
 [
   {
+    "id": "ede956f0-c250-ebce-cdc3-15a1a2ae18a5",
+    "ts": "2026-12-27T13:19:17.919Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "e1d280cc-8134-62aa-aee9-e4f76da92ca6",
+    "ts": "2026-12-27T13:19:15.608Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Invincible"
+  },
+  {
+    "id": "7ba3f97d-c892-c5be-911d-613d5a12e806",
+    "ts": "2026-12-27T13:18:43.315Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "760916de-71f8-3334-0ec3-9fb485db6a67",
+    "ts": "2026-12-27T13:17:03.255Z",
+    "ch": "influencefranco",
+    "artists": "Sloan Lucas",
+    "title": "Oh Gawd"
+  },
+  {
     "id": "021b0b8f-bf0d-49f0-d4a7-43a0a862bb12",
     "ts": "2026-12-27T13:13:59.608Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "008af150-baf9-1a1d-cd0b-f157b8fb8a83",
-    "ts": "2026-12-26T18:25:00.261Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
-  },
-  {
-    "id": "2eb0800d-3add-d81a-3402-3b6a9508950a",
-    "ts": "2026-12-26T18:22:48.028Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "3923393b-84fd-5190-dab7-ada94e62134c",
-    "ts": "2026-12-26T18:22:22.952Z",
-    "ch": "influencefranco",
-    "artists": "Petit Roi",
-    "title": "Labyrinthe"
-  },
-  {
-    "id": "f6acae2e-3b4a-26fc-c8f6-cc7c57070060",
-    "ts": "2026-12-26T18:21:49.812Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Ford",
-    "title": "Château De Cartes"
   }
 ]
