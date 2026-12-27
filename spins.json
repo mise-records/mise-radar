@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3ad1e65-6137-cdde-2a86-e1788b218f5e",
+    "ts": "2026-12-27T11:07:19.415Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (Acoustique)"
+  },
+  {
+    "id": "d40092f8-f340-7365-3e60-4d468a2f6df2",
+    "ts": "2026-12-27T11:07:17.756Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
+    "id": "e77987f3-7ad3-a24f-7a25-3f92892a26fa",
+    "ts": "2026-12-27T11:06:39.990Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
     "id": "88758667-0f41-c407-d926-f0b34c0dbc70",
     "ts": "2026-12-27T11:04:40.248Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Charge a bloc"
-  },
-  {
-    "id": "cfd21059-89d2-27d6-5555-0598db487249",
-    "ts": "2026-12-26T16:20:08.772Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
-  },
-  {
-    "id": "ac99d914-3f6a-98fa-27ca-b9aa6a189dd2",
-    "ts": "2026-12-26T16:18:42.296Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "65e7b92f-3aa5-551c-2259-16cbd4d1bee2",
-    "ts": "2026-12-26T16:18:32.204Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
