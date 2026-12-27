@@ -1,5 +1,26 @@
 [
   {
+    "id": "9209c065-dac7-f913-a588-094ca3ddcf4e",
+    "ts": "2026-12-27T08:02:24.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "54c5d3b6-ab11-dcdb-ddda-41e2f4fb0e4b",
+    "ts": "2026-12-27T08:02:14.947Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Avant de disparaître"
+  },
+  {
+    "id": "2602c9af-40da-fffc-7f7a-82bd526e718b",
+    "ts": "2026-12-27T08:00:34.482Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
     "id": "b7567934-b983-34cf-e329-e2153d239828",
     "ts": "2026-12-27T07:58:39.745Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "43831eba-12be-901f-6d64-d3440f9727c8",
-    "ts": "2026-12-26T13:08:10.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lalonde",
-    "title": "Attention la vie est courte (1970)"
-  },
-  {
-    "id": "f57b2a42-da0b-7971-4495-0b227b646c04",
-    "ts": "2026-12-26T13:07:41.896Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Je chante comme un coyote (1978)"
-  },
-  {
-    "id": "7edbdf3d-a767-8104-a2a5-cf9e7e705048",
-    "ts": "2026-12-26T13:06:27.882Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
   }
 ]
