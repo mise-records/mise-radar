@@ -1,5 +1,33 @@
 [
   {
+    "id": "9531b662-f4b9-4791-60fd-78c5fbbd9481",
+    "ts": "2026-12-27T20:38:40.748Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "c2811a48-258a-65e1-0a97-6d12813b9989",
+    "ts": "2026-12-27T20:37:24.754Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "e3ca218d-f003-07f0-b72d-b8ad1eb108db",
+    "ts": "2026-12-27T20:36:31.819Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
+    "id": "168ec763-1013-e188-39a6-d25a42fb00fa",
+    "ts": "2026-12-27T20:35:55.541Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
     "id": "6847ef63-eaf5-e437-7c36-a05ee69f439a",
     "ts": "2026-12-27T20:33:38.334Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Étienne Coppée",
     "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "b7dd6b5b-c571-7a6f-2453-b00a3ecbd4d3",
-    "ts": "2026-12-27T01:41:56.335Z",
-    "ch": "attitudefranco",
-    "artists": "Cali",
-    "title": "Elle m'a dit (2003)"
-  },
-  {
-    "id": "5bfefd64-12df-1523-ea03-5592b0d1a8e9",
-    "ts": "2026-12-27T01:40:16.626Z",
-    "ch": "influencefranco",
-    "artists": "Marilou",
-    "title": "Néant ordinaire"
-  },
-  {
-    "id": "fe03f902-4d07-58f5-b36c-8086fec5f511",
-    "ts": "2026-12-27T01:38:32.056Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "3e845d87-845e-728d-fe79-e73e30450208",
-    "ts": "2026-12-27T01:37:49.849Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Y'a des matins (1990)"
   }
 ]
