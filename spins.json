@@ -1,5 +1,40 @@
 [
   {
+    "id": "0c58fd01-b5f4-d0f4-2792-9e4004082ce3",
+    "ts": "2026-12-27T22:57:56.294Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "554a54f4-f5e9-9834-080b-8c2c604f3b55",
+    "ts": "2026-12-27T22:57:53.561Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Paradis"
+  },
+  {
+    "id": "8b0dcccc-d70b-bf0e-5906-d72a6d619b44",
+    "ts": "2026-12-27T22:57:10.574Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Loue",
+    "title": "Chrysalide"
+  },
+  {
+    "id": "0ebf89e1-31fc-2821-1169-4ffefc056965",
+    "ts": "2026-12-27T22:54:21.259Z",
+    "ch": "influencefranco",
+    "artists": "Sarah Justine",
+    "title": "Blanc et noir"
+  },
+  {
+    "id": "afd7f172-0de3-3261-ab4b-093d8cacf67e",
+    "ts": "2026-12-27T22:54:12.419Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Correct"
+  },
+  {
     "id": "89c77b48-c0f4-50fa-d3cf-34f8a0f1a262",
     "ts": "2026-12-27T22:53:30.345Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Isabelle Boulay",
     "title": "Entre Matane et Baton Rouge (2007)"
-  },
-  {
-    "id": "0f0c2646-70a3-9e29-d243-4cec67d13a60",
-    "ts": "2026-12-27T04:01:23.986Z",
-    "ch": "influencefranco",
-    "artists": "Emmanuelle Querry",
-    "title": "Supersonique"
-  },
-  {
-    "id": "b044331d-b679-8ca7-5911-73fc8967bf60",
-    "ts": "2026-12-27T03:58:51.420Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "9ad91fb7-e229-e296-d9eb-182507f1634b",
-    "ts": "2026-12-27T03:58:51.100Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "d297deff-2fce-7efe-bdfa-d8f700c0244c",
-    "ts": "2026-12-27T03:58:44.892Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "d184e1a5-5625-8d12-7283-f6bd76234857",
-    "ts": "2026-12-27T03:55:55.224Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette",
-    "title": "Taxi miki (2007)"
   }
 ]
