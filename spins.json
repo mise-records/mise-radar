@@ -1,5 +1,33 @@
 [
   {
+    "id": "997fc704-7799-1e58-78d4-a90c629d7e78",
+    "ts": "2026-12-27T06:22:45.853Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Je leve mon verre"
+  },
+  {
+    "id": "52654ec0-226a-8069-4eba-ecaeb642ab0b",
+    "ts": "2026-12-27T06:21:53.089Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "413527eb-13c7-77f6-04ce-e3437322f253",
+    "ts": "2026-12-27T06:21:25.904Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "bf3a7946-3055-cb8e-3346-2ecaf3dad110",
+    "ts": "2026-12-27T06:20:34.815Z",
+    "ch": "attitudefranco",
+    "artists": "David Pineau",
+    "title": "Drapeau noir"
+  },
+  {
     "id": "34a8d077-2716-522a-8849-8e6da7578a81",
     "ts": "2026-12-27T06:18:58.657Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aime",
     "title": "Moi je taime"
-  },
-  {
-    "id": "55b2e2ea-0c38-4f65-f9e2-f6b601aa7407",
-    "ts": "2026-12-26T11:35:26.103Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "4a60d009-5088-311a-c7f1-2674f2c170b1",
-    "ts": "2026-12-26T11:34:23.204Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "dbb96be1-ea83-34ee-13b5-62b91d8d7d1a",
-    "ts": "2026-12-26T11:32:47.316Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "Friday Night"
-  },
-  {
-    "id": "581a042c-a376-bc18-d3cb-23bd3f3f204c",
-    "ts": "2026-12-26T11:32:13.188Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Lafontaine",
-    "title": "Coeur de loup (1989)"
   }
 ]
