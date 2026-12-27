@@ -1,5 +1,47 @@
 [
   {
+    "id": "74ac7866-8106-2d4d-6808-47caa26222c0",
+    "ts": "2026-12-27T11:34:08.264Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "1794d43a-2e8a-7893-dd4b-bde2cd183aa5",
+    "ts": "2026-12-27T11:33:21.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "5e538106-3155-c7bd-5c54-24fd6b353140",
+    "ts": "2026-12-27T11:31:30.260Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Eau saline"
+  },
+  {
+    "id": "3890a98d-e240-6930-1665-2be8502dadf5",
+    "ts": "2026-12-27T11:30:44.270Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
+    "id": "4b59ad01-fc9f-42e2-a0de-d893f41d3959",
+    "ts": "2026-12-27T11:30:01.946Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "7cf9ffc8-51b9-bfff-54e0-1ec61d080703",
+    "ts": "2026-12-27T11:29:03.072Z",
+    "ch": "influencefranco",
+    "artists": "Guillaume Frenette",
+    "title": "À notre bonheur"
+  },
+  {
     "id": "720d0a88-a3fc-4b5c-41be-e1f7d50afc16",
     "ts": "2026-12-27T11:28:20.427Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallières",
     "title": "Lili"
-  },
-  {
-    "id": "1c5a5f77-b543-3c7e-80db-b52232a6cc4e",
-    "ts": "2026-12-26T16:46:32.433Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "À l'exterieur"
-  },
-  {
-    "id": "32428380-fd69-b0c6-005e-5bec342f1033",
-    "ts": "2026-12-26T16:44:34.981Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "4987fe4d-a996-7117-91b4-5120d840e3c4",
-    "ts": "2026-12-26T16:44:24.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "6b9396d9-afdc-1150-806f-29abb2a2d223",
-    "ts": "2026-12-26T16:43:55.636Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Brunet",
-    "title": "J'fais d'mon mieux"
-  },
-  {
-    "id": "54928206-35ff-342b-7b9a-31acb234210b",
-    "ts": "2026-12-26T16:41:21.470Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "39eafa4b-d62c-7e2a-4af2-682ff7823bca",
-    "ts": "2026-12-26T16:41:05.176Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
   }
 ]
