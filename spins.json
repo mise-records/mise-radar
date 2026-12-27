@@ -1,5 +1,33 @@
 [
   {
+    "id": "456e7417-f520-2afa-9b56-11b53318bf02",
+    "ts": "2026-12-27T07:02:53.007Z",
+    "ch": "attitudefranco",
+    "artists": "Elegie",
+    "title": "Promesse"
+  },
+  {
+    "id": "6323aa49-99c8-d71c-99db-24fce19ce392",
+    "ts": "2026-12-27T07:02:45.567Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Je ne te quitte pas"
+  },
+  {
+    "id": "5f9eed1d-7ae2-4626-0768-d489e754492c",
+    "ts": "2026-12-27T07:01:49.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "422d206c-a52b-d05b-3ca9-6b5189bf0eb1",
+    "ts": "2026-12-27T06:59:58.821Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
     "id": "6672f4c9-d85f-be4f-5922-f8f9b5fd7afa",
     "ts": "2026-12-27T06:59:16.504Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Darren Vaudreuil",
     "title": "Mauvais garçon"
-  },
-  {
-    "id": "0b71f712-7a9a-3baa-fd91-8bd5427fa0a5",
-    "ts": "2026-12-26T12:12:54.945Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "e7309e7f-5834-fbe2-a4f0-1c3c8e69d41e",
-    "ts": "2026-12-26T12:12:05.125Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Un jour il viendra mon amour (1970)"
-  },
-  {
-    "id": "5e7b41c5-1863-eeff-a191-c02eb78172ec",
-    "ts": "2026-12-26T12:09:49.868Z",
-    "ch": "influencefranco",
-    "artists": "Kathleen",
-    "title": "Ca va bien! (1993)"
-  },
-  {
-    "id": "d6152fbb-b7f4-d26e-643f-d11775f53068",
-    "ts": "2026-12-26T12:09:37.911Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
   }
 ]
