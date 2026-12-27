@@ -1,5 +1,26 @@
 [
   {
+    "id": "8e16c8ab-67cb-e8b6-2d1e-dea1727576c2",
+    "ts": "2026-12-27T12:58:02.505Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "09926ecd-915a-0ab9-a8ef-6f4eff5ec384",
+    "ts": "2026-12-27T12:57:58.542Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'Arc",
+    "title": "Pot masson"
+  },
+  {
+    "id": "71bbad8a-5a96-a2c7-9143-17a0c95ff34d",
+    "ts": "2026-12-27T12:57:14.947Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
     "id": "de6c68ba-0dd3-ac12-189e-d499d8852308",
     "ts": "2026-12-27T12:53:26.626Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Imposs",
     "title": "KET"
-  },
-  {
-    "id": "c30383d8-edc8-880f-691c-089f078454d3",
-    "ts": "2026-12-26T18:02:59.560Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "8aa29b41-ae23-5fed-8329-6d71e5c419ad",
-    "ts": "2026-12-26T18:02:11.952Z",
-    "ch": "attitudefranco",
-    "artists": "Bobo Ono",
-    "title": "Hollywood"
-  },
-  {
-    "id": "4d885d75-ca20-615d-b338-48b0e3639602",
-    "ts": "2026-12-26T18:00:07.457Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
