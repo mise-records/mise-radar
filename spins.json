@@ -1,5 +1,40 @@
 [
   {
+    "id": "754a9a48-4830-b167-5b16-41e8bd844377",
+    "ts": "2026-12-27T05:03:55.284Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "No Pain, No Game (feat. Souldia)"
+  },
+  {
+    "id": "e11702a1-26cf-4667-6ff5-4edf3dab2185",
+    "ts": "2026-12-27T05:02:56.606Z",
+    "ch": "attitudefranco",
+    "artists": "La Quête",
+    "title": "Dans ton piège"
+  },
+  {
+    "id": "66ed7d83-21c8-75f2-0c19-3ce782ddb30d",
+    "ts": "2026-12-27T05:00:47.099Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "263383d8-5b8f-079f-d6ca-d03f4a6849cc",
+    "ts": "2026-12-27T05:00:32.809Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "L'amour (2012)"
+  },
+  {
+    "id": "e4e453d8-44bf-7247-59fc-bfe1eb8bf67f",
+    "ts": "2026-12-27T05:00:03.331Z",
+    "ch": "attitudefranco",
+    "artists": "Dynamite Shakers",
+    "title": "Juste pour toi (Live chez Moune)"
+  },
+  {
     "id": "54cf931a-8711-e105-bda3-f61532e0560e",
     "ts": "2026-12-27T04:58:12.201Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "c2959800-1130-8b5e-83a6-5b08cf7a85e0",
-    "ts": "2026-12-26T10:13:43.751Z",
-    "ch": "attitudefranco",
-    "artists": "Gilbert Becaud",
-    "title": "L'orange (1964)"
-  },
-  {
-    "id": "cb09e3ac-8473-a7a0-eb27-3f58e4a3397a",
-    "ts": "2026-12-26T10:13:30.907Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "6ac1ce22-75e4-cc3d-27c7-d347e68b8697",
-    "ts": "2026-12-26T10:10:48.139Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Kalash",
-    "title": "Alpha"
-  },
-  {
-    "id": "88b923df-0bcf-a972-b062-ef7350d5bb74",
-    "ts": "2026-12-26T10:10:28.497Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "6db0163a-517d-ecb3-a2d4-8afdc2bcc07e",
-    "ts": "2026-12-26T10:09:10.530Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
   }
 ]
