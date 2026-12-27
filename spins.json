@@ -1,5 +1,26 @@
 [
   {
+    "id": "6ab26a1d-54fc-9f0b-128c-aae1fe8adfbb",
+    "ts": "2026-12-27T00:32:54.862Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "74e0b436-535a-b2e9-6128-dbe9c309e8f2",
+    "ts": "2026-12-27T00:31:49.938Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "c09fc39d-9e10-34ec-f614-7f97d5c319ad",
+    "ts": "2026-12-27T00:31:29.002Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "efc8e704-d98d-530a-777f-70c02ca6d97c",
     "ts": "2026-12-27T00:29:24.199Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia",
     "title": "Je suis comme je suis"
-  },
-  {
-    "id": "0561ebc8-a1fe-ac49-4b4a-cac5cc134ca9",
-    "ts": "2026-12-26T05:38:12.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
-  },
-  {
-    "id": "ccfd021b-af90-b6ef-def4-1f92f1659ff9",
-    "ts": "2026-12-26T05:36:38.544Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "19c855a4-9a8d-395c-fbfd-a46de69a6e14",
-    "ts": "2026-12-26T05:36:17.632Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
