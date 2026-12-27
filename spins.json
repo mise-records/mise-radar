@@ -1,5 +1,33 @@
 [
   {
+    "id": "5c21ea95-7a9a-4ca3-461d-f48bdaf955d4",
+    "ts": "2026-12-27T09:48:09.893Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Le delire"
+  },
+  {
+    "id": "6de5f496-f8fc-36ca-a987-323ea1c2c0e8",
+    "ts": "2026-12-27T09:46:43.137Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Ton coeur qui bat"
+  },
+  {
+    "id": "abc77332-028c-09df-27d0-b7d9424f73cf",
+    "ts": "2026-12-27T09:44:35.782Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "J'epile ton nom"
+  },
+  {
+    "id": "cd642dce-044e-0812-16b7-909ec50c28d3",
+    "ts": "2026-12-27T09:44:26.509Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "7da0c173-1594-e71a-b3a4-ac409a002f66",
     "ts": "2026-12-27T09:43:39.777Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "La Chicane",
     "title": "Calvaire (1998)"
-  },
-  {
-    "id": "8189072e-e094-a4fb-77fc-7351d689ab92",
-    "ts": "2026-12-26T14:56:44.855Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "a9f9cd44-7dcf-fe69-54ee-7875394ef91d",
-    "ts": "2026-12-26T14:56:43.679Z",
-    "ch": "attitudefranco",
-    "artists": "Max D Tremblay",
-    "title": "St-Misanthrope"
-  },
-  {
-    "id": "0d2c4b88-43ba-b88f-0bdd-4da03a530be4",
-    "ts": "2026-12-26T14:54:45.745Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "a7298d9e-3339-6887-5ac5-69c269284aad",
-    "ts": "2026-12-26T14:54:03.313Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
   }
 ]
