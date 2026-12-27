@@ -1,5 +1,33 @@
 [
   {
+    "id": "5841f287-dc90-8a56-01ee-a2b5fa59cc88",
+    "ts": "2026-12-27T10:48:03.042Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "b3f2b458-f537-7c90-a1e7-15504231185a",
+    "ts": "2026-12-27T10:47:39.162Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "0d1daf09-0479-c7c4-5ed1-860d28748cc3",
+    "ts": "2026-12-27T10:45:43.671Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Carmen",
+    "title": "L'aigle noir (1992)"
+  },
+  {
+    "id": "125a88f7-c9ce-5190-7ec9-25c6e446fcf9",
+    "ts": "2026-12-27T10:45:07.146Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "18"
+  },
+  {
     "id": "1153f62f-6992-03da-d571-c2c73e9dd022",
     "ts": "2026-12-27T10:44:46.560Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "maudit vincent",
     "title": "Complique"
-  },
-  {
-    "id": "45ab1b21-b12b-a2da-06e1-3c159c7a131b",
-    "ts": "2026-12-26T15:59:22.904Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "a04ddd40-522f-eff4-7442-f5100df884b5",
-    "ts": "2026-12-26T15:57:21.670Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "6e314139-a035-24cd-6ffe-41f80845e8d4",
-    "ts": "2026-12-26T15:57:10.921Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "07d4d0b3-7e6a-731c-9d39-b68462738c45",
-    "ts": "2026-12-26T15:56:52.135Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
   }
 ]
