@@ -1,5 +1,40 @@
 [
   {
+    "id": "ea423459-5fc1-20c5-483a-d9d8125ada1f",
+    "ts": "2026-12-27T16:49:10.561Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "a3f9b835-4b5c-e318-4d2c-db84f5ea48f2",
+    "ts": "2026-12-27T16:47:46.271Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "04dd3926-1580-077e-3a70-227107dfa144",
+    "ts": "2026-12-27T16:46:15.106Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "d15babb8-a64f-19e1-6cf2-c5f8eb5549c0",
+    "ts": "2026-12-27T16:45:16.864Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Je voudrais voir la mer (1988)"
+  },
+  {
+    "id": "7c9ae351-ca28-f39d-fd4e-681fded87f15",
+    "ts": "2026-12-27T16:44:37.498Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Candy"
+  },
+  {
     "id": "75c0f3a2-24b7-05fe-a504-42c418155d8c",
     "ts": "2026-12-27T16:42:39.042Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marjo",
     "title": "Doux (1986)"
-  },
-  {
-    "id": "3465f8b7-3eb2-51bb-d949-81e122317d8e",
-    "ts": "2026-12-26T21:52:24.712Z",
-    "ch": "influencefranco",
-    "artists": "Angele & Justice",
-    "title": "What You Want"
-  },
-  {
-    "id": "ea30d321-4e2b-bd9c-89c0-437cf6f34721",
-    "ts": "2026-12-26T21:51:20.124Z",
-    "ch": "lestubesfranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "10e1cdbd-302e-bca5-0d22-2037c930bb2b",
-    "ts": "2026-12-26T21:50:29.022Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "731817b3-cc04-10c3-2c88-1c851e8e2bbd",
-    "ts": "2026-12-26T21:49:27.717Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "bd9c927f-dde9-5595-589c-32d71c62d62f",
-    "ts": "2026-12-26T21:47:43.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
   }
 ]
