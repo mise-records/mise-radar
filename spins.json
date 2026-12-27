@@ -1,5 +1,40 @@
 [
   {
+    "id": "75dbc0a9-d03c-ad88-b937-c0238df40a26",
+    "ts": "2026-12-27T23:48:06.534Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
+    "id": "4a883bbb-cac5-6457-2ebf-4043608c237c",
+    "ts": "2026-12-27T23:48:00.673Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Tour du monde"
+  },
+  {
+    "id": "e7798938-cbba-3b73-2425-0bf085c177de",
+    "ts": "2026-12-27T23:47:08.208Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "16d4bbc4-5af0-b8a9-b22e-31d17a472732",
+    "ts": "2026-12-27T23:46:04.832Z",
+    "ch": "influencefranco",
+    "artists": "Mouss",
+    "title": "KINÉ 1"
+  },
+  {
+    "id": "6f167a72-a177-c858-a018-d4ae28f5d0b1",
+    "ts": "2026-12-27T23:44:33.312Z",
+    "ch": "attitudefranco",
+    "artists": "Perséide",
+    "title": "Amsterdam"
+  },
+  {
     "id": "8e159b88-71b2-1a01-7323-08b208332b7c",
     "ts": "2026-12-27T23:43:08.036Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "LYXE",
     "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "82a65bd4-a088-d76b-1a7e-ddae3f37a1dc",
-    "ts": "2026-12-27T04:52:01.831Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "710a4ddd-4abb-f82f-d6e2-81211ea85fe5",
-    "ts": "2026-12-27T04:50:04.957Z",
-    "ch": "attitudefranco",
-    "artists": "Ti-Beat",
-    "title": "Parlez-moi de lui (feat. Marcie)"
-  },
-  {
-    "id": "9efe85ad-8423-c3dc-a96c-ad2943d72549",
-    "ts": "2026-12-27T04:49:35.135Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "535fcbc0-a11e-0f7e-179c-2c6dea5eba79",
-    "ts": "2026-12-27T04:48:09.971Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "0278c71e-8d41-5a15-62e5-c5540132b562",
-    "ts": "2026-12-27T04:46:38.324Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Pow"
   }
 ]
