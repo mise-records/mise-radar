@@ -1,5 +1,40 @@
 [
   {
+    "id": "3c620e50-f10c-c041-f64d-bd5ddfc7d6fc",
+    "ts": "2026-12-27T20:02:34.341Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "e466bff1-c82a-9fa0-246a-90a9ad5e7a0f",
+    "ts": "2026-12-27T20:02:24.212Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "065d4869-bdba-ea46-8267-fcda83ed628a",
+    "ts": "2026-12-27T20:01:35.919Z",
+    "ch": "lestubesfranco",
+    "artists": "Hôtel Morphée",
+    "title": "Dernier jour"
+  },
+  {
+    "id": "08554efd-26e2-d945-8390-af8d40349322",
+    "ts": "2026-12-27T19:59:11.152Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "b5e9e0b0-a83a-447a-4262-9b30305d56c5",
+    "ts": "2026-12-27T19:58:57.099Z",
+    "ch": "influencefranco",
+    "artists": "Pierre Lapointe, Fishbach",
+    "title": "L'origine du mal"
+  },
+  {
     "id": "5847f84c-a074-2cc3-60da-cd6829323e32",
     "ts": "2026-12-27T19:57:12.866Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malaime Soleil",
     "title": "Je t'en veux"
-  },
-  {
-    "id": "e07d46f4-2501-962e-39b6-56a7f572737f",
-    "ts": "2026-12-27T01:06:30.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "43a3d2f9-3c8e-f26c-5508-2cc7a6b3f5c4",
-    "ts": "2026-12-27T01:06:21.182Z",
-    "ch": "influencefranco",
-    "artists": "Matthiew mak Laurence",
-    "title": "Mes racines"
-  },
-  {
-    "id": "93ce0ad2-2adb-737b-fc70-a4e5b1d4e63a",
-    "ts": "2026-12-27T01:04:22.329Z",
-    "ch": "attitudefranco",
-    "artists": "Charlie Juste",
-    "title": "Lanterne"
-  },
-  {
-    "id": "532895b5-3dc8-79de-c826-5963419ef334",
-    "ts": "2026-12-27T01:03:22.766Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "07b8cbf8-9e3c-3230-4dcc-270a9e80b76e",
-    "ts": "2026-12-27T01:02:58.369Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
   }
 ]
