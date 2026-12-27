@@ -1,5 +1,26 @@
 [
   {
+    "id": "2a2134da-0bdb-aef0-f46b-2cac8e415dc3",
+    "ts": "2026-12-27T04:06:46.011Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "fdd60186-f50f-82c0-df12-c33e356a3870",
+    "ts": "2026-12-27T04:06:09.357Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "8add8dd6-b7fa-4592-14ba-785260d6cf62",
+    "ts": "2026-12-27T04:05:43.662Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
     "id": "56c4b265-4d9d-5f67-683e-9c3a60fe6f05",
     "ts": "2026-12-27T04:02:53.910Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille & Vitaa",
     "title": "Ensemble"
-  },
-  {
-    "id": "1aa1cf1a-08a1-71bd-0cd9-02ec5a9f8c89",
-    "ts": "2026-12-26T09:10:05.097Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
-  },
-  {
-    "id": "2f5020d7-00cb-78dc-a325-a2a4085d222e",
-    "ts": "2026-12-26T09:09:53.264Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "37bbfbb7-53cb-7ce5-47a9-8ddb27d115c9",
-    "ts": "2026-12-26T09:09:52.878Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
   }
 ]
