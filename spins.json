@@ -1,5 +1,40 @@
 [
   {
+    "id": "921a5411-385a-d06a-2d07-d249dffe8498",
+    "ts": "2026-12-27T21:34:02.937Z",
+    "ch": "influencefranco",
+    "artists": "Charles Aznavour",
+    "title": "La boheme (Siks Edit)"
+  },
+  {
+    "id": "3376e50f-c8a9-99b2-28e5-ce8eca4013be",
+    "ts": "2026-12-27T21:34:02.008Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "48361aa7-eda0-f922-26e8-9c4ebb83d6d6",
+    "ts": "2026-12-27T21:32:34.604Z",
+    "ch": "attitudefranco",
+    "artists": "Bye Parula",
+    "title": "Quand vient le soir"
+  },
+  {
+    "id": "ba10e304-4961-c616-1a8a-cfb88818a337",
+    "ts": "2026-12-27T21:32:07.127Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain",
+    "title": "Les gentils, les mechants"
+  },
+  {
+    "id": "62cd4663-28f8-84b3-c670-2334093a232d",
+    "ts": "2026-12-27T21:30:33.228Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Mensonge"
+  },
+  {
     "id": "81ac0e2d-d54c-1418-7a5c-e782041c9ce4",
     "ts": "2026-12-27T21:28:35.678Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "PETiTOM",
     "title": "Où aller"
-  },
-  {
-    "id": "6b28d33a-0395-996a-5213-094968008697",
-    "ts": "2026-12-27T02:37:21.871Z",
-    "ch": "attitudefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Juste Amis [feat. Simon Proulx]"
-  },
-  {
-    "id": "21c14945-f11f-8f11-0748-dd4eb0b3f3f4",
-    "ts": "2026-12-27T02:37:03.561Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Je dois m'en aller (1986)"
-  },
-  {
-    "id": "b6b3e92e-6555-6ef3-3065-567d3aa0de66",
-    "ts": "2026-12-27T02:35:58.005Z",
-    "ch": "influencefranco",
-    "artists": "Eddy de Pretto",
-    "title": "sous influence"
-  },
-  {
-    "id": "d90e25e6-029a-4984-485c-7c775f034fa5",
-    "ts": "2026-12-27T02:33:30.520Z",
-    "ch": "attitudefranco",
-    "artists": "Bobo Ono",
-    "title": "Hollywood"
-  },
-  {
-    "id": "7ca2e7cf-eb33-2cb1-7d56-bd66a66c4db9",
-    "ts": "2026-12-27T02:33:02.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
   }
 ]
