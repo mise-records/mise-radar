@@ -1,5 +1,47 @@
 [
   {
+    "id": "8ef852cf-e840-bc8a-9fb8-e9e87942b775",
+    "ts": "2026-12-27T04:23:55.283Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "7874240b-a146-0312-aa3f-8208ddc70987",
+    "ts": "2026-12-27T04:23:17.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "58a185e7-19a2-ae1b-cecd-03b27b850c0c",
+    "ts": "2026-12-27T04:22:31.004Z",
+    "ch": "attitudefranco",
+    "artists": "Argile",
+    "title": "Anesthésie"
+  },
+  {
+    "id": "a7080beb-e076-209b-d77a-2da29fb377d6",
+    "ts": "2026-12-27T04:21:16.838Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "1c7d6ad9-695d-63a1-4090-e4d99ca7f3d2",
+    "ts": "2026-12-27T04:19:48.368Z",
+    "ch": "attitudefranco",
+    "artists": "jacob d'amour",
+    "title": "J'espere"
+  },
+  {
+    "id": "e59a5e5f-a924-1515-ccc0-061af604ee16",
+    "ts": "2026-12-27T04:19:42.649Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
     "id": "91cef1e9-f039-3850-1fe8-31191a0ffec9",
     "ts": "2026-12-27T04:17:41.089Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luan Larobina",
     "title": "Voz de mi vida"
-  },
-  {
-    "id": "d2e1319f-0d0d-7805-6a07-9755192cd07b",
-    "ts": "2026-12-26T09:28:09.956Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "f13ec785-ed24-6747-f58b-da9658a51e9d",
-    "ts": "2026-12-26T09:28:01.825Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "65446bdc-b859-08dc-c1af-c517449dfb2f",
-    "ts": "2026-12-26T09:27:57.210Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Fiori",
-    "title": "Le monde est virtuel"
-  },
-  {
-    "id": "60ea8544-e5c0-ba77-3ffa-1f53bf085287",
-    "ts": "2026-12-26T09:24:44.192Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Je voudrais voir New York (1987)"
-  },
-  {
-    "id": "8a6704b3-6b5d-6176-4244-bc9b31851bc0",
-    "ts": "2026-12-26T09:24:35.612Z",
-    "ch": "influencefranco",
-    "artists": "Joé Dwèt Filé & Burna Boy",
-    "title": "4 Kampé II"
-  },
-  {
-    "id": "b875bf3d-dc9f-5d93-4f44-f281c6775eed",
-    "ts": "2026-12-26T09:23:25.732Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
   }
 ]
