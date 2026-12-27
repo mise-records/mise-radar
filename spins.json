@@ -1,5 +1,47 @@
 [
   {
+    "id": "70877bee-2c35-9162-780d-17a930c69567",
+    "ts": "2026-12-27T22:39:17.294Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Mon Joe (1978)"
+  },
+  {
+    "id": "035c10cc-8337-c1b8-f452-4dab62ab4c79",
+    "ts": "2026-12-27T22:37:03.774Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "e646004f-89a4-9a14-3d93-115f4352dc24",
+    "ts": "2026-12-27T22:36:17.371Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
+    "id": "60618b1a-a352-8390-1828-c85074b8f383",
+    "ts": "2026-12-27T22:35:54.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "82acf999-361b-4c45-2cb3-bd5d0f64fc86",
+    "ts": "2026-12-27T22:33:59.918Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "786b0372-5684-37f6-df6a-37f16be0346d",
+    "ts": "2026-12-27T22:33:45.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Brault, Frechette",
+    "title": "Les p'tits coeurs (1978)"
+  },
+  {
     "id": "5c613fa9-2313-48a2-378b-c8705b76f9d1",
     "ts": "2026-12-27T22:33:24.905Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Trois Accords",
     "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "1da5a52d-47ad-6aac-59e1-dc40f9f4d67a",
-    "ts": "2026-12-27T03:42:19.033Z",
-    "ch": "attitudefranco",
-    "artists": "Sébastien Tellier & COLORS",
-    "title": "Parfum Diamant - A COLORS SHOW"
-  },
-  {
-    "id": "cdb922c3-ba74-3e22-f3f6-9d2672ea39a6",
-    "ts": "2026-12-27T03:39:27.455Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "0fcfdb0f-1825-358e-71e6-0f6e1589ccbb",
-    "ts": "2026-12-27T03:39:18.956Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "f1f366e1-a55b-27de-ab1e-18fe62c6e87f",
-    "ts": "2026-12-27T03:37:57.473Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "ecb8c442-aa86-e80a-0413-0cc2e6286978",
-    "ts": "2026-12-27T03:36:28.802Z",
-    "ch": "influencefranco",
-    "artists": "Thea",
-    "title": "BBY ME LAISSE PAS"
-  },
-  {
-    "id": "888a0051-1fa2-aed9-887e-b793085d243f",
-    "ts": "2026-12-27T03:36:04.662Z",
-    "ch": "lestubesfranco",
-    "artists": "Zaz",
-    "title": "De couleurs vives"
   }
 ]
