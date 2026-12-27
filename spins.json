@@ -1,5 +1,40 @@
 [
   {
+    "id": "d8bd08fd-8e37-c887-8f54-18b5767ab18a",
+    "ts": "2026-12-27T05:49:21.035Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Univers"
+  },
+  {
+    "id": "5a5ac870-0da8-588a-1f60-6d3386891d47",
+    "ts": "2026-12-27T05:49:02.329Z",
+    "ch": "attitudefranco",
+    "artists": "Mudie",
+    "title": "Lumiere de ton phone"
+  },
+  {
+    "id": "8505ec7b-6c2e-84cc-a9cb-e3b1f15a1567",
+    "ts": "2026-12-27T05:47:37.949Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "df2bfe54-3a77-992a-ca10-cb47d1ab0ae0",
+    "ts": "2026-12-27T05:46:33.789Z",
+    "ch": "influencefranco",
+    "artists": "Domeno, Eli Rose",
+    "title": "Gratte-Ciel"
+  },
+  {
+    "id": "d42e88f5-b849-f9c1-f62b-6039ee52d9c5",
+    "ts": "2026-12-27T05:46:15.583Z",
+    "ch": "attitudefranco",
+    "artists": "Vanwho",
+    "title": "Jusque-la"
+  },
+  {
     "id": "8af418db-7e78-16b3-7cf5-c9415bf36cbe",
     "ts": "2026-12-27T05:44:18.737Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "534cd0bd-2137-532e-0ac1-dee5973008ae",
-    "ts": "2026-12-26T11:00:07.603Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant XLV (1974)"
-  },
-  {
-    "id": "e5c9a0db-dbc3-5d38-f977-b5cf0a4e943a",
-    "ts": "2026-12-26T10:59:12.401Z",
-    "ch": "influencefranco",
-    "artists": "Ruby",
-    "title": "Balenciaga"
-  },
-  {
-    "id": "89e78e69-c4c6-3d98-d58f-5f68c2acd765",
-    "ts": "2026-12-26T10:57:12.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "0aebb10f-dfb5-7108-0127-cfcde26ba117",
-    "ts": "2026-12-26T10:56:56.329Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "abfc0ac1-6dff-e48a-5f66-aa22f0bc27f7",
-    "ts": "2026-12-26T10:55:50.454Z",
-    "ch": "influencefranco",
-    "artists": "Noem",
-    "title": "SANS TOi"
   }
 ]
