@@ -1,5 +1,26 @@
 [
   {
+    "id": "3a6d4af8-db80-9b27-cf9e-54b3dbd1ff49",
+    "ts": "2026-12-27T14:32:52.885Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "91e36f6c-fdae-f731-288e-4c6dd5090f6a",
+    "ts": "2026-12-27T14:31:32.401Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Pas pire"
+  },
+  {
+    "id": "0c2ca322-89ff-c773-3b31-d36f24a5afcd",
+    "ts": "2026-12-27T14:31:23.480Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
     "id": "476d2a48-0c43-a67d-aa3d-adf8e0ed03aa",
     "ts": "2026-12-27T14:29:25.581Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marc Déry",
     "title": "Ostie qu'y s'lève tard (2002)"
-  },
-  {
-    "id": "971d4c1b-0f5c-8e24-e5a9-1261cca60ed9",
-    "ts": "2026-12-26T19:35:26.815Z",
-    "ch": "lestubesfranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "544c452c-cb9d-254f-ed2f-fd06e5cf28e1",
-    "ts": "2026-12-26T19:34:29.103Z",
-    "ch": "influencefranco",
-    "artists": "Jamcrew",
-    "title": "Kraken"
-  },
-  {
-    "id": "9e30ba9a-0b19-0bed-dbc5-7ad9aac032fc",
-    "ts": "2026-12-26T19:32:47.612Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Rideau (1974)"
   }
 ]
