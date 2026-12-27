@@ -1,5 +1,47 @@
 [
   {
+    "id": "fe03f902-4d07-58f5-b36c-8086fec5f511",
+    "ts": "2026-12-27T01:38:32.056Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "3e845d87-845e-728d-fe79-e73e30450208",
+    "ts": "2026-12-27T01:37:49.849Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Y'a des matins (1990)"
+  },
+  {
+    "id": "5677c110-d218-62ca-1b0f-881c837a90d4",
+    "ts": "2026-12-27T01:37:34.735Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Amour ecran"
+  },
+  {
+    "id": "0686bed6-7d96-4e1f-9986-21ea1c293f52",
+    "ts": "2026-12-27T01:35:08.147Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "af8b27ef-7f2a-0754-7d1c-94c1f2929e12",
+    "ts": "2026-12-27T01:35:05.651Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "051ee799-c13d-ddab-8b4b-5f57e9cdd4f0",
+    "ts": "2026-12-27T01:34:50.144Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
     "id": "e9921e20-6500-6589-a072-5c52486f638a",
     "ts": "2026-12-27T01:32:13.115Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vulgaires Machins",
     "title": "Asile"
-  },
-  {
-    "id": "26336d1b-0350-dcd3-5c83-05da7d7aa5ea",
-    "ts": "2026-12-26T06:41:40.597Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "620f8d39-ceac-3d72-9a37-68446f768b61",
-    "ts": "2026-12-26T06:39:52.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Encore et encore (1993)"
-  },
-  {
-    "id": "06103ea4-1704-236e-3b59-918ad1350757",
-    "ts": "2026-12-26T06:38:46.321Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "46501d1c-0154-cdbc-4005-d19c9b7dd0e7",
-    "ts": "2026-12-26T06:37:57.094Z",
-    "ch": "attitudefranco",
-    "artists": "Reanimator",
-    "title": "L'appel du vide"
-  },
-  {
-    "id": "36e0d0d2-7e9a-169e-8bff-c138589c6c2b",
-    "ts": "2026-12-26T06:36:31.738Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
-  },
-  {
-    "id": "e104ed5c-8572-c69b-40ce-198e6b1e41fc",
-    "ts": "2026-12-26T06:36:22.529Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
   }
 ]
