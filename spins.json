@@ -1,5 +1,47 @@
 [
   {
+    "id": "dc4c1dd0-368d-1d7c-1b9c-e9145497f882",
+    "ts": "2026-12-28T16:40:31.258Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Hymne a la beaute du monde (1979)"
+  },
+  {
+    "id": "94624bf6-cada-8f03-db71-60832f44e9a5",
+    "ts": "2026-12-28T16:39:26.502Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piege a charme"
+  },
+  {
+    "id": "b691b75f-6394-ddc1-5007-4f33aab45e0c",
+    "ts": "2026-12-28T16:37:58.767Z",
+    "ch": "attitudefranco",
+    "artists": "Safia Nolin",
+    "title": "djurdjura (جبال جرجرة)"
+  },
+  {
+    "id": "a9934e3f-0df0-16aa-5677-8124b62b4eee",
+    "ts": "2026-12-28T16:36:28.397Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "993910dd-6c33-8021-54cf-1e3d4280bc98",
+    "ts": "2026-12-28T16:36:25.357Z",
+    "ch": "influencefranco",
+    "artists": "Corneille & Vitaa",
+    "title": "Ensemble"
+  },
+  {
+    "id": "9e3717ea-d55e-8ac2-0bcb-1ecc1f8d50ec",
+    "ts": "2026-12-28T16:35:02.122Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
     "id": "479eeffe-b46f-04b9-e0bf-ed7e6e512f5e",
     "ts": "2026-12-28T16:32:46.215Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LAVANDE",
     "title": "maison-chalet II"
-  },
-  {
-    "id": "c23af2fa-133d-cbb2-4b59-53169c754b10",
-    "ts": "2026-12-27T21:52:45.396Z",
-    "ch": "influencefranco",
-    "artists": "Trudy",
-    "title": "Go Solo (VF)"
-  },
-  {
-    "id": "52bbe6dd-7252-469b-730a-e6e80f775420",
-    "ts": "2026-12-27T21:50:53.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "J'ai l'rock'n'roll pis toe (1978)"
-  },
-  {
-    "id": "27f450fe-48d9-149b-23a8-809faa865314",
-    "ts": "2026-12-27T21:50:17.712Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "2ca3a6f6-ad36-4488-55a5-04f2c85fbac7",
-    "ts": "2026-12-27T21:49:11.986Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell et Anatole",
-    "title": "Souvent, longtemps, enormement"
-  },
-  {
-    "id": "a5c37902-86ab-cfe5-21dc-b1a6e8104874",
-    "ts": "2026-12-27T21:47:39.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "9309b537-b838-66ba-b1b2-cfbd2ebe64c4",
-    "ts": "2026-12-27T21:46:34.212Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
   }
 ]
