@@ -1,5 +1,40 @@
 [
   {
+    "id": "ab7a4c54-2969-57ca-931c-0c9276924b0a",
+    "ts": "2026-12-28T16:04:22.416Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "f3bd04a4-8750-1b00-ed3b-031fe057e067",
+    "ts": "2026-12-28T16:04:21.773Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Deposer les armes"
+  },
+  {
+    "id": "b7b377ba-b20b-366c-c052-d121f86c5059",
+    "ts": "2026-12-28T16:02:16.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim Corcoran",
+    "title": "C'est pour ca que je t'aime (1989)"
+  },
+  {
+    "id": "6fa8a6fa-3ccc-7c66-66fc-4c9b1da16cd6",
+    "ts": "2026-12-28T16:01:27.116Z",
+    "ch": "attitudefranco",
+    "artists": "Bye Parula",
+    "title": "Still Got The Spirit (version francophone)"
+  },
+  {
+    "id": "019349b3-f0b4-21ef-c857-6cf2b1b3de4d",
+    "ts": "2026-12-28T16:00:20.667Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
     "id": "5d6aefa7-65fa-f4b2-6a1d-9dce6efffb86",
     "ts": "2026-12-28T15:59:46.857Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "RIVE NORD",
     "title": "Idées météores"
-  },
-  {
-    "id": "57c15bff-8520-4bad-cebb-22a1244f3c71",
-    "ts": "2026-12-27T21:18:28.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
-  },
-  {
-    "id": "40c5617d-90b1-9cbf-74da-e4aa9d80807e",
-    "ts": "2026-12-27T21:18:09.966Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Parce qu'on vient de loin (acoustique)"
-  },
-  {
-    "id": "69c94b64-c6e1-cb55-79ea-ad75e09d4de7",
-    "ts": "2026-12-27T21:15:44.852Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Blouin",
-    "title": "Dans ma botte"
-  },
-  {
-    "id": "ba1c7a02-a9d5-18cf-f02c-0f4057c3ee4a",
-    "ts": "2026-12-27T21:15:40.272Z",
-    "ch": "attitudefranco",
-    "artists": "Les Lunatiques",
-    "title": "F*ck that shit"
-  },
-  {
-    "id": "5db0553f-d92c-131c-9c43-67eedd0bccd0",
-    "ts": "2026-12-27T21:14:09.074Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
   }
 ]
