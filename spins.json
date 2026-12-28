@@ -1,5 +1,40 @@
 [
   {
+    "id": "6b675139-22e9-bf49-15fb-d270fdeb6d16",
+    "ts": "2026-12-28T20:19:05.579Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "31339e6c-7d7d-5fcf-1f57-12bd683adec1",
+    "ts": "2026-12-28T20:18:55.994Z",
+    "ch": "attitudefranco",
+    "artists": "Kinkead",
+    "title": "Atomic Suzie"
+  },
+  {
+    "id": "32927204-1295-759b-48fb-8716ec933b20",
+    "ts": "2026-12-28T20:17:15.272Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
+    "id": "b65f025a-58cf-8df0-b907-aac0cbe75b5f",
+    "ts": "2026-12-28T20:16:18.848Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "05727173-6e2f-6396-ff05-dfda38d2a218",
+    "ts": "2026-12-28T20:15:39.020Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
     "id": "96e5675d-c68a-9f3a-5441-65a870f993b3",
     "ts": "2026-12-28T20:13:18.878Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Will Verreault",
     "title": "Feu de foret"
-  },
-  {
-    "id": "3320bc98-e5a7-78d3-2147-620bb6d3b4a9",
-    "ts": "2026-12-28T01:27:08.774Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "71eb000e-e623-83f1-3fd5-ea4605439208",
-    "ts": "2026-12-28T01:26:42.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "4b9f1f56-0be8-6a82-33d2-a9638c192313",
-    "ts": "2026-12-28T01:24:30.326Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "d5cd9e8e-d4b8-f7ae-783c-1cef59fe4062",
-    "ts": "2026-12-28T01:24:30.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "10b39f6c-6705-8563-afdc-55949d3133f5",
-    "ts": "2026-12-28T01:24:06.313Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
