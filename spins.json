@@ -1,5 +1,40 @@
 [
   {
+    "id": "3cac4621-6faf-e8b7-f387-cd96eee07bca",
+    "ts": "2026-12-28T19:44:05.395Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "46fc29a2-87ce-2ed1-4c26-9ae3547c7036",
+    "ts": "2026-12-28T19:43:52.881Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "91b9fc7e-4df6-a231-956e-ddd993b2d29c",
+    "ts": "2026-12-28T19:43:35.555Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "26c2956e-9555-5778-ca0b-2302025241ad",
+    "ts": "2026-12-28T19:40:18.792Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
+    "id": "d35d8932-c370-8bb3-6ce3-f4586a90b7a0",
+    "ts": "2026-12-28T19:39:57.643Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
     "id": "004e3731-c1be-9f02-009c-46c4cb49801d",
     "ts": "2026-12-28T19:38:58.330Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noé Talbot",
     "title": "Va donc te trouver une job"
-  },
-  {
-    "id": "05e51f48-330e-5046-3fe6-811f60adaf62",
-    "ts": "2026-12-28T00:51:54.627Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "28e33802-7062-fc32-3967-4e8d6e980821",
-    "ts": "2026-12-28T00:50:35.318Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "c2d9231a-ef3d-e204-f2e1-2e85efcd6dee",
-    "ts": "2026-12-28T00:49:52.372Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "e555f8a8-af37-82c7-92b6-7442a0e9f541",
-    "ts": "2026-12-28T00:49:16.684Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Sur la meme longueur d'ondes"
-  },
-  {
-    "id": "2b0ba2ff-d49b-20a9-b246-bbf79eba9325",
-    "ts": "2026-12-28T00:47:12.934Z",
-    "ch": "lestubesfranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
   }
 ]
