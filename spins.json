@@ -1,5 +1,47 @@
 [
   {
+    "id": "7813c571-4c84-8f86-ced4-28d8c149941b",
+    "ts": "2026-12-28T13:38:05.570Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "3dce2591-9ab3-396b-cd9c-f3c405c818c3",
+    "ts": "2026-12-28T13:37:37.332Z",
+    "ch": "influencefranco",
+    "artists": "Petite Amie",
+    "title": "Elektro"
+  },
+  {
+    "id": "d2ba460d-b9ac-0f09-dc62-978d8a2d36d0",
+    "ts": "2026-12-28T13:37:26.951Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "421646dd-6f05-a563-1103-42386f4da333",
+    "ts": "2026-12-28T13:35:53.112Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "a1124ee6-a465-ac6e-01f4-918b81a95f06",
+    "ts": "2026-12-28T13:34:55.714Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Laisser tout derriere"
+  },
+  {
+    "id": "0d50c778-abe1-63cd-e708-b3e112ff1c05",
+    "ts": "2026-12-28T13:34:10.678Z",
+    "ch": "attitudefranco",
+    "artists": "Lily Thibodeau",
+    "title": "Des saisons de toi"
+  },
+  {
     "id": "0f1e8ba7-d7ba-9e75-226e-1a02f7eede1e",
     "ts": "2026-12-28T13:32:23.949Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Micheline",
     "title": "Ballon de fete"
-  },
-  {
-    "id": "73b98dac-3bbb-ef0a-7b15-22b638f45fd1",
-    "ts": "2026-12-27T18:50:35.312Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "7e0b29ab-780f-f5c4-6987-1581772f56fd",
-    "ts": "2026-12-27T18:50:33.611Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "eba769b5-5fd7-445d-4a3e-a367854ff8fb",
-    "ts": "2026-12-27T18:47:43.713Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
-  },
-  {
-    "id": "e9436fc4-5494-9ec0-31c2-f968dcdc96ad",
-    "ts": "2026-12-27T18:47:37.247Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "210e81e2-df22-d02a-084d-8061023adea5",
-    "ts": "2026-12-27T18:46:37.820Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "129dc965-028f-9e3f-62fe-89715ecc80be",
-    "ts": "2026-12-27T18:44:53.117Z",
-    "ch": "attitudefranco",
-    "artists": "Premierement : a l'aide",
-    "title": "Cool cool cool"
   }
 ]
