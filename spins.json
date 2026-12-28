@@ -1,5 +1,47 @@
 [
   {
+    "id": "4b9f1f56-0be8-6a82-33d2-a9638c192313",
+    "ts": "2026-12-28T01:24:30.326Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "d5cd9e8e-d4b8-f7ae-783c-1cef59fe4062",
+    "ts": "2026-12-28T01:24:30.052Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
+    "id": "10b39f6c-6705-8563-afdc-55949d3133f5",
+    "ts": "2026-12-28T01:24:06.313Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "049d76ed-b4a8-a0a8-13d1-d68882e5f52d",
+    "ts": "2026-12-28T01:20:53.665Z",
+    "ch": "influencefranco",
+    "artists": "Less",
+    "title": "Chaque fois"
+  },
+  {
+    "id": "d5537b29-01cf-d1e5-df0f-4dcd5a71e89a",
+    "ts": "2026-12-28T01:20:38.135Z",
+    "ch": "attitudefranco",
+    "artists": "Mara Tremblay",
+    "title": "Tout nue avec toi (1999)"
+  },
+  {
+    "id": "0565246f-23de-536a-e7d4-c89ce8667dda",
+    "ts": "2026-12-28T01:20:34.291Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
     "id": "1c1605f2-5da0-78dd-6227-7231f134c899",
     "ts": "2026-12-28T01:17:52.930Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "e5e9f756-cd1e-cf79-e49f-48e5546dc566",
-    "ts": "2026-12-27T06:26:31.394Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "77"
-  },
-  {
-    "id": "a3156893-2323-3af5-300b-672836a89e10",
-    "ts": "2026-12-27T06:24:10.280Z",
-    "ch": "influencefranco",
-    "artists": "JJJu",
-    "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "997fc704-7799-1e58-78d4-a90c629d7e78",
-    "ts": "2026-12-27T06:22:45.853Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Je leve mon verre"
-  },
-  {
-    "id": "52654ec0-226a-8069-4eba-ecaeb642ab0b",
-    "ts": "2026-12-27T06:21:53.089Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "413527eb-13c7-77f6-04ce-e3437322f253",
-    "ts": "2026-12-27T06:21:25.904Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "bf3a7946-3055-cb8e-3346-2ecaf3dad110",
-    "ts": "2026-12-27T06:20:34.815Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "Drapeau noir"
   }
 ]
