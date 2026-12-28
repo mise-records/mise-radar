@@ -1,5 +1,26 @@
 [
   {
+    "id": "e11afa7d-62c0-872f-b971-59bb0bc8dc7f",
+    "ts": "2026-12-28T06:52:36.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "66be4d0d-5dd3-c1c2-80b2-a65dd58943d9",
+    "ts": "2026-12-28T06:51:35.016Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "Dis-moi, dis-moi (1990)"
+  },
+  {
+    "id": "8fb9b26d-ec4d-7f29-4742-657e52e06378",
+    "ts": "2026-12-28T06:50:08.433Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "R.B."
+  },
+  {
     "id": "c076a416-1b06-b7e9-7214-e42b3d54c80c",
     "ts": "2026-12-28T06:48:49.259Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "c5fd7188-e2de-6eb2-c0d5-8ede632c9b42",
-    "ts": "2026-12-27T11:51:50.848Z",
-    "ch": "influencefranco",
-    "artists": "Félix Collin & Lilou Morin",
-    "title": "Un Nouveau Chemin"
-  },
-  {
-    "id": "a255135b-0c95-13a3-5439-7948eae03da0",
-    "ts": "2026-12-27T11:51:22.728Z",
-    "ch": "attitudefranco",
-    "artists": "Cesar Schmidt",
-    "title": "A chaque fois (PROBLEME)"
-  },
-  {
-    "id": "e3faf61a-13d2-b9e6-9a85-41029dfb3552",
-    "ts": "2026-12-27T11:49:24.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "Le tour de la terre"
   }
 ]
