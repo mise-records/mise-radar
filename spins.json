@@ -1,5 +1,33 @@
 [
   {
+    "id": "788bcfa3-e6ca-ceae-74da-60f19fc170fc",
+    "ts": "2026-12-28T14:23:04.707Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "adda44e4-d33b-f66c-18a2-558d8dc4fc6e",
+    "ts": "2026-12-28T14:22:12.301Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Grenier",
+    "title": "Velo Tandem (2014)"
+  },
+  {
+    "id": "acd7c1e7-fa61-0c1a-33b2-08c6b57dfb80",
+    "ts": "2026-12-28T14:21:56.185Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "e725f18c-dbd5-9e7f-65d2-9e032996f756",
+    "ts": "2026-12-28T14:19:57.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
     "id": "338bc141-46a8-1c98-fe18-5e7a802c1717",
     "ts": "2026-12-28T14:19:37.851Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "d45a2e68-696e-0fd8-43c7-cca34ea8a201",
-    "ts": "2026-12-27T19:37:30.054Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "6b2d6241-36b8-ca0c-869a-fb6d607d632b",
-    "ts": "2026-12-27T19:35:44.236Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "54b4951c-c196-130a-ff14-16da3eb227c5",
-    "ts": "2026-12-27T19:35:33.478Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "5d21e1a0-a743-1465-6ae3-30c4bb31f196",
-    "ts": "2026-12-27T19:34:45.012Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "J'en sais rien"
   }
 ]
