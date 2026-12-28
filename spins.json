@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b615a3e-c24d-f144-1df8-fc7d67d1f18d",
+    "ts": "2026-12-28T08:24:06.541Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Montreal (1974)"
+  },
+  {
+    "id": "e9d08775-2f62-27ec-f165-5512c07a38d0",
+    "ts": "2026-12-28T08:23:43.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Miradoes",
+    "title": "Ne t'en vas pas"
+  },
+  {
+    "id": "260e7c53-f679-8a01-dc46-c085d28c65f4",
+    "ts": "2026-12-28T08:22:17.504Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "349da015-fdb1-769f-6866-897a6d2cba58",
+    "ts": "2026-12-28T08:20:30.389Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "34d7b1b6-eaac-0b58-fd3f-eeea9b688fa4",
     "ts": "2026-12-28T08:18:41.402Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "ee478975-36d5-726b-0f9b-1524bd7ecd4e",
-    "ts": "2026-12-27T13:28:33.814Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "e15a513f-017c-3b45-5adc-34f71b877263",
-    "ts": "2026-12-27T13:28:05.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Roger Whittaker",
-    "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "b18ed027-94ee-a5d1-193c-bc06ee520305",
-    "ts": "2026-12-27T13:27:34.572Z",
-    "ch": "influencefranco",
-    "artists": "Irdens Exantus",
-    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
-  },
-  {
-    "id": "4b1bad70-749a-2934-0cd7-344d6e5c714c",
-    "ts": "2026-12-27T13:26:22.414Z",
-    "ch": "attitudefranco",
-    "artists": "Naima Frank",
-    "title": "Joue de mon corps (Version acoustique)"
   }
 ]
