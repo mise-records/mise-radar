@@ -1,5 +1,47 @@
 [
   {
+    "id": "5af9b03e-05db-7a32-b3a5-1029eef403a3",
+    "ts": "2026-12-28T23:44:02.874Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "e3f2da3f-a60d-6d5c-b02c-04334341c7e5",
+    "ts": "2026-12-28T23:42:58.670Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
+    "id": "d5990109-5407-4b0c-6bce-719583b08b37",
+    "ts": "2026-12-28T23:42:37.113Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "99b0e501-bdfd-04b8-c8e9-1f121ec0e9a7",
+    "ts": "2026-12-28T23:40:26.583Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "4cfe5194-c3ce-8a88-0c66-03c119153e5b",
+    "ts": "2026-12-28T23:39:13.137Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
+    "id": "99a1112b-d9b5-4f0b-da50-f3ae4d86cf4a",
+    "ts": "2026-12-28T23:38:42.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
     "id": "b5af4716-4784-4117-8f73-50fd72a761ed",
     "ts": "2026-12-28T23:35:57.764Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Colin Leo",
     "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "bd1f8813-8333-a3e2-780d-ab332c477d8e",
-    "ts": "2026-12-28T04:53:37.939Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "383357b8-ec63-2f6c-188d-dedfbc6a0fa8",
-    "ts": "2026-12-28T04:53:35.391Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "f680e084-5a93-a89e-93d7-5c65afe928ed",
-    "ts": "2026-12-28T04:53:23.497Z",
-    "ch": "attitudefranco",
-    "artists": "Lysandre",
-    "title": "Le paon impossible"
-  },
-  {
-    "id": "71ce68cf-216f-23ca-30e1-cb780518d563",
-    "ts": "2026-12-28T04:50:47.394Z",
-    "ch": "influencefranco",
-    "artists": "Burna Boy & Stromae",
-    "title": "Pardon"
-  },
-  {
-    "id": "1517f862-7dd6-4c7e-1915-70ab0b6457d7",
-    "ts": "2026-12-28T04:50:37.725Z",
-    "ch": "lestubesfranco",
-    "artists": "Rita Rita",
-    "title": "Je suis down (1993)"
-  },
-  {
-    "id": "6ab037bd-e355-adb1-03de-51a275cc553a",
-    "ts": "2026-12-28T04:50:04.063Z",
-    "ch": "attitudefranco",
-    "artists": "Larynx",
-    "title": "Chu tellement jeune"
   }
 ]
