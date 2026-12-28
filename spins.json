@@ -1,5 +1,26 @@
 [
   {
+    "id": "2ca56651-c3a7-d851-3ba8-765dc98bf326",
+    "ts": "2026-12-28T22:12:43.254Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "8 secondes (2004)"
+  },
+  {
+    "id": "bcf33ed9-9d2c-31e6-3ba0-256886368038",
+    "ts": "2026-12-28T22:12:00.814Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "2746a6a7-18db-c2c6-f135-19aa09764c0a",
+    "ts": "2026-12-28T22:11:01.660Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
     "id": "597e1380-6d91-fa15-e241-4bb0ca5db5c1",
     "ts": "2026-12-28T22:09:54.237Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Thomas",
     "title": "PARATONNERRE"
-  },
-  {
-    "id": "5ff97672-b8c7-cf19-ae3c-358d8ebeb1f3",
-    "ts": "2026-12-28T03:24:59.164Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "f0fa411a-887c-7ffd-71c4-3c4785709fbe",
-    "ts": "2026-12-28T03:22:38.861Z",
-    "ch": "attitudefranco",
-    "artists": "Calendes",
-    "title": "Astronaut"
-  },
-  {
-    "id": "e59d01a0-c479-ac2a-663b-d9c2854f9cb5",
-    "ts": "2026-12-28T03:22:34.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Et si tu n'existais pas (1975)"
   }
 ]
