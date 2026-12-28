@@ -1,5 +1,26 @@
 [
   {
+    "id": "cbe93ea7-e57a-62e6-b461-4b76483f0566",
+    "ts": "2026-12-28T02:38:41.776Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
+    "id": "3ed480c9-ff1d-2efe-657f-625869665a74",
+    "ts": "2026-12-28T02:36:26.514Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Képinski",
+    "title": "C'est parti!"
+  },
+  {
+    "id": "80443cc0-11ff-0658-5ab0-4e826f9872dc",
+    "ts": "2026-12-28T02:35:27.991Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "e3f168cc-f0f0-c834-d71c-94523e0cee4b",
     "ts": "2026-12-28T02:34:15.388Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Ma generation (1990)"
-  },
-  {
-    "id": "7542540a-9701-37d9-1a33-381c54414e0e",
-    "ts": "2026-12-27T07:37:23.916Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Je marche comme on tombe"
-  },
-  {
-    "id": "5783315f-3a6b-93ff-3eda-d4950ff355c0",
-    "ts": "2026-12-27T07:35:25.563Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "97f2e1f6-e975-1ce8-bcfa-ece4f71190b5",
-    "ts": "2026-12-27T07:34:24.421Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
   }
 ]
