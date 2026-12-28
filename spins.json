@@ -1,5 +1,40 @@
 [
   {
+    "id": "fdfe6bc1-d029-1f50-1781-46567122b3d8",
+    "ts": "2026-12-28T06:23:42.909Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie Spear",
+    "title": "Coeur malade"
+  },
+  {
+    "id": "f3d97872-3a3d-3626-6ff1-0c3e0e236d8b",
+    "ts": "2026-12-28T06:23:23.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "de188e33-1295-8fcd-12fb-4d76c240ac5d",
+    "ts": "2026-12-28T06:22:33.281Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Tutto Passa"
+  },
+  {
+    "id": "e045b4aa-a78e-3992-1b42-a5a314b13a01",
+    "ts": "2026-12-28T06:20:29.457Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "172c5959-8810-1fc9-98f5-354568a0edcb",
+    "ts": "2026-12-28T06:20:24.765Z",
+    "ch": "attitudefranco",
+    "artists": "La dame Ovale",
+    "title": "Solitude (Live)"
+  },
+  {
     "id": "08cb2510-5d68-9bb2-76c8-f4251128d5de",
     "ts": "2026-12-28T06:18:56.097Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Farfadet",
     "title": "Les secheresses du Sahara"
-  },
-  {
-    "id": "d82df1fc-a874-8fee-9ccc-42f1d82a2d73",
-    "ts": "2026-12-27T11:21:45.025Z",
-    "ch": "attitudefranco",
-    "artists": "Felix Dyotte, Vanille",
-    "title": "Mon hirondelle"
-  },
-  {
-    "id": "e80eaa90-636f-bd57-6c8b-440d151f60e8",
-    "ts": "2026-12-27T11:19:15.778Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
-  },
-  {
-    "id": "022cb52c-8e00-cf10-7e78-dc88cf37e497",
-    "ts": "2026-12-27T11:19:15.046Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Carrousel (Acoustique)"
-  },
-  {
-    "id": "a1e77b61-02c4-5585-7bce-c578a60f60da",
-    "ts": "2026-12-27T11:18:55.729Z",
-    "ch": "attitudefranco",
-    "artists": "Aurélie",
-    "title": "Toi"
-  },
-  {
-    "id": "39068038-0718-a411-8e33-25790f79ccc5",
-    "ts": "2026-12-27T11:17:03.336Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "From LA to You"
   }
 ]
