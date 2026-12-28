@@ -1,5 +1,61 @@
 [
   {
+    "id": "b4c0e30b-2b33-24f1-917e-8a53b184ad72",
+    "ts": "2026-12-28T08:50:24.334Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "69100a82-1db1-c145-52d1-ed6daf56f425",
+    "ts": "2026-12-28T08:50:21.570Z",
+    "ch": "attitudefranco",
+    "artists": "Victorella",
+    "title": "La femme invisible"
+  },
+  {
+    "id": "dea79e4c-2954-ebbb-f308-611c50683fcf",
+    "ts": "2026-12-28T08:48:27.835Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "d2eda3d6-fa71-fdb6-0dc6-aabaead0ef99",
+    "ts": "2026-12-28T08:46:58.391Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
+    "id": "5dc14f78-5016-df69-276f-e6798ee863b2",
+    "ts": "2026-12-28T08:45:46.072Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "5c691055-35ca-a499-344f-beaa924a2a98",
+    "ts": "2026-12-28T08:44:36.477Z",
+    "ch": "attitudefranco",
+    "artists": "Chats Sauvages",
+    "title": "Marjo a propos de"
+  },
+  {
+    "id": "dde73c97-05fe-cbed-dea4-57fc0aa2aa18",
+    "ts": "2026-12-28T08:44:26.735Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "d852d804-9a3d-0614-6c69-e69e21d5d87f",
+    "ts": "2026-12-28T08:44:23.698Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
     "id": "5e15f878-34b1-0e55-0f5d-6838c5c7da77",
     "ts": "2026-12-28T08:41:34.222Z",
     "ch": "attitudefranco",
@@ -6942,61 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "9f1ee51e-9d7d-653a-9c19-06b2970db4af",
-    "ts": "2026-12-27T13:55:14.899Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "98dc4002-5f74-64c4-664b-cdd958d882db",
-    "ts": "2026-12-27T13:54:10.532Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "d149e35b-02ee-4c5a-1395-77dd5a7e50c4",
-    "ts": "2026-12-27T13:53:54.900Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Imposs, Farfadet",
-    "title": "Top"
-  },
-  {
-    "id": "22954d8b-68a7-16b6-792f-adcabbfb72c5",
-    "ts": "2026-12-27T13:51:14.648Z",
-    "ch": "attitudefranco",
-    "artists": "Minou",
-    "title": "Emilie"
-  },
-  {
-    "id": "340f98ca-6491-a2b2-c220-36491ec1dfac",
-    "ts": "2026-12-27T13:50:48.336Z",
-    "ch": "influencefranco",
-    "artists": "MikeZup",
-    "title": "Le ciel sur la tete"
-  },
-  {
-    "id": "ce9c530f-78c0-9524-e361-04fb35d16471",
-    "ts": "2026-12-27T13:50:46.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "0b7ceeee-013d-1cce-0b36-4508a14862b4",
-    "ts": "2026-12-27T13:47:28.207Z",
-    "ch": "attitudefranco",
-    "artists": "Sylvain Cossette",
-    "title": "Que je t'aime (1996)"
-  },
-  {
-    "id": "39b2a79a-2d47-fa20-1d58-0aca64678f7f",
-    "ts": "2026-12-27T13:46:43.979Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
   }
 ]
