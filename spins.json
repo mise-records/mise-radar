@@ -1,5 +1,26 @@
 [
   {
+    "id": "8cfe4f63-efd4-4cd1-804a-35bb47c5caa9",
+    "ts": "2026-12-28T02:27:37.736Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "cd46d792-32e6-5669-a9bc-0303f09aa137",
+    "ts": "2026-12-28T02:27:32.354Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "32b64ac9-bf95-ff01-e28a-703fa85f14e1",
+    "ts": "2026-12-28T02:26:45.589Z",
+    "ch": "lestubesfranco",
+    "artists": "Caiman Fu",
+    "title": "Fou (2012)"
+  },
+  {
     "id": "dcaddf75-269e-31fe-00cc-cdbe1c55aafd",
     "ts": "2026-12-28T02:24:21.928Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "3dc4d79e-db87-e548-d458-7e15782c9a41",
-    "ts": "2026-12-27T07:26:51.678Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Rue Chapdelaine (2000)"
-  },
-  {
-    "id": "49809526-7960-d07c-8835-daf73cb12fdf",
-    "ts": "2026-12-27T07:25:26.823Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "04ed7cc6-624e-2656-7dd4-1de998bb6e04",
-    "ts": "2026-12-27T07:24:37.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
   }
 ]
