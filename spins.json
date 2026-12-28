@@ -1,5 +1,47 @@
 [
   {
+    "id": "6e4f3828-a256-aeca-a394-f675e20a84f4",
+    "ts": "2026-12-28T11:34:43.163Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Umami"
+  },
+  {
+    "id": "28e620c4-fb27-9252-046a-141a2a765703",
+    "ts": "2026-12-28T11:34:38.055Z",
+    "ch": "influencefranco",
+    "artists": "Cœur de pirate",
+    "title": "Laisse-moi pleurer (r.e)"
+  },
+  {
+    "id": "c6cf46f3-5ac7-07ad-9fac-bea2a7ccf872",
+    "ts": "2026-12-28T11:33:18.980Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "65eb303b-1b59-ba63-02c5-6f9737ace111",
+    "ts": "2026-12-28T11:31:23.288Z",
+    "ch": "attitudefranco",
+    "artists": "Arthur Petiquay",
+    "title": "Miro Kicikaw"
+  },
+  {
+    "id": "b70a8f3e-262b-d990-cfbd-fa1cb56da66a",
+    "ts": "2026-12-28T11:31:15.766Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "3ad806fb-9d4c-0940-fb2e-974cd3eb8b53",
+    "ts": "2026-12-28T11:30:31.283Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Requiem Pour Un Con"
+  },
+  {
     "id": "e31476f5-74b8-9bba-a3d2-2fa0d01ec04d",
     "ts": "2026-12-28T11:27:57.358Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "I.R.A.",
     "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "7eb9fe09-dde0-7009-23c2-959e7472f5dc",
-    "ts": "2026-12-27T16:40:38.166Z",
-    "ch": "influencefranco",
-    "artists": "Justin Roy",
-    "title": "Ce soir"
-  },
-  {
-    "id": "6bec83f1-3d00-e0ce-46ff-fe0f379ef9df",
-    "ts": "2026-12-27T16:38:55.596Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Led Zeppline"
-  },
-  {
-    "id": "6ea29d63-c74d-c236-0b78-4de1ff08b1b2",
-    "ts": "2026-12-27T16:37:16.650Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "a5f452e9-34ad-083b-0529-18f6c7e0f291",
-    "ts": "2026-12-27T16:35:25.472Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "c658e9de-a614-d33f-dbf7-c7a2e548ccd4",
-    "ts": "2026-12-27T16:35:03.314Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "b3cfb865-6589-a4c5-cfaf-f8acdd034240",
-    "ts": "2026-12-27T16:34:01.295Z",
-    "ch": "influencefranco",
-    "artists": "Lary Kidd, Loud",
-    "title": "Oui Monsieur"
   }
 ]
