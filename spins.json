@@ -1,5 +1,33 @@
 [
   {
+    "id": "e87d288e-ba8c-7298-cbee-f728d4d010b5",
+    "ts": "2026-12-28T20:08:39.934Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "55fca19b-de0e-2e2c-77c8-e18fe86b70a5",
+    "ts": "2026-12-28T20:07:53.255Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
+    "id": "1395d5d5-80b9-309e-1fb2-0d4ac20f6b70",
+    "ts": "2026-12-28T20:07:42.549Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "73bc7cb0-8753-3685-3dba-d8b7489fded9",
+    "ts": "2026-12-28T20:06:12.776Z",
+    "ch": "attitudefranco",
+    "artists": "Malaime Soleil",
+    "title": "Je t'en veux"
+  },
+  {
     "id": "f7b49d50-265b-1a46-06c0-cc495c9639af",
     "ts": "2026-12-28T20:04:46.110Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Martel",
     "title": "Nos jeux d'enfants"
-  },
-  {
-    "id": "201e61a9-f05d-0a5b-0b5b-b8f287f25e87",
-    "ts": "2026-12-28T01:17:27.915Z",
-    "ch": "attitudefranco",
-    "artists": "Animal Skin",
-    "title": "Chacals"
-  },
-  {
-    "id": "1ea89011-40a6-bb48-2f50-909ae9d09346",
-    "ts": "2026-12-28T01:17:00.424Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "4ceb0bc5-ee14-9ed8-c327-66064a7fb80a",
-    "ts": "2026-12-28T01:13:48.493Z",
-    "ch": "attitudefranco",
-    "artists": "Andreanne A. Mallette",
-    "title": "Fou"
-  },
-  {
-    "id": "d4ce9c52-c87d-640d-bb89-ec2324cbc9e1",
-    "ts": "2026-12-28T01:13:28.422Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
   }
 ]
