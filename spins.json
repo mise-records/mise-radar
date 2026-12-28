@@ -1,5 +1,33 @@
 [
   {
+    "id": "9dd25b1e-bac3-33db-29df-5cecc86e9e88",
+    "ts": "2026-12-28T09:42:56.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Felix Leclerc",
+    "title": "Le p'tit bonheur (1953)"
+  },
+  {
+    "id": "081d24dd-cdd8-f135-1201-78a029757a0e",
+    "ts": "2026-12-28T09:41:22.699Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
+    "id": "4d1e8ee2-d7b2-54bc-119c-98dd4a05e5a0",
+    "ts": "2026-12-28T09:40:41.300Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "081c725d-9e4a-39c8-3a70-830cdef691ad",
+    "ts": "2026-12-28T09:40:26.861Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
     "id": "35831fd3-22b4-fa65-71d2-eae8534937ba",
     "ts": "2026-12-28T09:38:04.205Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rafaelle Roy",
     "title": "Silence"
-  },
-  {
-    "id": "be0f90b4-c470-fe51-bcab-73dcb56da0dd",
-    "ts": "2026-12-27T14:46:03.408Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "ec2ff90d-a42a-1424-50ab-346bed500603",
-    "ts": "2026-12-27T14:45:22.842Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "fcb2ffbe-e933-e874-1f4e-662a4a0d6615",
-    "ts": "2026-12-27T14:44:24.897Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "d74a3154-f278-71a5-75d3-57f103447c39",
-    "ts": "2026-12-27T14:43:37.970Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
   }
 ]
