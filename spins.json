@@ -1,5 +1,26 @@
 [
   {
+    "id": "ce2bdc5b-0118-6414-efb0-b0e83e5de74d",
+    "ts": "2026-12-28T08:32:28.094Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "1084bb1d-9bd5-efbd-efb8-94a76b4d0cac",
+    "ts": "2026-12-28T08:32:25.291Z",
+    "ch": "attitudefranco",
+    "artists": "Kris Kinokewin",
+    "title": "Kiapatc"
+  },
+  {
+    "id": "f07a0c55-c19d-0354-c3f6-f5025cc3db4a",
+    "ts": "2026-12-28T08:31:15.758Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Place de la République (2011)"
+  },
+  {
     "id": "6aa70e20-727c-3474-004a-92246f860bde",
     "ts": "2026-12-28T08:29:27.049Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Ginette (1974)"
-  },
-  {
-    "id": "0ebb5b33-7b5d-2926-892a-51378aa8f064",
-    "ts": "2026-12-27T13:37:53.742Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "d9c0cdb4-5fce-51a3-34ba-05470125c32f",
-    "ts": "2026-12-27T13:36:03.308Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Le plus connu des inconnus"
-  },
-  {
-    "id": "096b0f31-ed72-df75-dc8a-57053372f3ad",
-    "ts": "2026-12-27T13:35:13.880Z",
-    "ch": "attitudefranco",
-    "artists": "Albert Asselin",
-    "title": "Sauter dans le vide"
   }
 ]
