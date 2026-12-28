@@ -1,5 +1,40 @@
 [
   {
+    "id": "927a76be-7b89-cc42-e054-76930ec50863",
+    "ts": "2026-12-28T00:34:08.108Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "dc40efb0-b592-4519-4b3f-bfd0a33b2e25",
+    "ts": "2026-12-28T00:34:06.858Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Léo (rentre à la maison)"
+  },
+  {
+    "id": "134068cd-4499-4ae9-917a-a79a33cf9181",
+    "ts": "2026-12-28T00:32:04.791Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "6af56417-1d0f-117c-656c-2b45c0263fb8",
+    "ts": "2026-12-28T00:31:44.381Z",
+    "ch": "attitudefranco",
+    "artists": "Clodelle",
+    "title": "Mon cheri"
+  },
+  {
+    "id": "64267d75-bdc4-9dce-d6fe-ac055ea4e8d7",
+    "ts": "2026-12-28T00:30:35.006Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
     "id": "752a2061-3387-f705-08e4-7a4676fc58b2",
     "ts": "2026-12-28T00:29:24.504Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Ou je m'en vais"
-  },
-  {
-    "id": "f5cfeca6-fc7b-85ea-e472-7131903b24ef",
-    "ts": "2026-12-27T05:37:31.389Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "c7c5ddc0-a7de-9e16-d8af-ccd665747efb",
-    "ts": "2026-12-27T05:37:20.516Z",
-    "ch": "attitudefranco",
-    "artists": "PUST",
-    "title": "Y a pas d'pantoute"
-  },
-  {
-    "id": "4ccdee6b-931d-5795-31c2-9ba8613d6133",
-    "ts": "2026-12-27T05:34:58.096Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "a07072f3-a2c9-50c4-fefd-117821bb056e",
-    "ts": "2026-12-27T05:34:49.102Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "dc9c9cd5-af9d-ac7d-73e3-db82ffa78ca0",
-    "ts": "2026-12-27T05:33:46.865Z",
-    "ch": "attitudefranco",
-    "artists": "Anik Jean",
-    "title": "Oh Mon Cheri ( 2008)"
   }
 ]
