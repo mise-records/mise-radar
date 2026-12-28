@@ -1,5 +1,33 @@
 [
   {
+    "id": "c4873ab4-9492-d0b7-6add-bfb4541a2a6c",
+    "ts": "2026-12-28T19:22:54.199Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "ee96ab40-1cfc-c5f2-64a1-a049a97ea0a0",
+    "ts": "2026-12-28T19:22:41.678Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "2144d6de-9f9a-1ed3-7a85-a7b35f6d8547",
+    "ts": "2026-12-28T19:22:37.916Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "c1a0225b-4155-85a0-b96d-f1046f1cf67e",
+    "ts": "2026-12-28T19:19:28.986Z",
+    "ch": "attitudefranco",
+    "artists": "La Fonte",
+    "title": "Laissez-moi dormir"
+  },
+  {
     "id": "708189be-fd32-a613-e391-7ab4908063d6",
     "ts": "2026-12-28T19:19:08.973Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valence",
     "title": "Léo (rentre à la maison)"
-  },
-  {
-    "id": "134068cd-4499-4ae9-917a-a79a33cf9181",
-    "ts": "2026-12-28T00:32:04.791Z",
-    "ch": "influencefranco",
-    "artists": "SINZA",
-    "title": "Mon bébé"
-  },
-  {
-    "id": "6af56417-1d0f-117c-656c-2b45c0263fb8",
-    "ts": "2026-12-28T00:31:44.381Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "64267d75-bdc4-9dce-d6fe-ac055ea4e8d7",
-    "ts": "2026-12-28T00:30:35.006Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "752a2061-3387-f705-08e4-7a4676fc58b2",
-    "ts": "2026-12-28T00:29:24.504Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
   }
 ]
