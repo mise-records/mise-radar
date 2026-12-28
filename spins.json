@@ -1,5 +1,33 @@
 [
   {
+    "id": "738360ad-9fa5-5160-9b5f-ac851ae1ac3c",
+    "ts": "2026-12-28T05:09:22.329Z",
+    "ch": "attitudefranco",
+    "artists": "Renard Blanc",
+    "title": "Mon corps m'hait"
+  },
+  {
+    "id": "c2326cae-5a44-4a2a-fce3-7cd065fe1095",
+    "ts": "2026-12-28T05:07:05.725Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "87d3436b-1ec8-e486-3ae3-d0ba2093d441",
+    "ts": "2026-12-28T05:06:57.903Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Nonchalante"
+  },
+  {
+    "id": "af1abb0f-675a-2f53-01c6-8e43effed03a",
+    "ts": "2026-12-28T05:05:48.571Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
     "id": "a5d08fa4-d430-bd4c-c557-844109f02c06",
     "ts": "2026-12-28T05:03:15.138Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Hiver"
-  },
-  {
-    "id": "6ace77f5-4b9d-bb89-65cf-6f530195e4d0",
-    "ts": "2026-12-27T10:06:38.322Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "b7d154dd-256d-f925-6015-c5f92d859559",
-    "ts": "2026-12-27T10:05:34.227Z",
-    "ch": "lestubesfranco",
-    "artists": "Alexandre Poulin",
-    "title": "Comme des enfants en cavale"
-  },
-  {
-    "id": "3633bc16-fe49-f6a7-a645-70c0cc7b88a6",
-    "ts": "2026-12-27T10:04:15.749Z",
-    "ch": "influencefranco",
-    "artists": "Zagata & Rymz",
-    "title": "Legendes"
-  },
-  {
-    "id": "4a1b44bb-d1b9-e30f-84b3-0f209e614c3f",
-    "ts": "2026-12-27T10:03:23.179Z",
-    "ch": "attitudefranco",
-    "artists": "Les Chiens",
-    "title": "Le blues des lendemains"
   }
 ]
