@@ -1,5 +1,47 @@
 [
   {
+    "id": "bd1f8813-8333-a3e2-780d-ab332c477d8e",
+    "ts": "2026-12-28T04:53:37.939Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Rêver trop"
+  },
+  {
+    "id": "383357b8-ec63-2f6c-188d-dedfbc6a0fa8",
+    "ts": "2026-12-28T04:53:35.391Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Vieilles courroies (1974)"
+  },
+  {
+    "id": "f680e084-5a93-a89e-93d7-5c65afe928ed",
+    "ts": "2026-12-28T04:53:23.497Z",
+    "ch": "attitudefranco",
+    "artists": "Lysandre",
+    "title": "Le paon impossible"
+  },
+  {
+    "id": "71ce68cf-216f-23ca-30e1-cb780518d563",
+    "ts": "2026-12-28T04:50:47.394Z",
+    "ch": "influencefranco",
+    "artists": "Burna Boy & Stromae",
+    "title": "Pardon"
+  },
+  {
+    "id": "1517f862-7dd6-4c7e-1915-70ab0b6457d7",
+    "ts": "2026-12-28T04:50:37.725Z",
+    "ch": "lestubesfranco",
+    "artists": "Rita Rita",
+    "title": "Je suis down (1993)"
+  },
+  {
+    "id": "6ab037bd-e355-adb1-03de-51a275cc553a",
+    "ts": "2026-12-28T04:50:04.063Z",
+    "ch": "attitudefranco",
+    "artists": "Larynx",
+    "title": "Chu tellement jeune"
+  },
+  {
     "id": "0f5fdd51-12d3-cb86-c170-3086294146bf",
     "ts": "2026-12-28T04:47:48.549Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louis-Jean Cormier",
     "title": "Montréal -40 (Live)"
-  },
-  {
-    "id": "7504bc4d-9741-56bd-8f0d-2739320b9449",
-    "ts": "2026-12-27T09:53:39.267Z",
-    "ch": "influencefranco",
-    "artists": "San James X Miro X L'isle",
-    "title": "Bermudes"
-  },
-  {
-    "id": "4fca75d8-30ea-673f-400f-02a83dfd8617",
-    "ts": "2026-12-27T09:52:10.774Z",
-    "ch": "attitudefranco",
-    "artists": "Edgar Bori",
-    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
-  },
-  {
-    "id": "7f3c0e5f-ec0c-7587-33a7-4f76bf6c1fb3",
-    "ts": "2026-12-27T09:51:49.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "b508f7da-4c1b-d447-4006-a11ff6e579b7",
-    "ts": "2026-12-27T09:51:04.884Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "Ça nous ressemble pas"
-  },
-  {
-    "id": "0a735613-863f-3e0b-9435-5023e5844d7b",
-    "ts": "2026-12-27T09:48:56.801Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "5c21ea95-7a9a-4ca3-461d-f48bdaf955d4",
-    "ts": "2026-12-27T09:48:09.893Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Le delire"
   }
 ]
