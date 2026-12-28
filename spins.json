@@ -1,5 +1,40 @@
 [
   {
+    "id": "c2d9231a-ef3d-e204-f2e1-2e85efcd6dee",
+    "ts": "2026-12-28T00:49:52.372Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "e555f8a8-af37-82c7-92b6-7442a0e9f541",
+    "ts": "2026-12-28T00:49:16.684Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Sur la meme longueur d'ondes"
+  },
+  {
+    "id": "2b0ba2ff-d49b-20a9-b246-bbf79eba9325",
+    "ts": "2026-12-28T00:47:12.934Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "20a732f7-98fc-f6a4-dab9-25f62db4a66f",
+    "ts": "2026-12-28T00:46:50.377Z",
+    "ch": "attitudefranco",
+    "artists": "Diamond Day",
+    "title": "Quitter La Pièce"
+  },
+  {
+    "id": "688d9eeb-4e36-6d49-1d43-3cf277d51c3f",
+    "ts": "2026-12-28T00:46:38.208Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
     "id": "db027c55-20c9-c201-8ed5-32a92321ee6e",
     "ts": "2026-12-28T00:44:03.150Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Dufresne",
     "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "6267e567-cb92-5692-0155-da43b8a6ccd1",
-    "ts": "2026-12-27T05:52:55.095Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Resistence"
-  },
-  {
-    "id": "0449fe9b-9520-5ada-3298-11d2d436fc87",
-    "ts": "2026-12-27T05:51:44.083Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Je cours plus vite que toi"
-  },
-  {
-    "id": "e8c4db9a-6ba0-ac2b-c095-070d8a533d83",
-    "ts": "2026-12-27T05:51:28.281Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "d8bd08fd-8e37-c887-8f54-18b5767ab18a",
-    "ts": "2026-12-27T05:49:21.035Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Univers"
-  },
-  {
-    "id": "5a5ac870-0da8-588a-1f60-6d3386891d47",
-    "ts": "2026-12-27T05:49:02.329Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Lumiere de ton phone"
   }
 ]
