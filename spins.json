@@ -1,5 +1,40 @@
 [
   {
+    "id": "4a1db72d-d84e-6b3b-4ec0-31a7250617a4",
+    "ts": "2026-12-28T02:54:26.079Z",
+    "ch": "attitudefranco",
+    "artists": "marguerite",
+    "title": "les avions"
+  },
+  {
+    "id": "e11c20f2-ca86-2133-140b-3cf5ff3858d9",
+    "ts": "2026-12-28T02:53:02.103Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "19827868-bd58-98a6-cf9a-459dd6e28d51",
+    "ts": "2026-12-28T02:51:08.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "f1daed4a-204e-f472-4a4a-3bdbba1c65ce",
+    "ts": "2026-12-28T02:50:07.389Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "28a4da93-e1e9-bb57-6583-0819e656eda8",
+    "ts": "2026-12-28T02:49:20.175Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
     "id": "4bfa3b27-9dbf-42cf-810c-b349b8dda553",
     "ts": "2026-12-28T02:47:37.842Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gab Bouchard",
     "title": "Demain je pars"
-  },
-  {
-    "id": "5937f275-91c8-9d44-e4ae-f76745acb119",
-    "ts": "2026-12-27T07:53:47.779Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Le bon choix"
-  },
-  {
-    "id": "0de2767a-03ff-34ef-bc75-11c8db574545",
-    "ts": "2026-12-27T07:51:07.723Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "94dc17d2-87be-bb13-2e0b-b490ac89652c",
-    "ts": "2026-12-27T07:50:47.470Z",
-    "ch": "attitudefranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "f56bb95d-a35e-a8af-bef3-b1ad8582e3f9",
-    "ts": "2026-12-27T07:49:37.201Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "Monte Mes Gardes (2007)"
-  },
-  {
-    "id": "07eaac0d-081e-8942-33ae-5d6dfe089824",
-    "ts": "2026-12-27T07:48:16.887Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome Miniere",
-    "title": "Le Vrai Le Faux (2008)"
   }
 ]
