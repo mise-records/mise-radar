@@ -1,5 +1,40 @@
 [
   {
+    "id": "d7541cd6-7f26-3db1-aae2-71670dbf7191",
+    "ts": "2026-12-28T17:13:16.853Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "c76da93e-a91b-15b0-aca1-a204c78a272f",
+    "ts": "2026-12-28T17:12:19.813Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "4172c74d-a62b-8e7d-815e-f2fa72ad5705",
+    "ts": "2026-12-28T17:11:03.610Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "93f28553-6d04-5ab4-9820-1d3412f3861d",
+    "ts": "2026-12-28T17:09:56.729Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
+    "id": "b2e9ee05-feb9-3044-ae91-cd1aa6d2344c",
+    "ts": "2026-12-28T17:09:54.370Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "f0cebffe-8cf8-8670-981f-b291611a82b3",
     "ts": "2026-12-28T17:07:42.597Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lydia Kepinski",
     "title": "Mtl me deteste"
-  },
-  {
-    "id": "a094c82f-e54d-9713-2d3a-0b6933658c36",
-    "ts": "2026-12-27T22:27:07.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "5d53721c-5dd5-a048-6c85-89e7983ac936",
-    "ts": "2026-12-27T22:26:27.226Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "a09a7b99-c4aa-eaf1-e71e-ef1429d070ef",
-    "ts": "2026-12-27T22:24:59.475Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "L'insouciance des derniers jours d'ete"
-  },
-  {
-    "id": "acae5754-e97c-2e66-2253-ff5f1d457ede",
-    "ts": "2026-12-27T22:23:16.348Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "5e075f8e-be26-7345-fa0c-954d2ed74b03",
-    "ts": "2026-12-27T22:22:33.845Z",
-    "ch": "attitudefranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
   }
 ]
