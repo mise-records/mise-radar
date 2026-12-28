@@ -1,5 +1,40 @@
 [
   {
+    "id": "e02ebe50-003d-5f08-839a-ea4e56d1ed65",
+    "ts": "2026-12-28T19:04:27.618Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
+    "id": "5a9cc4a6-13ce-7014-1790-b889e241cbc2",
+    "ts": "2026-12-28T19:03:54.630Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Je voudrais voir New York (1987)"
+  },
+  {
+    "id": "50916204-e195-4fa6-4830-d68428622302",
+    "ts": "2026-12-28T19:03:24.908Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
+    "id": "3e8ca2c3-5a69-9af2-8ec7-4fe8451cb951",
+    "ts": "2026-12-28T19:01:11.855Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "6167e485-7e42-4a5b-0b33-cf5f67d4e637",
+    "ts": "2026-12-28T19:00:44.951Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
     "id": "705ac511-2095-b8ca-aef9-395a5b2165e2",
     "ts": "2026-12-28T18:58:41.449Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mara Tremblay",
     "title": "Le bateau (1999)"
-  },
-  {
-    "id": "599721db-bb68-f398-85dd-41f631e4a362",
-    "ts": "2026-12-28T00:14:56.593Z",
-    "ch": "attitudefranco",
-    "artists": "Wali",
-    "title": "L'amour rend fou"
-  },
-  {
-    "id": "9db4d614-05dc-a402-e30e-9a99264b76b1",
-    "ts": "2026-12-28T00:12:46.088Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "fd43f192-3fe8-6700-7389-5a69a82196c9",
-    "ts": "2026-12-28T00:12:36.484Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Politesse"
-  },
-  {
-    "id": "6397d24c-95be-c99a-5c57-2a908b6e21e3",
-    "ts": "2026-12-28T00:11:44.447Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "dfc115b0-9aca-b7a1-78d6-fa3a27dd83d2",
-    "ts": "2026-12-28T00:09:43.518Z",
-    "ch": "attitudefranco",
-    "artists": "120e rue",
-    "title": "Derniere fois!"
   }
 ]
