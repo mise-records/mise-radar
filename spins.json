@@ -1,5 +1,26 @@
 [
   {
+    "id": "479e2854-fb20-a328-1b34-9d7e26ceef7e",
+    "ts": "2026-12-28T20:29:00.175Z",
+    "ch": "attitudefranco",
+    "artists": "Paige Barlow",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "4bfb5ac4-bdf7-36ee-1c28-00ac93a532c1",
+    "ts": "2026-12-28T20:27:54.906Z",
+    "ch": "influencefranco",
+    "artists": "CTR",
+    "title": "Santorini"
+  },
+  {
+    "id": "521549a4-01b7-7538-c4b4-76a5aaa2ad10",
+    "ts": "2026-12-28T20:27:52.603Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est notre fete aujourd'hui"
+  },
+  {
     "id": "ea36fff6-0e72-7969-994c-81e8e909e2d1",
     "ts": "2026-12-28T20:25:02.905Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Veronique Sanson",
     "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "69ba1587-5cac-773e-9e4b-9bf802d4b17f",
-    "ts": "2026-12-28T01:37:48.373Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "52a9cb0f-4ede-62a7-7fd1-37f3fcfdd29b",
-    "ts": "2026-12-28T01:37:02.214Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "7b9384e6-3d3d-0cef-c909-4a0e664f60e8",
-    "ts": "2026-12-28T01:36:07.773Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
