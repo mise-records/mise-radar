@@ -1,5 +1,47 @@
 [
   {
+    "id": "643390fd-618b-36ec-ffdc-ab2c4786807c",
+    "ts": "2026-12-28T05:29:10.512Z",
+    "ch": "attitudefranco",
+    "artists": "Rose Fargo",
+    "title": "Willy Wonka"
+  },
+  {
+    "id": "b5d4b154-97f5-5aef-a3e5-d69e42e5b771",
+    "ts": "2026-12-28T05:28:11.206Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "b7607560-9078-0a3e-87c9-7010a50376aa",
+    "ts": "2026-12-28T05:26:51.029Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "9eba49e7-e105-13dd-a12e-77fc91d6ed50",
+    "ts": "2026-12-28T05:25:32.754Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
+    "id": "1f5d95f1-e507-19ca-2c14-c4939eaf1362",
+    "ts": "2026-12-28T05:24:37.760Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Aube",
+    "title": "Ma Casquette (1966)"
+  },
+  {
+    "id": "ceb7efab-6340-07f0-1571-1dd3962bca9c",
+    "ts": "2026-12-28T05:24:15.851Z",
+    "ch": "attitudefranco",
+    "artists": "Oktoplut",
+    "title": "Orignal a loup"
+  },
+  {
     "id": "5f8b8b20-08f5-3a15-a9e9-06fc264f43cb",
     "ts": "2026-12-28T05:22:02.157Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bruno Pelletier & 3 & Moi",
     "title": "L'envie de la vie"
-  },
-  {
-    "id": "da1c4d7d-47ec-1f69-54a3-8b55bd4afe12",
-    "ts": "2026-12-27T10:24:54.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "b6e6a92c-6a92-0fba-a437-9362d34aace5",
-    "ts": "2026-12-27T10:23:19.402Z",
-    "ch": "influencefranco",
-    "artists": "Lartiste, Benny Adam, Maestro, Ayoub Anbaoui, Sofiah Marik",
-    "title": "Gendarmia"
-  },
-  {
-    "id": "48b1fded-c59c-7367-4c7d-8bdf29dec20f",
-    "ts": "2026-12-27T10:22:11.904Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
-  },
-  {
-    "id": "596ba142-c0e5-28f2-ac3f-987863f12ea4",
-    "ts": "2026-12-27T10:21:56.469Z",
-    "ch": "attitudefranco",
-    "artists": "Flot",
-    "title": "Fuir"
-  },
-  {
-    "id": "deb46cf2-b7ba-49ed-2917-a7b24b5c3d7a",
-    "ts": "2026-12-27T10:20:02.329Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "8323ff9b-a1b6-6a03-2ade-2aa1d921a4fe",
-    "ts": "2026-12-27T10:19:37.832Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
   }
 ]
