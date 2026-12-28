@@ -1,5 +1,33 @@
 [
   {
+    "id": "4600e20c-e5e3-021d-cc4c-4829fc0a79a3",
+    "ts": "2026-12-28T14:53:39.088Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "a62761be-3c3b-71e5-fb27-1ebbc9a4512f",
+    "ts": "2026-12-28T14:51:45.151Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Je tends les bras (1995)"
+  },
+  {
+    "id": "4ae9218d-3569-755d-4747-9e917de58a7e",
+    "ts": "2026-12-28T14:51:29.200Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "37d5f438-f2e5-17d2-264f-f59f35e5d82b",
+    "ts": "2026-12-28T14:51:03.670Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Melancolie (avec Safia Nolin)"
+  },
+  {
     "id": "f3b95fa3-74db-d457-d1ce-e1f3a69b850a",
     "ts": "2026-12-28T14:48:10.866Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Melissa Ouimet",
     "title": "SOS"
-  },
-  {
-    "id": "14b05d16-4696-fb7a-ec6c-d6498ed36fdf",
-    "ts": "2026-12-27T20:05:00.052Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Compter les corps (2006)"
-  },
-  {
-    "id": "3c620e50-f10c-c041-f64d-bd5ddfc7d6fc",
-    "ts": "2026-12-27T20:02:34.341Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "e466bff1-c82a-9fa0-246a-90a9ad5e7a0f",
-    "ts": "2026-12-27T20:02:24.212Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
-  },
-  {
-    "id": "065d4869-bdba-ea46-8267-fcda83ed628a",
-    "ts": "2026-12-27T20:01:35.919Z",
-    "ch": "lestubesfranco",
-    "artists": "Hôtel Morphée",
-    "title": "Dernier jour"
   }
 ]
