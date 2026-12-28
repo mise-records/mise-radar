@@ -1,5 +1,33 @@
 [
   {
+    "id": "91b3cda8-df7b-effa-9384-e9945a30273a",
+    "ts": "2026-12-28T21:23:14.175Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
+    "id": "c73abf6a-ea86-6740-9530-c93ddb4d74a9",
+    "ts": "2026-12-28T21:20:45.406Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "d41d4db0-05cc-8d0d-ac4d-422e25bf0e9a",
+    "ts": "2026-12-28T21:20:22.559Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "23dd88f2-358b-cef0-3d76-0b62f224384b",
+    "ts": "2026-12-28T21:20:00.639Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
     "id": "ef022259-96a3-7fae-9efa-0187cd8585c7",
     "ts": "2026-12-28T21:16:38.160Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Boucher",
     "title": "La desise (1999)"
-  },
-  {
-    "id": "e3f168cc-f0f0-c834-d71c-94523e0cee4b",
-    "ts": "2026-12-28T02:34:15.388Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "fc6f76c5-6fe5-7367-9712-155fff378f68",
-    "ts": "2026-12-28T02:32:58.572Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "557ec4ac-3e2d-230a-2029-2077427c3378",
-    "ts": "2026-12-28T02:31:18.163Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Le monstre"
-  },
-  {
-    "id": "5d140be9-185d-ba15-c14e-4b39bb1d552a",
-    "ts": "2026-12-28T02:30:52.699Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
   }
 ]
