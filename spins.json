@@ -1,5 +1,33 @@
 [
   {
+    "id": "f0cebffe-8cf8-8670-981f-b291611a82b3",
+    "ts": "2026-12-28T17:07:42.597Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "d840daba-36f6-5cdf-dc14-29d72deb57f6",
+    "ts": "2026-12-28T17:06:26.567Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Super bien!"
+  },
+  {
+    "id": "e88912c8-44e2-a5a1-655a-2934760a978a",
+    "ts": "2026-12-28T17:06:03.963Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Pendant que les champs brulent"
+  },
+  {
+    "id": "34bb5426-b021-485f-3404-504a1f39ccfb",
+    "ts": "2026-12-28T17:05:02.691Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
     "id": "e7a9fbc2-5dbf-99f3-ba6f-abc44065739f",
     "ts": "2026-12-28T17:04:28.527Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jano Bergeron",
     "title": "Recherche (1986)"
-  },
-  {
-    "id": "c5d63b7b-6a85-b55d-4cba-c444ab251286",
-    "ts": "2026-12-27T22:22:32.718Z",
-    "ch": "influencefranco",
-    "artists": "Jonathan Guilbault",
-    "title": "Je tombe"
-  },
-  {
-    "id": "b644c3b5-a614-8b80-8aee-2b40c51b615b",
-    "ts": "2026-12-27T22:19:19.004Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pitou"
-  },
-  {
-    "id": "84d0a631-e5e7-88d4-e0f6-f9fb9b2980b9",
-    "ts": "2026-12-27T22:19:13.090Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "b07da236-263a-ae6a-a1a0-bdcdf2006b1d",
-    "ts": "2026-12-27T22:18:46.465Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
   }
 ]
