@@ -1,5 +1,40 @@
 [
   {
+    "id": "5d46af0e-3691-784f-3d0f-8f1fdfd6d7ac",
+    "ts": "2026-12-28T10:13:26.231Z",
+    "ch": "attitudefranco",
+    "artists": "SCHAUENBERG",
+    "title": "L'Univers Élégant"
+  },
+  {
+    "id": "89cf920e-336c-c5aa-3bc5-26088004d457",
+    "ts": "2026-12-28T10:12:00.018Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "9fb2f40e-ef6a-c4a1-6a7f-2ee6d9a2c8e7",
+    "ts": "2026-12-28T10:11:03.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "9c5816ef-b553-633f-5248-931eedf8b4e5",
+    "ts": "2026-12-28T10:09:29.110Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Je ne sais pas"
+  },
+  {
+    "id": "b44877eb-d691-2859-07b4-10f8549ed83a",
+    "ts": "2026-12-28T10:09:17.880Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo",
+    "title": "Shewing Gum"
+  },
+  {
     "id": "c8bf1621-d6a6-2e8e-55d7-847846ffe9ac",
     "ts": "2026-12-28T10:06:46.914Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gilbert Becaud",
     "title": "Je Reviens Te Chercher (1967)"
-  },
-  {
-    "id": "efb3c269-d764-865e-9a75-5f1c975c7a54",
-    "ts": "2026-12-27T15:17:38.895Z",
-    "ch": "attitudefranco",
-    "artists": "Matt Holubowski",
-    "title": "L'imposteur"
-  },
-  {
-    "id": "489b5ca3-78fe-4dda-e5d0-a0ff3eff28f1",
-    "ts": "2026-12-27T15:14:53.824Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "Gaye"
-  },
-  {
-    "id": "f57901f4-ee8b-33bd-1d5a-5475ffe18ec7",
-    "ts": "2026-12-27T15:14:24.266Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "1d67e7d7-4a19-bf74-00cb-8d8edf685396",
-    "ts": "2026-12-27T15:13:39.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "baf05a5c-897e-969f-725d-ae21e9d4c278",
-    "ts": "2026-12-27T15:11:30.216Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
   }
 ]
