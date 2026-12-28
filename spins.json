@@ -1,5 +1,40 @@
 [
   {
+    "id": "6fcfb30a-14e6-5622-0744-bf7f9f8c05c0",
+    "ts": "2026-12-28T03:13:05.998Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Maurice",
+    "title": "Le Viaduc"
+  },
+  {
+    "id": "e913cd41-1bf9-935a-9608-b36f2fdb763d",
+    "ts": "2026-12-28T03:12:58.634Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "bf9799c9-35d3-7659-1811-680a03c10875",
+    "ts": "2026-12-28T03:11:04.862Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "3528de4e-f68e-8100-3384-25631504ad98",
+    "ts": "2026-12-28T03:09:34.781Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "1b487ea1-750a-33f1-5cd8-7861eb426d49",
+    "ts": "2026-12-28T03:09:28.315Z",
+    "ch": "attitudefranco",
+    "artists": "Bon Enfant",
+    "title": "Aujourd'hui"
+  },
+  {
     "id": "0b7b00c1-4533-b964-ab73-b873a2d49d1a",
     "ts": "2026-12-28T03:07:41.005Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "Runaway"
-  },
-  {
-    "id": "cd51b8fb-8498-da97-eb53-027d00f223d9",
-    "ts": "2026-12-27T08:12:42.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "fc6c43d9-8c42-49ed-ff91-7e51e9536afc",
-    "ts": "2026-12-27T08:10:53.462Z",
-    "ch": "attitudefranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "db576064-f179-100f-c45e-38d70be6d972",
-    "ts": "2026-12-27T08:10:08.799Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "f56add87-d530-3b3d-5de7-b4e902958d6b",
-    "ts": "2026-12-27T08:09:22.668Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "84218ea7-958a-9c7f-4cd4-e40aa99c3edb",
-    "ts": "2026-12-27T08:07:04.082Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
