@@ -1,5 +1,40 @@
 [
   {
+    "id": "5d6aefa7-65fa-f4b2-6a1d-9dce6efffb86",
+    "ts": "2026-12-28T15:59:46.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
+    "id": "e4ed4bb2-6132-1204-da9c-2ddcb1663a16",
+    "ts": "2026-12-28T15:58:04.569Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "5eee59ab-1831-4fa0-8b2b-69f65309f744",
+    "ts": "2026-12-28T15:57:07.827Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "337df311-c900-8af6-0b56-e8610209bf6b",
+    "ts": "2026-12-28T15:55:56.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "0478e59c-dc6d-beda-1b74-8b89eb0422ba",
+    "ts": "2026-12-28T15:55:08.954Z",
+    "ch": "influencefranco",
+    "artists": "Clay and Friends",
+    "title": "Cardin (ft. Marilyne Leonard)"
+  },
+  {
     "id": "4b0f003c-ef6c-d5f4-7935-03557430469d",
     "ts": "2026-12-28T15:53:19.146Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "ccba9cea-0e0f-5166-d88a-989611f3f229",
-    "ts": "2026-12-27T21:13:17.275Z",
-    "ch": "influencefranco",
-    "artists": "Komo",
-    "title": "Costume de vie"
-  },
-  {
-    "id": "a8fbeb8f-c8da-5794-ff56-940fb5ccca5a",
-    "ts": "2026-12-27T21:11:54.545Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "1465f4d6-46f2-420a-e9fb-bbf3374c1251",
-    "ts": "2026-12-27T21:10:40.107Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "14423f26-76ce-bae5-bf98-02203fb9532e",
-    "ts": "2026-12-27T21:10:11.335Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien à faire (version Ensemble doux)"
-  },
-  {
-    "id": "e6cc42ac-b140-a5e8-0a13-9a9ab1a76b32",
-    "ts": "2026-12-27T21:08:29.331Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
   }
 ]
