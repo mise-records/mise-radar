@@ -1,5 +1,33 @@
 [
   {
+    "id": "7d37373e-58c5-60ff-f583-c377e704f87f",
+    "ts": "2026-12-28T10:17:18.771Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "7364d656-47f7-5072-b2e3-6f9dcb55a0e8",
+    "ts": "2026-12-28T10:17:09.243Z",
+    "ch": "attitudefranco",
+    "artists": "Indochine",
+    "title": "La vie est belle (2017)"
+  },
+  {
+    "id": "d355921f-8a49-6f7d-7188-46c5f29cf5b6",
+    "ts": "2026-12-28T10:15:44.624Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "2ddb57c0-8293-b012-724f-75735ad688ec",
+    "ts": "2026-12-28T10:15:03.693Z",
+    "ch": "influencefranco",
+    "artists": "Loud Lary Adjust",
+    "title": "C'est pas ce que tu penses"
+  },
+  {
     "id": "5d46af0e-3691-784f-3d0f-8f1fdfd6d7ac",
     "ts": "2026-12-28T10:13:26.231Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stromae, Pomme",
     "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "03c0cb06-b4b9-25ab-ba77-e77d694f429d",
-    "ts": "2026-12-27T15:21:28.876Z",
-    "ch": "attitudefranco",
-    "artists": "Camping Lagon",
-    "title": "Au Pire"
-  },
-  {
-    "id": "88f3eb35-4822-7dd3-0ec4-57b223800b74",
-    "ts": "2026-12-27T15:20:39.827Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "c20a8628-42f8-ebda-68e0-e2e7dd2b1de4",
-    "ts": "2026-12-27T15:18:37.984Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "Friday Night"
-  },
-  {
-    "id": "c99eead5-71d8-1d45-7976-0e9887298c55",
-    "ts": "2026-12-27T15:17:50.926Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilbert Becaud",
-    "title": "Je Reviens Te Chercher (1967)"
   }
 ]
