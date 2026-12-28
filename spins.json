@@ -1,5 +1,40 @@
 [
   {
+    "id": "f380c170-633c-6822-2aa3-51c6ccdbd7ec",
+    "ts": "2026-12-28T14:08:59.441Z",
+    "ch": "lestubesfranco",
+    "artists": "Genevieve Lapointe",
+    "title": "La rue Rachel"
+  },
+  {
+    "id": "ea0bb981-c8f8-1e7f-d729-7b9a4f92bc86",
+    "ts": "2026-12-28T14:07:36.533Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "ff6dd8ad-0010-2ee3-e576-f569a148ce34",
+    "ts": "2026-12-28T14:06:31.997Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "d162290d-9cc2-5228-c772-00a5443801b3",
+    "ts": "2026-12-28T14:05:30.487Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "d234a54c-adfc-3435-5613-55371f39effd",
+    "ts": "2026-12-28T14:05:16.224Z",
+    "ch": "attitudefranco",
+    "artists": "Elegie",
+    "title": "Promesse"
+  },
+  {
     "id": "9f06b395-df66-a8d6-1fa0-7e4501d7a5f2",
     "ts": "2026-12-28T14:03:28.412Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "0a064e84-5fe2-49e5-1dd9-c95d1a0c411c",
-    "ts": "2026-12-27T19:22:50.531Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "0215f8c2-d63c-2419-368e-e85c5de8ff0e",
-    "ts": "2026-12-27T19:21:35.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Jay Scott",
-    "title": "Broken"
-  },
-  {
-    "id": "4bf8ecd9-981d-3166-0832-0066d031fedf",
-    "ts": "2026-12-27T19:20:11.313Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
-  },
-  {
-    "id": "85fdc4cc-3dd9-4ec0-47ef-4c8c99e49a60",
-    "ts": "2026-12-27T19:19:57.776Z",
-    "ch": "influencefranco",
-    "artists": "Nova Rose",
-    "title": "Still Thinking of You"
-  },
-  {
-    "id": "7b2af1be-58b7-1742-db4d-1e6214e4b499",
-    "ts": "2026-12-27T19:17:28.738Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
