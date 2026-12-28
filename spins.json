@@ -1,5 +1,26 @@
 [
   {
+    "id": "a080ec91-4d0a-a35c-d234-f1dbc0a06d32",
+    "ts": "2026-12-28T11:37:41.169Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin",
+    "title": "Dans la foule"
+  },
+  {
+    "id": "fc87e3a2-8efd-fd81-dc8f-32e751ecc1d0",
+    "ts": "2026-12-28T11:37:31.399Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "fc9708d7-de75-2dec-dabf-0a50081aad42",
+    "ts": "2026-12-28T11:36:11.485Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
     "id": "6e4f3828-a256-aeca-a394-f675e20a84f4",
     "ts": "2026-12-28T11:34:43.163Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Bilodeau",
     "title": "Candy"
-  },
-  {
-    "id": "75c0f3a2-24b7-05fe-a504-42c418155d8c",
-    "ts": "2026-12-27T16:42:39.042Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "4f74018f-0c58-128d-bc37-842bddb80b6b",
-    "ts": "2026-12-27T16:40:51.925Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "dfd3c0e4-f6e7-82b4-f1d7-d46981d66e88",
-    "ts": "2026-12-27T16:40:40.713Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
   }
 ]
