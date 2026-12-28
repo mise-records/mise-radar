@@ -1,5 +1,47 @@
 [
   {
+    "id": "1641b707-880f-b3c1-657d-6428c3a14c93",
+    "ts": "2026-12-28T20:38:23.951Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "914fdadc-1286-cb34-994b-fa78f59b76fa",
+    "ts": "2026-12-28T20:37:55.981Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "2720cbf7-6a21-1638-9f46-e4d8989815c8",
+    "ts": "2026-12-28T20:37:11.029Z",
+    "ch": "influencefranco",
+    "artists": "theodora",
+    "title": "Des mythos"
+  },
+  {
+    "id": "97cfdce4-1891-d6bc-23ea-4d0437846cf1",
+    "ts": "2026-12-28T20:35:02.395Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "c2058e71-a542-b6d8-003a-44efcde125ce",
+    "ts": "2026-12-28T20:34:36.930Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "66530c22-bc4d-e8bd-3d3e-feb5f89da5d2",
+    "ts": "2026-12-28T20:34:36.332Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Dion",
+    "title": "Psychanalyse"
+  },
+  {
     "id": "55a6c069-7be3-19b6-0275-3dd59a3f1afd",
     "ts": "2026-12-28T20:32:35.837Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scott",
     "title": "T'etais ou?"
-  },
-  {
-    "id": "ec14169b-e705-929c-ae94-388ceb0cdfac",
-    "ts": "2026-12-28T01:48:16.878Z",
-    "ch": "attitudefranco",
-    "artists": "LNH",
-    "title": "DAL @ MTL"
-  },
-  {
-    "id": "71e38173-7324-cdeb-184c-0546dae9fa58",
-    "ts": "2026-12-28T01:47:33.509Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Un chateau de sable (1989)"
-  },
-  {
-    "id": "7ba99f66-5ee9-6a0a-16f1-9afe685dcc1a",
-    "ts": "2026-12-28T01:46:22.253Z",
-    "ch": "attitudefranco",
-    "artists": "Lord Huron",
-    "title": "Ton Autre Vie (feat. Sarah Dugas)"
-  },
-  {
-    "id": "2bde9082-4881-07a1-d767-d6db01079b78",
-    "ts": "2026-12-28T01:46:17.957Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "f9f31b31-1066-d8fc-65cb-fc7aba8c310a",
-    "ts": "2026-12-28T01:43:50.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "2a661342-4ff3-3c9f-3def-860863dff6ec",
-    "ts": "2026-12-28T01:43:25.727Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
   }
 ]
