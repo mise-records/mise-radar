@@ -1,5 +1,33 @@
 [
   {
+    "id": "fffc6ebb-b61d-ccf8-600b-1e5117d1bee0",
+    "ts": "2026-12-28T10:55:01.302Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "e94de956-cf3b-d84f-5e97-e5fe7639bf71",
+    "ts": "2026-12-28T10:52:18.273Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "93a92116-c9ce-4c1c-9982-d019794c68b3",
+    "ts": "2026-12-28T10:52:17.931Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
+    "id": "25baa5d4-1ec4-1117-8a81-bbec1fe35696",
+    "ts": "2026-12-28T10:49:31.554Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "19e5ddc6-895e-5879-ce9e-9e3249856f0a",
     "ts": "2026-12-28T10:48:50.722Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laura Schembri",
     "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "4e485857-c16b-fc71-2c50-9c7bf266927c",
-    "ts": "2026-12-27T15:56:41.822Z",
-    "ch": "attitudefranco",
-    "artists": "Anthony Roussel",
-    "title": "Figure de style"
-  },
-  {
-    "id": "13c4bf9a-ce27-88df-3dc5-82776964b0b9",
-    "ts": "2026-12-27T15:56:11.134Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "dc6481a2-fe02-aef3-08fd-b1462832a874",
-    "ts": "2026-12-27T15:53:31.978Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Ginette (1974)"
-  },
-  {
-    "id": "3b6c58b0-6e10-341a-2997-25efa30f7a8d",
-    "ts": "2026-12-27T15:53:24.730Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
   }
 ]
