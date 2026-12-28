@@ -1,5 +1,33 @@
 [
   {
+    "id": "89d4b5b5-34ec-ab0b-fd46-6a587938ea02",
+    "ts": "2026-12-28T10:28:51.555Z",
+    "ch": "attitudefranco",
+    "artists": "Myriam Dufour",
+    "title": "People Pleaser"
+  },
+  {
+    "id": "89184018-b5f2-ea0f-a3f8-63f4cc25edd2",
+    "ts": "2026-12-28T10:26:59.762Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, KNLO",
+    "title": "Smoothie aux bleuets"
+  },
+  {
+    "id": "efafcfb4-a9d6-f233-4d1f-c8543e4ddd03",
+    "ts": "2026-12-28T10:26:14.889Z",
+    "ch": "attitudefranco",
+    "artists": "Manon Lisa",
+    "title": "Seules Ensemble (Mistral Gagnant)"
+  },
+  {
+    "id": "beab508f-1207-0ab2-e124-1d79046c9480",
+    "ts": "2026-12-28T10:25:17.838Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
     "id": "c08f09f0-225b-ed77-c202-b722968f1ce6",
     "ts": "2026-12-28T10:23:40.429Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Celine Dion",
     "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
-  },
-  {
-    "id": "6c323a0f-9979-b5b5-d4de-64608b482f69",
-    "ts": "2026-12-27T15:30:43.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "62c3f68c-a87f-8066-06d9-0101791c4716",
-    "ts": "2026-12-27T15:30:16.136Z",
-    "ch": "influencefranco",
-    "artists": "Ruby",
-    "title": "Balenciaga"
-  },
-  {
-    "id": "0b72a02b-ad48-4269-6e77-ad4942ef8033",
-    "ts": "2026-12-27T15:27:58.684Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
-  },
-  {
-    "id": "92d4dd81-0700-2065-3f09-b536acd35273",
-    "ts": "2026-12-27T15:27:46.207Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "L'argent fait le bonheur (1999)"
   }
 ]
