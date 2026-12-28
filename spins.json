@@ -1,5 +1,40 @@
 [
   {
+    "id": "db027c55-20c9-c201-8ed5-32a92321ee6e",
+    "ts": "2026-12-28T00:44:03.150Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "67c0232f-491f-331b-183a-e336b56cd23f",
+    "ts": "2026-12-28T00:43:28.053Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "8f88bf3a-96b9-2213-fffe-54e85df796d0",
+    "ts": "2026-12-28T00:42:41.894Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Pas d'chilling (feat. Skandal) (1998)"
+  },
+  {
+    "id": "4ac9c2f0-99a6-3a2d-f215-80ac83728b66",
+    "ts": "2026-12-28T00:41:22.993Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandra Moreno",
+    "title": "11h11 (le Chemin Mene Ici)"
+  },
+  {
+    "id": "890385d6-2ec1-9c30-4142-f78f67024004",
+    "ts": "2026-12-28T00:40:35.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
     "id": "bda8c012-fdc6-657e-e69d-b2e49b569e41",
     "ts": "2026-12-28T00:39:58.978Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mudie",
     "title": "Lumiere de ton phone"
-  },
-  {
-    "id": "8505ec7b-6c2e-84cc-a9cb-e3b1f15a1567",
-    "ts": "2026-12-27T05:47:37.949Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "df2bfe54-3a77-992a-ca10-cb47d1ab0ae0",
-    "ts": "2026-12-27T05:46:33.789Z",
-    "ch": "influencefranco",
-    "artists": "Domeno, Eli Rose",
-    "title": "Gratte-Ciel"
-  },
-  {
-    "id": "d42e88f5-b849-f9c1-f62b-6039ee52d9c5",
-    "ts": "2026-12-27T05:46:15.583Z",
-    "ch": "attitudefranco",
-    "artists": "Vanwho",
-    "title": "Jusque-la"
-  },
-  {
-    "id": "8af418db-7e78-16b3-7cf5-c9415bf36cbe",
-    "ts": "2026-12-27T05:44:18.737Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "5e12f69d-1a0a-a308-6171-f1220ee724e3",
-    "ts": "2026-12-27T05:43:51.551Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
   }
 ]
