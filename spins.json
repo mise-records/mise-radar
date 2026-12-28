@@ -1,5 +1,33 @@
 [
   {
+    "id": "6aa70e20-727c-3474-004a-92246f860bde",
+    "ts": "2026-12-28T08:29:27.049Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "3b9dea1c-04a1-67dc-954e-65fa51b3b588",
+    "ts": "2026-12-28T08:29:25.965Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
+    "id": "0d40df35-f231-6771-5f50-f9da9de45a58",
+    "ts": "2026-12-28T08:26:37.841Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Montreal (1974)"
+  },
+  {
+    "id": "4d059792-1644-7c85-d668-37471af467df",
+    "ts": "2026-12-28T08:25:48.172Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
     "id": "0b615a3e-c24d-f144-1df8-fc7d67d1f18d",
     "ts": "2026-12-28T08:24:06.541Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Albert Asselin",
     "title": "Sauter dans le vide"
-  },
-  {
-    "id": "be525878-7346-4dcc-7264-0690f17a6e3f",
-    "ts": "2026-12-27T13:34:18.548Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "a5d8bde7-0928-714b-1508-b52acbb9f597",
-    "ts": "2026-12-27T13:32:17.017Z",
-    "ch": "influencefranco",
-    "artists": "Sam T.",
-    "title": "Trop Tard"
-  },
-  {
-    "id": "87519aca-c80a-7e28-695c-06cd10deec40",
-    "ts": "2026-12-27T13:32:10.380Z",
-    "ch": "attitudefranco",
-    "artists": "Jessica Charlie",
-    "title": "Nuages (L'autre version)"
-  },
-  {
-    "id": "70742c45-66a1-5cf0-42ea-a19cb56fc19b",
-    "ts": "2026-12-27T13:31:00.165Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
