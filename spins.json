@@ -1,5 +1,33 @@
 [
   {
+    "id": "2205a20d-0ca4-dce7-e79e-236b1da539a1",
+    "ts": "2026-12-28T15:23:26.676Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "8f7d047f-c99d-a8c6-f5f9-c19807fb8bfe",
+    "ts": "2026-12-28T15:22:28.556Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "ed0947ea-2457-33f3-c5e0-106a72f52318",
+    "ts": "2026-12-28T15:21:53.893Z",
+    "ch": "influencefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "Si je pleure c'est à cause de lui"
+  },
+  {
+    "id": "c805ac18-7ca5-7264-aad8-e523e2101317",
+    "ts": "2026-12-28T15:20:29.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
     "id": "42ce1a30-7994-14d7-bcd7-f56f1df4fe87",
     "ts": "2026-12-28T15:18:35.889Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Belanger",
     "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "6847ef63-eaf5-e437-7c36-a05ee69f439a",
-    "ts": "2026-12-27T20:33:38.334Z",
-    "ch": "influencefranco",
-    "artists": "C-Drik, Dj Horg, Paranoize",
-    "title": "Billy"
-  },
-  {
-    "id": "1282d3f7-982d-9b5d-77c6-5ca909a9a753",
-    "ts": "2026-12-27T20:32:41.637Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "14337351-2fd6-2e8c-f99c-778660891d9e",
-    "ts": "2026-12-27T20:32:29.863Z",
-    "ch": "lestubesfranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
-  },
-  {
-    "id": "5cbfc113-cf4c-fef8-5ebd-24e1fe636618",
-    "ts": "2026-12-27T20:30:08.665Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-mai",
-    "title": "Tout le monde a ses raisons"
   }
 ]
