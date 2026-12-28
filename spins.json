@@ -1,5 +1,33 @@
 [
   {
+    "id": "004e3731-c1be-9f02-009c-46c4cb49801d",
+    "ts": "2026-12-28T19:38:58.330Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "3c415dea-50c5-736a-abb3-2002e04be70a",
+    "ts": "2026-12-28T19:36:39.240Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "7ca9bb91-edc0-075a-b03a-27a6291860c0",
+    "ts": "2026-12-28T19:36:39.021Z",
+    "ch": "influencefranco",
+    "artists": "Arkells, Coeur De Pirate, Aly & AJ",
+    "title": "Danser avec toi"
+  },
+  {
+    "id": "26da05c9-8530-82c5-19ee-50a1649acf8c",
+    "ts": "2026-12-28T19:35:58.645Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
     "id": "c9efc687-65f2-5497-ca9f-5f308ba026df",
     "ts": "2026-12-28T19:33:50.615Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Brigitte Boisjoli",
     "title": "Sans regret (2014)"
-  },
-  {
-    "id": "20a732f7-98fc-f6a4-dab9-25f62db4a66f",
-    "ts": "2026-12-28T00:46:50.377Z",
-    "ch": "attitudefranco",
-    "artists": "Diamond Day",
-    "title": "Quitter La Pièce"
-  },
-  {
-    "id": "688d9eeb-4e36-6d49-1d43-3cf277d51c3f",
-    "ts": "2026-12-28T00:46:38.208Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "db027c55-20c9-c201-8ed5-32a92321ee6e",
-    "ts": "2026-12-28T00:44:03.150Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "67c0232f-491f-331b-183a-e336b56cd23f",
-    "ts": "2026-12-28T00:43:28.053Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
   }
 ]
