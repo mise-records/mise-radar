@@ -1,5 +1,33 @@
 [
   {
+    "id": "1dec5f2b-7081-2a33-0d0c-dd6bb1c9f0b6",
+    "ts": "2026-12-28T14:39:12.331Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "314e14a6-d9b4-5409-6447-31cc14c347d1",
+    "ts": "2026-12-28T14:36:32.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "fe8baf92-f3a5-992c-5f10-cd27f1207f4a",
+    "ts": "2026-12-28T14:36:03.526Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Les Ramasseux D'canettes"
+  },
+  {
+    "id": "80894b26-682e-1fb7-6539-e18c7edd4067",
+    "ts": "2026-12-28T14:36:02.113Z",
+    "ch": "attitudefranco",
+    "artists": "Fiori-Seguin",
+    "title": "Deux cents nuits a l'heure (1978)"
+  },
+  {
     "id": "356a9a86-96a1-ab07-948c-358dbe0707ac",
     "ts": "2026-12-28T14:33:21.370Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "2a336a0c-a682-9c63-8049-0c739a7c2a0f",
-    "ts": "2026-12-27T19:53:10.558Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Miracle"
-  },
-  {
-    "id": "099f92ca-94dd-3021-10c2-c6835c280421",
-    "ts": "2026-12-27T19:51:23.998Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "e97d8a54-3ade-9ed3-4e60-0c1712f069d4",
-    "ts": "2026-12-27T19:49:32.529Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "7899621b-d4a9-5eb6-20fc-2c2c348ba4b7",
-    "ts": "2026-12-27T19:49:25.794Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Tout le monde en meme... (2012)"
   }
 ]
