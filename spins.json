@@ -1,5 +1,47 @@
 [
   {
+    "id": "4fd3842f-ac23-71af-9dd3-8e53802b3a55",
+    "ts": "2026-12-28T00:03:32.284Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "56e2234e-3de6-e24e-3667-368c837375fe",
+    "ts": "2026-12-28T00:03:24.549Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Celeste",
+    "title": "2 goelands"
+  },
+  {
+    "id": "1ad1c210-55af-f7cb-8c3c-b3fbc599b602",
+    "ts": "2026-12-28T00:01:28.003Z",
+    "ch": "attitudefranco",
+    "artists": "LNH",
+    "title": "DAL @ MTL"
+  },
+  {
+    "id": "ef9d3322-98c6-c9ec-0a99-e8330d92c665",
+    "ts": "2026-12-28T00:01:19.418Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "1482a106-291f-9755-e419-699fffd988bb",
+    "ts": "2026-12-28T00:01:16.870Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "d1d163b8-a834-5121-59de-ae728230de7b",
+    "ts": "2026-12-28T00:00:41.739Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
     "id": "2736d476-ba83-c5b0-f2b7-99f1a0bda508",
     "ts": "2026-12-27T23:58:17.944Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "3f9220b8-264e-7b1a-dda3-923e6bc4be66",
-    "ts": "2026-12-27T05:06:00.279Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Elle"
-  },
-  {
-    "id": "c17738ab-55ff-f3c0-1001-db3758507a33",
-    "ts": "2026-12-27T05:05:52.122Z",
-    "ch": "attitudefranco",
-    "artists": "Nuage Flou",
-    "title": "La vie des rois"
-  },
-  {
-    "id": "754a9a48-4830-b167-5b16-41e8bd844377",
-    "ts": "2026-12-27T05:03:55.284Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "No Pain, No Game (feat. Souldia)"
-  },
-  {
-    "id": "e11702a1-26cf-4667-6ff5-4edf3dab2185",
-    "ts": "2026-12-27T05:02:56.606Z",
-    "ch": "attitudefranco",
-    "artists": "La Quête",
-    "title": "Dans ton piège"
-  },
-  {
-    "id": "66ed7d83-21c8-75f2-0c19-3ce782ddb30d",
-    "ts": "2026-12-27T05:00:47.099Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "263383d8-5b8f-079f-d6ca-d03f4a6849cc",
-    "ts": "2026-12-27T05:00:32.809Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
   }
 ]
