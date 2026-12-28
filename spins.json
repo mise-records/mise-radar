@@ -1,5 +1,26 @@
 [
   {
+    "id": "09476f32-6d1e-2c6b-93b8-4dbc8fc384fa",
+    "ts": "2026-12-28T19:08:41.938Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Faut que tu dises wow!"
+  },
+  {
+    "id": "4f40fcdc-2436-60f6-eb23-0143604ed78b",
+    "ts": "2026-12-28T19:07:20.852Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "c0b44397-ac18-f537-de00-c3845ed74d20",
+    "ts": "2026-12-28T19:06:11.734Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
     "id": "e02ebe50-003d-5f08-839a-ea4e56d1ed65",
     "ts": "2026-12-28T19:04:27.618Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "A toutes les fois (1974)"
-  },
-  {
-    "id": "857459b8-a8cd-166a-34d6-cc9ed7ec4c68",
-    "ts": "2026-12-28T00:18:49.005Z",
-    "ch": "attitudefranco",
-    "artists": "Les Respectables",
-    "title": "Ma vie a l'heure (2002)"
-  },
-  {
-    "id": "e69d7173-4295-6f2c-1aef-0fd1e5617b4e",
-    "ts": "2026-12-28T00:16:21.206Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
-  },
-  {
-    "id": "0b5b4202-97a2-f4ec-76e5-c7a60351ac43",
-    "ts": "2026-12-28T00:15:32.818Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
   }
 ]
