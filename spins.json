@@ -1,5 +1,26 @@
 [
   {
+    "id": "7243d41a-2266-0e61-6777-cf2c487bd819",
+    "ts": "2026-12-28T06:42:08.873Z",
+    "ch": "influencefranco",
+    "artists": "Zagata, Souldia",
+    "title": "Minuit trop tard"
+  },
+  {
+    "id": "a9a23c90-5ce6-16a8-e31f-5d8d6702ecd4",
+    "ts": "2026-12-28T06:42:04.062Z",
+    "ch": "attitudefranco",
+    "artists": "Mademoizelle Philippe",
+    "title": "Rien"
+  },
+  {
+    "id": "d2ac49e1-7b9e-88da-a195-51d534fed4fb",
+    "ts": "2026-12-28T06:41:10.806Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
     "id": "83ba5f8a-dce1-1ebe-7141-06e4f43b8517",
     "ts": "2026-12-28T06:39:30.237Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "d752d013-3a14-aac5-c217-91e88bfad38d",
-    "ts": "2026-12-27T11:41:26.440Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "58967e41-aea9-8c63-4131-f65bec48c2ec",
-    "ts": "2026-12-27T11:40:20.683Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "La lune d'automne (1992)"
-  },
-  {
-    "id": "fd1af1d8-0aa6-77e4-7d84-94ffe2897499",
-    "ts": "2026-12-27T11:39:41.618Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Classe Moyenne"
   }
 ]
