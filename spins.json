@@ -1,5 +1,40 @@
 [
   {
+    "id": "c9ea1e31-8b2b-cc53-4178-7243cfb72c28",
+    "ts": "2026-12-28T15:38:56.707Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "856d90d1-bdbb-09e3-beb7-2e7c40f5757a",
+    "ts": "2026-12-28T15:38:28.417Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier & Claude Bégin",
+    "title": "J'veux pas qu'tu t'en ailles"
+  },
+  {
+    "id": "55c74734-6d24-e648-e6f5-20f8e0616beb",
+    "ts": "2026-12-28T15:38:13.274Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "ac1730b9-6fcc-9d8b-0ea3-5088ecaaaee2",
+    "ts": "2026-12-28T15:36:48.820Z",
+    "ch": "influencefranco",
+    "artists": "Nissa Seych",
+    "title": "On danse"
+  },
+  {
+    "id": "98545672-0342-43dd-f328-230d5d96a15f",
+    "ts": "2026-12-28T15:35:59.790Z",
+    "ch": "attitudefranco",
+    "artists": "Mathieu petitBIG Leduc",
+    "title": "La petite chanson"
+  },
+  {
     "id": "5aa3b950-2cc4-e1ca-6af7-efe9d7205d90",
     "ts": "2026-12-28T15:34:13.509Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "73ff4032-27d6-0dc0-7504-3a294d9d1d2f",
-    "ts": "2026-12-27T20:53:26.185Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "138fb3db-c2fa-08c8-f4e8-dea34d9c27c2",
-    "ts": "2026-12-27T20:50:44.209Z",
-    "ch": "influencefranco",
-    "artists": "Meryem Saci",
-    "title": "Les ailes"
-  },
-  {
-    "id": "7185320c-46ec-0e3c-1585-04ca3b4070f8",
-    "ts": "2026-12-27T20:50:28.040Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Les mauvais compagnons (1982)"
-  },
-  {
-    "id": "cb07f95c-d681-04e8-19da-517d62b8bebd",
-    "ts": "2026-12-27T20:48:54.793Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "33941f8c-8dd8-ed56-ed8f-b528838de3d7",
-    "ts": "2026-12-27T20:48:11.321Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
   }
 ]
