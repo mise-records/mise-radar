@@ -1,5 +1,47 @@
 [
   {
+    "id": "f7b49d50-265b-1a46-06c0-cc495c9639af",
+    "ts": "2026-12-28T20:04:46.110Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "4224d7d3-c71e-5563-f426-081a495b8f91",
+    "ts": "2026-12-28T20:04:05.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
+    "id": "7432a178-b18c-781e-527d-aabe12504d03",
+    "ts": "2026-12-28T20:03:39.378Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
+    "id": "c837cb0e-d3ab-e1f3-c8bb-9e8428912040",
+    "ts": "2026-12-28T20:01:56.834Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "2a08cb08-6ef4-80f2-62ef-fbbbded50664",
+    "ts": "2026-12-28T20:01:27.383Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "5d0bca2b-a505-1474-532d-1fd7f4b922e0",
+    "ts": "2026-12-28T20:00:26.884Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
     "id": "8a42674a-ce87-07ba-a875-cbbf09b9f4d0",
     "ts": "2026-12-28T19:58:05.462Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stella Dupre",
     "title": "Novembre"
-  },
-  {
-    "id": "0b4182f4-c160-a863-c15a-92dd5a090f95",
-    "ts": "2026-12-28T01:12:59.619Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeine",
-    "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "7c206981-03f7-af15-3f7a-2bd13fa6e180",
-    "ts": "2026-12-28T01:10:28.479Z",
-    "ch": "attitudefranco",
-    "artists": "Meteo",
-    "title": "Paradis"
-  },
-  {
-    "id": "dfc7861d-8596-7956-b872-201d0907c9f8",
-    "ts": "2026-12-28T01:10:08.702Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "733a018c-ec07-a2a0-f9e1-adaca816ecc8",
-    "ts": "2026-12-28T01:10:03.780Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "d1c8d1d6-1958-8240-0993-f648f2a9ad96",
-    "ts": "2026-12-28T01:06:59.026Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
-    "title": "Film d'amour"
-  },
-  {
-    "id": "d7efd3eb-1139-c64f-b5c4-e18d6906e6ed",
-    "ts": "2026-12-28T01:06:43.796Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
   }
 ]
