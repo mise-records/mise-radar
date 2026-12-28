@@ -1,5 +1,33 @@
 [
   {
+    "id": "6e440d88-92f6-7269-20e9-e64e5c5cc4d9",
+    "ts": "2026-12-28T09:07:19.997Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "4c982e27-ea3f-8746-025a-370fa632904d",
+    "ts": "2026-12-28T09:07:10.104Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
+    "id": "d3894099-65d6-f861-9559-b7e2002c3575",
+    "ts": "2026-12-28T09:05:59.443Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "ea150a87-1b7b-ddbf-14ea-4b7fd19882c7",
+    "ts": "2026-12-28T09:04:45.905Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Juster",
+    "title": "Vive les roses (1974)"
+  },
+  {
     "id": "6026bada-6efb-9097-a653-a185ac1e7e7d",
     "ts": "2026-12-28T09:03:52.402Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Signee florence",
     "title": "Donne-moi"
-  },
-  {
-    "id": "e2eec8af-dc2d-d6cf-1057-ec5baab98749",
-    "ts": "2026-12-27T14:11:00.774Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "19c90c4a-eca3-a746-8c0b-3a809ab6e13b",
-    "ts": "2026-12-27T14:09:31.697Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "7aecbe5a-9a7f-6a88-7699-baf41758fc4a",
-    "ts": "2026-12-27T14:08:55.247Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Tout recommence"
-  },
-  {
-    "id": "b63168c2-f37e-2adb-be90-2d7d49af366b",
-    "ts": "2026-12-27T14:07:18.518Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
   }
 ]
