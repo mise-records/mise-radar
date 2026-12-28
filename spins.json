@@ -1,5 +1,40 @@
 [
   {
+    "id": "a01eed5c-79fd-893c-5a49-dba4e5ea7b08",
+    "ts": "2026-12-28T17:53:43.206Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "3ec21f94-966d-f8a5-0eed-3b366cb7a8b6",
+    "ts": "2026-12-28T17:52:53.778Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "b59fa0fe-c03d-ea7d-4b53-9750328c7d26",
+    "ts": "2026-12-28T17:51:18.813Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un voyou (1987)"
+  },
+  {
+    "id": "24c7ea25-8dbd-0a93-5653-1573df46099a",
+    "ts": "2026-12-28T17:50:06.019Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "b1cfc690-5310-1a17-fd92-14386f3ff853",
+    "ts": "2026-12-28T17:49:26.766Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
     "id": "4de722a1-0fb7-cdc7-0a76-6a69018c988d",
     "ts": "2026-12-28T17:47:30.712Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sloan Lucas",
     "title": "Rocky IV"
-  },
-  {
-    "id": "4488b0f6-a0fa-3b9b-1fd6-f4b52e23305a",
-    "ts": "2026-12-27T23:05:57.402Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "virer doux"
-  },
-  {
-    "id": "24df7abc-f3ff-cc76-61ae-1f7341abb1f0",
-    "ts": "2026-12-27T23:05:54.454Z",
-    "ch": "lestubesfranco",
-    "artists": "Yelo Molo",
-    "title": "Gros zero (1999)"
-  },
-  {
-    "id": "82555a62-3ad5-12b3-62c8-e2431e5027f7",
-    "ts": "2026-12-27T23:03:59.612Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Pump It Up"
-  },
-  {
-    "id": "b120e187-1f4d-dde2-b22a-3fb4deb017df",
-    "ts": "2026-12-27T23:03:36.834Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Charles",
-    "title": "emo"
-  },
-  {
-    "id": "b942f011-700e-65d1-eab1-bc8f3ad43476",
-    "ts": "2026-12-27T23:02:00.514Z",
-    "ch": "lestubesfranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
   }
 ]
