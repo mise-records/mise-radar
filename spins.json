@@ -1,5 +1,26 @@
 [
   {
+    "id": "82356f56-4876-6dec-59cb-4baac88778fc",
+    "ts": "2026-12-28T00:23:18.076Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "d97182e6-aeea-ec1a-c053-1756a02ee4ed",
+    "ts": "2026-12-28T00:23:13.312Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "db49062b-d1de-740d-0d61-02dff5c40562",
+    "ts": "2026-12-28T00:22:22.817Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
     "id": "c6f3b059-40e7-229c-41a9-ce153e40f73a",
     "ts": "2026-12-28T00:19:51.062Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Groovy Aardvark",
     "title": "Derangeant (1996)"
-  },
-  {
-    "id": "c82d7d40-e82f-9baa-2fd1-da83b99acf6b",
-    "ts": "2026-12-27T05:27:26.479Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "c6bf9d1a-e38e-f4b6-a714-0c6af2d4350c",
-    "ts": "2026-12-27T05:25:05.076Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "99d9e7bd-9bbd-9ce8-ca22-be817df3a371",
-    "ts": "2026-12-27T05:23:46.783Z",
-    "ch": "attitudefranco",
-    "artists": "Le College d'ingenierie a l'oeil",
-    "title": "Un sequoia de l'Ohio"
   }
 ]
