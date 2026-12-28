@@ -1,5 +1,33 @@
 [
   {
+    "id": "96e5675d-c68a-9f3a-5441-65a870f993b3",
+    "ts": "2026-12-28T20:13:18.878Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
+    "id": "c4419608-7105-b6b9-f8b1-fbbc50f827e9",
+    "ts": "2026-12-28T20:12:59.783Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Megastar"
+  },
+  {
+    "id": "e506052e-8615-a5da-5eb5-ffd7ccdea678",
+    "ts": "2026-12-28T20:10:52.392Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "e4ef3ce1-cd36-010c-34ba-0918f3c0127a",
+    "ts": "2026-12-28T20:10:40.411Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
     "id": "e87d288e-ba8c-7298-cbee-f728d4d010b5",
     "ts": "2026-12-28T20:08:39.934Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Chiens Dog",
     "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "049d76ed-b4a8-a0a8-13d1-d68882e5f52d",
-    "ts": "2026-12-28T01:20:53.665Z",
-    "ch": "influencefranco",
-    "artists": "Less",
-    "title": "Chaque fois"
-  },
-  {
-    "id": "d5537b29-01cf-d1e5-df0f-4dcd5a71e89a",
-    "ts": "2026-12-28T01:20:38.135Z",
-    "ch": "attitudefranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
-  },
-  {
-    "id": "0565246f-23de-536a-e7d4-c89ce8667dda",
-    "ts": "2026-12-28T01:20:34.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "1c1605f2-5da0-78dd-6227-7231f134c899",
-    "ts": "2026-12-28T01:17:52.930Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Martel",
-    "title": "Nos jeux d'enfants"
   }
 ]
