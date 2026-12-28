@@ -1,5 +1,47 @@
 [
   {
+    "id": "2c5df902-409d-00a2-906a-a650c6d1d2bc",
+    "ts": "2026-12-28T09:34:17.236Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "9709f1e7-d2ab-117c-0f86-31b099096432",
+    "ts": "2026-12-28T09:34:13.554Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "6c51f2b7-2bb3-d10b-a81f-ee2cf15373aa",
+    "ts": "2026-12-28T09:34:09.332Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "a1c5773b-9505-1efb-fc68-de3974f411e2",
+    "ts": "2026-12-28T09:30:38.564Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "757bc48f-bbc6-f365-48c3-a1aed951954c",
+    "ts": "2026-12-28T09:30:37.619Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "312e5219-f1d0-9dfc-78b8-2213f94f5dab",
+    "ts": "2026-12-28T09:29:35.016Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Pour toi (1998)"
+  },
+  {
     "id": "0890a09d-94bf-f920-7644-a70e25e0d6f2",
     "ts": "2026-12-28T09:27:56.688Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gustafson",
     "title": "Full Sentimental"
-  },
-  {
-    "id": "09410791-ba9b-178d-6501-327123f36592",
-    "ts": "2026-12-27T14:37:19.022Z",
-    "ch": "attitudefranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Mon voisin (1997)"
-  },
-  {
-    "id": "afe65d03-ef54-4995-24a1-f646ce756d66",
-    "ts": "2026-12-27T14:37:01.702Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "Un feu, mes larmes, les armes"
-  },
-  {
-    "id": "bf1854a3-0676-ece4-08d3-1169652751b2",
-    "ts": "2026-12-27T14:36:23.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "94cee4af-ddc5-cc5d-31f7-a9385a0a75c4",
-    "ts": "2026-12-27T14:34:19.421Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "c784b3ad-5280-a72e-e158-c57ce8fb9943",
-    "ts": "2026-12-27T14:34:00.618Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "3a6d4af8-db80-9b27-cf9e-54b3dbd1ff49",
-    "ts": "2026-12-27T14:32:52.885Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
   }
 ]
