@@ -1,5 +1,47 @@
 [
   {
+    "id": "5b287254-d1bd-ab42-7c41-66b8c9debdf7",
+    "ts": "2026-12-28T21:49:11.318Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "63f822ec-eb9b-0625-2e10-d62811003485",
+    "ts": "2026-12-28T21:48:56.898Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "7bfcec2b-36ac-d538-78b3-928339b618c7",
+    "ts": "2026-12-28T21:48:40.030Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "ba65f497-ad29-8c6d-6784-85418527f592",
+    "ts": "2026-12-28T21:46:11.553Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "J'entends tout ce qui joue ( dans ta tete )"
+  },
+  {
+    "id": "24ac795f-d3a1-b1c1-e39a-95de4b3e0f91",
+    "ts": "2026-12-28T21:45:55.660Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "294eb628-3a26-c4f5-d6f3-cd462963d5be",
+    "ts": "2026-12-28T21:45:37.364Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
     "id": "1e86c779-c39b-46ac-2454-a2b034903c0d",
     "ts": "2026-12-28T21:42:54.509Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "bf9c243f-430b-b128-edb5-5548a606a055",
-    "ts": "2026-12-28T03:03:02.384Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "c2834598-2e88-7225-fe15-638c293c02d5",
-    "ts": "2026-12-28T03:02:50.783Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Fellini"
-  },
-  {
-    "id": "11911e36-ab9c-a44a-213a-845e0df6dcc7",
-    "ts": "2026-12-28T03:00:19.426Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Melamine"
-  },
-  {
-    "id": "88fc7db2-9d37-7b89-fbd3-7d3f9334ba60",
-    "ts": "2026-12-28T02:59:41.230Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Panorama"
-  },
-  {
-    "id": "be5dfeb0-499d-e4ea-414c-89cb7f3b1cb5",
-    "ts": "2026-12-28T02:57:44.827Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "4abc527b-7c5e-8b94-3a63-1c9a9cdb6424",
-    "ts": "2026-12-28T02:57:00.946Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Anomie"
   }
 ]
