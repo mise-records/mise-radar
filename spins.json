@@ -1,5 +1,33 @@
 [
   {
+    "id": "0890a09d-94bf-f920-7644-a70e25e0d6f2",
+    "ts": "2026-12-28T09:27:56.688Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "a4c74209-9aeb-523b-77a5-d5e053167b77",
+    "ts": "2026-12-28T09:27:50.873Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "1c4cd9b1-d2e7-436c-e647-ceea739e6c76",
+    "ts": "2026-12-28T09:25:54.354Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "cbb94895-31cb-66bb-85a6-0c4754c3979c",
+    "ts": "2026-12-28T09:25:44.485Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
     "id": "6eea1e06-afe6-6c30-58cb-0aee9cc647f3",
     "ts": "2026-12-28T09:23:25.260Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Ton Neveu",
     "title": "Tonnerre"
-  },
-  {
-    "id": "91e36f6c-fdae-f731-288e-4c6dd5090f6a",
-    "ts": "2026-12-27T14:31:32.401Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Pas pire"
-  },
-  {
-    "id": "0c2ca322-89ff-c773-3b31-d36f24a5afcd",
-    "ts": "2026-12-27T14:31:23.480Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "476d2a48-0c43-a67d-aa3d-adf8e0ed03aa",
-    "ts": "2026-12-27T14:29:25.581Z",
-    "ch": "attitudefranco",
-    "artists": "Beyries (ft. Albin De La Simone)",
-    "title": "Derriere Le Jour"
-  },
-  {
-    "id": "6881c670-69b0-4a18-a923-8a4fca94860f",
-    "ts": "2026-12-27T14:28:02.398Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
   }
 ]
