@@ -1,5 +1,26 @@
 [
   {
+    "id": "19d28145-83d9-f1f2-5556-3b902a334b12",
+    "ts": "2026-12-28T12:28:32.356Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "b2837900-bfb8-13f1-09c0-d6a591f1b966",
+    "ts": "2026-12-28T12:28:11.511Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "8d832a4a-c136-7c33-ed99-d05196430754",
+    "ts": "2026-12-28T12:27:11.975Z",
+    "ch": "attitudefranco",
+    "artists": "Steve Fiset",
+    "title": "Les chemins d'ete (Dans ma Camaro) (1970)"
+  },
+  {
     "id": "d7c19ad8-0472-6a6c-da61-7b0bfab8f126",
     "ts": "2026-12-28T12:24:37.032Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallières",
     "title": "Je marche comme on tombe"
-  },
-  {
-    "id": "622dd72d-dd80-e9fd-8e64-5145889a0ec6",
-    "ts": "2026-12-27T17:34:54.031Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "62acca03-cd8b-abc8-7d2f-6361e9bc3cc2",
-    "ts": "2026-12-27T17:34:48.541Z",
-    "ch": "lestubesfranco",
-    "artists": "Philippe B",
-    "title": "Calorifère"
-  },
-  {
-    "id": "14395c6e-1bbd-c1c8-9b68-442e249bd071",
-    "ts": "2026-12-27T17:33:33.417Z",
-    "ch": "attitudefranco",
-    "artists": "Anis",
-    "title": "Tour Eiffel"
   }
 ]
