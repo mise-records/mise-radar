@@ -1,5 +1,33 @@
 [
   {
+    "id": "fa663efc-d48e-9885-54c4-c3cfb246f315",
+    "ts": "2026-12-28T21:02:52.045Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "3187c2e4-fdf6-8e60-6a56-fcbc96229423",
+    "ts": "2026-12-28T21:02:26.444Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "4e5ee099-d565-ef8a-1ef3-b28563db71d7",
+    "ts": "2026-12-28T21:01:31.619Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "1004d990-3a7b-3496-a92c-ef4f2d6b6e68",
+    "ts": "2026-12-28T21:00:04.072Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-pierre Arthur",
+    "title": "Miroir (feat. Mantisse)"
+  },
+  {
     "id": "73a8a7c5-830f-f11c-d8eb-b78bcf8f3097",
     "ts": "2026-12-28T20:59:28.947Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Édouard Tremblay-Grenier",
     "title": "Fan de toi"
-  },
-  {
-    "id": "8d3e5320-6ad6-fbc7-c776-c4c04328fe63",
-    "ts": "2026-12-28T02:14:36.203Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "5c658169-95b9-334a-c49b-2f3642bcf5bf",
-    "ts": "2026-12-28T02:14:16.448Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "f0686ea3-608e-9a45-3e93-8337098a5090",
-    "ts": "2026-12-28T02:13:47.838Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "0701373a-4283-a49c-6647-6e94bade0cb7",
-    "ts": "2026-12-28T02:11:56.050Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
   }
 ]
