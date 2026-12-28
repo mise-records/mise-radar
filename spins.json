@@ -1,5 +1,47 @@
 [
   {
+    "id": "f5eb692d-178e-948e-5ce5-7d6fa161c788",
+    "ts": "2026-12-28T13:09:01.211Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Lomez",
+    "title": "Je ne sais pas pourquoi"
+  },
+  {
+    "id": "8023b316-b844-40e7-0abc-964e14cc23dc",
+    "ts": "2026-12-28T13:07:00.463Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "2018eb51-03ee-c788-8b31-f7a69accda22",
+    "ts": "2026-12-28T13:06:52.742Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
+    "id": "a8e2ce7d-eb61-a8e3-2c4a-9bba6b4eeb49",
+    "ts": "2026-12-28T13:05:32.960Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "80f8d968-06b6-9b35-e986-6c4da082cf99",
+    "ts": "2026-12-28T13:04:14.995Z",
+    "ch": "influencefranco",
+    "artists": "Lea Nova",
+    "title": "Smooth (V.F.) (feat. St-Prince)"
+  },
+  {
+    "id": "a28cda0d-2662-cd39-9d4b-e7e1e2d7b7bc",
+    "ts": "2026-12-28T13:03:33.587Z",
+    "ch": "attitudefranco",
+    "artists": "Vert Olive",
+    "title": "Rester la"
+  },
+  {
     "id": "b765a109-efef-3b7b-1a2e-ae3be685373f",
     "ts": "2026-12-28T13:01:53.297Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme & Souldia",
     "title": "Bruler les ponts"
-  },
-  {
-    "id": "b414f53b-79a3-6db4-dc38-7c82b20e76a7",
-    "ts": "2026-12-27T18:21:48.551Z",
-    "ch": "lestubesfranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "05f0c605-d29a-0f18-8f13-454776364cd9",
-    "ts": "2026-12-27T18:18:24.627Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "L'Americaine"
-  },
-  {
-    "id": "91c8d302-86e7-d05e-5479-fa9286832093",
-    "ts": "2026-12-27T18:18:24.143Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Bliye Sa"
-  },
-  {
-    "id": "0b5f90ff-395b-4f96-df14-f3bb416e7216",
-    "ts": "2026-12-27T18:17:22.874Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Laisse-moi la chance "
-  },
-  {
-    "id": "e913c1b6-c331-5821-bb77-58d884335033",
-    "ts": "2026-12-27T18:13:59.310Z",
-    "ch": "lestubesfranco",
-    "artists": "Yannick",
-    "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "5c585893-5b67-555d-d03f-63c797e5d331",
-    "ts": "2026-12-27T18:13:33.321Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Déry",
-    "title": "Kekpart (feat. Imposs)"
   }
 ]
