@@ -1,5 +1,26 @@
 [
   {
+    "id": "31a0b476-66c4-2c0d-a3b3-f5da0b3b73b7",
+    "ts": "2026-12-28T17:16:42.596Z",
+    "ch": "attitudefranco",
+    "artists": "SAUF",
+    "title": "Porte à porte"
+  },
+  {
+    "id": "77b9fad1-1fb3-db2e-2ab6-35cd9a120401",
+    "ts": "2026-12-28T17:15:16.309Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "a4055f20-1ad1-e46d-c719-2da3d1ae8e3d",
+    "ts": "2026-12-28T17:14:51.651Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
     "id": "d7541cd6-7f26-3db1-aae2-71670dbf7191",
     "ts": "2026-12-28T17:13:16.853Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Pierre Arthur",
     "title": "Soeurs"
-  },
-  {
-    "id": "cc4e6e25-8ae8-48e8-b65e-d8b249bfddd4",
-    "ts": "2026-12-27T22:31:02.445Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "b943bbd2-a129-9313-f297-a1a1851317c9",
-    "ts": "2026-12-27T22:28:41.675Z",
-    "ch": "attitudefranco",
-    "artists": "Metivier",
-    "title": "Feux de joie"
-  },
-  {
-    "id": "8bdec353-d692-326c-3fc0-92cc1b0c33ba",
-    "ts": "2026-12-27T22:28:00.313Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Mtl me deteste"
   }
 ]
