@@ -1,5 +1,26 @@
 [
   {
+    "id": "1e86c779-c39b-46ac-2454-a2b034903c0d",
+    "ts": "2026-12-28T21:42:54.509Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "7426493d-b1a0-ee97-73a4-e04df044f118",
+    "ts": "2026-12-28T21:42:17.248Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "006573dd-5ee8-9888-1ffc-b959713195e9",
+    "ts": "2026-12-28T21:41:36.254Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "a8e8ae50-6f18-f690-e742-d4bf3ca60f30",
     "ts": "2026-12-28T21:39:38.666Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Galaxie",
     "title": "Anomie"
-  },
-  {
-    "id": "8e08d5da-16b2-0198-aaf6-0ec88c870df3",
-    "ts": "2026-12-28T02:55:38.212Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "6bd52e14-6c25-8045-562a-75638d7e7647",
-    "ts": "2026-12-28T02:55:02.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "4a1db72d-d84e-6b3b-4ec0-31a7250617a4",
-    "ts": "2026-12-28T02:54:26.079Z",
-    "ch": "attitudefranco",
-    "artists": "marguerite",
-    "title": "les avions"
   }
 ]
