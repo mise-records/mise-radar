@@ -1,5 +1,40 @@
 [
   {
+    "id": "08cb2510-5d68-9bb2-76c8-f4251128d5de",
+    "ts": "2026-12-28T06:18:56.097Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "a455096e-73f9-438f-e4b7-34d03eb322e4",
+    "ts": "2026-12-28T06:18:24.818Z",
+    "ch": "attitudefranco",
+    "artists": "Pust",
+    "title": "La faute de la boite"
+  },
+  {
+    "id": "b589549d-cc01-ccae-112c-f17bc120b9bc",
+    "ts": "2026-12-28T06:17:39.737Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "5df5779c-b2f7-a02e-59ac-890b08415dff",
+    "ts": "2026-12-28T06:15:22.989Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Au bord du lac (feat. Nadja) (2013)"
+  },
+  {
+    "id": "16bab29f-89e0-c34b-72ac-eaa159aea719",
+    "ts": "2026-12-28T06:15:06.366Z",
+    "ch": "attitudefranco",
+    "artists": "Cornette",
+    "title": "Respirateur artificiel"
+  },
+  {
     "id": "03156ca1-fdaf-25c2-634f-e4d3a280a1a0",
     "ts": "2026-12-28T06:13:42.251Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "CLCTF",
     "title": "From LA to You"
-  },
-  {
-    "id": "2fea9249-4753-36cc-7713-508b185a5a6c",
-    "ts": "2026-12-27T11:15:52.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coco de cuir"
-  },
-  {
-    "id": "bc13a0ff-3200-988a-3044-a336ffa9b404",
-    "ts": "2026-12-27T11:14:35.475Z",
-    "ch": "influencefranco",
-    "artists": "Bobby Bazini",
-    "title": "Soleil d'arcane"
-  },
-  {
-    "id": "66df282c-77de-4b7e-522b-0e6613c28af3",
-    "ts": "2026-12-27T11:13:17.356Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "e444ed4f-1631-786d-8ddd-b0079f9ec109",
-    "ts": "2026-12-27T11:13:10.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Rockeuse (1984)"
-  },
-  {
-    "id": "2e5cb07c-b2fc-e31e-7bb8-8b7cec05cca1",
-    "ts": "2026-12-27T11:12:23.289Z",
-    "ch": "influencefranco",
-    "artists": "Alex Ricard",
-    "title": "Crepes"
   }
 ]
