@@ -1,5 +1,40 @@
 [
   {
+    "id": "1a8e1e3b-a6e3-4394-d9f3-229a5c6509d6",
+    "ts": "2026-12-28T04:44:50.134Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Ma Peau"
+  },
+  {
+    "id": "ea09cf5c-e782-5465-89c2-6000d1409bbd",
+    "ts": "2026-12-28T04:42:55.184Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "ee5173c1-31be-9f24-d52f-dde6b256ad3f",
+    "ts": "2026-12-28T04:41:59.492Z",
+    "ch": "attitudefranco",
+    "artists": "Keith Kouna",
+    "title": "C'est un bum"
+  },
+  {
+    "id": "a6691eb6-3f40-3c5a-6769-0aa6003b69ef",
+    "ts": "2026-12-28T04:41:23.460Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Chamaille"
+  },
+  {
+    "id": "fd3e9cd1-9ddb-4dab-2be5-2ac76e2f4598",
+    "ts": "2026-12-28T04:40:11.437Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
     "id": "a41f9de7-b576-25b8-6ce2-e7d057a5d3df",
     "ts": "2026-12-28T04:38:09.762Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "7da0c173-1594-e71a-b3a4-ac409a002f66",
-    "ts": "2026-12-27T09:43:39.777Z",
-    "ch": "influencefranco",
-    "artists": "Angele & Justice",
-    "title": "What You Want"
-  },
-  {
-    "id": "c020fb30-97b5-ae70-78eb-5d4e1c4730a1",
-    "ts": "2026-12-27T09:41:45.155Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "0eea6293-e60e-688f-0dab-195a3a477877",
-    "ts": "2026-12-27T09:40:24.669Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "On dormira demain (2007)"
-  },
-  {
-    "id": "0f6de139-9d9b-e2ba-e620-c69313e303bf",
-    "ts": "2026-12-27T09:39:25.703Z",
-    "ch": "influencefranco",
-    "artists": "Yes McCan",
-    "title": "Desiree (feat. Cape Tula & Yen Dough)"
-  },
-  {
-    "id": "49bb0c5f-5c2e-6f2a-5fad-243dd4ffd0e9",
-    "ts": "2026-12-27T09:37:27.577Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "La voix que j'ai (1979)"
   }
 ]
