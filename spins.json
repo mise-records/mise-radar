@@ -1,5 +1,33 @@
 [
   {
+    "id": "597e1380-6d91-fa15-e241-4bb0ca5db5c1",
+    "ts": "2026-12-28T22:09:54.237Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "e41c640d-6e24-4726-c32b-c9e543d76117",
+    "ts": "2026-12-28T22:08:32.331Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "53194d3a-801b-ce0f-ee03-82c9fdcf9b04",
+    "ts": "2026-12-28T22:07:12.118Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "09859a70-f863-d530-9b29-6e031ca719b8",
+    "ts": "2026-12-28T22:04:59.639Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
     "id": "984a2545-a698-6cc6-cbe4-3a8281037bed",
     "ts": "2026-12-28T22:03:08.260Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Joe Dassin",
     "title": "Et si tu n'existais pas (1975)"
-  },
-  {
-    "id": "c6379ca6-134a-44e0-4cc5-5a3d613d6d39",
-    "ts": "2026-12-28T03:22:14.518Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
-  },
-  {
-    "id": "fc998ce9-09aa-2ba4-c4d5-43003a1f1778",
-    "ts": "2026-12-28T03:19:20.238Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "20083fa8-f2d4-b033-2791-e9a4c1e51d69",
-    "ts": "2026-12-28T03:19:03.113Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
-  },
-  {
-    "id": "ce70e468-de9d-bdeb-6eb6-73d8d1c1b806",
-    "ts": "2026-12-28T03:18:27.487Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Vle Ale"
   }
 ]
