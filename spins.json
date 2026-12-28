@@ -1,5 +1,40 @@
 [
   {
+    "id": "ed355f79-4923-6f01-1cd3-f527382298ab",
+    "ts": "2026-12-28T20:44:39.298Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Merci Ben!"
+  },
+  {
+    "id": "6a979163-bfa9-6424-81b1-8b873dfaaa23",
+    "ts": "2026-12-28T20:43:51.405Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Last In Line (2024)"
+  },
+  {
+    "id": "31375f2e-deea-a51a-85bb-370a53c0a6ab",
+    "ts": "2026-12-28T20:42:06.983Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "bb35beac-9908-6fd7-56ea-698363e98a06",
+    "ts": "2026-12-28T20:40:55.835Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
+    "id": "f883a449-2e54-e8ad-e912-d14896cf6da3",
+    "ts": "2026-12-28T20:40:15.397Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
     "id": "1641b707-880f-b3c1-657d-6428c3a14c93",
     "ts": "2026-12-28T20:38:23.951Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "74453a0d-519c-657e-a895-152fb7cac576",
-    "ts": "2026-12-28T01:55:07.503Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "32702efb-4131-01f9-6f2c-c388cc4b56d4",
-    "ts": "2026-12-28T01:52:45.694Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "7ee5b4d5-133c-5f72-7f25-fba608e87786",
-    "ts": "2026-12-28T01:52:19.228Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "Arrête ton cinéma"
-  },
-  {
-    "id": "f846a6d8-61e9-a9fd-d1e5-b6b21d049e94",
-    "ts": "2026-12-28T01:51:08.399Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Si c'est ca la vie (1995)"
-  },
-  {
-    "id": "029baee3-3dfc-d5e2-57dc-9123b3bdf5d0",
-    "ts": "2026-12-28T01:49:36.730Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
   }
 ]
