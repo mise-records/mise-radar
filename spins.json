@@ -1,5 +1,40 @@
 [
   {
+    "id": "83afa18b-c001-bbfd-3e88-1394ba47c88e",
+    "ts": "2026-12-28T12:49:01.819Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "2b9e162f-fc44-9c9e-fe55-e863942771a7",
+    "ts": "2026-12-28T12:48:35.816Z",
+    "ch": "attitudefranco",
+    "artists": "Dan Bigras",
+    "title": "Tue-Moi (1992)"
+  },
+  {
+    "id": "6966c710-b34c-0aae-909c-78fa41adf703",
+    "ts": "2026-12-28T12:48:03.616Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "a8504d79-9c77-30c7-672a-64b5bd952020",
+    "ts": "2026-12-28T12:45:42.995Z",
+    "ch": "attitudefranco",
+    "artists": "Andréane Le May",
+    "title": "Laisser filer les jours"
+  },
+  {
+    "id": "f4c174ed-956c-85c4-1cf3-4335610527ce",
+    "ts": "2026-12-28T12:45:36.967Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
     "id": "8c3baecd-03c2-596f-b708-bc36e17c19fe",
     "ts": "2026-12-28T12:45:02.442Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-pierre Arthur",
     "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "56c8eddc-ce81-d026-6b03-80f34a13c961",
-    "ts": "2026-12-27T17:59:35.177Z",
-    "ch": "influencefranco",
-    "artists": "Plame OKT",
-    "title": "RAISONS"
-  },
-  {
-    "id": "ceabe1e2-733b-8f8f-f65b-91cefab3f68a",
-    "ts": "2026-12-27T17:57:14.349Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "26951a27-3bc0-f239-6fa8-e081135260d9",
-    "ts": "2026-12-27T17:57:05.916Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "La Manic (1966)"
-  },
-  {
-    "id": "3dbe9992-f752-6dd8-69cc-78f7b9b14a5a",
-    "ts": "2026-12-27T17:56:55.643Z",
-    "ch": "attitudefranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "d4f713f8-0628-0d22-2ed8-c983918a1baa",
-    "ts": "2026-12-27T17:54:17.046Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Dr. Jekyll & Mr. Hyde (1990)"
   }
 ]
