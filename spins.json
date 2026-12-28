@@ -1,5 +1,47 @@
 [
   {
+    "id": "59afb5ef-7882-4b8d-615a-c2f1b140b2c5",
+    "ts": "2026-12-28T21:09:42.246Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "c443d757-1ba4-c1eb-17c4-d3fe7eea7082",
+    "ts": "2026-12-28T21:08:30.944Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "f81dfcd9-4ec5-5c33-15eb-a46d7fd806b3",
+    "ts": "2026-12-28T21:06:31.417Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
+    "id": "223fa6f4-67de-c1f2-cee7-6b1753debeac",
+    "ts": "2026-12-28T21:05:49.331Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Je pense a toi"
+  },
+  {
+    "id": "f5e1798b-ced3-fe75-70cf-f9e3540254bd",
+    "ts": "2026-12-28T21:05:37.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Irresistiblement (1969)"
+  },
+  {
+    "id": "3cf5314f-7031-dd9d-8595-dfadb1bffca3",
+    "ts": "2026-12-28T21:03:45.010Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
     "id": "fa663efc-d48e-9885-54c4-c3cfb246f315",
     "ts": "2026-12-28T21:02:52.045Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "f63467e6-1cf5-ec06-f10f-7adbb8e127e1",
-    "ts": "2026-12-28T02:21:02.275Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "2afb4293-ddc6-f5d3-c086-76fd1d4abb2b",
-    "ts": "2026-12-28T02:20:50.215Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "15e1884d-54b8-bbf4-9801-e048e6bf2e45",
-    "ts": "2026-12-28T02:20:27.880Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Sang d'encre (1996)"
-  },
-  {
-    "id": "2bfbe919-5336-0e2b-d2b4-5f9491549219",
-    "ts": "2026-12-28T02:17:54.602Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "e568b78a-460f-c580-a4ed-9797b105ef86",
-    "ts": "2026-12-28T02:17:31.060Z",
-    "ch": "influencefranco",
-    "artists": "Marlogang",
-    "title": "Carree"
-  },
-  {
-    "id": "0a068b02-daea-a94e-b016-586f43356e74",
-    "ts": "2026-12-28T02:17:05.704Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
   }
 ]
