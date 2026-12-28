@@ -1,5 +1,33 @@
 [
   {
+    "id": "0f1e8ba7-d7ba-9e75-226e-1a02f7eede1e",
+    "ts": "2026-12-28T13:32:23.949Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Soir de scotch (1996)"
+  },
+  {
+    "id": "42f42f57-6258-7afd-41bf-9d62b31f1f55",
+    "ts": "2026-12-28T13:31:52.041Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "c1ef9367-6413-9111-8342-82591ed53993",
+    "ts": "2026-12-28T13:31:24.701Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "cb4ae7b3-9d40-770c-548d-39f4c468ffe2",
+    "ts": "2026-12-28T13:29:39.922Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
     "id": "563b1a38-1f9d-4e5f-2eaf-d07dc4fde5f3",
     "ts": "2026-12-28T13:29:05.423Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Premierement : a l'aide",
     "title": "Cool cool cool"
-  },
-  {
-    "id": "f86c596e-8832-3644-0b5a-f16d0b6b3d9b",
-    "ts": "2026-12-27T18:43:57.346Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "75198f53-60ff-a022-e368-93bc7346b301",
-    "ts": "2026-12-27T18:43:02.354Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "0406bed8-8585-4e13-d86e-ee9c342ad939",
-    "ts": "2026-12-27T18:41:14.135Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Lafontaine",
-    "title": "Coeur de loup (1989)"
-  },
-  {
-    "id": "70e54952-840d-f110-77e3-9aaff1f5df73",
-    "ts": "2026-12-27T18:41:01.170Z",
-    "ch": "influencefranco",
-    "artists": "Meryl, Theodora",
-    "title": "Paparazzi"
   }
 ]
