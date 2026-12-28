@@ -1,5 +1,40 @@
 [
   {
+    "id": "8276def1-1c74-1243-60b7-90bf56faca16",
+    "ts": "2026-12-28T07:39:54.398Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "1dc4b1e0-bf77-dcd3-c210-4205d6578328",
+    "ts": "2026-12-28T07:37:58.062Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "fe2222e8-137c-5956-cb27-11fafdabb4f4",
+    "ts": "2026-12-28T07:37:45.150Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
+    "id": "b46de058-61de-3716-f79d-9749d29d9f20",
+    "ts": "2026-12-28T07:35:52.428Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "2ace9369-f241-790e-b5f6-1a54f41753a5",
+    "ts": "2026-12-28T07:35:12.807Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "54fd03d5-4335-8924-e0aa-eb9b2d4b0388",
     "ts": "2026-12-28T07:33:55.009Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Bujold",
     "title": "Donne-moe aux pauvres"
-  },
-  {
-    "id": "82c429a5-7f27-21e7-68e3-2b08ae8eab3d",
-    "ts": "2026-12-27T12:39:59.752Z",
-    "ch": "influencefranco",
-    "artists": "K.Maro",
-    "title": "Rêver mieux"
-  },
-  {
-    "id": "2a8efcb8-9433-309c-da1d-a8f25f82319e",
-    "ts": "2026-12-27T12:39:39.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "77becc98-b171-574f-111a-3b2ae9ce95f2",
-    "ts": "2026-12-27T12:37:42.437Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "eb58a518-3db9-271f-879d-960468e349cb",
-    "ts": "2026-12-27T12:37:28.354Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque, Georgette",
-    "title": "Stella"
-  },
-  {
-    "id": "cf9da802-8fcc-a763-cffb-a222e9eac04b",
-    "ts": "2026-12-27T12:37:22.977Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
   }
 ]
