@@ -1,5 +1,33 @@
 [
   {
+    "id": "bcfa332f-90d7-9d5e-f2cc-7ea05c8781d8",
+    "ts": "2026-12-28T08:13:37.692Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema et Ariane Roy",
+    "title": "Funambule (tout restera pareil)"
+  },
+  {
+    "id": "8ef34ec1-d44d-46e9-4979-1b6e0551235e",
+    "ts": "2026-12-28T08:13:33.668Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Madone"
+  },
+  {
+    "id": "6d991392-684b-cde2-5eab-4dd534469be0",
+    "ts": "2026-12-28T08:12:54.664Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "1ff4ee2d-7a35-a347-1473-af7414a6f0c2",
+    "ts": "2026-12-28T08:11:06.335Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
     "id": "62647bf4-dad2-7049-c597-0c434e84bb36",
     "ts": "2026-12-28T08:09:34.593Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bel And Quinn",
     "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "e1d280cc-8134-62aa-aee9-e4f76da92ca6",
-    "ts": "2026-12-27T13:19:15.608Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Invincible"
-  },
-  {
-    "id": "7ba3f97d-c892-c5be-911d-613d5a12e806",
-    "ts": "2026-12-27T13:18:43.315Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les ailes d'un ange (1969)"
-  },
-  {
-    "id": "760916de-71f8-3334-0ec3-9fb485db6a67",
-    "ts": "2026-12-27T13:17:03.255Z",
-    "ch": "influencefranco",
-    "artists": "Sloan Lucas",
-    "title": "Oh Gawd"
-  },
-  {
-    "id": "021b0b8f-bf0d-49f0-d4a7-43a0a862bb12",
-    "ts": "2026-12-27T13:13:59.608Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
   }
 ]
