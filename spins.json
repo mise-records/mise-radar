@@ -1,5 +1,33 @@
 [
   {
+    "id": "40f08d80-c164-7397-85cc-8be1ab434ea2",
+    "ts": "2026-12-28T12:59:25.051Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "8d0ac5fa-6e2b-0c4f-685e-b297899ca138",
+    "ts": "2026-12-28T12:59:13.739Z",
+    "ch": "lestubesfranco",
+    "artists": "Carla Bruni",
+    "title": "Quelqu'un m'a dit (2003)"
+  },
+  {
+    "id": "9a4cb303-c7e8-50e1-7c74-3f4d2afbbc3b",
+    "ts": "2026-12-28T12:59:13.049Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "341ba232-813e-7c0b-bb9b-f48d41602e1c",
+    "ts": "2026-12-28T12:56:02.927Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Un peu trop vite"
+  },
+  {
     "id": "d83b7458-90d2-869a-4cd2-cfb816002865",
     "ts": "2026-12-28T12:55:31.318Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louise Attaque",
     "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "d28d254e-21f0-ec4f-5485-66754bae3e23",
-    "ts": "2026-12-27T18:10:54.470Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "2e8c781a-d61c-9825-62b0-7e8fe546c836",
-    "ts": "2026-12-27T18:10:51.344Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
-  },
-  {
-    "id": "83290786-cc9d-866f-a63c-2bb9570c0b21",
-    "ts": "2026-12-27T18:07:30.417Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1980)"
-  },
-  {
-    "id": "3f80a69e-430b-fec3-8667-ca3fdfb6653e",
-    "ts": "2026-12-27T18:06:58.702Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Dufresne",
-    "title": "pauvre pomme"
   }
 ]
