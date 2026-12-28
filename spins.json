@@ -1,5 +1,26 @@
 [
   {
+    "id": "76c1d63d-9cd5-d0e8-2730-a98e7d85733b",
+    "ts": "2026-12-28T11:16:52.090Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
+    "id": "23b1d66d-ced8-a19f-1a76-a0b75afa22c4",
+    "ts": "2026-12-28T11:16:39.065Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "b762980a-d8da-8e40-0960-0f0f770f4305",
+    "ts": "2026-12-28T11:15:30.516Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
     "id": "906c8fc4-6c6e-0a2b-bbc4-afddb173a1e4",
     "ts": "2026-12-28T11:13:57.479Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Calamine",
     "title": "CHOP CHOP"
-  },
-  {
-    "id": "7e150b16-a777-14ac-e8e6-debc5eade9a8",
-    "ts": "2026-12-27T16:20:07.128Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "c8e135b0-4dbc-6858-4bb2-61119eb5b899",
-    "ts": "2026-12-27T16:19:32.955Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "191565df-71b4-8170-17fe-72b0668eb403",
-    "ts": "2026-12-27T16:17:06.752Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Bonne chance"
   }
 ]
