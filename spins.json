@@ -1,5 +1,33 @@
 [
   {
+    "id": "57620810-97e2-2d3c-694b-d7fae4bbe8ee",
+    "ts": "2026-12-28T16:29:40.790Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "For me, for me, formidable (1964)"
+  },
+  {
+    "id": "41df4cb9-4a7f-3149-fe57-0115ee7c0b29",
+    "ts": "2026-12-28T16:29:38.210Z",
+    "ch": "influencefranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "a303a6fd-d51b-536f-1d0f-7add04ecbc52",
+    "ts": "2026-12-28T16:28:18.615Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "2fdb4dc8-e228-f3e5-01a2-b7a06a48e8e8",
+    "ts": "2026-12-28T16:27:04.164Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
     "id": "662f0a47-5e40-78b2-9aa4-50a8afb1e683",
     "ts": "2026-12-28T16:24:16.993Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe",
     "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "935a3967-da2a-a5d4-7ed1-af3553dd270b",
-    "ts": "2026-12-27T21:42:25.509Z",
-    "ch": "influencefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
-  },
-  {
-    "id": "77859934-c87d-0c6a-3c27-33fd00de45b0",
-    "ts": "2026-12-27T21:41:07.479Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "b7890ab3-06b8-29e2-4d7b-8e17a3ce318a",
-    "ts": "2026-12-27T21:40:15.123Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "797b2b38-b3a2-cc6a-e55d-a0056ced2181",
-    "ts": "2026-12-27T21:40:02.661Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
   }
 ]
