@@ -1,5 +1,26 @@
 [
   {
+    "id": "668e6e8b-14a6-e313-2a8b-a46247b9eaab",
+    "ts": "2026-12-28T08:40:13.904Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Depuis que tu est parti (2001)"
+  },
+  {
+    "id": "5b24d3c7-11a8-a2c8-983e-15716a0c775d",
+    "ts": "2026-12-28T08:37:59.866Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "7b071918-fd76-100e-83ea-70577179bae0",
+    "ts": "2026-12-28T08:36:31.617Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
     "id": "0326ba09-7ad2-0cd4-8d67-cfe0cd4f289f",
     "ts": "2026-12-28T08:35:22.383Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "Partout"
-  },
-  {
-    "id": "36fc427a-0c0d-156e-4b8f-62fa9e1820bd",
-    "ts": "2026-12-27T13:42:22.038Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Monnaie"
-  },
-  {
-    "id": "459d403a-fe17-f7c4-3b33-36ad823e71ec",
-    "ts": "2026-12-27T13:40:54.292Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "3528d595-6c6d-39cf-a611-5338fb56a124",
-    "ts": "2026-12-27T13:40:32.507Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
