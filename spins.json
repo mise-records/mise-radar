@@ -1,5 +1,33 @@
 [
   {
+    "id": "0f91e5b1-40db-dce3-9528-b2d47556374a",
+    "ts": "2026-12-28T21:13:07.250Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "La Chaise"
+  },
+  {
+    "id": "74bd72f3-b3c9-c989-24f5-bfaa7a5fc76b",
+    "ts": "2026-12-28T21:12:44.921Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "f940da9c-c8dc-b459-a406-7dc17a203dd6",
+    "ts": "2026-12-28T21:12:33.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "db2ec31a-49e4-fc86-df3d-f5a0b34f85f6",
+    "ts": "2026-12-28T21:10:21.489Z",
+    "ch": "attitudefranco",
+    "artists": "Laraw",
+    "title": "Heartbreak Club"
+  },
+  {
     "id": "59afb5ef-7882-4b8d-615a-c2f1b140b2c5",
     "ts": "2026-12-28T21:09:42.246Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Connaisseur Ticaso",
     "title": "Mon Monde"
-  },
-  {
-    "id": "32b64ac9-bf95-ff01-e28a-703fa85f14e1",
-    "ts": "2026-12-28T02:26:45.589Z",
-    "ch": "lestubesfranco",
-    "artists": "Caiman Fu",
-    "title": "Fou (2012)"
-  },
-  {
-    "id": "dcaddf75-269e-31fe-00cc-cdbe1c55aafd",
-    "ts": "2026-12-28T02:24:21.928Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "39382a3a-b83f-9880-9130-4595fb3490fd",
-    "ts": "2026-12-28T02:23:47.119Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "3043dccd-894c-cb08-d9c1-2eb4227dcfc2",
-    "ts": "2026-12-28T02:23:09.162Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
   }
 ]
