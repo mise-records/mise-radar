@@ -1,5 +1,40 @@
 [
   {
+    "id": "8c0b3033-67c1-fe30-df89-a1707c67c4d2",
+    "ts": "2026-12-28T08:58:03.528Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Eau Salée"
+  },
+  {
+    "id": "dc1e4a29-6666-e0a5-91a2-71bb78b5aa6c",
+    "ts": "2026-12-28T08:57:34.243Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, chérie",
+    "title": "Les avions"
+  },
+  {
+    "id": "153af523-67a0-7198-5a20-f1a6e73fa3c0",
+    "ts": "2026-12-28T08:56:57.963Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "8b42e7a9-53b0-7eb1-b021-e2846319022d",
+    "ts": "2026-12-28T08:55:15.322Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Hysteria"
+  },
+  {
+    "id": "65f1382b-ce2e-91c6-1344-2489398bf217",
+    "ts": "2026-12-28T08:55:01.185Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
     "id": "f9473202-1e83-aadb-909a-11e2341f9733",
     "ts": "2026-12-28T08:52:59.953Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "34a0958b-d94a-46ba-0b75-a4a0300b00d8",
-    "ts": "2026-12-27T14:00:26.736Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "fe2873fa-77ec-8cf1-ceec-da7b2593049a",
-    "ts": "2026-12-27T14:00:20.544Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "fe8b2543-1dac-6c25-27a0-b27604879b9a",
-    "ts": "2026-12-27T13:59:19.036Z",
-    "ch": "lestubesfranco",
-    "artists": "A caus' des garcons",
-    "title": "A caus' des garcons (1987)"
-  },
-  {
-    "id": "7e684726-a092-770b-2e7a-92b92a8de81b",
-    "ts": "2026-12-27T13:57:23.109Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "349a8e08-b108-34a0-bc8e-e28b3ceed8b5",
-    "ts": "2026-12-27T13:56:51.194Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
   }
 ]
