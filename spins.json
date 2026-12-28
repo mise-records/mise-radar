@@ -1,5 +1,26 @@
 [
   {
+    "id": "0b7b00c1-4533-b964-ab73-b873a2d49d1a",
+    "ts": "2026-12-28T03:07:41.005Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "f9ec2817-2c07-9cf4-9d33-29ca4f54941d",
+    "ts": "2026-12-28T03:06:47.335Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "dc3d56a9-6eab-85b4-8d80-6db30f8c1660",
+    "ts": "2026-12-28T03:06:14.532Z",
+    "ch": "attitudefranco",
+    "artists": "Monsieur Saturne",
+    "title": "Jackpot"
+  },
+  {
     "id": "cfc35034-d9db-eeb4-eb58-50a92ac9c1c8",
     "ts": "2026-12-28T03:03:06.788Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dobacaracol",
     "title": "Etrange (2004)"
-  },
-  {
-    "id": "9992c10c-6b27-f137-d524-fe4736e499d2",
-    "ts": "2026-12-27T08:06:18.012Z",
-    "ch": "influencefranco",
-    "artists": "N NAO",
-    "title": "Fleuron"
-  },
-  {
-    "id": "f4588c8e-6b2c-5186-034f-740e535c3358",
-    "ts": "2026-12-27T08:05:11.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "f0d382e3-96df-ff82-67b8-6313fe19d9d1",
-    "ts": "2026-12-27T08:04:13.884Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "SOS"
   }
 ]
