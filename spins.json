@@ -1,5 +1,33 @@
 [
   {
+    "id": "d65bc924-c37e-d257-6543-3f9bb83049e0",
+    "ts": "2026-12-28T20:48:59.185Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
+    "id": "f274a7ef-01a7-eba2-c26f-f7652efedf81",
+    "ts": "2026-12-28T20:48:39.188Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
+    "id": "733b6b92-3f2e-4550-3754-a57c67e37e9b",
+    "ts": "2026-12-28T20:47:00.774Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "45fa4ced-7e0d-b7d9-d3d3-14692d80aff3",
+    "ts": "2026-12-28T20:46:01.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
     "id": "ed355f79-4923-6f01-1cd3-f527382298ab",
     "ts": "2026-12-28T20:44:39.298Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Patrice Michaud",
     "title": "Super bien!"
-  },
-  {
-    "id": "707da5c0-7d89-da81-4624-530bc389268b",
-    "ts": "2026-12-28T02:00:07.139Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Histoires Sans Paroles"
-  },
-  {
-    "id": "efdfb095-4990-c182-6bf4-602aa4fa6d18",
-    "ts": "2026-12-28T01:59:29.193Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Loin loin de la ville (1976)"
-  },
-  {
-    "id": "be587cac-0516-a4f2-2ee0-51b14ec15283",
-    "ts": "2026-12-28T01:57:21.899Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le geant beaupre (1974)"
-  },
-  {
-    "id": "2a905daf-38f8-3809-cd9a-9222c5d31131",
-    "ts": "2026-12-28T01:57:09.313Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
   }
 ]
