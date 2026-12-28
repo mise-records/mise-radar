@@ -1,5 +1,40 @@
 [
   {
+    "id": "662f0a47-5e40-78b2-9aa4-50a8afb1e683",
+    "ts": "2026-12-28T16:24:16.993Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
+    "id": "49a971f9-c6e1-3983-ea5b-fc511279a38e",
+    "ts": "2026-12-28T16:24:14.357Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "bb14af67-b47f-f2c4-ec00-8b02a5a4421b",
+    "ts": "2026-12-28T16:23:41.827Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "28ea19e9-2c85-3910-989a-0171fb42731d",
+    "ts": "2026-12-28T16:21:12.502Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "715044d3-aeb7-63ad-0736-d659e32ded81",
+    "ts": "2026-12-28T16:21:08.291Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
     "id": "cabe03c3-56ea-ca0c-4891-ec1156bb8e76",
     "ts": "2026-12-28T16:20:18.907Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Mon cheri"
-  },
-  {
-    "id": "5a4317cc-9817-1895-b932-19abbef163e9",
-    "ts": "2026-12-27T21:38:04.093Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Chinatown (1974)"
-  },
-  {
-    "id": "28f6a3bf-3204-f471-afa0-23b6d89bb3e7",
-    "ts": "2026-12-27T21:37:40.613Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Medylandia",
-    "title": "Sur la route"
-  },
-  {
-    "id": "921a5411-385a-d06a-2d07-d249dffe8498",
-    "ts": "2026-12-27T21:34:02.937Z",
-    "ch": "influencefranco",
-    "artists": "Charles Aznavour",
-    "title": "La boheme (Siks Edit)"
-  },
-  {
-    "id": "3376e50f-c8a9-99b2-28e5-ce8eca4013be",
-    "ts": "2026-12-27T21:34:02.008Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "48361aa7-eda0-f922-26e8-9c4ebb83d6d6",
-    "ts": "2026-12-27T21:32:34.604Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Quand vient le soir"
   }
 ]
