@@ -1,5 +1,33 @@
 [
   {
+    "id": "9ddf06fa-d676-5d1c-2318-0dab21aa2136",
+    "ts": "2026-12-28T05:33:22.515Z",
+    "ch": "attitudefranco",
+    "artists": "Major Lee",
+    "title": "Les Guerriers Du Dimanche"
+  },
+  {
+    "id": "51ca0a3b-28fa-bce7-287c-40709e8481c0",
+    "ts": "2026-12-28T05:32:01.118Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "4d4c79bc-d32c-956a-033a-436f29932832",
+    "ts": "2026-12-28T05:31:17.617Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
+    "id": "916f5641-8415-62d2-c529-21654b264464",
+    "ts": "2026-12-28T05:31:09.410Z",
+    "ch": "attitudefranco",
+    "artists": "B.A.R.F.",
+    "title": "Mouton noir (1995)"
+  },
+  {
     "id": "643390fd-618b-36ec-ffdc-ab2c4786807c",
     "ts": "2026-12-28T05:29:10.512Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "0b50c115-6b2d-568b-8440-2db907f24327",
-    "ts": "2026-12-27T10:28:45.275Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "63112508-fac8-45dc-0afc-1cda4209d6e6",
-    "ts": "2026-12-27T10:28:35.553Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "90abc74f-9c88-7886-a5eb-b48ded3b1141",
-    "ts": "2026-12-27T10:28:20.890Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Ensemble, Sensibles"
-  },
-  {
-    "id": "aa97c3b2-454d-138d-69f2-25200748b846",
-    "ts": "2026-12-27T10:26:04.417Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier & 3 & Moi",
-    "title": "L'envie de la vie"
   }
 ]
