@@ -1,5 +1,26 @@
 [
   {
+    "id": "11d512ca-921e-dab0-e23a-baad47fccd07",
+    "ts": "2026-12-28T11:08:11.452Z",
+    "ch": "attitudefranco",
+    "artists": "Meghan Oak",
+    "title": "Chaos"
+  },
+  {
+    "id": "19d4f0ec-3a57-3bee-be88-c273e13c6d13",
+    "ts": "2026-12-28T11:08:05.219Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "81285ec0-73bd-e31c-daa5-f295a821a934",
+    "ts": "2026-12-28T11:07:55.448Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
     "id": "56cfdda1-78b9-a49b-7b8c-a1b1d89e5ea8",
     "ts": "2026-12-28T11:04:57.249Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Noir Silence",
     "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "fd96dd95-08ad-abfd-80b2-c7a32d81af2e",
-    "ts": "2026-12-27T16:11:21.566Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "7df65b9e-cc2a-88a4-c348-db0cdaf7bc5e",
-    "ts": "2026-12-27T16:10:54.233Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il y a tant a faire (2016)"
-  },
-  {
-    "id": "f4d91163-5d79-70ea-2142-ba03ad861919",
-    "ts": "2026-12-27T16:08:39.315Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
   }
 ]
