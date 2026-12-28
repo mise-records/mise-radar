@@ -1,5 +1,40 @@
 [
   {
+    "id": "d1288099-ee6f-3fe9-7234-a9fa501b4e62",
+    "ts": "2026-12-28T01:04:22.048Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
+    "id": "5aa57cba-02a9-d291-c518-c13f6ad52ce2",
+    "ts": "2026-12-28T01:04:06.020Z",
+    "ch": "attitudefranco",
+    "artists": "Limonade",
+    "title": "Polyrythmo"
+  },
+  {
+    "id": "26b69946-4fe2-2be2-3971-dec032b4cbad",
+    "ts": "2026-12-28T01:01:18.136Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "8751cddd-e838-0638-44f5-1671ec2fdcd9",
+    "ts": "2026-12-28T01:01:08.694Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "e5e6ba43-317d-23ec-3b64-619909b69233",
+    "ts": "2026-12-28T01:00:31.349Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
     "id": "e61596fb-b768-1ade-c106-e28ebcdf41da",
     "ts": "2026-12-28T00:57:37.311Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renee Claude",
     "title": "Le tour de la terre"
-  },
-  {
-    "id": "ed5578f9-5496-0d0c-25e4-4bc75e62dcc5",
-    "ts": "2026-12-27T06:07:57.163Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Prefere, Zach Chico & Adamo",
-    "title": "Nuage"
-  },
-  {
-    "id": "14ea3cf5-383f-2a16-5509-7e0e65e64ec0",
-    "ts": "2026-12-27T06:05:07.895Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "325fd615-3268-c805-2b2e-373d40894f6f",
-    "ts": "2026-12-27T06:05:01.240Z",
-    "ch": "attitudefranco",
-    "artists": "Saltwater Hank",
-    "title": "Xga P Isgu"
-  },
-  {
-    "id": "02824cb7-5b56-e745-b9ae-c8c5143b90d7",
-    "ts": "2026-12-27T06:04:55.576Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "0f479ae5-0768-b44d-edbe-bdd8d12d89d0",
-    "ts": "2026-12-27T06:02:03.191Z",
-    "ch": "influencefranco",
-    "artists": "Zagata",
-    "title": "Rien pour rien"
   }
 ]
