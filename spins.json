@@ -1,5 +1,26 @@
 [
   {
+    "id": "2eadee74-1373-ccdd-93b2-94b9af16d1d8",
+    "ts": "2026-12-28T16:44:09.507Z",
+    "ch": "attitudefranco",
+    "artists": "Hubert Lenoir",
+    "title": "Recommencer"
+  },
+  {
+    "id": "d2c7b270-ba68-030d-2bcc-71c9fb7fe05d",
+    "ts": "2026-12-28T16:42:45.968Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "f15ee23c-8a0a-86eb-7e24-686761bed55b",
+    "ts": "2026-12-28T16:42:44.285Z",
+    "ch": "influencefranco",
+    "artists": "Karim Ouellet",
+    "title": "Le monstre"
+  },
+  {
     "id": "aad7453f-c7f3-d9cd-afc8-cdda7851bd75",
     "ts": "2026-12-28T16:40:55.791Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "c36f3d72-4849-7d58-2f3a-3510b889c2d8",
-    "ts": "2026-12-27T21:57:04.370Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La manifestation (2002)"
-  },
-  {
-    "id": "cd21c6ed-18a9-4d88-e1a9-8976379dde81",
-    "ts": "2026-12-27T21:55:36.642Z",
-    "ch": "influencefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "966388df-9022-3560-ff76-0cbf3c6acb95",
-    "ts": "2026-12-27T21:54:13.635Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
   }
 ]
