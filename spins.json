@@ -1,5 +1,26 @@
 [
   {
+    "id": "f2d6c47d-0f13-b52f-3313-caf7f0b6d170",
+    "ts": "2026-12-28T09:17:24.822Z",
+    "ch": "influencefranco",
+    "artists": "Colin Léo",
+    "title": "Tout ce qui depasse"
+  },
+  {
+    "id": "8228e4d4-c7af-f034-8c4d-0421e7f83efe",
+    "ts": "2026-12-28T09:16:11.569Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Emmène-moi (2012)"
+  },
+  {
+    "id": "887584a2-8546-3628-96dc-646e7452dd92",
+    "ts": "2026-12-28T09:14:48.704Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
     "id": "b6f6b74c-cbdf-4cb2-0b8b-c54116888f3e",
     "ts": "2026-12-28T09:14:01.812Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Diaspo en Diapo"
-  },
-  {
-    "id": "d4182b70-a515-0cd0-bb97-1160d228c0c8",
-    "ts": "2026-12-27T14:19:58.947Z",
-    "ch": "attitudefranco",
-    "artists": "Rive Nord",
-    "title": "Le pacte"
-  },
-  {
-    "id": "58c46303-d9a4-e359-1d0d-204812c49256",
-    "ts": "2026-12-27T14:19:44.537Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "d0840ccf-ce07-2933-aa3e-61dac9df1f2e",
-    "ts": "2026-12-27T14:17:19.482Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
   }
 ]
