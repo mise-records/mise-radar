@@ -1,5 +1,33 @@
 [
   {
+    "id": "45711332-7d1a-9275-d5b3-d4287d859d2a",
+    "ts": "2026-12-28T07:24:03.732Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "Les bombes (1988)"
+  },
+  {
+    "id": "dcd3c64e-f698-c7c7-d3e4-e1e3208875d5",
+    "ts": "2026-12-28T07:22:39.205Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
+    "id": "f983be90-2c5f-3436-55f8-d1a6cdc621c1",
+    "ts": "2026-12-28T07:22:00.524Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Souffle Sur Moi"
+  },
+  {
+    "id": "17f4f3a9-2253-bc6f-5d00-0976c8fb90c3",
+    "ts": "2026-12-28T07:20:25.651Z",
+    "ch": "attitudefranco",
+    "artists": "WD-40",
+    "title": "La foret"
+  },
+  {
     "id": "d5611404-7eec-521b-0d74-19b0d9ce32ba",
     "ts": "2026-12-28T07:19:08.938Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Juste Robert",
     "title": "Il fait toujours beau"
-  },
-  {
-    "id": "e1f6786e-f5c3-106d-b32f-35cd47dbf7b2",
-    "ts": "2026-12-27T12:23:20.376Z",
-    "ch": "influencefranco",
-    "artists": "Chloe Doyon, Mc Grizz",
-    "title": "Pouvoir magique"
-  },
-  {
-    "id": "23f1eaef-73c9-e490-9452-65fd93c3360e",
-    "ts": "2026-12-27T12:23:12.816Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
-  },
-  {
-    "id": "591af0d1-7050-220e-eb21-29931162f567",
-    "ts": "2026-12-27T12:21:11.435Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "43c5e6c6-e251-21a8-c5bb-c96d5f3cfa3c",
-    "ts": "2026-12-27T12:20:21.071Z",
-    "ch": "influencefranco",
-    "artists": "Nik Segoya",
-    "title": "Rester avec toi"
   }
 ]
