@@ -1,5 +1,26 @@
 [
   {
+    "id": "b5af4716-4784-4117-8f73-50fd72a761ed",
+    "ts": "2026-12-28T23:35:57.764Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Le grand rendez-vous"
+  },
+  {
+    "id": "79307e94-04bc-a0f4-20fd-764ac9eeaee6",
+    "ts": "2026-12-28T23:35:50.456Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure"
+  },
+  {
+    "id": "03435fbe-e1e7-ed3b-50fd-a5a93673fcaf",
+    "ts": "2026-12-28T23:34:40.412Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
     "id": "cb57897d-2e0c-e908-383e-48f57724287f",
     "ts": "2026-12-28T23:33:46.050Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Larynx",
     "title": "Chu tellement jeune"
-  },
-  {
-    "id": "0f5fdd51-12d3-cb86-c170-3086294146bf",
-    "ts": "2026-12-28T04:47:48.549Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "e0e99f96-a053-aefd-a509-dc1f4be705e5",
-    "ts": "2026-12-28T04:46:38.216Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "36e674ba-9326-a750-9579-9053b6dfe48e",
-    "ts": "2026-12-28T04:45:49.124Z",
-    "ch": "attitudefranco",
-    "artists": "El Motor",
-    "title": "Dea del sesso"
   }
 ]
