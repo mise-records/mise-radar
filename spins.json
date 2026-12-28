@@ -1,5 +1,33 @@
 [
   {
+    "id": "4ceb0bc5-ee14-9ed8-c327-66064a7fb80a",
+    "ts": "2026-12-28T01:13:48.493Z",
+    "ch": "attitudefranco",
+    "artists": "Andreanne A. Mallette",
+    "title": "Fou"
+  },
+  {
+    "id": "d4ce9c52-c87d-640d-bb89-ec2324cbc9e1",
+    "ts": "2026-12-28T01:13:28.422Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "0b4182f4-c160-a863-c15a-92dd5a090f95",
+    "ts": "2026-12-28T01:12:59.619Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "7c206981-03f7-af15-3f7a-2bd13fa6e180",
+    "ts": "2026-12-28T01:10:28.479Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
     "id": "dfc7861d-8596-7956-b872-201d0907c9f8",
     "ts": "2026-12-28T01:10:08.702Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cobra Barbara",
     "title": "Les doigts dans les yeux"
-  },
-  {
-    "id": "2800dd89-6c97-8289-a3f2-056ba0696d42",
-    "ts": "2026-12-27T06:16:06.561Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "J'essaie d'oublier"
-  },
-  {
-    "id": "671ec0d5-ee50-a921-4fcc-727adf04d37c",
-    "ts": "2026-12-27T06:13:50.448Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "6f587d3d-4ea6-d716-c375-10ebc14a8486",
-    "ts": "2026-12-27T06:13:43.693Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "d2d213aa-02c6-863e-e955-dd3e7c3a801d",
-    "ts": "2026-12-27T06:13:41.417Z",
-    "ch": "attitudefranco",
-    "artists": "Chârogne",
-    "title": "Toune d'amour"
   }
 ]
