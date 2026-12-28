@@ -1,5 +1,33 @@
 [
   {
+    "id": "9f06b395-df66-a8d6-1fa0-7e4501d7a5f2",
+    "ts": "2026-12-28T14:03:28.412Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "8fb9fab2-13b2-f497-3a3f-4b010acf69d0",
+    "ts": "2026-12-28T14:02:01.041Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "b563eb07-ff2d-13ae-3396-6eb1533b64b3",
+    "ts": "2026-12-28T14:01:58.610Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "100,000 raisons (1974)"
+  },
+  {
+    "id": "93dbfb73-263a-55a4-50fd-62a0579ebb40",
+    "ts": "2026-12-28T14:01:15.022Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
     "id": "a7cbd372-fee5-cc16-6d73-64628bf36877",
     "ts": "2026-12-28T13:59:30.053Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Lendemain"
-  },
-  {
-    "id": "2c2809c6-bb8d-ffc4-cef1-444ead65ae48",
-    "ts": "2026-12-27T19:16:36.879Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "333e8cf2-8c49-78f0-08af-2814c92eae4e",
-    "ts": "2026-12-27T19:16:35.851Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Habite"
-  },
-  {
-    "id": "d210ee95-d246-2e93-6c85-d01e9bbc4ce8",
-    "ts": "2026-12-27T19:13:35.868Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "32a7feb5-fc8a-613d-ba0c-a8505ea71a5c",
-    "ts": "2026-12-27T19:12:40.759Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
