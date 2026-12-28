@@ -1,5 +1,47 @@
 [
   {
+    "id": "d654ca66-36fa-40fd-9cfa-2f60b34cfdf1",
+    "ts": "2026-12-28T12:15:11.262Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "43754ccd-8bf1-2ef1-014b-64fc1d0e34e2",
+    "ts": "2026-12-28T12:14:33.556Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Aznavour",
+    "title": "Les comediens (1962)"
+  },
+  {
+    "id": "70f8dd67-38fd-8b17-94c1-fbed8d976077",
+    "ts": "2026-12-28T12:13:49.441Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Femme de reve (1973)"
+  },
+  {
+    "id": "a21f90c1-3fcd-5b34-4456-ed1c64936973",
+    "ts": "2026-12-28T12:12:42.894Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "062ece54-a6b9-cad2-b598-b752d1b60ad0",
+    "ts": "2026-12-28T12:10:37.515Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Schembri",
+    "title": "Elle danse"
+  },
+  {
+    "id": "856dd130-5dfe-a943-87d9-61bde19696eb",
+    "ts": "2026-12-28T12:09:31.232Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Bull's Eye (2012)"
+  },
+  {
     "id": "7acb9a33-c598-1c76-4d7c-7ad242007dbd",
     "ts": "2026-12-28T12:08:12.586Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Jouer"
-  },
-  {
-    "id": "b3b9e8cf-c76a-2c1e-ed4d-08042f05a2ef",
-    "ts": "2026-12-27T17:21:06.707Z",
-    "ch": "attitudefranco",
-    "artists": "Rosemarie Gauthier, Kourage",
-    "title": "Chambre Noire"
-  },
-  {
-    "id": "7e5ecf8d-7dc2-7b3d-a2cb-e884c9dfb0ba",
-    "ts": "2026-12-27T17:20:38.705Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "6fdc8171-67fc-c22b-171d-64657304a29b",
-    "ts": "2026-12-27T17:19:52.567Z",
-    "ch": "influencefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "76347322-5ac3-e7c0-59d4-179e41c2a4f0",
-    "ts": "2026-12-27T17:17:53.074Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scøtt",
-    "title": "Buzzé (Punk Rock) (feat. Son garage band)"
-  },
-  {
-    "id": "92c232dd-73cf-b5b3-db09-1ed1eefd36cc",
-    "ts": "2026-12-27T17:17:29.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Youri (2006)"
-  },
-  {
-    "id": "277a9809-094f-47ce-738f-33682434ef99",
-    "ts": "2026-12-27T17:15:46.837Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
   }
 ]
