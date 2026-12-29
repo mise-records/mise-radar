@@ -1,5 +1,26 @@
 [
   {
+    "id": "1fca62d5-58ed-d01e-8b12-4fbf68a9fdb0",
+    "ts": "2026-12-29T14:58:22.287Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Ca plane pour moi (1977)"
+  },
+  {
+    "id": "f99bad5c-e958-6d36-4d51-80a4efd16485",
+    "ts": "2026-12-29T14:57:51.889Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "D'amour ou d'amitie (1982)"
+  },
+  {
+    "id": "1098b8ed-2b4e-4966-38b2-7c77827a18af",
+    "ts": "2026-12-29T14:57:46.137Z",
+    "ch": "influencefranco",
+    "artists": "Granjeu & SeinsSucrer",
+    "title": "Plein d'amour (Part 5 Sailor Pluto)"
+  },
+  {
     "id": "d91c7ed9-07ba-8bac-0adc-219a3e4d0f7e",
     "ts": "2026-12-29T14:55:34.921Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Soleil Secret",
     "title": "Saison des feux"
-  },
-  {
-    "id": "057bfd95-d214-3cbc-f553-747b2417d686",
-    "ts": "2026-12-28T19:57:06.341Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Le deni de l'evidence (2008)"
-  },
-  {
-    "id": "4fdebe2d-c5a8-8f0f-94c8-4952b60e381e",
-    "ts": "2026-12-28T19:56:39.263Z",
-    "ch": "attitudefranco",
-    "artists": "Francoise Hardy",
-    "title": "Le large"
-  },
-  {
-    "id": "768e163d-14e7-4d37-2545-04337f2649b6",
-    "ts": "2026-12-28T19:55:14.824Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Mauvais reve"
   }
 ]
