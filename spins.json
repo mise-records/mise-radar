@@ -1,5 +1,26 @@
 [
   {
+    "id": "3fe4a87e-454d-fc3b-1aa7-e3ee1941d305",
+    "ts": "2026-12-29T16:11:34.647Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "e15d01bb-2cdd-510f-e996-b0322e8df5f8",
+    "ts": "2026-12-29T16:11:07.264Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "34a2e3d9-ec14-dc7b-22d8-e807285d9f65",
+    "ts": "2026-12-29T16:10:54.085Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
     "id": "019f9822-fde2-380c-9181-c88c828feed0",
     "ts": "2026-12-29T16:07:52.546Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Margau",
     "title": "Tout recommencer"
-  },
-  {
-    "id": "c443d757-1ba4-c1eb-17c4-d3fe7eea7082",
-    "ts": "2026-12-28T21:08:30.944Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "L'espion (1988)"
-  },
-  {
-    "id": "f81dfcd9-4ec5-5c33-15eb-a46d7fd806b3",
-    "ts": "2026-12-28T21:06:31.417Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Pour toi"
-  },
-  {
-    "id": "223fa6f4-67de-c1f2-cee7-6b1753debeac",
-    "ts": "2026-12-28T21:05:49.331Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Je pense a toi"
   }
 ]
