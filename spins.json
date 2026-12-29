@@ -1,5 +1,26 @@
 [
   {
+    "id": "7a16e209-c435-d205-2807-f05e16dd3a33",
+    "ts": "2026-12-29T02:07:12.247Z",
+    "ch": "influencefranco",
+    "artists": "Tabi Yosha",
+    "title": "Vampire"
+  },
+  {
+    "id": "86897e12-8501-430d-5194-3b4b0cc2529d",
+    "ts": "2026-12-29T02:06:27.826Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "0b378b55-ebb9-5bb1-963c-937fa5495fc1",
+    "ts": "2026-12-29T02:06:02.193Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
     "id": "ad450d32-40cc-1246-421d-906cd98bfa4c",
     "ts": "2026-12-29T02:04:35.304Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Stefie Shock",
     "title": "Presque Rien MMXXV"
-  },
-  {
-    "id": "dcc6cc34-3ba0-ba5e-e8c1-c392ce699134",
-    "ts": "2026-12-28T07:13:39.368Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "d242f191-84c4-12ce-6733-7ae7ff1bb8ea",
-    "ts": "2026-12-28T07:13:22.486Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "2d228fb1-3102-b13d-e8b4-10865a692bdc",
-    "ts": "2026-12-28T07:12:38.958Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
   }
 ]
