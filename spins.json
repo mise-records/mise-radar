@@ -1,5 +1,47 @@
 [
   {
+    "id": "56bef98b-1450-e953-9e7c-63402f3eaa24",
+    "ts": "2026-12-29T12:54:23.904Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "14572787-919c-a1d5-0d35-21e5016615d0",
+    "ts": "2026-12-29T12:54:00.690Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Au nom de la raison (1990)"
+  },
+  {
+    "id": "9deb216b-2fc8-523e-2e76-a09d93ec3bf3",
+    "ts": "2026-12-29T12:52:45.256Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "01577481-35de-35a2-e78d-7d04b3ccd8dd",
+    "ts": "2026-12-29T12:51:34.420Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "56538de6-6dd6-5441-e127-d4d7210c615e",
+    "ts": "2026-12-29T12:51:26.833Z",
+    "ch": "attitudefranco",
+    "artists": "Jeannot Bournival",
+    "title": "Nos Fantômes"
+  },
+  {
+    "id": "69ce0724-53a4-bb3f-e554-992103b5b5c4",
+    "ts": "2026-12-29T12:50:08.793Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
     "id": "f0db4397-eba8-338f-887a-c02ca174257b",
     "ts": "2026-12-29T12:48:56.833Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Casanova (2000)"
-  },
-  {
-    "id": "a01eed5c-79fd-893c-5a49-dba4e5ea7b08",
-    "ts": "2026-12-28T17:53:43.206Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "3ec21f94-966d-f8a5-0eed-3b366cb7a8b6",
-    "ts": "2026-12-28T17:52:53.778Z",
-    "ch": "attitudefranco",
-    "artists": "Marianne Beaulieu",
-    "title": "L'art de bien parler"
-  },
-  {
-    "id": "b59fa0fe-c03d-ea7d-4b53-9750328c7d26",
-    "ts": "2026-12-28T17:51:18.813Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "24c7ea25-8dbd-0a93-5653-1573df46099a",
-    "ts": "2026-12-28T17:50:06.019Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "b1cfc690-5310-1a17-fd92-14386f3ff853",
-    "ts": "2026-12-28T17:49:26.766Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Demain je pars"
-  },
-  {
-    "id": "4de722a1-0fb7-cdc7-0a76-6a69018c988d",
-    "ts": "2026-12-28T17:47:30.712Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
   }
 ]
