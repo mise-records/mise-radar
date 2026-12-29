@@ -1,5 +1,26 @@
 [
   {
+    "id": "22e01259-d321-717c-2f4d-c4ce33c8fc9b",
+    "ts": "2026-12-29T13:17:39.089Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Douce resistance"
+  },
+  {
+    "id": "d4f39451-f626-1737-40f6-ad0e850a3682",
+    "ts": "2026-12-29T13:16:50.378Z",
+    "ch": "attitudefranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Nous apres nous"
+  },
+  {
+    "id": "e15f2ee8-1733-93a5-d917-aca3d9218f78",
+    "ts": "2026-12-29T13:15:49.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
     "id": "3aa96446-4b99-5647-794f-1cc635e50ae3",
     "ts": "2026-12-29T13:14:04.561Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Surette",
     "title": "Fou fou fou"
-  },
-  {
-    "id": "fe33c10f-aa75-2b20-651c-8c4ea70303a8",
-    "ts": "2026-12-28T18:16:59.313Z",
-    "ch": "attitudefranco",
-    "artists": "Perseide",
-    "title": "La-bas"
-  },
-  {
-    "id": "0c3dfb5c-4ad2-1289-b85c-8e543eaa5c0e",
-    "ts": "2026-12-28T18:16:05.745Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "4d23a86a-1aec-72af-c64d-2322cf4bd592",
-    "ts": "2026-12-28T18:15:52.154Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Sur ma peau (1988)"
   }
 ]
