@@ -1,5 +1,47 @@
 [
   {
+    "id": "aa4e9b41-a09f-d03f-e7d1-60d9437b351c",
+    "ts": "2026-12-29T17:00:03.486Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "4088d001-f5b8-65f0-21d5-5ecd36138ba4",
+    "ts": "2026-12-29T16:59:59.014Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "Disco Ball"
+  },
+  {
+    "id": "ac245337-be97-f8bc-9870-a94bcad0c159",
+    "ts": "2026-12-29T16:58:07.031Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "3e1cfa1c-afee-004c-6fbe-faeeb9c30519",
+    "ts": "2026-12-29T16:57:03.401Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "53a46727-09fc-9235-45bf-ed68c49840fc",
+    "ts": "2026-12-29T16:56:49.008Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
+    "id": "59466b91-dd55-b3d1-5888-12b5740b7136",
+    "ts": "2026-12-29T16:54:58.405Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
     "id": "30f5ee99-825c-289e-620d-89c2e03f4baf",
     "ts": "2026-12-29T16:54:11.904Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "5f0576c8-f7b6-76ff-1dff-b7e162f694a9",
-    "ts": "2026-12-28T21:57:14.219Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Internet"
-  },
-  {
-    "id": "66016d72-447e-a085-8e96-b8ca183a4737",
-    "ts": "2026-12-28T21:56:19.828Z",
-    "ch": "influencefranco",
-    "artists": "Laurie",
-    "title": "Tu reviendras"
-  },
-  {
-    "id": "65dfe2d4-d2ef-3022-e41b-f32b2758c975",
-    "ts": "2026-12-28T21:54:20.762Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "145b92c2-f18c-a119-5e5a-4daada0f9a00",
-    "ts": "2026-12-28T21:53:58.794Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "73c1348d-0145-3cb7-ab5b-2170b8e4b9cc",
-    "ts": "2026-12-28T21:53:16.648Z",
-    "ch": "attitudefranco",
-    "artists": "France D'amour",
-    "title": "Confidente (1994)"
-  },
-  {
-    "id": "d78fa2df-b29c-9d59-92ef-8f007144f1f9",
-    "ts": "2026-12-28T21:51:39.075Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
   }
 ]
