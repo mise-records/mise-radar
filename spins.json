@@ -1,5 +1,33 @@
 [
   {
+    "id": "d52f5b46-3894-9857-d4bc-9cb735e7890e",
+    "ts": "2026-12-29T03:46:48.023Z",
+    "ch": "attitudefranco",
+    "artists": "Armoire",
+    "title": "C'est de ma faute"
+  },
+  {
+    "id": "13635974-8004-4864-7067-ce5501310852",
+    "ts": "2026-12-29T03:46:22.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "efc6f00e-12be-f673-54b4-b4a925e0da6e",
+    "ts": "2026-12-29T03:45:14.828Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Imposs, Sans Pression, White-B, Izzy-S & Barnev",
+    "title": "Gloire à la rue"
+  },
+  {
+    "id": "36a2c037-139e-35cf-b9b9-370b8779b107",
+    "ts": "2026-12-29T03:43:59.977Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Kearney",
+    "title": "Jeanleloup"
+  },
+  {
     "id": "3937c63a-680a-d282-6b0d-f6999a88216e",
     "ts": "2026-12-29T03:42:03.612Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "8c0b3033-67c1-fe30-df89-a1707c67c4d2",
-    "ts": "2026-12-28T08:58:03.528Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Eau Salée"
-  },
-  {
-    "id": "dc1e4a29-6666-e0a5-91a2-71bb78b5aa6c",
-    "ts": "2026-12-28T08:57:34.243Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "153af523-67a0-7198-5a20-f1a6e73fa3c0",
-    "ts": "2026-12-28T08:56:57.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "8b42e7a9-53b0-7eb1-b021-e2846319022d",
-    "ts": "2026-12-28T08:55:15.322Z",
-    "ch": "influencefranco",
-    "artists": "Georgette",
-    "title": "Hysteria"
   }
 ]
