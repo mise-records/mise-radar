@@ -1,5 +1,26 @@
 [
   {
+    "id": "28181b4c-216d-1f72-3b8f-690ff12c2c10",
+    "ts": "2026-12-29T21:31:41.436Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "38147f96-7d66-7296-45ea-80a3f2d4c0ce",
+    "ts": "2026-12-29T21:31:27.819Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "2d061ea5-ff6a-9c0a-60fe-efe56975b6c1",
+    "ts": "2026-12-29T21:30:45.474Z",
+    "ch": "attitudefranco",
+    "artists": "Vert Olive",
+    "title": "Rester la"
+  },
+  {
     "id": "545c5387-b001-b6b7-3205-cf89e16a3810",
     "ts": "2026-12-29T21:28:43.551Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malajube",
     "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "d8c28471-ee9f-95c4-e7bb-fc985f311b2c",
-    "ts": "2026-12-29T02:30:48.818Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "ee182a12-b75e-824b-0ee8-2924a2ae5aed",
-    "ts": "2026-12-29T02:28:16.705Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "C'est la vie"
-  },
-  {
-    "id": "b5a24c58-8deb-b687-9243-e969518c0381",
-    "ts": "2026-12-29T02:27:00.470Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
   }
 ]
