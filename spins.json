@@ -1,5 +1,33 @@
 [
   {
+    "id": "f36704ab-c951-d580-7fce-e0218b58dfe1",
+    "ts": "2026-12-29T11:42:37.450Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "74ed8351-8c12-1999-ad42-92bcde8c12f5",
+    "ts": "2026-12-29T11:40:48.806Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Ailleurs (1990)"
+  },
+  {
+    "id": "ab78f1de-412a-9d4a-e0f1-3c26f91a2abe",
+    "ts": "2026-12-29T11:40:37.945Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Ciel"
+  },
+  {
+    "id": "11c89056-5835-0470-49cb-618f69f34cc7",
+    "ts": "2026-12-29T11:39:33.795Z",
+    "ch": "attitudefranco",
+    "artists": "Rafaelle Roy",
+    "title": "Silence"
+  },
+  {
     "id": "87e7d54f-4ee0-2da5-0bf7-59fcebde6898",
     "ts": "2026-12-29T11:37:43.869Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lou-Adriane Cassidy",
     "title": "On n'arrête pas"
-  },
-  {
-    "id": "2eadee74-1373-ccdd-93b2-94b9af16d1d8",
-    "ts": "2026-12-28T16:44:09.507Z",
-    "ch": "attitudefranco",
-    "artists": "Hubert Lenoir",
-    "title": "Recommencer"
-  },
-  {
-    "id": "d2c7b270-ba68-030d-2bcc-71c9fb7fe05d",
-    "ts": "2026-12-28T16:42:45.968Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "f15ee23c-8a0a-86eb-7e24-686761bed55b",
-    "ts": "2026-12-28T16:42:44.285Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "Le monstre"
-  },
-  {
-    "id": "aad7453f-c7f3-d9cd-afc8-cdda7851bd75",
-    "ts": "2026-12-28T16:40:55.791Z",
-    "ch": "attitudefranco",
-    "artists": "Kashtin",
-    "title": "E Uassiuian (Mon Enfance) (1989)"
   }
 ]
