@@ -1,5 +1,40 @@
 [
   {
+    "id": "d3d169e4-d350-8b04-f1ff-9074173c00c2",
+    "ts": "2026-12-29T06:28:42.971Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Entre Mozart et Jagger (1987)"
+  },
+  {
+    "id": "12866e27-06cb-b181-8af7-01a6e75123a1",
+    "ts": "2026-12-29T06:28:05.131Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jouer"
+  },
+  {
+    "id": "d5c2af5b-82c5-c402-b958-d2a0e1d17270",
+    "ts": "2026-12-29T06:25:05.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "9ff09f70-f9b0-c7cc-03b9-7cc7db4649e7",
+    "ts": "2026-12-29T06:25:03.079Z",
+    "ch": "attitudefranco",
+    "artists": "Nushu",
+    "title": "I lost my baby"
+  },
+  {
+    "id": "15cbb8e0-a2a7-e9a5-8d03-b91130b444d0",
+    "ts": "2026-12-29T06:24:34.979Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
     "id": "74228aba-af27-cf33-9e5f-84c971243059",
     "ts": "2026-12-29T06:22:10.710Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pauline Julien",
     "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "a080ec91-4d0a-a35c-d234-f1dbc0a06d32",
-    "ts": "2026-12-28T11:37:41.169Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin",
-    "title": "Dans la foule"
-  },
-  {
-    "id": "fc87e3a2-8efd-fd81-dc8f-32e751ecc1d0",
-    "ts": "2026-12-28T11:37:31.399Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "fc9708d7-de75-2dec-dabf-0a50081aad42",
-    "ts": "2026-12-28T11:36:11.485Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "6e4f3828-a256-aeca-a394-f675e20a84f4",
-    "ts": "2026-12-28T11:34:43.163Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Umami"
-  },
-  {
-    "id": "28e620c4-fb27-9252-046a-141a2a765703",
-    "ts": "2026-12-28T11:34:38.055Z",
-    "ch": "influencefranco",
-    "artists": "Cœur de pirate",
-    "title": "Laisse-moi pleurer (r.e)"
   }
 ]
