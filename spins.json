@@ -1,5 +1,33 @@
 [
   {
+    "id": "5ed48aba-cc9b-8f84-09fc-cdd147580c07",
+    "ts": "2026-12-29T17:13:47.233Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "738931ef-af18-4299-2e41-0bf172060835",
+    "ts": "2026-12-29T17:13:13.624Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "663e2916-eaf4-90d8-6cf5-d8a77c3559a6",
+    "ts": "2026-12-29T17:11:58.477Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "201e1107-19cd-a496-3c81-1d4e373d0ae3",
+    "ts": "2026-12-29T17:10:36.541Z",
+    "ch": "attitudefranco",
+    "artists": "Visrei",
+    "title": "A demi-croise"
+  },
+  {
     "id": "c80d0bfd-cc5b-7eec-a31e-037dd041dbd7",
     "ts": "2026-12-29T17:10:00.681Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "La Chicane",
     "title": "Calvaire (1998)"
-  },
-  {
-    "id": "2ca56651-c3a7-d851-3ba8-765dc98bf326",
-    "ts": "2026-12-28T22:12:43.254Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "8 secondes (2004)"
-  },
-  {
-    "id": "bcf33ed9-9d2c-31e6-3ba0-256886368038",
-    "ts": "2026-12-28T22:12:00.814Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "2746a6a7-18db-c2c6-f135-19aa09764c0a",
-    "ts": "2026-12-28T22:11:01.660Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "597e1380-6d91-fa15-e241-4bb0ca5db5c1",
-    "ts": "2026-12-28T22:09:54.237Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
   }
 ]
