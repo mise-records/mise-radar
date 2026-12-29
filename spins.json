@@ -1,5 +1,33 @@
 [
   {
+    "id": "0b9c2203-73e3-0516-69d0-338aee31a1db",
+    "ts": "2026-12-29T17:23:49.297Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "ede221d4-1479-1a5d-ac6b-30b102e5ba56",
+    "ts": "2026-12-29T17:22:09.435Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Coffee (feat. Dub Silence et Adamo)"
+  },
+  {
+    "id": "6ec5c08f-ba85-4e05-c3e2-5632abccfc97",
+    "ts": "2026-12-29T17:20:43.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Presque rien (2000)"
+  },
+  {
+    "id": "6f0399a4-c762-b6fd-1de7-1b9a18fc2a2d",
+    "ts": "2026-12-29T17:20:23.683Z",
+    "ch": "attitudefranco",
+    "artists": "Quedam",
+    "title": "Boule de cristal"
+  },
+  {
     "id": "f94fb2c4-b1d8-8e53-a409-27065087ee19",
     "ts": "2026-12-29T17:17:53.736Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Breastfeeders",
     "title": "Funny Funiculaire (2006)"
-  },
-  {
-    "id": "b266b19a-a283-363a-c8c6-e7ffbbb76973",
-    "ts": "2026-12-28T22:22:49.574Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate"
-  },
-  {
-    "id": "e8517f64-1608-fab4-eafb-911d80d416f7",
-    "ts": "2026-12-28T22:22:43.970Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
-  },
-  {
-    "id": "f7f10f1d-e522-d407-460f-b32cf5e12f7e",
-    "ts": "2026-12-28T22:20:07.409Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Entre nous"
-  },
-  {
-    "id": "5c271673-39c9-53cf-9d84-f898062c6e8e",
-    "ts": "2026-12-28T22:19:36.109Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
