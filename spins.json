@@ -1,5 +1,47 @@
 [
   {
+    "id": "531fbeba-2277-84f5-6220-55d053038504",
+    "ts": "2026-12-29T23:48:42.661Z",
+    "ch": "attitudefranco",
+    "artists": "Bientot Philippe",
+    "title": "Rien faire longtemps"
+  },
+  {
+    "id": "1aeaf957-24c7-af7e-cd93-511a35559f8f",
+    "ts": "2026-12-29T23:48:20.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "174fa092-a66b-4c11-1e94-0e02924950c8",
+    "ts": "2026-12-29T23:47:53.884Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "8c122479-fba1-583b-2d38-56c1334544cd",
+    "ts": "2026-12-29T23:46:05.184Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Les ferrofluides fleurs"
+  },
+  {
+    "id": "4992ea55-5e75-2232-bb13-d60fb42bdab4",
+    "ts": "2026-12-29T23:45:46.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "13943325-3e24-961d-343d-3db26eb28e90",
+    "ts": "2026-12-29T23:45:35.417Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Camille Schlybeurt",
+    "title": "Fuir la fin"
+  },
+  {
     "id": "4f9c499f-5ebd-b2e1-02eb-741aef9972a1",
     "ts": "2026-12-29T23:42:35.750Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Diamond Day",
     "title": "Quitter La Pièce"
-  },
-  {
-    "id": "e0f1c052-dff9-d8e0-9e52-dc08d0dfff34",
-    "ts": "2026-12-29T04:50:40.830Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "9ca23248-fac0-cbed-d293-5468b8f71f8b",
-    "ts": "2026-12-29T04:48:38.113Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Le coup d'etat (2005)"
-  },
-  {
-    "id": "4a0a1131-3937-100e-bbf2-d71371c24e5e",
-    "ts": "2026-12-29T04:48:18.651Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "J'COURS APRES LE TROUBLE"
-  },
-  {
-    "id": "e1f0832a-4e86-1ddb-e902-b9fe8ba1a871",
-    "ts": "2026-12-29T04:48:18.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Seul (2000)"
-  },
-  {
-    "id": "a0bc2a39-01f7-b52d-a1fc-ffba318fd5a9",
-    "ts": "2026-12-29T04:44:52.037Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "L'amour du troisieme couplet"
-  },
-  {
-    "id": "c165bb0a-7cc6-155a-915a-14bcf3fead6e",
-    "ts": "2026-12-29T04:44:43.932Z",
-    "ch": "attitudefranco",
-    "artists": "Les Devades",
-    "title": "Panne d'horizon"
   }
 ]
