@@ -1,5 +1,47 @@
 [
   {
+    "id": "612d7cd6-dfef-ee3e-934b-b87cc7fcb50c",
+    "ts": "2026-12-29T22:49:10.063Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
+    "id": "158ab5ac-5928-66bf-cff0-f19d97bd8629",
+    "ts": "2026-12-29T22:48:40.247Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "bb4aec22-93a7-caf7-ef66-f8b3893fea38",
+    "ts": "2026-12-29T22:48:29.652Z",
+    "ch": "influencefranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "05a8e4b9-7b9a-3179-6934-1cdc0cae1ca7",
+    "ts": "2026-12-29T22:45:11.484Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "65f48171-cae8-d87a-5961-5f613e286620",
+    "ts": "2026-12-29T22:44:57.692Z",
+    "ch": "attitudefranco",
+    "artists": "Roch Voisine",
+    "title": "Darlin' (1990)"
+  },
+  {
+    "id": "2ceca43e-6cdd-ae14-fd3d-6f264e893591",
+    "ts": "2026-12-29T22:44:49.441Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
     "id": "6f9a6e6c-22e5-fde6-b1aa-bde7d1cc45cc",
     "ts": "2026-12-29T22:42:53.353Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Godspeed You! Black Emperor",
     "title": "09-15-00 (cont.)"
-  },
-  {
-    "id": "b6e527a9-039d-ea0f-68f9-2f575e6a5dd1",
-    "ts": "2026-12-29T03:49:41.909Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Pierre",
-    "title": "Les enfants de l'avenir (1970)"
-  },
-  {
-    "id": "d52f5b46-3894-9857-d4bc-9cb735e7890e",
-    "ts": "2026-12-29T03:46:48.023Z",
-    "ch": "attitudefranco",
-    "artists": "Armoire",
-    "title": "C'est de ma faute"
-  },
-  {
-    "id": "13635974-8004-4864-7067-ce5501310852",
-    "ts": "2026-12-29T03:46:22.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon épaule (2019)"
-  },
-  {
-    "id": "efc6f00e-12be-f673-54b4-b4a925e0da6e",
-    "ts": "2026-12-29T03:45:14.828Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Imposs, Sans Pression, White-B, Izzy-S & Barnev",
-    "title": "Gloire à la rue"
-  },
-  {
-    "id": "36a2c037-139e-35cf-b9b9-370b8779b107",
-    "ts": "2026-12-29T03:43:59.977Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Kearney",
-    "title": "Jeanleloup"
-  },
-  {
-    "id": "3937c63a-680a-d282-6b0d-f6999a88216e",
-    "ts": "2026-12-29T03:42:03.612Z",
-    "ch": "influencefranco",
-    "artists": "Yamz",
-    "title": "Vestige"
   }
 ]
