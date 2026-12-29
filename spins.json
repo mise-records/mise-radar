@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3a7e397-72ef-2a98-7621-fffd17637f20",
+    "ts": "2026-12-29T06:03:22.213Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "e6d1378a-f63c-91f9-faa5-00485ab12dcc",
+    "ts": "2026-12-29T06:01:45.462Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Une raison d'exister"
+  },
+  {
+    "id": "5e59ac80-5035-9c13-1e31-6262c7c29965",
+    "ts": "2026-12-29T06:01:32.014Z",
+    "ch": "attitudefranco",
+    "artists": "Rosegaze",
+    "title": "Rosegaze"
+  },
+  {
     "id": "cc7e3a8d-a83f-a8f5-ff24-c8f6cf906e02",
     "ts": "2026-12-29T05:59:09.997Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ruby",
     "title": "Balenciaga"
-  },
-  {
-    "id": "b762980a-d8da-8e40-0960-0f0f770f4305",
-    "ts": "2026-12-28T11:15:30.516Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Andy (1986)"
-  },
-  {
-    "id": "906c8fc4-6c6e-0a2b-bbc4-afddb173a1e4",
-    "ts": "2026-12-28T11:13:57.479Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "823e7717-759b-dea0-2b7b-2e51e7987c3d",
-    "ts": "2026-12-28T11:12:37.821Z",
-    "ch": "attitudefranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
   }
 ]
