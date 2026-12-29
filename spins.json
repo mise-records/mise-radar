@@ -1,5 +1,47 @@
 [
   {
+    "id": "de502761-2983-8bef-b85f-540b177cc921",
+    "ts": "2026-12-29T05:19:03.805Z",
+    "ch": "attitudefranco",
+    "artists": "Sam & The Terrible News",
+    "title": "Revolver (Version francaise)"
+  },
+  {
+    "id": "464fa820-82f6-b4ff-3f79-6fae53bc2ce6",
+    "ts": "2026-12-29T05:18:55.823Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "9597e482-3d32-53d9-0605-01f9b97f9763",
+    "ts": "2026-12-29T05:18:01.522Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "7086cb4b-714a-c1fa-ebc5-1c420b33ca5e",
+    "ts": "2026-12-29T05:15:49.499Z",
+    "ch": "attitudefranco",
+    "artists": "Brue",
+    "title": "Des nouveaux ami·e·s"
+  },
+  {
+    "id": "a9b4f981-1b0c-02d5-6dd5-7b97bc1330f6",
+    "ts": "2026-12-29T05:15:01.412Z",
+    "ch": "lestubesfranco",
+    "artists": "Capitaine Revolte",
+    "title": "J'ai oublie"
+  },
+  {
+    "id": "0260f2a7-01dc-e474-e092-279762dab464",
+    "ts": "2026-12-29T05:14:31.259Z",
+    "ch": "influencefranco",
+    "artists": "Tamara Weber",
+    "title": "La vague"
+  },
+  {
     "id": "5a11f0eb-8953-d43a-6329-0819550035ee",
     "ts": "2026-12-29T05:12:04.609Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Feu! Chatterton",
     "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "9ab690b3-05ad-82e0-5665-18fd782fc636",
-    "ts": "2026-12-28T10:32:26.337Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Tout nue avec toi (1999)"
-  },
-  {
-    "id": "6dc50d06-48ad-db36-ca7d-6bcd432f6a58",
-    "ts": "2026-12-28T10:31:52.031Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Alinea"
-  },
-  {
-    "id": "77ce23b7-3157-ed82-eb21-9ec011d06c41",
-    "ts": "2026-12-28T10:30:03.688Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (CRi Remix) (2016)"
-  },
-  {
-    "id": "89d4b5b5-34ec-ab0b-fd46-6a587938ea02",
-    "ts": "2026-12-28T10:28:51.555Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
-  },
-  {
-    "id": "89184018-b5f2-ea0f-a3f8-63f4cc25edd2",
-    "ts": "2026-12-28T10:26:59.762Z",
-    "ch": "influencefranco",
-    "artists": "Poirier, KNLO",
-    "title": "Smoothie aux bleuets"
-  },
-  {
-    "id": "efafcfb4-a9d6-f233-4d1f-c8543e4ddd03",
-    "ts": "2026-12-28T10:26:14.889Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
   }
 ]
