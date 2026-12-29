@@ -1,5 +1,47 @@
 [
   {
+    "id": "16e79c28-2de7-6708-0d52-3741328fdaec",
+    "ts": "2026-12-29T09:04:37.837Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "95fd7709-994f-30c0-7790-490bfac15a43",
+    "ts": "2026-12-29T09:03:24.690Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
+    "id": "6a640d4a-ae89-845b-a30e-f60c492dfb76",
+    "ts": "2026-12-29T09:02:53.742Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "279b7648-bda8-9e96-7b92-747ef98f7e0a",
+    "ts": "2026-12-29T09:01:39.798Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Led Zeppline"
+  },
+  {
+    "id": "713bee80-8c8d-768f-6170-bdb048206312",
+    "ts": "2026-12-29T09:01:22.982Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "c1403ed0-20dd-bf3d-eea7-1a58ef4d95d9",
+    "ts": "2026-12-29T09:00:04.361Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
     "id": "9051be7f-3cb8-24cb-d9d6-1a8982713530",
     "ts": "2026-12-29T08:57:59.632Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Genevieve Lapointe",
     "title": "La rue Rachel"
-  },
-  {
-    "id": "ea0bb981-c8f8-1e7f-d729-7b9a4f92bc86",
-    "ts": "2026-12-28T14:07:36.533Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
-  },
-  {
-    "id": "ff6dd8ad-0010-2ee3-e576-f569a148ce34",
-    "ts": "2026-12-28T14:06:31.997Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bllom",
-    "title": "Sammy Sammy (2014)"
-  },
-  {
-    "id": "d162290d-9cc2-5228-c772-00a5443801b3",
-    "ts": "2026-12-28T14:05:30.487Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "d234a54c-adfc-3435-5613-55371f39effd",
-    "ts": "2026-12-28T14:05:16.224Z",
-    "ch": "attitudefranco",
-    "artists": "Elegie",
-    "title": "Promesse"
-  },
-  {
-    "id": "9f06b395-df66-a8d6-1fa0-7e4501d7a5f2",
-    "ts": "2026-12-28T14:03:28.412Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "8fb9fab2-13b2-f497-3a3f-4b010acf69d0",
-    "ts": "2026-12-28T14:02:01.041Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
   }
 ]
