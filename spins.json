@@ -1,5 +1,47 @@
 [
   {
+    "id": "4fd99caa-dd4d-090f-41b1-1d6ce9a07423",
+    "ts": "2026-12-29T20:04:43.697Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "0dbcb1c4-8c8c-6b18-e3a4-5ba039554ab5",
+    "ts": "2026-12-29T20:03:46.407Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "97fb58cc-c39b-00ac-b304-3d38958c94da",
+    "ts": "2026-12-29T20:03:16.457Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Et moi, et moi, et moi (1966)"
+  },
+  {
+    "id": "ce0dfe9c-99b1-56b9-78fa-f21331d94cea",
+    "ts": "2026-12-29T20:00:54.310Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "8dc83310-0d0c-8367-45bd-5f0b553191c9",
+    "ts": "2026-12-29T19:59:42.815Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Oh Mon Cheri ( 2008)"
+  },
+  {
+    "id": "187a4f87-2bc1-1b94-caf9-5d1b51ba0def",
+    "ts": "2026-12-29T19:59:28.083Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Deposer les armes"
+  },
+  {
     "id": "efd665ee-a727-9e93-8a9a-a2e22437c887",
     "ts": "2026-12-29T19:56:48.441Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Papa est un superman (1996)"
-  },
-  {
-    "id": "ff3842a3-4c0e-08f6-81d9-2cbbf7ae467d",
-    "ts": "2026-12-29T01:06:49.589Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "virer doux"
-  },
-  {
-    "id": "90ef9a79-976a-daeb-dc04-268c7e6d4af7",
-    "ts": "2026-12-29T01:05:14.702Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "51fcb65d-e78e-f682-f1ce-6afeefbd5008",
-    "ts": "2026-12-29T01:04:57.878Z",
-    "ch": "influencefranco",
-    "artists": "Jayleen Mc Carty",
-    "title": "Queendom"
-  },
-  {
-    "id": "df73548d-11fc-e335-e7f2-7b9660654e03",
-    "ts": "2026-12-29T01:03:28.700Z",
-    "ch": "attitudefranco",
-    "artists": "Bobby Bazini",
-    "title": "Rouler en août"
-  },
-  {
-    "id": "be1b542d-4333-22d5-6669-e26e7113a1a5",
-    "ts": "2026-12-29T01:01:49.419Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Blouin",
-    "title": "Le temps de la grippe"
-  },
-  {
-    "id": "b1816e70-8964-067c-dadd-ef953cb979f9",
-    "ts": "2026-12-29T01:01:32.108Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
   }
 ]
