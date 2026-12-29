@@ -1,5 +1,33 @@
 [
   {
+    "id": "5c95a02f-5038-e8f4-2456-f4264f37f9a3",
+    "ts": "2026-12-29T10:09:00.070Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Lune de novembre (2005)"
+  },
+  {
+    "id": "83700dcb-a751-2e1c-2e4f-08720c533cc1",
+    "ts": "2026-12-29T10:07:59.053Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Donne-toi (1991)"
+  },
+  {
+    "id": "2c175aa9-ae6e-ff05-a620-6e83b3f1dc2a",
+    "ts": "2026-12-29T10:06:50.744Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
+    "id": "18d6dd67-655b-0b87-1bb7-d5adf190ab34",
+    "ts": "2026-12-29T10:04:49.069Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
     "id": "579ad4db-c7cd-fe38-5eda-76c227725012",
     "ts": "2026-12-29T10:03:41.361Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "c04152d4-4f0c-502a-9c23-bf0ecec0b988",
-    "ts": "2026-12-28T15:13:20.200Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "9721d245-9389-d2c1-2e62-c0b3809daf28",
-    "ts": "2026-12-28T15:11:53.048Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Porc epic"
-  },
-  {
-    "id": "66118692-eedd-5c8e-952e-236d92174234",
-    "ts": "2026-12-28T15:10:01.938Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "3f272f16-93ab-6977-5ae0-3ee8e8f5c2a1",
-    "ts": "2026-12-28T15:09:20.369Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
   }
 ]
