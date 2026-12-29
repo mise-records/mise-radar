@@ -1,5 +1,33 @@
 [
   {
+    "id": "69416199-39fa-7898-3e93-d8234b156df3",
+    "ts": "2026-12-29T14:25:04.581Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "c084f8f3-6b5d-4b99-27ac-de35b45e71e9",
+    "ts": "2026-12-29T14:23:10.918Z",
+    "ch": "lestubesfranco",
+    "artists": "Maxime Le Forestier",
+    "title": "San Francisco (1972)"
+  },
+  {
+    "id": "37c14012-b69c-6f7d-28a8-d39c29ef293c",
+    "ts": "2026-12-29T14:22:26.618Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "1e9d7325-0c31-b4af-e55d-055c9a830fb3",
+    "ts": "2026-12-29T14:22:05.666Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
     "id": "d9b17afe-1e5f-cbfa-19ed-bf9587820aa6",
     "ts": "2026-12-29T14:19:18.240Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Connaisseur Ticaso",
     "title": "Mon Monde"
-  },
-  {
-    "id": "1731d7e9-3766-0842-dea2-1f3909ce8b22",
-    "ts": "2026-12-28T19:25:56.972Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "c4873ab4-9492-d0b7-6add-bfb4541a2a6c",
-    "ts": "2026-12-28T19:22:54.199Z",
-    "ch": "attitudefranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "ee96ab40-1cfc-c5f2-64a1-a049a97ea0a0",
-    "ts": "2026-12-28T19:22:41.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "2144d6de-9f9a-1ed3-7a85-a7b35f6d8547",
-    "ts": "2026-12-28T19:22:37.916Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
   }
 ]
