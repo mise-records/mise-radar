@@ -1,5 +1,40 @@
 [
   {
+    "id": "84dfc734-628d-b4b2-549b-c70639e98ecb",
+    "ts": "2026-12-29T13:54:12.106Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "e72f8687-2297-484b-c66b-5766b706c25b",
+    "ts": "2026-12-29T13:53:00.596Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "c5d25cc2-f48d-06bb-6230-e24752fe48cf",
+    "ts": "2026-12-29T13:52:09.532Z",
+    "ch": "attitudefranco",
+    "artists": "Pied Léger",
+    "title": "Reine des papillons"
+  },
+  {
+    "id": "7c4723a1-890b-2abf-4364-caa685a8d2af",
+    "ts": "2026-12-29T13:50:49.443Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
+    "id": "fae45ade-9f57-fef2-0269-680840dc6361",
+    "ts": "2026-12-29T13:49:33.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
     "id": "70251568-76ec-90c6-d96c-4688b0613e35",
     "ts": "2026-12-29T13:48:52.541Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro Chino",
     "title": "Animal imberbe"
-  },
-  {
-    "id": "a0c838dd-250f-ce25-67be-19eff4b2b6a1",
-    "ts": "2026-12-28T18:54:33.628Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Zita",
-    "title": "L'ile Dorval"
-  },
-  {
-    "id": "9b42f47d-a456-1b09-4f09-72b35fd0a687",
-    "ts": "2026-12-28T18:52:29.329Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "87946f40-34c5-9be2-3f37-62aadf333694",
-    "ts": "2026-12-28T18:51:36.967Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "e81488b1-8a02-1e03-7ad7-d2c879bad504",
-    "ts": "2026-12-28T18:51:00.502Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "875d03c5-d684-f7e6-2a89-fd8a348d32d1",
-    "ts": "2026-12-28T18:49:55.720Z",
-    "ch": "attitudefranco",
-    "artists": "Aliocha Schneider",
-    "title": "Julia"
   }
 ]
