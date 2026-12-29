@@ -1,5 +1,26 @@
 [
   {
+    "id": "8b2c772d-3d9b-0373-db37-bc7a94434898",
+    "ts": "2026-12-29T06:12:58.879Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Derangeant (1996)"
+  },
+  {
+    "id": "093f9a7b-502c-26cb-9240-0364db0a826e",
+    "ts": "2026-12-29T06:11:39.817Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "ad0c8ab4-b99d-08f2-5ec9-2ac44f86e387",
+    "ts": "2026-12-29T06:11:18.995Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
     "id": "60927a77-c955-2c49-96e4-808426dc6c64",
     "ts": "2026-12-29T06:09:42.376Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Amene pas ta gang (1975)"
-  },
-  {
-    "id": "376c1ada-ae58-7a0c-f66b-6395ed2a2661",
-    "ts": "2026-12-28T11:22:41.781Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "69baaea4-0575-eb27-f555-b073de136f4b",
-    "ts": "2026-12-28T11:21:47.900Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "b263734f-0816-f83a-e72c-5ffb7ecdfc78",
-    "ts": "2026-12-28T11:20:35.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
