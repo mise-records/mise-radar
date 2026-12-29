@@ -1,5 +1,47 @@
 [
   {
+    "id": "82aebc08-9812-28e4-e0bb-334cbfad90a5",
+    "ts": "2026-12-29T05:40:02.016Z",
+    "ch": "attitudefranco",
+    "artists": "Ultramarine",
+    "title": "Abyssal"
+  },
+  {
+    "id": "1d46ef99-1a77-0e73-e6bc-b7e227273369",
+    "ts": "2026-12-29T05:38:46.258Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "5303211f-8d8e-8215-8204-1f065121a824",
+    "ts": "2026-12-29T05:37:24.484Z",
+    "ch": "attitudefranco",
+    "artists": "Canular",
+    "title": "Limonade"
+  },
+  {
+    "id": "38ed8e12-55b1-772c-811f-2f310bc64745",
+    "ts": "2026-12-29T05:34:57.256Z",
+    "ch": "attitudefranco",
+    "artists": "Service Conseil",
+    "title": "Royaume du roupillon"
+  },
+  {
+    "id": "55e6b7d3-7354-ec2a-e35a-25c289e9297a",
+    "ts": "2026-12-29T05:34:55.696Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "22eb6f50-966d-5e10-e1a5-67f4ad3d1509",
+    "ts": "2026-12-29T05:34:12.229Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Histoires Sans Paroles"
+  },
+  {
     "id": "fa856a57-2068-e699-02f6-7e9412b8d191",
     "ts": "2026-12-29T05:32:42.637Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia & Cupidon",
     "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "fffc6ebb-b61d-ccf8-600b-1e5117d1bee0",
-    "ts": "2026-12-28T10:55:01.302Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "e94de956-cf3b-d84f-5e97-e5fe7639bf71",
-    "ts": "2026-12-28T10:52:18.273Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "93a92116-c9ce-4c1c-9982-d019794c68b3",
-    "ts": "2026-12-28T10:52:17.931Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure"
-  },
-  {
-    "id": "25baa5d4-1ec4-1117-8a81-bbec1fe35696",
-    "ts": "2026-12-28T10:49:31.554Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "19e5ddc6-895e-5879-ce9e-9e3249856f0a",
-    "ts": "2026-12-28T10:48:50.722Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Diaspo en Diapo"
-  },
-  {
-    "id": "57b7b009-30b7-a094-6d4a-0ee80ab1c352",
-    "ts": "2026-12-28T10:48:42.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
   }
 ]
