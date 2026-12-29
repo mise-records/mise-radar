@@ -1,5 +1,26 @@
 [
   {
+    "id": "b03d75d6-4484-536c-b397-8a7b44609dd4",
+    "ts": "2026-12-29T16:02:39.583Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "e3f74327-0dca-94ce-81da-d6f81e2a0d74",
+    "ts": "2026-12-29T16:00:37.573Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "b37760fd-63bc-73fa-f016-639abf28e151",
+    "ts": "2026-12-29T16:00:34.205Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Public",
+    "title": "CAPS LOCK"
+  },
+  {
     "id": "1d166087-c5b2-9185-94c7-9e89aa2b75b9",
     "ts": "2026-12-29T15:59:42.077Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "4e5ee099-d565-ef8a-1ef3-b28563db71d7",
-    "ts": "2026-12-28T21:01:31.619Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "1004d990-3a7b-3496-a92c-ef4f2d6b6e68",
-    "ts": "2026-12-28T21:00:04.072Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
-  },
-  {
-    "id": "73a8a7c5-830f-f11c-d8eb-b78bcf8f3097",
-    "ts": "2026-12-28T20:59:28.947Z",
-    "ch": "influencefranco",
-    "artists": "Loryann",
-    "title": "Gimme Some Love (VF)"
   }
 ]
