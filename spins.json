@@ -1,5 +1,26 @@
 [
   {
+    "id": "70ca2d6b-3102-dfbf-ba63-9f9d365595ff",
+    "ts": "2026-12-29T03:31:58.829Z",
+    "ch": "attitudefranco",
+    "artists": "Cali",
+    "title": "1000 coeurs debout"
+  },
+  {
+    "id": "33654b0d-920d-1472-68b7-115bfbe6cb4a",
+    "ts": "2026-12-29T03:31:36.686Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Apero (VF)"
+  },
+  {
+    "id": "3ce46902-1bc7-6f83-e41e-ec1b4177abbd",
+    "ts": "2026-12-29T03:30:31.732Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
     "id": "72b9a0a9-fc07-3433-baec-6cd2be2d155e",
     "ts": "2026-12-29T03:28:37.005Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Celine Dion",
     "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "d852d804-9a3d-0614-6c69-e69e21d5d87f",
-    "ts": "2026-12-28T08:44:23.698Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "5e15f878-34b1-0e55-0f5d-6838c5c7da77",
-    "ts": "2026-12-28T08:41:34.222Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Jouets"
-  },
-  {
-    "id": "940ef8af-a397-944a-88e7-7a93e26c8a85",
-    "ts": "2026-12-28T08:40:57.802Z",
-    "ch": "lestubesfranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
   }
 ]
