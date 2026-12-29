@@ -1,5 +1,26 @@
 [
   {
+    "id": "6f9a6e6c-22e5-fde6-b1aa-bde7d1cc45cc",
+    "ts": "2026-12-29T22:42:53.353Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "797cc047-0ae4-4d0b-160c-76871f895b9b",
+    "ts": "2026-12-29T22:42:05.710Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
+    "id": "f4ff0865-8ccf-5fdd-b5ef-a18afdaf027b",
+    "ts": "2026-12-29T22:40:37.152Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
     "id": "767f8ad9-3f3b-fcd4-f981-ea94ab5fc29b",
     "ts": "2026-12-29T22:38:36.730Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yamz",
     "title": "Vestige"
-  },
-  {
-    "id": "67044669-7753-577c-f3a6-6fe319907ad3",
-    "ts": "2026-12-29T03:41:48.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "73b8aa6e-c14e-1bb4-a09e-38d569b9d8d5",
-    "ts": "2026-12-29T03:39:48.713Z",
-    "ch": "influencefranco",
-    "artists": "Soraï",
-    "title": "GRHOE UP"
-  },
-  {
-    "id": "243e11e1-c738-d3b8-1796-e35a14b582e4",
-    "ts": "2026-12-29T03:39:37.789Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
   }
 ]
