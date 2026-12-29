@@ -1,5 +1,26 @@
 [
   {
+    "id": "e29e0b05-f58c-813b-5d02-d9f8ca9aee46",
+    "ts": "2026-12-29T14:28:20.464Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "e6b811d2-270c-e575-9afc-4a9468573c37",
+    "ts": "2026-12-29T14:25:55.766Z",
+    "ch": "attitudefranco",
+    "artists": "Matiu",
+    "title": "Jack Monoloy"
+  },
+  {
+    "id": "6c72eef1-728a-ea1a-ccb1-2045da6b2b5e",
+    "ts": "2026-12-29T14:25:53.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Pres de toi (2009)"
+  },
+  {
     "id": "69416199-39fa-7898-3e93-d8234b156df3",
     "ts": "2026-12-29T14:25:04.581Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "c595c187-127f-4fc7-87c6-738b1e6c4014",
-    "ts": "2026-12-28T19:28:23.188Z",
-    "ch": "influencefranco",
-    "artists": "Beast & Sans Pression",
-    "title": "Saute"
-  },
-  {
-    "id": "26701cdc-9fbb-15f2-df98-3b5d503308d4",
-    "ts": "2026-12-28T19:26:43.860Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "e2986635-e953-6786-9004-e1eedb8ea01d",
-    "ts": "2026-12-28T19:26:04.699Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
   }
 ]
