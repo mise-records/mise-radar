@@ -1,5 +1,26 @@
 [
   {
+    "id": "3705efa2-53fd-7b9d-a805-f34fcb46a2b7",
+    "ts": "2026-12-29T00:17:50.089Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "9002ae76-5316-8525-5b57-bece403b2917",
+    "ts": "2026-12-29T00:16:33.741Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Isabelle (1990)"
+  },
+  {
+    "id": "10094855-1910-6cb1-753f-ef3818e3ec43",
+    "ts": "2026-12-29T00:15:45.822Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Ne fais pas ca (1999)"
+  },
+  {
     "id": "243db5d0-66e0-324b-1029-94a076b6528f",
     "ts": "2026-12-29T00:14:20.861Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "4d4c79bc-d32c-956a-033a-436f29932832",
-    "ts": "2026-12-28T05:31:17.617Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "916f5641-8415-62d2-c529-21654b264464",
-    "ts": "2026-12-28T05:31:09.410Z",
-    "ch": "attitudefranco",
-    "artists": "B.A.R.F.",
-    "title": "Mouton noir (1995)"
-  },
-  {
-    "id": "643390fd-618b-36ec-ffdc-ab2c4786807c",
-    "ts": "2026-12-28T05:29:10.512Z",
-    "ch": "attitudefranco",
-    "artists": "Rose Fargo",
-    "title": "Willy Wonka"
   }
 ]
