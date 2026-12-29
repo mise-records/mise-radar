@@ -1,5 +1,40 @@
 [
   {
+    "id": "108f67f6-d8cd-3bfa-a42e-327463a3e88b",
+    "ts": "2026-12-29T05:23:40.921Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Juste comme ca"
+  },
+  {
+    "id": "0e0ea752-54c2-bb8e-4c44-98982b22f08c",
+    "ts": "2026-12-29T05:23:38.623Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "9661f049-d076-1418-4fd5-37e516949ff5",
+    "ts": "2026-12-29T05:21:38.970Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "97b6d3fc-3212-3688-f200-4fc502933b90",
+    "ts": "2026-12-29T05:21:00.904Z",
+    "ch": "attitudefranco",
+    "artists": "KOUARRG",
+    "title": "Dans l'ombre"
+  },
+  {
+    "id": "b4681f27-a4ff-3761-99fa-a263d6e81857",
+    "ts": "2026-12-29T05:20:52.668Z",
+    "ch": "influencefranco",
+    "artists": "Luis Clavis",
+    "title": "Courtside"
+  },
+  {
     "id": "de502761-2983-8bef-b85f-540b177cc921",
     "ts": "2026-12-29T05:19:03.805Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Accrophone",
     "title": "Coin de paradis (2005)"
-  },
-  {
-    "id": "00b7411f-5918-b519-cb3b-bfa6b6a970c8",
-    "ts": "2026-12-28T10:38:51.679Z",
-    "ch": "influencefranco",
-    "artists": "Worakls & Lili Poe",
-    "title": "L’Amour, L’Amer, Le Chaos"
-  },
-  {
-    "id": "b307e7d4-027a-e66f-7c03-353aabdecda1",
-    "ts": "2026-12-28T10:38:04.081Z",
-    "ch": "attitudefranco",
-    "artists": "Karelle Beaudoin",
-    "title": "MAYDAY"
-  },
-  {
-    "id": "7e56fc6f-25ad-8f98-adf3-96d9b2e69102",
-    "ts": "2026-12-28T10:35:55.080Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "07396632-c09f-805e-718e-000fff398d39",
-    "ts": "2026-12-28T10:35:35.380Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "79eecf59-2475-59e8-668d-dafc56b85466",
-    "ts": "2026-12-28T10:34:39.436Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
   }
 ]
