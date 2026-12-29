@@ -1,5 +1,40 @@
 [
   {
+    "id": "d2d585dd-f9ac-02f0-d70e-5157a8e95960",
+    "ts": "2026-12-29T06:49:13.004Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "a982cf94-23ac-25e0-3ab3-0e623c7123f4",
+    "ts": "2026-12-29T06:48:18.975Z",
+    "ch": "attitudefranco",
+    "artists": "PUST",
+    "title": "Y a pas d'pantoute"
+  },
+  {
+    "id": "492537cf-397c-35fa-1572-be112eae92dd",
+    "ts": "2026-12-29T06:46:21.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "8b70db40-6f50-7505-f471-23533f59b1c3",
+    "ts": "2026-12-29T06:45:48.903Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
+    "id": "e7fd0f02-1be3-10af-d011-d3eeb552cd2e",
+    "ts": "2026-12-29T06:44:45.473Z",
+    "ch": "attitudefranco",
+    "artists": "Anik Jean",
+    "title": "Oh Mon Cheri ( 2008)"
+  },
+  {
     "id": "b9b33f41-fe46-ccaa-dbd0-8c452315c9d8",
     "ts": "2026-12-29T06:42:32.842Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Tomber (1990)"
-  },
-  {
-    "id": "65c00ee3-4ea6-3d11-e45f-a092c0450172",
-    "ts": "2026-12-28T11:58:28.616Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "4fdb7240-b549-78e8-6ef7-f3d38b85100b",
-    "ts": "2026-12-28T11:56:19.952Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo, Ramon Chicharron",
-    "title": "Apres la pluie"
-  },
-  {
-    "id": "7b017e70-9af8-b676-e088-53c96c9d9e91",
-    "ts": "2026-12-28T11:55:58.578Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
-  },
-  {
-    "id": "d8bdb58e-de3d-cdd9-df77-40b961849144",
-    "ts": "2026-12-28T11:55:26.480Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "089d1b05-d8d0-054c-f415-4d87b7e1e439",
-    "ts": "2026-12-28T11:53:12.562Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
