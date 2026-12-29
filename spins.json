@@ -1,5 +1,40 @@
 [
   {
+    "id": "545c5387-b001-b6b7-3205-cf89e16a3810",
+    "ts": "2026-12-29T21:28:43.551Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "718cb37b-4545-ea2d-8c91-2cb25c284363",
+    "ts": "2026-12-29T21:26:55.033Z",
+    "ch": "attitudefranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "230fa697-65fa-c624-a6b9-ebbafea8905d",
+    "ts": "2026-12-29T21:25:48.736Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
+    "id": "76235993-f303-376a-c97e-e9de38f2a3ce",
+    "ts": "2026-12-29T21:23:41.976Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Deux cents nuits a l'heure (1978)"
+  },
+  {
+    "id": "b0a695bc-de89-3bca-df72-9ffbdfa048e8",
+    "ts": "2026-12-29T21:23:33.149Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Anita"
+  },
+  {
     "id": "f60e91f7-4bab-85d6-b014-0dd00a61b0f2",
     "ts": "2026-12-29T21:22:23.352Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Evelyne Brochu",
     "title": "Une autre vie"
-  },
-  {
-    "id": "a643bc63-4d32-bb93-6834-59b9babebefa",
-    "ts": "2026-12-29T02:26:18.525Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "43cf9f62-3dd8-1d1e-24f1-98b6cba67bb7",
-    "ts": "2026-12-29T02:25:54.903Z",
-    "ch": "influencefranco",
-    "artists": "Statzz",
-    "title": "Makeup"
-  },
-  {
-    "id": "89ddda01-4c12-12c3-a797-1e52c7d727a2",
-    "ts": "2026-12-29T02:22:52.793Z",
-    "ch": "influencefranco",
-    "artists": "Rose Bonbon",
-    "title": "Ma soeur a moi"
-  },
-  {
-    "id": "8a7e2ceb-a9f7-0731-8aa0-62ce5f018245",
-    "ts": "2026-12-29T02:22:42.213Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "21968ad2-57c2-1b8e-322d-d70bb20272ed",
-    "ts": "2026-12-29T02:20:44.834Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Make it alright"
   }
 ]
