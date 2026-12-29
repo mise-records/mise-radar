@@ -1,5 +1,26 @@
 [
   {
+    "id": "96be65fd-2db7-9783-6aa8-d63f0ac9b887",
+    "ts": "2026-12-29T09:07:01.352Z",
+    "ch": "attitudefranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "8cf84d57-0a95-7d11-e079-308af2ffcc5e",
+    "ts": "2026-12-29T09:06:42.267Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "F*ck You"
+  },
+  {
+    "id": "9b6cbe79-f496-4cd0-1ead-d0344f8e6ea2",
+    "ts": "2026-12-29T09:06:32.420Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Mon Joe (1978)"
+  },
+  {
     "id": "16e79c28-2de7-6708-0d52-3741328fdaec",
     "ts": "2026-12-29T09:04:37.837Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "54a5fbeb-5c43-a127-9655-7e4c3a021fbb",
-    "ts": "2026-12-28T14:10:24.139Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Lit vert (1985)"
-  },
-  {
-    "id": "12269bf2-4caa-357c-d5c4-8f352628ee0c",
-    "ts": "2026-12-28T14:10:07.289Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "f380c170-633c-6822-2aa3-51c6ccdbd7ec",
-    "ts": "2026-12-28T14:08:59.441Z",
-    "ch": "lestubesfranco",
-    "artists": "Genevieve Lapointe",
-    "title": "La rue Rachel"
   }
 ]
