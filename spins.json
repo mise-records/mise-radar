@@ -1,5 +1,47 @@
 [
   {
+    "id": "c14370ed-dbb1-b490-6bbf-1fc20fa48d0c",
+    "ts": "2026-12-29T00:23:22.161Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Fuego (feat. Souldia)"
+  },
+  {
+    "id": "b0b5fe2b-20cc-39b3-9e23-f47fa64584e1",
+    "ts": "2026-12-29T00:22:43.047Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "3ea6cd5e-9192-d9cf-7378-ed653fedd0c2",
+    "ts": "2026-12-29T00:22:40.359Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "066743cf-f8e9-c478-3f08-f9b01ddbd5ca",
+    "ts": "2026-12-29T00:20:38.344Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "5068e00c-02c9-2517-2e35-7c06e609e199",
+    "ts": "2026-12-29T00:19:21.562Z",
+    "ch": "attitudefranco",
+    "artists": "Quétiapine",
+    "title": "Parcelles"
+  },
+  {
+    "id": "e8102593-9ea1-b752-85a4-2fdf59c48770",
+    "ts": "2026-12-29T00:19:17.296Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
     "id": "3705efa2-53fd-7b9d-a805-f34fcb46a2b7",
     "ts": "2026-12-29T00:17:50.089Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Pineau",
     "title": "CAPITAINE, ON A UN PROBLEME. (SOS Suicide Jeunesse 1-800-595-5580)"
-  },
-  {
-    "id": "a1284281-4d68-6078-ab62-410a0cd1c9f9",
-    "ts": "2026-12-28T05:37:24.270Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "fcac5020-b877-7006-f968-f3bc84bd153e",
-    "ts": "2026-12-28T05:37:05.540Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "4cb5f5ff-a629-cf5e-b27e-d26b2ccad0fd",
-    "ts": "2026-12-28T05:35:51.224Z",
-    "ch": "attitudefranco",
-    "artists": "Charogne",
-    "title": "Usine a bebes"
-  },
-  {
-    "id": "a9727225-21e8-fff2-2963-00567731578f",
-    "ts": "2026-12-28T05:34:06.999Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "Révolver"
-  },
-  {
-    "id": "9ddf06fa-d676-5d1c-2318-0dab21aa2136",
-    "ts": "2026-12-28T05:33:22.515Z",
-    "ch": "attitudefranco",
-    "artists": "Major Lee",
-    "title": "Les Guerriers Du Dimanche"
-  },
-  {
-    "id": "51ca0a3b-28fa-bce7-287c-40709e8481c0",
-    "ts": "2026-12-28T05:32:01.118Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
   }
 ]
