@@ -1,5 +1,33 @@
 [
   {
+    "id": "4b9c5b4d-a379-6e93-eb69-0fb227ad368c",
+    "ts": "2026-12-29T08:38:26.158Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "e7ce6497-5056-d509-7a95-408ad2b591bb",
+    "ts": "2026-12-29T08:36:40.099Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
+    "id": "e28642a1-4b25-6a1e-dec4-6c4498a49a6e",
+    "ts": "2026-12-29T08:36:28.067Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "e53c4349-8983-0877-b016-02c3d2e3b374",
+    "ts": "2026-12-29T08:35:46.601Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
     "id": "0b39bc45-a5a2-aa98-bbbc-1d19988d417c",
     "ts": "2026-12-29T08:33:14.523Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Julie Masse",
     "title": "C'est zero (1990)"
-  },
-  {
-    "id": "04f3a775-906a-a058-eeb7-221fca8dbd52",
-    "ts": "2026-12-28T13:41:53.492Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "330fa494-2890-5eea-607b-c7e1538c9812",
-    "ts": "2026-12-28T13:41:38.410Z",
-    "ch": "attitudefranco",
-    "artists": "Enomis",
-    "title": "Insomniaque (feat. Shema)"
-  },
-  {
-    "id": "8c545a54-cf3d-2261-2ae2-2da255c5572e",
-    "ts": "2026-12-28T13:41:09.373Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "7813c571-4c84-8f86-ced4-28d8c149941b",
-    "ts": "2026-12-28T13:38:05.570Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
   }
 ]
