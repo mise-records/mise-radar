@@ -1,5 +1,26 @@
 [
   {
+    "id": "01445d51-5e85-528e-5d88-5a6ca76592aa",
+    "ts": "2026-12-29T10:32:40.304Z",
+    "ch": "attitudefranco",
+    "artists": "Camping Lagon",
+    "title": "Au Pire"
+  },
+  {
+    "id": "a0b68916-7491-6a8c-1162-15d9b514522f",
+    "ts": "2026-12-29T10:32:13.751Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "89ceea3f-011a-6b1f-849a-3f3351f95bb0",
+    "ts": "2026-12-29T10:31:33.101Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Tu peux crever la-bas"
+  },
+  {
     "id": "8888145d-f577-a07f-5b95-cdb604425512",
     "ts": "2026-12-29T10:29:11.971Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Nissa Seych",
     "title": "On danse"
-  },
-  {
-    "id": "98545672-0342-43dd-f328-230d5d96a15f",
-    "ts": "2026-12-28T15:35:59.790Z",
-    "ch": "attitudefranco",
-    "artists": "Mathieu petitBIG Leduc",
-    "title": "La petite chanson"
-  },
-  {
-    "id": "5aa3b950-2cc4-e1ca-6af7-efe9d7205d90",
-    "ts": "2026-12-28T15:34:13.509Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "263c0644-f145-f02f-7f6f-3bf5267ed661",
-    "ts": "2026-12-28T15:34:10.574Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
   }
 ]
