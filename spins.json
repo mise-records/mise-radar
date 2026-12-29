@@ -1,5 +1,47 @@
 [
   {
+    "id": "2c67738c-02bf-81e0-b292-3d7983a4bc9b",
+    "ts": "2026-12-29T15:38:59.811Z",
+    "ch": "attitudefranco",
+    "artists": "David Bujold",
+    "title": "Donne-moe aux pauvres"
+  },
+  {
+    "id": "5a15af79-450d-1d6c-204c-d23f1de69640",
+    "ts": "2026-12-29T15:38:29.582Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "9bb6747e-e319-d0bb-1a05-b59074ce58ed",
+    "ts": "2026-12-29T15:38:22.983Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Laisser tout derriere"
+  },
+  {
+    "id": "9643e92f-2f07-5c92-bd55-c09777f39e59",
+    "ts": "2026-12-29T15:35:52.626Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "d7e30aff-1cc5-687f-30a9-490848b64a38",
+    "ts": "2026-12-29T15:35:14.807Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "Mot De Passe (2009)"
+  },
+  {
+    "id": "e6cbdeea-39e8-5379-f06d-3c2e14c760c0",
+    "ts": "2026-12-29T15:34:43.611Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
     "id": "237dd4a6-24f6-d633-40d2-66f148b0ff7b",
     "ts": "2026-12-29T15:32:30.221Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean Leloup",
     "title": "Ballade à Toronto (2002)"
-  },
-  {
-    "id": "2720cbf7-6a21-1638-9f46-e4d8989815c8",
-    "ts": "2026-12-28T20:37:11.029Z",
-    "ch": "influencefranco",
-    "artists": "theodora",
-    "title": "Des mythos"
-  },
-  {
-    "id": "97cfdce4-1891-d6bc-23ea-4d0437846cf1",
-    "ts": "2026-12-28T20:35:02.395Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
-  },
-  {
-    "id": "c2058e71-a542-b6d8-003a-44efcde125ce",
-    "ts": "2026-12-28T20:34:36.930Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "66530c22-bc4d-e8bd-3d3e-feb5f89da5d2",
-    "ts": "2026-12-28T20:34:36.332Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Dion",
-    "title": "Psychanalyse"
-  },
-  {
-    "id": "55a6c069-7be3-19b6-0275-3dd59a3f1afd",
-    "ts": "2026-12-28T20:32:35.837Z",
-    "ch": "attitudefranco",
-    "artists": "Meghan Oak",
-    "title": "Chaos"
-  },
-  {
-    "id": "fa259872-7ed7-33f0-4eb5-7dc73d49c138",
-    "ts": "2026-12-28T20:31:14.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Indila",
-    "title": "Derniere danse (2013)"
   }
 ]
