@@ -1,5 +1,40 @@
 [
   {
+    "id": "7d62c46f-c4de-352b-eae2-4be987bd3bfc",
+    "ts": "2026-12-29T15:19:07.874Z",
+    "ch": "attitudefranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Couleur Cafe (1964)"
+  },
+  {
+    "id": "6e1cabb1-bf91-b60a-b62c-f749c9d51afd",
+    "ts": "2026-12-29T15:18:44.532Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "182e5b04-9993-1724-0200-636a903e213d",
+    "ts": "2026-12-29T15:16:13.893Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "da8d649a-9d1a-3929-02cb-3826fd4f4eb9",
+    "ts": "2026-12-29T15:16:10.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
+    "id": "69aa312f-5856-b9b8-e751-26152075bc97",
+    "ts": "2026-12-29T15:15:19.518Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
     "id": "89688662-868a-20db-840a-b37832c83029",
     "ts": "2026-12-29T15:13:28.259Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Promenade sur Mars (1979)"
-  },
-  {
-    "id": "b65f025a-58cf-8df0-b907-aac0cbe75b5f",
-    "ts": "2026-12-28T20:16:18.848Z",
-    "ch": "influencefranco",
-    "artists": "Blvker",
-    "title": "POUR LA VIE"
-  },
-  {
-    "id": "05727173-6e2f-6396-ff05-dfda38d2a218",
-    "ts": "2026-12-28T20:15:39.020Z",
-    "ch": "attitudefranco",
-    "artists": "mirani coelho",
-    "title": "mon ami"
-  },
-  {
-    "id": "96e5675d-c68a-9f3a-5441-65a870f993b3",
-    "ts": "2026-12-28T20:13:18.878Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "c4419608-7105-b6b9-f8b1-fbbc50f827e9",
-    "ts": "2026-12-28T20:12:59.783Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Megastar"
-  },
-  {
-    "id": "e506052e-8615-a5da-5eb5-ffd7ccdea678",
-    "ts": "2026-12-28T20:10:52.392Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Le Parc Belmont (1979)"
   }
 ]
