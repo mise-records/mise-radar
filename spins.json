@@ -1,5 +1,33 @@
 [
   {
+    "id": "a7db7579-1c6b-fe90-f00d-783a4c562110",
+    "ts": "2026-12-29T01:38:18.096Z",
+    "ch": "influencefranco",
+    "artists": "Éléa",
+    "title": "Bientôt"
+  },
+  {
+    "id": "9ceb5961-3a3f-83ec-68c5-c9a19bfdc531",
+    "ts": "2026-12-29T01:37:57.357Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
+    "id": "15f836c1-8fb7-86dc-ccb1-740ac4bbe61e",
+    "ts": "2026-12-29T01:37:05.825Z",
+    "ch": "lestubesfranco",
+    "artists": "Gab Bouchard",
+    "title": "Demain je pars"
+  },
+  {
+    "id": "9d3e5f0f-03bf-f4cd-c53c-8cc4016c5e8f",
+    "ts": "2026-12-29T01:35:08.117Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "Tornade"
+  },
+  {
     "id": "c6ee813e-5f8b-7b77-8c7f-a4f8f6f19ff7",
     "ts": "2026-12-29T01:34:21.279Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naïma Frank",
     "title": "Peau blanche"
-  },
-  {
-    "id": "b72e654d-245c-130d-a059-31a0436d9e81",
-    "ts": "2026-12-28T06:44:33.651Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Juste pour toi (Live chez Moune)"
-  },
-  {
-    "id": "cd733249-2bc6-41d0-ab95-c39c231ddcda",
-    "ts": "2026-12-28T06:44:28.206Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Le deni de l'evidence (2008)"
-  },
-  {
-    "id": "7243d41a-2266-0e61-6777-cf2c487bd819",
-    "ts": "2026-12-28T06:42:08.873Z",
-    "ch": "influencefranco",
-    "artists": "Zagata, Souldia",
-    "title": "Minuit trop tard"
-  },
-  {
-    "id": "a9a23c90-5ce6-16a8-e31f-5d8d6702ecd4",
-    "ts": "2026-12-28T06:42:04.062Z",
-    "ch": "attitudefranco",
-    "artists": "Mademoizelle Philippe",
-    "title": "Rien"
   }
 ]
