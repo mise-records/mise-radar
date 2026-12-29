@@ -1,5 +1,40 @@
 [
   {
+    "id": "d07232dd-7b85-c48b-16a0-1bb3b8fcd2b7",
+    "ts": "2026-12-29T22:18:03.544Z",
+    "ch": "influencefranco",
+    "artists": "Oxmo Puccino",
+    "title": "Léger"
+  },
+  {
+    "id": "fdcdaf3a-8990-ff16-87e8-f75b4feca2ee",
+    "ts": "2026-12-29T22:17:18.549Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Loin (2014)"
+  },
+  {
+    "id": "25adbe6b-cdff-eec2-e406-7e88e76cba24",
+    "ts": "2026-12-29T22:17:14.700Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
+    "id": "a9533e34-c08c-3a52-0b34-29c2b8c7977e",
+    "ts": "2026-12-29T22:15:14.690Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Laisse tomber les filles (1964)"
+  },
+  {
+    "id": "f3f45193-2a06-a647-1e45-7cc2eb3f850e",
+    "ts": "2026-12-29T22:15:06.770Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "56K"
+  },
+  {
     "id": "9df0fd9e-b476-87d5-e828-b6da140645b1",
     "ts": "2026-12-29T22:13:11.839Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jp Le Pad Tremblay",
     "title": "Tu Sens Bon"
-  },
-  {
-    "id": "4185c634-deb2-aa77-6ded-76e307582fd8",
-    "ts": "2026-12-29T03:15:39.519Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "0e4a0998-9372-bf32-c02e-5f8c702971bb",
-    "ts": "2026-12-29T03:15:39.325Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Brokie"
-  },
-  {
-    "id": "012d415f-1c7d-33f5-2590-227f66c9c56f",
-    "ts": "2026-12-29T03:12:38.595Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La vie a 2 (1999)"
-  },
-  {
-    "id": "ff7f2d78-fc15-195b-f0c9-aa34cfdb9225",
-    "ts": "2026-12-29T03:12:35.050Z",
-    "ch": "influencefranco",
-    "artists": "Veda",
-    "title": "Trop jeune"
-  },
-  {
-    "id": "c741bf71-7790-a0d6-a4ce-e6352e3ed29b",
-    "ts": "2026-12-29T03:11:58.032Z",
-    "ch": "lestubesfranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
   }
 ]
