@@ -1,5 +1,26 @@
 [
   {
+    "id": "e39811f9-8b57-1ca9-d59f-8427cc148970",
+    "ts": "2026-12-29T19:36:50.610Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Saison"
+  },
+  {
+    "id": "dc91bca2-b02d-9cd8-d14d-657f511a3b2e",
+    "ts": "2026-12-29T19:35:32.379Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "9d27360f-fd24-47bc-8285-ca23cba66a50",
+    "ts": "2026-12-29T19:35:11.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
     "id": "53dc4d40-3678-701d-d5e3-a878de33ba2b",
     "ts": "2026-12-29T19:34:41.651Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Camille",
     "title": "Ta douleur (2005)"
-  },
-  {
-    "id": "4964b469-1f22-7773-6b0b-0ff80ff33427",
-    "ts": "2026-12-29T00:39:53.456Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
-  },
-  {
-    "id": "8d008d23-51b0-b174-765d-64f3ca1ee5df",
-    "ts": "2026-12-29T00:38:03.074Z",
-    "ch": "influencefranco",
-    "artists": "Emmanuelle Querry",
-    "title": "Quatre coins"
-  },
-  {
-    "id": "e259a11e-25f1-9802-3478-4a7619a36579",
-    "ts": "2026-12-29T00:34:48.537Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
   }
 ]
