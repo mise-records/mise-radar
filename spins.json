@@ -1,5 +1,33 @@
 [
   {
+    "id": "b7f53aa7-d184-716b-890e-1e480007fdba",
+    "ts": "2026-12-29T00:58:34.050Z",
+    "ch": "influencefranco",
+    "artists": "Mayfly",
+    "title": "Fleurs fanees"
+  },
+  {
+    "id": "36259dc9-4e76-73f7-1b3a-5d78329e15a2",
+    "ts": "2026-12-29T00:57:41.338Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "9b5d7a14-8c0b-56d7-3fbe-45a7b480e5d1",
+    "ts": "2026-12-29T00:57:27.356Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Ma generation (1990)"
+  },
+  {
+    "id": "82539bc9-4728-161f-6e40-eeb16338bda7",
+    "ts": "2026-12-29T00:55:42.960Z",
+    "ch": "influencefranco",
+    "artists": "Cruzito et Adamo",
+    "title": "Miel"
+  },
+  {
     "id": "386fa565-fad4-e481-8309-cad55efc2a00",
     "ts": "2026-12-29T00:54:27.328Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "5c64f223-5f36-063c-052f-09234533e577",
-    "ts": "2026-12-28T06:08:58.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "a1dbb31c-0188-9e43-ba17-714f75469d07",
-    "ts": "2026-12-28T06:07:41.822Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "205ec206-1f9a-bd7d-6818-24ae311c63a4",
-    "ts": "2026-12-28T06:07:14.206Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Quelque chose"
-  },
-  {
-    "id": "79890de8-62e1-682b-d15b-df18bd6be136",
-    "ts": "2026-12-28T06:03:55.682Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
   }
 ]
