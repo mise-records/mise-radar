@@ -1,5 +1,26 @@
 [
   {
+    "id": "24de7f23-7976-5668-907c-ddf2aa878218",
+    "ts": "2026-12-29T07:23:12.131Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence St-Martin",
+    "title": "Sèche tes pleurs"
+  },
+  {
+    "id": "d1675a15-6358-0df7-d23b-5976bf1802a5",
+    "ts": "2026-12-29T07:22:41.898Z",
+    "ch": "influencefranco",
+    "artists": "Fuso",
+    "title": "C'est comme ça"
+  },
+  {
+    "id": "d2946051-c074-4e7f-7634-6cb0197a55f2",
+    "ts": "2026-12-29T07:21:55.644Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Alys en cinemascope (1980)"
+  },
+  {
     "id": "d00222db-94b0-e4a1-12af-06ca22269f4c",
     "ts": "2026-12-29T07:20:25.015Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "La bienseance (1975)"
-  },
-  {
-    "id": "fceca77c-7494-f9bd-5a56-1b649c80717b",
-    "ts": "2026-12-28T12:34:12.119Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Leopold (2000)"
-  },
-  {
-    "id": "c5b9c23e-36b4-8c61-1a1b-445e99d41912",
-    "ts": "2026-12-28T12:32:11.466Z",
-    "ch": "influencefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "649236b3-c7da-e311-e5f8-a146cb5a8e97",
-    "ts": "2026-12-28T12:31:18.856Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
   }
 ]
