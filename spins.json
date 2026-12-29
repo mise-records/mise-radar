@@ -1,5 +1,40 @@
 [
   {
+    "id": "e5602dc0-cbf6-d9bc-02f1-6c06c8aaa0a1",
+    "ts": "2026-12-29T01:14:20.501Z",
+    "ch": "influencefranco",
+    "artists": "Rick Pagano",
+    "title": "Comment t'oublier"
+  },
+  {
+    "id": "20d2dab3-e174-5c1d-f760-bad96c82a5a6",
+    "ts": "2026-12-29T01:13:30.717Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Degrandpre",
+    "title": "Bang Bang"
+  },
+  {
+    "id": "ba894acb-eeaf-dc0c-09c6-3b94baa398ff",
+    "ts": "2026-12-29T01:12:43.104Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "d81fa42b-500b-f692-c8df-c4b84fd6a4bf",
+    "ts": "2026-12-29T01:11:07.751Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle Glasow",
+    "title": "Mirage"
+  },
+  {
+    "id": "8740c12e-f423-4cbe-9f62-5799a2c53af6",
+    "ts": "2026-12-29T01:10:12.353Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
     "id": "d0d9f987-784f-1927-f482-ceb5f4966fc9",
     "ts": "2026-12-29T01:08:06.033Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roxane Bruneau",
     "title": "A ma maniere"
-  },
-  {
-    "id": "de188e33-1295-8fcd-12fb-4d76c240ac5d",
-    "ts": "2026-12-28T06:22:33.281Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Tutto Passa"
-  },
-  {
-    "id": "e045b4aa-a78e-3992-1b42-a5a314b13a01",
-    "ts": "2026-12-28T06:20:29.457Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "172c5959-8810-1fc9-98f5-354568a0edcb",
-    "ts": "2026-12-28T06:20:24.765Z",
-    "ch": "attitudefranco",
-    "artists": "La dame Ovale",
-    "title": "Solitude (Live)"
-  },
-  {
-    "id": "08cb2510-5d68-9bb2-76c8-f4251128d5de",
-    "ts": "2026-12-28T06:18:56.097Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "a455096e-73f9-438f-e4b7-34d03eb322e4",
-    "ts": "2026-12-28T06:18:24.818Z",
-    "ch": "attitudefranco",
-    "artists": "Pust",
-    "title": "La faute de la boite"
   }
 ]
