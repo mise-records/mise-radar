@@ -1,5 +1,33 @@
 [
   {
+    "id": "683976d5-4b21-eb00-69bd-b289b7c018d7",
+    "ts": "2026-12-29T17:39:35.687Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Képinski",
+    "title": "Graal"
+  },
+  {
+    "id": "42baf6fb-51cf-e576-3295-6c0d98dd1235",
+    "ts": "2026-12-29T17:39:33.497Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "45e38796-cdc7-c01b-6173-845f2585569e",
+    "ts": "2026-12-29T17:38:57.679Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "eea72456-b34e-b299-ed1b-076e2445b453",
+    "ts": "2026-12-29T17:36:42.712Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
     "id": "b59d92e9-a6ce-654f-2f59-fe2d5b3c0ec4",
     "ts": "2026-12-29T17:36:32.193Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Yannick",
     "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "e1c0ecc7-75ab-0d15-8f6a-9adef8f8b048",
-    "ts": "2026-12-28T22:37:58.164Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "Gaye"
-  },
-  {
-    "id": "5ff09c76-df49-8d34-f89c-c41f0b8d159d",
-    "ts": "2026-12-28T22:37:44.641Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "ff03c9bc-ec2a-d90a-505f-9e09b8988202",
-    "ts": "2026-12-28T22:35:47.019Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "1091c55e-acc9-b06d-c1dd-05c5718a29da",
-    "ts": "2026-12-28T22:34:51.045Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
   }
 ]
