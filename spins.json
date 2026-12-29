@@ -1,5 +1,47 @@
 [
   {
+    "id": "f8536622-440e-324a-e3a8-158615f8e24b",
+    "ts": "2026-12-29T06:39:23.049Z",
+    "ch": "attitudefranco",
+    "artists": "B.A.R.F.",
+    "title": "Mouton noir (1995)"
+  },
+  {
+    "id": "6e14c905-6bf9-cd47-ed62-95ff3c35d6bb",
+    "ts": "2026-12-29T06:39:13.333Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "e44d79be-9d42-16c3-97e7-f43a482a4912",
+    "ts": "2026-12-29T06:37:47.242Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "7297097e-d23e-a670-8335-973637a7e3e4",
+    "ts": "2026-12-29T06:36:23.561Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "9e6706e6-70c9-9753-40a5-746c25e2267e",
+    "ts": "2026-12-29T06:36:02.095Z",
+    "ch": "attitudefranco",
+    "artists": "Murmure",
+    "title": "La bataille"
+  },
+  {
+    "id": "1fd835c5-874f-fa74-82f3-d0fd068187c9",
+    "ts": "2026-12-29T06:35:14.735Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
     "id": "895b1b60-7fc1-014a-a844-b24de029a277",
     "ts": "2026-12-29T06:32:59.709Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JJJu",
     "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "e3c16101-d93d-a7d3-40ec-870d01f763f0",
-    "ts": "2026-12-28T11:48:22.795Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape Fontaine",
-    "title": "Les etrangeres"
-  },
-  {
-    "id": "d2a34d0f-a877-f8c8-ed61-0a5c4d733fcd",
-    "ts": "2026-12-28T11:47:50.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "7fd1fc5d-0fda-4316-903f-159a04d52f1c",
-    "ts": "2026-12-28T11:46:12.577Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "0d230e50-dbd2-b858-4c24-0b061e28177c",
-    "ts": "2026-12-28T11:44:41.774Z",
-    "ch": "attitudefranco",
-    "artists": "David Bujold",
-    "title": "Donne-moe aux pauvres"
-  },
-  {
-    "id": "4ae0573f-583d-6488-730c-214b69003bac",
-    "ts": "2026-12-28T11:43:19.720Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "ec3960b5-0f53-ffd4-7657-c3bf22dac339",
-    "ts": "2026-12-28T11:43:06.923Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
   }
 ]
