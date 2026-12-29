@@ -1,5 +1,26 @@
 [
   {
+    "id": "efd665ee-a727-9e93-8a9a-a2e22437c887",
+    "ts": "2026-12-29T19:56:48.441Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
+    "id": "21300326-7e38-f459-73be-0305034d4a11",
+    "ts": "2026-12-29T19:56:19.771Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "3951ef60-d1e8-c06f-bcdc-6feaeba26f3d",
+    "ts": "2026-12-29T19:56:17.878Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
     "id": "5779ed15-3fe9-78d2-097c-30b6a4041bac",
     "ts": "2026-12-29T19:53:27.238Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mitsou",
     "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "b7f53aa7-d184-716b-890e-1e480007fdba",
-    "ts": "2026-12-29T00:58:34.050Z",
-    "ch": "influencefranco",
-    "artists": "Mayfly",
-    "title": "Fleurs fanees"
-  },
-  {
-    "id": "36259dc9-4e76-73f7-1b3a-5d78329e15a2",
-    "ts": "2026-12-29T00:57:41.338Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "9b5d7a14-8c0b-56d7-3fbe-45a7b480e5d1",
-    "ts": "2026-12-29T00:57:27.356Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
   }
 ]
