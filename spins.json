@@ -1,5 +1,26 @@
 [
   {
+    "id": "fcccc175-6585-8a58-e9d1-a338adcec792",
+    "ts": "2026-12-29T10:42:17.386Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "6672b154-0e58-78bb-0f71-f4a9aa6c7e70",
+    "ts": "2026-12-29T10:41:01.602Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "211fec01-6d23-a8e7-2779-89e82b96dd38",
+    "ts": "2026-12-29T10:39:13.327Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "888f72c0-8917-3287-ced1-5f72741113fb",
     "ts": "2026-12-29T10:38:09.653Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dumas",
     "title": "J'erre (2003)"
-  },
-  {
-    "id": "9f39ef2a-2db6-3f93-649d-ddd3b3eb1896",
-    "ts": "2026-12-28T15:43:15.494Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "e790be8a-dfa7-931b-d996-3de327498c99",
-    "ts": "2026-12-28T15:42:09.146Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "5f1beed6-08d8-4d9d-6ef8-237d51407fa0",
-    "ts": "2026-12-28T15:40:49.856Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
   }
 ]
