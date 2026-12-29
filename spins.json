@@ -1,5 +1,47 @@
 [
   {
+    "id": "feb12c87-a532-1739-bcd1-bf6a2d242c55",
+    "ts": "2026-12-29T12:14:41.824Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Félix",
+    "title": "Quand tu s'ras là"
+  },
+  {
+    "id": "daf4785e-417a-3d5c-6ede-ee981cb2e22f",
+    "ts": "2026-12-29T12:13:15.302Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "d9cfe050-dd68-d4b7-7541-168a488fe03e",
+    "ts": "2026-12-29T12:13:12.061Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "da86aa74-0f5d-04ee-6106-ecf11c863981",
+    "ts": "2026-12-29T12:10:48.911Z",
+    "ch": "attitudefranco",
+    "artists": "Jano Bergeron",
+    "title": "Recherche (1986)"
+  },
+  {
+    "id": "71d6f6f1-bd28-f9b7-2200-49544d5a0995",
+    "ts": "2026-12-29T12:09:53.259Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Montréal XO"
+  },
+  {
+    "id": "32d9bc86-d342-2d8a-86a3-4163af427ba8",
+    "ts": "2026-12-29T12:09:15.302Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
     "id": "869954c1-7bf0-c4ec-9576-62474eb3b262",
     "ts": "2026-12-29T12:07:26.939Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "a4055f20-1ad1-e46d-c719-2da3d1ae8e3d",
-    "ts": "2026-12-28T17:14:51.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "d7541cd6-7f26-3db1-aae2-71670dbf7191",
-    "ts": "2026-12-28T17:13:16.853Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "c76da93e-a91b-15b0-aca1-a204c78a272f",
-    "ts": "2026-12-28T17:12:19.813Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "4172c74d-a62b-8e7d-815e-f2fa72ad5705",
-    "ts": "2026-12-28T17:11:03.610Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "NYMPHE"
-  },
-  {
-    "id": "93f28553-6d04-5ab4-9820-1d3412f3861d",
-    "ts": "2026-12-28T17:09:56.729Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Mirza (1965)"
-  },
-  {
-    "id": "b2e9ee05-feb9-3044-ae91-cd1aa6d2344c",
-    "ts": "2026-12-28T17:09:54.370Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
