@@ -1,5 +1,47 @@
 [
   {
+    "id": "c6ee813e-5f8b-7b77-8c7f-a4f8f6f19ff7",
+    "ts": "2026-12-29T01:34:21.279Z",
+    "ch": "attitudefranco",
+    "artists": "2Freres",
+    "title": "Carolane"
+  },
+  {
+    "id": "42ac1de1-21b1-875a-ea40-de40c1019548",
+    "ts": "2026-12-29T01:32:35.948Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "9823e071-1270-ca5c-61e9-63a9eb55ddcd",
+    "ts": "2026-12-29T01:32:12.841Z",
+    "ch": "influencefranco",
+    "artists": "Andee",
+    "title": "Running Wild (VF)"
+  },
+  {
+    "id": "6bc4fde7-e230-2119-caa2-e8f77aad9497",
+    "ts": "2026-12-29T01:31:15.929Z",
+    "ch": "attitudefranco",
+    "artists": "Suzie Mc Lelove",
+    "title": "Mon Big Bang"
+  },
+  {
+    "id": "efed4a0f-a7e2-e237-4a43-2b241500c3cb",
+    "ts": "2026-12-29T01:30:28.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "a5066644-ea8c-d2a9-7b9c-30f301e6b976",
+    "ts": "2026-12-29T01:30:06.152Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Fais-moi Confiance"
+  },
+  {
     "id": "270bc542-a09b-67b9-c8f5-21a01c2858cc",
     "ts": "2026-12-29T01:27:39.487Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mademoizelle Philippe",
     "title": "Rien"
-  },
-  {
-    "id": "d2ac49e1-7b9e-88da-a195-51d534fed4fb",
-    "ts": "2026-12-28T06:41:10.806Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "83ba5f8a-dce1-1ebe-7141-06e4f43b8517",
-    "ts": "2026-12-28T06:39:30.237Z",
-    "ch": "attitudefranco",
-    "artists": "Palais",
-    "title": "Las Vegas (ou rien)"
-  },
-  {
-    "id": "716fe4d0-df3d-5675-535d-d7eab8b36ac1",
-    "ts": "2026-12-28T06:37:52.004Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "dfd33d49-e8f7-73bb-939d-824bdebdb8da",
-    "ts": "2026-12-28T06:37:45.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "7ba95ed1-c6fc-4c1b-a2ae-a595708528ce",
-    "ts": "2026-12-28T06:36:01.903Z",
-    "ch": "attitudefranco",
-    "artists": "Guillaume Leclerc",
-    "title": "Neuf point cinq"
-  },
-  {
-    "id": "a07445f4-6eb2-efd0-02ad-2639b7a34cbc",
-    "ts": "2026-12-28T06:35:13.087Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
