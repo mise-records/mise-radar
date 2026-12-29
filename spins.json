@@ -1,5 +1,26 @@
 [
   {
+    "id": "48deddc4-15b4-d495-e9ce-fc6d75a1470f",
+    "ts": "2026-12-29T16:23:02.910Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Te quitter (2001)"
+  },
+  {
+    "id": "f62a6027-5d49-4a07-2ed2-dd5635b77786",
+    "ts": "2026-12-29T16:22:34.472Z",
+    "ch": "influencefranco",
+    "artists": "David Campana",
+    "title": "FOREIGN"
+  },
+  {
+    "id": "bd079bd5-93c2-319a-1c56-216c42324803",
+    "ts": "2026-12-29T16:22:01.940Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
     "id": "42682d82-a6a7-4b21-20c4-55e56ec21bf2",
     "ts": "2026-12-29T16:19:05.240Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "La Boheme (1965)"
-  },
-  {
-    "id": "ef022259-96a3-7fae-9efa-0187cd8585c7",
-    "ts": "2026-12-28T21:16:38.160Z",
-    "ch": "influencefranco",
-    "artists": "3 Heures prod, Ya Cetidon, Shreez",
-    "title": "Ronneda"
-  },
-  {
-    "id": "acb17a21-3903-24ea-7e31-16b737f36c24",
-    "ts": "2026-12-28T21:16:34.415Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "f86f4dcb-82a2-0297-9760-ff76edf2e4d4",
-    "ts": "2026-12-28T21:16:15.480Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
   }
 ]
