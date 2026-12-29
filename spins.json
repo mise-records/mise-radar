@@ -1,5 +1,33 @@
 [
   {
+    "id": "579ad4db-c7cd-fe38-5eda-76c227725012",
+    "ts": "2026-12-29T10:03:41.361Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "8aff691a-1043-94ae-b378-7619b1653e80",
+    "ts": "2026-12-29T10:01:46.724Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "cfd0f436-2adc-bd23-6dfb-5e09d37893b6",
+    "ts": "2026-12-29T10:01:40.785Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Il y a tant a faire (2016)"
+  },
+  {
+    "id": "6552737a-5f18-13ef-cf25-2b1b3f0956b9",
+    "ts": "2026-12-29T10:00:45.914Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Ma Peau"
+  },
+  {
     "id": "bf77552c-ca7c-3d43-c427-3eff4add7e56",
     "ts": "2026-12-29T09:58:53.953Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Katrine Sansregret",
     "title": "Minable"
-  },
-  {
-    "id": "766f5714-3b7b-b502-5b23-7a48d9979c07",
-    "ts": "2026-12-28T15:09:08.807Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "8ed24ef4-e376-ee13-8eef-4b120349b8ae",
-    "ts": "2026-12-28T15:07:28.340Z",
-    "ch": "influencefranco",
-    "artists": "Naomi",
-    "title": "Pas le temps de jouer"
-  },
-  {
-    "id": "d2ded36d-6a3a-2794-e302-e8c58c40f04a",
-    "ts": "2026-12-28T15:05:52.367Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
-  },
-  {
-    "id": "af542016-9be8-87ce-1454-91674b6b6a41",
-    "ts": "2026-12-28T15:04:42.948Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
   }
 ]
