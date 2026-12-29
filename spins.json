@@ -1,5 +1,26 @@
 [
   {
+    "id": "0e30c90a-bf36-46dd-ed81-07910580784b",
+    "ts": "2026-12-29T11:57:11.041Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Quoi-ce tu fais ca pour"
+  },
+  {
+    "id": "c6cfba3a-1437-8695-93fa-1986db2369d2",
+    "ts": "2026-12-29T11:56:54.500Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Vol a l'etalage"
+  },
+  {
+    "id": "d6787a79-a0b9-05ed-a2e7-f22afe8b16df",
+    "ts": "2026-12-29T11:56:39.239Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
     "id": "cdbe1059-6bba-bfd9-0f39-dcd3ad9b5778",
     "ts": "2026-12-29T11:54:26.596Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Manon Lisa",
     "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "0335e632-7bd6-91b2-ff77-283e41ac17fb",
-    "ts": "2026-12-28T16:56:46.226Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "04698966-fab6-a708-d135-c3a400469675",
-    "ts": "2026-12-28T16:56:41.275Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "32a03a2d-ba35-84a6-7a3f-2ac777af0651",
-    "ts": "2026-12-28T16:55:59.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
   }
 ]
