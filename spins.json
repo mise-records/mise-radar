@@ -1,5 +1,40 @@
 [
   {
+    "id": "4ba43908-6f3d-5e57-b78c-6e465579b68d",
+    "ts": "2026-12-29T15:04:50.672Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "e593b9be-bf26-e9ac-8d60-b332462a93f6",
+    "ts": "2026-12-29T15:04:39.834Z",
+    "ch": "attitudefranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "0af91a78-a46c-115b-17ae-576e74f3dfa9",
+    "ts": "2026-12-29T15:01:47.064Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Céleste",
+    "title": "Oublier encore"
+  },
+  {
+    "id": "8d80e638-f440-2953-0434-62e93436c175",
+    "ts": "2026-12-29T15:01:14.789Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "f944891c-2795-02f5-f2d2-c158c8855464",
+    "ts": "2026-12-29T15:01:13.610Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "1fca62d5-58ed-d01e-8b12-4fbf68a9fdb0",
     "ts": "2026-12-29T14:58:22.287Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daran Et Les Chaises",
     "title": "Dormir dehors (1994)"
-  },
-  {
-    "id": "7432a178-b18c-781e-527d-aabe12504d03",
-    "ts": "2026-12-28T20:03:39.378Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
-  },
-  {
-    "id": "c837cb0e-d3ab-e1f3-c8bb-9e8428912040",
-    "ts": "2026-12-28T20:01:56.834Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "2a08cb08-6ef4-80f2-62ef-fbbbded50664",
-    "ts": "2026-12-28T20:01:27.383Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "5d0bca2b-a505-1474-532d-1fd7f4b922e0",
-    "ts": "2026-12-28T20:00:26.884Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "8a42674a-ce87-07ba-a875-cbbf09b9f4d0",
-    "ts": "2026-12-28T19:58:05.462Z",
-    "ch": "influencefranco",
-    "artists": "Soleil Secret",
-    "title": "Saison des feux"
   }
 ]
