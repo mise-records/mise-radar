@@ -1,5 +1,54 @@
 [
   {
+    "id": "d58aa877-ad79-9119-ee6c-b8a4628eafe0",
+    "ts": "2026-12-29T14:05:07.118Z",
+    "ch": "attitudefranco",
+    "artists": "Joe Dassin",
+    "title": "Et si tu n'existais pas (1975)"
+  },
+  {
+    "id": "3b074dee-e6f7-2f05-56be-21d05279f47f",
+    "ts": "2026-12-29T14:04:52.383Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "8377634d-726b-f043-b1c3-243cb3dc6ab9",
+    "ts": "2026-12-29T14:04:26.481Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "61be7c65-3be3-149e-c843-6d233a9456c1",
+    "ts": "2026-12-29T14:02:18.994Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "aa56ab8c-73f5-60d6-75ac-1cfd7f35ecb0",
+    "ts": "2026-12-29T14:01:12.812Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "9602fdde-7f24-fcdb-d5b2-feb8a953c5cc",
+    "ts": "2026-12-29T14:00:48.989Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "3a115123-286a-6525-bde7-ec3e70c80b7e",
+    "ts": "2026-12-29T14:00:16.805Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
     "id": "597f1261-4028-e41b-57ab-36d11165ff04",
     "ts": "2026-12-29T13:58:26.134Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Desireless",
     "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "c0b44397-ac18-f537-de00-c3845ed74d20",
-    "ts": "2026-12-28T19:06:11.734Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "e02ebe50-003d-5f08-839a-ea4e56d1ed65",
-    "ts": "2026-12-28T19:04:27.618Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "5a9cc4a6-13ce-7014-1790-b889e241cbc2",
-    "ts": "2026-12-28T19:03:54.630Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Je voudrais voir New York (1987)"
-  },
-  {
-    "id": "50916204-e195-4fa6-4830-d68428622302",
-    "ts": "2026-12-28T19:03:24.908Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "3e8ca2c3-5a69-9af2-8ec7-4fe8451cb951",
-    "ts": "2026-12-28T19:01:11.855Z",
-    "ch": "attitudefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "On s'haïssait pas"
-  },
-  {
-    "id": "6167e485-7e42-4a5b-0b33-cf5f67d4e637",
-    "ts": "2026-12-28T19:00:44.951Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "705ac511-2095-b8ca-aef9-395a5b2165e2",
-    "ts": "2026-12-28T18:58:41.449Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
   }
 ]
