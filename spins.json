@@ -1,5 +1,33 @@
 [
   {
+    "id": "ee182a12-b75e-824b-0ee8-2924a2ae5aed",
+    "ts": "2026-12-29T02:28:16.705Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "b5a24c58-8deb-b687-9243-e969518c0381",
+    "ts": "2026-12-29T02:27:00.470Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
+    "id": "a643bc63-4d32-bb93-6834-59b9babebefa",
+    "ts": "2026-12-29T02:26:18.525Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "43cf9f62-3dd8-1d1e-24f1-98b6cba67bb7",
+    "ts": "2026-12-29T02:25:54.903Z",
+    "ch": "influencefranco",
+    "artists": "Statzz",
+    "title": "Makeup"
+  },
+  {
     "id": "89ddda01-4c12-12c3-a797-1e52c7d727a2",
     "ts": "2026-12-29T02:22:52.793Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Simon Boudreau",
     "title": "Fleur bleue (2014)"
-  },
-  {
-    "id": "b46de058-61de-3716-f79d-9749d29d9f20",
-    "ts": "2026-12-28T07:35:52.428Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "2ace9369-f241-790e-b5f6-1a54f41753a5",
-    "ts": "2026-12-28T07:35:12.807Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "54fd03d5-4335-8924-e0aa-eb9b2d4b0388",
-    "ts": "2026-12-28T07:33:55.009Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "784b6a9b-266e-bc5e-bfb1-c218cc8bdc67",
-    "ts": "2026-12-28T07:31:46.070Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
   }
 ]
