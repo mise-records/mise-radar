@@ -1,5 +1,33 @@
 [
   {
+    "id": "b2c471ba-64a4-3d98-b565-e4e50297457f",
+    "ts": "2026-12-29T15:43:47.396Z",
+    "ch": "influencefranco",
+    "artists": "Rowjay",
+    "title": "Kung Fu Margiela 2"
+  },
+  {
+    "id": "34674f60-138b-cacf-8407-c2d0a798fc0b",
+    "ts": "2026-12-29T15:42:41.562Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "S'il fallait (1995)"
+  },
+  {
+    "id": "8ea2d75a-de1b-a768-3d40-d8b42cdb1be6",
+    "ts": "2026-12-29T15:41:18.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Dan Bigras",
+    "title": "Tue-Moi (1992)"
+  },
+  {
+    "id": "d2addb3e-5e26-60da-1e9c-de0c60b4e68e",
+    "ts": "2026-12-29T15:41:08.025Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine Marin, Komedza & Ryan Payne",
+    "title": "Elegie"
+  },
+  {
     "id": "2c67738c-02bf-81e0-b292-3d7983a4bc9b",
     "ts": "2026-12-29T15:38:59.811Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Soeurs Boulay",
     "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "bb35beac-9908-6fd7-56ea-698363e98a06",
-    "ts": "2026-12-28T20:40:55.835Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "f883a449-2e54-e8ad-e912-d14896cf6da3",
-    "ts": "2026-12-28T20:40:15.397Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "1641b707-880f-b3c1-657d-6428c3a14c93",
-    "ts": "2026-12-28T20:38:23.951Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "914fdadc-1286-cb34-994b-fa78f59b76fa",
-    "ts": "2026-12-28T20:37:55.981Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Ballade à Toronto (2002)"
   }
 ]
