@@ -1,5 +1,26 @@
 [
   {
+    "id": "122b069b-0e48-340d-35dc-c0cba879bf38",
+    "ts": "2026-12-29T08:27:01.875Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "26a6abae-b7c8-e717-d40c-15edee23874c",
+    "ts": "2026-12-29T08:26:42.370Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "40156077-298a-caf0-419a-b3dd4777e9bd",
+    "ts": "2026-12-29T08:25:23.940Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Danse (2014)"
+  },
+  {
     "id": "b681407e-da4e-eb19-2244-ce812a448a08",
     "ts": "2026-12-29T08:23:28.476Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luce Dufault",
     "title": "Soir de scotch (1996)"
-  },
-  {
-    "id": "42f42f57-6258-7afd-41bf-9d62b31f1f55",
-    "ts": "2026-12-28T13:31:52.041Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "c1ef9367-6413-9111-8342-82591ed53993",
-    "ts": "2026-12-28T13:31:24.701Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "J'en sais rien"
-  },
-  {
-    "id": "cb4ae7b3-9d40-770c-548d-39f4c468ffe2",
-    "ts": "2026-12-28T13:29:39.922Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
   }
 ]
