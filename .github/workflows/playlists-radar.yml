@@ -15,7 +15,9 @@ jobs:
   poll:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: poll
         run: |
           python3 - <<'PY'
@@ -26,7 +28,7 @@ jobs:
               s = unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode()
               return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
           def get(u):
-              return subprocess.run(['curl', '-sfL', '-m', '40', '-A', UA, u], capture_output=True, text=True, check=True).stdout
+              return subprocess.run(['curl', '-sfL', '--retry', '3', '--retry-delay', '10', '--retry-all-errors', '-m', '40', '-A', UA, u], capture_output=True, text=True, check=True).stdout
           watch = json.load(open('watch.json'))
           state = json.load(open('playlists-state.json')) if os.path.exists('playlists-state.json') else {}
           ns = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []

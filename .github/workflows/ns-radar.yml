@@ -12,7 +12,9 @@ jobs:
   poll:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: poll
         run: |
           set -e
@@ -102,20 +104,29 @@ jobs:
               e["id"] = re.sub(r"-\d+$", "", e["id"]) + "-" + hashlib.md5(norm(e["artists"] + "|" + e["title"]).encode()).hexdigest()[:8]
           if not out:
               print('aucune piece extraite'); sys.exit(1)
+          json.dump(out, open('ns-new.json', 'w'), ensure_ascii=False)
+          print(len(out), 'pieces extraites')
+          PY
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          # Fusion refaite sur la derniere version de main a chaque essai : plus de conflit de rebase
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, os
+          out = json.load(open('ns-new.json'))
           old = json.load(open('nouveaux-sons.json')) if os.path.exists('nouveaux-sons.json') else []
           m = {x['id']: x for x in old + out}
           res = sorted(m.values(), key=lambda x: x['ts'], reverse=True)[:3000]
           json.dump(res, open('nouveaux-sons.json', 'w'), ensure_ascii=False)
-          print(len(out), 'pieces,', len(res), 'total')
+          print(len(res), 'total')
           PY
-          git config user.name radar
-          git config user.email radar@users.noreply.github.com
-          git add nouveaux-sons.json
-          if ! git diff --cached --quiet; then
+            git add nouveaux-sons.json
+            git diff --cached --quiet && exit 0
             git commit -q -m ns
-            for i in 1 2 3 4; do
-              git pull --rebase -q && git push -q && break
-              [ $i = 4 ] && echo 'push echoue apres 4 essais' && exit 1
-              sleep $((i*5))
-            done
-          fi
+            git push -q && exit 0
+            sleep $((i*5))
+          done
+          echo 'push echoue apres 5 essais'
+          exit 1

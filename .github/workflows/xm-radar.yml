@@ -12,25 +12,30 @@ jobs:
   poll:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main
       - name: poll
         run: |
           set -e
           curl -sf --retry 4 --retry-delay 5 --retry-all-errors -m 30 -A 'MISE-Records-Radar/1.0 (thierry@miserecords.ca)' https://xmplaylist.com/api/feed -o f.json || { echo 'feed xmplaylist indisponible: passage saute'; exit 0; }
           jq -e '.results|type=="array"' f.json >/dev/null || { echo 'feed illisible: passage saute'; exit 0; }
-          [ -f spins.json ] || echo '[]' > spins.json
           jq -c --arg re '^(influencefranco|attitudefranco|lestubesfranco)$' --arg sep ', ' '[.results[] | select(.channelId | test($re)) | {id: .id, ts: .timestamp, ch: .channelId, artists: (.track.artists | join($sep)), title: .track.title}]' f.json > n.json
-          jq -s '(.[0] + .[1]) | unique_by(.id) | sort_by(.ts) | reverse | .[0:1000]' n.json spins.json > m.json
-          mv m.json spins.json
-          rm -f n.json f.json
+          rm -f f.json
           git config user.name radar
           git config user.email radar@users.noreply.github.com
-          git add spins.json
-          if ! git diff --cached --quiet; then
+          # Fusion refaite sur la derniere version de main a chaque essai : plus de conflit de rebase
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            [ -f spins.json ] || echo '[]' > spins.json
+            jq -s '(.[0] + .[1]) | unique_by(.id) | sort_by(.ts) | reverse | .[0:1000]' n.json spins.json > m.json
+            mv m.json spins.json
+            git add spins.json
+            git diff --cached --quiet && exit 0
             git commit -q -m spins
-            for i in 1 2 3 4; do
-              git pull --rebase -q && git push -q && break
-              [ $i = 4 ] && echo 'push echoue apres 4 essais' && exit 1
-              sleep $((i*5))
-            done
-          fi
+            git push -q && exit 0
+            sleep $((i*5))
+          done
+          echo 'push echoue apres 5 essais'
+          exit 1
