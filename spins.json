@@ -1,5 +1,33 @@
 [
   {
+    "id": "bb0febe4-4af8-d489-92e5-809caa5c49a1",
+    "ts": "2026-12-29T18:14:00.086Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
+    "id": "15a81beb-5cd8-c0ff-dd1a-a4f2f9de3054",
+    "ts": "2026-12-29T18:11:50.258Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "7f95429f-9298-7d7f-aa67-f2268951d24f",
+    "ts": "2026-12-29T18:11:39.092Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "dda9f54c-5fd6-dee1-1aa9-51a414402baf",
+    "ts": "2026-12-29T18:09:33.648Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "cd8c779a-7875-61c6-d854-f90a2cb0b4a8",
     "ts": "2026-12-29T18:08:24.475Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lou-adriane Cassidy",
     "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "23be2802-c965-e29f-cbf0-a028f6b031b8",
-    "ts": "2026-12-28T23:12:06.942Z",
-    "ch": "attitudefranco",
-    "artists": "Noé Talbot",
-    "title": "Signe vital (feat. Vanille)"
-  },
-  {
-    "id": "962be4d5-0017-5b13-7ad0-3abb2d114a52",
-    "ts": "2026-12-28T23:10:20.742Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "06cfb402-bb8f-ec31-cfd7-7e0ef8fb0a61",
-    "ts": "2026-12-28T23:08:57.148Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Angela (1988)"
-  },
-  {
-    "id": "3a5e0144-448e-8fca-55c8-deed5bc3069a",
-    "ts": "2026-12-28T23:08:21.181Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
   }
 ]
