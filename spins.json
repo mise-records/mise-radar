@@ -1,5 +1,26 @@
 [
   {
+    "id": "b1c946b4-e2db-f748-dd0d-7168e359a128",
+    "ts": "2026-12-29T11:08:23.658Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "4789e4bd-5ee2-911e-969e-17c96aa55ace",
+    "ts": "2026-12-29T11:07:28.311Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "d77770c7-4daa-a22c-ddd5-2f4a5527332d",
+    "ts": "2026-12-29T11:06:59.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Claude",
+    "title": "C'est notre fete aujourd'hui"
+  },
+  {
     "id": "312df943-6634-d40b-b96c-e0f500617576",
     "ts": "2026-12-29T11:04:06.828Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Tom Leger",
     "title": "Toujours mieux"
-  },
-  {
-    "id": "da25bbf6-d262-3938-cbc2-a1a76f3c5ecc",
-    "ts": "2026-12-28T16:08:59.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "73033b7e-9f76-9aae-2f17-05df19fa193d",
-    "ts": "2026-12-28T16:07:27.122Z",
-    "ch": "influencefranco",
-    "artists": "JORDANN",
-    "title": "Dehors"
-  },
-  {
-    "id": "d4064b48-b52d-2664-296d-8e36d157ac49",
-    "ts": "2026-12-28T16:05:57.196Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Junkie de toi (2005)"
   }
 ]
