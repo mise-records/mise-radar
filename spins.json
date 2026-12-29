@@ -1,5 +1,47 @@
 [
   {
+    "id": "2a9deffb-fd55-c2b5-92e5-d099d6b3c6cc",
+    "ts": "2026-12-29T08:54:57.650Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Aujourd'hui je dis bonjour a la vie (1974)"
+  },
+  {
+    "id": "1db832e6-6e18-be6e-9f5b-cd9b38e9e3af",
+    "ts": "2026-12-29T08:54:51.865Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Roy",
+    "title": "Âmes soeurs"
+  },
+  {
+    "id": "8a8e8fae-4d8c-2fca-1a23-8860272f2a51",
+    "ts": "2026-12-29T08:53:35.208Z",
+    "ch": "attitudefranco",
+    "artists": "Keith Kouna",
+    "title": "Oublie ça (2008)"
+  },
+  {
+    "id": "6332f2bf-3561-f7ca-52c1-356054ebe9e2",
+    "ts": "2026-12-29T08:51:35.252Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
+    "id": "d6dcd5ce-3b38-2df5-9579-7757c4b71b9f",
+    "ts": "2026-12-29T08:50:56.490Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "c3997496-0029-7ae1-7c2b-9c740e7ffebe",
+    "ts": "2026-12-29T08:50:28.164Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Dagenais",
+    "title": "Avant que le fleuve nous avale"
+  },
+  {
     "id": "b39c7463-dd81-0274-3c5e-115f27494a51",
     "ts": "2026-12-29T08:48:03.670Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Jay",
     "title": "SCOTT"
-  },
-  {
-    "id": "a7cbd372-fee5-cc16-6d73-64628bf36877",
-    "ts": "2026-12-28T13:59:30.053Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "9caa9df7-14b4-c9bc-a525-33d8bc79d196",
-    "ts": "2026-12-28T13:58:51.889Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "0a4456cc-f39b-0a11-bce8-2f9ca54c14c4",
-    "ts": "2026-12-28T13:57:59.629Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "e627fad4-3e0a-364a-ff71-a96f2146c6a2",
-    "ts": "2026-12-28T13:56:42.226Z",
-    "ch": "attitudefranco",
-    "artists": "Joseph Edgar",
-    "title": "Hang On (Rester la) Radio Edit"
-  },
-  {
-    "id": "6a53d934-5cd3-5282-41e3-5e530231861d",
-    "ts": "2026-12-28T13:56:26.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "a3735215-5e01-07b6-a058-121843e093d6",
-    "ts": "2026-12-28T13:54:22.427Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Camion de Fruits"
   }
 ]
