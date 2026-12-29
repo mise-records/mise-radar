@@ -1,5 +1,54 @@
 [
   {
+    "id": "0dea1ffe-a9f7-5768-4052-2bdc55fd40e6",
+    "ts": "2026-12-29T02:14:30.040Z",
+    "ch": "influencefranco",
+    "artists": "Renzo Rivolta",
+    "title": "Vice"
+  },
+  {
+    "id": "faa91a64-e831-2b86-b495-64a88621079c",
+    "ts": "2026-12-29T02:13:52.185Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Entre partout et nulle part (2009)"
+  },
+  {
+    "id": "d9f1615d-d48a-82e7-cbec-42a66fb6f5cd",
+    "ts": "2026-12-29T02:12:33.242Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Bien Avec Toi (2010)"
+  },
+  {
+    "id": "ec9ede5a-58e6-4e0d-0f03-a0ec76755d32",
+    "ts": "2026-12-29T02:12:08.957Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "1a2a3996-970d-1785-046c-c03105147def",
+    "ts": "2026-12-29T02:09:52.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "a25db7b9-f12c-d395-143d-da6b2d597437",
+    "ts": "2026-12-29T02:09:49.360Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
+    "id": "a82547f7-a1e9-f9b5-7873-3a40f7927206",
+    "ts": "2026-12-29T02:09:42.394Z",
+    "ch": "influencefranco",
+    "artists": "Blynk",
+    "title": "Sans voix"
+  },
+  {
     "id": "7a16e209-c435-d205-2807-f05e16dd3a33",
     "ts": "2026-12-29T02:07:12.247Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Michel Pagliaro",
     "title": "Les bombes (1988)"
-  },
-  {
-    "id": "dcd3c64e-f698-c7c7-d3e4-e1e3208875d5",
-    "ts": "2026-12-28T07:22:39.205Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "f983be90-2c5f-3436-55f8-d1a6cdc621c1",
-    "ts": "2026-12-28T07:22:00.524Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Souffle Sur Moi"
-  },
-  {
-    "id": "17f4f3a9-2253-bc6f-5d00-0976c8fb90c3",
-    "ts": "2026-12-28T07:20:25.651Z",
-    "ch": "attitudefranco",
-    "artists": "WD-40",
-    "title": "La foret"
-  },
-  {
-    "id": "d5611404-7eec-521b-0d74-19b0d9ce32ba",
-    "ts": "2026-12-28T07:19:08.938Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "4fb1073d-daf4-c374-a2e3-102267ff21d5",
-    "ts": "2026-12-28T07:18:59.442Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Lapointe",
-    "title": "Les menteries (1980)"
-  },
-  {
-    "id": "3bacf7e1-554b-f4bc-1bd9-23e916ac984e",
-    "ts": "2026-12-28T07:16:30.435Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Le Monde Est Fou"
-  },
-  {
-    "id": "69abcce2-8a6a-5095-75ea-6dabb5310d6f",
-    "ts": "2026-12-28T07:16:28.511Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "Presque Rien MMXXV"
   }
 ]
