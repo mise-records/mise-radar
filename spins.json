@@ -1,5 +1,26 @@
 [
   {
+    "id": "aab20461-1870-0263-925f-cb4215b0f996",
+    "ts": "2026-12-29T10:13:18.822Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "7750f14d-1ad6-976d-75c8-3649d87d52d5",
+    "ts": "2026-12-29T10:12:14.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "4910fda9-0bb1-8e6e-b01e-9cca75af1401",
+    "ts": "2026-12-29T10:10:46.035Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "3 accords"
+  },
+  {
     "id": "5c95a02f-5038-e8f4-2456-f4264f37f9a3",
     "ts": "2026-12-29T10:09:00.070Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vulgaires Machins",
     "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "86c7b082-6b57-73c6-3a24-71941320da06",
-    "ts": "2026-12-28T15:17:18.455Z",
-    "ch": "influencefranco",
-    "artists": "Narcisse",
-    "title": "Icare"
-  },
-  {
-    "id": "103b3382-a7b8-3eec-d4e8-8e26fac7daa3",
-    "ts": "2026-12-28T15:14:46.973Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "5aa97439-173a-f0a4-8420-71d97e5281f2",
-    "ts": "2026-12-28T15:14:18.160Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Oublie-moi (Carry On) (2015)"
   }
 ]
