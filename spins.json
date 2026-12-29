@@ -1,5 +1,47 @@
 [
   {
+    "id": "a05e7008-277a-5591-d467-5de3496454a3",
+    "ts": "2026-12-29T20:15:10.236Z",
+    "ch": "attitudefranco",
+    "artists": "Mykalle",
+    "title": "Lacrimosa (Mozart's Requiem)"
+  },
+  {
+    "id": "de604750-7a3a-5545-ecdd-b9b0ce5dab8c",
+    "ts": "2026-12-29T20:13:47.085Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
+    "id": "78ad43d9-ef80-6e9e-7e35-0e6ae4722ae8",
+    "ts": "2026-12-29T20:13:20.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "aca141a5-430d-f685-bdc4-20be6e563678",
+    "ts": "2026-12-29T20:11:51.729Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "8e6bd2cb-6509-6406-0445-4c124170838f",
+    "ts": "2026-12-29T20:11:00.870Z",
+    "ch": "influencefranco",
+    "artists": "Redge Olibrice & Allen B.",
+    "title": "Nos mondes se rejoignent"
+  },
+  {
+    "id": "8f0c45d5-acb7-8e69-3b3a-0dc1d5b381db",
+    "ts": "2026-12-29T20:09:56.585Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
     "id": "264b84c3-f6c6-b6f9-ea3b-a892e80ced7f",
     "ts": "2026-12-29T20:07:31.443Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille",
     "title": "Parce qu'on vient de loin (2002)"
-  },
-  {
-    "id": "52e150fe-39f0-d5c9-e0fa-e369701c4faa",
-    "ts": "2026-12-29T01:16:52.110Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "87b02101-0bad-d14f-1446-cb516f43267c",
-    "ts": "2026-12-29T01:16:01.309Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "e5602dc0-cbf6-d9bc-02f1-6c06c8aaa0a1",
-    "ts": "2026-12-29T01:14:20.501Z",
-    "ch": "influencefranco",
-    "artists": "Rick Pagano",
-    "title": "Comment t'oublier"
-  },
-  {
-    "id": "20d2dab3-e174-5c1d-f760-bad96c82a5a6",
-    "ts": "2026-12-29T01:13:30.717Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Degrandpre",
-    "title": "Bang Bang"
-  },
-  {
-    "id": "ba894acb-eeaf-dc0c-09c6-3b94baa398ff",
-    "ts": "2026-12-29T01:12:43.104Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
-  },
-  {
-    "id": "d81fa42b-500b-f692-c8df-c4b84fd6a4bf",
-    "ts": "2026-12-29T01:11:07.751Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle Glasow",
-    "title": "Mirage"
   }
 ]
