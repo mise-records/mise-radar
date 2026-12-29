@@ -1,5 +1,26 @@
 [
   {
+    "id": "d8773e29-dcfc-af59-962b-3e95649be2ee",
+    "ts": "2026-12-29T18:38:19.024Z",
+    "ch": "attitudefranco",
+    "artists": "Perséide",
+    "title": "Amsterdam"
+  },
+  {
+    "id": "b588b631-e8ab-06fd-72a6-87c7a880d189",
+    "ts": "2026-12-29T18:36:47.941Z",
+    "ch": "influencefranco",
+    "artists": "La Bronze",
+    "title": "L'amour enterre vivant"
+  },
+  {
+    "id": "a20e93e4-bd56-6c5e-9d4b-3dfc2c2877b6",
+    "ts": "2026-12-29T18:36:45.839Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
     "id": "4c85192e-d37e-701e-7ded-95dae1663afb",
     "ts": "2026-12-29T18:34:34.667Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "b5af4716-4784-4117-8f73-50fd72a761ed",
-    "ts": "2026-12-28T23:35:57.764Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Le grand rendez-vous"
-  },
-  {
-    "id": "79307e94-04bc-a0f4-20fd-764ac9eeaee6",
-    "ts": "2026-12-28T23:35:50.456Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure"
-  },
-  {
-    "id": "03435fbe-e1e7-ed3b-50fd-a5a93673fcaf",
-    "ts": "2026-12-28T23:34:40.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
   }
 ]
