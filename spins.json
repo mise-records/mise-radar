@@ -1,5 +1,40 @@
 [
   {
+    "id": "d9b17afe-1e5f-cbfa-19ed-bf9587820aa6",
+    "ts": "2026-12-29T14:19:18.240Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "Friday Night"
+  },
+  {
+    "id": "bdb43cbe-63cb-0e57-371f-b6012defeca2",
+    "ts": "2026-12-29T14:19:13.533Z",
+    "ch": "attitudefranco",
+    "artists": "Jeanne Côté",
+    "title": "Mousse mémoire"
+  },
+  {
+    "id": "d1853f6c-8779-9127-c605-e054e3ee496e",
+    "ts": "2026-12-29T14:19:07.679Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Les pleins (1982("
+  },
+  {
+    "id": "dc910958-4f80-7702-e31c-bb0cc431433a",
+    "ts": "2026-12-29T14:16:24.617Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
+    "id": "efc671f7-97bd-d89c-fda5-f53de90e05d4",
+    "ts": "2026-12-29T14:15:58.969Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
     "id": "0ca52ae7-64f2-4d26-5696-8eb55e02e977",
     "ts": "2026-12-29T14:15:17.431Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Peine perdue"
-  },
-  {
-    "id": "c1a0225b-4155-85a0-b96d-f1046f1cf67e",
-    "ts": "2026-12-28T19:19:28.986Z",
-    "ch": "attitudefranco",
-    "artists": "La Fonte",
-    "title": "Laissez-moi dormir"
-  },
-  {
-    "id": "708189be-fd32-a613-e391-7ab4908063d6",
-    "ts": "2026-12-28T19:19:08.973Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "3fffa0db-2fd5-6c2a-94f5-e2309471d6ec",
-    "ts": "2026-12-28T19:18:40.517Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "c30bb8b8-10ba-43a8-8b6f-455f92b3befb",
-    "ts": "2026-12-28T19:15:37.572Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
-  },
-  {
-    "id": "f3ab3082-2caa-d92a-8b14-d2c6c2422505",
-    "ts": "2026-12-28T19:15:27.323Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
   }
 ]
