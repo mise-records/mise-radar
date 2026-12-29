@@ -1,5 +1,47 @@
 [
   {
+    "id": "7f0363fb-2909-4012-55a2-fd2d408796e6",
+    "ts": "2026-12-29T15:49:26.780Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Jamais trop tard (avec Lou Doillon)"
+  },
+  {
+    "id": "af17c222-4e69-dd17-7810-53fdc3ca1829",
+    "ts": "2026-12-29T15:49:01.906Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "1b3fbba6-20e7-508a-17ef-2d5695309a1c",
+    "ts": "2026-12-29T15:48:34.068Z",
+    "ch": "lestubesfranco",
+    "artists": "Jimmy Hunt",
+    "title": "Everything crash"
+  },
+  {
+    "id": "c73729cd-6959-22fa-a2f9-5b00d287c2f0",
+    "ts": "2026-12-29T15:46:06.714Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "41cc6420-01c6-e941-1f9c-300ebca94c78",
+    "ts": "2026-12-29T15:45:30.698Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "a095fedc-390e-c731-6924-957608336262",
+    "ts": "2026-12-29T15:44:51.941Z",
+    "ch": "lestubesfranco",
+    "artists": "Andreanne A. Malette",
+    "title": "Fou (2017)"
+  },
+  {
     "id": "b2c471ba-64a4-3d98-b565-e4e50297457f",
     "ts": "2026-12-29T15:43:47.396Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
     "title": "Crepusculia"
-  },
-  {
-    "id": "f274a7ef-01a7-eba2-c26f-f7652efedf81",
-    "ts": "2026-12-28T20:48:39.188Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "733b6b92-3f2e-4550-3754-a57c67e37e9b",
-    "ts": "2026-12-28T20:47:00.774Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "45fa4ced-7e0d-b7d9-d3d3-14692d80aff3",
-    "ts": "2026-12-28T20:46:01.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "ed355f79-4923-6f01-1cd3-f527382298ab",
-    "ts": "2026-12-28T20:44:39.298Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Merci Ben!"
-  },
-  {
-    "id": "6a979163-bfa9-6424-81b1-8b873dfaaa23",
-    "ts": "2026-12-28T20:43:51.405Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "31375f2e-deea-a51a-85bb-370a53c0a6ab",
-    "ts": "2026-12-28T20:42:06.983Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Fais-moi un show de... (2015)"
   }
 ]
