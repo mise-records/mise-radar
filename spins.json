@@ -1,5 +1,33 @@
 [
   {
+    "id": "958ed443-c71a-906b-e20f-4bd708f881e6",
+    "ts": "2026-12-29T09:28:39.580Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Autoportrait"
+  },
+  {
+    "id": "ff007145-d724-f09d-5c75-b6560df25477",
+    "ts": "2026-12-29T09:28:05.252Z",
+    "ch": "attitudefranco",
+    "artists": "Melanie Venditti",
+    "title": "On se demande"
+  },
+  {
+    "id": "6ebfa789-2c7b-6428-b772-b12fe060a7a4",
+    "ts": "2026-12-29T09:26:26.222Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "5214330c-18e1-3669-b6b9-8a8cd7acfb6f",
+    "ts": "2026-12-29T09:25:20.803Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "188a9f14-4d3a-a0de-decb-6e64d825c743",
     "ts": "2026-12-29T09:24:04.099Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Che_nous, D-Track & KNLO",
     "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "e2cdbfa0-e577-4bb1-0bda-fa05578ef7ed",
-    "ts": "2026-12-28T14:28:59.878Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "9c7b448e-f9a8-48b4-27e2-407d1815d0ee",
-    "ts": "2026-12-28T14:28:29.650Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "Le bruit des origines (1997)"
-  },
-  {
-    "id": "11019b1d-5926-65ed-c545-ddf3dfd4db57",
-    "ts": "2026-12-28T14:26:24.206Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "87f326e6-4b35-169e-3c00-b1cfd5a717c0",
-    "ts": "2026-12-28T14:26:23.797Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Douce resistance"
   }
 ]
