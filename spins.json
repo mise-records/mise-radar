@@ -1,5 +1,33 @@
 [
   {
+    "id": "597f1261-4028-e41b-57ab-36d11165ff04",
+    "ts": "2026-12-29T13:58:26.134Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Léo (rentre à la maison)"
+  },
+  {
+    "id": "8f8d6de5-b8d7-b501-418b-35d2602cdf30",
+    "ts": "2026-12-29T13:56:50.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "ff9dad05-9cfe-0a61-6593-1eacc9317448",
+    "ts": "2026-12-29T13:56:33.033Z",
+    "ch": "influencefranco",
+    "artists": "Bel and Quinn",
+    "title": "Hommage"
+  },
+  {
+    "id": "684e1576-f549-9663-1b76-c68529633dbc",
+    "ts": "2026-12-29T13:55:54.808Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "PLEURE BÉBÉ PLEURE"
+  },
+  {
     "id": "84dfc734-628d-b4b2-549b-c70639e98ecb",
     "ts": "2026-12-29T13:54:12.106Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Robert Charlebois",
     "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "3703a421-8e45-eb8f-93a4-5907cbe6a89a",
-    "ts": "2026-12-28T18:58:14.609Z",
-    "ch": "attitudefranco",
-    "artists": "Allô Fantôme",
-    "title": "Toune d'été"
-  },
-  {
-    "id": "b6fd2bc2-749e-cf6e-77d4-4f1c4177d1f4",
-    "ts": "2026-12-28T18:57:53.575Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "22243c62-0127-857a-80b9-ecf7ac4fd53f",
-    "ts": "2026-12-28T18:55:11.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
-  },
-  {
-    "id": "f9a5a96b-94d2-5144-5cc0-6381f842bc63",
-    "ts": "2026-12-28T18:54:52.370Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
   }
 ]
