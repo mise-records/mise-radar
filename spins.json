@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8276f81-b880-3138-ab36-49ece45b4bc4",
+    "ts": "2026-12-29T12:32:35.864Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Body"
+  },
+  {
+    "id": "a4042a48-cbbb-0ee6-e78c-5c2fc6de8355",
+    "ts": "2026-12-29T12:31:47.419Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Denise Pelletier",
+    "title": "Tous les cris, les S.O.S (1987)"
+  },
+  {
+    "id": "04db0687-dfbb-d868-e6f9-5ccde47d7c63",
+    "ts": "2026-12-29T12:31:29.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "d9d9cebc-bd20-f970-95e3-f701879654ea",
+    "ts": "2026-12-29T12:29:55.667Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
     "id": "c06bec97-4afe-5cf3-e066-d2c8a93dbce1",
     "ts": "2026-12-29T12:28:36.035Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Hurch",
     "title": "Balloon"
-  },
-  {
-    "id": "5b4ea920-7355-22bd-641c-d388da37904e",
-    "ts": "2026-12-28T17:33:25.374Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "98015aa8-d4cf-7b72-10d7-70cc73ecad87",
-    "ts": "2026-12-28T17:31:45.509Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "f7b980f7-4759-26b6-1d15-a5cd9bf4d97b",
-    "ts": "2026-12-28T17:30:51.366Z",
-    "ch": "attitudefranco",
-    "artists": "Olivier Bergeron & Rick Pagano",
-    "title": "Avant de partir"
-  },
-  {
-    "id": "281e69f4-9d82-febc-7399-600672cb744d",
-    "ts": "2026-12-28T17:30:51.291Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
   }
 ]
