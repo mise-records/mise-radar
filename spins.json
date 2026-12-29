@@ -1,5 +1,40 @@
 [
   {
+    "id": "1d0aabb4-e6d7-0a8b-ea3a-8ff5bbb23f60",
+    "ts": "2026-12-29T16:28:29.203Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "1a25e69d-3fed-9c69-0aa5-53c9ede97165",
+    "ts": "2026-12-29T16:28:22.408Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Niquay",
+    "title": "Nicto Kicko"
+  },
+  {
+    "id": "1fd41bed-b9c7-5520-8a1f-9402f54c14fb",
+    "ts": "2026-12-29T16:27:07.361Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "9f6b1fa8-71df-f8fd-f278-72db50b839e8",
+    "ts": "2026-12-29T16:26:16.913Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "c2cba1dc-bf77-8726-3720-8d611cc69276",
+    "ts": "2026-12-29T16:25:32.452Z",
+    "ch": "attitudefranco",
+    "artists": "Sakay Ottawa",
+    "title": "Mitcetwaw"
+  },
+  {
     "id": "48deddc4-15b4-d495-e9ce-fc6d75a1470f",
     "ts": "2026-12-29T16:23:02.910Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Corridor (1993)"
-  },
-  {
-    "id": "4073f9a5-ebc9-fbc1-4087-db6a41e45979",
-    "ts": "2026-12-28T21:23:47.190Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "91b3cda8-df7b-effa-9384-e9945a30273a",
-    "ts": "2026-12-28T21:23:14.175Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "c73abf6a-ea86-6740-9530-c93ddb4d74a9",
-    "ts": "2026-12-28T21:20:45.406Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "d41d4db0-05cc-8d0d-ac4d-422e25bf0e9a",
-    "ts": "2026-12-28T21:20:22.559Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "23dd88f2-358b-cef0-3d76-0b62f224384b",
-    "ts": "2026-12-28T21:20:00.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
   }
 ]
