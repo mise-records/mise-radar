@@ -1,5 +1,26 @@
 [
   {
+    "id": "74228aba-af27-cf33-9e5f-84c971243059",
+    "ts": "2026-12-29T06:22:10.710Z",
+    "ch": "influencefranco",
+    "artists": "Vendou & Meghan Oak",
+    "title": "Rien ne sert de mourir"
+  },
+  {
+    "id": "b0f3a314-ddb5-a5a6-e63c-68c3752e407b",
+    "ts": "2026-12-29T06:22:01.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Tiens-moi mon coeur"
+  },
+  {
+    "id": "444d0645-36a6-4615-f3a8-e51e9ceee87b",
+    "ts": "2026-12-29T06:21:51.266Z",
+    "ch": "attitudefranco",
+    "artists": "La Quête",
+    "title": "Dans ton piège"
+  },
+  {
     "id": "9e50cc0a-b1d0-12a6-15d0-55e2da7a7b9a",
     "ts": "2026-12-29T06:19:30.966Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cœur de pirate",
     "title": "Laisse-moi pleurer (r.e)"
-  },
-  {
-    "id": "c6cf46f3-5ac7-07ad-9fac-bea2a7ccf872",
-    "ts": "2026-12-28T11:33:18.980Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "65eb303b-1b59-ba63-02c5-6f9737ace111",
-    "ts": "2026-12-28T11:31:23.288Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur Petiquay",
-    "title": "Miro Kicikaw"
-  },
-  {
-    "id": "b70a8f3e-262b-d990-cfbd-fa1cb56da66a",
-    "ts": "2026-12-28T11:31:15.766Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
   }
 ]
