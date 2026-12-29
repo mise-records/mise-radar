@@ -1,5 +1,47 @@
 [
   {
+    "id": "0b39bc45-a5a2-aa98-bbbc-1d19988d417c",
+    "ts": "2026-12-29T08:33:14.523Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Lili"
+  },
+  {
+    "id": "28faf8aa-d16e-848b-03a0-c15a59f05cc0",
+    "ts": "2026-12-29T08:33:06.214Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
+    "id": "c7263fc0-89b9-91d6-bc4a-38fa488e29f0",
+    "ts": "2026-12-29T08:31:33.949Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Denise Pelletier",
+    "title": "Tous les cris, les S.O.S (1987)"
+  },
+  {
+    "id": "5f2a0dd7-9114-7405-2ac8-c59f8cbdbab1",
+    "ts": "2026-12-29T08:30:23.318Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "fd2b7e38-165e-f621-4826-0e2bfc9b541c",
+    "ts": "2026-12-29T08:29:46.159Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Le mythe de la democratie (2010)"
+  },
+  {
+    "id": "378e5571-67f2-fc49-5f1f-1407b6b1be87",
+    "ts": "2026-12-29T08:28:54.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
     "id": "122b069b-0e48-340d-35dc-c0cba879bf38",
     "ts": "2026-12-29T08:27:01.875Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Respectables",
     "title": "Hola decadence (1999)"
-  },
-  {
-    "id": "3dce2591-9ab3-396b-cd9c-f3c405c818c3",
-    "ts": "2026-12-28T13:37:37.332Z",
-    "ch": "influencefranco",
-    "artists": "Petite Amie",
-    "title": "Elektro"
-  },
-  {
-    "id": "d2ba460d-b9ac-0f09-dc62-978d8a2d36d0",
-    "ts": "2026-12-28T13:37:26.951Z",
-    "ch": "attitudefranco",
-    "artists": "Octobre",
-    "title": "La maudite machine (1975)"
-  },
-  {
-    "id": "421646dd-6f05-a563-1103-42386f4da333",
-    "ts": "2026-12-28T13:35:53.112Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "Hold Me Close"
-  },
-  {
-    "id": "a1124ee6-a465-ac6e-01f4-918b81a95f06",
-    "ts": "2026-12-28T13:34:55.714Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Laisser tout derriere"
-  },
-  {
-    "id": "0d50c778-abe1-63cd-e708-b3e112ff1c05",
-    "ts": "2026-12-28T13:34:10.678Z",
-    "ch": "attitudefranco",
-    "artists": "Lily Thibodeau",
-    "title": "Des saisons de toi"
-  },
-  {
-    "id": "0f1e8ba7-d7ba-9e75-226e-1a02f7eede1e",
-    "ts": "2026-12-28T13:32:23.949Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
   }
 ]
