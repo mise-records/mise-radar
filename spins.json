@@ -1,5 +1,40 @@
 [
   {
+    "id": "012d415f-1c7d-33f5-2590-227f66c9c56f",
+    "ts": "2026-12-29T03:12:38.595Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
+    "id": "ff7f2d78-fc15-195b-f0c9-aa34cfdb9225",
+    "ts": "2026-12-29T03:12:35.050Z",
+    "ch": "influencefranco",
+    "artists": "Veda",
+    "title": "Trop jeune"
+  },
+  {
+    "id": "c741bf71-7790-a0d6-a4ce-e6352e3ed29b",
+    "ts": "2026-12-29T03:11:58.032Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
+    "id": "b4b70755-7b28-df5f-e86b-42a8bd949688",
+    "ts": "2026-12-29T03:10:03.927Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Tu voulais parler"
+  },
+  {
+    "id": "a3c6780d-f6a6-4438-0c88-fb8eb6d64f52",
+    "ts": "2026-12-29T03:09:51.265Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank & Zarion Uti",
+    "title": "Avant Tout (Remix)"
+  },
+  {
     "id": "827ed6ab-824f-a24e-eb6d-8c106fe67fe0",
     "ts": "2026-12-29T03:08:44.459Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "Montreal (1974)"
-  },
-  {
-    "id": "e9d08775-2f62-27ec-f165-5512c07a38d0",
-    "ts": "2026-12-28T08:23:43.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Miradoes",
-    "title": "Ne t'en vas pas"
-  },
-  {
-    "id": "260e7c53-f679-8a01-dc46-c085d28c65f4",
-    "ts": "2026-12-28T08:22:17.504Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "349da015-fdb1-769f-6866-897a6d2cba58",
-    "ts": "2026-12-28T08:20:30.389Z",
-    "ch": "attitudefranco",
-    "artists": "Salome Leclerc",
-    "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "34d7b1b6-eaac-0b58-fd3f-eeea9b688fa4",
-    "ts": "2026-12-28T08:18:41.402Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Zafèyayo"
-  },
-  {
-    "id": "d2f482bc-9fc0-1ecc-b280-ed927cfd1ac9",
-    "ts": "2026-12-28T08:17:29.909Z",
-    "ch": "attitudefranco",
-    "artists": "Daran",
-    "title": "JE N'AI JAMAIS VU PERSONNE"
   }
 ]
