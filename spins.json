@@ -1,5 +1,26 @@
 [
   {
+    "id": "fafb2b5a-b4c5-94fa-1f67-ea259bb130b0",
+    "ts": "2026-12-29T23:03:03.817Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "8528df1d-f3b7-abd3-96fd-a2f897514a09",
+    "ts": "2026-12-29T23:02:54.965Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
+    "id": "c7efb940-1029-cda0-7204-4b7cf7c5e2f2",
+    "ts": "2026-12-29T23:02:40.550Z",
+    "ch": "influencefranco",
+    "artists": "Mirani Coelho",
+    "title": "Caramel salé"
+  },
+  {
     "id": "b47db4ed-cb41-9e39-f507-6f88a740eb06",
     "ts": "2026-12-29T23:00:07.609Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Parazar",
     "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "dc4c504b-08f6-c817-b9b8-6e0538eecef7",
-    "ts": "2026-12-29T04:04:48.195Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "da8fab71-8c7d-5ed8-ae51-87c277caaa90",
-    "ts": "2026-12-29T04:04:40.138Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "b0476e53-bb98-b4db-8439-bb9b405aca2d",
-    "ts": "2026-12-29T04:03:50.524Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
   }
 ]
