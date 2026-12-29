@@ -1,5 +1,26 @@
 [
   {
+    "id": "56faec4a-7d78-4a8d-ae52-38355d2d6f15",
+    "ts": "2026-12-29T14:40:42.857Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "2628f4e0-e831-40ef-6ab0-f41adb05fc03",
+    "ts": "2026-12-29T14:40:19.946Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
+    "id": "86e8e948-e872-c2c4-d3de-2415bdce82d1",
+    "ts": "2026-12-29T14:39:50.227Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, Djely Tapa & Bosq",
+    "title": "Wili (Bosq Remix)"
+  },
+  {
     "id": "bf0abce3-35aa-6797-52a6-c367945e76ac",
     "ts": "2026-12-29T14:37:11.761Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KC L.M.N.O.P.",
     "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "d35d8932-c370-8bb3-6ce3-f4586a90b7a0",
-    "ts": "2026-12-28T19:39:57.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "004e3731-c1be-9f02-009c-46c4cb49801d",
-    "ts": "2026-12-28T19:38:58.330Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
-  },
-  {
-    "id": "3c415dea-50c5-736a-abb3-2002e04be70a",
-    "ts": "2026-12-28T19:36:39.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
