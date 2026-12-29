@@ -1,5 +1,47 @@
 [
   {
+    "id": "4c85192e-d37e-701e-7ded-95dae1663afb",
+    "ts": "2026-12-29T18:34:34.667Z",
+    "ch": "attitudefranco",
+    "artists": "BAAB",
+    "title": "Cherche-moi"
+  },
+  {
+    "id": "ae132e94-0a39-21c4-9038-a91839cc6dfe",
+    "ts": "2026-12-29T18:34:05.552Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "c6da892e-6b59-27cf-d8c2-99cbfdc2115a",
+    "ts": "2026-12-29T18:33:54.381Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "bb6b177f-dc5f-24a8-8f06-61157009983a",
+    "ts": "2026-12-29T18:31:32.627Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "8928dca7-89e3-c88f-644b-d6d4191a7221",
+    "ts": "2026-12-29T18:31:15.903Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
+    "id": "9e527a4d-f39e-24e0-bdae-858993b830de",
+    "ts": "2026-12-29T18:31:12.346Z",
+    "ch": "lestubesfranco",
+    "artists": "Dany Bédar",
+    "title": "Y'a du monde (2004)"
+  },
+  {
     "id": "dbf60535-6e32-cc0f-5c33-e75b81159265",
     "ts": "2026-12-29T18:29:30.898Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Lavoie",
     "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "cb57897d-2e0c-e908-383e-48f57724287f",
-    "ts": "2026-12-28T23:33:46.050Z",
-    "ch": "influencefranco",
-    "artists": "HAWA B",
-    "title": "pas mes amis ii"
-  },
-  {
-    "id": "1499bcd1-aab1-9fd6-4674-e944778ee1f7",
-    "ts": "2026-12-28T23:32:18.903Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "51c18c3c-f168-24a1-4581-f0c91e71903e",
-    "ts": "2026-12-28T23:31:57.756Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "416f1e38-546b-b687-4487-42f14f5a8ac5",
-    "ts": "2026-12-28T23:30:44.910Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "455f9cf3-d8fe-2fec-2a21-5c120a02bc40",
-    "ts": "2026-12-28T23:29:50.265Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "6a732df6-3cbf-a685-1c18-db3c9584eaa2",
-    "ts": "2026-12-28T23:28:37.491Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
   }
 ]
