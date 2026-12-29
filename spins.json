@@ -1,5 +1,40 @@
 [
   {
+    "id": "4b9d2ad8-c9af-6657-bf39-55fd90d96868",
+    "ts": "2026-12-29T01:44:14.870Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "3ff57660-94e6-2f57-8938-3d8cc54088b6",
+    "ts": "2026-12-29T01:43:58.297Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "La femme que tu es"
+  },
+  {
+    "id": "ffdf72e0-6ca5-a63b-332a-a81137b62a85",
+    "ts": "2026-12-29T01:41:29.210Z",
+    "ch": "influencefranco",
+    "artists": "Lea Morgane",
+    "title": "Jungle Urbaine"
+  },
+  {
+    "id": "77545b3c-d31b-1e71-1c3c-89b622f1ffe7",
+    "ts": "2026-12-29T01:41:08.511Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
+    "id": "02abc468-3e86-cf23-b0bb-d74dc0bc93f5",
+    "ts": "2026-12-29T01:40:33.318Z",
+    "ch": "lestubesfranco",
+    "artists": "Koriass",
+    "title": "Jamais Jamais"
+  },
+  {
     "id": "a7db7579-1c6b-fe90-f00d-783a4c562110",
     "ts": "2026-12-29T01:38:18.096Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mitsou",
     "title": "Dis-moi, dis-moi (1990)"
-  },
-  {
-    "id": "8fb9b26d-ec4d-7f29-4742-657e52e06378",
-    "ts": "2026-12-28T06:50:08.433Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "R.B."
-  },
-  {
-    "id": "c076a416-1b06-b7e9-7214-e42b3d54c80c",
-    "ts": "2026-12-28T06:48:49.259Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "6e2897e7-655a-5b6c-4e76-6033d443965f",
-    "ts": "2026-12-28T06:48:18.911Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "fffc9301-58cc-98e0-614a-86828f3e5b4e",
-    "ts": "2026-12-28T06:47:26.322Z",
-    "ch": "attitudefranco",
-    "artists": "We Are Wolves",
-    "title": "Attention"
-  },
-  {
-    "id": "11f31aeb-323d-bba4-8b5f-4a6ce9b76c78",
-    "ts": "2026-12-28T06:44:56.959Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
   }
 ]
