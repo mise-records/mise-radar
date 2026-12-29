@@ -1,5 +1,26 @@
 [
   {
+    "id": "264b84c3-f6c6-b6f9-ea3b-a892e80ced7f",
+    "ts": "2026-12-29T20:07:31.443Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "458224a0-4148-c54e-6a76-e1e552cad0e0",
+    "ts": "2026-12-29T20:06:59.760Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "32facdd0-a25b-cc02-5584-8cf54d49f66a",
+    "ts": "2026-12-29T20:06:03.883Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "4fd99caa-dd4d-090f-41b1-1d6ce9a07423",
     "ts": "2026-12-29T20:04:43.697Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gabrielle Glasow",
     "title": "Mirage"
-  },
-  {
-    "id": "8740c12e-f423-4cbe-9f62-5799a2c53af6",
-    "ts": "2026-12-29T01:10:12.353Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "d0d9f987-784f-1927-f482-ceb5f4966fc9",
-    "ts": "2026-12-29T01:08:06.033Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Ronds"
-  },
-  {
-    "id": "0f534a69-b666-834d-370f-f29fca043aad",
-    "ts": "2026-12-29T01:07:47.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Papa est un superman (1996)"
   }
 ]
