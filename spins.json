@@ -1,5 +1,47 @@
 [
   {
+    "id": "894ee3b8-9e4f-8ab7-f454-a342a32d4870",
+    "ts": "2026-12-29T08:03:39.596Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Y'a des matins (1990)"
+  },
+  {
+    "id": "83ad2bef-62db-8f66-a137-67a4eede569c",
+    "ts": "2026-12-29T08:03:13.494Z",
+    "ch": "attitudefranco",
+    "artists": "La Grosse Équipe",
+    "title": "Ma Yaris"
+  },
+  {
+    "id": "ae28241f-a3ca-f43e-5113-d04f38bc6673",
+    "ts": "2026-12-29T08:03:09.914Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "cd273f2b-8985-cb37-e280-0c445c1384ab",
+    "ts": "2026-12-29T08:00:02.528Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Deliquance (1992)"
+  },
+  {
+    "id": "aa68f48a-0c3b-1497-806b-837fbe1260fa",
+    "ts": "2026-12-29T07:59:39.866Z",
+    "ch": "attitudefranco",
+    "artists": "Perséide",
+    "title": "Amsterdam"
+  },
+  {
+    "id": "85dbd477-cb3c-06c0-827c-754f4948eb16",
+    "ts": "2026-12-29T07:59:22.523Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
     "id": "bead772b-f56a-8298-4504-a8a5873a2595",
     "ts": "2026-12-29T07:57:06.543Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bibi Club",
     "title": "Amaro"
-  },
-  {
-    "id": "b91c4320-16cb-7840-d7ec-037b64523076",
-    "ts": "2026-12-28T13:10:29.171Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
-  },
-  {
-    "id": "f5eb692d-178e-948e-5ce5-7d6fa161c788",
-    "ts": "2026-12-28T13:09:01.211Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Lomez",
-    "title": "Je ne sais pas pourquoi"
-  },
-  {
-    "id": "8023b316-b844-40e7-0abc-964e14cc23dc",
-    "ts": "2026-12-28T13:07:00.463Z",
-    "ch": "influencefranco",
-    "artists": "Gabrielle DesTroismaisons",
-    "title": "Et Cetera (2000)"
-  },
-  {
-    "id": "2018eb51-03ee-c788-8b31-f7a69accda22",
-    "ts": "2026-12-28T13:06:52.742Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "Corrina"
-  },
-  {
-    "id": "a8e2ce7d-eb61-a8e3-2c4a-9bba6b4eeb49",
-    "ts": "2026-12-28T13:05:32.960Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "80f8d968-06b6-9b35-e986-6c4da082cf99",
-    "ts": "2026-12-28T13:04:14.995Z",
-    "ch": "influencefranco",
-    "artists": "Lea Nova",
-    "title": "Smooth (V.F.) (feat. St-Prince)"
   }
 ]
