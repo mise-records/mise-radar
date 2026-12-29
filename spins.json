@@ -1,5 +1,26 @@
 [
   {
+    "id": "fa856a57-2068-e699-02f6-7e9412b8d191",
+    "ts": "2026-12-29T05:32:42.637Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "39ccdc80-22fe-8b1c-5b77-2194294ea79d",
+    "ts": "2026-12-29T05:32:07.496Z",
+    "ch": "attitudefranco",
+    "artists": "Reine De France",
+    "title": "Les annees 10"
+  },
+  {
+    "id": "b2de1220-caad-be66-a601-74e93aae9f55",
+    "ts": "2026-12-29T05:29:58.929Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Plaisir (2000)"
+  },
+  {
     "id": "0647be86-509f-06bb-1e5f-f1a33ae0768b",
     "ts": "2026-12-29T05:29:49.032Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Trans-X",
     "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "5aede146-50b8-3513-5c05-f7facf92c4bd",
-    "ts": "2026-12-28T10:45:47.367Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
-  },
-  {
-    "id": "6a07d0ac-ce97-4a37-1169-97ae059f1418",
-    "ts": "2026-12-28T10:45:38.534Z",
-    "ch": "attitudefranco",
-    "artists": "Anthony Roussel",
-    "title": "Je bois du vin (avec A. Lindsay)"
-  },
-  {
-    "id": "0637ca69-6b24-c26b-4471-0e0a0db5300a",
-    "ts": "2026-12-28T10:45:28.414Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
   }
 ]
