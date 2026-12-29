@@ -1,5 +1,40 @@
 [
   {
+    "id": "3aa96446-4b99-5647-794f-1cc635e50ae3",
+    "ts": "2026-12-29T13:14:04.561Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "5d45660a-e2ff-6a1e-e85d-4ada7ffc88d9",
+    "ts": "2026-12-29T13:14:02.861Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "56893485-ed12-67fa-b5bb-207f5452d60a",
+    "ts": "2026-12-29T13:11:36.569Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "8272a67d-1bc0-eb6b-fdac-ccd21dddf305",
+    "ts": "2026-12-29T13:11:11.446Z",
+    "ch": "attitudefranco",
+    "artists": "LUMIERE",
+    "title": "Simone"
+  },
+  {
+    "id": "6fb272d3-0fff-1e98-7555-bcac2b322aa6",
+    "ts": "2026-12-29T13:09:46.977Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
     "id": "e6fe45f3-b06b-a9c8-8ae4-42f5d21bce21",
     "ts": "2026-12-29T13:08:32.775Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Sur ma peau (1988)"
-  },
-  {
-    "id": "7748ca77-ec0c-127d-a883-1236b668c0be",
-    "ts": "2026-12-28T18:13:20.730Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "7af1b72d-3d74-0c75-4776-3f49ca5a16b8",
-    "ts": "2026-12-28T18:12:31.897Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "1a083aea-ac78-60aa-f713-d625261145db",
-    "ts": "2026-12-28T18:11:46.524Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "9feabe61-50a6-886f-9781-a5d71860103e",
-    "ts": "2026-12-28T18:10:27.825Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "6141fac3-6b78-9e11-5f11-e4766d92cb74",
-    "ts": "2026-12-28T18:09:38.842Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
   }
 ]
