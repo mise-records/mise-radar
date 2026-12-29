@@ -1,5 +1,33 @@
 [
   {
+    "id": "e6fe45f3-b06b-a9c8-8ae4-42f5d21bce21",
+    "ts": "2026-12-29T13:08:32.775Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "dd505577-d228-2f07-6666-99eaf256a703",
+    "ts": "2026-12-29T13:07:21.864Z",
+    "ch": "attitudefranco",
+    "artists": "Piste et Pelouse",
+    "title": "Le goût d'exister"
+  },
+  {
+    "id": "5f4c8644-0d72-ab29-d1ea-202c45f8460f",
+    "ts": "2026-12-29T13:05:57.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "f9742c66-580f-275e-372c-9d6d2074ab79",
+    "ts": "2026-12-29T13:05:55.857Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
     "id": "df2db1f2-4675-e723-8f4b-777bf386e2f9",
     "ts": "2026-12-29T13:04:00.876Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Lose It All"
-  },
-  {
-    "id": "0bfee3e8-23a6-0b34-a6e9-a252ca02e8ea",
-    "ts": "2026-12-28T18:08:09.811Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "1eb4b3d3-cba0-22da-a6b9-1bf88ef3715f",
-    "ts": "2026-12-28T18:06:28.633Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
-  },
-  {
-    "id": "7bf156af-333a-e110-7b9e-c02cba8fd9ec",
-    "ts": "2026-12-28T18:06:05.045Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "55096a8b-98db-7ac8-6d3a-41135ef0a134",
-    "ts": "2026-12-28T18:04:13.530Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Baby Carni Bird"
   }
 ]
