@@ -1,5 +1,47 @@
 [
   {
+    "id": "96bb65b0-5adc-99ea-2f4e-1bd086de003e",
+    "ts": "2026-12-29T12:04:06.876Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "c996d701-8e75-bb58-8dc2-42e2e73f9898",
+    "ts": "2026-12-29T12:03:25.048Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "6daa2ff2-4f9b-a544-6195-5062a83c7ae9",
+    "ts": "2026-12-29T12:02:32.650Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "52039427-6238-042c-0022-26473e6217ae",
+    "ts": "2026-12-29T12:00:21.695Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "259e8230-65f9-fa93-26e4-ead1302ca767",
+    "ts": "2026-12-29T12:00:12.433Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Duchel",
+    "title": "Tu l'as bien cherché"
+  },
+  {
+    "id": "1be24a88-4ac3-7740-eb54-98a68ae08454",
+    "ts": "2026-12-29T11:59:21.050Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallières",
+    "title": "Le monde tourne fort (2009)"
+  },
+  {
     "id": "0e30c90a-bf36-46dd-ed81-07910580784b",
     "ts": "2026-12-29T11:57:11.041Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "Pendant que les champs brulent"
-  },
-  {
-    "id": "34bb5426-b021-485f-3404-504a1f39ccfb",
-    "ts": "2026-12-28T17:05:02.691Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "e7a9fbc2-5dbf-99f3-ba6f-abc44065739f",
-    "ts": "2026-12-28T17:04:28.527Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "2ff8956e-c9b9-bbf8-c489-e9445672c1d4",
-    "ts": "2026-12-28T17:01:51.900Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "31fee147-fda8-7dbd-203e-018428a051b2",
-    "ts": "2026-12-28T17:01:00.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "946c361e-d5ca-93c7-0811-520178463bb2",
-    "ts": "2026-12-28T17:00:02.348Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "6ec34153-597e-c946-12be-6404f08dc15f",
-    "ts": "2026-12-28T16:59:49.630Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
   }
 ]
