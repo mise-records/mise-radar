@@ -1,5 +1,40 @@
 [
   {
+    "id": "109bdb22-58d4-cd32-7069-44674c624b54",
+    "ts": "2026-12-29T14:49:13.929Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "f083ab56-57e7-9487-6b44-490ea2781f2e",
+    "ts": "2026-12-29T14:47:16.716Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "baa4ecca-5cba-d44a-9d35-08664fb151b6",
+    "ts": "2026-12-29T14:47:03.822Z",
+    "ch": "lestubesfranco",
+    "artists": "Monogrenade",
+    "title": "Ce soir (2009)"
+  },
+  {
+    "id": "9068327b-d224-21d2-9ea9-c80b59703e38",
+    "ts": "2026-12-29T14:44:46.011Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "08795bdb-da80-2af9-a62f-150172e3401f",
+    "ts": "2026-12-29T14:43:50.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
     "id": "56faec4a-7d78-4a8d-ae52-38355d2d6f15",
     "ts": "2026-12-29T14:40:42.857Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Phil Murray",
     "title": "On reviendra de loin"
-  },
-  {
-    "id": "6225a3f1-fb12-668d-2c7d-25e12e8d3e2e",
-    "ts": "2026-12-28T19:47:30.767Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
-  },
-  {
-    "id": "3cac4621-6faf-e8b7-f387-cd96eee07bca",
-    "ts": "2026-12-28T19:44:05.395Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "46fc29a2-87ce-2ed1-4c26-9ae3547c7036",
-    "ts": "2026-12-28T19:43:52.881Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "91b9fc7e-4df6-a231-956e-ddd993b2d29c",
-    "ts": "2026-12-28T19:43:35.555Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "26c2956e-9555-5778-ca0b-2302025241ad",
-    "ts": "2026-12-28T19:40:18.792Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
   }
 ]
