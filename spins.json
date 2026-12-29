@@ -1,5 +1,26 @@
 [
   {
+    "id": "7aa40007-da00-809d-acfd-d366ef4ab66f",
+    "ts": "2026-12-29T01:17:18.707Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "52e150fe-39f0-d5c9-e0fa-e369701c4faa",
+    "ts": "2026-12-29T01:16:52.110Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "87b02101-0bad-d14f-1446-cb516f43267c",
+    "ts": "2026-12-29T01:16:01.309Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
     "id": "e5602dc0-cbf6-d9bc-02f1-6c06c8aaa0a1",
     "ts": "2026-12-29T01:14:20.501Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme, Webster",
     "title": "Gogo Gadget"
-  },
-  {
-    "id": "d098c794-1c45-10b4-ea80-1e87bfdfd9ff",
-    "ts": "2026-12-28T06:25:35.454Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Lomez",
-    "title": "Je ne sais pas pourquoi"
-  },
-  {
-    "id": "fdfe6bc1-d029-1f50-1781-46567122b3d8",
-    "ts": "2026-12-28T06:23:42.909Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie Spear",
-    "title": "Coeur malade"
-  },
-  {
-    "id": "f3d97872-3a3d-3626-6ff1-0c3e0e236d8b",
-    "ts": "2026-12-28T06:23:23.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
   }
 ]
