@@ -1,5 +1,26 @@
 [
   {
+    "id": "e9f3d138-2300-8ac1-8403-354588a9a285",
+    "ts": "2026-12-29T09:53:16.797Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "24df64f1-6c27-cc78-f675-a5f7f8d197ff",
+    "ts": "2026-12-29T09:51:32.263Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "81f51009-76cc-a2eb-c1cc-f78d4f34acf8",
+    "ts": "2026-12-29T09:51:16.653Z",
+    "ch": "influencefranco",
+    "artists": "Le Couleur",
+    "title": "Discolombo"
+  },
+  {
     "id": "0aa11ab2-538d-8d34-a7a1-4dba6d62691d",
     "ts": "2026-12-29T09:49:59.572Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia & Cupidon",
     "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "2ee22b2f-c125-e3aa-68a7-73e73d487e00",
-    "ts": "2026-12-28T14:56:51.510Z",
-    "ch": "attitudefranco",
-    "artists": "Rosemarie Gauthier",
-    "title": "Petites heures"
-  },
-  {
-    "id": "f0cc464b-e9f7-afc4-40a8-b70a6a4eb029",
-    "ts": "2026-12-28T14:56:06.740Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "4796aab6-842a-75ba-6250-4bd9215cf33b",
-    "ts": "2026-12-28T14:54:13.500Z",
-    "ch": "influencefranco",
-    "artists": "MCM",
-    "title": "Militante is back"
   }
 ]
