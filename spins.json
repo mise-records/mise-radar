@@ -1,5 +1,19 @@
 [
   {
+    "id": "219ce8a3-7c36-f058-5e25-1dbb09cbc664",
+    "ts": "2026-12-29T07:43:25.736Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Seulement qu'une aventure (1985)"
+  },
+  {
+    "id": "471db719-d282-e5c2-b695-01f9217ad888",
+    "ts": "2026-12-29T07:43:01.685Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Genocide"
+  },
+  {
     "id": "5031cd8c-18b8-05e3-389f-73d527991236",
     "ts": "2026-12-29T07:41:44.592Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Fugain & le Big Bazar",
     "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "fb542165-28d8-1458-d8fa-09f111515230",
-    "ts": "2026-12-28T12:51:57.145Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "8e6b6cac-fc2e-1e98-7c9d-a627924de9c6",
-    "ts": "2026-12-28T12:51:16.971Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
   }
 ]
