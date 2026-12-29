@@ -1,5 +1,40 @@
 [
   {
+    "id": "5779ed15-3fe9-78d2-097c-30b6a4041bac",
+    "ts": "2026-12-29T19:53:27.238Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
+    "id": "461e4fa2-ec20-e72a-eddd-a141294fa60b",
+    "ts": "2026-12-29T19:53:04.844Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
+    "id": "03e97119-5e67-8ffe-7c4f-35fff8cf4704",
+    "ts": "2026-12-29T19:51:43.404Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Et tu marches (1988)"
+  },
+  {
+    "id": "bd0d0051-e858-7de7-4a22-8bfe07b9017b",
+    "ts": "2026-12-29T19:50:12.620Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "e0446ab8-9dda-a22b-09ed-7d2e65b296cb",
+    "ts": "2026-12-29T19:49:58.049Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Lunettes roses"
+  },
+  {
     "id": "5dcf0b9d-4cd9-46ef-66a2-8c35860c63a6",
     "ts": "2026-12-29T19:47:17.536Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luc De Larochelliere",
     "title": "Ma generation (1990)"
-  },
-  {
-    "id": "82539bc9-4728-161f-6e40-eeb16338bda7",
-    "ts": "2026-12-29T00:55:42.960Z",
-    "ch": "influencefranco",
-    "artists": "Cruzito et Adamo",
-    "title": "Miel"
-  },
-  {
-    "id": "386fa565-fad4-e481-8309-cad55efc2a00",
-    "ts": "2026-12-29T00:54:27.328Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "ca5e03e3-ec80-db5c-391c-1d6896977b85",
-    "ts": "2026-12-29T00:54:07.346Z",
-    "ch": "attitudefranco",
-    "artists": "Gilbert Bécaud et Martine St-Clair",
-    "title": "L'amour est mort (1981)"
-  },
-  {
-    "id": "c37c5a21-813d-ae06-8ae6-7cea436f184a",
-    "ts": "2026-12-29T00:53:13.557Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "f28835b8-b07d-3e44-5566-ee6a5222d21e",
-    "ts": "2026-12-29T00:51:12.916Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
   }
 ]
