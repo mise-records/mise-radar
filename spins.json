@@ -1,5 +1,26 @@
 [
   {
+    "id": "b669def8-7c24-8646-257a-e1311f83be49",
+    "ts": "2026-12-29T21:12:34.253Z",
+    "ch": "attitudefranco",
+    "artists": "Maddie Bay",
+    "title": "Pas de vague"
+  },
+  {
+    "id": "b1108bab-93c2-905e-9739-54e6e020e220",
+    "ts": "2026-12-29T21:12:30.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Classels",
+    "title": "Avant de me dire adieu (1964)"
+  },
+  {
+    "id": "d7eef837-9700-efa6-6ba7-f158aa6ba026",
+    "ts": "2026-12-29T21:11:45.446Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
     "id": "838d5a2e-f5d8-eeb5-8309-e295b7149961",
     "ts": "2026-12-29T21:09:03.372Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Ariane Brunet",
     "title": "Bien Avec Toi (2010)"
-  },
-  {
-    "id": "ec9ede5a-58e6-4e0d-0f03-a0ec76755d32",
-    "ts": "2026-12-29T02:12:08.957Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "1a2a3996-970d-1785-046c-c03105147def",
-    "ts": "2026-12-29T02:09:52.376Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "a25db7b9-f12c-d395-143d-da6b2d597437",
-    "ts": "2026-12-29T02:09:49.360Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
   }
 ]
