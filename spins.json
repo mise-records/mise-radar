@@ -1,5 +1,33 @@
 [
   {
+    "id": "019f9822-fde2-380c-9181-c88c828feed0",
+    "ts": "2026-12-29T16:07:52.546Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "0256e684-4c03-2bab-da89-b1b0cd45135a",
+    "ts": "2026-12-29T16:06:27.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "16fafbf3-31c0-bc91-74d9-10ec149fccf3",
+    "ts": "2026-12-29T16:04:26.747Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "9d2a0fd8-86de-1593-8c43-c8596277251b",
+    "ts": "2026-12-29T16:04:22.763Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
     "id": "b03d75d6-4484-536c-b397-8a7b44609dd4",
     "ts": "2026-12-29T16:02:39.583Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonathan Personne",
     "title": "Je pense a toi"
-  },
-  {
-    "id": "f5e1798b-ced3-fe75-70cf-f9e3540254bd",
-    "ts": "2026-12-28T21:05:37.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Irresistiblement (1969)"
-  },
-  {
-    "id": "3cf5314f-7031-dd9d-8595-dfadb1bffca3",
-    "ts": "2026-12-28T21:03:45.010Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "fa663efc-d48e-9885-54c4-c3cfb246f315",
-    "ts": "2026-12-28T21:02:52.045Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
-  },
-  {
-    "id": "3187c2e4-fdf6-8e60-6a56-fcbc96229423",
-    "ts": "2026-12-28T21:02:26.444Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
   }
 ]
