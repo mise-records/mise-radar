@@ -1,5 +1,47 @@
 [
   {
+    "id": "1eeab201-3705-32b0-7a92-87bb0c5bd249",
+    "ts": "2026-12-29T19:14:14.144Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
+    "id": "e7105a49-1a27-5dc2-3b23-058eb514e1d8",
+    "ts": "2026-12-29T19:13:41.889Z",
+    "ch": "lestubesfranco",
+    "artists": "Roger Whittaker",
+    "title": "Un elephant sur mon balcon"
+  },
+  {
+    "id": "61fac243-85e1-d357-576e-c99238b434da",
+    "ts": "2026-12-29T19:13:40.937Z",
+    "ch": "attitudefranco",
+    "artists": "Édouard Tremblay-Grenier",
+    "title": "Fan de toi"
+  },
+  {
+    "id": "03876e59-652d-fccc-8845-975f8b9cb0f8",
+    "ts": "2026-12-29T19:11:04.859Z",
+    "ch": "influencefranco",
+    "artists": "Alfa Rococo",
+    "title": "Les jours de pluie (2007)"
+  },
+  {
+    "id": "4485ee4e-afed-a5b7-5398-da09e441b9da",
+    "ts": "2026-12-29T19:10:59.049Z",
+    "ch": "attitudefranco",
+    "artists": "Bobo Ono",
+    "title": "Hollywood"
+  },
+  {
+    "id": "ddcef29c-6d91-4df5-372d-073ca626ce5e",
+    "ts": "2026-12-29T19:10:49.873Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
     "id": "498573a5-09aa-f844-48e4-8078f4de696d",
     "ts": "2026-12-29T19:07:25.717Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Die-On, Souldia",
     "title": "Interdit meilleur"
-  },
-  {
-    "id": "36f8c30d-880c-827c-3597-7b8cf84aaf51",
-    "ts": "2026-12-29T00:13:33.601Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "673fa274-a18a-4f5b-20a5-27f9a53ba33e",
-    "ts": "2026-12-29T00:12:03.680Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "64b7a96b-15f3-d7bc-6ef6-7c21ff57d5e6",
-    "ts": "2026-12-29T00:12:02.403Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "afff58c4-9295-b901-2b6e-d2bf0a997d5f",
-    "ts": "2026-12-29T00:11:01.223Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Eh Oh!"
-  },
-  {
-    "id": "51a3cd34-7bdb-8ec6-0dcc-3db6708cc053",
-    "ts": "2026-12-29T00:08:59.186Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "1498ce93-052c-93d4-1c9a-45e08cc58ec5",
-    "ts": "2026-12-29T00:08:55.634Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
   }
 ]
