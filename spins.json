@@ -1,5 +1,26 @@
 [
   {
+    "id": "869954c1-7bf0-c4ec-9576-62474eb3b262",
+    "ts": "2026-12-29T12:07:26.939Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
+    "id": "4fd81701-cb1c-6d0a-5a2f-5759c02f1f8a",
+    "ts": "2026-12-29T12:07:01.062Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "312fb728-16e5-30b5-d2e1-1b56a255f3ea",
+    "ts": "2026-12-29T12:06:04.343Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
     "id": "96bb65b0-5adc-99ea-2f4e-1bd086de003e",
     "ts": "2026-12-29T12:04:06.876Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "f0cebffe-8cf8-8670-981f-b291611a82b3",
-    "ts": "2026-12-28T17:07:42.597Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
-  },
-  {
-    "id": "d840daba-36f6-5cdf-dc14-29d72deb57f6",
-    "ts": "2026-12-28T17:06:26.567Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "Super bien!"
-  },
-  {
-    "id": "e88912c8-44e2-a5a1-655a-2934760a978a",
-    "ts": "2026-12-28T17:06:03.963Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Pendant que les champs brulent"
   }
 ]
