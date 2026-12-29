@@ -1,5 +1,19 @@
 [
   {
+    "id": "d08072a3-1c2b-683f-8591-0725aebf199c",
+    "ts": "2026-12-29T01:46:36.570Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Nuit Magique"
+  },
+  {
+    "id": "d3437f00-998c-ca5c-ef51-bf75fae315ac",
+    "ts": "2026-12-29T01:45:38.419Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
     "id": "4b9d2ad8-c9af-6657-bf39-55fd90d96868",
     "ts": "2026-12-29T01:44:14.870Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Ordures Ioniques",
     "title": "Ma tribune"
-  },
-  {
-    "id": "e11afa7d-62c0-872f-b971-59bb0bc8dc7f",
-    "ts": "2026-12-28T06:52:36.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "66be4d0d-5dd3-c1c2-80b2-a65dd58943d9",
-    "ts": "2026-12-28T06:51:35.016Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Dis-moi, dis-moi (1990)"
   }
 ]
