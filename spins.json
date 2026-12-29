@@ -1,5 +1,33 @@
 [
   {
+    "id": "d0d9f987-784f-1927-f482-ceb5f4966fc9",
+    "ts": "2026-12-29T01:08:06.033Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Ronds"
+  },
+  {
+    "id": "0f534a69-b666-834d-370f-f29fca043aad",
+    "ts": "2026-12-29T01:07:47.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Papa est un superman (1996)"
+  },
+  {
+    "id": "ff3842a3-4c0e-08f6-81d9-2cbbf7ae467d",
+    "ts": "2026-12-29T01:06:49.589Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "virer doux"
+  },
+  {
+    "id": "90ef9a79-976a-daeb-dc04-268c7e6d4af7",
+    "ts": "2026-12-29T01:05:14.702Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "51fcb65d-e78e-f682-f1ce-6afeefbd5008",
     "ts": "2026-12-29T01:04:57.878Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pust",
     "title": "La faute de la boite"
-  },
-  {
-    "id": "b589549d-cc01-ccae-112c-f17bc120b9bc",
-    "ts": "2026-12-28T06:17:39.737Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "5df5779c-b2f7-a02e-59ac-890b08415dff",
-    "ts": "2026-12-28T06:15:22.989Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Au bord du lac (feat. Nadja) (2013)"
-  },
-  {
-    "id": "16bab29f-89e0-c34b-72ac-eaa159aea719",
-    "ts": "2026-12-28T06:15:06.366Z",
-    "ch": "attitudefranco",
-    "artists": "Cornette",
-    "title": "Respirateur artificiel"
-  },
-  {
-    "id": "03156ca1-fdaf-25c2-634f-e4d3a280a1a0",
-    "ts": "2026-12-28T06:13:42.251Z",
-    "ch": "lestubesfranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
