@@ -1,5 +1,26 @@
 [
   {
+    "id": "2bd40402-13d5-2409-0561-e0b6eed89fdb",
+    "ts": "2026-12-30T10:37:22.365Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "7f6c90db-c2f3-7a71-f587-da6e639e1175",
+    "ts": "2026-12-30T10:36:49.854Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "4cb9e67d-f39a-ddf0-d002-ecb1014ba89e",
+    "ts": "2026-12-30T10:36:46.646Z",
+    "ch": "attitudefranco",
+    "artists": "Kinkead",
+    "title": "Atomic Suzie"
+  },
+  {
     "id": "a39a7114-5057-7637-fb9f-207f87c2d685",
     "ts": "2026-12-30T10:34:37.498Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "f083ab56-57e7-9487-6b44-490ea2781f2e",
-    "ts": "2026-12-29T14:47:16.716Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "baa4ecca-5cba-d44a-9d35-08664fb151b6",
-    "ts": "2026-12-29T14:47:03.822Z",
-    "ch": "lestubesfranco",
-    "artists": "Monogrenade",
-    "title": "Ce soir (2009)"
-  },
-  {
-    "id": "9068327b-d224-21d2-9ea9-c80b59703e38",
-    "ts": "2026-12-29T14:44:46.011Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
