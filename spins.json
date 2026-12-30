@@ -1,5 +1,33 @@
 [
   {
+    "id": "fbcc0c7f-b7d5-d375-3761-d1123e3c9a79",
+    "ts": "2026-12-30T13:49:22.193Z",
+    "ch": "attitudefranco",
+    "artists": "David Bujold",
+    "title": "Donne-moe aux pauvres"
+  },
+  {
+    "id": "890f7204-3ede-7286-1b3a-ba9b5465ac1d",
+    "ts": "2026-12-30T13:49:12.134Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "d0e2f28f-5e51-6ede-e69a-3ef7ad9658c4",
+    "ts": "2026-12-30T13:46:57.957Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
+    "id": "fcf93d3f-4c05-cfa2-9bd3-52dd36aa63b8",
+    "ts": "2026-12-30T13:46:06.869Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
     "id": "7e87a963-b13c-4547-fc2c-342a5660ff69",
     "ts": "2026-12-30T13:42:34.626Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Cowboys Fringants",
     "title": "Le hurlot (1997)"
-  },
-  {
-    "id": "1f1d5554-d9ec-a266-33b3-8cc3ba77dcb0",
-    "ts": "2026-12-29T17:56:46.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
-  },
-  {
-    "id": "2c32ad52-a987-060f-41cd-2f49505d272b",
-    "ts": "2026-12-29T17:55:33.618Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "c1a49d62-8541-d67e-539c-b1e866313744",
-    "ts": "2026-12-29T17:54:45.224Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "b05bfc17-d0a4-6dfe-a433-12801e93e90a",
-    "ts": "2026-12-29T17:54:27.533Z",
-    "ch": "influencefranco",
-    "artists": "Katerine",
-    "title": "Louxor j'adore (Space invader remix)"
   }
 ]
