@@ -1,5 +1,26 @@
 [
   {
+    "id": "f5e1d134-9ac3-6f31-bd88-b32cc883b779",
+    "ts": "2026-12-30T04:03:44.467Z",
+    "ch": "attitudefranco",
+    "artists": "Ellemetue",
+    "title": "J'aime ta photo"
+  },
+  {
+    "id": "24c7e604-4236-c50b-89fd-be73cc2d0b81",
+    "ts": "2026-12-30T04:02:32.356Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Liberer le tresor (1987)"
+  },
+  {
+    "id": "fd289a6c-983f-38ab-d0c1-318ff99a4c24",
+    "ts": "2026-12-30T04:01:29.107Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Nouvelle drogue"
+  },
+  {
     "id": "78b58951-88f8-b595-6f44-5e4c2ee86acf",
     "ts": "2026-12-30T03:59:12.185Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Malajube",
     "title": "Pate filo (2006)"
-  },
-  {
-    "id": "ac9d0c95-6493-c348-8d9b-2cc54c351c69",
-    "ts": "2026-12-29T08:12:15.909Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "8b966c77-4965-092f-b4b1-f412f3dd7d8d",
-    "ts": "2026-12-29T08:10:54.443Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Remora"
-  },
-  {
-    "id": "010fcc82-911f-7e7d-986f-aaa5769c1ec8",
-    "ts": "2026-12-29T08:09:10.215Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
