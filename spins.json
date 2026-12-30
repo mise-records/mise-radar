@@ -1,5 +1,26 @@
 [
   {
+    "id": "5540c452-179d-22ae-0700-e5942e68ba60",
+    "ts": "2026-12-30T16:08:18.288Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "623c70f6-dedb-b93c-1210-0ef4bb046100",
+    "ts": "2026-12-30T16:06:52.628Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La vie a 2 (1999)"
+  },
+  {
+    "id": "ffb7acbe-4690-deee-867f-232c6c75bcf4",
+    "ts": "2026-12-30T16:05:29.502Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
     "id": "59528d45-346f-25d7-6673-251beda892c2",
     "ts": "2026-12-30T16:04:36.829Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "8e6bd2cb-6509-6406-0445-4c124170838f",
-    "ts": "2026-12-29T20:11:00.870Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "8f0c45d5-acb7-8e69-3b3a-0dc1d5b381db",
-    "ts": "2026-12-29T20:09:56.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
-  },
-  {
-    "id": "264b84c3-f6c6-b6f9-ea3b-a892e80ced7f",
-    "ts": "2026-12-29T20:07:31.443Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
