@@ -1,5 +1,47 @@
 [
   {
+    "id": "c59c5800-dc74-2318-39cf-d072edcb1a18",
+    "ts": "2026-12-30T09:24:07.422Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "9e3301b8-de52-86c2-5e31-978a72c387d5",
+    "ts": "2026-12-30T09:23:37.510Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "c0dcd83a-4d76-950f-0a2d-408fdec34a7c",
+    "ts": "2026-12-30T09:23:31.673Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "cb0c0cb3-42f7-12ab-f69a-b61e78317f2d",
+    "ts": "2026-12-30T09:20:26.470Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Nayra",
+    "title": "Tit'souite"
+  },
+  {
+    "id": "f3601204-594a-45b8-8d42-736a0dad79f4",
+    "ts": "2026-12-30T09:20:06.856Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "98bdce37-45d8-1d6b-7b3c-9b17971fb7cf",
+    "ts": "2026-12-30T09:19:36.444Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "La comete (2005)"
+  },
+  {
     "id": "daa7da62-0cac-7e5e-e01f-fd2bc2af9282",
     "ts": "2026-12-30T09:17:54.232Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Violette & Jordan",
     "title": "On partira"
-  },
-  {
-    "id": "2ac0c85c-b006-cb91-1bc0-ddd525e7aad9",
-    "ts": "2026-12-29T13:33:18.650Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "9abba4d5-7aa2-4400-d0cd-ad1e4da23950",
-    "ts": "2026-12-29T13:31:23.758Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "48H"
-  },
-  {
-    "id": "a9b521b0-f636-7a04-bbac-600b2c059cac",
-    "ts": "2026-12-29T13:30:43.171Z",
-    "ch": "lestubesfranco",
-    "artists": "Kathleen",
-    "title": "Ou aller (1991)"
-  },
-  {
-    "id": "f4c6e006-f1c7-0698-4c25-9a3c4dd5cea2",
-    "ts": "2026-12-29T13:29:49.277Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Bliye Sa"
-  },
-  {
-    "id": "23bc5f87-6e52-1d12-5de3-ba90c1719e9d",
-    "ts": "2026-12-29T13:27:43.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "b87173af-b131-8b8b-d71b-7300677256c3",
-    "ts": "2026-12-29T13:27:38.596Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
   }
 ]
