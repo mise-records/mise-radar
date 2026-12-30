@@ -1,5 +1,26 @@
 [
   {
+    "id": "a8f3878e-88be-20de-8349-ac726bf3d821",
+    "ts": "2026-12-30T06:03:13.894Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "dc9137e8-6d72-bb06-f157-d6fe884d59cf",
+    "ts": "2026-12-30T06:02:06.774Z",
+    "ch": "attitudefranco",
+    "artists": "Les Deuxluxes",
+    "title": "Springtime Devil (Version Francaise)"
+  },
+  {
+    "id": "19235362-cb63-4bbf-82a8-2a127b7d23a2",
+    "ts": "2026-12-30T06:01:32.215Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
     "id": "1f607f60-43c5-b447-e88f-4f78e632bed3",
     "ts": "2026-12-30T05:59:22.108Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "62913788-5c73-2961-d179-3d95698cd11c",
-    "ts": "2026-12-29T10:14:23.042Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "aab20461-1870-0263-925f-cb4215b0f996",
-    "ts": "2026-12-29T10:13:18.822Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "7750f14d-1ad6-976d-75c8-3649d87d52d5",
-    "ts": "2026-12-29T10:12:14.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
   }
 ]
