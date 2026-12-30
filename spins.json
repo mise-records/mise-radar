@@ -1,5 +1,40 @@
 [
   {
+    "id": "d4bb64ed-eb7c-59d8-b969-6a700b1b1885",
+    "ts": "2026-12-30T18:02:46.771Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "f6ed6db6-734e-3a51-aa54-1adb1ae01538",
+    "ts": "2026-12-30T18:02:32.939Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Valse frustrée"
+  },
+  {
+    "id": "88b3c95b-2cc1-9ade-ef3d-11817715f303",
+    "ts": "2026-12-30T18:00:33.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Catherine Lara",
+    "title": "Nuit magique (1986)"
+  },
+  {
+    "id": "36ae2779-0cbb-f02e-e9d0-bf7bef2f0fc0",
+    "ts": "2026-12-30T18:00:30.666Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "c24f90ae-f1eb-42f9-2554-682a5cbdd2d4",
+    "ts": "2026-12-30T17:59:40.784Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "La merveille masque (2009)"
+  },
+  {
     "id": "6832e2bb-a885-bf0c-7345-f85dc8011da6",
     "ts": "2026-12-30T17:58:15.305Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laraw",
     "title": "Heartbreak Club"
-  },
-  {
-    "id": "08d5e376-0fb0-c684-c192-4d7af6dada16",
-    "ts": "2026-12-29T22:09:46.846Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "89b32fe2-0747-00c2-f503-3bca25ab9bfe",
-    "ts": "2026-12-29T22:07:36.306Z",
-    "ch": "influencefranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "9ec857bb-b606-c59f-520f-de1e51e799f1",
-    "ts": "2026-12-29T22:07:00.366Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
-  },
-  {
-    "id": "13992ea6-e0fd-0b8d-e7ed-74068c41005a",
-    "ts": "2026-12-29T22:05:35.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "caa98bf5-f875-9e29-6b65-2df8d9267d1d",
-    "ts": "2026-12-29T22:04:58.600Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
   }
 ]
