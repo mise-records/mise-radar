@@ -1,5 +1,33 @@
 [
   {
+    "id": "210e2bad-0856-a09c-c4fd-26f666fda7ae",
+    "ts": "2026-12-30T17:22:51.667Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
+    "id": "3e2c8210-dfcb-7db6-969e-cd6fab301e0f",
+    "ts": "2026-12-30T17:22:30.329Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "8b74c433-f7b9-f1af-0fb6-2ea716c85c15",
+    "ts": "2026-12-30T17:21:48.821Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "fc2e223a-6c2b-b345-7116-5b52cdffcdbd",
+    "ts": "2026-12-30T17:19:23.345Z",
+    "ch": "attitudefranco",
+    "artists": "Larynx",
+    "title": "Chu tellement jeune"
+  },
+  {
     "id": "a1a0d483-af2a-78e9-e2b8-db5a5ae30510",
     "ts": "2026-12-30T17:19:09.605Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "2d061ea5-ff6a-9c0a-60fe-efe56975b6c1",
-    "ts": "2026-12-29T21:30:45.474Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "545c5387-b001-b6b7-3205-cf89e16a3810",
-    "ts": "2026-12-29T21:28:43.551Z",
-    "ch": "influencefranco",
-    "artists": "Kishana",
-    "title": "Double jeu"
-  },
-  {
-    "id": "718cb37b-4545-ea2d-8c91-2cb25c284363",
-    "ts": "2026-12-29T21:26:55.033Z",
-    "ch": "attitudefranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "230fa697-65fa-c624-a6b9-ebbafea8905d",
-    "ts": "2026-12-29T21:25:48.736Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Léa"
   }
 ]
