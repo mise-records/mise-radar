@@ -1,5 +1,33 @@
 [
   {
+    "id": "178c51c9-48e6-0040-b3df-40027dffde42",
+    "ts": "2026-12-30T12:43:52.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "eda57c0f-2aba-a244-7fc6-1d1f35c1cabf",
+    "ts": "2026-12-30T12:43:46.711Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "d4c86e86-ccc3-9f52-09f0-c42a8e9c505c",
+    "ts": "2026-12-30T12:42:45.082Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "ac8ecf9f-a3bb-da50-08a2-2ac2be18e0ce",
+    "ts": "2026-12-30T12:40:10.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Heureux d'un printemps (1978)"
+  },
+  {
     "id": "35bf6c49-d6aa-dc17-4e2a-27170b7d03e8",
     "ts": "2026-12-30T12:40:03.760Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "SUNNY SHINE",
     "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "53a46727-09fc-9235-45bf-ed68c49840fc",
-    "ts": "2026-12-29T16:56:49.008Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Une journee parfaite (2014)"
-  },
-  {
-    "id": "59466b91-dd55-b3d1-5888-12b5740b7136",
-    "ts": "2026-12-29T16:54:58.405Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "30f5ee99-825c-289e-620d-89c2e03f4baf",
-    "ts": "2026-12-29T16:54:11.904Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "3beca6c1-24a1-1023-3b72-3a12770ce34c",
-    "ts": "2026-12-29T16:54:09.153Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
   }
 ]
