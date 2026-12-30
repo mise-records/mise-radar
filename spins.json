@@ -1,5 +1,33 @@
 [
   {
+    "id": "a9bda8c8-cfac-1540-7555-26011318feac",
+    "ts": "2026-12-30T12:32:57.798Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "86e64d3d-e5c4-78bb-c6a0-18ab1b10f2b7",
+    "ts": "2026-12-30T12:32:31.227Z",
+    "ch": "attitudefranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Requiem pour un con (1968)"
+  },
+  {
+    "id": "b55e910f-2d6e-1f9f-9edf-ace909e128bc",
+    "ts": "2026-12-30T12:31:43.712Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "762c4ae0-59ee-a09f-3913-60f158693b7e",
+    "ts": "2026-12-30T12:30:14.108Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "Le mauvais temps"
+  },
+  {
     "id": "f1f1e4d6-27c1-2647-643f-500d634f4dd5",
     "ts": "2026-12-30T12:29:47.943Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rainmen",
     "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "fb59e388-6c61-a6d7-2471-8589fc833279",
-    "ts": "2026-12-29T16:46:11.381Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "053ad87d-a289-e93e-e50f-ae607912bce3",
-    "ts": "2026-12-29T16:45:45.609Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "J'ai demande a la lune (2002)"
-  },
-  {
-    "id": "ed5a7364-a18f-8aff-28ec-663ea65c9306",
-    "ts": "2026-12-29T16:44:07.095Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Magnifique"
-  },
-  {
-    "id": "322c54ce-9b19-ddd9-62fb-25454b4b184a",
-    "ts": "2026-12-29T16:42:45.349Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
   }
 ]
