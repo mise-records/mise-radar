@@ -1,5 +1,40 @@
 [
   {
+    "id": "b60b2264-b734-ab9d-f1e9-ab49c8e1c717",
+    "ts": "2026-12-30T07:43:01.093Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "4bfe2028-d73c-4ada-9007-1bd3dce9ece4",
+    "ts": "2026-12-30T07:42:04.454Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "b65da17e-10f8-94bf-3fd9-30cd02732c9c",
+    "ts": "2026-12-30T07:41:45.815Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "ed637b94-2bad-08c9-10a0-34107f6ef321",
+    "ts": "2026-12-30T07:39:41.875Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "d2bbe7a2-1af6-65d8-7d49-c45344404e66",
+    "ts": "2026-12-30T07:39:15.717Z",
+    "ch": "influencefranco",
+    "artists": "Annie Major-Matte",
+    "title": "Feu de paille (2003)"
+  },
+  {
     "id": "f7607f93-1596-6500-388c-12c7eb8fa285",
     "ts": "2026-12-30T07:37:26.716Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "0e30c90a-bf36-46dd-ed81-07910580784b",
-    "ts": "2026-12-29T11:57:11.041Z",
-    "ch": "influencefranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Quoi-ce tu fais ca pour"
-  },
-  {
-    "id": "c6cfba3a-1437-8695-93fa-1986db2369d2",
-    "ts": "2026-12-29T11:56:54.500Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
-  },
-  {
-    "id": "d6787a79-a0b9-05ed-a2e7-f22afe8b16df",
-    "ts": "2026-12-29T11:56:39.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "cdbe1059-6bba-bfd9-0f39-dcd3ad9b5778",
-    "ts": "2026-12-29T11:54:26.596Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "77541601-0894-c7ef-c026-de50e28a1c30",
-    "ts": "2026-12-29T11:53:55.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
   }
 ]
