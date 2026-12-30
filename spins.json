@@ -1,5 +1,26 @@
 [
   {
+    "id": "617ffd4b-7b59-d634-1c65-088a5c22856e",
+    "ts": "2026-12-30T11:08:17.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Le parapluie (1996)"
+  },
+  {
+    "id": "1bca4a10-2ac3-b53e-d548-962114417882",
+    "ts": "2026-12-30T11:07:53.654Z",
+    "ch": "attitudefranco",
+    "artists": "Forêt Marine",
+    "title": "Je construis mon château"
+  },
+  {
+    "id": "d7d28ea9-e027-a766-a6b3-926e357d877e",
+    "ts": "2026-12-30T11:06:47.967Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
     "id": "b5408b77-38ff-36e2-95ad-6d3f8c4a6c3d",
     "ts": "2026-12-30T11:04:34.699Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Futon Zebre",
     "title": "La Raison"
-  },
-  {
-    "id": "da8d649a-9d1a-3929-02cb-3826fd4f4eb9",
-    "ts": "2026-12-29T15:16:10.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Bashung",
-    "title": "Gaby, oh Gaby (1980)"
-  },
-  {
-    "id": "69aa312f-5856-b9b8-e751-26152075bc97",
-    "ts": "2026-12-29T15:15:19.518Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "89688662-868a-20db-840a-b37832c83029",
-    "ts": "2026-12-29T15:13:28.259Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
   }
 ]
