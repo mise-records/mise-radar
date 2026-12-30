@@ -1,5 +1,47 @@
 [
   {
+    "id": "5cc15f42-a203-3847-0495-6309064737b3",
+    "ts": "2026-12-30T18:59:36.031Z",
+    "ch": "influencefranco",
+    "artists": "DONALDA",
+    "title": "C FOU"
+  },
+  {
+    "id": "6639e746-7a35-313b-d2cb-5c39a20dc5f7",
+    "ts": "2026-12-30T18:59:35.912Z",
+    "ch": "attitudefranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "04572e7d-7fcb-61c1-0269-d20acf670e26",
+    "ts": "2026-12-30T18:59:34.216Z",
+    "ch": "lestubesfranco",
+    "artists": "Toulouse",
+    "title": "Cest toujours comme ca l'amour"
+  },
+  {
+    "id": "26573935-6060-a138-815b-5a58a47ff25a",
+    "ts": "2026-12-30T18:56:06.351Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Rock pour un gars d'bicyc' (1973)"
+  },
+  {
+    "id": "878e5196-f6bd-9cea-b468-ef663964bace",
+    "ts": "2026-12-30T18:56:05.963Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "b1119fc0-e0fb-68d4-f3f4-c7c6f99d87b1",
+    "ts": "2026-12-30T18:55:54.746Z",
+    "ch": "influencefranco",
+    "artists": "Eleonore Lagace",
+    "title": "Elle s'en fout"
+  },
+  {
     "id": "8d13177c-bd3e-3fdd-2c3b-3ae986af2bf6",
     "ts": "2026-12-30T18:53:09.483Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Peter Peter",
     "title": "Noir Eden"
-  },
-  {
-    "id": "19c2db44-6917-ee47-0196-a35a7a5cd8c4",
-    "ts": "2026-12-29T23:05:46.407Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Led Zeppline"
-  },
-  {
-    "id": "fafb2b5a-b4c5-94fa-1f67-ea259bb130b0",
-    "ts": "2026-12-29T23:03:03.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "8528df1d-f3b7-abd3-96fd-a2f897514a09",
-    "ts": "2026-12-29T23:02:54.965Z",
-    "ch": "attitudefranco",
-    "artists": "Patrick Watson",
-    "title": "Je te laisserai des mots"
-  },
-  {
-    "id": "c7efb940-1029-cda0-7204-4b7cf7c5e2f2",
-    "ts": "2026-12-29T23:02:40.550Z",
-    "ch": "influencefranco",
-    "artists": "Mirani Coelho",
-    "title": "Caramel salé"
-  },
-  {
-    "id": "b47db4ed-cb41-9e39-f507-6f88a740eb06",
-    "ts": "2026-12-29T23:00:07.609Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Les neons du last call"
-  },
-  {
-    "id": "4c8e6e03-75aa-be4a-18cb-e506717ce21d",
-    "ts": "2026-12-29T23:00:07.074Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
   }
 ]
