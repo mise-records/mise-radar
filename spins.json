@@ -1,5 +1,26 @@
 [
   {
+    "id": "a036dbfc-4101-9249-596c-ba0f0fe4bb60",
+    "ts": "2026-12-30T04:52:12.342Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "61fe2a19-66cb-a939-4423-a542d3a0da61",
+    "ts": "2026-12-30T04:52:05.619Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Uber (feat. Tizzo)"
+  },
+  {
+    "id": "da179499-df8d-0cb9-e222-721f6cedd47d",
+    "ts": "2026-12-30T04:51:10.333Z",
+    "ch": "attitudefranco",
+    "artists": "Jeremi Mourand",
+    "title": "Ecrivain muscle"
+  },
+  {
     "id": "06cbc4c2-6342-0945-96c6-dbcf3021ae94",
     "ts": "2026-12-30T04:49:39.272Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Surette",
     "title": "Fou fou fou"
-  },
-  {
-    "id": "6a640d4a-ae89-845b-a30e-f60c492dfb76",
-    "ts": "2026-12-29T09:02:53.742Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "279b7648-bda8-9e96-7b92-747ef98f7e0a",
-    "ts": "2026-12-29T09:01:39.798Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Led Zeppline"
-  },
-  {
-    "id": "713bee80-8c8d-768f-6170-bdb048206312",
-    "ts": "2026-12-29T09:01:22.982Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
   }
 ]
