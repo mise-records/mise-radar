@@ -1,5 +1,12 @@
 [
   {
+    "id": "d31af8b4-cebc-db80-ead4-1f3ff1739bae",
+    "ts": "2026-12-30T21:38:15.247Z",
+    "ch": "influencefranco",
+    "artists": "Sarcass",
+    "title": "Laisser tout derriere"
+  },
+  {
     "id": "784f7d6f-091f-4e84-10e5-0e4470cb92eb",
     "ts": "2026-12-30T21:35:40.587Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Salome Leclerc",
     "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "89a9d176-16a5-696d-6da0-5ad12d556c63",
-    "ts": "2026-12-30T02:22:08.193Z",
-    "ch": "influencefranco",
-    "artists": "Eva Rosa",
-    "title": "Missile"
   }
 ]
