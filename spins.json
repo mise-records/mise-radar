@@ -1,5 +1,68 @@
 [
   {
+    "id": "ad28ea1b-bd56-2e4e-8feb-02051d373fa4",
+    "ts": "2026-12-30T18:37:46.381Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "c70da340-6bfa-c62a-d316-00d97b0ac15c",
+    "ts": "2026-12-30T18:36:57.613Z",
+    "ch": "attitudefranco",
+    "artists": "Lord Huron",
+    "title": "Ton Autre Vie (feat. Sarah Dugas)"
+  },
+  {
+    "id": "58612db9-9c91-1caa-b53b-c96b0d3620cf",
+    "ts": "2026-12-30T18:36:55.687Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "5e76d43c-2aa2-d46a-3cd8-fb0ed54ded19",
+    "ts": "2026-12-30T18:33:57.751Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "a8a0f587-baf4-a990-b29e-17cb61b878fb",
+    "ts": "2026-12-30T18:33:56.858Z",
+    "ch": "attitudefranco",
+    "artists": "Les Louanges",
+    "title": "Bonne chance"
+  },
+  {
+    "id": "433cbb60-7d7b-e7ba-a57a-69158f4d4f8d",
+    "ts": "2026-12-30T18:33:29.571Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
+    "id": "f4510436-ce5e-db04-ac33-a45e34d783d3",
+    "ts": "2026-12-30T18:30:55.455Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Harmonie du soir a Chateauguay"
+  },
+  {
+    "id": "5ae0e3b8-81cb-0eeb-50f4-c4af53bbdbb1",
+    "ts": "2026-12-30T18:29:54.501Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Différents"
+  },
+  {
+    "id": "fbd87bcf-c104-0077-eaa0-2e7fc415a312",
+    "ts": "2026-12-30T18:29:44.878Z",
+    "ch": "attitudefranco",
+    "artists": "Charlie-Rose",
+    "title": "Echos"
+  },
+  {
     "id": "94d698ac-cfcd-b725-d5cb-cc678fe3b6fb",
     "ts": "2026-12-30T18:27:52.570Z",
     "ch": "lestubesfranco",
@@ -6935,68 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sans Pression",
     "title": "Différents"
-  },
-  {
-    "id": "6f9a6e6c-22e5-fde6-b1aa-bde7d1cc45cc",
-    "ts": "2026-12-29T22:42:53.353Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "797cc047-0ae4-4d0b-160c-76871f895b9b",
-    "ts": "2026-12-29T22:42:05.710Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "f4ff0865-8ccf-5fdd-b5ef-a18afdaf027b",
-    "ts": "2026-12-29T22:40:37.152Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
-  },
-  {
-    "id": "767f8ad9-3f3b-fcd4-f981-ea94ab5fc29b",
-    "ts": "2026-12-29T22:38:36.730Z",
-    "ch": "attitudefranco",
-    "artists": "Rouge Pompier",
-    "title": "Transfusion"
-  },
-  {
-    "id": "b4fafec4-4f83-b6d0-da69-f0988b786dfa",
-    "ts": "2026-12-29T22:37:47.365Z",
-    "ch": "influencefranco",
-    "artists": "Queen Ka",
-    "title": "Ca commence (Poeme de Catherine Cote)"
-  },
-  {
-    "id": "9b8fe6b2-2497-074d-f7a5-550009b0ff74",
-    "ts": "2026-12-29T22:37:14.182Z",
-    "ch": "lestubesfranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "7c16dbf5-fdb5-bdc8-ab82-6ef0b1760c10",
-    "ts": "2026-12-29T22:35:45.054Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Tout recommence"
-  },
-  {
-    "id": "ee5aed21-78ad-5303-d741-1079f5c9abc3",
-    "ts": "2026-12-29T22:34:46.751Z",
-    "ch": "influencefranco",
-    "artists": "Corneille & Vitaa",
-    "title": "Ensemble"
-  },
-  {
-    "id": "22497750-9940-6d30-72aa-cbbfb120bda0",
-    "ts": "2026-12-29T22:33:10.387Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
   }
 ]
