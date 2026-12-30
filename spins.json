@@ -1,5 +1,47 @@
 [
   {
+    "id": "35bf6c49-d6aa-dc17-4e2a-27170b7d03e8",
+    "ts": "2026-12-30T12:40:03.760Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "597dd80f-f488-3461-6662-2632f753baa7",
+    "ts": "2026-12-30T12:40:03.685Z",
+    "ch": "attitudefranco",
+    "artists": "Queen Ka",
+    "title": "Pour toi (Poeme de Gilbert Langevin)"
+  },
+  {
+    "id": "443316d4-b8ba-339f-1523-c947f674b522",
+    "ts": "2026-12-30T12:37:14.525Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Diva"
+  },
+  {
+    "id": "ec105c7d-2f0c-4377-e6c4-93dec52a1f82",
+    "ts": "2026-12-30T12:36:44.780Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "b4f7c850-2b52-bc36-ce9f-db4bc4ac3739",
+    "ts": "2026-12-30T12:35:33.742Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
+    "id": "34b42e25-a362-b214-a0ea-ff2f22d9dfa4",
+    "ts": "2026-12-30T12:34:45.547Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
     "id": "a9bda8c8-cfac-1540-7555-26011318feac",
     "ts": "2026-12-30T12:32:57.798Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Elo",
     "title": "Mais n'oublie pas"
-  },
-  {
-    "id": "a3413eed-ee5f-0ab0-b31e-d4e0c4e478a7",
-    "ts": "2026-12-29T16:52:20.188Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "710d8217-577a-9e64-02c4-6864bcfa7f9f",
-    "ts": "2026-12-29T16:52:00.073Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "e5cf9856-487b-2c38-7250-62cd5b7f4bf1",
-    "ts": "2026-12-29T16:50:48.531Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "2e7d3c14-2b88-a66d-071e-0052b0d84e89",
-    "ts": "2026-12-29T16:49:13.864Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Femme de reve (1973)"
-  },
-  {
-    "id": "b9f19945-4259-aea3-59d5-1f474c5145c9",
-    "ts": "2026-12-29T16:48:36.000Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "d1a7c4b9-47ea-2b80-f36f-bcaac884a014",
-    "ts": "2026-12-29T16:46:51.131Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
