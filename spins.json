@@ -1,5 +1,26 @@
 [
   {
+    "id": "35acd427-aa34-34c4-aa8c-76ac10f36848",
+    "ts": "2026-12-30T19:23:23.836Z",
+    "ch": "attitudefranco",
+    "artists": "Lavande",
+    "title": "La tour"
+  },
+  {
+    "id": "bd752094-f535-1a42-7f5e-e41489a73330",
+    "ts": "2026-12-30T19:22:13.778Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "b36bf1ed-ccdc-b466-7f77-a10924b254f3",
+    "ts": "2026-12-30T19:20:55.663Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
     "id": "1e5df713-238c-088c-d875-4a2bbc536dfb",
     "ts": "2026-12-30T19:19:42.302Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jodo Kast, L'Gros, DJ.Horg",
     "title": "Hard"
-  },
-  {
-    "id": "7ba2a2a1-1787-b089-f558-997ed9ac18ed",
-    "ts": "2026-12-29T23:28:31.510Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "maison-chalet II"
-  },
-  {
-    "id": "9a444097-c974-fa8a-d5d5-cd12d9640e2e",
-    "ts": "2026-12-29T23:27:00.486Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Freres A Ch'val",
-    "title": "Cauchemar (1995)"
-  },
-  {
-    "id": "b2e2484f-edee-58c0-cf56-403477fbcf25",
-    "ts": "2026-12-29T23:26:42.931Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
   }
 ]
