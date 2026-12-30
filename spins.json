@@ -1,5 +1,26 @@
 [
   {
+    "id": "76dbc0ff-f51b-792e-4385-3f88fb2454de",
+    "ts": "2026-12-30T21:12:35.521Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Magouilleux"
+  },
+  {
+    "id": "222ce8c4-35a4-93b3-5304-5790d6d3601a",
+    "ts": "2026-12-30T21:12:10.111Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "125ba391-35ea-9175-7d74-b486e250e510",
+    "ts": "2026-12-30T21:11:38.941Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
     "id": "7289d9fa-fd1b-49ba-442c-71b4382623c1",
     "ts": "2026-12-30T21:08:55.638Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "67eea1f2-c4a5-cef2-a41e-80ce93eb322b",
-    "ts": "2026-12-30T01:48:45.251Z",
-    "ch": "influencefranco",
-    "artists": "Amay Laoni",
-    "title": "L'heritiere"
-  },
-  {
-    "id": "a81fa88a-b436-db36-c61e-67ac8680025d",
-    "ts": "2026-12-30T01:47:55.778Z",
-    "ch": "attitudefranco",
-    "artists": "LNH",
-    "title": "CBJ 3 MTL 1 P3"
-  },
-  {
-    "id": "aab3a602-67f0-714e-e2f7-be686b6e6778",
-    "ts": "2026-12-30T01:46:16.203Z",
-    "ch": "influencefranco",
-    "artists": "Sens Uniq",
-    "title": "Demain"
   }
 ]
