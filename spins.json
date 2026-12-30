@@ -1,5 +1,26 @@
 [
   {
+    "id": "cc2aead8-0ef5-38e8-09fc-426fb75fbc84",
+    "ts": "2026-12-30T13:03:27.203Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "a2246f7b-21c0-79a0-1c40-68aa273e1fc7",
+    "ts": "2026-12-30T13:02:46.789Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "b817ea00-6b25-1116-e880-bf80393b227a",
+    "ts": "2026-12-30T13:01:26.967Z",
+    "ch": "attitudefranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
     "id": "cdc645f1-a864-9e5a-845f-9635a1964688",
     "ts": "2026-12-30T12:59:42.511Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Orlanda",
     "title": "La meme"
-  },
-  {
-    "id": "663e2916-eaf4-90d8-6cf5-d8a77c3559a6",
-    "ts": "2026-12-29T17:11:58.477Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "201e1107-19cd-a496-3c81-1d4e373d0ae3",
-    "ts": "2026-12-29T17:10:36.541Z",
-    "ch": "attitudefranco",
-    "artists": "Visrei",
-    "title": "A demi-croise"
-  },
-  {
-    "id": "c80d0bfd-cc5b-7eec-a31e-037dd041dbd7",
-    "ts": "2026-12-29T17:10:00.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
   }
 ]
