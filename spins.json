@@ -1,5 +1,47 @@
 [
   {
+    "id": "24da3824-af98-a8b6-1b48-d0ebbd7e9588",
+    "ts": "2026-12-30T16:34:49.920Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Ariane Roy",
+    "title": "Champagne rubis"
+  },
+  {
+    "id": "72b3d8ad-1f26-5f76-8602-0b5496547557",
+    "ts": "2026-12-30T16:34:24.007Z",
+    "ch": "influencefranco",
+    "artists": "Olivia Stone",
+    "title": "Isabelle"
+  },
+  {
+    "id": "22f0919a-e8b2-3780-20c7-a332f54b8bab",
+    "ts": "2026-12-30T16:31:45.085Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
+    "id": "4b205c05-e883-6d7a-679e-d45bf6310752",
+    "ts": "2026-12-30T16:31:40.520Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "42717783-1a31-6d93-2c69-c4f2e930b8bd",
+    "ts": "2026-12-30T16:30:04.824Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "d4d855db-0150-2286-c579-328fc8a25cc7",
+    "ts": "2026-12-30T16:29:23.213Z",
+    "ch": "influencefranco",
+    "artists": "Laf",
+    "title": "June"
+  },
+  {
     "id": "46039cf0-2ee0-47e9-8a6f-c7c89aaa540c",
     "ts": "2026-12-30T16:28:43.831Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "2Freres",
     "title": "Carolane"
-  },
-  {
-    "id": "ab42f8d3-1f28-69db-4ac3-5d86b78bf7d6",
-    "ts": "2026-12-29T20:40:41.916Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "a2554600-2b5c-bc3a-9d75-4016b79caab0",
-    "ts": "2026-12-29T20:40:05.673Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Les coeurs sur la plage"
-  },
-  {
-    "id": "70b8dc73-5ea4-492f-153b-603edb736746",
-    "ts": "2026-12-29T20:37:23.793Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Amour ecran"
-  },
-  {
-    "id": "9ec73f91-5f19-31d1-392e-a5df17f88fd8",
-    "ts": "2026-12-29T20:36:45.609Z",
-    "ch": "attitudefranco",
-    "artists": "Oli Féra",
-    "title": "Pick-up truck"
-  },
-  {
-    "id": "826d8bda-9456-f6df-3801-bb58bf60987c",
-    "ts": "2026-12-29T20:34:58.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "2b237bf4-c66b-6538-5278-2dc8be610178",
-    "ts": "2026-12-29T20:34:56.761Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Sonje (feat. Kelly Krow)"
   }
 ]
