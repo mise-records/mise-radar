@@ -1,5 +1,33 @@
 [
   {
+    "id": "32d043b5-e305-7e9e-3e79-8703615e9547",
+    "ts": "2026-12-30T01:02:25.542Z",
+    "ch": "influencefranco",
+    "artists": "En Stereo",
+    "title": "Clair-obscur"
+  },
+  {
+    "id": "4f3973a4-8b9c-baa6-9a9c-7211366cc1da",
+    "ts": "2026-12-30T01:02:14.059Z",
+    "ch": "attitudefranco",
+    "artists": "LNH",
+    "title": "CBJ 2 MTL 1 P2"
+  },
+  {
+    "id": "258fc54c-7e0d-0f0f-5338-d7d28128cab5",
+    "ts": "2026-12-30T01:01:53.116Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "32468b17-ae25-02a4-b845-164806dc838f",
+    "ts": "2026-12-30T00:59:08.209Z",
+    "ch": "influencefranco",
+    "artists": "Melissa Bedard",
+    "title": "Aime-toi comme ca"
+  },
+  {
     "id": "83e186c4-2496-0cf0-401c-059de75c8b50",
     "ts": "2026-12-30T00:56:22.552Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme & Souldia",
     "title": "Bruler les ponts"
-  },
-  {
-    "id": "a7191cc0-bd65-1bdf-f736-fd9cc74cff06",
-    "ts": "2026-12-29T05:44:15.429Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "8654548a-7499-a5ee-8f78-f330907acc0d",
-    "ts": "2026-12-29T05:43:14.426Z",
-    "ch": "attitudefranco",
-    "artists": "Méchant colosse",
-    "title": "Que Dieu blesse l'Amérique"
-  },
-  {
-    "id": "b31fb8e4-5918-de91-9c02-e855f419afe7",
-    "ts": "2026-12-29T05:42:13.611Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "82aebc08-9812-28e4-e0bb-334cbfad90a5",
-    "ts": "2026-12-29T05:40:02.016Z",
-    "ch": "attitudefranco",
-    "artists": "Ultramarine",
-    "title": "Abyssal"
   }
 ]
