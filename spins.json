@@ -1,5 +1,40 @@
 [
   {
+    "id": "1f607f60-43c5-b447-e88f-4f78e632bed3",
+    "ts": "2026-12-30T05:59:22.108Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
+    "id": "5f1f9307-a330-b57b-ebc9-2b71a6659922",
+    "ts": "2026-12-30T05:58:32.191Z",
+    "ch": "attitudefranco",
+    "artists": "Gros Mené",
+    "title": "St-Prime"
+  },
+  {
+    "id": "30178b80-efd3-a38d-967b-aafcd53378d1",
+    "ts": "2026-12-30T05:58:19.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Je dois m'en aller (1986)"
+  },
+  {
+    "id": "03aea720-1210-9de9-f3f6-a8af78393040",
+    "ts": "2026-12-30T05:55:12.563Z",
+    "ch": "influencefranco",
+    "artists": "Nic Boulay",
+    "title": "Un peu plus longtemps (av. Caro Dupont)"
+  },
+  {
+    "id": "cbe1541f-b81e-657d-2812-b67d92f17c2c",
+    "ts": "2026-12-30T05:54:29.712Z",
+    "ch": "attitudefranco",
+    "artists": "Reanimator",
+    "title": "L'appel du vide"
+  },
+  {
     "id": "42937c93-2013-f154-6957-d4ec8623f152",
     "ts": "2026-12-30T05:53:29.404Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charles Aznavour",
     "title": "Hier encore (1964)"
-  },
-  {
-    "id": "4910fda9-0bb1-8e6e-b01e-9cca75af1401",
-    "ts": "2026-12-29T10:10:46.035Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "5c95a02f-5038-e8f4-2456-f4264f37f9a3",
-    "ts": "2026-12-29T10:09:00.070Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Lune de novembre (2005)"
-  },
-  {
-    "id": "83700dcb-a751-2e1c-2e4f-08720c533cc1",
-    "ts": "2026-12-29T10:07:59.053Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "2c175aa9-ae6e-ff05-a620-6e83b3f1dc2a",
-    "ts": "2026-12-29T10:06:50.744Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "18d6dd67-655b-0b87-1bb7-d5adf190ab34",
-    "ts": "2026-12-29T10:04:49.069Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
   }
 ]
