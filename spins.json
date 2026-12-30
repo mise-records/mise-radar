@@ -1,5 +1,26 @@
 [
   {
+    "id": "ace3661e-80d3-9981-dc36-858ad9b72b7e",
+    "ts": "2026-12-30T02:04:41.780Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "371f270f-d513-7584-0702-4815437bf8c9",
+    "ts": "2026-12-30T02:01:57.445Z",
+    "ch": "influencefranco",
+    "artists": "MJE Cassettes",
+    "title": "Un mirage"
+  },
+  {
+    "id": "52716f6a-0d85-d96c-7099-d2a3c8c9e043",
+    "ts": "2026-12-30T01:59:25.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
     "id": "d6ac3a10-a5d6-075d-68fb-8bb2b221b605",
     "ts": "2026-12-30T01:58:30.611Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jérémi Mourand",
     "title": "56"
-  },
-  {
-    "id": "d3d169e4-d350-8b04-f1ff-9074173c00c2",
-    "ts": "2026-12-29T06:28:42.971Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Entre Mozart et Jagger (1987)"
-  },
-  {
-    "id": "12866e27-06cb-b181-8af7-01a6e75123a1",
-    "ts": "2026-12-29T06:28:05.131Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Jouer"
-  },
-  {
-    "id": "d5c2af5b-82c5-c402-b958-d2a0e1d17270",
-    "ts": "2026-12-29T06:25:05.278Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
   }
 ]
