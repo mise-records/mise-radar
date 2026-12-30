@@ -1,5 +1,26 @@
 [
   {
+    "id": "d5039ac6-40f4-95e4-d72f-20d8e1fbd218",
+    "ts": "2026-12-30T10:59:23.364Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "a0a43633-fb81-079a-9743-c1923287094d",
+    "ts": "2026-12-30T10:57:01.756Z",
+    "ch": "attitudefranco",
+    "artists": "Safia Nolin",
+    "title": "djurdjura (جبال جرجرة)"
+  },
+  {
+    "id": "737c0fda-6d1b-5c12-f70b-aecd9fadeacc",
+    "ts": "2026-12-30T10:56:56.116Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Pas pire"
+  },
+  {
     "id": "07fb78d4-a539-5bcb-3981-f2d5b3f54877",
     "ts": "2026-12-30T10:54:16.159Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Toxic (to Me) - French Version"
-  },
-  {
-    "id": "42499d4c-163d-6ed8-ab33-ed8530b598dc",
-    "ts": "2026-12-29T15:05:45.081Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "4ba43908-6f3d-5e57-b78c-6e465579b68d",
-    "ts": "2026-12-29T15:04:50.672Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "e593b9be-bf26-e9ac-8d60-b332462a93f6",
-    "ts": "2026-12-29T15:04:39.834Z",
-    "ch": "attitudefranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
