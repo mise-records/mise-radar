@@ -1,5 +1,26 @@
 [
   {
+    "id": "9d79a4c4-0027-ad40-f393-f73e8222734c",
+    "ts": "2026-12-30T04:42:03.414Z",
+    "ch": "influencefranco",
+    "artists": "Mc Solaar",
+    "title": "Caroline (1991)"
+  },
+  {
+    "id": "92efc4e1-08d2-eb1c-599e-4dad7e6c54ff",
+    "ts": "2026-12-30T04:40:55.278Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "39f714f7-8093-d925-0364-4750f54bd1e1",
+    "ts": "2026-12-30T04:40:15.527Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
     "id": "9d64420e-f83c-dc2e-a888-92b284d9fec1",
     "ts": "2026-12-30T04:38:54.060Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Keith Kouna",
     "title": "Oublie ça (2008)"
-  },
-  {
-    "id": "6332f2bf-3561-f7ca-52c1-356054ebe9e2",
-    "ts": "2026-12-29T08:51:35.252Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "d6dcd5ce-3b38-2df5-9579-7757c4b71b9f",
-    "ts": "2026-12-29T08:50:56.490Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "c3997496-0029-7ae1-7c2b-9c740e7ffebe",
-    "ts": "2026-12-29T08:50:28.164Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine Dagenais",
-    "title": "Avant que le fleuve nous avale"
   }
 ]
