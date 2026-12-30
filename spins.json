@@ -1,5 +1,47 @@
 [
   {
+    "id": "aa275256-8c46-37a0-669f-c36c0932cdf3",
+    "ts": "2026-12-30T21:20:07.253Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Seulement qu'une aventure (1985)"
+  },
+  {
+    "id": "92901fc5-3d1b-3dc8-6dba-1bbb37473007",
+    "ts": "2026-12-30T21:19:33.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "d5040213-5f0f-1fad-2e8b-a99d51b36c13",
+    "ts": "2026-12-30T21:19:21.602Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Pourquoi"
+  },
+  {
+    "id": "5f384d68-82b0-fd52-f51d-b793c9f75523",
+    "ts": "2026-12-30T21:16:14.753Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Toujours la roue"
+  },
+  {
+    "id": "9fa5c631-cba5-84ae-c7d2-396dacf0353a",
+    "ts": "2026-12-30T21:16:14.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "8825dd2f-2fcb-1214-df3e-1fb7caa00563",
+    "ts": "2026-12-30T21:16:06.378Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
     "id": "76dbc0ff-f51b-792e-4385-3f88fb2454de",
     "ts": "2026-12-30T21:12:35.521Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "d6ac3a10-a5d6-075d-68fb-8bb2b221b605",
-    "ts": "2026-12-30T01:58:30.611Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Combustible"
-  },
-  {
-    "id": "a46ac0cc-961d-7942-f75e-cadd9e6cc3c3",
-    "ts": "2026-12-30T01:57:24.995Z",
-    "ch": "lestubesfranco",
-    "artists": "Gab Bouchard",
-    "title": "ENCORE ENCORE"
-  },
-  {
-    "id": "f0e53b3f-dba2-29db-431e-1ca14b34d8cd",
-    "ts": "2026-12-30T01:55:07.938Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Papillon"
-  },
-  {
-    "id": "1adca36d-8969-83a5-a667-5c7d93dfff9e",
-    "ts": "2026-12-30T01:54:18.429Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "2f9fd652-0b44-8682-311a-9ddfd6e703b0",
-    "ts": "2026-12-30T01:52:18.132Z",
-    "ch": "influencefranco",
-    "artists": "Christa Maria",
-    "title": "Le Cri"
-  },
-  {
-    "id": "edbb2377-72f5-5e6a-cea9-e9f10386d4e2",
-    "ts": "2026-12-30T01:49:41.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
   }
 ]
