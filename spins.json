@@ -1,5 +1,26 @@
 [
   {
+    "id": "2db92edc-6376-ddd9-cd8d-f106e9679a0a",
+    "ts": "2026-12-30T14:48:27.063Z",
+    "ch": "attitudefranco",
+    "artists": "Mélodie-Jade",
+    "title": "le monde est une femme"
+  },
+  {
+    "id": "19d02ca2-5c13-4d87-0fb3-f49975a0e08c",
+    "ts": "2026-12-30T14:47:44.462Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "c5cfd119-0845-a5dc-67df-9e0d7a10541a",
+    "ts": "2026-12-30T14:45:07.114Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
     "id": "1e467e6f-4e3a-d686-b06b-00ad0cdeb907",
     "ts": "2026-12-30T14:44:18.543Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "fd13e1cb-b3e2-2842-ba3b-891a48e61f40",
-    "ts": "2026-12-29T18:52:46.272Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "f6a610e9-4ab3-06da-4a06-953f289ddb97",
-    "ts": "2026-12-29T18:51:45.023Z",
-    "ch": "attitudefranco",
-    "artists": "Kabir Kouba",
-    "title": "Ahsonta (ft. Joanie Picard Legare)"
-  },
-  {
-    "id": "2b915c1c-1a32-8206-1929-ced2abda01ff",
-    "ts": "2026-12-29T18:49:50.715Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
   }
 ]
