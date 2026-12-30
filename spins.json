@@ -1,5 +1,26 @@
 [
   {
+    "id": "19fb3bc9-b964-efe9-dd56-33ad741b83ac",
+    "ts": "2026-12-30T03:18:37.799Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "5f11201b-1a71-6463-26e4-752bc197f887",
+    "ts": "2026-12-30T03:18:23.941Z",
+    "ch": "attitudefranco",
+    "artists": "Pascal Larose & l'Orchestre savoureux",
+    "title": "La tete a terre"
+  },
+  {
+    "id": "d5188261-5fa8-208e-bdbb-7c430b7cadb4",
+    "ts": "2026-12-30T03:17:58.215Z",
+    "ch": "influencefranco",
+    "artists": "Lil Drew Tjr La,. Loussa",
+    "title": "Valide"
+  },
+  {
     "id": "2eba82c1-af9e-9967-7baa-ea15e4b91988",
     "ts": "2026-12-30T03:15:08.577Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clara Luciani",
     "title": "Cette vie"
-  },
-  {
-    "id": "9130895b-43bc-d5a7-5daa-91aded0a8833",
-    "ts": "2026-12-29T07:26:15.127Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "183bcead-4418-027b-9237-c751d5c905cc",
-    "ts": "2026-12-29T07:25:55.419Z",
-    "ch": "attitudefranco",
-    "artists": "Gilles Rivard",
-    "title": "Quelle belle vie (1978)"
-  },
-  {
-    "id": "efd5e02b-5bb4-beb3-7b47-1d1e192634c4",
-    "ts": "2026-12-29T07:25:49.171Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
   }
 ]
