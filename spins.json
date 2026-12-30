@@ -1,5 +1,33 @@
 [
   {
+    "id": "123b3bae-4b36-1a0c-5bf1-9c6333255e65",
+    "ts": "2026-12-30T08:03:10.700Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Couleur peau (Your Next Token Asian Friend)"
+  },
+  {
+    "id": "934e452f-07bf-6e5f-6526-cc3c14036f1a",
+    "ts": "2026-12-30T08:01:52.418Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "7392db09-13a1-77d2-3a6c-186970db010c",
+    "ts": "2026-12-30T08:00:13.044Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Anomie"
+  },
+  {
+    "id": "59158e42-e96f-3be2-36db-19a889f7eb26",
+    "ts": "2026-12-30T08:00:09.256Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
     "id": "57c30ad2-e342-c7a1-ff8a-d7ae152cf43c",
     "ts": "2026-12-30T07:58:02.108Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Bebe requin (1967)"
-  },
-  {
-    "id": "5aba5af6-47d0-a302-0a66-a420c4dcc661",
-    "ts": "2026-12-29T12:17:08.160Z",
-    "ch": "attitudefranco",
-    "artists": "Ingrid St-Pierre & Frannie Holder",
-    "title": "Elles"
-  },
-  {
-    "id": "c4fc953d-188f-0c94-00c1-87679405d62d",
-    "ts": "2026-12-29T12:16:08.896Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "feb12c87-a532-1739-bcd1-bf6a2d242c55",
-    "ts": "2026-12-29T12:14:41.824Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "daf4785e-417a-3d5c-6ede-ee981cb2e22f",
-    "ts": "2026-12-29T12:13:15.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
   }
 ]
