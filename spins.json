@@ -1,5 +1,26 @@
 [
   {
+    "id": "054a0291-ce52-b1fc-0775-68c9191fe04f",
+    "ts": "2026-12-30T06:43:44.485Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Ghir hak"
+  },
+  {
+    "id": "6a4d195f-b9eb-d353-a19a-3bf52fc04cf6",
+    "ts": "2026-12-30T06:43:17.822Z",
+    "ch": "attitudefranco",
+    "artists": "Interdit les chiens",
+    "title": "ABC No Rio"
+  },
+  {
+    "id": "ba607203-034f-3e65-b19b-f97e2fc40c1d",
+    "ts": "2026-12-30T06:41:14.246Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Double vie (1985)"
+  },
+  {
     "id": "d8443f2d-0870-9612-0f77-f4a7f2251a3a",
     "ts": "2026-12-30T06:40:08.818Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Caracol X High Klassified",
     "title": "Tout Est Different (remix)"
-  },
-  {
-    "id": "dce51705-3681-3686-c25e-03b534126844",
-    "ts": "2026-12-29T10:57:05.979Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "68384ec8-111d-0ec2-c69b-09421c9c50bb",
-    "ts": "2026-12-29T10:57:05.324Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier, Daniel Lavoie, Laurent Guardo",
-    "title": "La riviere de Cassis"
-  },
-  {
-    "id": "0b9617eb-ecab-3381-1d78-bbc3d9381a0d",
-    "ts": "2026-12-29T10:54:16.628Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
   }
 ]
