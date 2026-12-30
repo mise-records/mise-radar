@@ -1,5 +1,26 @@
 [
   {
+    "id": "a1b08dd2-836e-339f-2ee9-ab6d67f5af3a",
+    "ts": "2026-12-30T01:18:17.293Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "J'pas stresse"
+  },
+  {
+    "id": "3a5d334c-8b0e-3720-a363-9313288852f3",
+    "ts": "2026-12-30T01:17:56.178Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Celle qui va (1986)"
+  },
+  {
+    "id": "cf44e9b8-17da-b03b-0f7c-57ba54db970d",
+    "ts": "2026-12-30T01:15:45.705Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Pas Prevu"
+  },
+  {
     "id": "e0a45816-3fc6-f17f-ff6d-6995a1d4ea15",
     "ts": "2026-12-30T01:13:58.237Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jenny Salgado",
     "title": "Je me seme"
-  },
-  {
-    "id": "b29c75b5-6c92-3117-ad4e-d1f7929ec5c6",
-    "ts": "2026-12-29T05:54:30.401Z",
-    "ch": "attitudefranco",
-    "artists": "Berurier Noir",
-    "title": "En pensant"
-  },
-  {
-    "id": "4d95d051-ccff-7bb6-25fd-af2ab8b77c60",
-    "ts": "2026-12-29T05:54:29.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "589d9733-a683-9cb4-d3da-6500c28f99ee",
-    "ts": "2026-12-29T05:51:52.837Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "Mourir j’aime trop ca"
   }
 ]
