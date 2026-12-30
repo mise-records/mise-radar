@@ -1,5 +1,26 @@
 [
   {
+    "id": "c2f2ad2f-0fec-4fca-6a78-ba374198b13f",
+    "ts": "2026-12-30T02:34:17.233Z",
+    "ch": "influencefranco",
+    "artists": "Moses Bélanger, Claudia Bouvette, Mantisse",
+    "title": "Rien"
+  },
+  {
+    "id": "db4e2b3a-970d-8a46-58e7-20178eecfad3",
+    "ts": "2026-12-30T02:31:51.475Z",
+    "ch": "influencefranco",
+    "artists": "Chloé Doyon & Mc Grizz",
+    "title": "Rester"
+  },
+  {
+    "id": "582d1cf3-2b1c-b785-bc8d-5ccb6f040376",
+    "ts": "2026-12-30T02:31:35.518Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
     "id": "e7480144-705c-7f5b-edef-38aac784fda6",
     "ts": "2026-12-30T02:28:42.630Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Disskidz",
     "title": "Vagabond"
-  },
-  {
-    "id": "d3c84f04-5faa-a2e6-ce24-f68a6ed68501",
-    "ts": "2026-12-29T06:50:55.094Z",
-    "ch": "attitudefranco",
-    "artists": "Dynamite Shakers",
-    "title": "Nightclub (Live chez Moune)"
-  },
-  {
-    "id": "0a65f576-10d0-d1be-4aa1-2c9af78c3c1a",
-    "ts": "2026-12-29T06:50:25.328Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Mon chum Remi"
-  },
-  {
-    "id": "d2d585dd-f9ac-02f0-d70e-5157a8e95960",
-    "ts": "2026-12-29T06:49:13.004Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Le Stade"
   }
 ]
