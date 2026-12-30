@@ -1,5 +1,40 @@
 [
   {
+    "id": "416e1196-1cb9-3d78-528f-4f062f4c4940",
+    "ts": "2026-12-30T04:19:02.569Z",
+    "ch": "influencefranco",
+    "artists": "Racine",
+    "title": "D.D.C. (Drogue de choix)"
+  },
+  {
+    "id": "47a38098-e05a-5d76-bf77-02093a7f6574",
+    "ts": "2026-12-30T04:17:46.831Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "a5dc8fce-9ea2-6011-11f1-20c63b5d6e6b",
+    "ts": "2026-12-30T04:17:25.310Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "bf50cd10-22f2-3d43-aa80-cbddb3b539a0",
+    "ts": "2026-12-30T04:16:08.514Z",
+    "ch": "influencefranco",
+    "artists": "Beast & Sans Pression",
+    "title": "Saute"
+  },
+  {
+    "id": "a9dcdb9f-2cf6-3296-efd6-4e08d8dfb22d",
+    "ts": "2026-12-30T04:14:28.904Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Deux coeurs (av. Halo Maud)"
+  },
+  {
     "id": "7d63e1df-902d-de4c-afeb-74cb8e750e7d",
     "ts": "2026-12-30T04:13:26.182Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "122b069b-0e48-340d-35dc-c0cba879bf38",
-    "ts": "2026-12-29T08:27:01.875Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "26a6abae-b7c8-e717-d40c-15edee23874c",
-    "ts": "2026-12-29T08:26:42.370Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "40156077-298a-caf0-419a-b3dd4777e9bd",
-    "ts": "2026-12-29T08:25:23.940Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
-  },
-  {
-    "id": "b681407e-da4e-eb19-2244-ce812a448a08",
-    "ts": "2026-12-29T08:23:28.476Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Fugain & Le Big Bazar",
-    "title": "Une belle histoire (1972)"
-  },
-  {
-    "id": "9fdd8997-5335-4e4c-79f3-566ffa029abd",
-    "ts": "2026-12-29T08:21:43.491Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H, Jenny Selgado",
-    "title": "Critère palace"
   }
 ]
