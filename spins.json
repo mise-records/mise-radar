@@ -1,5 +1,47 @@
 [
   {
+    "id": "3686ec28-4f2f-c796-3218-a1013a42cdaf",
+    "ts": "2026-12-30T15:04:08.787Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Je chante comme un coyote (1978)"
+  },
+  {
+    "id": "bd68e19b-04f7-2abf-8002-0330cd8a1325",
+    "ts": "2026-12-30T15:03:13.467Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "77701dea-6f65-4d52-a4ef-57d5c31a90f4",
+    "ts": "2026-12-30T15:03:00.464Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "7926be0f-b038-d01e-93b4-83795111c27e",
+    "ts": "2026-12-30T15:00:46.243Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "14669ab0-12d8-c536-22fe-0cb31718a593",
+    "ts": "2026-12-30T15:00:27.527Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Rien ne m'etonne"
+  },
+  {
+    "id": "92d56a3f-5b35-2ad8-b223-69cd21a99717",
+    "ts": "2026-12-30T14:58:57.708Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Donne-toi (1991)"
+  },
+  {
     "id": "65401de9-c30d-add8-4665-e7f0f5b078e9",
     "ts": "2026-12-30T14:57:42.741Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bobo Ono",
     "title": "Hollywood"
-  },
-  {
-    "id": "ddcef29c-6d91-4df5-372d-073ca626ce5e",
-    "ts": "2026-12-29T19:10:49.873Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "498573a5-09aa-f844-48e4-8078f4de696d",
-    "ts": "2026-12-29T19:07:25.717Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "4a243ca9-ac26-1d5e-fcbe-9b0c6c8b90e6",
-    "ts": "2026-12-29T19:07:22.734Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "556a722e-2ff6-b63d-e114-a6aa021ccafe",
-    "ts": "2026-12-29T19:06:53.632Z",
-    "ch": "lestubesfranco",
-    "artists": "Tex Lecor",
-    "title": "Le frigidaire (1972)"
-  },
-  {
-    "id": "c38b1e78-32a3-fab0-077c-c6cd6281ed38",
-    "ts": "2026-12-29T19:04:53.919Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Agneau"
-  },
-  {
-    "id": "902740de-3cfd-8fcb-584a-38fa0637b066",
-    "ts": "2026-12-29T19:04:38.042Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
   }
 ]
