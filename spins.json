@@ -1,5 +1,33 @@
 [
   {
+    "id": "2fcf7f55-9bf5-a7eb-c56c-2099ef8403fc",
+    "ts": "2026-12-30T19:13:11.254Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "030bf07d-b29d-bf0c-f174-587b795a707a",
+    "ts": "2026-12-30T19:12:53.591Z",
+    "ch": "lestubesfranco",
+    "artists": "Air, Francoise Hardy",
+    "title": "Jeanne (1998)"
+  },
+  {
+    "id": "4e8001a2-2be9-fc61-99e7-c5f2b9e06c93",
+    "ts": "2026-12-30T19:11:42.203Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5ee8c22c-81d1-f8af-826c-013f5491e35e",
+    "ts": "2026-12-30T19:10:33.797Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
     "id": "b1dde211-e2ac-cccc-bf60-15b8c500e2e4",
     "ts": "2026-12-30T19:09:21.795Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "068d07a0-f2b2-cbba-c494-f228ba560b71",
-    "ts": "2026-12-29T23:18:12.656Z",
-    "ch": "attitudefranco",
-    "artists": "Zachary Richard",
-    "title": "Ca fait chaud"
-  },
-  {
-    "id": "17280de0-e5c4-8a01-8a0c-0027ef913a4f",
-    "ts": "2026-12-29T23:16:35.171Z",
-    "ch": "influencefranco",
-    "artists": "Irdens Exantus",
-    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
-  },
-  {
-    "id": "e39bf89c-4431-b35e-7edb-da51a8b05f4b",
-    "ts": "2026-12-29T23:15:53.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
-  },
-  {
-    "id": "516aa86c-ec02-7f20-289e-39cf3b709ac5",
-    "ts": "2026-12-29T23:14:17.649Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
