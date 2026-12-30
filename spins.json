@@ -1,5 +1,12 @@
 [
   {
+    "id": "b186fcd5-1b6c-c068-adbb-c4aee6be7987",
+    "ts": "2026-12-30T12:14:56.563Z",
+    "ch": "attitudefranco",
+    "artists": "France Gall",
+    "title": "Sacre Charlemagne (1965)"
+  },
+  {
     "id": "9292f811-0fec-0d4b-7d5d-bb47982e4526",
     "ts": "2026-12-30T12:13:40.292Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "9f6b1fa8-71df-f8fd-f278-72db50b839e8",
-    "ts": "2026-12-29T16:26:16.913Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
   }
 ]
