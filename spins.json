@@ -1,5 +1,47 @@
 [
   {
+    "id": "b830ff36-69e4-7ffe-54f7-327bb8ce6778",
+    "ts": "2026-12-30T15:54:23.549Z",
+    "ch": "attitudefranco",
+    "artists": "Okoume",
+    "title": "Dis-moi pas ca (1997)"
+  },
+  {
+    "id": "9255afff-3d6a-3969-d5e8-484b6f78ce30",
+    "ts": "2026-12-30T15:53:59.849Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "cd280c61-ae54-10c0-deb0-c4328a686666",
+    "ts": "2026-12-30T15:53:40.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
+    "id": "c5a27555-8a15-5658-1fa2-a5213dd296a2",
+    "ts": "2026-12-30T15:51:57.930Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "2c118659-a494-6561-84f3-9d641e764c9e",
+    "ts": "2026-12-30T15:50:39.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "ddfc260f-eb35-e882-7887-864213bad543",
+    "ts": "2026-12-30T15:50:38.777Z",
+    "ch": "attitudefranco",
+    "artists": "2Frères",
+    "title": "C'est l'heure"
+  },
+  {
     "id": "2da2f48d-0779-38d0-0557-348d6f4d845f",
     "ts": "2026-12-30T15:48:38.985Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Miro Chino, Enomis",
     "title": "La pluie et le beau temps"
-  },
-  {
-    "id": "21300326-7e38-f459-73be-0305034d4a11",
-    "ts": "2026-12-29T19:56:19.771Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "3951ef60-d1e8-c06f-bcdc-6feaeba26f3d",
-    "ts": "2026-12-29T19:56:17.878Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "5779ed15-3fe9-78d2-097c-30b6a4041bac",
-    "ts": "2026-12-29T19:53:27.238Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
-  },
-  {
-    "id": "461e4fa2-ec20-e72a-eddd-a141294fa60b",
-    "ts": "2026-12-29T19:53:04.844Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
-  },
-  {
-    "id": "03e97119-5e67-8ffe-7c4f-35fff8cf4704",
-    "ts": "2026-12-29T19:51:43.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Et tu marches (1988)"
-  },
-  {
-    "id": "bd0d0051-e858-7de7-4a22-8bfe07b9017b",
-    "ts": "2026-12-29T19:50:12.620Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
   }
 ]
