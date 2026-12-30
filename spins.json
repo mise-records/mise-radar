@@ -1,5 +1,40 @@
 [
   {
+    "id": "07fb78d4-a539-5bcb-3981-f2d5b3f54877",
+    "ts": "2026-12-30T10:54:16.159Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "44b1eb41-4f60-543b-23c4-b10a8a64fc21",
+    "ts": "2026-12-30T10:53:50.973Z",
+    "ch": "attitudefranco",
+    "artists": "Rosie Valland",
+    "title": "Coup de foudre"
+  },
+  {
+    "id": "b9650458-bb60-d184-80f1-15c09c3189f1",
+    "ts": "2026-12-30T10:52:26.078Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Un musicien parmi tant... (1974)"
+  },
+  {
+    "id": "e1cb2331-6bff-472c-c83c-a20f5e1ff2c0",
+    "ts": "2026-12-30T10:50:48.907Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Diaspo en Diapo"
+  },
+  {
+    "id": "338b923c-1df5-fada-2660-eda86cb8fb31",
+    "ts": "2026-12-30T10:49:52.531Z",
+    "ch": "attitudefranco",
+    "artists": "Mitch Jean",
+    "title": "Les petites choses"
+  },
+  {
     "id": "80994f4b-3ca9-f4ba-7c8a-5926e867fc51",
     "ts": "2026-12-30T10:49:02.845Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francine Raymond",
     "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "0af91a78-a46c-115b-17ae-576e74f3dfa9",
-    "ts": "2026-12-29T15:01:47.064Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Céleste",
-    "title": "Oublier encore"
-  },
-  {
-    "id": "8d80e638-f440-2953-0434-62e93436c175",
-    "ts": "2026-12-29T15:01:14.789Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "f944891c-2795-02f5-f2d2-c158c8855464",
-    "ts": "2026-12-29T15:01:13.610Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "1fca62d5-58ed-d01e-8b12-4fbf68a9fdb0",
-    "ts": "2026-12-29T14:58:22.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "f99bad5c-e958-6d36-4d51-80a4efd16485",
-    "ts": "2026-12-29T14:57:51.889Z",
-    "ch": "attitudefranco",
-    "artists": "Celine Dion",
-    "title": "D'amour ou d'amitie (1982)"
   }
 ]
