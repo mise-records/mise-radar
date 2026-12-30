@@ -1,5 +1,47 @@
 [
   {
+    "id": "7d27ab16-7e74-8032-8ee1-053ba26acb67",
+    "ts": "2026-12-30T11:49:14.924Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Étienne d'aout (2006)"
+  },
+  {
+    "id": "12c7eea1-7008-aeb0-c52e-4ed517ecfd17",
+    "ts": "2026-12-30T11:48:54.666Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
+    "id": "c290aabe-6ee1-657b-c169-40aaceb61581",
+    "ts": "2026-12-30T11:47:47.429Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "a0a86b1e-53a3-629e-5d7e-20aabf27bf01",
+    "ts": "2026-12-30T11:46:22.919Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "78104c02-36f4-c2f6-d569-5abc79816950",
+    "ts": "2026-12-30T11:45:18.220Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "770e8ea4-6977-c9cd-bca8-69967f877bb8",
+    "ts": "2026-12-30T11:45:11.854Z",
+    "ch": "attitudefranco",
+    "artists": "Sylvie Paquette",
+    "title": "Beaucoup (avec Antoine Corriveau)"
+  },
+  {
     "id": "3d342908-09d4-603c-3a30-e60d9a8a5aca",
     "ts": "2026-12-30T11:43:24.303Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claude Bégin",
     "title": "J'aime comment tu bouges"
-  },
-  {
-    "id": "38075bc4-059d-5eaf-2cd6-95addae087ee",
-    "ts": "2026-12-29T15:56:53.893Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "94c0f300-b63e-79bc-0ce0-4cffae57e315",
-    "ts": "2026-12-29T15:55:36.839Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "6e4faf83-a479-625b-40be-df95d3011cc9",
-    "ts": "2026-12-29T15:55:14.979Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "9e7fee9e-c773-4c46-7e7a-0d6e3cc06986",
-    "ts": "2026-12-29T15:53:30.390Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "a363f803-9c2f-f528-add4-e57a8ed91a36",
-    "ts": "2026-12-29T15:52:15.124Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "3e78697c-8d41-5aca-2058-5d7fc692ea5c",
-    "ts": "2026-12-29T15:51:36.629Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
   }
 ]
