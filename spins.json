@@ -1,5 +1,33 @@
 [
   {
+    "id": "0df4da86-0c7c-9e5e-b0d7-80148c57be5f",
+    "ts": "2026-12-30T11:13:32.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
+    "id": "50feaf6c-4c35-d07b-f699-4c143b81ba8a",
+    "ts": "2026-12-30T11:12:47.937Z",
+    "ch": "influencefranco",
+    "artists": "DFresh Banger",
+    "title": "Renaissance"
+  },
+  {
+    "id": "91511e3a-3e35-12a3-0cc5-07fc84ae5d8b",
+    "ts": "2026-12-30T11:11:22.436Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "1208b304-f2a0-9cf6-0d7a-9312c5a44d8d",
+    "ts": "2026-12-30T11:09:35.284Z",
+    "ch": "influencefranco",
+    "artists": "Joe Bocan",
+    "title": "Repartir a zero (1988)"
+  },
+  {
     "id": "617ffd4b-7b59-d634-1c65-088a5c22856e",
     "ts": "2026-12-30T11:08:17.521Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Greezy",
     "title": "J'fonce (Feat. Shreez)"
-  },
-  {
-    "id": "cf45d13c-302a-e06f-f7e8-956491047598",
-    "ts": "2026-12-29T15:20:09.681Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "7d62c46f-c4de-352b-eae2-4be987bd3bfc",
-    "ts": "2026-12-29T15:19:07.874Z",
-    "ch": "attitudefranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Couleur Cafe (1964)"
-  },
-  {
-    "id": "6e1cabb1-bf91-b60a-b62c-f749c9d51afd",
-    "ts": "2026-12-29T15:18:44.532Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "182e5b04-9993-1724-0200-636a903e213d",
-    "ts": "2026-12-29T15:16:13.893Z",
-    "ch": "attitudefranco",
-    "artists": "Futon Zebre",
-    "title": "La Raison"
   }
 ]
