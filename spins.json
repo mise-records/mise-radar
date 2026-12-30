@@ -1,5 +1,26 @@
 [
   {
+    "id": "57c30ad2-e342-c7a1-ff8a-d7ae152cf43c",
+    "ts": "2026-12-30T07:58:02.108Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "All Zay (feat. Koriass)"
+  },
+  {
+    "id": "19aa5564-51f1-39a6-eb6e-36f98c4e0ac2",
+    "ts": "2026-12-30T07:57:05.340Z",
+    "ch": "lestubesfranco",
+    "artists": "Fanny Bloom",
+    "title": "Piscine (2014)"
+  },
+  {
+    "id": "e8422d9e-2faa-4bc6-153e-fb90031be3d3",
+    "ts": "2026-12-30T07:56:19.324Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "fantôme"
+  },
+  {
     "id": "860086ec-e4f3-7c9d-c124-fad58b537721",
     "ts": "2026-12-30T07:54:17.717Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "d9cfe050-dd68-d4b7-7541-168a488fe03e",
-    "ts": "2026-12-29T12:13:12.061Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "da86aa74-0f5d-04ee-6106-ecf11c863981",
-    "ts": "2026-12-29T12:10:48.911Z",
-    "ch": "attitudefranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
-  },
-  {
-    "id": "71d6f6f1-bd28-f9b7-2200-49544d5a0995",
-    "ts": "2026-12-29T12:09:53.259Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
   }
 ]
