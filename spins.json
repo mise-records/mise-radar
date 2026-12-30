@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c89ec49-2605-666c-b482-964e12204da8",
+    "ts": "2026-12-30T08:24:07.158Z",
+    "ch": "attitudefranco",
+    "artists": "Jim Corcoran",
+    "title": "En chair et en os (1986)"
+  },
+  {
+    "id": "6b2507a1-57c7-3531-c771-edcfb874096e",
+    "ts": "2026-12-30T08:23:23.312Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Marine marchande (2015)"
+  },
+  {
+    "id": "ec177d28-0350-7739-2499-f61c161413dd",
+    "ts": "2026-12-30T08:22:53.247Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "Down"
+  },
+  {
+    "id": "3464eded-1e70-44b8-7f29-0dada1800aa2",
+    "ts": "2026-12-30T08:21:04.252Z",
+    "ch": "attitudefranco",
+    "artists": "Beau Dommage",
+    "title": "Chinatown (1974)"
+  },
+  {
+    "id": "cd26e074-a4eb-3a64-6765-456112b9c9a0",
+    "ts": "2026-12-30T08:20:40.156Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "0e1c9bbc-1835-ee68-64bc-c2e509d46914",
+    "ts": "2026-12-30T08:19:07.926Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
     "id": "73927341-0e5d-45e3-bfc9-1bac7e02f97e",
     "ts": "2026-12-30T08:17:23.659Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Niagara",
     "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "6d10d10b-2b9e-4f11-8276-ff618b363db0",
-    "ts": "2026-12-29T12:37:50.949Z",
-    "ch": "influencefranco",
-    "artists": "Charlene",
-    "title": "Fantomes"
-  },
-  {
-    "id": "26eb0e6b-bd7e-b0db-5449-12ea812340ab",
-    "ts": "2026-12-29T12:36:53.985Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Arseneau",
-    "title": "Guerir les murs"
-  },
-  {
-    "id": "0a8f4f9a-9006-7886-c4ad-83d91d32b553",
-    "ts": "2026-12-29T12:35:58.468Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "f4cfc734-7d64-b5af-d47e-c3d04fe28dce",
-    "ts": "2026-12-29T12:35:24.760Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "b8276f81-b880-3138-ab36-49ece45b4bc4",
-    "ts": "2026-12-29T12:32:35.864Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Body"
-  },
-  {
-    "id": "a4042a48-cbbb-0ee6-e78c-5c2fc6de8355",
-    "ts": "2026-12-29T12:31:47.419Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Denise Pelletier",
-    "title": "Tous les cris, les S.O.S (1987)"
   }
 ]
