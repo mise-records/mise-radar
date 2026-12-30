@@ -1,5 +1,40 @@
 [
   {
+    "id": "416a7988-8064-d84a-0515-1423b7925c6f",
+    "ts": "2026-12-30T11:38:29.992Z",
+    "ch": "attitudefranco",
+    "artists": "Karelle Beaudoin",
+    "title": "MAYDAY"
+  },
+  {
+    "id": "6bc07aa6-1ceb-73b7-dfad-77d1a7a3eceb",
+    "ts": "2026-12-30T11:37:54.260Z",
+    "ch": "influencefranco",
+    "artists": "STATZZ",
+    "title": "C'est ca qui est ca"
+  },
+  {
+    "id": "0a6a4c2f-edc4-2762-b5c0-24394179233a",
+    "ts": "2026-12-30T11:35:53.176Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Rivard",
+    "title": "Maudit bonheur (1998)"
+  },
+  {
+    "id": "79509223-0dfd-c2bc-9ca8-b781fb4ec89d",
+    "ts": "2026-12-30T11:35:41.921Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Martel",
+    "title": "Un jeune homme bien"
+  },
+  {
+    "id": "e4a0cfdf-7b1f-ba5e-a993-65bc74a63b69",
+    "ts": "2026-12-30T11:35:12.974Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
     "id": "88b9e8ea-f2a5-c543-1e81-91685feaed69",
     "ts": "2026-12-30T11:32:51.079Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Demero & Zagata",
     "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "41cc6420-01c6-e941-1f9c-300ebca94c78",
-    "ts": "2026-12-29T15:45:30.698Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "a095fedc-390e-c731-6924-957608336262",
-    "ts": "2026-12-29T15:44:51.941Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
-  },
-  {
-    "id": "b2c471ba-64a4-3d98-b565-e4e50297457f",
-    "ts": "2026-12-29T15:43:47.396Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "34674f60-138b-cacf-8407-c2d0a798fc0b",
-    "ts": "2026-12-29T15:42:41.562Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "S'il fallait (1995)"
-  },
-  {
-    "id": "8ea2d75a-de1b-a768-3d40-d8b42cdb1be6",
-    "ts": "2026-12-29T15:41:18.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Dan Bigras",
-    "title": "Tue-Moi (1992)"
   }
 ]
