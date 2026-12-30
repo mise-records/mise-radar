@@ -1,5 +1,33 @@
 [
   {
+    "id": "ecbd4628-cd9a-b5dc-3bd9-5bc54ee2f311",
+    "ts": "2026-12-30T14:04:19.118Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "bde45ef3-1e39-26ec-6c45-68d2a0614b21",
+    "ts": "2026-12-30T14:02:37.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
+    "id": "6f7c1220-3bfb-ac9c-a11d-fa5d57762fe8",
+    "ts": "2026-12-30T14:02:06.580Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
+    "id": "394bd988-b13c-40be-edfa-e4703ff81c01",
+    "ts": "2026-12-30T14:01:00.846Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
     "id": "a893db99-4803-6332-0871-b23b52aec884",
     "ts": "2026-12-30T13:59:31.762Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aimé",
     "title": "Echappée Belle"
-  },
-  {
-    "id": "7f95429f-9298-7d7f-aa67-f2268951d24f",
-    "ts": "2026-12-29T18:11:39.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "dda9f54c-5fd6-dee1-1aa9-51a414402baf",
-    "ts": "2026-12-29T18:09:33.648Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "cd8c779a-7875-61c6-d854-f90a2cb0b4a8",
-    "ts": "2026-12-29T18:08:24.475Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
-  },
-  {
-    "id": "717cf02b-77f8-5e98-7ff4-3e1bb2e952fb",
-    "ts": "2026-12-29T18:08:10.128Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
   }
 ]
