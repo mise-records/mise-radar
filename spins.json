@@ -1,5 +1,26 @@
 [
   {
+    "id": "86c278cf-dba8-60bc-4779-3437ee852743",
+    "ts": "2026-12-30T02:49:27.316Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Comme des cons"
+  },
+  {
+    "id": "b1d2d217-4b5c-9641-1c83-d97819cf7d2b",
+    "ts": "2026-12-30T02:47:07.353Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "daa48ed2-c504-3388-579d-3de416b3bfa7",
+    "ts": "2026-12-30T02:46:46.080Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
     "id": "cc93c238-a80e-584f-feb1-e260562ca73d",
     "ts": "2026-12-30T02:44:14.194Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mitsou",
     "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "bf3e55eb-d3d9-c263-17f9-e925c2aded53",
-    "ts": "2026-12-29T07:03:08.876Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "b12ae31e-17ef-1084-a816-78f122d18e5b",
-    "ts": "2026-12-29T07:03:07.321Z",
-    "ch": "attitudefranco",
-    "artists": "Major Lee",
-    "title": "Iglou"
-  },
-  {
-    "id": "84b56d1c-f57a-9d67-1fbb-593c1ab492a3",
-    "ts": "2026-12-29T07:01:03.210Z",
-    "ch": "attitudefranco",
-    "artists": "Victime",
-    "title": "Voir dans le noir"
   }
 ]
