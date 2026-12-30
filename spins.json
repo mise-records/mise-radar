@@ -1,5 +1,33 @@
 [
   {
+    "id": "65401de9-c30d-add8-4665-e7f0f5b078e9",
+    "ts": "2026-12-30T14:57:42.741Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "9aac13c1-db01-f061-a71e-4a03fd02ca4a",
+    "ts": "2026-12-30T14:57:21.279Z",
+    "ch": "attitudefranco",
+    "artists": "Corridor",
+    "title": "Mourir Demain"
+  },
+  {
+    "id": "b5b782aa-8995-62d5-1b1f-928a7ed90631",
+    "ts": "2026-12-30T14:55:29.122Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
+    "id": "7add92d2-d6e4-fa2e-71c4-3952db6fad04",
+    "ts": "2026-12-30T14:54:59.698Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
     "id": "5b746e5b-feae-584c-3352-d9bd1f70411d",
     "ts": "2026-12-30T14:54:36.343Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Tizzo & Le Ice",
     "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "aeb79342-429a-6b15-4271-b3d899d0e0bb",
-    "ts": "2026-12-29T19:02:58.291Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "8e91fef3-debf-63ab-bee5-3df3164dd60f",
-    "ts": "2026-12-29T19:01:31.523Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "272bba3b-2641-3089-004b-2f5f44417dc6",
-    "ts": "2026-12-29T19:00:33.883Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "L'ours (2007)"
-  },
-  {
-    "id": "54909081-2e81-ce14-e54a-374ec1e115e0",
-    "ts": "2026-12-29T19:00:01.636Z",
-    "ch": "attitudefranco",
-    "artists": "Rick Pagano",
-    "title": "Je ne fais qu’attendre"
   }
 ]
