@@ -1,5 +1,47 @@
 [
   {
+    "id": "860086ec-e4f3-7c9d-c124-fad58b537721",
+    "ts": "2026-12-30T07:54:17.717Z",
+    "ch": "influencefranco",
+    "artists": "La Fievre",
+    "title": "Medusa (feat. Narcisse)"
+  },
+  {
+    "id": "9c5f81c8-efcd-41cb-027a-1eb1347731e2",
+    "ts": "2026-12-30T07:53:18.569Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
+    "id": "70ddd2c4-2d12-1912-b704-4f4f5338e22e",
+    "ts": "2026-12-30T07:51:59.436Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "En berne (2002)"
+  },
+  {
+    "id": "b0b9ad4f-beb3-0a05-a92c-51e782ba692f",
+    "ts": "2026-12-30T07:51:25.731Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Garde-Malade"
+  },
+  {
+    "id": "9ade396b-02e6-0c3b-d8a4-4aa631aea88d",
+    "ts": "2026-12-30T07:49:35.418Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "a4e29fe5-b096-2a33-4cea-3278be5e7a23",
+    "ts": "2026-12-30T07:48:43.460Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Whip It"
+  },
+  {
     "id": "b98ebca5-7d4f-f25d-1be3-05ec127b5475",
     "ts": "2026-12-30T07:48:28.571Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laurence Nerbonne",
     "title": "Montréal XO"
-  },
-  {
-    "id": "32d9bc86-d342-2d8a-86a3-4163af427ba8",
-    "ts": "2026-12-29T12:09:15.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "869954c1-7bf0-c4ec-9576-62474eb3b262",
-    "ts": "2026-12-29T12:07:26.939Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "4fd81701-cb1c-6d0a-5a2f-5759c02f1f8a",
-    "ts": "2026-12-29T12:07:01.062Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "312fb728-16e5-30b5-d2e1-1b56a255f3ea",
-    "ts": "2026-12-29T12:06:04.343Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "96bb65b0-5adc-99ea-2f4e-1bd086de003e",
-    "ts": "2026-12-29T12:04:06.876Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
-  },
-  {
-    "id": "c996d701-8e75-bb58-8dc2-42e2e73f9898",
-    "ts": "2026-12-29T12:03:25.048Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
   }
 ]
