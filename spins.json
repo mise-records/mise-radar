@@ -1,5 +1,40 @@
 [
   {
+    "id": "483bc752-ed65-4c66-2b63-5d2d2550e07f",
+    "ts": "2026-12-30T04:33:25.404Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "952662e3-aab0-d3e6-3537-8f941fff718e",
+    "ts": "2026-12-30T04:33:22.071Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "L'amour est sans pitie (1990)"
+  },
+  {
+    "id": "797a2d21-5fd7-7704-2701-c855cbdb195c",
+    "ts": "2026-12-30T04:31:19.244Z",
+    "ch": "influencefranco",
+    "artists": "Blvker",
+    "title": "POUR LA VIE"
+  },
+  {
+    "id": "0fc5bc80-3fcd-a2f2-f780-e11650fc9a72",
+    "ts": "2026-12-30T04:30:40.227Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "c5d4b266-d499-7e99-0e2c-93842f0679c6",
+    "ts": "2026-12-30T04:30:23.706Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "e9906146-f691-9f22-ad3b-e00e42366a5a",
     "ts": "2026-12-30T04:27:54.335Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Georgio & Coeur de Pirate",
     "title": "Concept flou"
-  },
-  {
-    "id": "5ed619bc-dee6-f509-d8a1-2bba245efdc7",
-    "ts": "2026-12-29T08:42:37.211Z",
-    "ch": "lestubesfranco",
-    "artists": "La Patere Rose",
-    "title": "Decapote (2010)"
-  },
-  {
-    "id": "debc02ec-2478-3f51-5198-1a6e0233fd1e",
-    "ts": "2026-12-29T08:42:29.383Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "ccda85a5-f7d6-be22-56ac-107d1d924674",
-    "ts": "2026-12-29T08:39:42.435Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "7efdfc36-7c56-c18f-eca5-57455c1e7e5b",
-    "ts": "2026-12-29T08:39:32.581Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Brach",
-    "title": "Un peu de magie"
-  },
-  {
-    "id": "4b9c5b4d-a379-6e93-eb69-0fb227ad368c",
-    "ts": "2026-12-29T08:38:26.158Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
   }
 ]
