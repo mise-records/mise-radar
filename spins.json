@@ -1,5 +1,47 @@
 [
   {
+    "id": "02c635c0-b723-a4b7-1784-073c6c0d934a",
+    "ts": "2026-12-30T07:14:15.910Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Candy"
+  },
+  {
+    "id": "2f1ace04-ef01-0dd7-fd40-44bac53dd2ac",
+    "ts": "2026-12-30T07:12:52.797Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
+    "id": "2db38a73-1688-8ea8-e106-54d4c01ce915",
+    "ts": "2026-12-30T07:12:25.747Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Seul au monde (2002)"
+  },
+  {
+    "id": "64079859-c122-da4f-6a51-c82f940e4325",
+    "ts": "2026-12-30T07:10:31.449Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "d680d553-48b7-8cb6-2ff3-b6a200484525",
+    "ts": "2026-12-30T07:10:17.222Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "35d101fd-f060-c2dd-ccf4-3e1e750f8504",
+    "ts": "2026-12-30T07:09:19.664Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Rivard",
+    "title": "Je reviens (1981)"
+  },
+  {
     "id": "69e10b0e-1689-1f7f-6064-045e8cc9ee65",
     "ts": "2026-12-30T07:08:16.127Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Tire le coyote",
     "title": "Dynastie"
-  },
-  {
-    "id": "4c8aea52-14f9-ea18-03b6-24270891e291",
-    "ts": "2026-12-29T11:29:31.940Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "7de93332-de8f-0d63-495f-572d1fdd185b",
-    "ts": "2026-12-29T11:28:29.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "ecadbe9f-7a20-d771-d54e-c45f3fec0e40",
-    "ts": "2026-12-29T11:27:34.443Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
-  },
-  {
-    "id": "a6303045-d3df-c3ed-a346-fb0a4e773e87",
-    "ts": "2026-12-29T11:26:04.288Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "754b3471-3e5c-d3d9-b134-8a06b9b3b222",
-    "ts": "2026-12-29T11:24:46.077Z",
-    "ch": "attitudefranco",
-    "artists": "Reney Ray",
-    "title": "Go Crazy"
-  },
-  {
-    "id": "ce457894-fa8e-959b-42c9-ac3334772733",
-    "ts": "2026-12-29T11:24:14.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
   }
 ]
