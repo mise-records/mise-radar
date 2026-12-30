@@ -1,5 +1,40 @@
 [
   {
+    "id": "fdbdaa77-3451-8fc3-5c2a-85cb3401b8bf",
+    "ts": "2026-12-30T09:54:46.203Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Rivard",
+    "title": "Je voudrais voir la mer (1988)"
+  },
+  {
+    "id": "a715e2b6-f76b-ecba-d6ba-8f45241286dc",
+    "ts": "2026-12-30T09:54:02.661Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "62a379cd-0e59-4998-406a-4ce5c15f1811",
+    "ts": "2026-12-30T09:51:58.463Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "ba72d759-c217-5c5b-ab29-d974bd1a2c2f",
+    "ts": "2026-12-30T09:51:27.974Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "99714b1a-e416-aefd-b96a-8bf431897248",
+    "ts": "2026-12-30T09:51:03.670Z",
+    "ch": "attitudefranco",
+    "artists": "Vanille",
+    "title": "Un chant d'amour"
+  },
+  {
     "id": "490d2909-eb07-5229-883d-659a2fede608",
     "ts": "2026-12-30T09:48:10.714Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Paruline",
     "title": "Immobile"
-  },
-  {
-    "id": "9602fdde-7f24-fcdb-d5b2-feb8a953c5cc",
-    "ts": "2026-12-29T14:00:48.989Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
-  },
-  {
-    "id": "3a115123-286a-6525-bde7-ec3e70c80b7e",
-    "ts": "2026-12-29T14:00:16.805Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "597f1261-4028-e41b-57ab-36d11165ff04",
-    "ts": "2026-12-29T13:58:26.134Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Léo (rentre à la maison)"
-  },
-  {
-    "id": "8f8d6de5-b8d7-b501-418b-35d2602cdf30",
-    "ts": "2026-12-29T13:56:50.977Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "ff9dad05-9cfe-0a61-6593-1eacc9317448",
-    "ts": "2026-12-29T13:56:33.033Z",
-    "ch": "influencefranco",
-    "artists": "Bel and Quinn",
-    "title": "Hommage"
   }
 ]
