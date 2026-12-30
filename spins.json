@@ -1,5 +1,40 @@
 [
   {
+    "id": "7289d9fa-fd1b-49ba-442c-71b4382623c1",
+    "ts": "2026-12-30T21:08:55.638Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "f2073b2c-587d-2a5d-7fe9-79d7e216ea7b",
+    "ts": "2026-12-30T21:08:42.886Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "1344dc4e-2335-d582-595b-9fea65a9d2af",
+    "ts": "2026-12-30T21:07:43.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "La Vie Devant Toi (1996)"
+  },
+  {
+    "id": "c0f6618b-8656-cd01-b41b-f8f382389594",
+    "ts": "2026-12-30T21:06:05.302Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "SOS"
+  },
+  {
+    "id": "28200a7f-04d6-fecf-180a-ef78ea4249f8",
+    "ts": "2026-12-30T21:05:13.262Z",
+    "ch": "influencefranco",
+    "artists": "Darren Vaudreuil",
+    "title": "Mauvais garçon"
+  },
+  {
     "id": "1c94793f-0ad2-aac4-e0bb-4013bda185af",
     "ts": "2026-12-30T21:03:42.852Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sens Uniq",
     "title": "Demain"
-  },
-  {
-    "id": "665d3f96-26c0-47f1-a7a5-86e18c679f89",
-    "ts": "2026-12-30T01:44:22.658Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "f64e5642-839c-0f9c-2828-ad5254a67123",
-    "ts": "2026-12-30T01:42:38.922Z",
-    "ch": "influencefranco",
-    "artists": "Maze",
-    "title": "YO Y YA (feat. Gabriella Olivo)"
-  },
-  {
-    "id": "6fb48393-9000-0043-8f21-b79e7e3808be",
-    "ts": "2026-12-30T01:40:07.333Z",
-    "ch": "influencefranco",
-    "artists": "Oliver Twist X Oliver Orange",
-    "title": "Soleil"
-  },
-  {
-    "id": "5889e820-e996-21d7-69fc-4df9fb4ab446",
-    "ts": "2026-12-30T01:38:34.057Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
-  },
-  {
-    "id": "37fd5ad2-1e82-3e4e-5c8b-e22166f375d6",
-    "ts": "2026-12-30T01:37:15.618Z",
-    "ch": "influencefranco",
-    "artists": "BB Puma",
-    "title": "Brise-Moi"
   }
 ]
