@@ -1,5 +1,33 @@
 [
   {
+    "id": "c4be9efb-d732-ef3b-4143-ffdfe6799735",
+    "ts": "2026-12-30T16:38:27.284Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "1ea158d4-2a96-fb0d-cb78-5c2c1a27a81c",
+    "ts": "2026-12-30T16:37:31.348Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Le bonheur"
+  },
+  {
+    "id": "58cc9cf4-9b3b-09f8-a680-255cbd1cbaf4",
+    "ts": "2026-12-30T16:36:57.294Z",
+    "ch": "influencefranco",
+    "artists": "Marilou",
+    "title": "Néant ordinaire"
+  },
+  {
+    "id": "08dc1d2e-ddf8-ca7f-de87-cdc22c5f4006",
+    "ts": "2026-12-30T16:35:51.966Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
     "id": "24da3824-af98-a8b6-1b48-d0ebbd7e9588",
     "ts": "2026-12-30T16:34:49.920Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Diane Dufresne",
     "title": "Oxygene (1982)"
-  },
-  {
-    "id": "367b2754-6c42-3a31-0468-1be6184d6870",
-    "ts": "2026-12-29T20:44:32.397Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "On es ne nu"
-  },
-  {
-    "id": "068e7afb-1c40-2949-04f3-661066eafba9",
-    "ts": "2026-12-29T20:43:35.507Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "1a46fec1-9949-4b27-4724-b92504c3242a",
-    "ts": "2026-12-29T20:43:23.826Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "ac2ca800-6671-e53d-4008-335f1b8dbdd7",
-    "ts": "2026-12-29T20:40:57.269Z",
-    "ch": "attitudefranco",
-    "artists": "2Freres",
-    "title": "Carolane"
   }
 ]
