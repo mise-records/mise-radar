@@ -1,5 +1,47 @@
 [
   {
+    "id": "88b374ad-609f-3af1-4094-11057f93b251",
+    "ts": "2026-12-30T22:54:39.678Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le Chat du Cafe des Artistes (1970)"
+  },
+  {
+    "id": "6a6883c2-abec-3ae0-e9f4-2519ea0b74ff",
+    "ts": "2026-12-30T22:54:09.234Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Fugain & Le Big Bazar",
+    "title": "Une belle histoire (1972)"
+  },
+  {
+    "id": "915dd4f3-c317-13cd-df69-99d6880db077",
+    "ts": "2026-12-30T22:54:06.389Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "a2f52177-f444-68fb-be6e-793815b4c87c",
+    "ts": "2026-12-30T22:52:23.375Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "c8e08c12-23e4-c39f-baa6-8f2d167af01c",
+    "ts": "2026-12-30T22:51:13.258Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "d31b1990-f41a-56f0-6f6b-6907709c06e2",
+    "ts": "2026-12-30T22:49:24.157Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
     "id": "b207badf-7a42-5be3-3eff-d31aa25c3eef",
     "ts": "2026-12-30T22:48:51.087Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Soeurs Boulay",
     "title": "Fais-moi un show de... (2015)"
-  },
-  {
-    "id": "fb2588df-d8e7-e83b-3d62-cc5c98d9bc43",
-    "ts": "2026-12-30T03:53:34.927Z",
-    "ch": "influencefranco",
-    "artists": "Colossale",
-    "title": "Ne baisse jamais les bras (feat. og cyrus & SaintLouis)"
-  },
-  {
-    "id": "b9a710a3-b8e8-f84a-05b1-c9b9d5d59489",
-    "ts": "2026-12-30T03:53:23.637Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lépine",
-    "title": "Silence"
-  },
-  {
-    "id": "0d481fa0-d0bf-cf44-735a-c2a1841e000c",
-    "ts": "2026-12-30T03:50:21.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Piaf chanterait du rock (1989)"
-  },
-  {
-    "id": "f5def8ae-25c1-11b2-97f2-0e4d2613a96d",
-    "ts": "2026-12-30T03:49:32.256Z",
-    "ch": "attitudefranco",
-    "artists": "Rational Youth",
-    "title": "Cité  phosphore (1982)"
-  },
-  {
-    "id": "0ce7e7fa-1d87-a611-7af9-560f6d59ea67",
-    "ts": "2026-12-30T03:49:15.938Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "Rien a perdre (1999)"
-  },
-  {
-    "id": "56760575-d34f-ec4a-bb28-ddba57a9c6b9",
-    "ts": "2026-12-30T03:46:17.244Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
   }
 ]
