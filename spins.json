@@ -1,5 +1,26 @@
 [
   {
+    "id": "718f232d-a9fe-9288-86c6-215379f096c4",
+    "ts": "2026-12-30T08:53:55.601Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
+    "id": "60a556f2-5456-1921-2b48-3ad3e9331b2e",
+    "ts": "2026-12-30T08:52:05.331Z",
+    "ch": "influencefranco",
+    "artists": "Catherine Jeanne-D'arc",
+    "title": "Comme les garçons"
+  },
+  {
+    "id": "02a9218f-79db-ebd5-9d54-78bc7aa841c3",
+    "ts": "2026-12-30T08:51:25.007Z",
+    "ch": "lestubesfranco",
+    "artists": "Lara Fabian",
+    "title": "Humana (1996)"
+  },
+  {
     "id": "bb1c5424-5c28-db4e-0393-a9192725cafb",
     "ts": "2026-12-30T08:49:27.794Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Robert Charlebois",
     "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "cbf2e10a-04f3-b5f0-2531-4da91f477e9f",
-    "ts": "2026-12-29T13:03:23.069Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "0d954325-e606-596d-b28a-c11b3114efcd",
-    "ts": "2026-12-29T13:02:47.356Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "a087bc2e-473e-8e9c-422b-c2068dd0b384",
-    "ts": "2026-12-29T13:00:39.647Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Faut que tu dises wow!"
   }
 ]
