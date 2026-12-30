@@ -1,5 +1,33 @@
 [
   {
+    "id": "7555a1b0-740b-d744-f8ce-efd16a6cced7",
+    "ts": "2026-12-30T11:58:28.208Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "21760d9f-73a7-6964-4b74-adc61e7b1d1d",
+    "ts": "2026-12-30T11:57:19.991Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "ff69f30f-9d76-4a32-74aa-c51dbfb3f902",
+    "ts": "2026-12-30T11:56:38.573Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "73bffe2a-d912-982a-fcba-a1b34e01e3cd",
+    "ts": "2026-12-30T11:55:20.564Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Femme like U"
+  },
+  {
     "id": "a05778f8-5274-3b5f-b792-9207f154f77e",
     "ts": "2026-12-30T11:53:19.919Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "0256e684-4c03-2bab-da89-b1b0cd45135a",
-    "ts": "2026-12-29T16:06:27.506Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "16fafbf3-31c0-bc91-74d9-10ec149fccf3",
-    "ts": "2026-12-29T16:04:26.747Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
-  },
-  {
-    "id": "9d2a0fd8-86de-1593-8c43-c8596277251b",
-    "ts": "2026-12-29T16:04:22.763Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "b03d75d6-4484-536c-b397-8a7b44609dd4",
-    "ts": "2026-12-29T16:02:39.583Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Hola decadence (1999)"
   }
 ]
