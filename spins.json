@@ -1,5 +1,40 @@
 [
   {
+    "id": "c7433f37-e993-04fa-098a-748ca30e56cb",
+    "ts": "2026-12-30T16:44:48.874Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "4f789e69-a562-a39e-7379-216da7f34063",
+    "ts": "2026-12-30T16:43:32.377Z",
+    "ch": "attitudefranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "c16e19d9-d3b5-2443-cafe-94b8769ac5da",
+    "ts": "2026-12-30T16:42:43.103Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "2fe8f38c-b54a-ab1e-aab6-185cbe8c1316",
+    "ts": "2026-12-30T16:40:21.547Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "5387a3d2-ed97-9733-f2ee-9f2f1f1b0ee0",
+    "ts": "2026-12-30T16:40:19.004Z",
+    "ch": "attitudefranco",
+    "artists": "Violette & Jordan",
+    "title": "On partira"
+  },
+  {
     "id": "c4be9efb-d732-ef3b-4143-ffdfe6799735",
     "ts": "2026-12-30T16:38:27.284Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Daniel Belanger",
     "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "889a3ab1-69bf-8f0f-f03d-16b83fbdcb8a",
-    "ts": "2026-12-29T20:50:34.782Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "085767e5-317e-dc18-becc-6e31b0311251",
-    "ts": "2026-12-29T20:50:29.181Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Si on allait"
-  },
-  {
-    "id": "9c9f55cb-d522-2b35-2c04-91b1d39c4cb2",
-    "ts": "2026-12-29T20:48:04.104Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Un jour dans notre vie (1993)"
-  },
-  {
-    "id": "cdee98a3-3730-b129-885e-69a7c81821be",
-    "ts": "2026-12-29T20:47:17.148Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "edd7622f-ee35-c5dc-8d6e-565f50148158",
-    "ts": "2026-12-29T20:45:40.039Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
   }
 ]
