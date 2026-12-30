@@ -1,5 +1,40 @@
 [
   {
+    "id": "0a12d0f1-ac74-a864-a703-a76bf0361892",
+    "ts": "2026-12-30T20:53:56.029Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
+    "id": "935c4214-a29e-8ae2-b947-7abaf9f82fc5",
+    "ts": "2026-12-30T20:53:26.292Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
+    "id": "52b1b78f-5883-69ef-5cbc-a0b7f3949461",
+    "ts": "2026-12-30T20:53:21.893Z",
+    "ch": "attitudefranco",
+    "artists": "Vanessa Duchel",
+    "title": "Tu l'as bien cherché"
+  },
+  {
+    "id": "4c06d27e-0117-be93-abea-d4d5724d935e",
+    "ts": "2026-12-30T20:50:44.995Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "34a63a9e-4e0d-8426-3f66-a3e840def403",
+    "ts": "2026-12-30T20:50:18.180Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
     "id": "63d5c9e5-79c1-f44f-f267-902e7d9dc6de",
     "ts": "2026-12-30T20:50:10.258Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrick Norman",
     "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "f2380738-32dc-4e81-f98c-e63b5865acb3",
-    "ts": "2026-12-30T01:21:11.118Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "Dommages"
-  },
-  {
-    "id": "de843b69-af50-7dd9-760f-d470e94ed6fd",
-    "ts": "2026-12-30T01:18:54.937Z",
-    "ch": "attitudefranco",
-    "artists": "LNH",
-    "title": "CBJ 3 MTL 1 P2"
-  },
-  {
-    "id": "a1b08dd2-836e-339f-2ee9-ab6d67f5af3a",
-    "ts": "2026-12-30T01:18:17.293Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'pas stresse"
-  },
-  {
-    "id": "3a5d334c-8b0e-3720-a363-9313288852f3",
-    "ts": "2026-12-30T01:17:56.178Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Celle qui va (1986)"
-  },
-  {
-    "id": "cf44e9b8-17da-b03b-0f7c-57ba54db970d",
-    "ts": "2026-12-30T01:15:45.705Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Pas Prevu"
   }
 ]
