@@ -1,5 +1,33 @@
 [
   {
+    "id": "be4bbba1-e202-19df-3ba3-797b0cf69865",
+    "ts": "2026-12-30T02:19:02.439Z",
+    "ch": "influencefranco",
+    "artists": "Matthiew mak Laurence",
+    "title": "Mes racines"
+  },
+  {
+    "id": "68bce25d-e1d1-4e1e-cf91-d14d303348e7",
+    "ts": "2026-12-30T02:18:29.422Z",
+    "ch": "lestubesfranco",
+    "artists": "Lara Fabian",
+    "title": "Leila (1995)"
+  },
+  {
+    "id": "5c590642-dc4f-2a4b-0761-6a5a45c4124d",
+    "ts": "2026-12-30T02:15:51.285Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "1d0fc2ab-4d2b-e046-9353-6b4b4ff1a4c6",
+    "ts": "2026-12-30T02:15:47.435Z",
+    "ch": "influencefranco",
+    "artists": "Shauit",
+    "title": "C'est la fin de semaine (feat. Face-T)"
+  },
+  {
     "id": "e8491383-dbf4-1c7f-8385-97fccb69175a",
     "ts": "2026-12-30T02:13:07.919Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "Solo Night (version francaise)"
-  },
-  {
-    "id": "1cdefbd5-1e80-8fd5-7584-ad30352220ef",
-    "ts": "2026-12-29T06:41:36.529Z",
-    "ch": "attitudefranco",
-    "artists": "Zouz",
-    "title": "Aureole"
-  },
-  {
-    "id": "f8536622-440e-324a-e3a8-158615f8e24b",
-    "ts": "2026-12-29T06:39:23.049Z",
-    "ch": "attitudefranco",
-    "artists": "B.A.R.F.",
-    "title": "Mouton noir (1995)"
-  },
-  {
-    "id": "6e14c905-6bf9-cd47-ed62-95ff3c35d6bb",
-    "ts": "2026-12-29T06:39:13.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "e44d79be-9d42-16c3-97e7-f43a482a4912",
-    "ts": "2026-12-29T06:37:47.242Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
