@@ -1,5 +1,26 @@
 [
   {
+    "id": "daa7da62-0cac-7e5e-e01f-fd2bc2af9282",
+    "ts": "2026-12-30T09:17:54.232Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "74a44d6d-db4e-3725-d5ae-c29d5742803e",
+    "ts": "2026-12-30T09:16:04.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "540b120f-4cef-7317-f12d-3ce345debe8a",
+    "ts": "2026-12-30T09:15:57.632Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Kelly",
+    "title": "Rideau tombe"
+  },
+  {
     "id": "946efdb1-f124-91fb-1f5a-e61195a8f8a7",
     "ts": "2026-12-30T09:15:09.415Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, chérie",
     "title": "Les avions"
-  },
-  {
-    "id": "061c96a1-bc51-ce75-9674-f276d46482de",
-    "ts": "2026-12-29T13:26:27.464Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
-  },
-  {
-    "id": "f82a3589-dd52-5286-44b6-e50a2351a1ff",
-    "ts": "2026-12-29T13:25:05.289Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
-  },
-  {
-    "id": "a0aa2410-d207-aaeb-7a54-07745647fd8a",
-    "ts": "2026-12-29T13:23:53.798Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Papaoutai (2013)"
   }
 ]
