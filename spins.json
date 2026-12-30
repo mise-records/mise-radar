@@ -1,5 +1,26 @@
 [
   {
+    "id": "b225e8ee-eb84-0bce-d793-5f09f04ab2ad",
+    "ts": "2026-12-30T10:17:08.035Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "6d2f5ef7-7384-90be-207a-74b14e49562a",
+    "ts": "2026-12-30T10:16:24.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Clement Jacques",
+    "title": "Ariane (2011)"
+  },
+  {
+    "id": "99c6ef6e-e294-1eac-9611-990ac393a02b",
+    "ts": "2026-12-30T10:15:28.021Z",
+    "ch": "attitudefranco",
+    "artists": "Paige Barlow",
+    "title": "Et puis merde"
+  },
+  {
     "id": "ffc6f0ab-bf22-2bf2-0a41-adfaab044398",
     "ts": "2026-12-30T10:14:15.329Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Pres de toi (2009)"
-  },
-  {
-    "id": "69416199-39fa-7898-3e93-d8234b156df3",
-    "ts": "2026-12-29T14:25:04.581Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "c084f8f3-6b5d-4b99-27ac-de35b45e71e9",
-    "ts": "2026-12-29T14:23:10.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "37c14012-b69c-6f7d-28a8-d39c29ef293c",
-    "ts": "2026-12-29T14:22:26.618Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
   }
 ]
