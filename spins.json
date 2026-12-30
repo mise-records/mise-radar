@@ -1,5 +1,26 @@
 [
   {
+    "id": "1ca212a1-5190-0be4-80e2-302370b6da98",
+    "ts": "2026-12-30T05:03:33.502Z",
+    "ch": "attitudefranco",
+    "artists": "Tony Rust and the Mudhorses",
+    "title": "La route est longue"
+  },
+  {
+    "id": "d4b07f49-ea81-6826-332d-073c90731b39",
+    "ts": "2026-12-30T05:00:03.120Z",
+    "ch": "attitudefranco",
+    "artists": "StJean68",
+    "title": "STOIQUE"
+  },
+  {
+    "id": "21e3e017-6d27-f338-b835-aa18f53b58e5",
+    "ts": "2026-12-30T04:59:56.877Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
     "id": "f26ad490-3498-6e82-bd9f-c7525ad74a66",
     "ts": "2026-12-30T04:59:48.154Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cherry Lena",
     "title": "VIE TRISTE"
-  },
-  {
-    "id": "bbe0ce7f-4e8c-0114-bd73-e8a5412424e8",
-    "ts": "2026-12-29T09:12:45.604Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "541aebf4-8242-680f-4cc2-6d816bdec073",
-    "ts": "2026-12-29T09:10:46.854Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "c7f5fe94-4090-e7be-0ddc-77390f042937",
-    "ts": "2026-12-29T09:10:24.187Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
   }
 ]
