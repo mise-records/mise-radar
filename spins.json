@@ -1,5 +1,47 @@
 [
   {
+    "id": "946efdb1-f124-91fb-1f5a-e61195a8f8a7",
+    "ts": "2026-12-30T09:15:09.415Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "3171f068-3e62-b45e-9e7c-3b963c847671",
+    "ts": "2026-12-30T09:13:56.192Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "Je ne t'aime plus (1998)"
+  },
+  {
+    "id": "120ae24e-8a9f-12fd-f976-ff8b29fa9d82",
+    "ts": "2026-12-30T09:12:26.699Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "Je ne te quitte pas"
+  },
+  {
+    "id": "c35185a9-86d0-5f7a-9931-8df1a6eecdb2",
+    "ts": "2026-12-30T09:11:55.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "8bc99c4a-d9b2-5f1b-a44c-52e30e8924ab",
+    "ts": "2026-12-30T09:11:04.517Z",
+    "ch": "attitudefranco",
+    "artists": "Kaëlla",
+    "title": "TON OMBRE"
+  },
+  {
+    "id": "e0762f74-4edb-63fa-b8e3-2d822a07385a",
+    "ts": "2026-12-30T09:09:13.970Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Besoine de personne (1972)"
+  },
+  {
     "id": "83b20d9f-b613-6197-b0f6-dfe9d97b7f72",
     "ts": "2026-12-30T09:07:23.904Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stromae",
     "title": "Papaoutai (2013)"
-  },
-  {
-    "id": "3f738702-dd96-28e5-9904-fb42d890c518",
-    "ts": "2026-12-29T13:23:42.457Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "bf282071-c05a-38cc-d327-346ab256cc57",
-    "ts": "2026-12-29T13:20:57.276Z",
-    "ch": "attitudefranco",
-    "artists": "Mahéja",
-    "title": "Eau saline"
-  },
-  {
-    "id": "eb94d4d9-e24a-639d-89c9-d8688629cdae",
-    "ts": "2026-12-29T13:20:40.804Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "a65e6855-49d5-d278-4320-07ed86e7ba60",
-    "ts": "2026-12-29T13:20:12.401Z",
-    "ch": "lestubesfranco",
-    "artists": "Cassiopee",
-    "title": "A toi pour toujours (2006)"
-  },
-  {
-    "id": "22e01259-d321-717c-2f4d-c4ce33c8fc9b",
-    "ts": "2026-12-29T13:17:39.089Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Douce resistance"
-  },
-  {
-    "id": "d4f39451-f626-1737-40f6-ad0e850a3682",
-    "ts": "2026-12-29T13:16:50.378Z",
-    "ch": "attitudefranco",
-    "artists": "Les Soeurs Boulay",
-    "title": "Nous apres nous"
   }
 ]
