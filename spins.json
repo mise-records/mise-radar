@@ -1,5 +1,33 @@
 [
   {
+    "id": "f7607f93-1596-6500-388c-12c7eb8fa285",
+    "ts": "2026-12-30T07:37:26.716Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "8ca82089-ffba-9baf-b317-3cd278a701ec",
+    "ts": "2026-12-30T07:36:44.411Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
+    "id": "2ae122a2-28d1-1ce7-8149-f2136fa3d0c0",
+    "ts": "2026-12-30T07:35:39.700Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "e7889d79-8162-31df-fb89-c3a25aa6f45b",
+    "ts": "2026-12-30T07:35:28.005Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
     "id": "fa1dd3b1-a001-02a2-89bb-ea57d3633a19",
     "ts": "2026-12-30T07:32:48.230Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emile Bilodeau",
     "title": "Mauvais Temps"
-  },
-  {
-    "id": "7d4010b3-8560-95e7-e513-e5c26c1d6d50",
-    "ts": "2026-12-29T11:53:09.797Z",
-    "ch": "attitudefranco",
-    "artists": "Jérôme Minière",
-    "title": "Pensées sans calcul (feat. Salomé Leclerc)"
-  },
-  {
-    "id": "97c81e74-10e5-719f-ed1f-2d0914d6426d",
-    "ts": "2026-12-29T11:51:16.120Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "82852bfd-e3e4-2627-ed84-da42aaa60912",
-    "ts": "2026-12-29T11:51:13.292Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "68120978-8eb6-ba74-9860-70e5a6ec8d2a",
-    "ts": "2026-12-29T11:48:42.130Z",
-    "ch": "attitudefranco",
-    "artists": "Serge Fiori",
-    "title": "Jamais"
   }
 ]
