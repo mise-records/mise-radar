@@ -1,5 +1,26 @@
 [
   {
+    "id": "d1663c9a-2bc1-a303-6821-f74bd38114fb",
+    "ts": "2026-12-30T23:17:55.245Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tirez Pas Sur L'Ambulance"
+  },
+  {
+    "id": "da05d68b-bec3-a5f8-a4f7-aee3b324bfdc",
+    "ts": "2026-12-30T23:17:34.730Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "856589a1-cd18-de09-105e-e13d962d7a94",
+    "ts": "2026-12-30T23:16:50.991Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "69d97a31-21b2-82be-46c9-4218fcd06fd8",
     "ts": "2026-12-30T23:14:20.036Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Racine",
     "title": "D.D.C. (Drogue de choix)"
-  },
-  {
-    "id": "47a38098-e05a-5d76-bf77-02093a7f6574",
-    "ts": "2026-12-30T04:17:46.831Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "a5dc8fce-9ea2-6011-11f1-20c63b5d6e6b",
-    "ts": "2026-12-30T04:17:25.310Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "bf50cd10-22f2-3d43-aa80-cbddb3b539a0",
-    "ts": "2026-12-30T04:16:08.514Z",
-    "ch": "influencefranco",
-    "artists": "Beast & Sans Pression",
-    "title": "Saute"
   }
 ]
