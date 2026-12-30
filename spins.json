@@ -1,5 +1,26 @@
 [
   {
+    "id": "c1c9995b-73f8-ff95-7070-19f0b881c16b",
+    "ts": "2026-12-30T09:29:03.953Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "L'ange Vagabond (1988)"
+  },
+  {
+    "id": "4c3efe2d-411d-80ac-5805-403221c37109",
+    "ts": "2026-12-30T09:28:39.790Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier & 3 & Moi",
+    "title": "L'envie de la vie"
+  },
+  {
+    "id": "0ea4d6bf-b129-e87a-585c-7466362a3113",
+    "ts": "2026-12-30T09:27:08.435Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Sauvage"
+  },
+  {
     "id": "c59c5800-dc74-2318-39cf-d072edcb1a18",
     "ts": "2026-12-30T09:24:07.422Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe",
     "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "b43b0178-b978-fb51-e18e-b7e38bc2e1be",
-    "ts": "2026-12-29T13:35:42.248Z",
-    "ch": "influencefranco",
-    "artists": "Olivia Stone",
-    "title": "Isabelle"
-  },
-  {
-    "id": "3d63fa41-f590-4f92-a3a5-9eb232a5fdbd",
-    "ts": "2026-12-29T13:34:23.217Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "deed29ec-dcf1-b517-b8ef-da3680b6cc72",
-    "ts": "2026-12-29T13:34:16.194Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
   }
 ]
