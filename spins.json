@@ -1,5 +1,33 @@
 [
   {
+    "id": "88b9e8ea-f2a5-c543-1e81-91685feaed69",
+    "ts": "2026-12-30T11:32:51.079Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
+    "id": "c5ff98e8-f02f-0a68-78ba-a3689e31535f",
+    "ts": "2026-12-30T11:32:46.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "f6f753fe-e72f-4f24-c14b-e9af32bc8a68",
+    "ts": "2026-12-30T11:31:55.141Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca",
+    "title": "Ranceuse"
+  },
+  {
+    "id": "dd7e1491-7447-8253-db5d-67b14237284f",
+    "ts": "2026-12-30T11:30:07.083Z",
+    "ch": "attitudefranco",
+    "artists": "Charles Aznavour",
+    "title": "Et pourtant (1963)"
+  },
+  {
     "id": "2227a5e2-2c9d-743c-cbe5-1393546a9a73",
     "ts": "2026-12-30T11:29:38.058Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dan Bigras",
     "title": "Tue-Moi (1992)"
-  },
-  {
-    "id": "d2addb3e-5e26-60da-1e9c-de0c60b4e68e",
-    "ts": "2026-12-29T15:41:08.025Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine Marin, Komedza & Ryan Payne",
-    "title": "Elegie"
-  },
-  {
-    "id": "2c67738c-02bf-81e0-b292-3d7983a4bc9b",
-    "ts": "2026-12-29T15:38:59.811Z",
-    "ch": "attitudefranco",
-    "artists": "David Bujold",
-    "title": "Donne-moe aux pauvres"
-  },
-  {
-    "id": "5a15af79-450d-1d6c-204c-d23f1de69640",
-    "ts": "2026-12-29T15:38:29.582Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "9bb6747e-e319-d0bb-1a05-b59074ce58ed",
-    "ts": "2026-12-29T15:38:22.983Z",
-    "ch": "influencefranco",
-    "artists": "Sarcass",
-    "title": "Laisser tout derriere"
   }
 ]
