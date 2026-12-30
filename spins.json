@@ -1,5 +1,47 @@
 [
   {
+    "id": "fb4be679-a8ed-cf63-7c4c-8c957a0f0fd1",
+    "ts": "2026-12-30T16:14:15.637Z",
+    "ch": "influencefranco",
+    "artists": "Après Tout",
+    "title": "On fera briller le ciel"
+  },
+  {
+    "id": "8a60bbc9-b1ad-fe69-e01d-e0ea04c1955d",
+    "ts": "2026-12-30T16:13:45.843Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "A bout de ciel (1995)"
+  },
+  {
+    "id": "aa6f908b-200e-df69-596c-afa8508a1155",
+    "ts": "2026-12-30T16:13:45.304Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Et la regarder (1995)"
+  },
+  {
+    "id": "c94f4454-6b65-6f71-2455-d149c01d2935",
+    "ts": "2026-12-30T16:11:14.753Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
+    "id": "70bdc69c-9894-f42a-924e-01348da5ee53",
+    "ts": "2026-12-30T16:09:54.082Z",
+    "ch": "attitudefranco",
+    "artists": "Cat Dio",
+    "title": "Reves si reels"
+  },
+  {
+    "id": "53e71342-03f2-d67b-5087-66fb76bebd49",
+    "ts": "2026-12-30T16:09:29.765Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
     "id": "5540c452-179d-22ae-0700-e5942e68ba60",
     "ts": "2026-12-30T16:08:18.288Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "hote",
     "title": "les vagues"
-  },
-  {
-    "id": "340d6d10-f33a-e5b1-8130-47c0d6a6cd50",
-    "ts": "2026-12-29T20:17:53.355Z",
-    "ch": "influencefranco",
-    "artists": "Marlogang",
-    "title": "Carree"
-  },
-  {
-    "id": "95c4b3c3-8bb5-4833-56a7-a52a93044efb",
-    "ts": "2026-12-29T20:16:18.004Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "a05e7008-277a-5591-d467-5de3496454a3",
-    "ts": "2026-12-29T20:15:10.236Z",
-    "ch": "attitudefranco",
-    "artists": "Mykalle",
-    "title": "Lacrimosa (Mozart's Requiem)"
-  },
-  {
-    "id": "de604750-7a3a-5545-ecdd-b9b0ce5dab8c",
-    "ts": "2026-12-29T20:13:47.085Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "78ad43d9-ef80-6e9e-7e35-0e6ae4722ae8",
-    "ts": "2026-12-29T20:13:20.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "aca141a5-430d-f685-bdc4-20be6e563678",
-    "ts": "2026-12-29T20:11:51.729Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
