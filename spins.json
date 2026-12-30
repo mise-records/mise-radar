@@ -1,5 +1,26 @@
 [
   {
+    "id": "aa382a1d-fffe-2230-3c9c-5383ca05d840",
+    "ts": "2026-12-30T15:08:21.428Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "a944ad90-1920-4f6d-c5bc-f6adbf915936",
+    "ts": "2026-12-30T15:07:03.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "954ef5a9-06b8-13c2-d59c-fb461ebb5137",
+    "ts": "2026-12-30T15:05:51.255Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
     "id": "3686ec28-4f2f-c796-3218-a1013a42cdaf",
     "ts": "2026-12-30T15:04:08.787Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roger Whittaker",
     "title": "Un elephant sur mon balcon"
-  },
-  {
-    "id": "61fac243-85e1-d357-576e-c99238b434da",
-    "ts": "2026-12-29T19:13:40.937Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "03876e59-652d-fccc-8845-975f8b9cb0f8",
-    "ts": "2026-12-29T19:11:04.859Z",
-    "ch": "influencefranco",
-    "artists": "Alfa Rococo",
-    "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "4485ee4e-afed-a5b7-5398-da09e441b9da",
-    "ts": "2026-12-29T19:10:59.049Z",
-    "ch": "attitudefranco",
-    "artists": "Bobo Ono",
-    "title": "Hollywood"
   }
 ]
