@@ -1,5 +1,19 @@
 [
   {
+    "id": "bb1c5424-5c28-db4e-0393-a9192725cafb",
+    "ts": "2026-12-30T08:49:27.794Z",
+    "ch": "influencefranco",
+    "artists": "Lova",
+    "title": "Entre nous"
+  },
+  {
+    "id": "601af34b-1ca9-f3e6-0970-3dcb5bb3ba95",
+    "ts": "2026-12-30T08:49:22.432Z",
+    "ch": "attitudefranco",
+    "artists": "Douance",
+    "title": "Je sais pas"
+  },
+  {
     "id": "14357057-9e32-02cb-502c-b74889704a9e",
     "ts": "2026-12-30T08:46:08.949Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Faut que tu dises wow!"
-  },
-  {
-    "id": "580cc45c-77a2-c2c3-6f1d-2b2ce673a5b7",
-    "ts": "2026-12-29T13:00:31.614Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "96a786e7-6bfe-8705-e2cf-f8d81ce77995",
-    "ts": "2026-12-29T12:59:27.352Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
   }
 ]
