@@ -1,5 +1,26 @@
 [
   {
+    "id": "e423dbf2-8c96-ab85-7a9b-dbc4ce5bb999",
+    "ts": "2026-12-30T15:37:29.131Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Si on s'y mettait (1971)"
+  },
+  {
+    "id": "0b150c39-9bd7-0e31-6a8d-bfdde714f062",
+    "ts": "2026-12-30T15:35:22.450Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "Fais attention (1989)"
+  },
+  {
+    "id": "abcb9207-9c2b-cf5f-be74-628cda76cf16",
+    "ts": "2026-12-30T15:35:17.987Z",
+    "ch": "influencefranco",
+    "artists": "Narcisse",
+    "title": "Icare"
+  },
+  {
     "id": "5f65bd62-6d8a-c6ae-c94c-a62fd8e1fc7c",
     "ts": "2026-12-30T15:34:07.227Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Comme je suis (2000)"
-  },
-  {
-    "id": "f15047fe-072e-4af6-4eff-140efbeb4b08",
-    "ts": "2026-12-29T19:39:25.711Z",
-    "ch": "attitudefranco",
-    "artists": "Metivier",
-    "title": "Feux de joie"
-  },
-  {
-    "id": "e39811f9-8b57-1ca9-d59f-8427cc148970",
-    "ts": "2026-12-29T19:36:50.610Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Saison"
-  },
-  {
-    "id": "dc91bca2-b02d-9cd8-d14d-657f511a3b2e",
-    "ts": "2026-12-29T19:35:32.379Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
   }
 ]
