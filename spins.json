@@ -1,5 +1,26 @@
 [
   {
+    "id": "f8586b02-fe7e-c93d-78b6-5e834fdaeeeb",
+    "ts": "2026-12-30T08:42:33.109Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
+    "id": "0e0aba79-5101-70fe-0bd8-92704130cf3f",
+    "ts": "2026-12-30T08:42:18.698Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "53f641fc-4b60-df28-cd43-9bcf56f8faf8",
+    "ts": "2026-12-30T08:42:10.601Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
     "id": "f9a455de-6119-dbab-bade-536525da3a57",
     "ts": "2026-12-30T08:38:16.650Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "56bef98b-1450-e953-9e7c-63402f3eaa24",
-    "ts": "2026-12-29T12:54:23.904Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "14572787-919c-a1d5-0d35-21e5016615d0",
-    "ts": "2026-12-29T12:54:00.690Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Au nom de la raison (1990)"
-  },
-  {
-    "id": "9deb216b-2fc8-523e-2e76-a09d93ec3bf3",
-    "ts": "2026-12-29T12:52:45.256Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
