@@ -1,5 +1,47 @@
 [
   {
+    "id": "de5620a0-f5a0-d9f4-7d60-73867cb0dcf8",
+    "ts": "2026-12-30T20:09:51.438Z",
+    "ch": "influencefranco",
+    "artists": "Delphine",
+    "title": "TDPM"
+  },
+  {
+    "id": "af3083bc-e422-22ed-090c-2bf36a18ea7b",
+    "ts": "2026-12-30T20:08:17.302Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
+    "id": "cc5d5d8a-77d6-2e95-66bf-dd864ca340eb",
+    "ts": "2026-12-30T20:07:54.986Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "virer doux"
+  },
+  {
+    "id": "e3b77b8e-d8bc-fdd1-fd59-2cdd56db1739",
+    "ts": "2026-12-30T20:06:22.717Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
+    "id": "57fcbbba-4305-9baf-2c8f-60b07922db98",
+    "ts": "2026-12-30T20:05:07.700Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Le vieux chagrin"
+  },
+  {
+    "id": "d63db54f-0fbc-fcc2-1fcc-3e06e01b27e1",
+    "ts": "2026-12-30T20:04:59.538Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Lady Marmalade (1975)"
+  },
+  {
     "id": "82609ffb-6a63-1c78-a7f0-a4a7fc8d4431",
     "ts": "2026-12-30T20:03:09.173Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "1c483cf6-40cb-cd45-d112-3242d4a55f5d",
-    "ts": "2026-12-30T00:26:34.031Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Webster",
-    "title": "Gogo Gadget"
-  },
-  {
-    "id": "b3753c9b-7522-241b-77f6-c408b1132428",
-    "ts": "2026-12-30T00:23:55.604Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
-  },
-  {
-    "id": "9dedc437-fcd4-f205-58ed-f887fd5a7b64",
-    "ts": "2026-12-30T00:22:25.798Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Durand",
-    "title": "Coeurs Migratoires (2008)"
-  },
-  {
-    "id": "27425ba0-859a-a7ae-532f-4ff34251f510",
-    "ts": "2026-12-30T00:20:03.154Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "af0d6dd8-3b9c-041a-cc44-2569e9aa7f9c",
-    "ts": "2026-12-30T00:18:10.258Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "e2bcd3a5-e2b0-10d4-40ba-360543906479",
-    "ts": "2026-12-30T00:16:10.904Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Souldia",
-    "title": "KX"
   }
 ]
