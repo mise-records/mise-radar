@@ -1,5 +1,33 @@
 [
   {
+    "id": "6f05d101-87e7-2ab6-dc28-a9a99807c8c5",
+    "ts": "2026-12-30T12:09:20.235Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "55083b78-659d-d1e1-9369-b4a1486f6ec4",
+    "ts": "2026-12-30T12:06:54.266Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "27586012-ac21-cc85-2eb4-1881f4f12449",
+    "ts": "2026-12-30T12:05:59.351Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
+    "title": "Vendredi"
+  },
+  {
+    "id": "d6e75bbc-0f92-2d5b-257c-e8c3bd451062",
+    "ts": "2026-12-30T12:04:37.607Z",
+    "ch": "lestubesfranco",
+    "artists": "Lara Fabian",
+    "title": "Humana (1996)"
+  },
+  {
     "id": "d80d2b57-4dd2-b1da-7637-08ed9cc6c2e4",
     "ts": "2026-12-30T12:03:17.335Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
     "title": "Film d'amour"
-  },
-  {
-    "id": "42682d82-a6a7-4b21-20c4-55e56ec21bf2",
-    "ts": "2026-12-29T16:19:05.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "e0caebae-189f-f70b-6756-44c3882b9bfe",
-    "ts": "2026-12-29T16:18:16.354Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "4531e242-6050-f5c7-b681-44b7ed7f01d5",
-    "ts": "2026-12-29T16:15:18.522Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Burn out"
-  },
-  {
-    "id": "73dcd299-2576-5657-4836-320f3f483b06",
-    "ts": "2026-12-29T16:15:03.009Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
   }
 ]
