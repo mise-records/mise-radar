@@ -1,5 +1,33 @@
 [
   {
+    "id": "0686c216-bd19-5062-7487-86933778f148",
+    "ts": "2026-12-30T18:23:27.049Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "233fba9c-2294-81a3-677c-9f2dabb9c82c",
+    "ts": "2026-12-30T18:23:24.322Z",
+    "ch": "influencefranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "ae3d0aca-444c-b995-530e-5a3eb30346fe",
+    "ts": "2026-12-30T18:20:57.825Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
+    "id": "7252967a-311b-1e63-aa6d-3d8dab56dd5d",
+    "ts": "2026-12-30T18:20:22.182Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
     "id": "a773db3b-aa9f-15a3-a4f0-889dfec6c15e",
     "ts": "2026-12-30T18:19:21.422Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Salome Leclerc",
     "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "f703b3e5-0027-d68e-be64-7612946aabcb",
-    "ts": "2026-12-29T22:28:15.346Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "bb2be767-2d36-244d-974c-cb289db60038",
-    "ts": "2026-12-29T22:27:39.195Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "d87f15f6-10b5-8742-2353-01d483d3697c",
-    "ts": "2026-12-29T22:26:45.972Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "cb6ea5ea-71d9-0fab-883b-9b279187cf29",
-    "ts": "2026-12-29T22:25:59.567Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
   }
 ]
