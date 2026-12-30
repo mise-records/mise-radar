@@ -1,5 +1,26 @@
 [
   {
+    "id": "73927341-0e5d-45e3-bfc9-1bac7e02f97e",
+    "ts": "2026-12-30T08:17:23.659Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Tou seul (1998)"
+  },
+  {
+    "id": "6645ab49-3763-e491-6453-dd07bc47b81c",
+    "ts": "2026-12-30T08:17:02.205Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "45909fac-1abe-3628-e9e4-59c6e47c3330",
+    "ts": "2026-12-30T08:16:27.630Z",
+    "ch": "influencefranco",
+    "artists": "Arpin Lépine",
+    "title": "Chance"
+  },
+  {
     "id": "02043465-ddea-f7eb-c307-3b8f6cde77aa",
     "ts": "2026-12-30T08:14:21.015Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie-Denise Pelletier",
     "title": "Tous les cris, les S.O.S (1987)"
-  },
-  {
-    "id": "04db0687-dfbb-d868-e6f9-5ccde47d7c63",
-    "ts": "2026-12-29T12:31:29.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "d9d9cebc-bd20-f970-95e3-f701879654ea",
-    "ts": "2026-12-29T12:29:55.667Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "c06bec97-4afe-5cf3-e066-d2c8a93dbce1",
-    "ts": "2026-12-29T12:28:36.035Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
   }
 ]
