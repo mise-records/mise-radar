@@ -1,10 +1,52 @@
 [
   {
+    "id": "447bdc03-cd3e-432c-3c13-ef80becc3adc",
+    "ts": "2026-12-30T06:29:00.522Z",
+    "ch": "attitudefranco",
+    "artists": "Le College d'ingenierie a l'oeil",
+    "title": "Un sequoia de l'Ohio"
+  },
+  {
+    "id": "cff3a57f-3583-264c-5512-c31751258a01",
+    "ts": "2026-12-30T06:28:38.236Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "97c169fe-96eb-4817-4ed2-5db793e6b3f0",
+    "ts": "2026-12-30T06:27:56.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "ebdce50b-4c2f-da51-cc56-0b22176ddaeb",
+    "ts": "2026-12-30T06:27:45.528Z",
+    "ch": "attitudefranco",
+    "artists": "Nanana",
+    "title": "Esther trop plateau"
+  },
+  {
+    "id": "b1312e4e-7147-e999-5543-78a50a124c0d",
+    "ts": "2026-12-30T06:24:38.934Z",
+    "ch": "attitudefranco",
+    "artists": "Rouge Pompier",
+    "title": "Bouette"
+  },
+  {
     "id": "19640764-b53b-86e9-abf8-5f2773b23838",
     "ts": "2026-12-30T06:24:27.873Z",
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "e471761f-0206-b4d3-e26a-9cbd9fc4b79f",
+    "ts": "2026-12-30T06:24:24.147Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
   },
   {
     "id": "9245c98b-b44e-e32f-e3a9-6ee8fb4c923f",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Rita Mitsouko",
     "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "fcccc175-6585-8a58-e9d1-a338adcec792",
-    "ts": "2026-12-29T10:42:17.386Z",
-    "ch": "influencefranco",
-    "artists": "Ruby",
-    "title": "Balenciaga"
-  },
-  {
-    "id": "6672b154-0e58-78bb-0f71-f4a9aa6c7e70",
-    "ts": "2026-12-29T10:41:01.602Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "211fec01-6d23-a8e7-2779-89e82b96dd38",
-    "ts": "2026-12-29T10:39:13.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "888f72c0-8917-3287-ced1-5f72741113fb",
-    "ts": "2026-12-29T10:38:09.653Z",
-    "ch": "influencefranco",
-    "artists": "Angèle & Damso",
-    "title": "Démons"
-  },
-  {
-    "id": "6af2bf36-44fc-43a5-d6a6-895820c2bad4",
-    "ts": "2026-12-29T10:36:26.106Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Domino"
-  },
-  {
-    "id": "044e080c-73c4-733a-8786-df59828848e2",
-    "ts": "2026-12-29T10:36:09.315Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
   }
 ]
