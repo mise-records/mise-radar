@@ -1,5 +1,40 @@
 [
   {
+    "id": "b44c53cf-7cb7-ce0d-0a04-a2922b6ce2ea",
+    "ts": "2026-12-30T20:38:40.381Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Claudel",
+    "title": "La fin d'une époque"
+  },
+  {
+    "id": "c6da9351-0fc6-93ab-ab20-8d9783d7841e",
+    "ts": "2026-12-30T20:37:48.100Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Et si"
+  },
+  {
+    "id": "2ec04db4-f080-b8d5-3431-6b9d10b37fce",
+    "ts": "2026-12-30T20:37:41.559Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "ea88102b-9c6d-d2c8-4668-6cf0722ac4d6",
+    "ts": "2026-12-30T20:35:54.279Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "J'en sais rien"
+  },
+  {
+    "id": "7577ca80-db16-0e75-3bec-ba8acc3badaf",
+    "ts": "2026-12-30T20:34:45.115Z",
+    "ch": "influencefranco",
+    "artists": "Eddy de Pretto",
+    "title": "sous influence"
+  },
+  {
     "id": "9c98cac2-0141-0851-dc07-d7f2866598b9",
     "ts": "2026-12-30T20:33:51.947Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "LNH",
     "title": "CBJ 2 MTL 1 P2"
-  },
-  {
-    "id": "258fc54c-7e0d-0f0f-5338-d7d28128cab5",
-    "ts": "2026-12-30T01:01:53.116Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "32468b17-ae25-02a4-b845-164806dc838f",
-    "ts": "2026-12-30T00:59:08.209Z",
-    "ch": "influencefranco",
-    "artists": "Melissa Bedard",
-    "title": "Aime-toi comme ca"
-  },
-  {
-    "id": "83e186c4-2496-0cf0-401c-059de75c8b50",
-    "ts": "2026-12-30T00:56:22.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "b74841f2-5c82-2350-7481-6fd8d64b0d2d",
-    "ts": "2026-12-30T00:55:19.037Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Conscious Rapper"
-  },
-  {
-    "id": "19e22778-d2ba-12e5-e618-dda78975384b",
-    "ts": "2026-12-30T00:53:02.919Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
