@@ -1,5 +1,54 @@
 [
   {
+    "id": "83b20d9f-b613-6197-b0f6-dfe9d97b7f72",
+    "ts": "2026-12-30T09:07:23.904Z",
+    "ch": "influencefranco",
+    "artists": "Yseult",
+    "title": "Corps"
+  },
+  {
+    "id": "b32ec94c-0f35-482a-b044-a27adcac4990",
+    "ts": "2026-12-30T09:07:18.356Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
+    "id": "09d73553-6fd4-f3c9-b1ad-02b73ca93c4c",
+    "ts": "2026-12-30T09:05:14.639Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
+    "id": "2b1402e0-7187-fb6f-7b44-07e4f7d6d4ac",
+    "ts": "2026-12-30T09:04:07.512Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "4659d4e0-72f4-b173-8cf3-8d47452bcf48",
+    "ts": "2026-12-30T09:03:19.184Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "c42040ff-d7d5-2848-bd7c-bb5a28347648",
+    "ts": "2026-12-30T09:00:55.531Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
+    "id": "aaf9e1d2-ce27-d491-0ab1-8871f10402ab",
+    "ts": "2026-12-30T09:00:36.699Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres",
+    "title": "Homme de rien"
+  },
+  {
     "id": "4a687ad0-0e77-d5ff-0844-0560d1ff7c5f",
     "ts": "2026-12-30T08:57:45.288Z",
     "ch": "influencefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Soeurs Boulay",
     "title": "Nous apres nous"
-  },
-  {
-    "id": "e15f2ee8-1733-93a5-d917-aca3d9218f78",
-    "ts": "2026-12-29T13:15:49.347Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "3aa96446-4b99-5647-794f-1cc635e50ae3",
-    "ts": "2026-12-29T13:14:04.561Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "5d45660a-e2ff-6a1e-e85d-4ada7ffc88d9",
-    "ts": "2026-12-29T13:14:02.861Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "56893485-ed12-67fa-b5bb-207f5452d60a",
-    "ts": "2026-12-29T13:11:36.569Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "8272a67d-1bc0-eb6b-fdac-ccd21dddf305",
-    "ts": "2026-12-29T13:11:11.446Z",
-    "ch": "attitudefranco",
-    "artists": "LUMIERE",
-    "title": "Simone"
-  },
-  {
-    "id": "6fb272d3-0fff-1e98-7555-bcac2b322aa6",
-    "ts": "2026-12-29T13:09:46.977Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "e6fe45f3-b06b-a9c8-8ae4-42f5d21bce21",
-    "ts": "2026-12-29T13:08:32.775Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
   }
 ]
