@@ -1,5 +1,33 @@
 [
   {
+    "id": "295b24a9-48f8-c2b2-ae48-e74266e3e171",
+    "ts": "2026-12-30T10:28:52.087Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "3f8a16ad-4356-fe23-eed3-553c2bca00dc",
+    "ts": "2026-12-30T10:28:28.788Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "2852548b-b95a-f51e-ea0a-e730a2599749",
+    "ts": "2026-12-30T10:26:20.539Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "28f1df97-25f8-b65c-bdaa-6d1058b859df",
+    "ts": "2026-12-30T10:26:11.068Z",
+    "ch": "attitudefranco",
+    "artists": "Luan Larobina",
+    "title": "Voz de mi vida"
+  },
+  {
     "id": "20275316-1cb1-6397-7dcd-1cf3cbf3f529",
     "ts": "2026-12-30T10:23:22.660Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "IRDENS EXANTUS",
     "title": "Mensonge"
-  },
-  {
-    "id": "fd97e34d-3742-273f-9db5-4f58c1e01f31",
-    "ts": "2026-12-29T14:36:35.873Z",
-    "ch": "influencefranco",
-    "artists": "Rymz & Arpin Lepine",
-    "title": "Rien d'plus beau"
-  },
-  {
-    "id": "1280665b-5831-3d93-d247-2d8380135aa9",
-    "ts": "2026-12-29T14:34:29.889Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Tant qu'on aura de l'amour (2008)"
-  },
-  {
-    "id": "27ad856f-7e40-3884-6389-6b2b378f45e0",
-    "ts": "2026-12-29T14:33:23.760Z",
-    "ch": "influencefranco",
-    "artists": "classe moyenne",
-    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
-  },
-  {
-    "id": "0e2f1e8b-bd0e-3a72-93a6-bef35eb932fa",
-    "ts": "2026-12-29T14:33:11.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
