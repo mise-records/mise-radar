@@ -1,5 +1,40 @@
 [
   {
+    "id": "5d2f37fd-1409-477b-30a1-03d834442fcb",
+    "ts": "2026-12-30T18:13:35.485Z",
+    "ch": "attitudefranco",
+    "artists": "Grand Eugène",
+    "title": "Cimetière"
+  },
+  {
+    "id": "c01d01ab-73fe-ee0f-b363-90d1be95f305",
+    "ts": "2026-12-30T18:12:38.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Fiori",
+    "title": "Le monde est virtuel"
+  },
+  {
+    "id": "c8e9ae7d-2d43-769b-393d-401471bd7f2f",
+    "ts": "2026-12-30T18:12:26.127Z",
+    "ch": "influencefranco",
+    "artists": "Mélodie-Jade & MikeZup",
+    "title": "t'attends quoi?"
+  },
+  {
+    "id": "142a0021-7701-c935-562a-0f78fbd09dba",
+    "ts": "2026-12-30T18:10:28.980Z",
+    "ch": "attitudefranco",
+    "artists": "Axlaustade",
+    "title": "Oui no na"
+  },
+  {
+    "id": "072a0290-eb28-a027-85d9-f789c6b6d89d",
+    "ts": "2026-12-30T18:09:31.970Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
     "id": "0284d65f-42d5-015d-f359-6b035dc11427",
     "ts": "2026-12-30T18:08:04.140Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Une bouteille a la mer"
-  },
-  {
-    "id": "e52b8e14-0526-09a3-3b9c-3c10c487a7c1",
-    "ts": "2026-12-29T22:20:12.765Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Le monstre"
-  },
-  {
-    "id": "d07232dd-7b85-c48b-16a0-1bb3b8fcd2b7",
-    "ts": "2026-12-29T22:18:03.544Z",
-    "ch": "influencefranco",
-    "artists": "Oxmo Puccino",
-    "title": "Léger"
-  },
-  {
-    "id": "fdcdaf3a-8990-ff16-87e8-f75b4feca2ee",
-    "ts": "2026-12-29T22:17:18.549Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "Loin (2014)"
-  },
-  {
-    "id": "25adbe6b-cdff-eec2-e406-7e88e76cba24",
-    "ts": "2026-12-29T22:17:14.700Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "a9533e34-c08c-3a52-0b34-29c2b8c7977e",
-    "ts": "2026-12-29T22:15:14.690Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Laisse tomber les filles (1964)"
   }
 ]
