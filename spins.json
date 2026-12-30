@@ -1,5 +1,40 @@
 [
   {
+    "id": "d5caee0f-9225-3f0a-dc6b-d7fa1e474d75",
+    "ts": "2026-12-30T14:24:32.371Z",
+    "ch": "attitudefranco",
+    "artists": "Mantisse",
+    "title": "Le nom d'un chien"
+  },
+  {
+    "id": "f6466659-f379-9447-19f4-21897441c5cf",
+    "ts": "2026-12-30T14:24:01.238Z",
+    "ch": "influencefranco",
+    "artists": "Clara Luciani",
+    "title": "Cette vie"
+  },
+  {
+    "id": "2e85ac70-0c55-44d2-6574-5aa46e016abb",
+    "ts": "2026-12-30T14:22:19.755Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "7b232fd7-afee-fe1c-e42a-5eb7788930f8",
+    "ts": "2026-12-30T14:20:33.606Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Te revoir"
+  },
+  {
+    "id": "e7411e5e-c81f-92f9-ac93-5b65623da4b9",
+    "ts": "2026-12-30T14:18:28.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
     "id": "49b08055-8534-0e74-6613-a3a2e2e376e0",
     "ts": "2026-12-30T14:17:08.036Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grenades",
     "title": "Simulation"
-  },
-  {
-    "id": "9e527a4d-f39e-24e0-bdae-858993b830de",
-    "ts": "2026-12-29T18:31:12.346Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Bédar",
-    "title": "Y'a du monde (2004)"
-  },
-  {
-    "id": "dbf60535-6e32-cc0f-5c33-e75b81159265",
-    "ts": "2026-12-29T18:29:30.898Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
-  },
-  {
-    "id": "aeb3843c-0c5e-392a-7dee-1e647e8702d6",
-    "ts": "2026-12-29T18:27:17.692Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "6c2afbb0-8483-d26b-009f-6b4a12abd12b",
-    "ts": "2026-12-29T18:27:05.970Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "292e8a73-3754-60c2-69a4-9ec52d9c3a17",
-    "ts": "2026-12-29T18:26:54.887Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
   }
 ]
