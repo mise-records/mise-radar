@@ -1,5 +1,47 @@
 [
   {
+    "id": "59528d45-346f-25d7-6673-251beda892c2",
+    "ts": "2026-12-30T16:04:36.829Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "6ee916b2-85e4-9e99-95ff-9dfd1c18dbbd",
+    "ts": "2026-12-30T16:03:01.956Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
+    "id": "2f4d2c17-8743-9ba3-daaf-07636634488b",
+    "ts": "2026-12-30T16:02:40.926Z",
+    "ch": "influencefranco",
+    "artists": "Naisha Azor",
+    "title": "Bye Bye"
+  },
+  {
+    "id": "9b3bede9-ba94-87c8-265a-32a0a9555c67",
+    "ts": "2026-12-30T16:01:32.613Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "d0c1c66a-72fe-e11d-6b41-c60d94d2d040",
+    "ts": "2026-12-30T15:59:38.431Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "La Ou Tu Iras"
+  },
+  {
+    "id": "bd1cd465-9f84-adbe-676a-958136ebb33c",
+    "ts": "2026-12-30T15:59:26.343Z",
+    "ch": "attitudefranco",
+    "artists": "Grace of Arc",
+    "title": "La fin"
+  },
+  {
     "id": "90f8ba6b-3dd0-48e8-ce9e-cd14fdd0f8eb",
     "ts": "2026-12-30T15:58:54.476Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandrine Larson",
     "title": "L'equinoxe"
-  },
-  {
-    "id": "458224a0-4148-c54e-6a76-e1e552cad0e0",
-    "ts": "2026-12-29T20:06:59.760Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "32facdd0-a25b-cc02-5584-8cf54d49f66a",
-    "ts": "2026-12-29T20:06:03.883Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "4fd99caa-dd4d-090f-41b1-1d6ce9a07423",
-    "ts": "2026-12-29T20:04:43.697Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "0dbcb1c4-8c8c-6b18-e3a4-5ba039554ab5",
-    "ts": "2026-12-29T20:03:46.407Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "97fb58cc-c39b-00ac-b304-3d38958c94da",
-    "ts": "2026-12-29T20:03:16.457Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "ce0dfe9c-99b1-56b9-78fa-f21331d94cea",
-    "ts": "2026-12-29T20:00:54.310Z",
-    "ch": "influencefranco",
-    "artists": "Swing",
-    "title": "ILY"
   }
 ]
