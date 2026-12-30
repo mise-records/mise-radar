@@ -1,5 +1,47 @@
 [
   {
+    "id": "2eba82c1-af9e-9967-7baa-ea15e4b91988",
+    "ts": "2026-12-30T03:15:08.577Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "42c6b8c2-f9a9-6de6-3b15-64af2d1783f0",
+    "ts": "2026-12-30T03:14:27.958Z",
+    "ch": "lestubesfranco",
+    "artists": "Brigitte Bardot et Serge Gainsbourg",
+    "title": "Bonnie and Clyde (1968)"
+  },
+  {
+    "id": "6c8b90e3-1dcf-346c-b2fc-400f347511b9",
+    "ts": "2026-12-30T03:13:58.611Z",
+    "ch": "influencefranco",
+    "artists": "LaF",
+    "title": "Tour du monde"
+  },
+  {
+    "id": "76fee20a-3bd6-c1d7-f76d-b3d991dfc95a",
+    "ts": "2026-12-30T03:11:20.326Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
+    "id": "c8f4e866-7717-b00c-d605-bfb616455e3d",
+    "ts": "2026-12-30T03:11:19.697Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "8a02d682-dfe4-24ff-242e-b1fb3a38b69c",
+    "ts": "2026-12-30T03:09:43.702Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
     "id": "87a324af-a114-dfeb-479b-d1b4b9e85c7d",
     "ts": "2026-12-30T03:08:39.201Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme",
     "title": "Light It Up (ft. Sarahmee & Shah Frank)"
-  },
-  {
-    "id": "24de7f23-7976-5668-907c-ddf2aa878218",
-    "ts": "2026-12-29T07:23:12.131Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "d1675a15-6358-0df7-d23b-5976bf1802a5",
-    "ts": "2026-12-29T07:22:41.898Z",
-    "ch": "influencefranco",
-    "artists": "Fuso",
-    "title": "C'est comme ça"
-  },
-  {
-    "id": "d2946051-c074-4e7f-7634-6cb0197a55f2",
-    "ts": "2026-12-29T07:21:55.644Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Alys en cinemascope (1980)"
-  },
-  {
-    "id": "d00222db-94b0-e4a1-12af-06ca22269f4c",
-    "ts": "2026-12-29T07:20:25.015Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Le bonheur"
-  },
-  {
-    "id": "090bb307-cb73-74f9-bcd1-76bc748a5335",
-    "ts": "2026-12-29T07:19:20.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "e5fdb48e-bc93-21d7-4412-990717b5e04a",
-    "ts": "2026-12-29T07:19:05.785Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
