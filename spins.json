@@ -1,5 +1,12 @@
 [
   {
+    "id": "f628fd96-5ba4-f39d-b9e1-a2c4b1182346",
+    "ts": "2026-12-31T23:12:58.173Z",
+    "ch": "influencefranco",
+    "artists": "CTR",
+    "title": "Santorini"
+  },
+  {
     "id": "39ac67a5-33d1-b83d-2385-951bc8b1dbd5",
     "ts": "2026-12-31T23:11:03.268Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jeanne Do",
     "title": "100 Fois"
-  },
-  {
-    "id": "c5fa3bc4-fc79-efa7-8553-ec179828ddea",
-    "ts": "2026-12-31T04:21:38.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
   }
 ]
