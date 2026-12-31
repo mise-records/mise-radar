@@ -1,5 +1,26 @@
 [
   {
+    "id": "223c1ae1-3974-9ca9-a1fc-ef61daf5c167",
+    "ts": "2026-12-31T08:52:46.249Z",
+    "ch": "attitudefranco",
+    "artists": "Navet Confit",
+    "title": "Encore"
+  },
+  {
+    "id": "710369da-8e3e-6294-4f7b-e9a6c8e29aae",
+    "ts": "2026-12-31T08:51:52.428Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "Fais attention (1989)"
+  },
+  {
+    "id": "9d6bf8c8-74c1-00bb-3ed8-fff80f48de93",
+    "ts": "2026-12-31T08:51:08.498Z",
+    "ch": "influencefranco",
+    "artists": "Sensei H",
+    "title": "Magnifique (feat. Sarina Blue)"
+  },
+  {
     "id": "e0e508f9-19d1-7c6f-528a-00f730c2a727",
     "ts": "2026-12-31T08:49:29.104Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Hiver"
-  },
-  {
-    "id": "394bd988-b13c-40be-edfa-e4703ff81c01",
-    "ts": "2026-12-30T14:01:00.846Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "a893db99-4803-6332-0871-b23b52aec884",
-    "ts": "2026-12-30T13:59:31.762Z",
-    "ch": "influencefranco",
-    "artists": "IRMA",
-    "title": "Le noir dans les yeux"
-  },
-  {
-    "id": "5b6163df-498e-6543-191d-670fc62b4614",
-    "ts": "2026-12-30T13:59:19.829Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
