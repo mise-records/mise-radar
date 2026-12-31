@@ -1,5 +1,26 @@
 [
   {
+    "id": "6f30c326-8966-96ab-2c88-8b0d869289c8",
+    "ts": "2026-12-31T14:34:05.162Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "La vie c't'une job (2010)"
+  },
+  {
+    "id": "3a3a3886-918b-041b-8b17-3d1571b5a9ba",
+    "ts": "2026-12-31T14:33:32.074Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "Arrête ton cinéma"
+  },
+  {
+    "id": "2b6d4df3-0b52-0534-c0f4-c78af30f8a66",
+    "ts": "2026-12-31T14:32:29.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "3cf97dfe-e0d1-761c-f1db-eab78fd9b660",
     "ts": "2026-12-31T14:30:14.011Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vanessa Paradis",
     "title": "Divine idylle"
-  },
-  {
-    "id": "04071821-5bf9-f3ba-4008-31ff67115478",
-    "ts": "2026-12-30T19:36:47.995Z",
-    "ch": "influencefranco",
-    "artists": "Léonie Gray",
-    "title": "Superwoman (Deluxe)"
-  },
-  {
-    "id": "ba6970a5-62bf-6995-b367-54876660fc73",
-    "ts": "2026-12-30T19:35:05.223Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Saskatchewan (2004)"
-  },
-  {
-    "id": "69ed61fb-5d58-881e-3954-f803d3c03af1",
-    "ts": "2026-12-30T19:34:43.819Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Anomie"
   }
 ]
