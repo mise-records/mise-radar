@@ -1,5 +1,47 @@
 [
   {
+    "id": "c2929b68-f965-ec14-2277-44021f65c764",
+    "ts": "2026-12-31T14:04:51.107Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Isabelle (1990)"
+  },
+  {
+    "id": "a99663bd-ca61-2e7b-887e-745ac9f4d149",
+    "ts": "2026-12-31T14:03:59.083Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "ab8cb4d5-2a66-7ef8-1145-64a11a9cb696",
+    "ts": "2026-12-31T14:03:44.192Z",
+    "ch": "influencefranco",
+    "artists": "Imposs",
+    "title": "KET"
+  },
+  {
+    "id": "eb4cbab4-02e0-b999-4cb3-2ad8401e446f",
+    "ts": "2026-12-31T14:01:20.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Hier encore (1964)"
+  },
+  {
+    "id": "3b567ebc-5696-3bc5-d893-a900bb0c3b87",
+    "ts": "2026-12-31T14:00:52.626Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "f2dc2ca4-e7f1-6038-5761-afe95d9209a0",
+    "ts": "2026-12-31T14:00:33.107Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
     "id": "399d1716-11f2-f6aa-1e04-3004bb1569ca",
     "ts": "2026-12-31T13:58:38.033Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yuki B",
     "title": "Romance"
-  },
-  {
-    "id": "b1dde211-e2ac-cccc-bf60-15b8c500e2e4",
-    "ts": "2026-12-30T19:09:21.795Z",
-    "ch": "attitudefranco",
-    "artists": "Elegie",
-    "title": "Promesse"
-  },
-  {
-    "id": "8142582e-760a-25af-a43f-06f17b1d6253",
-    "ts": "2026-12-30T19:07:14.853Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Montréal XO"
-  },
-  {
-    "id": "994b5d31-2be3-ca59-266d-48eae6dc333e",
-    "ts": "2026-12-30T19:07:08.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Ma generation (1990)"
-  },
-  {
-    "id": "8c2bbd28-b83b-22cc-0f12-80b1c831ac61",
-    "ts": "2026-12-30T19:07:04.606Z",
-    "ch": "attitudefranco",
-    "artists": "Le Clan de la Savate",
-    "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "4113010b-41a6-23a7-310d-0b02a25cfba4",
-    "ts": "2026-12-30T19:04:36.166Z",
-    "ch": "influencefranco",
-    "artists": "benjamiin",
-    "title": "peu importe où"
-  },
-  {
-    "id": "22596768-f8c1-02c7-653f-8dd9df723798",
-    "ts": "2026-12-30T19:03:51.631Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
   }
 ]
