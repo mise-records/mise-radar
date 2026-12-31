@@ -1,5 +1,26 @@
 [
   {
+    "id": "d6e5c66f-d53e-8b39-1c9a-e70cf7a07ef5",
+    "ts": "2026-12-31T10:13:48.244Z",
+    "ch": "influencefranco",
+    "artists": "Adamo & Täbï Yösha",
+    "title": "Love Sick"
+  },
+  {
+    "id": "d2309880-70ff-f383-30a3-7908e2f0b45e",
+    "ts": "2026-12-31T10:12:39.681Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
+    "id": "358bafcf-ea15-7207-4ae9-08b2eab15fb1",
+    "ts": "2026-12-31T10:12:07.716Z",
+    "ch": "lestubesfranco",
+    "artists": "Vilain Pingouin",
+    "title": "Sous la pluie (1990)"
+  },
+  {
     "id": "c84620de-b154-10ff-8fab-b13f48b81e89",
     "ts": "2026-12-31T10:10:15.187Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Reynette",
     "title": "Nellie go to sleep"
-  },
-  {
-    "id": "5c23df67-b72f-4a10-7844-5ef9c26dcd63",
-    "ts": "2026-12-30T15:26:29.017Z",
-    "ch": "influencefranco",
-    "artists": "Aliocha",
-    "title": "Avant elle"
-  },
-  {
-    "id": "1ac58520-5430-d535-d2b4-e766a984bb6a",
-    "ts": "2026-12-30T15:23:26.609Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Je combats le spleen (2000)"
-  },
-  {
-    "id": "b14ecfea-ee09-3711-0f16-5913d3885c8d",
-    "ts": "2026-12-30T15:23:26.512Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Douce resistance"
   }
 ]
