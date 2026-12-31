@@ -1,5 +1,40 @@
 [
   {
+    "id": "070da16e-b71f-9c8f-b13b-ccebeaf805d9",
+    "ts": "2026-12-31T11:34:32.505Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "4954aa0b-c7e4-ea10-7ca8-4d1fd9512ec2",
+    "ts": "2026-12-31T11:33:43.584Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "813a3843-d778-3566-2526-f0ca6663413c",
+    "ts": "2026-12-31T11:32:35.925Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
+    "id": "0481c34e-4925-c5ac-9302-d3fe07762392",
+    "ts": "2026-12-31T11:31:10.910Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "1367fe0b-ccb3-6bf1-f320-e21ff70ee18c",
+    "ts": "2026-12-31T11:30:57.437Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
     "id": "eb23faa6-38ee-671b-93d0-87f31fb58ee0",
     "ts": "2026-12-31T11:29:10.582Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fouki",
     "title": "80s"
-  },
-  {
-    "id": "4f789e69-a562-a39e-7379-216da7f34063",
-    "ts": "2026-12-30T16:43:32.377Z",
-    "ch": "attitudefranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
-  },
-  {
-    "id": "c16e19d9-d3b5-2443-cafe-94b8769ac5da",
-    "ts": "2026-12-30T16:42:43.103Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "2fe8f38c-b54a-ab1e-aab6-185cbe8c1316",
-    "ts": "2026-12-30T16:40:21.547Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "5387a3d2-ed97-9733-f2ee-9f2f1f1b0ee0",
-    "ts": "2026-12-30T16:40:19.004Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
-  },
-  {
-    "id": "c4be9efb-d732-ef3b-4143-ffdfe6799735",
-    "ts": "2026-12-30T16:38:27.284Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
   }
 ]
