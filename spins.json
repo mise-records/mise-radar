@@ -1,5 +1,47 @@
 [
   {
+    "id": "d2acb2ab-4261-ca5f-86ad-c1a414e1e72f",
+    "ts": "2026-12-31T01:05:02.605Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
+    "id": "5abf14fc-9b0f-dab5-3bd3-d27aed9e076b",
+    "ts": "2026-12-31T01:04:32.403Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "ec456daf-fb1e-d516-ce50-e8bb233a4cea",
+    "ts": "2026-12-31T01:03:48.739Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
+    "id": "077f71b5-2b9d-7131-c67e-6e7c6274a2b5",
+    "ts": "2026-12-31T01:00:58.461Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "On es ne nu"
+  },
+  {
+    "id": "f514b12f-93ed-c168-a3c9-4f3ab41d60d6",
+    "ts": "2026-12-31T01:00:17.926Z",
+    "ch": "influencefranco",
+    "artists": "Van Carton",
+    "title": "Tu cries"
+  },
+  {
+    "id": "d2fe7bd7-fe4d-9897-12d0-38576b2b25f5",
+    "ts": "2026-12-31T00:59:28.976Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
     "id": "1390f50e-33e7-f4ab-b300-86b8bcb85bfc",
     "ts": "2026-12-31T00:57:15.341Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur de Pirate",
     "title": "Oublie-moi (Carry On) (2015)"
-  },
-  {
-    "id": "dc9137e8-6d72-bb06-f157-d6fe884d59cf",
-    "ts": "2026-12-30T06:02:06.774Z",
-    "ch": "attitudefranco",
-    "artists": "Les Deuxluxes",
-    "title": "Springtime Devil (Version Francaise)"
-  },
-  {
-    "id": "19235362-cb63-4bbf-82a8-2a127b7d23a2",
-    "ts": "2026-12-30T06:01:32.215Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "1f607f60-43c5-b447-e88f-4f78e632bed3",
-    "ts": "2026-12-30T05:59:22.108Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "5f1f9307-a330-b57b-ebc9-2b71a6659922",
-    "ts": "2026-12-30T05:58:32.191Z",
-    "ch": "attitudefranco",
-    "artists": "Gros Mené",
-    "title": "St-Prime"
-  },
-  {
-    "id": "30178b80-efd3-a38d-967b-aafcd53378d1",
-    "ts": "2026-12-30T05:58:19.321Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Je dois m'en aller (1986)"
-  },
-  {
-    "id": "03aea720-1210-9de9-f3f6-a8af78393040",
-    "ts": "2026-12-30T05:55:12.563Z",
-    "ch": "influencefranco",
-    "artists": "Nic Boulay",
-    "title": "Un peu plus longtemps (av. Caro Dupont)"
   }
 ]
