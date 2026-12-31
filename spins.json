@@ -1,5 +1,40 @@
 [
   {
+    "id": "b82c27fd-b802-2cb1-0a1c-126bd1b3cbfb",
+    "ts": "2026-12-31T19:10:03.737Z",
+    "ch": "attitudefranco",
+    "artists": "2Freres",
+    "title": "Carolane"
+  },
+  {
+    "id": "6e3a0095-d2e8-34b8-b0f6-4d2c23673de1",
+    "ts": "2026-12-31T19:09:26.388Z",
+    "ch": "influencefranco",
+    "artists": "Le Connaisseur",
+    "title": "A Montreal"
+  },
+  {
+    "id": "9821a901-bece-f097-648c-6175c4befe55",
+    "ts": "2026-12-31T19:07:14.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Encore et encore (1985)"
+  },
+  {
+    "id": "786d1dd8-4941-bafe-0ae2-ac80bd42299c",
+    "ts": "2026-12-31T19:06:47.255Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "6e42355c-533c-e2e2-13f5-2e6d4712d876",
+    "ts": "2026-12-31T19:05:50.108Z",
+    "ch": "attitudefranco",
+    "artists": "maudit vincent",
+    "title": "Complique"
+  },
+  {
     "id": "606d210b-78fe-b664-e1d4-e69698e114aa",
     "ts": "2026-12-31T19:03:16.336Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud",
     "title": "56K"
-  },
-  {
-    "id": "99ee3853-b5de-3e16-f4f2-4514350af87f",
-    "ts": "2026-12-31T00:12:57.956Z",
-    "ch": "attitudefranco",
-    "artists": "Anthony Roussel",
-    "title": "Figure de style"
-  },
-  {
-    "id": "e44d6376-0f80-f202-2a4c-121f975d31b0",
-    "ts": "2026-12-31T00:11:50.973Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "38218f8d-72e0-e192-84eb-ad1f55c13669",
-    "ts": "2026-12-31T00:09:45.792Z",
-    "ch": "attitudefranco",
-    "artists": "Weedon",
-    "title": "Magog"
-  },
-  {
-    "id": "e75564e9-2353-c2d4-ebca-28e673187159",
-    "ts": "2026-12-31T00:09:12.537Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "80747475-f06d-719d-609a-54be44c6a04e",
-    "ts": "2026-12-31T00:09:07.333Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
   }
 ]
