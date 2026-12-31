@@ -1,5 +1,33 @@
 [
   {
+    "id": "d63fa377-f881-d74c-1f58-bec972585865",
+    "ts": "2026-12-31T02:03:41.292Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Je Suis Arrivee"
+  },
+  {
+    "id": "a3a93d0e-7c5a-8e10-bc16-9b5747ccafdf",
+    "ts": "2026-12-31T02:03:22.330Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque, Georgette",
+    "title": "Stella"
+  },
+  {
+    "id": "ee62a084-4e59-d9ef-3ab5-f247cfcec98d",
+    "ts": "2026-12-31T02:02:28.505Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "01b188da-5a98-580d-c1c9-973ed8b74043",
+    "ts": "2026-12-31T02:01:09.331Z",
+    "ch": "attitudefranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
     "id": "1841df60-ea30-a0ef-0c61-211c8e3b541d",
     "ts": "2026-12-31T01:58:59.732Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dobacaracol",
     "title": "Etrange (2004)"
-  },
-  {
-    "id": "083b0776-486b-6816-b25f-f3835960764f",
-    "ts": "2026-12-30T06:59:58.239Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "a8fb3e28-80d1-6f88-3202-c87c8c85b01e",
-    "ts": "2026-12-30T06:59:36.802Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Mariano (Jamais je ne t’oublierai)"
-  },
-  {
-    "id": "8087c3d7-2407-d8a3-e0a1-ed3a224d3e94",
-    "ts": "2026-12-30T06:59:05.033Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "e950a8dc-8897-afab-291f-70bad0d1f304",
-    "ts": "2026-12-30T06:56:08.689Z",
-    "ch": "attitudefranco",
-    "artists": "Melodie Spear",
-    "title": "Plus qu'une fable"
   }
 ]
