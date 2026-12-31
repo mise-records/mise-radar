@@ -1,5 +1,33 @@
 [
   {
+    "id": "8e90d512-02d3-a6cb-a3f6-d640f324dcf6",
+    "ts": "2026-12-31T10:23:46.514Z",
+    "ch": "attitudefranco",
+    "artists": "Piste et Pelouse",
+    "title": "Le goût d'exister"
+  },
+  {
+    "id": "f82c0e59-5dfe-5f19-15ae-c66d117befbb",
+    "ts": "2026-12-31T10:22:55.694Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "ab3b2bb7-8ce7-d796-300e-f7c146ad56ff",
+    "ts": "2026-12-31T10:21:03.947Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "df769bbb-c658-f541-8235-1994f17b48a5",
+    "ts": "2026-12-31T10:20:10.908Z",
+    "ch": "attitudefranco",
+    "artists": "Romie",
+    "title": "Recommencer"
+  },
+  {
     "id": "8c66a396-92be-9d72-4a86-c504ef7718b0",
     "ts": "2026-12-31T10:18:59.942Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les B.B.",
     "title": "Fais attention (1989)"
-  },
-  {
-    "id": "abcb9207-9c2b-cf5f-be74-628cda76cf16",
-    "ts": "2026-12-30T15:35:17.987Z",
-    "ch": "influencefranco",
-    "artists": "Narcisse",
-    "title": "Icare"
-  },
-  {
-    "id": "5f65bd62-6d8a-c6ae-c94c-a62fd8e1fc7c",
-    "ts": "2026-12-30T15:34:07.227Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Prends des vacances"
-  },
-  {
-    "id": "65435c27-36bb-713b-893b-5faa02f228a4",
-    "ts": "2026-12-30T15:33:06.134Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Printemps"
-  },
-  {
-    "id": "54ae0e07-bfae-437b-a368-71a1e0e069cb",
-    "ts": "2026-12-30T15:30:52.283Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
   }
 ]
