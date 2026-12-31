@@ -1,5 +1,40 @@
 [
   {
+    "id": "d9c579ae-38c3-82e8-61a2-38bf278685e7",
+    "ts": "2026-12-31T00:35:00.569Z",
+    "ch": "attitudefranco",
+    "artists": "BAAB",
+    "title": "Cherche-moi"
+  },
+  {
+    "id": "52bdd9fc-88e2-8f66-8af3-f2c322657e82",
+    "ts": "2026-12-31T00:34:01.155Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
+    "id": "1ba0c63c-7967-f5dd-d316-c810d2cdab35",
+    "ts": "2026-12-31T00:33:37.049Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Recommence"
+  },
+  {
+    "id": "ce8fe109-d413-6fbc-8d05-5f757b425270",
+    "ts": "2026-12-31T00:31:16.107Z",
+    "ch": "attitudefranco",
+    "artists": "Les Madriers",
+    "title": "Cool Surf Bop"
+  },
+  {
+    "id": "803eb1e1-9237-8ddf-cf90-3bc391224d7a",
+    "ts": "2026-12-31T00:30:32.635Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Last In Line (2024)"
+  },
+  {
     "id": "2345324c-a874-69b1-4029-c931980ea68c",
     "ts": "2026-12-31T00:29:07.129Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Loud & Ariane Moffatt",
     "title": "Par hasard"
-  },
-  {
-    "id": "ed2381d0-e1c1-9a07-4127-996b5a28d5d3",
-    "ts": "2026-12-30T05:32:37.710Z",
-    "ch": "attitudefranco",
-    "artists": "Corbeau",
-    "title": "'tit Verrat (1985)"
-  },
-  {
-    "id": "3bb6d96a-6ba5-d11e-fa0b-a418ca0b63a4",
-    "ts": "2026-12-30T05:31:29.202Z",
-    "ch": "influencefranco",
-    "artists": "Roselle",
-    "title": "Regardez-moi"
-  },
-  {
-    "id": "260be0ae-d77c-0610-9fc6-7d65f095ad61",
-    "ts": "2026-12-30T05:30:57.004Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "84473479-9ba2-4fcb-1a75-4dbf14098ebe",
-    "ts": "2026-12-30T05:28:56.005Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "73fac400-f581-139a-392e-dce93dfd692b",
-    "ts": "2026-12-30T05:28:35.559Z",
-    "ch": "attitudefranco",
-    "artists": "Galaxie",
-    "title": "Phenomenal"
   }
 ]
