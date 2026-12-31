@@ -1,5 +1,19 @@
 [
   {
+    "id": "606d210b-78fe-b664-e1d4-e69698e114aa",
+    "ts": "2026-12-31T19:03:16.336Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "65c61851-0e06-9754-b96c-54f8c15734d4",
+    "ts": "2026-12-31T19:01:46.032Z",
+    "ch": "influencefranco",
+    "artists": "Yseult",
+    "title": "Corps"
+  },
+  {
     "id": "e3db523c-4210-e134-2cd0-3d842d35a75d",
     "ts": "2026-12-31T18:59:25.232Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
-  },
-  {
-    "id": "90127957-dda5-8edb-bbce-28bc892ef047",
-    "ts": "2026-12-31T00:06:05.180Z",
-    "ch": "attitudefranco",
-    "artists": "Maddie Bay",
-    "title": "Pas de vague"
-  },
-  {
-    "id": "40ee5d08-a75f-3b79-a6a5-436959c21696",
-    "ts": "2026-12-31T00:05:26.625Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
   }
 ]
