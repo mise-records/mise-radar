@@ -1,5 +1,26 @@
 [
   {
+    "id": "8713968b-85a0-ce4c-b191-ad1304a31908",
+    "ts": "2026-12-31T16:29:36.936Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "75b2d5aa-e26d-407b-a89a-0c7f41063f18",
+    "ts": "2026-12-31T16:26:30.027Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "decbdb2e-0b25-2a07-dba1-fa51e68c3845",
+    "ts": "2026-12-31T16:26:27.939Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
     "id": "82fcf2cd-ee20-1456-786d-9ca694227049",
     "ts": "2026-12-31T16:24:51.370Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martin Deschamps",
     "title": "Quand? (2000)"
-  },
-  {
-    "id": "f0cba124-897b-ef62-1316-634c4aa5a1f8",
-    "ts": "2026-12-30T21:35:35.337Z",
-    "ch": "influencefranco",
-    "artists": "Redge Olibrice & Allen B.",
-    "title": "Nos mondes se rejoignent"
-  },
-  {
-    "id": "ab6148f2-0b46-e350-7a30-a02bf42e1d34",
-    "ts": "2026-12-30T21:35:25.869Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dolbeau-Mistassini"
-  },
-  {
-    "id": "bec49715-9246-7b18-dabe-9b3e467e9ffb",
-    "ts": "2026-12-30T21:33:33.087Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
   }
 ]
