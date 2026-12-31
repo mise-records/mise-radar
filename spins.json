@@ -1,5 +1,33 @@
 [
   {
+    "id": "65ac9aa0-e82a-b61c-9947-818ee3494e7f",
+    "ts": "2026-12-31T21:48:46.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
+    "id": "240c4432-f3ec-b8ce-d2af-6a37dd919205",
+    "ts": "2026-12-31T21:47:58.839Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Loin de moi"
+  },
+  {
+    "id": "b17f6374-6019-2013-7b30-6abcc5b3d6a2",
+    "ts": "2026-12-31T21:46:45.668Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
+    "id": "2efac488-2ff9-b958-0d9b-52c3d7e17353",
+    "ts": "2026-12-31T21:46:28.430Z",
+    "ch": "lestubesfranco",
+    "artists": "Ginette Reno",
+    "title": "Des croissants de soleil (1973)"
+  },
+  {
     "id": "340469b6-c3c2-d889-f4bf-f9ba840e2a1e",
     "ts": "2026-12-31T21:44:12.096Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Lavoie",
     "title": "Tension attention (1984)"
-  },
-  {
-    "id": "8dfdb6c4-e43e-bee0-864c-ecf1f153872c",
-    "ts": "2026-12-31T02:53:15.569Z",
-    "ch": "influencefranco",
-    "artists": "David Campana",
-    "title": "Whine"
-  },
-  {
-    "id": "9ad0e9ea-99cc-b8d5-0940-985478626be0",
-    "ts": "2026-12-31T02:52:49.479Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "La Vie Devant Toi (1996)"
-  },
-  {
-    "id": "817ea92b-1a87-ec64-ffa3-14b8c0c45b7d",
-    "ts": "2026-12-31T02:52:16.531Z",
-    "ch": "attitudefranco",
-    "artists": "Quétiapine",
-    "title": "Parcelles"
-  },
-  {
-    "id": "447a8402-8fb5-c60a-59cb-ecab2e204d25",
-    "ts": "2026-12-31T02:50:16.795Z",
-    "ch": "influencefranco",
-    "artists": "The River Sun",
-    "title": "Encore"
   }
 ]
