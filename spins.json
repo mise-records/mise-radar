@@ -1,5 +1,40 @@
 [
   {
+    "id": "6b2f049a-95d1-b497-c52a-31009650d002",
+    "ts": "2026-12-31T16:58:41.482Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "68f08d2e-8c1d-aa75-30ab-3721838e06db",
+    "ts": "2026-12-31T16:57:44.476Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "ddbb1110-fccb-42bf-cfcc-fa0390c5c211",
+    "ts": "2026-12-31T16:57:02.052Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "5eacbb43-0651-07cf-6d33-6c123b4a11fa",
+    "ts": "2026-12-31T16:55:47.860Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "b21a03ab-5748-e821-e744-062c34f8accc",
+    "ts": "2026-12-31T16:54:49.623Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
     "id": "bd9ec21c-024f-a2d3-9632-95d2085a9d2f",
     "ts": "2026-12-31T16:53:30.750Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "a7668afc-ab70-dd48-e8d2-1664158335cd",
-    "ts": "2026-12-30T22:03:35.867Z",
-    "ch": "lestubesfranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "d7e5b87b-66fd-5b76-0677-17b4efa61da4",
-    "ts": "2026-12-30T22:02:19.794Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
-  },
-  {
-    "id": "287ac2f4-d697-b8fd-b891-8a19dbb90ae6",
-    "ts": "2026-12-30T22:01:47.265Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "37cf3b86-f1b0-8052-3c84-4baed26da525",
-    "ts": "2026-12-30T21:59:33.020Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
-  },
-  {
-    "id": "987c20e9-cc2e-bff2-ba68-a20da8ae55c5",
-    "ts": "2026-12-30T21:59:26.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
   }
 ]
