@@ -1,5 +1,26 @@
 [
   {
+    "id": "e7483bac-7235-09dc-1ffd-9674ded07b42",
+    "ts": "2026-12-31T20:07:40.450Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
+    "id": "2ee29c66-7c88-9342-96ab-f4a659e369fa",
+    "ts": "2026-12-31T20:07:00.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
+    "id": "837d4339-67b2-a664-6c23-39d07b782a3e",
+    "ts": "2026-12-31T20:06:14.961Z",
+    "ch": "attitudefranco",
+    "artists": "Adieu Narcisse",
+    "title": "Le monstre"
+  },
+  {
     "id": "9492f91e-cfac-8e0f-ea3d-f5c4cc18c8cd",
     "ts": "2026-12-31T20:04:27.766Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "C’est La Vie (feat. Dinos)"
-  },
-  {
-    "id": "348b6016-255b-9731-66e1-17cfc3318018",
-    "ts": "2026-12-31T01:14:06.832Z",
-    "ch": "influencefranco",
-    "artists": "Passion Poire",
-    "title": "Feeling Good"
-  },
-  {
-    "id": "9d3cf16f-80ec-ae14-09ae-64f48e01570e",
-    "ts": "2026-12-31T01:13:04.372Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "7b08dead-8816-0d41-d137-861af46b973d",
-    "ts": "2026-12-31T01:12:50.067Z",
-    "ch": "lestubesfranco",
-    "artists": "Desireless",
-    "title": "Voyage voyage (1986)"
   }
 ]
