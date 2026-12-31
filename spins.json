@@ -1,5 +1,40 @@
 [
   {
+    "id": "9a96d239-975b-00ed-9289-2823f2443c08",
+    "ts": "2026-12-31T12:18:01.182Z",
+    "ch": "attitudefranco",
+    "artists": "Elo",
+    "title": "Mais n'oublie pas"
+  },
+  {
+    "id": "2b4d99cb-02c8-8b9a-e3c4-02e4a9f97a42",
+    "ts": "2026-12-31T12:17:50.334Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "b638dc6e-4540-655b-347d-94afdb7ed8af",
+    "ts": "2026-12-31T12:17:39.429Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Diaspo en Diapo"
+  },
+  {
+    "id": "4121ac83-b969-3c89-8c67-a3fc3da42443",
+    "ts": "2026-12-31T12:15:22.235Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres Petra",
+    "title": "Mes Chums De Boys"
+  },
+  {
+    "id": "40bb26de-7f03-d62d-e584-503cf44504b9",
+    "ts": "2026-12-31T12:14:44.830Z",
+    "ch": "lestubesfranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
     "id": "fc62f056-69c9-1c94-4029-45b141fdafdb",
     "ts": "2026-12-31T12:14:24.096Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tizzo",
     "title": "Shewing Gum"
-  },
-  {
-    "id": "88122ee5-95c7-78f5-2ca6-530191b5d506",
-    "ts": "2026-12-30T17:26:17.771Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Dufour",
-    "title": "People Pleaser"
-  },
-  {
-    "id": "6d94b59e-804b-17b8-69ce-e5b9ebd70eaf",
-    "ts": "2026-12-30T17:25:39.043Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Chiens",
-    "title": "L'attaque (2003)"
-  },
-  {
-    "id": "cc7f05b2-ae43-70c6-0950-c8c7ba280cfe",
-    "ts": "2026-12-30T17:25:31.848Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Simard",
-    "title": "Rêver trop"
-  },
-  {
-    "id": "210e2bad-0856-a09c-c4fd-26f666fda7ae",
-    "ts": "2026-12-30T17:22:51.667Z",
-    "ch": "attitudefranco",
-    "artists": "Feu! Chatterton",
-    "title": "Un Monde Nouveau"
-  },
-  {
-    "id": "3e2c8210-dfcb-7db6-969e-cd6fab301e0f",
-    "ts": "2026-12-30T17:22:30.329Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
