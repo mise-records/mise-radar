@@ -1,5 +1,26 @@
 [
   {
+    "id": "8eb301a9-9192-f094-1990-d397d9812b84",
+    "ts": "2026-12-31T12:27:03.359Z",
+    "ch": "attitudefranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
+    "id": "1e9edcd7-f715-3c1f-5512-8de8c82c0a69",
+    "ts": "2026-12-31T12:26:54.816Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "b4c2ccef-d75b-27bd-24af-7ce4c2787ae1",
+    "ts": "2026-12-31T12:26:13.949Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "J'ai la tete en gigue (1977)"
+  },
+  {
     "id": "d90008be-0dc5-05c1-ee96-4d71d11a48df",
     "ts": "2026-12-31T12:24:10.289Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Noem",
     "title": "SANS TOi"
-  },
-  {
-    "id": "6db6a201-ad7e-6249-e466-24b78646ff3e",
-    "ts": "2026-12-30T17:35:59.569Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Je pense a toi"
-  },
-  {
-    "id": "ad988e78-78db-e65a-43dc-1aa059354a41",
-    "ts": "2026-12-30T17:33:22.113Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "d3ad4ef2-4ff6-d922-5042-d7dd2a78f58c",
-    "ts": "2026-12-30T17:32:58.234Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandra Moreno",
-    "title": "11h11 (le Chemin Mene Ici)"
   }
 ]
