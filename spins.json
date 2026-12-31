@@ -1,5 +1,26 @@
 [
   {
+    "id": "abd4dca0-d3e3-0690-5f15-17196afd813b",
+    "ts": "2026-12-31T02:23:45.911Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "2958c1c5-172b-79b4-56af-6602223886af",
+    "ts": "2026-12-31T02:22:52.022Z",
+    "ch": "influencefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Dans un elan"
+  },
+  {
+    "id": "8032878c-42fe-438b-27e3-c0148a8f584a",
+    "ts": "2026-12-31T02:20:43.666Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
+  },
+  {
     "id": "f8074dc1-f022-c950-92b9-f7cc6bcfcf3c",
     "ts": "2026-12-31T02:19:55.947Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Julie Aubé",
     "title": "Ce que mon coeur pense"
-  },
-  {
-    "id": "ba565ec9-10df-ee5e-0005-ca371a6a1ebf",
-    "ts": "2026-12-30T07:20:16.267Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "KIA RIO"
-  },
-  {
-    "id": "924fcab7-35b5-742b-5975-dc3a15b49ef9",
-    "ts": "2026-12-30T07:17:25.665Z",
-    "ch": "attitudefranco",
-    "artists": "Daran",
-    "title": "L'humain Qui Gene"
-  },
-  {
-    "id": "c8c40bb1-f184-717f-87ae-268e3b21d482",
-    "ts": "2026-12-30T07:17:10.633Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
