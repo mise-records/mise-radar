@@ -1,5 +1,33 @@
 [
   {
+    "id": "e3db523c-4210-e134-2cd0-3d842d35a75d",
+    "ts": "2026-12-31T18:59:25.232Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Minuit et moi"
+  },
+  {
+    "id": "59ed88cd-5073-12e7-4f4d-6c05055ba7d7",
+    "ts": "2026-12-31T18:58:41.393Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "1c137122-24db-6309-423e-e4b76372260c",
+    "ts": "2026-12-31T18:58:35.108Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "766d1f0f-5da6-1e96-687f-1731371b934e",
+    "ts": "2026-12-31T18:56:46.315Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "1ca168b8-3b23-ff5f-5e5c-36790a31e717",
     "ts": "2026-12-31T18:54:09.130Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "f938cc91-5d7e-649b-146b-09a2d6ce4688",
-    "ts": "2026-12-31T00:05:24.440Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "L'amour existe encore (1991)"
-  },
-  {
-    "id": "bf75316e-86e8-8b07-ec87-2833d5af684b",
-    "ts": "2026-12-31T00:03:49.621Z",
-    "ch": "attitudefranco",
-    "artists": "A.Roy, T. Larose, L-A. Cassidy",
-    "title": "Le Roy, La Rose Et Lou[p]"
-  },
-  {
-    "id": "e8f0c613-d8cd-f9af-265e-3a233a48b636",
-    "ts": "2026-12-31T00:02:43.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "fd48d17f-02b1-270e-2e4f-49af501d699f",
-    "ts": "2026-12-31T00:02:20.356Z",
-    "ch": "influencefranco",
-    "artists": "DeFoy",
-    "title": "Je m'en fous"
   }
 ]
