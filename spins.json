@@ -1,5 +1,40 @@
 [
   {
+    "id": "8675bbec-b474-de53-32e3-dfc243ca8e26",
+    "ts": "2026-12-31T12:04:19.060Z",
+    "ch": "influencefranco",
+    "artists": "Jules & Naomi",
+    "title": "Karma"
+  },
+  {
+    "id": "75a0dce6-a796-1489-ed9d-ad1d504c202a",
+    "ts": "2026-12-31T12:03:11.647Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "4998e97d-5b6d-3202-a2d6-f2c1d2670b3a",
+    "ts": "2026-12-31T12:01:55.501Z",
+    "ch": "attitudefranco",
+    "artists": "Flot",
+    "title": "Fuir"
+  },
+  {
+    "id": "9e587a8f-11e2-de70-aa6a-f0b56fa2a351",
+    "ts": "2026-12-31T12:01:39.114Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "fb33f90a-3343-b853-edbe-2c6eed44294e",
+    "ts": "2026-12-31T12:00:30.840Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
     "id": "c1bd0376-f141-a216-da0c-a2298133392c",
     "ts": "2026-12-31T11:58:24.330Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Eloi et Jonathan Painchaud",
     "title": "Parle parle (2002)"
-  },
-  {
-    "id": "960981cd-84d3-cd0d-e00e-9429fc4981d5",
-    "ts": "2026-12-30T17:12:01.620Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "Corrina"
-  },
-  {
-    "id": "b9931a6e-3faf-da97-2a34-51a22dd305e2",
-    "ts": "2026-12-30T17:11:39.232Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "6f18fa99-8687-5cdb-ff30-fe434b5c0dec",
-    "ts": "2026-12-30T17:10:23.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "7347502e-9d5b-939b-e1f1-9138735bd25b",
-    "ts": "2026-12-30T17:08:31.059Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "79ebced4-f19e-93bc-b06f-272af5c19586",
-    "ts": "2026-12-30T17:08:27.467Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Pour toi"
   }
 ]
