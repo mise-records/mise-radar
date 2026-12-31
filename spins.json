@@ -1,5 +1,47 @@
 [
   {
+    "id": "23facdb1-d2cb-8dff-06f9-f319d659f768",
+    "ts": "2026-12-31T01:49:34.418Z",
+    "ch": "attitudefranco",
+    "artists": "Nectar Palace",
+    "title": "Malcommode"
+  },
+  {
+    "id": "f762de9b-0925-da59-500c-5153c11221ba",
+    "ts": "2026-12-31T01:48:40.512Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "c26b4943-9c84-0b71-6f89-e931ac49b7ab",
+    "ts": "2026-12-31T01:46:29.074Z",
+    "ch": "influencefranco",
+    "artists": "Jay & Melodie-Jade Valiquette Claude",
+    "title": "Tout le monde"
+  },
+  {
+    "id": "07210f24-dfcd-720c-6cda-2d21d10879a6",
+    "ts": "2026-12-31T01:46:17.423Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
+    "id": "e4156f0c-56ea-4b3e-c534-537255b888e6",
+    "ts": "2026-12-31T01:45:47.942Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "438a86cf-7ca1-f2ef-d123-50fd54b8945d",
+    "ts": "2026-12-31T01:43:59.793Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "AFROKEB"
+  },
+  {
     "id": "de096916-56c2-2bf4-26d7-fe0890c5f7b2",
     "ts": "2026-12-31T01:42:43.521Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marieme & Souldia",
     "title": "Bruler les ponts"
-  },
-  {
-    "id": "f9a78a53-e147-0dfd-a576-eeb5fc6b009d",
-    "ts": "2026-12-30T06:46:01.688Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Resistence"
-  },
-  {
-    "id": "c3372a0c-06a7-d46b-a597-2ceb1543e779",
-    "ts": "2026-12-30T06:45:44.168Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "054a0291-ce52-b1fc-0775-68c9191fe04f",
-    "ts": "2026-12-30T06:43:44.485Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Ghir hak"
-  },
-  {
-    "id": "6a4d195f-b9eb-d353-a19a-3bf52fc04cf6",
-    "ts": "2026-12-30T06:43:17.822Z",
-    "ch": "attitudefranco",
-    "artists": "Interdit les chiens",
-    "title": "ABC No Rio"
-  },
-  {
-    "id": "ba607203-034f-3e65-b19b-f97e2fc40c1d",
-    "ts": "2026-12-30T06:41:14.246Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "d8443f2d-0870-9612-0f77-f4a7f2251a3a",
-    "ts": "2026-12-30T06:40:08.818Z",
-    "ch": "influencefranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
   }
 ]
