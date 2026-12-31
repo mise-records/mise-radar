@@ -1,5 +1,33 @@
 [
   {
+    "id": "2053d090-d86d-be21-1712-7c3ca7166175",
+    "ts": "2026-12-31T06:47:33.587Z",
+    "ch": "influencefranco",
+    "artists": "Laurie",
+    "title": "Enfant terrible"
+  },
+  {
+    "id": "d2550eec-0815-b2b3-35d1-4cac8a3f7e39",
+    "ts": "2026-12-31T06:47:30.104Z",
+    "ch": "attitudefranco",
+    "artists": "Mauvais Amis",
+    "title": "Emouvant"
+  },
+  {
+    "id": "dcf7720e-5381-a74c-18ea-9faaf75bc6e3",
+    "ts": "2026-12-31T06:47:22.275Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "fc92a224-c593-fc68-5f41-1839a3bc9680",
+    "ts": "2026-12-31T06:45:15.875Z",
+    "ch": "attitudefranco",
+    "artists": "Dogo Suicide",
+    "title": "NON (feat. Dominic Pelletier)"
+  },
+  {
     "id": "5f223716-bd97-f596-d8b3-99bab8d844dc",
     "ts": "2026-12-31T06:45:00.719Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France Gall",
     "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "db523e58-2fe7-beef-1936-31b74ee55600",
-    "ts": "2026-12-30T11:52:59.946Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "fa5fc917-45cd-9cb9-ebfc-51bf82380cda",
-    "ts": "2026-12-30T11:50:35.155Z",
-    "ch": "lestubesfranco",
-    "artists": "Gilles Valiquette",
-    "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "7d27ab16-7e74-8032-8ee1-053ba26acb67",
-    "ts": "2026-12-30T11:49:14.924Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Étienne d'aout (2006)"
-  },
-  {
-    "id": "12c7eea1-7008-aeb0-c52e-4ed517ecfd17",
-    "ts": "2026-12-30T11:48:54.666Z",
-    "ch": "influencefranco",
-    "artists": "Le Belladone",
-    "title": "Au nom de la Mère et de la Fille"
   }
 ]
