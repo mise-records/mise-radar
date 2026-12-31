@@ -1,5 +1,33 @@
 [
   {
+    "id": "1b0dcee4-16da-90e6-7bbc-d01cdae43948",
+    "ts": "2026-12-31T22:33:14.853Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
+    "id": "2936c1b9-4a5c-1627-3ac4-a0350a5fd92b",
+    "ts": "2026-12-31T22:32:57.192Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
+    "id": "77bc409a-bc1d-29c8-1ef8-a41dc79ec210",
+    "ts": "2026-12-31T22:31:26.341Z",
+    "ch": "influencefranco",
+    "artists": "La Bronze",
+    "title": "L'amour enterre vivant"
+  },
+  {
+    "id": "94a8c229-fb0b-2fee-c5b2-c2ea2fb1795e",
+    "ts": "2026-12-31T22:29:44.157Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-anne",
+    "title": "Polymorphe"
+  },
+  {
     "id": "792a51b3-7d57-2792-b67c-deb8ebdb559d",
     "ts": "2026-12-31T22:29:08.238Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "0e8d23a1-9453-7500-a5d8-270cbe6cd427",
-    "ts": "2026-12-31T03:41:19.793Z",
-    "ch": "attitudefranco",
-    "artists": "Armoire",
-    "title": "C'est de ma faute"
-  },
-  {
-    "id": "8bd8fee8-d3dc-79b0-d301-cbc238affa40",
-    "ts": "2026-12-31T03:40:35.503Z",
-    "ch": "influencefranco",
-    "artists": "Jenny Salgado",
-    "title": "Zafèyayo"
-  },
-  {
-    "id": "ca159217-801d-3bd2-f223-d949f77c2dfe",
-    "ts": "2026-12-31T03:38:58.855Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "99ccdb57-9c54-e802-dbed-9c223c815045",
-    "ts": "2026-12-31T03:37:51.041Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Nuit",
-    "title": "Concentration"
   }
 ]
