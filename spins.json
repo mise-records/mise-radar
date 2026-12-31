@@ -1,5 +1,26 @@
 [
   {
+    "id": "0d157bf2-868f-8031-564f-3765578b1cb2",
+    "ts": "2026-12-31T04:46:43.839Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Alice"
+  },
+  {
+    "id": "36192f0e-9f70-5525-03b0-041609e5aef0",
+    "ts": "2026-12-31T04:46:05.707Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Bull's Eye (2012)"
+  },
+  {
+    "id": "78fcdee3-d784-fe75-be0f-fd8d30906653",
+    "ts": "2026-12-31T04:44:44.652Z",
+    "ch": "influencefranco",
+    "artists": "Sensei H, Jenny Selgado",
+    "title": "Critère palace"
+  },
+  {
     "id": "0ab3f241-060a-9de7-370b-0ccba4974791",
     "ts": "2026-12-31T04:44:01.622Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gros Big",
     "title": "Quebec Blues"
-  },
-  {
-    "id": "99714b1a-e416-aefd-b96a-8bf431897248",
-    "ts": "2026-12-30T09:51:03.670Z",
-    "ch": "attitudefranco",
-    "artists": "Vanille",
-    "title": "Un chant d'amour"
-  },
-  {
-    "id": "490d2909-eb07-5229-883d-659a2fede608",
-    "ts": "2026-12-30T09:48:10.714Z",
-    "ch": "attitudefranco",
-    "artists": "Shauit",
-    "title": "Eku nimushum"
-  },
-  {
-    "id": "fda69975-83e3-37c4-9347-14e256143b10",
-    "ts": "2026-12-30T09:48:07.360Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Solo Night (version francaise)"
   }
 ]
