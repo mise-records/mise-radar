@@ -1,5 +1,26 @@
 [
   {
+    "id": "2ce455c9-4bae-0912-5b70-93864bd5db7c",
+    "ts": "2026-12-31T20:34:44.390Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
+    "id": "d87343a5-6070-c4d3-cb7f-619989c93e16",
+    "ts": "2026-12-31T20:33:30.290Z",
+    "ch": "attitudefranco",
+    "artists": "Laurie",
+    "title": "Going Down (v.f.)"
+  },
+  {
+    "id": "debb9e41-e75d-4b3c-6083-d41361683428",
+    "ts": "2026-12-31T20:33:11.503Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Brunet",
+    "title": "J'fais d'mon mieux"
+  },
+  {
     "id": "ae807f7c-a5ce-9cf8-0d37-7cbc775349bc",
     "ts": "2026-12-31T20:30:11.407Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Coeur De Pirate",
     "title": "T'es Belle"
-  },
-  {
-    "id": "63df325c-1877-3b1a-c2c0-d95389bedc4f",
-    "ts": "2026-12-31T01:37:13.702Z",
-    "ch": "attitudefranco",
-    "artists": "Maelydee",
-    "title": "Sanzaru"
-  },
-  {
-    "id": "acd13a86-6c33-759f-7027-afd7f0baaba8",
-    "ts": "2026-12-31T01:35:47.695Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un voyou (1987)"
-  },
-  {
-    "id": "fd48ecdc-953d-bbea-1622-9c70268d3cef",
-    "ts": "2026-12-31T01:35:26.110Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott, Raccoon",
-    "title": "Moi Qu'on Regarde"
   }
 ]
