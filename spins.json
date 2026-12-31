@@ -1,5 +1,33 @@
 [
   {
+    "id": "2f6d67ff-1b73-0918-2b83-e497166d2532",
+    "ts": "2026-12-31T08:12:51.989Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
+    "id": "f7049387-b4de-77db-9f5e-7fdfee1035ca",
+    "ts": "2026-12-31T08:10:08.143Z",
+    "ch": "influencefranco",
+    "artists": "Calamine",
+    "title": "Backlash"
+  },
+  {
+    "id": "83808767-f03a-6e20-85de-8f501db4cdba",
+    "ts": "2026-12-31T08:09:45.088Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
+    "id": "a0036169-b803-a346-3852-9b4e5c830300",
+    "ts": "2026-12-31T08:09:40.650Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Tele (2011)"
+  },
+  {
     "id": "adf21fcf-ab7e-095d-5bbc-2bff57bc6c47",
     "ts": "2026-12-31T08:07:45.561Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "P'tite vie p'tite misere (1992)"
-  },
-  {
-    "id": "85d9df44-ca43-1bbb-c673-4f642a35a768",
-    "ts": "2026-12-30T13:14:27.878Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "2b2cdefc-5171-86ca-ca27-5bd4c1d82e64",
-    "ts": "2026-12-30T13:13:42.548Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "27bdffd1-ae03-9b4b-5b39-6dd27d95ec74",
-    "ts": "2026-12-30T13:12:20.217Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Ma priere (1996)"
-  },
-  {
-    "id": "0699a176-841b-85cd-a032-1d0322414592",
-    "ts": "2026-12-30T13:10:44.156Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "C'est moi (2009)"
   }
 ]
