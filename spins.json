@@ -1,5 +1,33 @@
 [
   {
+    "id": "fae34335-5f70-8a63-0bea-df61935c315f",
+    "ts": "2026-12-31T04:17:59.123Z",
+    "ch": "attitudefranco",
+    "artists": "Ponteix",
+    "title": "the way it is"
+  },
+  {
+    "id": "5b6924d3-c59f-0135-3e1f-13afead670b3",
+    "ts": "2026-12-31T04:17:39.506Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "fee72700-5204-b53a-c47b-577f736b77b6",
+    "ts": "2026-12-31T04:17:05.011Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Apprendre a voler"
+  },
+  {
+    "id": "5ac698e7-6daa-612b-5c21-60509a516682",
+    "ts": "2026-12-31T04:14:52.119Z",
+    "ch": "attitudefranco",
+    "artists": "PRINCESSES",
+    "title": "On s'en fout"
+  },
+  {
     "id": "8800a6ba-6ecf-984b-8f91-bce22749f625",
     "ts": "2026-12-31T04:13:34.787Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "98bdce37-45d8-1d6b-7b3c-9b17971fb7cf",
-    "ts": "2026-12-30T09:19:36.444Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe B",
-    "title": "La comete (2005)"
-  },
-  {
-    "id": "daa7da62-0cac-7e5e-e01f-fd2bc2af9282",
-    "ts": "2026-12-30T09:17:54.232Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "74a44d6d-db4e-3725-d5ae-c29d5742803e",
-    "ts": "2026-12-30T09:16:04.626Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "540b120f-4cef-7317-f12d-3ce345debe8a",
-    "ts": "2026-12-30T09:15:57.632Z",
-    "ch": "attitudefranco",
-    "artists": "Mia Kelly",
-    "title": "Rideau tombe"
   }
 ]
