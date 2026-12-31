@@ -1,5 +1,40 @@
 [
   {
+    "id": "f8074dc1-f022-c950-92b9-f7cc6bcfcf3c",
+    "ts": "2026-12-31T02:19:55.947Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "e748507e-46d4-2100-22ad-836eb21fe971",
+    "ts": "2026-12-31T02:18:40.720Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "d6f3f468-370f-5dbe-48ae-c55e238d5b6c",
+    "ts": "2026-12-31T02:16:50.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Un jour dans notre vie (1993)"
+  },
+  {
+    "id": "ea66b673-6a41-35a2-4b45-10a62369f6f3",
+    "ts": "2026-12-31T02:15:35.469Z",
+    "ch": "influencefranco",
+    "artists": "Poirier, Djely Tapa",
+    "title": "Wili"
+  },
+  {
+    "id": "6b058e01-47a6-7263-be60-eeca10c8c27e",
+    "ts": "2026-12-31T02:15:14.587Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Soiree de fille (2003)"
+  },
+  {
     "id": "a6ba0590-6680-2435-9108-2540e93f5118",
     "ts": "2026-12-31T02:12:46.354Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "ba8d6f67-7ef5-244a-2171-bdf0ae1ef1ba",
-    "ts": "2026-12-30T07:15:18.075Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "02c635c0-b723-a4b7-1784-073c6c0d934a",
-    "ts": "2026-12-30T07:14:15.910Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
-  },
-  {
-    "id": "2f1ace04-ef01-0dd7-fd40-44bac53dd2ac",
-    "ts": "2026-12-30T07:12:52.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (2017)"
-  },
-  {
-    "id": "2db38a73-1688-8ea8-e106-54d4c01ce915",
-    "ts": "2026-12-30T07:12:25.747Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Seul au monde (2002)"
-  },
-  {
-    "id": "64079859-c122-da4f-6a51-c82f940e4325",
-    "ts": "2026-12-30T07:10:31.449Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
   }
 ]
