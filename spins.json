@@ -1,5 +1,33 @@
 [
   {
+    "id": "b2cf4ff5-8602-5e7f-b3e6-d49c832cf813",
+    "ts": "2026-12-31T03:04:05.446Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "dd49c19c-2a63-7575-6603-10affd534a2c",
+    "ts": "2026-12-31T03:02:21.574Z",
+    "ch": "influencefranco",
+    "artists": "Tizzo",
+    "title": "On fouette (avec Shreez x Soft)"
+  },
+  {
+    "id": "94f7b2b3-a2ee-fef6-d18f-ec5ee407edf6",
+    "ts": "2026-12-31T03:00:20.182Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "L'escalier (1980)"
+  },
+  {
+    "id": "eab5bbe0-7d29-833e-a530-7d4a09fc299b",
+    "ts": "2026-12-31T03:00:19.365Z",
+    "ch": "attitudefranco",
+    "artists": "Jonathan Personne",
+    "title": "Rock and roll sur ton chemin"
+  },
+  {
     "id": "798304ab-8599-5f2f-fa64-317ecd291844",
     "ts": "2026-12-31T02:59:38.878Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Étienne Coppée",
     "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "57c30ad2-e342-c7a1-ff8a-d7ae152cf43c",
-    "ts": "2026-12-30T07:58:02.108Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
-  },
-  {
-    "id": "19aa5564-51f1-39a6-eb6e-36f98c4e0ac2",
-    "ts": "2026-12-30T07:57:05.340Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "e8422d9e-2faa-4bc6-153e-fb90031be3d3",
-    "ts": "2026-12-30T07:56:19.324Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "860086ec-e4f3-7c9d-c124-fad58b537721",
-    "ts": "2026-12-30T07:54:17.717Z",
-    "ch": "influencefranco",
-    "artists": "La Fievre",
-    "title": "Medusa (feat. Narcisse)"
   }
 ]
