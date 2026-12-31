@@ -1,5 +1,40 @@
 [
   {
+    "id": "1390f50e-33e7-f4ab-b300-86b8bcb85bfc",
+    "ts": "2026-12-31T00:57:15.341Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Gold",
+    "title": "C'est qui la boss"
+  },
+  {
+    "id": "288e8ddc-29ab-13a9-4086-badf8fe57e64",
+    "ts": "2026-12-31T00:57:01.590Z",
+    "ch": "attitudefranco",
+    "artists": "Francine Raymond",
+    "title": "Tous les bateaux font... (1996)"
+  },
+  {
+    "id": "367ea737-8af9-d88e-6c91-774bddddf5fd",
+    "ts": "2026-12-31T00:56:22.446Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "567a53b9-fab7-259a-494a-7f5cd3c68e21",
+    "ts": "2026-12-31T00:53:50.598Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "f0ae293c-74e3-e2e9-da0f-bad173010efe",
+    "ts": "2026-12-31T00:53:32.926Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
     "id": "7a087f69-aa40-95c1-0848-f15a15548666",
     "ts": "2026-12-31T00:52:46.102Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Nic Boulay",
     "title": "Un peu plus longtemps (av. Caro Dupont)"
-  },
-  {
-    "id": "cbe1541f-b81e-657d-2812-b67d92f17c2c",
-    "ts": "2026-12-30T05:54:29.712Z",
-    "ch": "attitudefranco",
-    "artists": "Reanimator",
-    "title": "L'appel du vide"
-  },
-  {
-    "id": "42937c93-2013-f154-6957-d4ec8623f152",
-    "ts": "2026-12-30T05:53:29.404Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "74363939-cd50-ec1f-0697-219d58972852",
-    "ts": "2026-12-30T05:52:57.285Z",
-    "ch": "influencefranco",
-    "artists": "Hansom Eli",
-    "title": "Oumamie"
-  },
-  {
-    "id": "6f2ccf09-3a8c-8957-9c53-24fa73c22644",
-    "ts": "2026-12-30T05:50:07.282Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Miami"
-  },
-  {
-    "id": "b302d3f9-8a77-5996-5318-bec2971d111d",
-    "ts": "2026-12-30T05:50:01.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Anik Jean",
-    "title": "Je suis partie (2005)"
   }
 ]
