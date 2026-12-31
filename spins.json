@@ -1,5 +1,47 @@
 [
   {
+    "id": "c7138a9d-7f00-ddc2-cb1e-731f42287aac",
+    "ts": "2026-12-31T07:45:23.486Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "Bla bla bla"
+  },
+  {
+    "id": "9e77adf3-469c-bea0-0a67-55e5d57a609d",
+    "ts": "2026-12-31T07:44:23.767Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-chantal Toupin",
+    "title": "Comment j'pourrais te l'dire (2000)"
+  },
+  {
+    "id": "65389118-8e78-b9e6-fa51-fc03aac3e3b3",
+    "ts": "2026-12-31T07:43:17.821Z",
+    "ch": "attitudefranco",
+    "artists": "Zaz",
+    "title": "Mon sourire"
+  },
+  {
+    "id": "6a5f7cfb-478d-c5cd-6596-c24e43e0f8bf",
+    "ts": "2026-12-31T07:42:19.902Z",
+    "ch": "influencefranco",
+    "artists": "Corneille, Aya Nakamura, Trinix",
+    "title": "Avec classe"
+  },
+  {
+    "id": "42aebf16-9b7e-3fc8-81bf-6b9d3e2594ab",
+    "ts": "2026-12-31T07:40:02.339Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "6f12e804-c704-5002-e545-7127b54f4923",
+    "ts": "2026-12-31T07:40:01.407Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "06f863f2-ef53-cb87-a75f-b99c677c8919",
     "ts": "2026-12-31T07:39:02.273Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karim Ouellet",
     "title": "L'amour (2012)"
-  },
-  {
-    "id": "4f02edea-eeb7-3478-8564-5361b2256e99",
-    "ts": "2026-12-30T12:47:24.884Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "Dis-moi"
-  },
-  {
-    "id": "2b535f28-ef28-8f63-3aac-4774cf2daab9",
-    "ts": "2026-12-30T12:46:45.466Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "178c51c9-48e6-0040-b3df-40027dffde42",
-    "ts": "2026-12-30T12:43:52.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "eda57c0f-2aba-a244-7fc6-1d1f35c1cabf",
-    "ts": "2026-12-30T12:43:46.711Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "d4c86e86-ccc3-9f52-09f0-c42a8e9c505c",
-    "ts": "2026-12-30T12:42:45.082Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "ac8ecf9f-a3bb-da50-08a2-2ac2be18e0ce",
-    "ts": "2026-12-30T12:40:10.374Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
   }
 ]
