@@ -1,5 +1,40 @@
 [
   {
+    "id": "507aa00b-2416-d1b2-cdd4-7e71ea32bbcd",
+    "ts": "2026-12-31T09:49:12.757Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Chinatown Blues (1988)"
+  },
+  {
+    "id": "ab25e2fc-1948-00fd-0bee-19b19929c42b",
+    "ts": "2026-12-31T09:48:41.890Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle & Benny Adam",
+    "title": "Ses dents"
+  },
+  {
+    "id": "77428f31-9bf5-5769-c919-c4031479997e",
+    "ts": "2026-12-31T09:47:41.498Z",
+    "ch": "attitudefranco",
+    "artists": "Okoume",
+    "title": "La lune pleure (1997)"
+  },
+  {
+    "id": "10ed61b0-e307-f032-6a0f-cf5b10187f60",
+    "ts": "2026-12-31T09:45:24.626Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Compter les corps (2006)"
+  },
+  {
+    "id": "4535e77d-2e44-3338-b801-4372ce2b0943",
+    "ts": "2026-12-31T09:44:19.654Z",
+    "ch": "attitudefranco",
+    "artists": "Caroline Savoie",
+    "title": "Quel tourment ! (feat. Jeanne Côté & Ponteix)"
+  },
+  {
     "id": "438f9455-51c9-c54f-e988-979b9fe1c7e0",
     "ts": "2026-12-31T09:43:29.326Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "65401de9-c30d-add8-4665-e7f0f5b078e9",
-    "ts": "2026-12-30T14:57:42.741Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "9aac13c1-db01-f061-a71e-4a03fd02ca4a",
-    "ts": "2026-12-30T14:57:21.279Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Mourir Demain"
-  },
-  {
-    "id": "b5b782aa-8995-62d5-1b1f-928a7ed90631",
-    "ts": "2026-12-30T14:55:29.122Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Kryptonite"
-  },
-  {
-    "id": "7add92d2-d6e4-fa2e-71c4-3952db6fad04",
-    "ts": "2026-12-30T14:54:59.698Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "5b746e5b-feae-584c-3352-d9bd1f70411d",
-    "ts": "2026-12-30T14:54:36.343Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Castera",
-    "title": "La manière"
   }
 ]
