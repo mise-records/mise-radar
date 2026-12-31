@@ -1,5 +1,33 @@
 [
   {
+    "id": "a504b4cc-cc9b-163a-6170-0cc1b00f975f",
+    "ts": "2026-12-31T22:53:27.088Z",
+    "ch": "attitudefranco",
+    "artists": "Micheline",
+    "title": "Ballon de fete"
+  },
+  {
+    "id": "4276a9c5-1ccf-c6de-fde6-7f4da8e70025",
+    "ts": "2026-12-31T22:53:05.466Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "71bd4b64-5a5d-c21e-07c1-a9bdd15e4bb4",
+    "ts": "2026-12-31T22:51:53.784Z",
+    "ch": "influencefranco",
+    "artists": "ROSEMIKA",
+    "title": "Brisé"
+  },
+  {
+    "id": "6a72abcc-6089-0573-50d3-e46b7d4b6165",
+    "ts": "2026-12-31T22:49:41.740Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
     "id": "b748cfd8-200f-2dfb-8c3b-b6da57fdc57e",
     "ts": "2026-12-31T22:49:16.760Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Pagliaro",
     "title": "L'espion (1988)"
-  },
-  {
-    "id": "c0046d3a-53fc-9d45-a2d4-653251178245",
-    "ts": "2026-12-31T04:01:11.861Z",
-    "ch": "attitudefranco",
-    "artists": "Beat Sexü",
-    "title": "Ouais"
-  },
-  {
-    "id": "f704dc0a-3a9d-4e95-3475-47a949c96e33",
-    "ts": "2026-12-31T04:00:55.232Z",
-    "ch": "influencefranco",
-    "artists": "D-track",
-    "title": "Revenir sur Terre (feat. Koriass)"
-  },
-  {
-    "id": "dfca57de-9464-a11f-fa31-74472dd70501",
-    "ts": "2026-12-31T03:58:30.220Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "d9f9ac8e-4b52-e40e-99a5-37abb7e28dc4",
-    "ts": "2026-12-31T03:57:38.338Z",
-    "ch": "influencefranco",
-    "artists": "Cyrano de Montreal",
-    "title": "G.O.A.T. de Pierrefonds"
   }
 ]
