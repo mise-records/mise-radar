@@ -1,5 +1,26 @@
 [
   {
+    "id": "e901bb9f-8c6b-8b23-626c-46dba64b85d4",
+    "ts": "2026-12-31T19:13:43.251Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
+    "title": "Angel Dust"
+  },
+  {
+    "id": "a7647b60-c738-564c-75a8-126623728946",
+    "ts": "2026-12-31T19:12:29.826Z",
+    "ch": "attitudefranco",
+    "artists": "romie",
+    "title": "Comme on faisait autrefois"
+  },
+  {
+    "id": "99210ddd-a0dd-8ec7-af02-75459e59ce61",
+    "ts": "2026-12-31T19:11:41.365Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
     "id": "b82c27fd-b802-2cb1-0a1c-126bd1b3cbfb",
     "ts": "2026-12-31T19:10:03.737Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "558ff756-8062-5e66-aec6-13fbb60c8dd5",
-    "ts": "2026-12-31T00:16:19.926Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck, MikeZup",
-    "title": "Wait a minute"
-  },
-  {
-    "id": "8eb6998e-9114-407a-8f2a-d16041666f39",
-    "ts": "2026-12-31T00:14:24.520Z",
-    "ch": "lestubesfranco",
-    "artists": "Hôtel Morphée",
-    "title": "Dernier jour"
-  },
-  {
-    "id": "b934fe33-2fbf-ef6a-2ee4-123a8f676407",
-    "ts": "2026-12-31T00:13:21.031Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
   }
 ]
