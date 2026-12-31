@@ -1,5 +1,33 @@
 [
   {
+    "id": "27bce26b-1ed6-2c28-a3b2-071cc351fc28",
+    "ts": "2026-12-31T21:28:41.676Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Fuego (feat. Souldia)"
+  },
+  {
+    "id": "05e00258-35a6-ed15-f6bd-0a701dc2ffc9",
+    "ts": "2026-12-31T21:28:00.431Z",
+    "ch": "attitudefranco",
+    "artists": "TALK, Claudia Bouvette",
+    "title": "Boomerang (version francaise)"
+  },
+  {
+    "id": "5eff1aac-b10f-ea98-955a-cbeaf8f9ec5a",
+    "ts": "2026-12-31T21:25:23.892Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Peine perdue"
+  },
+  {
+    "id": "f1b45989-a5c3-d982-cbf1-2ed29c1c1974",
+    "ts": "2026-12-31T21:25:20.764Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
     "id": "5f52938d-a0ad-ee5d-9174-4bb82eb6ef03",
     "ts": "2026-12-31T21:24:48.816Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Tous les palmiers (1974)"
-  },
-  {
-    "id": "be63be8b-cfee-4a1b-fafb-5357706398f1",
-    "ts": "2026-12-31T02:34:21.547Z",
-    "ch": "influencefranco",
-    "artists": "Marie-France Lantin",
-    "title": "Enfin"
-  },
-  {
-    "id": "e58cdc55-4659-d122-124e-edb1b937233c",
-    "ts": "2026-12-31T02:33:34.836Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "f848895c-4c8c-9290-e93e-dfe16d13755d",
-    "ts": "2026-12-31T02:31:53.167Z",
-    "ch": "influencefranco",
-    "artists": "Sissi",
-    "title": "La nuit sera longue"
-  },
-  {
-    "id": "b855c17e-ad33-6e1d-7d58-043222f4f66d",
-    "ts": "2026-12-31T02:30:46.857Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Ange gardien (2006)"
   }
 ]
