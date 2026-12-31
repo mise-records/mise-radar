@@ -1,5 +1,33 @@
 [
   {
+    "id": "efe45399-edcd-56c3-7dae-d1c435fc75ac",
+    "ts": "2026-12-31T15:08:58.562Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Bohemienne (1995)"
+  },
+  {
+    "id": "79a51796-f9b7-0870-84a5-a40b63276ed8",
+    "ts": "2026-12-31T15:07:56.008Z",
+    "ch": "attitudefranco",
+    "artists": "Bohemienne",
+    "title": "Marjo a propos de"
+  },
+  {
+    "id": "d6ac5462-792d-28a8-9b52-19e43104bc52",
+    "ts": "2026-12-31T15:06:31.657Z",
+    "ch": "influencefranco",
+    "artists": "SUNNY SHINE",
+    "title": "Smoothie - Version Française"
+  },
+  {
+    "id": "6151926d-6049-506f-4fec-61edbaa321d1",
+    "ts": "2026-12-31T15:05:52.411Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Marine marchande (2015)"
+  },
+  {
     "id": "04eb00a5-1d2e-e9e9-7eb9-f55aa04ca18b",
     "ts": "2026-12-31T15:04:37.664Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "On a Beau (1982)"
-  },
-  {
-    "id": "db97182a-81a2-73ba-7a0b-a2f21e228b4c",
-    "ts": "2026-12-30T20:12:31.358Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "166b161b-8dfb-fb6f-0647-6bb4dfaceba8",
-    "ts": "2026-12-30T20:11:16.810Z",
-    "ch": "attitudefranco",
-    "artists": "Phil Murray",
-    "title": "On reviendra de loin"
-  },
-  {
-    "id": "de5620a0-f5a0-d9f4-7d60-73867cb0dcf8",
-    "ts": "2026-12-30T20:09:51.438Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "af3083bc-e422-22ed-090c-2bf36a18ea7b",
-    "ts": "2026-12-30T20:08:17.302Z",
-    "ch": "lestubesfranco",
-    "artists": "Fiori-Seguin",
-    "title": "Viens danser (1978)"
   }
 ]
