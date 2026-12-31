@@ -1,5 +1,26 @@
 [
   {
+    "id": "e58cdc55-4659-d122-124e-edb1b937233c",
+    "ts": "2026-12-31T02:33:34.836Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
+    "id": "f848895c-4c8c-9290-e93e-dfe16d13755d",
+    "ts": "2026-12-31T02:31:53.167Z",
+    "ch": "influencefranco",
+    "artists": "Sissi",
+    "title": "La nuit sera longue"
+  },
+  {
+    "id": "b855c17e-ad33-6e1d-7d58-043222f4f66d",
+    "ts": "2026-12-31T02:30:46.857Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Ange gardien (2006)"
+  },
+  {
     "id": "222f33c8-3a7a-79eb-704d-50d4b61baaf6",
     "ts": "2026-12-31T02:28:00.337Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lea Nova",
     "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "86b75cd6-7649-f48b-8383-5875c89af988",
-    "ts": "2026-12-30T07:27:03.697Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Le CPR Blues a Jane"
-  },
-  {
-    "id": "64df8145-e84c-62d2-8b0e-750a6855ac32",
-    "ts": "2026-12-30T07:26:26.797Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "5e00df45-3d56-78c0-8666-6058604659fb",
-    "ts": "2026-12-30T07:26:15.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Andreanne A. Malette",
-    "title": "Fou (2017)"
   }
 ]
