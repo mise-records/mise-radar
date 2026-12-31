@@ -1,5 +1,33 @@
 [
   {
+    "id": "c1bd0376-f141-a216-da0c-a2298133392c",
+    "ts": "2026-12-31T11:58:24.330Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "91b44409-5d26-be88-203f-aecd99ee413a",
+    "ts": "2026-12-31T11:57:30.963Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "480124d0-a03f-0d7c-d597-0d202a5dc0c3",
+    "ts": "2026-12-31T11:55:37.180Z",
+    "ch": "influencefranco",
+    "artists": "Salimo",
+    "title": "Dans mon delire"
+  },
+  {
+    "id": "7646027c-4e91-69e0-44b2-47f51a325c73",
+    "ts": "2026-12-31T11:55:04.417Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
     "id": "a32a67e4-9d5e-d0ed-cded-30739a6ba16a",
     "ts": "2026-12-31T11:54:19.858Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Moffatt",
     "title": "Pour toi"
-  },
-  {
-    "id": "85b6f746-af81-a2d0-3ab3-adad05abed88",
-    "ts": "2026-12-30T17:06:41.037Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "55a5a743-3f0f-eb4d-737d-46215b1748ea",
-    "ts": "2026-12-30T17:05:47.261Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "a28c2a5b-30e1-aad6-2abc-1c6a9b760b2a",
-    "ts": "2026-12-30T17:04:16.518Z",
-    "ch": "lestubesfranco",
-    "artists": "Angele Arsenault",
-    "title": "Paniquez pas pour rien"
-  },
-  {
-    "id": "b8445f9a-ac09-8b5c-a94a-6cd9cde3ebc5",
-    "ts": "2026-12-30T17:03:55.200Z",
-    "ch": "attitudefranco",
-    "artists": "Alexandrine Larson",
-    "title": "L'equinoxe"
   }
 ]
