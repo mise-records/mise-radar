@@ -1,5 +1,26 @@
 [
   {
+    "id": "cecee783-5a4a-aa63-f970-30678afc5485",
+    "ts": "2026-12-31T07:48:14.942Z",
+    "ch": "influencefranco",
+    "artists": "Gustafson",
+    "title": "Full Sentimental"
+  },
+  {
+    "id": "4a571aae-a239-4831-f388-5e621e9f445e",
+    "ts": "2026-12-31T07:48:06.060Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Irresponsable (2000)"
+  },
+  {
+    "id": "a1123d51-fb93-ca52-ec79-2f27e28b4e31",
+    "ts": "2026-12-31T07:46:11.216Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "God is an American (1970)"
+  },
+  {
     "id": "c7138a9d-7f00-ddc2-cb1e-731f42287aac",
     "ts": "2026-12-31T07:45:23.486Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Charlotte Cardin",
     "title": "Les Jupes"
-  },
-  {
-    "id": "be72836a-5eef-c0e9-bd1b-74075395b614",
-    "ts": "2026-12-30T12:51:16.199Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "84ddec52-c51c-0c13-57b5-e429caec055f",
-    "ts": "2026-12-30T12:50:22.049Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "95070171-6e7f-1a68-627b-6025c42454b5",
-    "ts": "2026-12-30T12:47:53.726Z",
-    "ch": "lestubesfranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
   }
 ]
