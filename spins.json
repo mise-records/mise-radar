@@ -1,5 +1,33 @@
 [
   {
+    "id": "de096916-56c2-2bf4-26d7-fe0890c5f7b2",
+    "ts": "2026-12-31T01:42:43.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Marrakech"
+  },
+  {
+    "id": "6ef0561a-7b45-3469-9287-50fe3dfd73aa",
+    "ts": "2026-12-31T01:40:54.572Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Disco Serge"
+  },
+  {
+    "id": "bb794c59-84ff-4ae0-b82e-cfc9c76ce496",
+    "ts": "2026-12-31T01:40:21.557Z",
+    "ch": "attitudefranco",
+    "artists": "Natasha Kanape",
+    "title": "Atikuat"
+  },
+  {
+    "id": "45c528e6-4b9e-e1f8-b48a-ae862b5a3696",
+    "ts": "2026-12-31T01:39:46.055Z",
+    "ch": "lestubesfranco",
+    "artists": "Fabienne Thibeault",
+    "title": "Les uns contre les autres (1978)"
+  },
+  {
     "id": "27c8fb58-388e-4881-7129-51688cea2dd1",
     "ts": "2026-12-31T01:38:02.536Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Boule Noire",
     "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "99645785-680b-cd95-03c1-4110946d4fa3",
-    "ts": "2026-12-30T06:39:41.000Z",
-    "ch": "attitudefranco",
-    "artists": "Poulin",
-    "title": "Assez"
-  },
-  {
-    "id": "e447686d-8fde-4748-7754-50d627e1d4d6",
-    "ts": "2026-12-30T06:37:50.350Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "524166a3-3c9a-3d3e-5afd-249da2e86bbe",
-    "ts": "2026-12-30T06:36:43.343Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Corrine"
-  },
-  {
-    "id": "bf0e86f7-89db-b18a-428c-c0739f04f7cb",
-    "ts": "2026-12-30T06:36:34.753Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "La Monogamie (2006)"
   }
 ]
