@@ -1,5 +1,19 @@
 [
   {
+    "id": "158b5f45-f4f0-248c-0896-6a30847b73c1",
+    "ts": "2026-12-31T15:51:18.773Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
+    "id": "25dac0d7-80ed-de6b-a668-0d1280c257b4",
+    "ts": "2026-12-31T15:50:04.621Z",
+    "ch": "lestubesfranco",
+    "artists": "Safia Nolin",
+    "title": "Igloo (2015)"
+  },
+  {
     "id": "b9dca1bd-d821-fe5f-407c-e66c86d57da8",
     "ts": "2026-12-31T15:49:38.753Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "d1d192a3-014d-ccf6-16c7-2612e9bf4ee8",
-    "ts": "2026-12-30T20:56:27.369Z",
-    "ch": "attitudefranco",
-    "artists": "Les Marmottes Aplaties",
-    "title": "Bagnole (1999)"
-  },
-  {
-    "id": "83e2bc84-23b4-9bc5-7315-84cf10d539a1",
-    "ts": "2026-12-30T20:56:14.258Z",
-    "ch": "influencefranco",
-    "artists": "Bobby One",
-    "title": "Pas/Assez"
   }
 ]
