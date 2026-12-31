@@ -1,5 +1,33 @@
 [
   {
+    "id": "08040c41-e76a-c12d-bd6c-dfff5e288a4d",
+    "ts": "2026-12-31T00:39:12.308Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "77b50b87-b88c-f13e-96c4-c82b68dc8cd9",
+    "ts": "2026-12-31T00:38:45.540Z",
+    "ch": "attitudefranco",
+    "artists": "Stéphanie Boulay",
+    "title": "On s'haïssait pas"
+  },
+  {
+    "id": "4b39c1cc-8c40-1cbb-bc86-8d6470c8541c",
+    "ts": "2026-12-31T00:38:28.833Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "793072c0-9604-6d99-c17a-451c9045b3d8",
+    "ts": "2026-12-31T00:36:10.317Z",
+    "ch": "influencefranco",
+    "artists": "Mitsou",
+    "title": "C'EST CHAUD (+HOT)"
+  },
+  {
     "id": "d9c579ae-38c3-82e8-61a2-38bf278685e7",
     "ts": "2026-12-31T00:35:00.569Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "KC L.M.N.O.P.",
     "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "3eb743cf-65be-e6c6-cf03-be354da39f46",
-    "ts": "2026-12-30T05:36:50.634Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Andy (1986)"
-  },
-  {
-    "id": "ed14209b-f58c-01b1-b7f7-d374aaf7751f",
-    "ts": "2026-12-30T05:36:00.243Z",
-    "ch": "attitudefranco",
-    "artists": "Conifère",
-    "title": "Faits d'armes en chants"
-  },
-  {
-    "id": "5e7c6a12-e789-6394-225a-d0e84b40a43a",
-    "ts": "2026-12-30T05:34:02.003Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "e9d47936-d03f-e868-8109-4bd7c3759a64",
-    "ts": "2026-12-30T05:33:34.011Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
   }
 ]
