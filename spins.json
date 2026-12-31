@@ -1,5 +1,40 @@
 [
   {
+    "id": "ad95a11d-fc2a-c385-4def-8972f1e6e33b",
+    "ts": "2026-12-31T09:58:44.699Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "600f38d6-3e4e-6c64-9cfb-5b0781890e75",
+    "ts": "2026-12-31T09:58:24.535Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "a1bed811-0144-6f05-e911-84f044c78cad",
+    "ts": "2026-12-31T09:56:21.403Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "0126391d-7f57-447c-01a5-57caeda55670",
+    "ts": "2026-12-31T09:55:21.581Z",
+    "ch": "attitudefranco",
+    "artists": "Adieu Narcisse",
+    "title": "Le monstre"
+  },
+  {
+    "id": "53e08ceb-d234-ca4a-ba71-aa6b2c6e75ac",
+    "ts": "2026-12-31T09:54:19.591Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
     "id": "c4713587-78ad-5448-435d-8321aa37e39a",
     "ts": "2026-12-31T09:53:56.134Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jeunes rêveurs",
     "title": "D'la misère"
-  },
-  {
-    "id": "a944ad90-1920-4f6d-c5bc-f6adbf915936",
-    "ts": "2026-12-30T15:07:03.069Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "954ef5a9-06b8-13c2-d59c-fb461ebb5137",
-    "ts": "2026-12-30T15:05:51.255Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "3686ec28-4f2f-c796-3218-a1013a42cdaf",
-    "ts": "2026-12-30T15:04:08.787Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Je chante comme un coyote (1978)"
-  },
-  {
-    "id": "bd68e19b-04f7-2abf-8002-0330cd8a1325",
-    "ts": "2026-12-30T15:03:13.467Z",
-    "ch": "lestubesfranco",
-    "artists": "Stromae",
-    "title": "Papaoutai (2013)"
-  },
-  {
-    "id": "77701dea-6f65-4d52-a4ef-57d5c31a90f4",
-    "ts": "2026-12-30T15:03:00.464Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
