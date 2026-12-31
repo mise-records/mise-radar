@@ -1,5 +1,26 @@
 [
   {
+    "id": "318a8031-0900-2c87-6f84-928583bb3a12",
+    "ts": "2026-12-31T06:57:39.205Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
+    "id": "ab14cbcf-9ebb-bdb9-b437-1c278d334fb8",
+    "ts": "2026-12-31T06:57:33.413Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "50b46183-4b44-8576-ed51-31e3c7620e3e",
+    "ts": "2026-12-31T06:57:03.408Z",
+    "ch": "attitudefranco",
+    "artists": "La Fievre",
+    "title": "La marge"
+  },
+  {
     "id": "637f91ac-d789-89f9-8e04-ba562f1094c8",
     "ts": "2026-12-31T06:54:39.438Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Harmonium",
     "title": "Pour un instant XLV (1974)"
-  },
-  {
-    "id": "6faf3e76-9a5b-9297-f1cb-aabcb2e130ad",
-    "ts": "2026-12-30T12:01:01.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "ffda87fb-564b-67df-1303-979a1099f54a",
-    "ts": "2026-12-30T12:00:30.128Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
-  },
-  {
-    "id": "e82f8d32-e327-d74b-39ae-8cbefc73d4a0",
-    "ts": "2026-12-30T12:00:19.340Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Charles",
-    "title": "emo"
   }
 ]
