@@ -1,5 +1,26 @@
 [
   {
+    "id": "ef8e3878-12d5-44b6-e587-a2bb9433e25f",
+    "ts": "2026-12-31T12:56:39.938Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "806dd48e-8b09-02ac-795a-1c021b22bbc4",
+    "ts": "2026-12-31T12:56:19.370Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
+    "id": "6fc39730-8240-f91d-b830-cb0211f9639e",
+    "ts": "2026-12-31T12:55:26.882Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
     "id": "21794b54-b535-b258-3175-a9f2576546e2",
     "ts": "2026-12-31T12:53:59.862Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vert Olive",
     "title": "Rester la"
-  },
-  {
-    "id": "d4bb64ed-eb7c-59d8-b969-6a700b1b1885",
-    "ts": "2026-12-30T18:02:46.771Z",
-    "ch": "influencefranco",
-    "artists": "Ya Cetidon",
-    "title": "Kob"
-  },
-  {
-    "id": "f6ed6db6-734e-3a51-aa54-1adb1ae01538",
-    "ts": "2026-12-30T18:02:32.939Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "88b3c95b-2cc1-9ade-ef3d-11817715f303",
-    "ts": "2026-12-30T18:00:33.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
   }
 ]
