@@ -1,5 +1,47 @@
 [
   {
+    "id": "efabeb77-9a85-df96-5b43-59c69069c385",
+    "ts": "2026-12-31T15:25:04.002Z",
+    "ch": "attitudefranco",
+    "artists": "Bel And Quinn",
+    "title": "L'île Aux Tambours"
+  },
+  {
+    "id": "428ea27c-8c10-1ed2-b943-c5e8d5ce5df4",
+    "ts": "2026-12-31T15:24:42.973Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
+    "id": "003e32da-93e2-40a2-de3e-7ac196154536",
+    "ts": "2026-12-31T15:23:49.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Damien Robitaille",
+    "title": "Homme Autonome (2009)"
+  },
+  {
+    "id": "85105b8d-e1ce-7ed0-5e1e-d496aa459392",
+    "ts": "2026-12-31T15:21:57.227Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "03f920ed-4422-c75f-0d94-0c33e8b41848",
+    "ts": "2026-12-31T15:21:42.479Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Hymne pour ceux qui ne s'excusent pas"
+  },
+  {
+    "id": "942f8397-6774-a0e5-be72-10d82f75a571",
+    "ts": "2026-12-31T15:19:43.428Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet et Marjo",
+    "title": "Les yeux du coeur (1988)"
+  },
+  {
     "id": "41e3e1ed-2242-f735-c9c2-422e6c1a33a2",
     "ts": "2026-12-31T15:19:10.450Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gawbé",
     "title": "Eczéma"
-  },
-  {
-    "id": "b7505205-b9b0-c1a6-20b7-44ccde1c42cb",
-    "ts": "2026-12-30T20:32:21.978Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "732368c5-ceab-74d7-f72b-8730815aefb7",
-    "ts": "2026-12-30T20:30:04.327Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "d32b2a50-1170-2642-81e3-7a233e34410c",
-    "ts": "2026-12-30T20:29:20.391Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "8b2e4adc-ad9d-a5db-9b09-ceb0d560fe87",
-    "ts": "2026-12-30T20:29:10.972Z",
-    "ch": "influencefranco",
-    "artists": "Petit Roi",
-    "title": "Labyrinthe"
-  },
-  {
-    "id": "dac41afa-37b6-5e8e-4b49-c2f2e26de2ef",
-    "ts": "2026-12-30T20:26:19.913Z",
-    "ch": "lestubesfranco",
-    "artists": "Alfa Rococo",
-    "title": "Météore (2011)"
-  },
-  {
-    "id": "a85a2639-b393-49fe-01b4-636875e75c00",
-    "ts": "2026-12-30T20:26:11.307Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
   }
 ]
