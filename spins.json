@@ -1,5 +1,40 @@
 [
   {
+    "id": "ec34a790-70c4-0b89-91d4-2c38a14dbd8a",
+    "ts": "2026-12-31T16:48:27.388Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "3b0f1c3c-2c9e-4c98-95dc-b3bc36831474",
+    "ts": "2026-12-31T16:47:47.845Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Beliveau",
+    "title": "Cover girl (1985)"
+  },
+  {
+    "id": "abcf4b0f-5744-cbff-a2c0-b1b512998734",
+    "ts": "2026-12-31T16:47:24.308Z",
+    "ch": "attitudefranco",
+    "artists": "Mudie",
+    "title": "Yeux Rouges"
+  },
+  {
+    "id": "5a488148-3cda-d3ae-8d61-19ac9210667f",
+    "ts": "2026-12-31T16:45:51.910Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "e58f0533-5260-8e1a-7b14-27b20e13ab5c",
+    "ts": "2026-12-31T16:45:05.358Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "L'amour au temps de la fin des temps"
+  },
+  {
     "id": "83618815-87cd-69a0-c128-c412fb04b6bc",
     "ts": "2026-12-31T16:43:34.307Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sheila",
     "title": "L'école est finie (1963)"
-  },
-  {
-    "id": "55ed5e21-55b6-0e06-9fb5-935cc5a6bfa9",
-    "ts": "2026-12-30T21:53:32.301Z",
-    "ch": "influencefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
-  },
-  {
-    "id": "6db259a6-0af4-2015-63b7-753e9631ee11",
-    "ts": "2026-12-30T21:52:53.240Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "1021f7c5-9d42-200f-f416-61e3fe176f95",
-    "ts": "2026-12-30T21:52:27.756Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "25432293-6e15-4dcc-3441-462b557eb01e",
-    "ts": "2026-12-30T21:50:54.274Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "ca1536e2-5375-0810-afee-82eca91c735e",
-    "ts": "2026-12-30T21:50:24.892Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
   }
 ]
