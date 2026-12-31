@@ -1,5 +1,40 @@
 [
   {
+    "id": "594a1458-16b6-611f-2dba-9ffdcac53d00",
+    "ts": "2026-12-31T23:23:41.772Z",
+    "ch": "attitudefranco",
+    "artists": "Quétiapine",
+    "title": "Parcelles"
+  },
+  {
+    "id": "0d214129-f29a-7ad1-f0c5-242c79f042a2",
+    "ts": "2026-12-31T23:23:06.030Z",
+    "ch": "lestubesfranco",
+    "artists": "Melissa Ouimet",
+    "title": "Amours jetables"
+  },
+  {
+    "id": "3de207ed-65db-031e-e3dd-74a036814205",
+    "ts": "2026-12-31T23:21:56.228Z",
+    "ch": "influencefranco",
+    "artists": "Souldia",
+    "title": "Vilain"
+  },
+  {
+    "id": "b6b815f0-31c7-bc4f-8b65-f3a77382dcce",
+    "ts": "2026-12-31T23:20:49.647Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "2e30e268-a94f-86b9-6073-7a9712f36c10",
+    "ts": "2026-12-31T23:20:27.882Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
     "id": "d3f1912e-0837-6f0d-1c95-f023a91c0382",
     "ts": "2026-12-31T23:19:24.187Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Theodora",
     "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "052cd080-951e-3470-2078-b0b1dfe0da20",
-    "ts": "2026-12-31T04:33:26.059Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "8e287dbc-61aa-8649-7895-bff6238677f5",
-    "ts": "2026-12-31T04:31:08.081Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "Welcome soleil (1977)"
-  },
-  {
-    "id": "e51343a9-d9c0-b7ed-845c-078a04bc40ab",
-    "ts": "2026-12-31T04:30:45.921Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Synchro"
-  },
-  {
-    "id": "3088d9e1-3853-04a5-bd4e-b27b0d0393da",
-    "ts": "2026-12-31T04:30:39.292Z",
-    "ch": "influencefranco",
-    "artists": "Jamcrew",
-    "title": "Kraken"
-  },
-  {
-    "id": "520d695b-2d66-efa4-12c7-a02c864ae303",
-    "ts": "2026-12-31T04:29:00.571Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
   }
 ]
