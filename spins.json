@@ -1,5 +1,26 @@
 [
   {
+    "id": "b398eeff-9c3a-5f3f-bd14-9c4a8637910b",
+    "ts": "2026-12-31T10:03:04.883Z",
+    "ch": "influencefranco",
+    "artists": "Margau",
+    "title": "Tout recommencer"
+  },
+  {
+    "id": "9dd86f6f-ca6c-6440-6cf9-1e9608030fdb",
+    "ts": "2026-12-31T10:01:15.962Z",
+    "ch": "attitudefranco",
+    "artists": "Violette & Jordan",
+    "title": "On partira"
+  },
+  {
+    "id": "078741a3-6826-7a49-0d14-21499816bf5c",
+    "ts": "2026-12-31T10:00:11.184Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
     "id": "ad95a11d-fc2a-c385-4def-8972f1e6e33b",
     "ts": "2026-12-31T09:58:44.699Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Martine St-Clair",
     "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "8237a338-67ed-f0e5-f283-45794b614125",
-    "ts": "2026-12-30T15:10:38.541Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "e05e70bd-aaba-b08c-944d-a73d9993bb82",
-    "ts": "2026-12-30T15:09:16.240Z",
-    "ch": "attitudefranco",
-    "artists": "Arthur Petiquay",
-    "title": "Miro Kicikaw"
-  },
-  {
-    "id": "aa382a1d-fffe-2230-3c9c-5383ca05d840",
-    "ts": "2026-12-30T15:08:21.428Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
   }
 ]
