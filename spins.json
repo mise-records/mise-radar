@@ -1,5 +1,33 @@
 [
   {
+    "id": "a4e0739c-8bdd-599b-3770-3e62fa02106f",
+    "ts": "2026-12-31T20:58:36.895Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "efc6ab27-3d24-b96d-96cb-06494e568107",
+    "ts": "2026-12-31T20:57:55.017Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "2730eacf-9efe-8de2-4a29-2dae0f97415a",
+    "ts": "2026-12-31T20:55:57.599Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
+    "id": "38734d17-a070-64f7-48de-b089e17bf49c",
+    "ts": "2026-12-31T20:55:07.172Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
     "id": "fbe10916-4e7a-3052-dfb2-392de6fd10ca",
     "ts": "2026-12-31T20:53:09.416Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean-Pierre Ferland",
     "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "01b188da-5a98-580d-c1c9-973ed8b74043",
-    "ts": "2026-12-31T02:01:09.331Z",
-    "ch": "attitudefranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "1841df60-ea30-a0ef-0c61-211c8e3b541d",
-    "ts": "2026-12-31T01:58:59.732Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimes-tu la vie comme moi (1976)"
-  },
-  {
-    "id": "f565d461-bd87-1807-16c2-7eac2f78f08f",
-    "ts": "2026-12-31T01:58:50.463Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "On traverse un miroir (1987)"
-  },
-  {
-    "id": "4a43b271-bea0-642c-9128-49def4af1b04",
-    "ts": "2026-12-31T01:57:20.190Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
   }
 ]
