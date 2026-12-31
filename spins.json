@@ -1,5 +1,47 @@
 [
   {
+    "id": "2bdf6ed3-6ca2-6948-7318-e538f99a5283",
+    "ts": "2026-12-31T23:48:54.339Z",
+    "ch": "influencefranco",
+    "artists": "Frannie Holder",
+    "title": "Maman"
+  },
+  {
+    "id": "0bde2c36-03e6-56bb-b181-00f2a7d17217",
+    "ts": "2026-12-31T23:48:26.035Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Amalgame (1999)"
+  },
+  {
+    "id": "b9f85a5a-b8f6-3daf-bfc1-fcad66fbe225",
+    "ts": "2026-12-31T23:48:08.383Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate"
+  },
+  {
+    "id": "406c0ea7-7b2e-bf26-aa7f-9589b83ac3ef",
+    "ts": "2026-12-31T23:46:08.473Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "ecb424ef-ea60-74fc-740e-6d54b78179da",
+    "ts": "2026-12-31T23:45:08.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Fugain & le Big Bazar",
+    "title": "Fais comme l'oiseau (1972)"
+  },
+  {
+    "id": "90d59de8-19b0-de24-846e-9142ed43758c",
+    "ts": "2026-12-31T23:44:40.821Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
     "id": "fefc7ef4-3746-e8e0-cfd7-5268ec337f4b",
     "ts": "2026-12-31T23:43:03.443Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aya Nakamura",
     "title": "Pookie"
-  },
-  {
-    "id": "4dc46796-7a19-0c6a-2ebc-541c176ff449",
-    "ts": "2026-12-31T04:58:01.418Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "2232ad6b-585c-aa00-1a25-d9ac3ceec978",
-    "ts": "2026-12-31T04:57:00.158Z",
-    "ch": "attitudefranco",
-    "artists": "Fillie",
-    "title": "Julie-Anne"
-  },
-  {
-    "id": "74ce7193-da74-1983-3648-623d017a8fd1",
-    "ts": "2026-12-31T04:56:31.954Z",
-    "ch": "influencefranco",
-    "artists": "OneNessa",
-    "title": "Again (ft. Barnev)"
-  },
-  {
-    "id": "6a588ff5-ce17-46b1-3169-323c142d0d85",
-    "ts": "2026-12-31T04:54:24.876Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "8cfcd000-b501-54e4-0383-39f9c10880a7",
-    "ts": "2026-12-31T04:54:15.472Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "c8bf53c1-11f0-ae1c-d288-f383eaf2e117",
-    "ts": "2026-12-31T04:53:10.000Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
   }
 ]
