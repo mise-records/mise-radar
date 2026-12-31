@@ -1,5 +1,19 @@
 [
   {
+    "id": "e2f67eab-408f-7168-aad0-bf401fc45111",
+    "ts": "2026-12-31T10:43:03.686Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "Friday Night"
+  },
+  {
+    "id": "972b98ca-df83-b009-84ba-c90500315aa6",
+    "ts": "2026-12-31T10:42:21.869Z",
+    "ch": "attitudefranco",
+    "artists": "Ludovick Bourgeois",
+    "title": "Jamais s'oublier"
+  },
+  {
     "id": "9771f8e9-3527-37c2-5c54-d14f7828c8ad",
     "ts": "2026-12-31T10:41:03.606Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "b830ff36-69e4-7ffe-54f7-327bb8ce6778",
-    "ts": "2026-12-30T15:54:23.549Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "Dis-moi pas ca (1997)"
-  },
-  {
-    "id": "9255afff-3d6a-3969-d5e8-484b6f78ce30",
-    "ts": "2026-12-30T15:53:59.849Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
   }
 ]
