@@ -1,5 +1,40 @@
 [
   {
+    "id": "941a459c-33aa-7697-e0e8-a69a14ec26fb",
+    "ts": "2026-12-31T09:13:24.106Z",
+    "ch": "influencefranco",
+    "artists": "Virginie B",
+    "title": "Chamaille"
+  },
+  {
+    "id": "e102f339-1c67-fedf-432f-1a4425258f67",
+    "ts": "2026-12-31T09:13:10.128Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Bertrand",
+    "title": "Un air d'ete (1983)"
+  },
+  {
+    "id": "cc86fae8-d452-e309-33d1-792568538ab4",
+    "ts": "2026-12-31T09:11:22.911Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "f5a3a91f-a2ef-8830-f6e3-7a9cf05c4e64",
+    "ts": "2026-12-31T09:10:06.913Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Ariane Roy",
+    "title": "Champagne rubis"
+  },
+  {
+    "id": "e7bed47f-7bbd-c4e4-dc72-bab51d8cdc49",
+    "ts": "2026-12-31T09:10:00.720Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Julie (1993)"
+  },
+  {
     "id": "5d7f12fa-7194-99ee-ba6d-02b252f374d4",
     "ts": "2026-12-31T09:08:42.641Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clara Luciani",
     "title": "Cette vie"
-  },
-  {
-    "id": "2e85ac70-0c55-44d2-6574-5aa46e016abb",
-    "ts": "2026-12-30T14:22:19.755Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "7b232fd7-afee-fe1c-e42a-5eb7788930f8",
-    "ts": "2026-12-30T14:20:33.606Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Te revoir"
-  },
-  {
-    "id": "e7411e5e-c81f-92f9-ac93-5b65623da4b9",
-    "ts": "2026-12-30T14:18:28.494Z",
-    "ch": "lestubesfranco",
-    "artists": "Cafeïne",
-    "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "49b08055-8534-0e74-6613-a3a2e2e376e0",
-    "ts": "2026-12-30T14:17:08.036Z",
-    "ch": "attitudefranco",
-    "artists": "Bel And Quinn",
-    "title": "L'île Aux Tambours"
-  },
-  {
-    "id": "9d14db28-19d9-875a-2f6b-82938300b8d2",
-    "ts": "2026-12-30T14:16:43.075Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
