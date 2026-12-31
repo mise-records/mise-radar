@@ -1,5 +1,26 @@
 [
   {
+    "id": "754f7ebf-25e0-dcab-591c-748c5c484aa1",
+    "ts": "2026-12-31T12:08:05.678Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "35576a24-6cfc-3378-ebc6-a8be63f6c8f6",
+    "ts": "2026-12-31T12:07:37.993Z",
+    "ch": "influencefranco",
+    "artists": "Tyler Rich & Marie-Mai",
+    "title": "Thinkin' We're In Love (VF)"
+  },
+  {
+    "id": "17b418ae-6540-9ce5-7469-53187a1e2433",
+    "ts": "2026-12-31T12:06:02.781Z",
+    "ch": "attitudefranco",
+    "artists": "TALK, Claudia Bouvette",
+    "title": "Boomerang (version francaise)"
+  },
+  {
     "id": "8675bbec-b474-de53-32e3-dfc243ca8e26",
     "ts": "2026-12-31T12:04:19.060Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Clodelle",
     "title": "Fous de nous deux"
-  },
-  {
-    "id": "07e9cfa4-4921-f7aa-5e96-67a3a9831817",
-    "ts": "2026-12-30T17:16:20.529Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "92584b84-7e73-0dd5-ce48-984d921ce597",
-    "ts": "2026-12-30T17:14:12.759Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "b65a49aa-9d29-b316-e87d-dc3d5da39691",
-    "ts": "2026-12-30T17:13:05.924Z",
-    "ch": "lestubesfranco",
-    "artists": "Eloi et Jonathan Painchaud",
-    "title": "Parle parle (2002)"
   }
 ]
