@@ -1,5 +1,33 @@
 [
   {
+    "id": "a2b134e0-aadc-2e9b-6806-f3d741cbc5fe",
+    "ts": "2026-12-31T06:08:17.102Z",
+    "ch": "attitudefranco",
+    "artists": "We Are Wolves",
+    "title": "Magique (2007)"
+  },
+  {
+    "id": "e089eb12-b0df-1e64-e19f-1242d5d268c0",
+    "ts": "2026-12-31T06:07:17.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "dfdc970d-8221-97d5-87dd-e77d483017a2",
+    "ts": "2026-12-31T06:06:57.690Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "c8cc832e-dda6-eff2-f8db-8e6dc079809d",
+    "ts": "2026-12-31T06:05:04.814Z",
+    "ch": "attitudefranco",
+    "artists": "Princesses",
+    "title": "Ras-le-bol"
+  },
+  {
     "id": "de6bfcdb-7f0d-86e0-e1c7-4e6012ebf7b0",
     "ts": "2026-12-31T06:03:41.231Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Katrine Sansregret",
     "title": "Minable"
-  },
-  {
-    "id": "0df4da86-0c7c-9e5e-b0d7-80148c57be5f",
-    "ts": "2026-12-30T11:13:32.586Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "50feaf6c-4c35-d07b-f699-4c143b81ba8a",
-    "ts": "2026-12-30T11:12:47.937Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "91511e3a-3e35-12a3-0cc5-07fc84ae5d8b",
-    "ts": "2026-12-30T11:11:22.436Z",
-    "ch": "attitudefranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "1208b304-f2a0-9cf6-0d7a-9312c5a44d8d",
-    "ts": "2026-12-30T11:09:35.284Z",
-    "ch": "influencefranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
   }
 ]
