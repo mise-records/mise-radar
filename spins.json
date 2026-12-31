@@ -1,5 +1,33 @@
 [
   {
+    "id": "726b550d-7bf6-5a0c-0ac0-46d36aab3139",
+    "ts": "2026-12-31T22:58:14.277Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "799d2d46-e860-272d-5ab4-bca283ec9266",
+    "ts": "2026-12-31T22:57:40.618Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "313ba882-eb9a-955a-26eb-34a34766490c",
+    "ts": "2026-12-31T22:57:19.172Z",
+    "ch": "attitudefranco",
+    "artists": "Demain Déluge",
+    "title": "Nos terrains vagues"
+  },
+  {
+    "id": "2e556082-2153-eebc-3d79-1553b98369f3",
+    "ts": "2026-12-31T22:54:31.915Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Au bord du lac (feat. Nadja) (2013)"
+  },
+  {
     "id": "a504b4cc-cc9b-163a-6170-0cc1b00f975f",
     "ts": "2026-12-31T22:53:27.088Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Duu",
     "title": "Aline"
-  },
-  {
-    "id": "31dd6bf5-aa12-e796-a603-384ca6323952",
-    "ts": "2026-12-31T04:05:49.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "a7f3ce42-cfb6-fbf9-2535-8a8a3afbaf2b",
-    "ts": "2026-12-31T04:04:42.562Z",
-    "ch": "influencefranco",
-    "artists": "3 Heures prod, Ya Cetidon, Shreez",
-    "title": "Ronneda"
-  },
-  {
-    "id": "f508fc18-c0d2-b598-48a7-07085f48c41e",
-    "ts": "2026-12-31T04:04:36.989Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "0820ab3a-e233-7bc7-aac7-0bbdf84ace37",
-    "ts": "2026-12-31T04:01:34.234Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "L'espion (1988)"
   }
 ]
