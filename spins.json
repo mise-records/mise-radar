@@ -1,5 +1,33 @@
 [
   {
+    "id": "06f863f2-ef53-cb87-a75f-b99c677c8919",
+    "ts": "2026-12-31T07:39:02.273Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
+    "id": "c63a48fd-f601-59e4-6f76-587f8834df2a",
+    "ts": "2026-12-31T07:37:07.310Z",
+    "ch": "attitudefranco",
+    "artists": "Ariane Roy",
+    "title": "Si je rampe"
+  },
+  {
+    "id": "496f795b-edb3-c117-0611-8b368e586328",
+    "ts": "2026-12-31T07:36:11.879Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Maintenant ou jamais"
+  },
+  {
+    "id": "55f282bd-adc5-667e-a04a-95fa5ab021bc",
+    "ts": "2026-12-31T07:36:08.287Z",
+    "ch": "lestubesfranco",
+    "artists": "Genevieve Lapointe",
+    "title": "La rue Rachel"
+  },
+  {
     "id": "64d535c0-d34d-fdfd-3f46-66fc1688456e",
     "ts": "2026-12-31T07:33:30.150Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Heureux d'un printemps (1978)"
-  },
-  {
-    "id": "35bf6c49-d6aa-dc17-4e2a-27170b7d03e8",
-    "ts": "2026-12-30T12:40:03.760Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "597dd80f-f488-3461-6662-2632f753baa7",
-    "ts": "2026-12-30T12:40:03.685Z",
-    "ch": "attitudefranco",
-    "artists": "Queen Ka",
-    "title": "Pour toi (Poeme de Gilbert Langevin)"
-  },
-  {
-    "id": "443316d4-b8ba-339f-1523-c947f674b522",
-    "ts": "2026-12-30T12:37:14.525Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Diva"
-  },
-  {
-    "id": "ec105c7d-2f0c-4377-e6c4-93dec52a1f82",
-    "ts": "2026-12-30T12:36:44.780Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
   }
 ]
