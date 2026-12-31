@@ -1,5 +1,26 @@
 [
   {
+    "id": "15ac1fb0-9c65-6bc4-8690-3c35af46c5d8",
+    "ts": "2026-12-31T02:42:39.601Z",
+    "ch": "attitudefranco",
+    "artists": "Valence, Ariane Roy",
+    "title": "Charlie"
+  },
+  {
+    "id": "dead5108-1e28-e7d4-0746-86a964e042b5",
+    "ts": "2026-12-31T02:41:28.015Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "c4c3bdce-5953-0c60-a6f5-973789a7a99c",
+    "ts": "2026-12-31T02:40:37.774Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "L'autre hemisphere"
+  },
+  {
     "id": "2681635d-694d-f9af-b463-3540435d8e3d",
     "ts": "2026-12-31T02:40:02.081Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Annie Major-Matte",
     "title": "Feu de paille (2003)"
-  },
-  {
-    "id": "f7607f93-1596-6500-388c-12c7eb8fa285",
-    "ts": "2026-12-30T07:37:26.716Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Claudel",
-    "title": "La fin d'une époque"
-  },
-  {
-    "id": "8ca82089-ffba-9baf-b317-3cd278a701ec",
-    "ts": "2026-12-30T07:36:44.411Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "2ae122a2-28d1-1ce7-8149-f2136fa3d0c0",
-    "ts": "2026-12-30T07:35:39.700Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
   }
 ]
