@@ -1,5 +1,40 @@
 [
   {
+    "id": "fbe10916-4e7a-3052-dfb2-392de6fd10ca",
+    "ts": "2026-12-31T20:53:09.416Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Aujourd'hui je dis bonjour a la vie (1974)"
+  },
+  {
+    "id": "23c2ef5e-d997-7b59-7e20-ad83d405246a",
+    "ts": "2026-12-31T20:51:47.999Z",
+    "ch": "influencefranco",
+    "artists": "IRDENS EXANTUS",
+    "title": "Fete"
+  },
+  {
+    "id": "c926ba38-f01f-b614-8209-2023058e433e",
+    "ts": "2026-12-31T20:51:20.008Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Mauvais caractere (1993)"
+  },
+  {
+    "id": "6d96d0a6-7052-f8ee-eb78-0437241d3bfe",
+    "ts": "2026-12-31T20:49:41.458Z",
+    "ch": "attitudefranco",
+    "artists": "Mahé",
+    "title": "Encore"
+  },
+  {
+    "id": "9b048c49-a58e-7c75-ca21-b4e3418603b8",
+    "ts": "2026-12-31T20:49:09.819Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
     "id": "25d51e6c-6a1f-99b6-a23a-e5ac497bc2bd",
     "ts": "2026-12-31T20:47:36.856Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laure Herno",
     "title": "De toutes les couleurs"
-  },
-  {
-    "id": "a398ccba-702a-41ac-40c9-815920a29d21",
-    "ts": "2026-12-31T01:55:56.227Z",
-    "ch": "influencefranco",
-    "artists": "Towo, YNLSTACKINGBNDZ & NF STUDIO",
-    "title": "Ce Qu'il Faut"
-  },
-  {
-    "id": "2efee9ea-b46a-6de9-0aec-437a96e23dd2",
-    "ts": "2026-12-31T01:54:57.881Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "fc2014d4-3df3-e872-f822-401e16050297",
-    "ts": "2026-12-31T01:53:38.153Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Le Feu"
-  },
-  {
-    "id": "64edd295-cfd8-ad5d-7fb1-7a4a109074b5",
-    "ts": "2026-12-31T01:52:26.050Z",
-    "ch": "influencefranco",
-    "artists": "Aiza",
-    "title": "Kite"
-  },
-  {
-    "id": "e5de360f-84db-aa9c-339e-3c88c3b0bd47",
-    "ts": "2026-12-31T01:51:57.916Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
   }
 ]
