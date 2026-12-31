@@ -1,5 +1,26 @@
 [
   {
+    "id": "96c8b8a1-6002-82bd-25a4-2b25f655e085",
+    "ts": "2026-12-31T14:07:36.693Z",
+    "ch": "attitudefranco",
+    "artists": "Mia Kelly",
+    "title": "Rideau tombe"
+  },
+  {
+    "id": "bb18c1bc-d8e4-a12c-999b-06c349497183",
+    "ts": "2026-12-31T14:07:15.134Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
+    "id": "5db24ff6-18b0-b832-f300-c8dd8d5d8999",
+    "ts": "2026-12-31T14:06:33.174Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Vertige de l'amour (1980)"
+  },
+  {
     "id": "c2929b68-f965-ec14-2277-44021f65c764",
     "ts": "2026-12-31T14:04:51.107Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ruffneck",
     "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "030bf07d-b29d-bf0c-f174-587b795a707a",
-    "ts": "2026-12-30T19:12:53.591Z",
-    "ch": "lestubesfranco",
-    "artists": "Air, Francoise Hardy",
-    "title": "Jeanne (1998)"
-  },
-  {
-    "id": "4e8001a2-2be9-fc61-99e7-c5f2b9e06c93",
-    "ts": "2026-12-30T19:11:42.203Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "5ee8c22c-81d1-f8af-826c-013f5491e35e",
-    "ts": "2026-12-30T19:10:33.797Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Romance"
   }
 ]
