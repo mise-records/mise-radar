@@ -1,5 +1,33 @@
 [
   {
+    "id": "bf75316e-86e8-8b07-ec87-2833d5af684b",
+    "ts": "2026-12-31T00:03:49.621Z",
+    "ch": "attitudefranco",
+    "artists": "A.Roy, T. Larose, L-A. Cassidy",
+    "title": "Le Roy, La Rose Et Lou[p]"
+  },
+  {
+    "id": "e8f0c613-d8cd-f9af-265e-3a233a48b636",
+    "ts": "2026-12-31T00:02:43.463Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
+    "id": "fd48d17f-02b1-270e-2e4f-49af501d699f",
+    "ts": "2026-12-31T00:02:20.356Z",
+    "ch": "influencefranco",
+    "artists": "DeFoy",
+    "title": "Je m'en fous"
+  },
+  {
+    "id": "9378ac56-61c1-f993-07e2-b8539946d1b7",
+    "ts": "2026-12-31T00:01:19.434Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "La Couleur Du Temps"
+  },
+  {
     "id": "ea206070-c506-f209-63d3-a66a36f1dd6f",
     "ts": "2026-12-30T23:58:59.097Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Adam Cohen",
     "title": "Pleure Ophelie (1998)"
-  },
-  {
-    "id": "1ca212a1-5190-0be4-80e2-302370b6da98",
-    "ts": "2026-12-30T05:03:33.502Z",
-    "ch": "attitudefranco",
-    "artists": "Tony Rust and the Mudhorses",
-    "title": "La route est longue"
-  },
-  {
-    "id": "d4b07f49-ea81-6826-332d-073c90731b39",
-    "ts": "2026-12-30T05:00:03.120Z",
-    "ch": "attitudefranco",
-    "artists": "StJean68",
-    "title": "STOIQUE"
-  },
-  {
-    "id": "21e3e017-6d27-f338-b835-aa18f53b58e5",
-    "ts": "2026-12-30T04:59:56.877Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "f26ad490-3498-6e82-bd9f-c7525ad74a66",
-    "ts": "2026-12-30T04:59:48.154Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
   }
 ]
