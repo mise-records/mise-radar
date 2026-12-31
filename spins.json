@@ -1,5 +1,33 @@
 [
   {
+    "id": "ba3ecdc1-6869-44cd-1419-df7fb2f14259",
+    "ts": "2026-12-31T21:18:59.584Z",
+    "ch": "influencefranco",
+    "artists": "Beast & Sans Pression",
+    "title": "Saute"
+  },
+  {
+    "id": "449cb6e1-4407-a3aa-652a-80ed8bea1671",
+    "ts": "2026-12-31T21:17:56.769Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "52e7c2ab-0ab0-6bab-1455-57f9274f726d",
+    "ts": "2026-12-31T21:16:04.150Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "4a140a1f-84e0-3621-6d49-3ed9c157bcc3",
+    "ts": "2026-12-31T21:15:54.301Z",
+    "ch": "attitudefranco",
+    "artists": "Manu Chao",
+    "title": "Je ne t'aime plus (1998)"
+  },
+  {
     "id": "151b9b72-f204-be2a-9441-fdfbc0e05f9e",
     "ts": "2026-12-31T21:15:08.389Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chantal Renaud",
     "title": "Comme un garcon (1968)"
-  },
-  {
-    "id": "2958c1c5-172b-79b4-56af-6602223886af",
-    "ts": "2026-12-31T02:22:52.022Z",
-    "ch": "influencefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Dans un elan"
-  },
-  {
-    "id": "8032878c-42fe-438b-27e3-c0148a8f584a",
-    "ts": "2026-12-31T02:20:43.666Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "Ok on part (2004)"
-  },
-  {
-    "id": "f8074dc1-f022-c950-92b9-f7cc6bcfcf3c",
-    "ts": "2026-12-31T02:19:55.947Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pigeons"
-  },
-  {
-    "id": "e748507e-46d4-2100-22ad-836eb21fe971",
-    "ts": "2026-12-31T02:18:40.720Z",
-    "ch": "attitudefranco",
-    "artists": "Angine de Poitrine",
-    "title": "Fabienk"
   }
 ]
