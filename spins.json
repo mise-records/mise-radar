@@ -1,5 +1,47 @@
 [
   {
+    "id": "a6f2ecae-5f27-1bc7-9d97-f79d8314eee5",
+    "ts": "2026-12-31T11:09:34.401Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "08b42aff-d014-1a37-bcd0-f52fa8921fb9",
+    "ts": "2026-12-31T11:09:26.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les talons hauts (1983)"
+  },
+  {
+    "id": "2feb67c1-5271-f204-9862-db5f279821cd",
+    "ts": "2026-12-31T11:08:34.460Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Zaybae"
+  },
+  {
+    "id": "e49a18a7-3702-049f-c8d4-f431ec3de943",
+    "ts": "2026-12-31T11:07:07.672Z",
+    "ch": "attitudefranco",
+    "artists": "Malaime Soleil",
+    "title": "Je t'en veux"
+  },
+  {
+    "id": "5d8cb3b5-d199-d633-1ea6-2d94a38414e2",
+    "ts": "2026-12-31T11:05:34.145Z",
+    "ch": "lestubesfranco",
+    "artists": "Caracol",
+    "title": "Le Mepris (2008)"
+  },
+  {
+    "id": "a6899aca-31b6-8aab-3308-51b1d5b25241",
+    "ts": "2026-12-31T11:05:12.427Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
     "id": "37ac3a7f-f4ea-5e3c-2e86-31f8f7cc4c10",
     "ts": "2026-12-31T11:03:19.090Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malajube",
     "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "4c929e76-5b22-5cc5-0d28-e62e31fd1f59",
-    "ts": "2026-12-30T16:21:23.157Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Dale Hawerchuk (2005)"
-  },
-  {
-    "id": "bdc0c821-808e-71de-1057-57ff1880d4ce",
-    "ts": "2026-12-30T16:19:05.974Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "Jamais de la vie"
-  },
-  {
-    "id": "1cf8a368-642e-52e2-df91-c91faa924d62",
-    "ts": "2026-12-30T16:17:54.213Z",
-    "ch": "lestubesfranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "439d93cb-d348-204b-ae21-ba29fe7d01a3",
-    "ts": "2026-12-30T16:17:41.725Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
-  },
-  {
-    "id": "57f4b796-8660-78f6-2195-f727681d3e3e",
-    "ts": "2026-12-30T16:16:47.905Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "fb4be679-a8ed-cf63-7c4c-8c957a0f0fd1",
-    "ts": "2026-12-30T16:14:15.637Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
   }
 ]
