@@ -1,5 +1,47 @@
 [
   {
+    "id": "9492f91e-cfac-8e0f-ea3d-f5c4cc18c8cd",
+    "ts": "2026-12-31T20:04:27.766Z",
+    "ch": "influencefranco",
+    "artists": "Claudia Bouvette",
+    "title": "Solo Night (version francaise)"
+  },
+  {
+    "id": "4af419e6-180a-0539-688f-58e02e6e13d1",
+    "ts": "2026-12-31T20:02:34.987Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La patente (2004)"
+  },
+  {
+    "id": "76f7970b-4409-bdb8-09ee-126e521d9757",
+    "ts": "2026-12-31T20:01:56.902Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "2ec2470b-cb49-b6e3-b91d-ff6ac6161cd3",
+    "ts": "2026-12-31T20:01:22.048Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Animal imberbe"
+  },
+  {
+    "id": "cbde6322-8734-efe1-eb74-cfcacdedb60a",
+    "ts": "2026-12-31T19:59:45.920Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
+    "id": "39d6d6a5-e2f6-98db-e798-d8af2541b3db",
+    "ts": "2026-12-31T19:59:20.775Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Si Tu Comprends Pas Maintenant..."
+  },
+  {
     "id": "7e9e0960-37e4-163c-f743-0cffb2636f1e",
     "ts": "2026-12-31T19:57:17.548Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Desireless",
     "title": "Voyage voyage (1986)"
-  },
-  {
-    "id": "e1a72ed5-294d-0cfb-a814-136db4e8c4ef",
-    "ts": "2026-12-31T01:10:40.880Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Tout L'amour Qu'on Donne"
-  },
-  {
-    "id": "20e44f8c-c298-c6ce-30f2-10424f54a44f",
-    "ts": "2026-12-31T01:10:13.795Z",
-    "ch": "attitudefranco",
-    "artists": "LUMIERE",
-    "title": "Simone"
-  },
-  {
-    "id": "82a090b0-b2c6-21a1-947e-1c0d528736e6",
-    "ts": "2026-12-31T01:09:08.235Z",
-    "ch": "lestubesfranco",
-    "artists": "Hugues Aufray",
-    "title": "Adieu Monsieur le Professeur (1968)"
-  },
-  {
-    "id": "d26da967-7fb0-f9a1-bb5f-92bf26be2f91",
-    "ts": "2026-12-31T01:07:28.990Z",
-    "ch": "influencefranco",
-    "artists": "Super Plage",
-    "title": "MINI CLUB"
-  },
-  {
-    "id": "fc841fc7-32d5-ecbc-dd21-885a71d46fbb",
-    "ts": "2026-12-31T01:07:19.690Z",
-    "ch": "attitudefranco",
-    "artists": "Kamilou",
-    "title": "Mrs Worldwide"
-  },
-  {
-    "id": "d2acb2ab-4261-ca5f-86ad-c1a414e1e72f",
-    "ts": "2026-12-31T01:05:02.605Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
   }
 ]
