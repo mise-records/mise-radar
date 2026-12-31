@@ -1,5 +1,40 @@
 [
   {
+    "id": "05f74341-5e5e-5e4a-439c-2fd99988238e",
+    "ts": "2026-12-31T13:32:36.229Z",
+    "ch": "influencefranco",
+    "artists": "Narcisse",
+    "title": "Icare"
+  },
+  {
+    "id": "85852630-cadd-4a44-8be8-a808d89e17f0",
+    "ts": "2026-12-31T13:32:33.040Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "5049af86-0bd5-b941-b3de-67f2d6c0892c",
+    "ts": "2026-12-31T13:32:12.450Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
+    "id": "0ecddf51-8e74-8b1f-5531-befc482d5071",
+    "ts": "2026-12-31T13:29:36.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
+    "id": "ff8f772b-2f10-8472-9a22-8b94ca2827a9",
+    "ts": "2026-12-31T13:29:10.324Z",
+    "ch": "attitudefranco",
+    "artists": "DoMarier",
+    "title": "Helicoptere"
+  },
+  {
     "id": "66e7a338-8564-a36e-2cad-dd3349b489fb",
     "ts": "2026-12-31T13:28:53.596Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "Je cours après Marie (2014)"
-  },
-  {
-    "id": "99893dc1-3a0b-fb8c-e042-62c7d6757ce7",
-    "ts": "2026-12-30T18:40:05.259Z",
-    "ch": "influencefranco",
-    "artists": "Sorai",
-    "title": "LATENIGHTSNACK"
-  },
-  {
-    "id": "ad28ea1b-bd56-2e4e-8feb-02051d373fa4",
-    "ts": "2026-12-30T18:37:46.381Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "c70da340-6bfa-c62a-d316-00d97b0ac15c",
-    "ts": "2026-12-30T18:36:57.613Z",
-    "ch": "attitudefranco",
-    "artists": "Lord Huron",
-    "title": "Ton Autre Vie (feat. Sarah Dugas)"
-  },
-  {
-    "id": "58612db9-9c91-1caa-b53b-c96b0d3620cf",
-    "ts": "2026-12-30T18:36:55.687Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "5e76d43c-2aa2-d46a-3cd8-fb0ed54ded19",
-    "ts": "2026-12-30T18:33:57.751Z",
-    "ch": "lestubesfranco",
-    "artists": "Karo",
-    "title": "Un garcon en mini jupe (1969)"
   }
 ]
