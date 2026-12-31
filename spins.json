@@ -1,5 +1,26 @@
 [
   {
+    "id": "b4992488-b6d7-c933-754e-8c7770fa8543",
+    "ts": "2026-12-31T05:36:17.824Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "75e67336-9a52-e400-ffb3-430dc95d2fdf",
+    "ts": "2026-12-31T05:35:37.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Ne fais pas ca (1999)"
+  },
+  {
+    "id": "ac1de792-5642-37a1-6f70-3134d003a119",
+    "ts": "2026-12-31T05:35:27.618Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
     "id": "221a25cf-d4ca-c5c6-504a-2b04b6e5cc33",
     "ts": "2026-12-31T05:33:59.655Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louis-Jean Cormier",
     "title": "Tout le monde en meme... (2012)"
-  },
-  {
-    "id": "351b0ea6-9ac8-da87-fd6c-37ed1bf64c30",
-    "ts": "2026-12-30T10:40:57.797Z",
-    "ch": "influencefranco",
-    "artists": "Aysha",
-    "title": "Coeur"
-  },
-  {
-    "id": "204ee7a1-4b99-d114-02fb-ae74e98ecb9a",
-    "ts": "2026-12-30T10:39:50.180Z",
-    "ch": "attitudefranco",
-    "artists": "Sel et sable blanc",
-    "title": "Je Boirais Du Romantisme"
-  },
-  {
-    "id": "2bd40402-13d5-2409-0561-e0b6eed89fdb",
-    "ts": "2026-12-30T10:37:22.365Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
   }
 ]
