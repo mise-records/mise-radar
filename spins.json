@@ -1,5 +1,40 @@
 [
   {
+    "id": "a32a67e4-9d5e-d0ed-cded-30739a6ba16a",
+    "ts": "2026-12-31T11:54:19.858Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
+    "id": "bce62c30-c4b1-a98e-5221-faf613ae3a66",
+    "ts": "2026-12-31T11:52:29.669Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
+    "id": "6bc419e7-1c26-b5c8-efeb-c22bf7cff737",
+    "ts": "2026-12-31T11:51:51.543Z",
+    "ch": "lestubesfranco",
+    "artists": "Marc Hamilton",
+    "title": "Comme j'ai toujours envie...(1970)"
+  },
+  {
+    "id": "13e9ab59-34a0-35bb-fd9b-2d52f7939884",
+    "ts": "2026-12-31T11:49:55.538Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "75517c06-2be4-c421-0f64-a8f71af83203",
+    "ts": "2026-12-31T11:49:53.101Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "Cours toujours"
+  },
+  {
     "id": "3d6f661a-2dcc-d72f-9c71-d8e0b5b6ffdf",
     "ts": "2026-12-31T11:46:58.857Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alexandrine Larson",
     "title": "L'equinoxe"
-  },
-  {
-    "id": "2ee87849-7352-819b-3581-65e2d18f120f",
-    "ts": "2026-12-30T17:03:17.129Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "43b1ba0e-6fe0-fdb5-a83f-b9c89d4713e1",
-    "ts": "2026-12-30T17:00:19.247Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Sortir de l’ordinaire"
-  },
-  {
-    "id": "4405077e-166b-5d3e-1ed9-46e5965afd50",
-    "ts": "2026-12-30T17:00:01.719Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "1b71de4c-a78a-1093-cdab-8ff2be0067e8",
-    "ts": "2026-12-30T16:59:49.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "c13749d3-6dcc-870b-914e-61aca5f1c453",
-    "ts": "2026-12-30T16:57:34.291Z",
-    "ch": "influencefranco",
-    "artists": "Avril Jensen",
-    "title": "Karoshi (feat Sarahmee)"
   }
 ]
