@@ -1,5 +1,40 @@
 [
   {
+    "id": "bf4e0c87-7021-dfad-291f-95662dcb8343",
+    "ts": "2026-12-31T12:33:02.426Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "dfd90bcb-4259-ac21-930a-03ba3f14fb87",
+    "ts": "2026-12-31T12:32:28.752Z",
+    "ch": "attitudefranco",
+    "artists": "Rafaelle Roy",
+    "title": "Silence"
+  },
+  {
+    "id": "5663589c-a956-189e-386d-dccdda9da332",
+    "ts": "2026-12-31T12:32:13.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Karo",
+    "title": "Un garcon en mini jupe (1969)"
+  },
+  {
+    "id": "ee4057a8-3d25-6c74-2cf5-ac4d0c6c1996",
+    "ts": "2026-12-31T12:30:14.320Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Body"
+  },
+  {
+    "id": "7e71afae-ae5a-67dd-a6c0-d6d58dbd726d",
+    "ts": "2026-12-31T12:29:02.251Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "8eb301a9-9192-f094-1990-d397d9812b84",
     "ts": "2026-12-31T12:27:03.359Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Maxime Le Forestier",
     "title": "San Francisco (1972)"
-  },
-  {
-    "id": "7e7b6187-709e-fe14-e160-8b05f095e40c",
-    "ts": "2026-12-30T17:40:34.177Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "d87fd0ea-f15c-e972-8bf3-0046676e993a",
-    "ts": "2026-12-30T17:39:31.211Z",
-    "ch": "influencefranco",
-    "artists": "Webster, Marieme",
-    "title": "Retour a LLand"
-  },
-  {
-    "id": "bec8aaf9-e0e0-dcfd-25f1-809a431c085d",
-    "ts": "2026-12-30T17:38:58.709Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence St-Martin",
-    "title": "Sèche tes pleurs"
-  },
-  {
-    "id": "6c497b74-fb5b-18a9-996f-691bc72a5446",
-    "ts": "2026-12-30T17:36:35.570Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "For me, for me, formidable (1964)"
-  },
-  {
-    "id": "ec0f0df1-5364-7f6b-1b78-2829fb97027f",
-    "ts": "2026-12-30T17:36:09.279Z",
-    "ch": "influencefranco",
-    "artists": "Noem",
-    "title": "SANS TOi"
   }
 ]
