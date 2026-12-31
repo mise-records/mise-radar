@@ -1,5 +1,33 @@
 [
   {
+    "id": "8c66a396-92be-9d72-4a86-c504ef7718b0",
+    "ts": "2026-12-31T10:18:59.942Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "47e31feb-6e05-44c7-377a-4b5ded389fcc",
+    "ts": "2026-12-31T10:16:47.904Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "341f1c69-c4d5-4c27-4fbf-21f9e0ac5d23",
+    "ts": "2026-12-31T10:16:24.737Z",
+    "ch": "attitudefranco",
+    "artists": "Joël Vogt, romie",
+    "title": "Sous le meme Ciel"
+  },
+  {
+    "id": "337780db-8962-3cb1-ae12-f12b6d884607",
+    "ts": "2026-12-31T10:15:59.407Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
     "id": "d6e5c66f-d53e-8b39-1c9a-e70cf7a07ef5",
     "ts": "2026-12-31T10:13:48.244Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nanette Workman",
     "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "1d7e4633-9ae5-f429-a8e6-6c9039171699",
-    "ts": "2026-12-30T15:30:04.098Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Comme Joe Dassin (2011)"
-  },
-  {
-    "id": "ace51965-2982-3075-ddee-edca6e65db9e",
-    "ts": "2026-12-30T15:29:44.561Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
-  },
-  {
-    "id": "52694f23-bda9-0b78-a737-20e57c8de18f",
-    "ts": "2026-12-30T15:27:41.608Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Bamboula (2012)"
-  },
-  {
-    "id": "4684b961-78a0-8ef5-d94f-2bee3cbd6a40",
-    "ts": "2026-12-30T15:26:32.525Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
   }
 ]
