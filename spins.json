@@ -1,5 +1,33 @@
 [
   {
+    "id": "b8e42c59-5987-9ff2-e1d2-f40ff1f0b8d0",
+    "ts": "2026-12-31T21:53:04.348Z",
+    "ch": "attitudefranco",
+    "artists": "avec Laviolette",
+    "title": "@siriusxmfranco"
+  },
+  {
+    "id": "99e25512-6e04-ef0d-5fb7-fb8deb492bb9",
+    "ts": "2026-12-31T21:51:55.684Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "e5da374c-df82-8fac-59ea-3f8e2fca351a",
+    "ts": "2026-12-31T21:51:04.987Z",
+    "ch": "attitudefranco",
+    "artists": "Françoise Hardy",
+    "title": "Je suis d'accord - Stereo Mix (1962)"
+  },
+  {
+    "id": "f4518923-6698-9706-b336-5ff816d40793",
+    "ts": "2026-12-31T21:50:43.495Z",
+    "ch": "influencefranco",
+    "artists": "Chade Losane",
+    "title": "Respirer"
+  },
+  {
     "id": "65ac9aa0-e82a-b61c-9947-818ee3494e7f",
     "ts": "2026-12-31T21:48:46.279Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonathan Personne",
     "title": "Rock and roll sur ton chemin"
-  },
-  {
-    "id": "798304ab-8599-5f2f-fa64-317ecd291844",
-    "ts": "2026-12-31T02:59:38.878Z",
-    "ch": "influencefranco",
-    "artists": "Zamdane",
-    "title": "Bad Day (SABR)"
-  },
-  {
-    "id": "b202d9ed-e469-f4b3-b5a1-227523b0ae2f",
-    "ts": "2026-12-31T02:57:09.188Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "2e4a1aa7-e92d-432f-2a55-cc4726ce45a4",
-    "ts": "2026-12-31T02:56:18.106Z",
-    "ch": "influencefranco",
-    "artists": "Jules",
-    "title": "De trop"
-  },
-  {
-    "id": "7a61ac54-6489-9c21-a65c-66f925f27406",
-    "ts": "2026-12-31T02:55:56.447Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
   }
 ]
