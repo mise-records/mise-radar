@@ -1,5 +1,26 @@
 [
   {
+    "id": "d500da0b-840c-6d51-0980-ceec9de63726",
+    "ts": "2026-12-31T10:33:44.520Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Je t'oublierai, je t'oublierai"
+  },
+  {
+    "id": "3af89824-3b34-0468-338e-f23bfec688f0",
+    "ts": "2026-12-31T10:32:41.076Z",
+    "ch": "attitudefranco",
+    "artists": "Roxane Bruneau",
+    "title": "J'te retiens pas"
+  },
+  {
+    "id": "322ab397-c96c-d7a4-3d91-6e6ddad11818",
+    "ts": "2026-12-31T10:32:18.741Z",
+    "ch": "influencefranco",
+    "artists": "Kapois Lamort",
+    "title": "Sansarica"
+  },
+  {
     "id": "4cd5083b-42bc-df4a-1d3c-cd681b5bb9d3",
     "ts": "2026-12-31T10:29:49.395Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Carla Chanelle",
     "title": "26.06"
-  },
-  {
-    "id": "b512a773-a987-59bc-1b18-e97375303ea4",
-    "ts": "2026-12-30T15:47:11.842Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "017cbb98-8dd9-9f6f-b96e-534e9666a90c",
-    "ts": "2026-12-30T15:45:21.082Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Nouveau Monde"
-  },
-  {
-    "id": "c2da886c-11f6-8fae-7583-0d3df80e919d",
-    "ts": "2026-12-30T15:44:02.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
   }
 ]
