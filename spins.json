@@ -1,5 +1,40 @@
 [
   {
+    "id": "64d535c0-d34d-fdfd-3f46-66fc1688456e",
+    "ts": "2026-12-31T07:33:30.150Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Seche tes pleurs (1992)"
+  },
+  {
+    "id": "4ea039b8-635b-13a4-5bc8-c1de4aacaaef",
+    "ts": "2026-12-31T07:32:49.751Z",
+    "ch": "attitudefranco",
+    "artists": "LAVANDE",
+    "title": "maison-chalet II"
+  },
+  {
+    "id": "c341da8d-00ef-7e41-312f-6da9104feeb0",
+    "ts": "2026-12-31T07:32:21.202Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "e12eb89a-ea5f-ad95-fd3a-b34db1da7a50",
+    "ts": "2026-12-31T07:30:08.099Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "bc5a3501-2753-c657-11e3-523214c85be4",
+    "ts": "2026-12-31T07:29:47.717Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
     "id": "50d8188b-ec20-04a2-2b26-cedb6c479f46",
     "ts": "2026-12-31T07:28:21.913Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "b4f7c850-2b52-bc36-ce9f-db4bc4ac3739",
-    "ts": "2026-12-30T12:35:33.742Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
-  },
-  {
-    "id": "34b42e25-a362-b214-a0ea-ff2f22d9dfa4",
-    "ts": "2026-12-30T12:34:45.547Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "a9bda8c8-cfac-1540-7555-26011318feac",
-    "ts": "2026-12-30T12:32:57.798Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "86e64d3d-e5c4-78bb-c6a0-18ab1b10f2b7",
-    "ts": "2026-12-30T12:32:31.227Z",
-    "ch": "attitudefranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Requiem pour un con (1968)"
-  },
-  {
-    "id": "b55e910f-2d6e-1f9f-9edf-ace909e128bc",
-    "ts": "2026-12-30T12:31:43.712Z",
-    "ch": "influencefranco",
-    "artists": "SUNNY SHINE",
-    "title": "Smoothie - Version Française"
   }
 ]
