@@ -1,5 +1,33 @@
 [
   {
+    "id": "de58a53c-6ac6-61d2-c3e2-8f458682d8e7",
+    "ts": "2026-12-31T09:33:29.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Rideau (1974)"
+  },
+  {
+    "id": "60ac299d-e1cc-067a-7f11-77493b1f7251",
+    "ts": "2026-12-31T09:32:57.439Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Fous n'importe ou (2001)"
+  },
+  {
+    "id": "b64858d9-ae1c-34b3-366f-bebceac2269c",
+    "ts": "2026-12-31T09:31:19.008Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Belleau",
+    "title": "Le vent m'emporte"
+  },
+  {
+    "id": "91563791-761b-405d-5ca8-0ef21eeed4ca",
+    "ts": "2026-12-31T09:30:13.869Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
     "id": "0e1a91ee-c211-bd8d-226a-cdfa35bc1f7e",
     "ts": "2026-12-31T09:29:22.416Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "e9952814-b0db-0a6d-ec65-3a0da9dc2b01",
-    "ts": "2026-12-30T14:41:38.881Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "On porte pas de polo"
-  },
-  {
-    "id": "d76b630b-999c-9de8-b6e5-e9c0d00e3924",
-    "ts": "2026-12-30T14:41:05.070Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "5c2655a9-92ab-bede-6ee2-63093f49ccb0",
-    "ts": "2026-12-30T14:39:49.546Z",
-    "ch": "lestubesfranco",
-    "artists": "William Cloutier",
-    "title": "S'aimer plus fort"
-  },
-  {
-    "id": "7f3cd907-ea2f-4f71-e737-75c48ef5b000",
-    "ts": "2026-12-30T14:39:19.848Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "J'espère encore que quelque part..."
   }
 ]
