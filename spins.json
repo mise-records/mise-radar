@@ -1,5 +1,40 @@
 [
   {
+    "id": "f386aecd-87ff-d086-1340-99170eda899a",
+    "ts": "2026-12-31T17:59:47.734Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "c4aa1431-c8cc-8981-dd4b-6a9ace751a88",
+    "ts": "2026-12-31T17:58:54.076Z",
+    "ch": "attitudefranco",
+    "artists": "Alphonse Bisaillon",
+    "title": "l'avenir et moi"
+  },
+  {
+    "id": "0e0adc3a-33f1-b67a-e887-a00904c6ef4e",
+    "ts": "2026-12-31T17:58:42.547Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "26882867-ebcc-8ec9-ae18-5d237bf598c5",
+    "ts": "2026-12-31T17:56:16.021Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimer d'amour (1979)"
+  },
+  {
+    "id": "22f4c8e2-36a7-e24a-49da-ddf65e7bca19",
+    "ts": "2026-12-31T17:55:36.281Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Golden Baby (2012)"
+  },
+  {
     "id": "0627ecaa-d0d8-2ebd-6857-75ea8de06e33",
     "ts": "2026-12-31T17:52:28.893Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Lose It All"
-  },
-  {
-    "id": "81bb734a-9c8a-8f77-74ba-ca9c265da700",
-    "ts": "2026-12-30T23:07:28.727Z",
-    "ch": "attitudefranco",
-    "artists": "Laraw",
-    "title": "Heartbreak Club"
-  },
-  {
-    "id": "6f4baee0-62be-3a43-b0f8-99c82cc83547",
-    "ts": "2026-12-30T23:04:43.304Z",
-    "ch": "influencefranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "b9938bd5-124e-8bc2-ab60-9b9e52960370",
-    "ts": "2026-12-30T23:04:39.820Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "088d6227-45fa-ed77-1c17-4f2a96d00418",
-    "ts": "2026-12-30T23:02:54.450Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Francois Pauze",
-    "title": "Emmele dans ses ch'veux"
-  },
-  {
-    "id": "96b28a96-e2c3-4dfa-82cf-50811e8c1ef0",
-    "ts": "2026-12-30T23:02:16.127Z",
-    "ch": "influencefranco",
-    "artists": "Rosalie Ayotte",
-    "title": "Femme Invincible"
   }
 ]
