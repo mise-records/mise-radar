@@ -1,5 +1,26 @@
 [
   {
+    "id": "7a4272f9-a315-cba7-fc08-74f14b13cfe0",
+    "ts": "2026-12-31T20:37:15.817Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "36f7bed5-b38e-5230-a441-c35a474397dd",
+    "ts": "2026-12-31T20:36:15.576Z",
+    "ch": "attitudefranco",
+    "artists": "Jerome 50",
+    "title": "La plus belle fille du moshpit"
+  },
+  {
+    "id": "2702f0d1-01df-8d07-c597-a50b793d7d42",
+    "ts": "2026-12-31T20:35:48.489Z",
+    "ch": "influencefranco",
+    "artists": "Rosie Valland",
+    "title": "Attiser le dilemme"
+  },
+  {
     "id": "2ce455c9-4bae-0912-5b70-93864bd5db7c",
     "ts": "2026-12-31T20:34:44.390Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Laura Schembri",
     "title": "Disco Serge"
-  },
-  {
-    "id": "bb794c59-84ff-4ae0-b82e-cfc9c76ce496",
-    "ts": "2026-12-31T01:40:21.557Z",
-    "ch": "attitudefranco",
-    "artists": "Natasha Kanape",
-    "title": "Atikuat"
-  },
-  {
-    "id": "45c528e6-4b9e-e1f8-b48a-ae862b5a3696",
-    "ts": "2026-12-31T01:39:46.055Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "27c8fb58-388e-4881-7129-51688cea2dd1",
-    "ts": "2026-12-31T01:38:02.536Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "T'es Belle"
   }
 ]
