@@ -1,5 +1,26 @@
 [
   {
+    "id": "f8a7cc17-0e24-340c-87a0-baf7204f832e",
+    "ts": "2026-12-31T08:39:29.917Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "Prada"
+  },
+  {
+    "id": "943bf44b-4d94-939c-0359-3304372de3ed",
+    "ts": "2026-12-31T08:39:26.173Z",
+    "ch": "attitudefranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "c91ea4e6-52be-0b59-e5a0-687d4effc271",
+    "ts": "2026-12-31T08:37:26.228Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "J'ai besoin d'amour (1979)"
+  },
+  {
     "id": "fc4bf462-25d8-acb2-baad-6d8877af0743",
     "ts": "2026-12-31T08:35:34.126Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Garou",
     "title": "Seul (2000)"
-  },
-  {
-    "id": "fcf93d3f-4c05-cfa2-9bd3-52dd36aa63b8",
-    "ts": "2026-12-30T13:46:06.869Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "7e87a963-b13c-4547-fc2c-342a5660ff69",
-    "ts": "2026-12-30T13:42:34.626Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck & DJ Manifest",
-    "title": "Seulement au mic (2024 Remastered)"
-  },
-  {
-    "id": "73ced43d-ee0a-679e-8da7-cc454f28b5f3",
-    "ts": "2026-12-30T13:42:34.190Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
   }
 ]
