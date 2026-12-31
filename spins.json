@@ -1,5 +1,33 @@
 [
   {
+    "id": "adf21fcf-ab7e-095d-5bbc-2bff57bc6c47",
+    "ts": "2026-12-31T08:07:45.561Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "f11f5e19-541e-05f7-dc08-f29bfd7a67af",
+    "ts": "2026-12-31T08:06:29.298Z",
+    "ch": "lestubesfranco",
+    "artists": "Belgazou",
+    "title": "Quitter ton ile (1982)"
+  },
+  {
+    "id": "2d6635f8-772b-886e-d018-a83b4f6cf131",
+    "ts": "2026-12-31T08:06:24.216Z",
+    "ch": "attitudefranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
+    "id": "5a2667f3-85c7-b972-fe7c-8f12bef0e652",
+    "ts": "2026-12-31T08:05:00.659Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
     "id": "57d408b1-0789-d4a6-a3c2-fb1d01db34c0",
     "ts": "2026-12-31T08:03:13.662Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Marie-mai",
     "title": "C'est moi (2009)"
-  },
-  {
-    "id": "caea5939-0c75-0e6b-0a4d-99dfe3ac9a96",
-    "ts": "2026-12-30T13:10:07.585Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "2950da05-7d4d-6331-cf00-a6ed5730b85d",
-    "ts": "2026-12-30T13:08:05.259Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "c820e4ec-5b08-162a-5be7-b2d7ae997360",
-    "ts": "2026-12-30T13:07:53.189Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "bf4c77eb-67cd-56f5-801a-6e426e7c28e8",
-    "ts": "2026-12-30T13:06:41.441Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
   }
 ]
