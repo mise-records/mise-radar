@@ -1,5 +1,33 @@
 [
   {
+    "id": "66e7a338-8564-a36e-2cad-dd3349b489fb",
+    "ts": "2026-12-31T13:28:53.596Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
+    "id": "dda7ba25-1c3a-5f21-8b30-c1e8ef77c1b8",
+    "ts": "2026-12-31T13:26:06.192Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "966d376d-54a4-c370-bb8d-d66fc2d9b4ef",
+    "ts": "2026-12-31T13:25:45.646Z",
+    "ch": "attitudefranco",
+    "artists": "Avec pas d'casque",
+    "title": "Cardinal"
+  },
+  {
+    "id": "2bca1b01-2e40-df7e-2440-48e58807ec5a",
+    "ts": "2026-12-31T13:25:23.454Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Viens qu'on se fatigue"
+  },
+  {
     "id": "16e2168f-28fa-1f1c-6220-b9f737a04bb9",
     "ts": "2026-12-31T13:22:58.377Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karo",
     "title": "Un garcon en mini jupe (1969)"
-  },
-  {
-    "id": "a8a0f587-baf4-a990-b29e-17cb61b878fb",
-    "ts": "2026-12-30T18:33:56.858Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Bonne chance"
-  },
-  {
-    "id": "433cbb60-7d7b-e7ba-a57a-69158f4d4f8d",
-    "ts": "2026-12-30T18:33:29.571Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
-    "title": "Angel Dust"
-  },
-  {
-    "id": "f4510436-ce5e-db04-ac33-a45e34d783d3",
-    "ts": "2026-12-30T18:30:55.455Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Harmonie du soir a Chateauguay"
-  },
-  {
-    "id": "5ae0e3b8-81cb-0eeb-50f4-c4af53bbdbb1",
-    "ts": "2026-12-30T18:29:54.501Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
   }
 ]
