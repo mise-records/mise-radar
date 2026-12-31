@@ -1,5 +1,33 @@
 [
   {
+    "id": "fea7e25e-b84c-d6b1-1c59-4b5c82a10c40",
+    "ts": "2026-12-31T23:53:36.015Z",
+    "ch": "attitudefranco",
+    "artists": "Paul Piche",
+    "title": "Ne fais pas ca (1999)"
+  },
+  {
+    "id": "46b11f1d-67aa-a1fc-7508-1962d698e01e",
+    "ts": "2026-12-31T23:53:22.736Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "afa44f0c-c841-2d69-a651-c9abc11a3752",
+    "ts": "2026-12-31T23:52:49.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "6f4f1534-adfc-c9f2-9ff6-d6ec5948777e",
+    "ts": "2026-12-31T23:50:42.941Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Couteau"
+  },
+  {
     "id": "2bdf6ed3-6ca2-6948-7318-e538f99a5283",
     "ts": "2026-12-31T23:48:54.339Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cobra Barbara",
     "title": "Les doigts dans les yeux"
-  },
-  {
-    "id": "3478b3d5-285c-4a27-14c6-36f43d49a949",
-    "ts": "2026-12-31T05:02:32.393Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "371bc74f-3419-e431-76bb-f99c68fdfa80",
-    "ts": "2026-12-31T05:01:08.148Z",
-    "ch": "lestubesfranco",
-    "artists": "Bill",
-    "title": "As-tu du feu (Beurre de peanut) (1981)"
-  },
-  {
-    "id": "33a49c4b-67c4-df4b-277a-92b0bee2257a",
-    "ts": "2026-12-31T05:00:03.243Z",
-    "ch": "attitudefranco",
-    "artists": "pataugeoire",
-    "title": "CQTND"
-  },
-  {
-    "id": "596cca99-c1fd-ee4a-bc00-365576633890",
-    "ts": "2026-12-31T04:59:25.812Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Pookie"
   }
 ]
