@@ -1,5 +1,26 @@
 [
   {
+    "id": "40b641e3-4fe0-b118-d996-3bcf99cb5ed1",
+    "ts": "2026-12-31T11:43:20.503Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "13246f6f-bdba-473e-f527-10a7f2aa2fee",
+    "ts": "2026-12-31T11:42:52.067Z",
+    "ch": "influencefranco",
+    "artists": "Yvon Kreve",
+    "title": "Le vet (2005)"
+  },
+  {
+    "id": "3af1d6ae-a687-465c-fd7b-fe782f66ed57",
+    "ts": "2026-12-31T11:41:07.552Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "La folie en quatre (1992)"
+  },
+  {
     "id": "852b442e-8802-724a-d2f4-6a01c52002fb",
     "ts": "2026-12-31T11:40:11.258Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Granjeu & SeinsSucrer",
     "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "1a00e1b5-5e9b-2187-72a5-2625d0a0b84c",
-    "ts": "2026-12-30T16:53:26.090Z",
-    "ch": "attitudefranco",
-    "artists": "Fuudge",
-    "title": "J'aimerais ben ca aimer ca (mais j'aime pas ca)"
-  },
-  {
-    "id": "02eb58c8-6ac2-281a-cb78-866a877c6c50",
-    "ts": "2026-12-30T16:51:55.549Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "cbb27a2c-759d-b8a0-944b-22060c4e8a87",
-    "ts": "2026-12-30T16:49:21.769Z",
-    "ch": "attitudefranco",
-    "artists": "Alex Dore",
-    "title": "Battement de paupieres"
   }
 ]
