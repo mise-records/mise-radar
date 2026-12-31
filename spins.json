@@ -1,5 +1,40 @@
 [
   {
+    "id": "21455c81-9b5a-faa8-9a92-713be218527d",
+    "ts": "2026-12-31T05:22:46.931Z",
+    "ch": "attitudefranco",
+    "artists": "Max Planck",
+    "title": "Son audible"
+  },
+  {
+    "id": "e9c1c5bc-0c89-0868-760f-4f7a8e0e52e1",
+    "ts": "2026-12-31T05:22:35.153Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "5a414417-9622-2cea-f854-01b6576703fa",
+    "ts": "2026-12-31T05:21:06.546Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "f4b636bf-122f-f20b-a1ff-86f9e2e8786f",
+    "ts": "2026-12-31T05:19:21.298Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "81915860-3bb7-f3cc-62d9-1c9dd6dcd869",
+    "ts": "2026-12-31T05:19:16.799Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Les Temps Sont Durs"
+  },
+  {
     "id": "c891a8ac-7815-5f00-bfcb-f61d9f8a2eef",
     "ts": "2026-12-31T05:17:21.745Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aswell",
     "title": "Mon baby"
-  },
-  {
-    "id": "28f1df97-25f8-b65c-bdaa-6d1058b859df",
-    "ts": "2026-12-30T10:26:11.068Z",
-    "ch": "attitudefranco",
-    "artists": "Luan Larobina",
-    "title": "Voz de mi vida"
-  },
-  {
-    "id": "20275316-1cb1-6397-7dcd-1cf3cbf3f529",
-    "ts": "2026-12-30T10:23:22.660Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
-  },
-  {
-    "id": "5f1243e4-cf5a-4448-1538-dadcf860c458",
-    "ts": "2026-12-30T10:22:31.867Z",
-    "ch": "attitudefranco",
-    "artists": "Djou",
-    "title": "Immobile"
-  },
-  {
-    "id": "f00fd101-bcb1-d000-241c-71b9b4d2e71c",
-    "ts": "2026-12-30T10:22:29.208Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "62268948-e7ed-c4e7-4af5-e829ccd22e8d",
-    "ts": "2026-12-30T10:19:48.142Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Impossible"
   }
 ]
