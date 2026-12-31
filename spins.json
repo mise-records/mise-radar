@@ -1,5 +1,61 @@
 [
   {
+    "id": "c84620de-b154-10ff-8fab-b13f48b81e89",
+    "ts": "2026-12-31T10:10:15.187Z",
+    "ch": "attitudefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "ce3836fd-5c89-e772-5c25-95137e5586b1",
+    "ts": "2026-12-31T10:09:51.919Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "8b385041-ae36-f9f5-deec-3784d2b1382a",
+    "ts": "2026-12-31T10:09:43.817Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Si j'avais un char (1978)"
+  },
+  {
+    "id": "6e0232f7-167a-8270-9e83-5daed8b04b1b",
+    "ts": "2026-12-31T10:07:54.219Z",
+    "ch": "attitudefranco",
+    "artists": "Tom Leger",
+    "title": "Toujours mieux"
+  },
+  {
+    "id": "257fd49f-9229-9d1d-16eb-47088ee73c5f",
+    "ts": "2026-12-31T10:06:51.802Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "c48bdff1-dfc1-5af7-2571-f53a90e87525",
+    "ts": "2026-12-31T10:06:06.312Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Webster",
+    "title": "Gogo Gadget"
+  },
+  {
+    "id": "4cee607c-5f6c-24ee-679f-665e870cfd2d",
+    "ts": "2026-12-31T10:04:35.671Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "Poussiere"
+  },
+  {
+    "id": "7ab524a3-58d8-7fd8-ca18-1a3227b31b25",
+    "ts": "2026-12-31T10:04:34.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Bel-Canto",
+    "title": "Decourage (1965)"
+  },
+  {
     "id": "b398eeff-9c3a-5f3f-bd14-9c4a8637910b",
     "ts": "2026-12-31T10:03:04.883Z",
     "ch": "influencefranco",
@@ -6942,61 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "Douce resistance"
-  },
-  {
-    "id": "801e3ac6-9b42-8f17-96c8-29d10ec19fd3",
-    "ts": "2026-12-30T15:22:12.886Z",
-    "ch": "attitudefranco",
-    "artists": "Makenzie",
-    "title": "Dans ma chambre d'echo"
-  },
-  {
-    "id": "eb9dd3d1-3534-62d8-51d2-8104651ce8be",
-    "ts": "2026-12-30T15:19:46.900Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "4fe67844-8c0e-5984-fa60-03b7ec4c252e",
-    "ts": "2026-12-30T15:19:25.858Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "aee050a9-f2a9-a297-858f-1755a8428aa6",
-    "ts": "2026-12-30T15:18:01.763Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
-  },
-  {
-    "id": "95484f9d-5d1a-368b-5771-dbef1694fbe2",
-    "ts": "2026-12-30T15:17:33.632Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "8b9e91d9-bff7-b886-cf9e-bfdde9bfa73d",
-    "ts": "2026-12-30T15:14:00.394Z",
-    "ch": "lestubesfranco",
-    "artists": "Lara Fabian",
-    "title": "Humana (1996)"
-  },
-  {
-    "id": "ba68eba6-371f-adb2-e55a-8d62bf298f94",
-    "ts": "2026-12-30T15:12:48.063Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "fef2bf0b-bbb3-f464-66ed-6ece84be1a99",
-    "ts": "2026-12-30T15:11:16.743Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
   }
 ]
