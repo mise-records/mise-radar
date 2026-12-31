@@ -1,5 +1,40 @@
 [
   {
+    "id": "e947feb5-8677-1905-73fb-6836e75a890d",
+    "ts": "2026-12-31T06:23:13.593Z",
+    "ch": "attitudefranco",
+    "artists": "Teke Teke",
+    "title": "Barbara"
+  },
+  {
+    "id": "278ec887-1fe4-0c02-bfc9-e96c7e58aec4",
+    "ts": "2026-12-31T06:22:29.193Z",
+    "ch": "influencefranco",
+    "artists": "Joé Dwèt Filé & Burna Boy",
+    "title": "4 Kampé II"
+  },
+  {
+    "id": "6dfdfe05-999f-b4f8-7a0f-87cbae5b78ae",
+    "ts": "2026-12-31T06:21:27.682Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "a51efa87-103f-cce3-1e48-d02c23267d71",
+    "ts": "2026-12-31T06:20:25.877Z",
+    "ch": "attitudefranco",
+    "artists": "Drogue",
+    "title": "Pas vrai"
+  },
+  {
+    "id": "32d1ed1c-5210-a039-97ba-98de831d1a42",
+    "ts": "2026-12-31T06:19:44.327Z",
+    "ch": "influencefranco",
+    "artists": "Barnev",
+    "title": "Ça nous ressemble pas"
+  },
+  {
     "id": "d3ac3b6d-35c5-f144-b045-fee7796c8ceb",
     "ts": "2026-12-31T06:18:22.126Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Pierre Lapointe",
     "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "4c74b0e9-94e2-bfa8-a8f0-e16c19083d6c",
-    "ts": "2026-12-30T11:29:10.925Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
-  },
-  {
-    "id": "5b4b9802-518e-7951-904f-5d212b6d08c1",
-    "ts": "2026-12-30T11:26:40.510Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
-  },
-  {
-    "id": "3475a331-2c76-2807-b94f-23ec89c105d4",
-    "ts": "2026-12-30T11:26:16.389Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "e7978d82-d527-e66a-3e26-0abe54ed02ee",
-    "ts": "2026-12-30T11:25:36.896Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "c7d97f08-3efd-93f0-9ddc-7b5d0db7af5a",
-    "ts": "2026-12-30T11:24:04.468Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
   }
 ]
