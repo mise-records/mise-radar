@@ -1,5 +1,33 @@
 [
   {
+    "id": "8a9a852a-7536-bbce-5f4d-61c57f4da6d2",
+    "ts": "2026-12-31T08:58:12.292Z",
+    "ch": "influencefranco",
+    "artists": "Marc Dupre",
+    "title": "Une raison d'exister"
+  },
+  {
+    "id": "ce31561f-c11b-4ba6-ea7e-19bd1133b890",
+    "ts": "2026-12-31T08:56:56.242Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "b4726811-48de-5eca-342a-523a1d2366de",
+    "ts": "2026-12-31T08:55:58.792Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "1402664c-d21b-e872-e2d0-267062a73fc6",
+    "ts": "2026-12-31T08:54:05.863Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
     "id": "223c1ae1-3974-9ca9-a1fc-ef61daf5c167",
     "ts": "2026-12-31T08:52:46.249Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Theo Feels & Mayfly",
     "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "c1f93e39-5b8f-a70c-b4ff-85f50135cc34",
-    "ts": "2026-12-30T14:05:10.205Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "ecbd4628-cd9a-b5dc-3bd9-5bc54ee2f311",
-    "ts": "2026-12-30T14:04:19.118Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "bde45ef3-1e39-26ec-6c45-68d2a0614b21",
-    "ts": "2026-12-30T14:02:37.251Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
-  },
-  {
-    "id": "6f7c1220-3bfb-ac9c-a11d-fa5d57762fe8",
-    "ts": "2026-12-30T14:02:06.580Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Hiver"
   }
 ]
