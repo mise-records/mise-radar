@@ -1,5 +1,26 @@
 [
   {
+    "id": "e0e508f9-19d1-7c6f-528a-00f730c2a727",
+    "ts": "2026-12-31T08:49:29.104Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Gauthier",
+    "title": "Plus rien à dire"
+  },
+  {
+    "id": "7b96cc59-ec44-f8c6-f130-92169eafef3a",
+    "ts": "2026-12-31T08:48:36.351Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "À l'exterieur"
+  },
+  {
+    "id": "6180ae17-2367-a9d0-390d-472d9f73018e",
+    "ts": "2026-12-31T08:47:22.139Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
     "id": "1c067af1-496e-dd69-949d-9520a41194b4",
     "ts": "2026-12-31T08:45:26.932Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "6092f43a-da3c-2bb7-9cc7-633ce5b91cad",
-    "ts": "2026-12-30T13:57:44.643Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
-  },
-  {
-    "id": "e5e2d4e2-d3f3-f06a-e518-268b63216b89",
-    "ts": "2026-12-30T13:56:26.388Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "7e53a673-ac63-3bab-154f-eb69f862bb92",
-    "ts": "2026-12-30T13:53:52.755Z",
-    "ch": "lestubesfranco",
-    "artists": "Air",
-    "title": "Sexy Boy (1998)"
   }
 ]
