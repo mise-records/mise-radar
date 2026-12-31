@@ -1,5 +1,47 @@
 [
   {
+    "id": "f79205d5-ccc6-c62b-8075-bee21a2ee270",
+    "ts": "2026-12-31T16:09:15.264Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "69791f98-4fab-4dfb-93d8-7ec0b414dc62",
+    "ts": "2026-12-31T16:08:48.519Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "7860ff61-6480-4ee9-e4d1-575015946a33",
+    "ts": "2026-12-31T16:07:46.683Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Amere America (1988)"
+  },
+  {
+    "id": "c9f98df4-ddf2-c947-00e1-0596d44a2881",
+    "ts": "2026-12-31T16:05:48.487Z",
+    "ch": "influencefranco",
+    "artists": "EL",
+    "title": "Fais semblant"
+  },
+  {
+    "id": "d2af319f-6fd1-50aa-a7f3-9c4fb9577092",
+    "ts": "2026-12-31T16:05:19.777Z",
+    "ch": "lestubesfranco",
+    "artists": "Mara Tremblay",
+    "title": "Tout nue avec toi (1999)"
+  },
+  {
+    "id": "49be303d-44d6-6068-6646-e92a68747aea",
+    "ts": "2026-12-31T16:03:35.098Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
     "id": "85ddd02d-bb1a-7254-b13a-b2f19d1079b8",
     "ts": "2026-12-31T16:00:53.197Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King",
     "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "76dbc0ff-f51b-792e-4385-3f88fb2454de",
-    "ts": "2026-12-30T21:12:35.521Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Magouilleux"
-  },
-  {
-    "id": "222ce8c4-35a4-93b3-5304-5790d6d3601a",
-    "ts": "2026-12-30T21:12:10.111Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "125ba391-35ea-9175-7d74-b486e250e510",
-    "ts": "2026-12-30T21:11:38.941Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "7289d9fa-fd1b-49ba-442c-71b4382623c1",
-    "ts": "2026-12-30T21:08:55.638Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "f2073b2c-587d-2a5d-7fe9-79d7e216ea7b",
-    "ts": "2026-12-30T21:08:42.886Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "1344dc4e-2335-d582-595b-9fea65a9d2af",
-    "ts": "2026-12-30T21:07:43.062Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "La Vie Devant Toi (1996)"
   }
 ]
