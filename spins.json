@@ -1,5 +1,47 @@
 [
   {
+    "id": "ab49f8ef-1fdb-5bcf-c1c0-bfce55828c04",
+    "ts": "2026-12-31T14:44:08.193Z",
+    "ch": "attitudefranco",
+    "artists": "Jessica Charlie",
+    "title": "Nuages"
+  },
+  {
+    "id": "6fd6abff-c91e-17f1-0efa-7d4f555d8c9c",
+    "ts": "2026-12-31T14:44:06.901Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Lendemain"
+  },
+  {
+    "id": "6aaba55e-a18e-4f3e-39b0-260e84092df8",
+    "ts": "2026-12-31T14:42:38.069Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "e8cb7c73-8947-571a-82da-b8aa38de6120",
+    "ts": "2026-12-31T14:41:27.217Z",
+    "ch": "attitudefranco",
+    "artists": "Simon Lachance & Emile Bourgeault",
+    "title": "Astronaute (Deluxe)"
+  },
+  {
+    "id": "3f096bba-75ce-2515-14b8-a1535acecbcb",
+    "ts": "2026-12-31T14:40:29.019Z",
+    "ch": "influencefranco",
+    "artists": "Élage Diouf",
+    "title": "Tolouway"
+  },
+  {
+    "id": "0d8b018d-c42a-1ac6-d937-de55698ea23b",
+    "ts": "2026-12-31T14:39:11.046Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Mai",
+    "title": "Comme avant (2009)"
+  },
+  {
     "id": "d36ac913-75c4-ed2b-ee0a-6725913464d6",
     "ts": "2026-12-31T14:38:08.281Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shauit",
     "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "c6d76311-ffcb-623e-573a-45ba4b640c70",
-    "ts": "2026-12-30T19:45:58.444Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "26460288-839a-1c0b-49e7-afa2e0f46f82",
-    "ts": "2026-12-30T19:45:47.771Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "fa534c2b-593f-39c5-9ee2-043842ad0395",
-    "ts": "2026-12-30T19:43:42.580Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "77340591-5fee-f5e4-e3e0-6692bffcc025",
-    "ts": "2026-12-30T19:43:23.406Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate"
-  },
-  {
-    "id": "007ee41c-2d24-d752-b3a0-46559515c53a",
-    "ts": "2026-12-30T19:43:16.333Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "376bd45a-ae80-647b-f35d-26953e6e6874",
-    "ts": "2026-12-30T19:40:17.233Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Ford",
-    "title": "Château De Cartes"
   }
 ]
