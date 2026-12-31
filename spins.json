@@ -1,5 +1,47 @@
 [
   {
+    "id": "6a588ff5-ce17-46b1-3169-323c142d0d85",
+    "ts": "2026-12-31T04:54:24.876Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "8cfcd000-b501-54e4-0383-39f9c10880a7",
+    "ts": "2026-12-31T04:54:15.472Z",
+    "ch": "attitudefranco",
+    "artists": "Kamilou",
+    "title": "Mrs Worldwide"
+  },
+  {
+    "id": "c8bf53c1-11f0-ae1c-d288-f383eaf2e117",
+    "ts": "2026-12-31T04:53:10.000Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "ad41004c-d351-1036-a2d3-e2e618f31779",
+    "ts": "2026-12-31T04:50:45.615Z",
+    "ch": "lestubesfranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "be610a80-52cf-8620-1fbb-ed5f3b5a2f08",
+    "ts": "2026-12-31T04:49:54.912Z",
+    "ch": "influencefranco",
+    "artists": "MCM",
+    "title": "Relève-moi"
+  },
+  {
+    "id": "a7638b63-bdb2-6876-b615-5699d591cb7e",
+    "ts": "2026-12-31T04:49:37.344Z",
+    "ch": "attitudefranco",
+    "artists": "Coco GB",
+    "title": "Je n'ai pas compris"
+  },
+  {
     "id": "0d157bf2-868f-8031-564f-3765578b1cb2",
     "ts": "2026-12-31T04:46:43.839Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'Amour",
     "title": "Vivante (1994)"
-  },
-  {
-    "id": "da070e64-b35a-7aed-a5cd-24696c70e05d",
-    "ts": "2026-12-30T09:56:18.012Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "9ee8c06e-557f-b732-94de-0d90c09a84c1",
-    "ts": "2026-12-30T09:56:15.019Z",
-    "ch": "influencefranco",
-    "artists": "Colin Léo",
-    "title": "Rideaux blancs"
-  },
-  {
-    "id": "fdbdaa77-3451-8fc3-5c2a-85cb3401b8bf",
-    "ts": "2026-12-30T09:54:46.203Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "Je voudrais voir la mer (1988)"
-  },
-  {
-    "id": "a715e2b6-f76b-ecba-d6ba-8f45241286dc",
-    "ts": "2026-12-30T09:54:02.661Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "62a379cd-0e59-4998-406a-4ce5c15f1811",
-    "ts": "2026-12-30T09:51:58.463Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "ba72d759-c217-5c5b-ab29-d974bd1a2c2f",
-    "ts": "2026-12-30T09:51:27.974Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
   }
 ]
