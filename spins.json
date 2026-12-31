@@ -1,5 +1,26 @@
 [
   {
+    "id": "3b9539e0-9511-74f5-f17e-b2abec7cd20f",
+    "ts": "2026-12-31T18:12:34.399Z",
+    "ch": "attitudefranco",
+    "artists": "Saints Martyrs",
+    "title": "Enfants de choeur (feat. Margaret Tracteur)"
+  },
+  {
+    "id": "76ba0bc9-2414-51aa-f671-5906cdb3a222",
+    "ts": "2026-12-31T18:12:13.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Rau_Ze",
+    "title": "La dérive"
+  },
+  {
+    "id": "4553624e-beb1-ea37-6a6b-8feca91d1fb7",
+    "ts": "2026-12-31T18:10:24.927Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Charge a bloc"
+  },
+  {
     "id": "31a9142e-f514-7e08-e03e-18638daa4856",
     "ts": "2026-12-31T18:09:05.808Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00 & lb66",
     "title": "Le love c'est ce que je chase"
-  },
-  {
-    "id": "27e82c96-bfe6-a725-3f03-5d3d581b9400",
-    "ts": "2026-12-30T23:19:33.248Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
-  },
-  {
-    "id": "d1663c9a-2bc1-a303-6821-f74bd38114fb",
-    "ts": "2026-12-30T23:17:55.245Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tirez Pas Sur L'Ambulance"
-  },
-  {
-    "id": "da05d68b-bec3-a5f8-a4f7-aee3b324bfdc",
-    "ts": "2026-12-30T23:17:34.730Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
   }
 ]
