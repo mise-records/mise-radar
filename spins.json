@@ -1,5 +1,26 @@
 [
   {
+    "id": "d3ac3b6d-35c5-f144-b045-fee7796c8ceb",
+    "ts": "2026-12-31T06:18:22.126Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "66309656-c328-27c3-c282-7b5e285a8067",
+    "ts": "2026-12-31T06:16:38.212Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "c359d846-f324-c8e5-d01a-3e19ea183b6d",
+    "ts": "2026-12-31T06:16:28.806Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Le Cortège des Fugitives"
+  },
+  {
     "id": "8e5c6cc3-795b-e3f1-141c-8091d35d16b5",
     "ts": "2026-12-31T06:14:16.636Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Manon Lisa",
     "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "e42a4cd2-8f65-9790-412f-780a74d40e3f",
-    "ts": "2026-12-30T11:23:14.794Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
-  },
-  {
-    "id": "277e44d6-7860-7ad7-e643-119089113d26",
-    "ts": "2026-12-30T11:22:26.172Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Des fleurs pour Salinger (1990)"
-  },
-  {
-    "id": "95d569a0-c2c6-ac53-d75f-3a86651d2843",
-    "ts": "2026-12-30T11:20:44.525Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
   }
 ]
