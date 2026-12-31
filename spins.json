@@ -1,5 +1,40 @@
 [
   {
+    "id": "d56e661a-e47a-2841-e11e-54f160632e5d",
+    "ts": "2026-12-31T03:18:38.273Z",
+    "ch": "influencefranco",
+    "artists": "ZorroSlice",
+    "title": "GO!"
+  },
+  {
+    "id": "9e11f3aa-11c4-4b02-b1ab-9c907a1884fd",
+    "ts": "2026-12-31T03:16:37.644Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
+    "id": "a75fe107-a1fd-47d5-e1cf-6d759d5f62b5",
+    "ts": "2026-12-31T03:16:04.687Z",
+    "ch": "influencefranco",
+    "artists": "SINZA",
+    "title": "Mon bébé"
+  },
+  {
+    "id": "e0215de6-2805-6671-458e-73a9e0a52250",
+    "ts": "2026-12-31T03:15:43.051Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Le temps de m'y faire (1996)"
+  },
+  {
+    "id": "8d420766-daa2-4eca-a009-623d1126ea85",
+    "ts": "2026-12-31T03:14:27.501Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "8e92a6f2-90cf-8128-22ca-ea54827e2e4e",
     "ts": "2026-12-31T03:12:33.753Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Arpin Lépine",
     "title": "Chance"
-  },
-  {
-    "id": "02043465-ddea-f7eb-c307-3b8f6cde77aa",
-    "ts": "2026-12-30T08:14:21.015Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Marche seul (1990)"
-  },
-  {
-    "id": "142f7474-9214-761e-2463-d259abb22f4d",
-    "ts": "2026-12-30T08:13:39.410Z",
-    "ch": "lestubesfranco",
-    "artists": "Zaz",
-    "title": "De couleurs vives"
-  },
-  {
-    "id": "f03cdddd-e412-23fe-4cb1-03ac0f91bb8b",
-    "ts": "2026-12-30T08:11:53.192Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
-  },
-  {
-    "id": "33edb02e-4896-7205-68ef-dfe0341f3e56",
-    "ts": "2026-12-30T08:11:20.559Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "e81fcd6f-8a57-e733-05c1-d177122596da",
-    "ts": "2026-12-30T08:09:49.219Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
