@@ -1,5 +1,47 @@
 [
   {
+    "id": "ea3ea33f-c9d2-9247-5801-1e2a4005150d",
+    "ts": "2026-12-31T19:34:18.260Z",
+    "ch": "attitudefranco",
+    "artists": "LNH",
+    "title": "MTL @ TBL"
+  },
+  {
+    "id": "d35b1812-e21c-4502-7689-fdfc22f353bb",
+    "ts": "2026-12-31T19:33:51.117Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "a9545f4d-cec8-5556-3919-2126f91f1627",
+    "ts": "2026-12-31T19:32:31.606Z",
+    "ch": "attitudefranco",
+    "artists": "mirani coelho",
+    "title": "mon ami"
+  },
+  {
+    "id": "c57b40c3-128c-3f36-b40e-bb2a2fba3059",
+    "ts": "2026-12-31T19:30:28.073Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "Mes Revolutions (2009)"
+  },
+  {
+    "id": "d406b9f1-9a88-7e3d-399a-d55fbf1ee256",
+    "ts": "2026-12-31T19:30:06.259Z",
+    "ch": "influencefranco",
+    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
+    "title": "Crepusculia"
+  },
+  {
+    "id": "61611040-1ec4-2231-4e9c-c1319b029e41",
+    "ts": "2026-12-31T19:28:56.845Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "e61b06e3-b1c5-954f-4571-e32f0f564ab3",
     "ts": "2026-12-31T19:27:39.907Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Sous-sol"
-  },
-  {
-    "id": "793072c0-9604-6d99-c17a-451c9045b3d8",
-    "ts": "2026-12-31T00:36:10.317Z",
-    "ch": "influencefranco",
-    "artists": "Mitsou",
-    "title": "C'EST CHAUD (+HOT)"
-  },
-  {
-    "id": "d9c579ae-38c3-82e8-61a2-38bf278685e7",
-    "ts": "2026-12-31T00:35:00.569Z",
-    "ch": "attitudefranco",
-    "artists": "BAAB",
-    "title": "Cherche-moi"
-  },
-  {
-    "id": "52bdd9fc-88e2-8f66-8af3-f2c322657e82",
-    "ts": "2026-12-31T00:34:01.155Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "1ba0c63c-7967-f5dd-d316-c810d2cdab35",
-    "ts": "2026-12-31T00:33:37.049Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Recommence"
-  },
-  {
-    "id": "ce8fe109-d413-6fbc-8d05-5f757b425270",
-    "ts": "2026-12-31T00:31:16.107Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Cool Surf Bop"
-  },
-  {
-    "id": "803eb1e1-9237-8ddf-cf90-3bc391224d7a",
-    "ts": "2026-12-31T00:30:32.635Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
   }
 ]
