@@ -1,5 +1,54 @@
 [
   {
+    "id": "fc4bf462-25d8-acb2-baad-6d8877af0743",
+    "ts": "2026-12-31T08:35:34.126Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "Noir Eden"
+  },
+  {
+    "id": "746e70ab-7144-1ab4-a0ed-79faab85c042",
+    "ts": "2026-12-31T08:34:54.441Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "ad7f9d15-d18e-69c3-ebc0-e20c4f9c1318",
+    "ts": "2026-12-31T08:34:49.230Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "0014ef43-51b6-5af1-423e-e7c45fb0d406",
+    "ts": "2026-12-31T08:32:46.857Z",
+    "ch": "attitudefranco",
+    "artists": "Lou-Adriane Cassidy",
+    "title": "On n'arrête pas"
+  },
+  {
+    "id": "8203d774-7897-43be-1bea-26efd472aeb3",
+    "ts": "2026-12-31T08:31:44.735Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "966e17c1-7cee-6033-7894-fc98f5fa504b",
+    "ts": "2026-12-31T08:31:43.505Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "9a7e99c5-4cb4-32d5-ab1a-78eaa3dc3336",
+    "ts": "2026-12-31T08:30:25.319Z",
+    "ch": "attitudefranco",
+    "artists": "Olivier Bergeron & Rick Pagano",
+    "title": "Avant de partir"
+  },
+  {
     "id": "b35b7171-1739-4876-dc08-965f4677c1e7",
     "ts": "2026-12-31T08:29:09.418Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Okoume",
     "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "ab2d4ac6-f373-ceb9-5b45-3f7f6136dce8",
-    "ts": "2026-12-30T13:42:24.287Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "5308cc22-59d2-c66d-6111-cbc633652402",
-    "ts": "2026-12-30T13:39:29.992Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "m'enfuir d'ici"
-  },
-  {
-    "id": "5f4dba51-2b2b-8a4d-60f8-1e8476c26381",
-    "ts": "2026-12-30T13:39:07.474Z",
-    "ch": "influencefranco",
-    "artists": "Mario McFly",
-    "title": "Sans retour"
-  },
-  {
-    "id": "53426cb3-4bbc-2d09-1a7d-bcc6912e8683",
-    "ts": "2026-12-30T13:38:42.158Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "2780a316-9239-9890-5b47-e55ee3b0bf5f",
-    "ts": "2026-12-30T13:36:33.786Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Brunet",
-    "title": "J'fais d'mon mieux"
-  },
-  {
-    "id": "0a3c8729-1de7-32f4-a6fd-bed105f08fbf",
-    "ts": "2026-12-30T13:35:57.599Z",
-    "ch": "attitudefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "8ffc7445-0da7-18cb-68a3-364f0ce54235",
-    "ts": "2026-12-30T13:35:19.935Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Marie tu pleures (2010)"
   }
 ]
