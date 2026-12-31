@@ -1,5 +1,26 @@
 [
   {
+    "id": "b08fee71-6eae-aecf-bceb-2341266d38bd",
+    "ts": "2026-12-31T14:27:56.021Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
+    "id": "7c1d3903-f33d-7502-d8ba-5111f620c6f3",
+    "ts": "2026-12-31T14:27:28.664Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "a925e0ed-f73d-549c-557d-41f0145b1667",
+    "ts": "2026-12-31T14:26:05.332Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier",
+    "title": "En manque de toi (1995)"
+  },
+  {
     "id": "94f71ebd-24b3-abaf-6059-07c8ecfa5f42",
     "ts": "2026-12-31T14:24:27.234Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "La ballade des caisses de 24 (1981)"
-  },
-  {
-    "id": "b29a3633-94f4-07a1-18b7-9be47608cc5f",
-    "ts": "2026-12-30T19:31:49.374Z",
-    "ch": "attitudefranco",
-    "artists": "Valence",
-    "title": "Tu choisis comment tu aimes"
-  },
-  {
-    "id": "f14f2e92-ff56-e735-b562-e4477437a166",
-    "ts": "2026-12-30T19:30:50.401Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "26ece414-6b49-5527-3579-82a6537e7bfb",
-    "ts": "2026-12-30T19:28:29.101Z",
-    "ch": "attitudefranco",
-    "artists": "Météo",
-    "title": "Ta Langue Au Chat"
   }
 ]
