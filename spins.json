@@ -1,5 +1,47 @@
 [
   {
+    "id": "42f72aab-4cba-3788-d492-904db3fc82b7",
+    "ts": "2026-12-31T00:25:10.197Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
+    "id": "20f371da-0f16-9a99-505a-d6069ca1f805",
+    "ts": "2026-12-31T00:25:05.843Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Kalash",
+    "title": "Alpha"
+  },
+  {
+    "id": "7f5d8ed3-6bbe-116d-1916-a5c7acaa92d7",
+    "ts": "2026-12-31T00:22:19.670Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "c490c8c2-75de-86a5-fe86-993bbcbe23ea",
+    "ts": "2026-12-31T00:21:59.637Z",
+    "ch": "influencefranco",
+    "artists": "Muhoza & Carson",
+    "title": "Take the time"
+  },
+  {
+    "id": "dc1a2a5a-59e5-9fbf-e6b6-7c219bcf3b92",
+    "ts": "2026-12-31T00:21:26.436Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
+    "id": "b331bd59-f9cd-8f27-b7d8-62999d9fd67e",
+    "ts": "2026-12-31T00:19:37.815Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
     "id": "f56bd6f1-9cd7-02ba-2232-82939b8c7ab1",
     "ts": "2026-12-31T00:17:52.203Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "28d512f5-b71f-4b30-455b-374ee8088de9",
-    "ts": "2026-12-30T05:24:38.428Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Un peu plus fort (2010)"
-  },
-  {
-    "id": "925a4aef-d7c5-549e-a1a6-e33b15d7a0bf",
-    "ts": "2026-12-30T05:23:20.573Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Partout"
-  },
-  {
-    "id": "9d3c072b-3324-d962-b829-f6136f41e498",
-    "ts": "2026-12-30T05:21:52.843Z",
-    "ch": "attitudefranco",
-    "artists": "Obey The Brave",
-    "title": "Calme le jeu"
-  },
-  {
-    "id": "f9b8b4ab-97e3-dbe8-e4c4-9f6b6ed92b07",
-    "ts": "2026-12-30T05:20:44.424Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Mon Joe (1978)"
-  },
-  {
-    "id": "a9de8476-6c49-6cc4-2598-bc3f04885094",
-    "ts": "2026-12-30T05:20:07.994Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "0dbd0bb5-f816-51eb-4979-ed369b9982a3",
-    "ts": "2026-12-30T05:17:24.063Z",
-    "ch": "attitudefranco",
-    "artists": "Messe",
-    "title": "Gaz"
   }
 ]
