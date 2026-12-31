@@ -1,5 +1,47 @@
 [
   {
+    "id": "31a9142e-f514-7e08-e03e-18638daa4856",
+    "ts": "2026-12-31T18:09:05.808Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
+    "id": "b53cd8b6-810f-a6ae-d6e9-db96612b83cd",
+    "ts": "2026-12-31T18:08:39.939Z",
+    "ch": "attitudefranco",
+    "artists": "Anis",
+    "title": "Tour Eiffel"
+  },
+  {
+    "id": "1e037c8f-bea5-947a-f024-29c3b499d226",
+    "ts": "2026-12-31T18:07:49.696Z",
+    "ch": "influencefranco",
+    "artists": "M!ND",
+    "title": "À Moi (feat. Lostboy Carlos)"
+  },
+  {
+    "id": "45ec2abd-37df-4d6d-ab72-62faf53bc02a",
+    "ts": "2026-12-31T18:05:54.859Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
+    "id": "32a61c88-4841-f4c9-7728-238c58776803",
+    "ts": "2026-12-31T18:05:09.756Z",
+    "ch": "attitudefranco",
+    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
+    "title": "Film d'amour"
+  },
+  {
+    "id": "98ce6c3c-3c8b-7264-120f-3cf480225b11",
+    "ts": "2026-12-31T18:04:28.687Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Tu t’en iras"
+  },
+  {
     "id": "7074b0d8-ff6a-386e-7ef1-69f6156669a9",
     "ts": "2026-12-31T18:02:31.288Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Thais",
     "title": "Arrete de danser"
-  },
-  {
-    "id": "856589a1-cd18-de09-105e-e13d962d7a94",
-    "ts": "2026-12-30T23:16:50.991Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "69d97a31-21b2-82be-46c9-4218fcd06fd8",
-    "ts": "2026-12-30T23:14:20.036Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "J'fonce (Feat. Shreez)"
-  },
-  {
-    "id": "04ec1c09-bd2f-0a27-e6a2-b748b9c9f23a",
-    "ts": "2026-12-30T23:13:32.238Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "5529995b-f6d1-c893-6262-947055c80a4b",
-    "ts": "2026-12-30T23:12:33.252Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "10336725-b434-0c1f-8502-5b982498bb3a",
-    "ts": "2026-12-30T23:11:55.298Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "0d3644a0-0119-c0ae-b865-3f0b666f279e",
-    "ts": "2026-12-30T23:10:06.916Z",
-    "ch": "attitudefranco",
-    "artists": "P'tit Belliveau",
-    "title": "C'est fine"
   }
 ]
