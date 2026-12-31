@@ -1,5 +1,33 @@
 [
   {
+    "id": "563405a3-d59d-c8fa-5ab0-b6cf148b044f",
+    "ts": "2026-12-31T06:28:50.115Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "Introspection"
+  },
+  {
+    "id": "b242c088-4c6a-56ee-33b7-2410d0b2e1cb",
+    "ts": "2026-12-31T06:26:49.557Z",
+    "ch": "attitudefranco",
+    "artists": "Rose Fargo",
+    "title": "Willy Wonka"
+  },
+  {
+    "id": "7a5010d9-b9d8-b0e3-2aff-dd7de0b63c08",
+    "ts": "2026-12-31T06:26:08.909Z",
+    "ch": "lestubesfranco",
+    "artists": "Caiman Fu",
+    "title": "Fou (2012)"
+  },
+  {
+    "id": "29539760-e0a8-f21f-5d48-866373bb9b7b",
+    "ts": "2026-12-31T06:25:54.945Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
     "id": "e947feb5-8677-1905-73fb-6836e75a890d",
     "ts": "2026-12-31T06:23:13.593Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Dominique Fils-Aime",
     "title": "Ensorcelee"
-  },
-  {
-    "id": "c5ff98e8-f02f-0a68-78ba-a3689e31535f",
-    "ts": "2026-12-30T11:32:46.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "f6f753fe-e72f-4f24-c14b-e9af32bc8a68",
-    "ts": "2026-12-30T11:31:55.141Z",
-    "ch": "influencefranco",
-    "artists": "Gino Deca",
-    "title": "Ranceuse"
-  },
-  {
-    "id": "dd7e1491-7447-8253-db5d-67b14237284f",
-    "ts": "2026-12-30T11:30:07.083Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "2227a5e2-2c9d-743c-cbe5-1393546a9a73",
-    "ts": "2026-12-30T11:29:38.058Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
   }
 ]
