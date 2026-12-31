@@ -1,5 +1,33 @@
 [
   {
+    "id": "9ca15103-ad3d-1925-1c23-8d8ddd3aa403",
+    "ts": "2026-12-31T13:38:48.437Z",
+    "ch": "influencefranco",
+    "artists": "Sunny",
+    "title": "Te Quiero"
+  },
+  {
+    "id": "40e6114c-0c79-3836-639c-02bc7016ba68",
+    "ts": "2026-12-31T13:37:24.317Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "dc75bd1e-3b51-2190-20ff-887a08f84700",
+    "ts": "2026-12-31T13:36:29.828Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Lou",
+    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
+  },
+  {
+    "id": "499f85ed-5ba5-cc83-bb62-82a2d6ca98fa",
+    "ts": "2026-12-31T13:36:02.350Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
     "id": "05f74341-5e5e-5e4a-439c-2fd99988238e",
     "ts": "2026-12-31T13:32:36.229Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Ici-bas"
-  },
-  {
-    "id": "fb183510-0b00-b020-6e6b-de6093a40cae",
-    "ts": "2026-12-30T18:43:35.972Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "2a175504-c1ac-b339-ee0f-0de9606ccc71",
-    "ts": "2026-12-30T18:41:49.779Z",
-    "ch": "attitudefranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "828b7424-b9a6-f290-314b-045c265a3832",
-    "ts": "2026-12-30T18:41:40.692Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "Sur Le Plancher"
-  },
-  {
-    "id": "22a35328-e208-2590-01e7-51cd9460f97f",
-    "ts": "2026-12-30T18:40:23.809Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Je cours après Marie (2014)"
   }
 ]
