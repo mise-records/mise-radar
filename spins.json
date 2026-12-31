@@ -1,5 +1,47 @@
 [
   {
+    "id": "1ca168b8-3b23-ff5f-5e5c-36790a31e717",
+    "ts": "2026-12-31T18:54:09.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "ab92ac6e-cd41-a248-274c-0370b89c8932",
+    "ts": "2026-12-31T18:54:00.766Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Double vie (1985)"
+  },
+  {
+    "id": "0e4c97d8-63e7-dd27-6412-d6596ee2ff6b",
+    "ts": "2026-12-31T18:53:43.281Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Petites joies"
+  },
+  {
+    "id": "a1ae4786-2929-58d9-2916-461aa7eae731",
+    "ts": "2026-12-31T18:51:22.938Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "2b1ac2f5-135b-c840-e152-8e4e74035eaf",
+    "ts": "2026-12-31T18:51:03.100Z",
+    "ch": "attitudefranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Les Joailliers"
+  },
+  {
+    "id": "f764689a-0df0-c5ed-4e41-52b1d0ef1178",
+    "ts": "2026-12-31T18:50:49.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Breastfeeders",
+    "title": "Betty-Lou (2009)"
+  },
+  {
     "id": "10210318-5431-9e3d-7044-867dc85de7fc",
     "ts": "2026-12-31T18:48:42.636Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "DeFoy",
     "title": "Je m'en fous"
-  },
-  {
-    "id": "9378ac56-61c1-f993-07e2-b8539946d1b7",
-    "ts": "2026-12-31T00:01:19.434Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "La Couleur Du Temps"
-  },
-  {
-    "id": "ea206070-c506-f209-63d3-a66a36f1dd6f",
-    "ts": "2026-12-30T23:58:59.097Z",
-    "ch": "lestubesfranco",
-    "artists": "Daran Et Les Chaises",
-    "title": "Dormir dehors (1994)"
-  },
-  {
-    "id": "7a566a90-3e25-917e-7f99-b1943ebb86b2",
-    "ts": "2026-12-30T23:58:17.327Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "9d4e7643-83f8-71c2-99fa-d60dfc9f6741",
-    "ts": "2026-12-30T23:56:38.057Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Banlieue (2000)"
-  },
-  {
-    "id": "7ee18454-54d6-3f49-64cc-d198b1cc5d45",
-    "ts": "2026-12-30T23:55:38.980Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Dion",
-    "title": "Sous le soleil"
-  },
-  {
-    "id": "763525e3-420c-3838-ca27-d4bdbadcfcfb",
-    "ts": "2026-12-30T23:55:08.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
   }
 ]
