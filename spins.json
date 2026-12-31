@@ -1,5 +1,33 @@
 [
   {
+    "id": "8800a6ba-6ecf-984b-8f91-bce22749f625",
+    "ts": "2026-12-31T04:13:34.787Z",
+    "ch": "influencefranco",
+    "artists": "Litige",
+    "title": "Tu dates"
+  },
+  {
+    "id": "2b81ef2c-eafa-0c88-7caf-79ffa00d6100",
+    "ts": "2026-12-31T04:12:05.883Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Marilyn & John (1988)"
+  },
+  {
+    "id": "6c56d86b-bae8-66b9-a95f-79cb90059bdb",
+    "ts": "2026-12-31T04:11:05.013Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "La Malinche (2015)"
+  },
+  {
+    "id": "f4bd6c68-cebd-3cf0-6134-b5cd60716845",
+    "ts": "2026-12-31T04:10:54.531Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Souvenir"
+  },
+  {
     "id": "8ad91200-1191-71fe-1c31-c4613b0efa06",
     "ts": "2026-12-31T04:09:47.534Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mia Kelly",
     "title": "Rideau tombe"
-  },
-  {
-    "id": "946efdb1-f124-91fb-1f5a-e61195a8f8a7",
-    "ts": "2026-12-30T09:15:09.415Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "3171f068-3e62-b45e-9e7c-3b963c847671",
-    "ts": "2026-12-30T09:13:56.192Z",
-    "ch": "attitudefranco",
-    "artists": "Manu Chao",
-    "title": "Je ne t'aime plus (1998)"
-  },
-  {
-    "id": "120ae24e-8a9f-12fd-f976-ff8b29fa9d82",
-    "ts": "2026-12-30T09:12:26.699Z",
-    "ch": "influencefranco",
-    "artists": "Alexe",
-    "title": "Je ne te quitte pas"
-  },
-  {
-    "id": "c35185a9-86d0-5f7a-9931-8df1a6eecdb2",
-    "ts": "2026-12-30T09:11:55.777Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
   }
 ]
