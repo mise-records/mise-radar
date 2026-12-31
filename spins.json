@@ -1,5 +1,19 @@
 [
   {
+    "id": "6879f14d-6d7f-3292-d645-dbb52bbaa421",
+    "ts": "2026-12-31T13:07:14.865Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "39805ec5-bf6f-c232-9d86-4d70b821bc4b",
+    "ts": "2026-12-31T13:07:10.634Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tirez Pas Sur L'Ambulance"
+  },
+  {
     "id": "5654f728-e634-77a9-e828-7444da55136d",
     "ts": "2026-12-31T13:04:39.796Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grand Eugène",
     "title": "Cimetière"
-  },
-  {
-    "id": "c01d01ab-73fe-ee0f-b363-90d1be95f305",
-    "ts": "2026-12-30T18:12:38.615Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Fiori",
-    "title": "Le monde est virtuel"
-  },
-  {
-    "id": "c8e9ae7d-2d43-769b-393d-401471bd7f2f",
-    "ts": "2026-12-30T18:12:26.127Z",
-    "ch": "influencefranco",
-    "artists": "Mélodie-Jade & MikeZup",
-    "title": "t'attends quoi?"
   }
 ]
