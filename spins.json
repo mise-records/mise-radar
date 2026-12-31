@@ -1,5 +1,40 @@
 [
   {
+    "id": "3cbfe92a-933f-1eef-429f-889496d9e402",
+    "ts": "2026-12-31T07:25:15.200Z",
+    "ch": "attitudefranco",
+    "artists": "Renaud",
+    "title": "Je suis une bande de jeunes"
+  },
+  {
+    "id": "a0143e76-13a6-490e-4a10-a7945a555baf",
+    "ts": "2026-12-31T07:24:20.438Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "3c8688e5-62b2-d822-5ee1-b752531a7b1a",
+    "ts": "2026-12-31T07:22:59.261Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "071dcc2c-5573-cd69-1615-0bc0a722a3d1",
+    "ts": "2026-12-31T07:21:48.505Z",
+    "ch": "influencefranco",
+    "artists": "Amel Bent x Benny Adam",
+    "title": "Lossa"
+  },
+  {
+    "id": "85a95b88-af72-3b6d-091e-8e71d4b9d253",
+    "ts": "2026-12-31T07:21:24.534Z",
+    "ch": "attitudefranco",
+    "artists": "Basia Bulat",
+    "title": "Baby (Version francaise)"
+  },
+  {
     "id": "fa3ec7f7-2533-ee63-c85c-8f5143b35a4e",
     "ts": "2026-12-31T07:18:25.867Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dominique Fils-Aime",
     "title": "Moi je taime"
-  },
-  {
-    "id": "35e7fcb2-6110-df3b-3b98-275c85cbb655",
-    "ts": "2026-12-30T12:26:59.688Z",
-    "ch": "lestubesfranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "b20f0e25-8eaa-781f-07ce-2222fdd9f9cd",
-    "ts": "2026-12-30T12:26:17.679Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "e8c6e924-ebed-1483-946a-54f649afac4a",
-    "ts": "2026-12-30T12:26:04.364Z",
-    "ch": "attitudefranco",
-    "artists": "Celine Dion",
-    "title": "On ne change pas (1998)"
-  },
-  {
-    "id": "8e89de19-4c58-862f-cad5-935ebdc3150f",
-    "ts": "2026-12-30T12:24:10.561Z",
-    "ch": "attitudefranco",
-    "artists": "Cintho",
-    "title": "Aie Aie Aie"
-  },
-  {
-    "id": "31307288-2db0-1272-fde5-4106d1a4c65d",
-    "ts": "2026-12-30T12:23:55.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
   }
 ]
