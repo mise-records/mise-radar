@@ -1,5 +1,40 @@
 [
   {
+    "id": "c560be1f-d943-d734-ccb0-b351dced28cc",
+    "ts": "2026-12-31T11:24:25.469Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "b9965cfc-2c25-a1c7-d783-952f9154ae8d",
+    "ts": "2026-12-31T11:23:41.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
+    "id": "0e14e14c-60d4-4028-5f75-72d9c3d0e49b",
+    "ts": "2026-12-31T11:22:52.850Z",
+    "ch": "attitudefranco",
+    "artists": "La Fonte",
+    "title": "Laissez-moi dormir"
+  },
+  {
+    "id": "c828e8b8-c699-f682-2b62-57cd6497a311",
+    "ts": "2026-12-31T11:21:25.088Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Juster",
+    "title": "Vive les roses (1974)"
+  },
+  {
+    "id": "c5e0c183-42ca-5384-5ddf-b2a39d7207d5",
+    "ts": "2026-12-31T11:20:42.438Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
     "id": "4ae80843-1346-1f1b-9da4-1b3e26d4e9c0",
     "ts": "2026-12-31T11:20:05.828Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gabriel Desjardins & Ariane Roy",
     "title": "Champagne rubis"
-  },
-  {
-    "id": "72b3d8ad-1f26-5f76-8602-0b5496547557",
-    "ts": "2026-12-30T16:34:24.007Z",
-    "ch": "influencefranco",
-    "artists": "Olivia Stone",
-    "title": "Isabelle"
-  },
-  {
-    "id": "22f0919a-e8b2-3780-20c7-a332f54b8bab",
-    "ts": "2026-12-30T16:31:45.085Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "4b205c05-e883-6d7a-679e-d45bf6310752",
-    "ts": "2026-12-30T16:31:40.520Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "42717783-1a31-6d93-2c69-c4f2e930b8bd",
-    "ts": "2026-12-30T16:30:04.824Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Ordinaire (1970)"
-  },
-  {
-    "id": "d4d855db-0150-2286-c579-328fc8a25cc7",
-    "ts": "2026-12-30T16:29:23.213Z",
-    "ch": "influencefranco",
-    "artists": "Laf",
-    "title": "June"
   }
 ]
