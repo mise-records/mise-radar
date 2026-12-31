@@ -1,5 +1,47 @@
 [
   {
+    "id": "1be07917-673c-aedc-a5f7-9adcf8b83915",
+    "ts": "2026-12-31T16:18:20.616Z",
+    "ch": "influencefranco",
+    "artists": "Mantisse",
+    "title": "Rouge Cardinal"
+  },
+  {
+    "id": "85d2f603-2c05-5427-d96d-6589455e6580",
+    "ts": "2026-12-31T16:18:07.582Z",
+    "ch": "attitudefranco",
+    "artists": "Orlanda",
+    "title": "La meme"
+  },
+  {
+    "id": "8c14c12e-ff5d-de04-c3be-46baee4c464f",
+    "ts": "2026-12-31T16:17:44.821Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "31b821aa-7bb3-69f2-6cbd-0757f001427f",
+    "ts": "2026-12-31T16:16:00.010Z",
+    "ch": "influencefranco",
+    "artists": "Rowjay",
+    "title": "Kung Fu Margiela 2"
+  },
+  {
+    "id": "722682c9-2af7-db27-6f5a-a19c678539eb",
+    "ts": "2026-12-31T16:15:29.885Z",
+    "ch": "attitudefranco",
+    "artists": "Max D Tremblay",
+    "title": "St-Misanthrope"
+  },
+  {
+    "id": "67d45243-b34f-e5b8-1018-a7e9698ae274",
+    "ts": "2026-12-31T16:14:42.677Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "Mecaniques generales (2014)"
+  },
+  {
     "id": "4c3ab8cb-8ba6-7b4a-f4fc-9fe2aedfb0c4",
     "ts": "2026-12-31T16:12:37.537Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EL",
     "title": "Fais semblant"
-  },
-  {
-    "id": "571b4a98-e446-d8f6-2aae-e66fb24ff66d",
-    "ts": "2026-12-30T21:24:24.303Z",
-    "ch": "attitudefranco",
-    "artists": "Signee florence",
-    "title": "Donne-moi"
-  },
-  {
-    "id": "26225124-9237-0faa-7d35-49bab4858ea1",
-    "ts": "2026-12-30T21:23:41.814Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "f2f139fa-c5ef-ac69-8ea8-c9ae930a9a3a",
-    "ts": "2026-12-30T21:22:51.675Z",
-    "ch": "influencefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "aa275256-8c46-37a0-669f-c36c0932cdf3",
-    "ts": "2026-12-30T21:20:07.253Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Seulement qu'une aventure (1985)"
-  },
-  {
-    "id": "92901fc5-3d1b-3dc8-6dba-1bbb37473007",
-    "ts": "2026-12-30T21:19:33.130Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "d5040213-5f0f-1fad-2e8b-a99d51b36c13",
-    "ts": "2026-12-30T21:19:21.602Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
   }
 ]
