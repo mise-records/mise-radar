@@ -1,5 +1,47 @@
 [
   {
+    "id": "c1ce0b88-2fca-8e96-c462-13f4d0cd7ca6",
+    "ts": "2026-12-31T17:09:40.709Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "5b8fb606-ec07-9c79-283e-6dd034b189d5",
+    "ts": "2026-12-31T17:08:44.227Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Le repondeur (1998)"
+  },
+  {
+    "id": "fdb859a7-fdb0-dc47-4b62-3df18de06196",
+    "ts": "2026-12-31T17:07:36.632Z",
+    "ch": "influencefranco",
+    "artists": "Kathleen",
+    "title": "Ca va bien! (1993)"
+  },
+  {
+    "id": "2f0df663-cbc2-63bc-d8c3-132c74812cdf",
+    "ts": "2026-12-31T17:06:25.927Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Faut que tu dises wow!"
+  },
+  {
+    "id": "c9f82eea-3ef6-0bfb-8e48-983e8bc174bb",
+    "ts": "2026-12-31T17:05:02.464Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "b294ebde-b47d-3260-e77b-417d742ba527",
+    "ts": "2026-12-31T17:04:07.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Seul (2000)"
+  },
+  {
     "id": "b0515bd1-14d0-9a52-4874-7fa9845fbc05",
     "ts": "2026-12-31T17:03:14.791Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Maxou (1988)"
-  },
-  {
-    "id": "7e0e92ba-1db2-6e80-2416-aacadbf29175",
-    "ts": "2026-12-30T22:17:37.990Z",
-    "ch": "influencefranco",
-    "artists": "Ced Auger X Tel Kel",
-    "title": "Tout est d'ma faute"
-  },
-  {
-    "id": "6f2ac3eb-eead-c327-f74f-6f2f425efa46",
-    "ts": "2026-12-30T22:16:03.730Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Helie",
-    "title": "Mes sympathies"
-  },
-  {
-    "id": "b7cd49ed-d49c-e5ea-2ad8-55ac24fb5157",
-    "ts": "2026-12-30T22:15:50.439Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "L'ours (2007)"
-  },
-  {
-    "id": "26403243-bc6d-0761-1066-f925167bd78b",
-    "ts": "2026-12-30T22:13:06.993Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Runnin'"
-  },
-  {
-    "id": "63c6765a-04cd-533e-d692-ec4e8c944242",
-    "ts": "2026-12-30T22:12:49.346Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Lili"
-  },
-  {
-    "id": "95a3cbd9-39a7-13b6-7786-84b6a9812f5c",
-    "ts": "2026-12-30T22:11:24.584Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "L'Amerique pleure (2019)"
   }
 ]
