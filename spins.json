@@ -1,5 +1,47 @@
 [
   {
+    "id": "111eeba7-35a7-1e11-a2ea-0b4b4b6dee5c",
+    "ts": "2026-12-31T17:38:53.716Z",
+    "ch": "attitudefranco",
+    "artists": "Rosemarie Gauthier, Kourage",
+    "title": "Chambre Noire"
+  },
+  {
+    "id": "02afac64-bd66-de82-8205-1d5bf98e245b",
+    "ts": "2026-12-31T17:38:18.364Z",
+    "ch": "influencefranco",
+    "artists": "Mike Clay",
+    "title": "Tutto Passa"
+  },
+  {
+    "id": "3761f79d-9839-f267-74e3-bfa7e6d942b2",
+    "ts": "2026-12-31T17:37:58.820Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "9fbf9e7e-2044-59e0-63c0-e319251ab992",
+    "ts": "2026-12-31T17:36:03.119Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Tu m'connais trop bien"
+  },
+  {
+    "id": "ada9b4ef-8621-9393-97ff-c58ed3f490e8",
+    "ts": "2026-12-31T17:35:48.956Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "1431b00f-48c1-7a20-756b-8b4fe00cc40d",
+    "ts": "2026-12-31T17:34:36.607Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Marie tu pleures (2010)"
+  },
+  {
     "id": "a906ec73-8a1b-33a0-59f5-80b60d51ab06",
     "ts": "2026-12-31T17:32:52.006Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Luc De Larochelliere",
     "title": "Cash City (1990)"
-  },
-  {
-    "id": "a930d96d-df32-bd88-1ef0-553f1769051a",
-    "ts": "2026-12-30T22:46:40.945Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
-  },
-  {
-    "id": "9ac32a3f-5332-5c6a-5fac-c4b0c1a9f5fd",
-    "ts": "2026-12-30T22:45:21.224Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "b6aed260-80a7-a649-6299-6002c2904ba6",
-    "ts": "2026-12-30T22:43:30.970Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
-  },
-  {
-    "id": "0348a0db-3049-31b5-afa3-bd8c27722bce",
-    "ts": "2026-12-30T22:42:36.959Z",
-    "ch": "attitudefranco",
-    "artists": "I.R.A.",
-    "title": "Vanite (feat. Maky Lavender)"
-  },
-  {
-    "id": "ac050598-b4cd-df87-81f9-b5ecc7315856",
-    "ts": "2026-12-30T22:42:28.729Z",
-    "ch": "lestubesfranco",
-    "artists": "Plastic Bertrand",
-    "title": "Ca plane pour moi (1977)"
-  },
-  {
-    "id": "eb89c1eb-6044-8c16-0241-c172a6e2bd21",
-    "ts": "2026-12-30T22:39:47.834Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-pierre Arthur",
-    "title": "Miroir (feat. Mantisse)"
   }
 ]
