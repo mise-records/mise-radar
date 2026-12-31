@@ -1,5 +1,33 @@
 [
   {
+    "id": "2345324c-a874-69b1-4029-c931980ea68c",
+    "ts": "2026-12-31T00:29:07.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "731ec015-85ec-31fd-48b4-7b57f37954e2",
+    "ts": "2026-12-31T00:27:50.333Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "35226e13-c780-ff5c-918b-4bde4032d0a1",
+    "ts": "2026-12-31T00:27:49.679Z",
+    "ch": "influencefranco",
+    "artists": "Gen1us, Souldia",
+    "title": "No Cap"
+  },
+  {
+    "id": "1b994adf-d846-eb33-b46f-800784bc3bc9",
+    "ts": "2026-12-31T00:25:55.474Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerard Lenorman",
+    "title": "Michele (1976)"
+  },
+  {
     "id": "42f72aab-4cba-3788-d492-904db3fc82b7",
     "ts": "2026-12-31T00:25:10.197Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Galaxie",
     "title": "Phenomenal"
-  },
-  {
-    "id": "25a9699f-b4db-7288-d757-93098aa9a98b",
-    "ts": "2026-12-30T05:28:17.686Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Mistral Gagnant (1985)"
-  },
-  {
-    "id": "82e7c33b-91f1-4fec-07aa-94ffd0d2a406",
-    "ts": "2026-12-30T05:27:30.275Z",
-    "ch": "attitudefranco",
-    "artists": "Enfants Sauvages",
-    "title": "Teleroman Banlieue"
-  },
-  {
-    "id": "d6408cd2-d0a5-341b-1119-6b87fc6b96fd",
-    "ts": "2026-12-30T05:26:16.052Z",
-    "ch": "influencefranco",
-    "artists": "Shreez",
-    "title": "Diamant"
-  },
-  {
-    "id": "7766231c-bc75-a083-17ce-af11c237ad08",
-    "ts": "2026-12-30T05:25:07.852Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
   }
 ]
