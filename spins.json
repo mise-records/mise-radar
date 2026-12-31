@@ -1,5 +1,19 @@
 [
   {
+    "id": "8a1a996a-68ff-f387-737d-f105edb36059",
+    "ts": "2026-12-31T06:30:21.098Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Je chante comme un coyote (1978)"
+  },
+  {
+    "id": "e9a3ee33-647d-f54e-80f0-9fc2243624c7",
+    "ts": "2026-12-31T06:29:19.408Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
     "id": "563405a3-d59d-c8fa-5ab0-b6cf148b044f",
     "ts": "2026-12-31T06:28:50.115Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Renee Martel",
     "title": "Un jeune homme bien"
-  },
-  {
-    "id": "e4a0cfdf-7b1f-ba5e-a993-65bc74a63b69",
-    "ts": "2026-12-30T11:35:12.974Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "88b9e8ea-f2a5-c543-1e81-91685feaed69",
-    "ts": "2026-12-30T11:32:51.079Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
   }
 ]
