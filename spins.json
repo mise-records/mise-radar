@@ -1,5 +1,47 @@
 [
   {
+    "id": "db6dba0d-fe59-3f99-27b0-1830933e8db8",
+    "ts": "2026-12-31T02:08:59.081Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "COMBIEN DE TEMPS"
+  },
+  {
+    "id": "81e79584-6cda-27b4-f9d9-52117ef04835",
+    "ts": "2026-12-31T02:08:57.467Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "611eb69f-039c-a562-7761-9ea45809316f",
+    "ts": "2026-12-31T02:08:38.804Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "bb7df559-f5e7-db0f-c356-e1fe318dd67c",
+    "ts": "2026-12-31T02:06:32.725Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Seguin",
+    "title": "A ce moment-la (1974)"
+  },
+  {
+    "id": "ca2191e0-8916-2d8c-af3b-2b6ec146335c",
+    "ts": "2026-12-31T02:05:56.297Z",
+    "ch": "influencefranco",
+    "artists": "Ima, Marc Papillon",
+    "title": "C'etait l'ete (remix)"
+  },
+  {
+    "id": "f1a1b7df-69a7-9d2d-0213-2a9605b6468a",
+    "ts": "2026-12-31T02:05:43.113Z",
+    "ch": "attitudefranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Faut que tu dises wow!"
+  },
+  {
     "id": "d63fa377-f881-d74c-1f58-bec972585865",
     "ts": "2026-12-31T02:03:41.292Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Greezy, Jgamalielz Official",
     "title": "MOOD"
-  },
-  {
-    "id": "64f2c16e-186a-8264-1115-63e9d2cef59c",
-    "ts": "2026-12-30T07:07:02.225Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "60f209e6-aae0-bd31-c800-89e7b873e99f",
-    "ts": "2026-12-30T07:06:45.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "220e1c9e-0e2c-cd5d-3203-76316f436569",
-    "ts": "2026-12-30T07:05:08.683Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Vivant·e"
-  },
-  {
-    "id": "92f4dde1-5930-2585-312c-d2fe893d8e8d",
-    "ts": "2026-12-30T07:03:50.830Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Compter les secondes"
-  },
-  {
-    "id": "2dc2e37a-f257-6df8-32d7-bd2f866b6b47",
-    "ts": "2026-12-30T07:03:31.342Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "b1c1c915-ab8b-8a1a-fcf8-beced2d85715",
-    "ts": "2026-12-30T07:01:34.930Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
   }
 ]
