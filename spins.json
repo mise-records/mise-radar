@@ -1,5 +1,40 @@
 [
   {
+    "id": "ce082976-b19f-869c-c284-e57633d886ad",
+    "ts": "2026-12-31T10:49:12.982Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca",
+    "title": "Ranceuse"
+  },
+  {
+    "id": "9ae07179-5ea3-3b18-1cfa-cd7a569ff614",
+    "ts": "2026-12-31T10:48:35.738Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Un peu de magie"
+  },
+  {
+    "id": "0a187c20-5f4a-d9cc-baab-788832e0fe4e",
+    "ts": "2026-12-31T10:45:48.824Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
+    "id": "1ea0ce82-057b-a3db-5aa2-0e1631af2070",
+    "ts": "2026-12-31T10:45:35.648Z",
+    "ch": "attitudefranco",
+    "artists": "Renee Claude",
+    "title": "C'est le debut d'un temps... (1970)"
+  },
+  {
+    "id": "98ac5ad3-c4a0-4e1a-5151-5adf740ba44e",
+    "ts": "2026-12-31T10:44:26.068Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
     "id": "e2f67eab-408f-7168-aad0-bf401fc45111",
     "ts": "2026-12-31T10:43:03.686Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Fugain & le Big Bazar",
     "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "d0c1c66a-72fe-e11d-6b41-c60d94d2d040",
-    "ts": "2026-12-30T15:59:38.431Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "La Ou Tu Iras"
-  },
-  {
-    "id": "bd1cd465-9f84-adbe-676a-958136ebb33c",
-    "ts": "2026-12-30T15:59:26.343Z",
-    "ch": "attitudefranco",
-    "artists": "Grace of Arc",
-    "title": "La fin"
-  },
-  {
-    "id": "90f8ba6b-3dd0-48e8-ce9e-cd14fdd0f8eb",
-    "ts": "2026-12-30T15:58:54.476Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "d9984f33-a43b-ebad-3cf9-93ebf1a47a17",
-    "ts": "2026-12-30T15:57:18.952Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
-  },
-  {
-    "id": "fe5b8a51-6bc4-b645-c2b3-f5aee6278cec",
-    "ts": "2026-12-30T15:56:29.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
   }
 ]
