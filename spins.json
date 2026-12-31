@@ -1,5 +1,26 @@
 [
   {
+    "id": "e23473fe-f626-53af-c5e1-330664f2f002",
+    "ts": "2026-12-31T17:13:24.012Z",
+    "ch": "attitudefranco",
+    "artists": "Lendemain de veille",
+    "title": "La game (Buddés)"
+  },
+  {
+    "id": "dc6e3bc0-1302-66ab-cd01-de38331c3ed7",
+    "ts": "2026-12-31T17:12:38.658Z",
+    "ch": "lestubesfranco",
+    "artists": "Sara Dufour",
+    "title": "Chu mêlée"
+  },
+  {
+    "id": "396e39a6-9e1e-ff72-bd11-369b9aba1662",
+    "ts": "2026-12-31T17:12:10.749Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
     "id": "c1ce0b88-2fca-8e96-c462-13f4d0cd7ca6",
     "ts": "2026-12-31T17:09:40.709Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Tex Lecor",
     "title": "Le frigidaire (1972)"
-  },
-  {
-    "id": "1e590f67-9153-672b-16a3-344956826724",
-    "ts": "2026-12-30T22:20:56.525Z",
-    "ch": "attitudefranco",
-    "artists": "Les Chiens",
-    "title": "Le blues des lendemains"
-  },
-  {
-    "id": "40014677-922a-eb90-33d9-6d32f9b05e1d",
-    "ts": "2026-12-30T22:20:05.289Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "72e961c4-d97b-41de-38e8-c2d153cce7e8",
-    "ts": "2026-12-30T22:18:13.766Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Maxou (1988)"
   }
 ]
