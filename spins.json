@@ -1,5 +1,47 @@
 [
   {
+    "id": "4cd5083b-42bc-df4a-1d3c-cd681b5bb9d3",
+    "ts": "2026-12-31T10:29:49.395Z",
+    "ch": "attitudefranco",
+    "artists": "Albert Asselin",
+    "title": "Sauter dans le vide"
+  },
+  {
+    "id": "3567ed60-9244-23f8-3234-468166522af6",
+    "ts": "2026-12-31T10:29:26.321Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "b638eacc-eab6-6743-2603-095acdeca02d",
+    "ts": "2026-12-31T10:29:12.926Z",
+    "ch": "influencefranco",
+    "artists": "Melvin",
+    "title": "REUSTA"
+  },
+  {
+    "id": "3642e579-d2f4-15aa-6d85-655d7f41f173",
+    "ts": "2026-12-31T10:27:28.416Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Tu dis rien (2000)"
+  },
+  {
+    "id": "dbdda017-01fa-dafc-7246-12a69b54c801",
+    "ts": "2026-12-31T10:26:03.708Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "La vallee des reputations (2002)"
+  },
+  {
+    "id": "5c5b561e-2d50-0c51-4057-bf4176d89ba5",
+    "ts": "2026-12-31T10:25:07.918Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
     "id": "8e90d512-02d3-a6cb-a3f6-d640f324dcf6",
     "ts": "2026-12-31T10:23:46.514Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Fanny Bloom",
     "title": "Danse (2014)"
-  },
-  {
-    "id": "459230f3-0d31-224a-bd90-cb18b84cd9a1",
-    "ts": "2026-12-30T15:43:38.911Z",
-    "ch": "attitudefranco",
-    "artists": "Huriel",
-    "title": "Fermer mes yeux"
-  },
-  {
-    "id": "62553c77-db56-42fc-b276-713e71403791",
-    "ts": "2026-12-30T15:42:27.817Z",
-    "ch": "influencefranco",
-    "artists": "Pomme",
-    "title": "seule dans la foule"
-  },
-  {
-    "id": "c419203b-a669-ec5d-72c2-c1b14dd10460",
-    "ts": "2026-12-30T15:40:04.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "4888daac-22b7-9e0d-1f4b-8b1ef477f5fe",
-    "ts": "2026-12-30T15:39:10.923Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "e423dbf2-8c96-ab85-7a9b-dbc4ce5bb999",
-    "ts": "2026-12-30T15:37:29.131Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Si on s'y mettait (1971)"
-  },
-  {
-    "id": "0b150c39-9bd7-0e31-6a8d-bfdde714f062",
-    "ts": "2026-12-30T15:35:22.450Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
   }
 ]
