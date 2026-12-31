@@ -1,5 +1,19 @@
 [
   {
+    "id": "3cf97dfe-e0d1-761c-f1db-eab78fd9b660",
+    "ts": "2026-12-31T14:30:14.011Z",
+    "ch": "attitudefranco",
+    "artists": "Valois Fauteux",
+    "title": "Ma maison"
+  },
+  {
+    "id": "ff36067b-aa02-2d2b-0cb8-dd377dddd7a4",
+    "ts": "2026-12-31T14:30:03.350Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Bliye Sa"
+  },
+  {
     "id": "b08fee71-6eae-aecf-bceb-2341266d38bd",
     "ts": "2026-12-31T14:27:56.021Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Galaxie",
     "title": "Anomie"
-  },
-  {
-    "id": "1cf5d15e-04d1-4fcb-8193-a68579f77ff3",
-    "ts": "2026-12-30T19:34:28.643Z",
-    "ch": "influencefranco",
-    "artists": "BB PUMA",
-    "title": "Besoin de personne"
-  },
-  {
-    "id": "aa029cca-f17d-15f7-7e5b-57047a62cd22",
-    "ts": "2026-12-30T19:32:14.308Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La ballade des caisses de 24 (1981)"
   }
 ]
