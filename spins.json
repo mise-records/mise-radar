@@ -1,5 +1,40 @@
 [
   {
+    "id": "0c19d4f0-7248-e5dd-07ab-c6ac2f001412",
+    "ts": "2026-12-31T14:18:58.186Z",
+    "ch": "influencefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "d633d12b-3de9-6427-f5e5-6bfaa90b5813",
+    "ts": "2026-12-31T14:18:54.292Z",
+    "ch": "attitudefranco",
+    "artists": "Jenny Salgado",
+    "title": "Artiste"
+  },
+  {
+    "id": "764fa027-b752-b0d5-3eb2-09222bcffc97",
+    "ts": "2026-12-31T14:16:52.014Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Tu ne sauras jamais (1994)"
+  },
+  {
+    "id": "2459ab9d-f287-5949-0677-706756e7b087",
+    "ts": "2026-12-31T14:16:09.971Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck",
+    "title": "On trouve le moyen de chanter"
+  },
+  {
+    "id": "5eac1645-d56c-6c2f-fbdb-ff80617ede17",
+    "ts": "2026-12-31T14:15:16.585Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "999f11ca-3166-2b5b-f1b5-374a99d77269",
     "ts": "2026-12-31T14:13:23.353Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Emmanuelle",
     "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "35acd427-aa34-34c4-aa8c-76ac10f36848",
-    "ts": "2026-12-30T19:23:23.836Z",
-    "ch": "attitudefranco",
-    "artists": "Lavande",
-    "title": "La tour"
-  },
-  {
-    "id": "bd752094-f535-1a42-7f5e-e41489a73330",
-    "ts": "2026-12-30T19:22:13.778Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "b36bf1ed-ccdc-b466-7f77-a10924b254f3",
-    "ts": "2026-12-30T19:20:55.663Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "1e5df713-238c-088c-d875-4a2bbc536dfb",
-    "ts": "2026-12-30T19:19:42.302Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
-  },
-  {
-    "id": "51516b92-90c3-bb80-26f8-10ee26b2c905",
-    "ts": "2026-12-30T19:19:23.105Z",
-    "ch": "attitudefranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
   }
 ]
