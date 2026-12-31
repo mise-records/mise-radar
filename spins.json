@@ -1,5 +1,26 @@
 [
   {
+    "id": "a5fafa10-e5ab-69a9-905b-0a0fff800234",
+    "ts": "2026-12-31T20:18:29.554Z",
+    "ch": "attitudefranco",
+    "artists": "Mykalle",
+    "title": "Lacrimosa (Mozart's Requiem)"
+  },
+  {
+    "id": "af757985-e835-b342-a113-c941df01bcab",
+    "ts": "2026-12-31T20:18:18.827Z",
+    "ch": "influencefranco",
+    "artists": "Burna Boy & Stromae",
+    "title": "Pardon"
+  },
+  {
+    "id": "c2ca9f86-f3d8-9b47-37a2-d4db6ba2b2af",
+    "ts": "2026-12-31T20:17:04.786Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
     "id": "c67dae95-a4e8-3b64-7b33-0d5f95a8bc4d",
     "ts": "2026-12-31T20:14:16.077Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dee End",
     "title": "Star 2 Quoi"
-  },
-  {
-    "id": "c4b1ef36-8a7a-8dfe-e69b-9966f706c527",
-    "ts": "2026-12-31T01:23:48.953Z",
-    "ch": "lestubesfranco",
-    "artists": "Genevieve Lapointe",
-    "title": "La rue Rachel"
-  },
-  {
-    "id": "3badca35-4fdb-1f56-fefa-31a963ad68ff",
-    "ts": "2026-12-31T01:22:29.276Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Domino"
-  },
-  {
-    "id": "8316e356-f665-911b-e0e1-1f37421bcb73",
-    "ts": "2026-12-31T01:21:50.678Z",
-    "ch": "influencefranco",
-    "artists": "Martin Guy",
-    "title": "Martin Guy-Coconut cafe"
   }
 ]
