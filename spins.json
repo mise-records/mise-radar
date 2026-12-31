@@ -1,5 +1,33 @@
 [
   {
+    "id": "eb404c73-19a8-e9c0-a9f1-cbf70d938c2b",
+    "ts": "2026-12-31T13:45:02.385Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "0a2bc2ef-4295-5de2-054d-e91017db4d77",
+    "ts": "2026-12-31T13:41:21.997Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Ca va (2016)"
+  },
+  {
+    "id": "403481c3-76bf-9846-a7fe-28bba3010884",
+    "ts": "2026-12-31T13:40:50.187Z",
+    "ch": "influencefranco",
+    "artists": "Rebecca Jean",
+    "title": "Zetwal k ap file (Les Etoiles Filante en Creole)"
+  },
+  {
+    "id": "4a8b20fb-ba45-7999-38cd-a696dd27488c",
+    "ts": "2026-12-31T13:39:22.674Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
     "id": "9ca15103-ad3d-1925-1c23-8d8ddd3aa403",
     "ts": "2026-12-31T13:38:48.437Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Daniel Belanger",
     "title": "J'entends tout ce qui joue ( dans ta tete )"
-  },
-  {
-    "id": "12f498b9-a1e1-2a3d-b032-72149266780b",
-    "ts": "2026-12-30T18:48:00.692Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Ensorcelee (1992)"
-  },
-  {
-    "id": "3be755d6-1716-0999-de9d-3e9fe11394d2",
-    "ts": "2026-12-30T18:47:13.343Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "db2e7862-8a3b-1ee4-5562-f7aa8f04b29e",
-    "ts": "2026-12-30T18:45:35.201Z",
-    "ch": "attitudefranco",
-    "artists": "Minuit Phosphene",
-    "title": "Reveille-moi"
-  },
-  {
-    "id": "87a95038-c240-320d-2b1f-4c4e15a64efa",
-    "ts": "2026-12-30T18:43:58.272Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Ici-bas"
   }
 ]
