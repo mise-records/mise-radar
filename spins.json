@@ -1,5 +1,33 @@
 [
   {
+    "id": "420e18fc-9f37-dcff-3451-0e49f57989e2",
+    "ts": "2026-12-31T15:38:39.797Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "5bd5e725-f763-1ff9-e276-3fff42188d3a",
+    "ts": "2026-12-31T15:38:14.829Z",
+    "ch": "attitudefranco",
+    "artists": "Leonard Cohen",
+    "title": "The Partisan (1969)"
+  },
+  {
+    "id": "70407347-1925-2542-e42e-14af892a30f5",
+    "ts": "2026-12-31T15:37:17.334Z",
+    "ch": "influencefranco",
+    "artists": "Laurie Darmon",
+    "title": "Creature"
+  },
+  {
+    "id": "cc195953-a7b5-f635-ba33-5bac123328f4",
+    "ts": "2026-12-31T15:35:34.161Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "m'enfuir d'ici"
+  },
+  {
     "id": "d72448e4-5ec6-a5b7-753f-1340f28fe39b",
     "ts": "2026-12-31T15:34:48.624Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie Celeste",
     "title": "Ciao bye bonsoir!"
-  },
-  {
-    "id": "6d790b39-7681-89e2-826b-1405b8a7117b",
-    "ts": "2026-12-30T20:44:25.467Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
-  },
-  {
-    "id": "b136db8d-514f-35bd-2f0d-3946f65ff998",
-    "ts": "2026-12-30T20:43:07.845Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "Il y a tant a faire (2016)"
-  },
-  {
-    "id": "d8c744d6-d78d-e1f8-f3be-0ae36376c6a8",
-    "ts": "2026-12-30T20:42:54.254Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
-  },
-  {
-    "id": "0b162ae7-cfcc-3870-fe7e-6e71bbc5c1af",
-    "ts": "2026-12-30T20:40:35.906Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "All Zay (feat. Koriass)"
   }
 ]
