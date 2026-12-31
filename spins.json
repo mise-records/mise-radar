@@ -1,5 +1,12 @@
 [
   {
+    "id": "010ac9eb-60ff-e113-1798-06e345ed3db7",
+    "ts": "2026-12-31T05:29:19.189Z",
+    "ch": "attitudefranco",
+    "artists": "Jérémi Mourand",
+    "title": "Triste époque formidable"
+  },
+  {
     "id": "c1f1194f-b083-bc3f-5a38-a591213d1fb9",
     "ts": "2026-12-31T05:28:52.571Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Andrea Prochazka",
     "title": "Le delire"
-  },
-  {
-    "id": "69d1aa18-bc82-8fc8-cf65-84e2682be9cc",
-    "ts": "2026-12-30T10:31:58.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
   }
 ]
