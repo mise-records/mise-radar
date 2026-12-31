@@ -1,5 +1,33 @@
 [
   {
+    "id": "0318954d-1d81-a341-d7e4-bf95b8fb86c6",
+    "ts": "2026-12-31T21:08:39.710Z",
+    "ch": "influencefranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "2e3f6dbf-036a-852f-2b88-a55fa899d2ce",
+    "ts": "2026-12-31T21:07:28.640Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Si on allait"
+  },
+  {
+    "id": "d97a2923-3d22-dbc2-c5be-e52bce9dc1b4",
+    "ts": "2026-12-31T21:06:18.996Z",
+    "ch": "lestubesfranco",
+    "artists": "Les soeurs Boulay",
+    "title": "Mappemonde"
+  },
+  {
+    "id": "7bd13f34-e8c6-427e-d459-7ad2e8c349bb",
+    "ts": "2026-12-31T21:05:19.327Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
     "id": "be624222-5ef0-de6f-5b37-5bf7d927c413",
     "ts": "2026-12-31T21:04:11.047Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Thomas Fersen",
     "title": "Deux pieds (2003)"
-  },
-  {
-    "id": "db6dba0d-fe59-3f99-27b0-1830933e8db8",
-    "ts": "2026-12-31T02:08:59.081Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "COMBIEN DE TEMPS"
-  },
-  {
-    "id": "81e79584-6cda-27b4-f9d9-52117ef04835",
-    "ts": "2026-12-31T02:08:57.467Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "611eb69f-039c-a562-7761-9ea45809316f",
-    "ts": "2026-12-31T02:08:38.804Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "bb7df559-f5e7-db0f-c356-e1fe318dd67c",
-    "ts": "2026-12-31T02:06:32.725Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Seguin",
-    "title": "A ce moment-la (1974)"
   }
 ]
