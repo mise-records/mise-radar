@@ -1,5 +1,33 @@
 [
   {
+    "id": "eb23faa6-38ee-671b-93d0-87f31fb58ee0",
+    "ts": "2026-12-31T11:29:10.582Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Le delire"
+  },
+  {
+    "id": "b2143566-9b02-1670-43a1-490aa16a2086",
+    "ts": "2026-12-31T11:27:54.083Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "a674ada1-5fcc-0665-d77a-ed4e5fa44937",
+    "ts": "2026-12-31T11:27:41.947Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "93799ed3-a713-ad3c-4b25-ced4d44dbd92",
+    "ts": "2026-12-31T11:26:18.667Z",
+    "ch": "attitudefranco",
+    "artists": "Étienne Coppée",
+    "title": "Le petit pain au chocolat"
+  },
+  {
     "id": "c560be1f-d943-d734-ccb0-b351dced28cc",
     "ts": "2026-12-31T11:24:25.469Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luc De Larochelliere",
     "title": "Amere America (1988)"
-  },
-  {
-    "id": "1ea158d4-2a96-fb0d-cb78-5c2c1a27a81c",
-    "ts": "2026-12-30T16:37:31.348Z",
-    "ch": "attitudefranco",
-    "artists": "Dumas",
-    "title": "Le bonheur"
-  },
-  {
-    "id": "58cc9cf4-9b3b-09f8-a680-255cbd1cbaf4",
-    "ts": "2026-12-30T16:36:57.294Z",
-    "ch": "influencefranco",
-    "artists": "Marilou",
-    "title": "Néant ordinaire"
-  },
-  {
-    "id": "08dc1d2e-ddf8-ca7f-de87-cdc22c5f4006",
-    "ts": "2026-12-30T16:35:51.966Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "24da3824-af98-a8b6-1b48-d0ebbd7e9588",
-    "ts": "2026-12-30T16:34:49.920Z",
-    "ch": "attitudefranco",
-    "artists": "Gabriel Desjardins & Ariane Roy",
-    "title": "Champagne rubis"
   }
 ]
