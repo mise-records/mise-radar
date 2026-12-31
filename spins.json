@@ -1,5 +1,47 @@
 [
   {
+    "id": "8ad91200-1191-71fe-1c31-c4613b0efa06",
+    "ts": "2026-12-31T04:09:47.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "Pas fait en chocolat (2007)"
+  },
+  {
+    "id": "bd2904c7-41b7-7064-76b1-a42d19387561",
+    "ts": "2026-12-31T04:08:04.766Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "b0b73304-10d3-4df1-9bdf-fe677b4f80d4",
+    "ts": "2026-12-31T04:07:04.457Z",
+    "ch": "attitudefranco",
+    "artists": "Duu",
+    "title": "Aline"
+  },
+  {
+    "id": "31dd6bf5-aa12-e796-a603-384ca6323952",
+    "ts": "2026-12-31T04:05:49.533Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "a7f3ce42-cfb6-fbf9-2535-8a8a3afbaf2b",
+    "ts": "2026-12-31T04:04:42.562Z",
+    "ch": "influencefranco",
+    "artists": "3 Heures prod, Ya Cetidon, Shreez",
+    "title": "Ronneda"
+  },
+  {
+    "id": "f508fc18-c0d2-b598-48a7-07085f48c41e",
+    "ts": "2026-12-31T04:04:36.989Z",
+    "ch": "attitudefranco",
+    "artists": "Bixi Boys",
+    "title": "Le ciel"
+  },
+  {
     "id": "0820ab3a-e233-7bc7-aac7-0bbdf84ace37",
     "ts": "2026-12-31T04:01:34.234Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Octobre",
     "title": "Clandestins (1980)"
-  },
-  {
-    "id": "8bc99c4a-d9b2-5f1b-a44c-52e30e8924ab",
-    "ts": "2026-12-30T09:11:04.517Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
-  },
-  {
-    "id": "e0762f74-4edb-63fa-b8e3-2d822a07385a",
-    "ts": "2026-12-30T09:09:13.970Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "83b20d9f-b613-6197-b0f6-dfe9d97b7f72",
-    "ts": "2026-12-30T09:07:23.904Z",
-    "ch": "influencefranco",
-    "artists": "Yseult",
-    "title": "Corps"
-  },
-  {
-    "id": "b32ec94c-0f35-482a-b044-a27adcac4990",
-    "ts": "2026-12-30T09:07:18.356Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
-  },
-  {
-    "id": "09d73553-6fd4-f3c9-b1ad-02b73ca93c4c",
-    "ts": "2026-12-30T09:05:14.639Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "2b1402e0-7187-fb6f-7b44-07e4f7d6d4ac",
-    "ts": "2026-12-30T09:04:07.512Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
   }
 ]
