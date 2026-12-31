@@ -1,5 +1,19 @@
 [
   {
+    "id": "10045a28-1238-1903-a283-adf0868980b1",
+    "ts": "2026-12-31T15:28:36.458Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Doo Wop"
+  },
+  {
+    "id": "68b99851-6c1d-be5c-6b04-08d2ab95e310",
+    "ts": "2026-12-31T15:27:45.690Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
     "id": "efabeb77-9a85-df96-5b43-59c69069c385",
     "ts": "2026-12-31T15:25:04.002Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eddy de Pretto",
     "title": "sous influence"
-  },
-  {
-    "id": "9c98cac2-0141-0851-dc07-d7f2866598b9",
-    "ts": "2026-12-30T20:33:51.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Presque rien (2000)"
-  },
-  {
-    "id": "36d72a97-56c2-9c4e-091b-6d5fe1dc85e1",
-    "ts": "2026-12-30T20:33:50.319Z",
-    "ch": "attitudefranco",
-    "artists": "Gawbé",
-    "title": "Eczéma"
   }
 ]
