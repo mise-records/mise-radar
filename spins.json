@@ -1,5 +1,47 @@
 [
   {
+    "id": "70dd62c9-6552-0416-0a5a-92c0499f07e3",
+    "ts": "2026-12-31T02:48:53.741Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "7294b953-58a3-16d4-fc9a-8d20ea455a70",
+    "ts": "2026-12-31T02:48:34.710Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "9d04fbd2-76ad-a96e-fc5d-7ef706b3a332",
+    "ts": "2026-12-31T02:48:02.297Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Toctoctoc"
+  },
+  {
+    "id": "f1143504-c734-6923-02a6-e8029f8aece1",
+    "ts": "2026-12-31T02:45:40.833Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
+    "id": "7c179439-65c3-fec0-7234-ccb30f596a9d",
+    "ts": "2026-12-31T02:45:19.185Z",
+    "ch": "lestubesfranco",
+    "artists": "Yannick",
+    "title": "Ces soirees la (2000)"
+  },
+  {
+    "id": "3672cbe0-f1c4-f005-3bd9-80fe189da1fe",
+    "ts": "2026-12-31T02:44:12.866Z",
+    "ch": "influencefranco",
+    "artists": "Melodie Jade",
+    "title": "Dissonante"
+  },
+  {
     "id": "15ac1fb0-9c65-6bc4-8690-3c35af46c5d8",
     "ts": "2026-12-31T02:42:39.601Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Billie du Page",
     "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "15f6c04b-c35e-cf31-f290-4bcd18a47894",
-    "ts": "2026-12-30T07:45:14.317Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "b60b2264-b734-ab9d-f1e9-ab49c8e1c717",
-    "ts": "2026-12-30T07:43:01.093Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
-  },
-  {
-    "id": "4bfe2028-d73c-4ada-9007-1bd3dce9ece4",
-    "ts": "2026-12-30T07:42:04.454Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "b65da17e-10f8-94bf-3fd9-30cd02732c9c",
-    "ts": "2026-12-30T07:41:45.815Z",
-    "ch": "attitudefranco",
-    "artists": "Adib Alkhalidey",
-    "title": "Tourterelle"
-  },
-  {
-    "id": "ed637b94-2bad-08c9-10a0-34107f6ef321",
-    "ts": "2026-12-30T07:39:41.875Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "d2bbe7a2-1af6-65d8-7d49-c45344404e66",
-    "ts": "2026-12-30T07:39:15.717Z",
-    "ch": "influencefranco",
-    "artists": "Annie Major-Matte",
-    "title": "Feu de paille (2003)"
   }
 ]
