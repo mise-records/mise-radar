@@ -1,5 +1,40 @@
 [
   {
+    "id": "0ab3f241-060a-9de7-370b-0ccba4974791",
+    "ts": "2026-12-31T04:44:01.622Z",
+    "ch": "attitudefranco",
+    "artists": "Didier Lamer",
+    "title": "T'es pu pareil"
+  },
+  {
+    "id": "71e1d87a-955d-23ef-2c31-319c6848ec17",
+    "ts": "2026-12-31T04:42:44.851Z",
+    "ch": "influencefranco",
+    "artists": "Sam Faye",
+    "title": "Plusss"
+  },
+  {
+    "id": "c8402eee-ba22-257d-691b-1ecfeef6183f",
+    "ts": "2026-12-31T04:40:41.853Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
+    "id": "ad0e53f4-c4e3-d8fd-6ca2-ae06967abb5a",
+    "ts": "2026-12-31T04:40:33.912Z",
+    "ch": "attitudefranco",
+    "artists": "Comment Debord",
+    "title": "Ville fantombe"
+  },
+  {
+    "id": "7b9e809a-3306-7f9c-b765-4c5e16422372",
+    "ts": "2026-12-31T04:39:07.319Z",
+    "ch": "influencefranco",
+    "artists": "Jodo Kast, L'Gros, DJ.Horg",
+    "title": "Hard"
+  },
+  {
     "id": "6f617dc5-d392-7209-a036-8a3512376464",
     "ts": "2026-12-31T04:37:36.678Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "Solo Night (version francaise)"
-  },
-  {
-    "id": "17471f8a-f79a-384d-837a-a5497dd3fde8",
-    "ts": "2026-12-30T09:47:37.084Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "f998e3fc-d1cb-8174-c8fa-88a754c305ac",
-    "ts": "2026-12-30T09:44:33.432Z",
-    "ch": "attitudefranco",
-    "artists": "Emmanuel Dubelman & Catherine Laurin",
-    "title": "J'pense Sahel"
-  },
-  {
-    "id": "a9235283-f50d-2704-052b-a3e5e5915e44",
-    "ts": "2026-12-30T09:44:32.878Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
-  },
-  {
-    "id": "c8eb5cf9-f98e-fc00-8f1a-808f501e7aed",
-    "ts": "2026-12-30T09:42:42.977Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Territoire hostile (1999)"
-  },
-  {
-    "id": "1a8ebc62-acaa-eb0f-3dce-23daf88a5839",
-    "ts": "2026-12-30T09:41:49.636Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "Europe (1997)"
   }
 ]
