@@ -1,5 +1,40 @@
 [
   {
+    "id": "de6bfcdb-7f0d-86e0-e1c7-4e6012ebf7b0",
+    "ts": "2026-12-31T06:03:41.231Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Ensemble, Sensibles"
+  },
+  {
+    "id": "b47bd27f-ed4c-276f-1e16-626a006dda76",
+    "ts": "2026-12-31T06:02:47.582Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "df1dcf1b-4230-e6cf-6176-b436877327b8",
+    "ts": "2026-12-31T06:00:51.104Z",
+    "ch": "attitudefranco",
+    "artists": "Slater et Fils",
+    "title": "Le p'tit monsieur pas d'cou"
+  },
+  {
+    "id": "52617c5d-d47f-ee87-9ac2-8299f938fdc9",
+    "ts": "2026-12-31T06:00:06.415Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "7cf408f1-8ab9-d216-1157-cf128a89df06",
+    "ts": "2026-12-31T05:59:28.708Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
     "id": "98845973-ecb3-03cd-f2c3-41d9a2423f97",
     "ts": "2026-12-31T05:57:50.768Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Joe Bocan",
     "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "617ffd4b-7b59-d634-1c65-088a5c22856e",
-    "ts": "2026-12-30T11:08:17.521Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Le parapluie (1996)"
-  },
-  {
-    "id": "1bca4a10-2ac3-b53e-d548-962114417882",
-    "ts": "2026-12-30T11:07:53.654Z",
-    "ch": "attitudefranco",
-    "artists": "Forêt Marine",
-    "title": "Je construis mon château"
-  },
-  {
-    "id": "d7d28ea9-e027-a766-a6b3-926e357d877e",
-    "ts": "2026-12-30T11:06:47.967Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "b5408b77-38ff-36e2-95ad-6d3f8c4a6c3d",
-    "ts": "2026-12-30T11:04:34.699Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sur mon epaule"
-  },
-  {
-    "id": "f70a9987-35c2-c773-50aa-df14deb7a860",
-    "ts": "2026-12-30T11:04:14.431Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
   }
 ]
