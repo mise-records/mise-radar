@@ -1,5 +1,33 @@
 [
   {
+    "id": "6b8fc437-b385-fa4d-7b94-43f091972e46",
+    "ts": "2026-12-31T05:49:06.195Z",
+    "ch": "influencefranco",
+    "artists": "Mc12",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "3cd29590-6bef-8251-7300-2f383d8cf540",
+    "ts": "2026-12-31T05:47:47.308Z",
+    "ch": "attitudefranco",
+    "artists": "Dany Nicolas",
+    "title": "Ravale ta pluie"
+  },
+  {
+    "id": "f6f2687b-2cda-38b4-6d62-ce848b504733",
+    "ts": "2026-12-31T05:47:26.438Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "1b8b706b-71e8-d9a7-8156-ae945fead61d",
+    "ts": "2026-12-31T05:45:48.476Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Nouveau niveau (feat. Lost)"
+  },
+  {
     "id": "8b0ebc33-544d-98eb-7647-b2cab6921bf5",
     "ts": "2026-12-31T05:44:44.483Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "44b1eb41-4f60-543b-23c4-b10a8a64fc21",
-    "ts": "2026-12-30T10:53:50.973Z",
-    "ch": "attitudefranco",
-    "artists": "Rosie Valland",
-    "title": "Coup de foudre"
-  },
-  {
-    "id": "b9650458-bb60-d184-80f1-15c09c3189f1",
-    "ts": "2026-12-30T10:52:26.078Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "e1cb2331-6bff-472c-c83c-a20f5e1ff2c0",
-    "ts": "2026-12-30T10:50:48.907Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Diaspo en Diapo"
-  },
-  {
-    "id": "338b923c-1df5-fada-2660-eda86cb8fb31",
-    "ts": "2026-12-30T10:49:52.531Z",
-    "ch": "attitudefranco",
-    "artists": "Mitch Jean",
-    "title": "Les petites choses"
   }
 ]
