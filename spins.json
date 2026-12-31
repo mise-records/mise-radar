@@ -1,5 +1,40 @@
 [
   {
+    "id": "5d7f12fa-7194-99ee-ba6d-02b252f374d4",
+    "ts": "2026-12-31T09:08:42.641Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Chaise Musicale (av. Rosalie Vaillancourt)"
+  },
+  {
+    "id": "235d5ab5-87e6-42bd-e888-1ce23885adf3",
+    "ts": "2026-12-31T09:07:04.187Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
+    "id": "c509597f-922f-9b9b-3d4d-7578219b19f4",
+    "ts": "2026-12-31T09:06:28.901Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "54853775-0499-1d76-ab81-37c2f1825655",
+    "ts": "2026-12-31T09:04:55.933Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "cccda3ac-a243-825e-4eee-5a4e959e1617",
+    "ts": "2026-12-31T09:03:50.324Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "6219bb71-c543-38ec-e964-7d5078e7d81c",
     "ts": "2026-12-31T09:03:03.938Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "K'maro",
     "title": "Femme like u (2004)"
-  },
-  {
-    "id": "c8e9eeaa-07fc-1db7-b229-d608c1298ef2",
-    "ts": "2026-12-30T14:14:08.786Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "La Vie Devant Toi (1996)"
-  },
-  {
-    "id": "4c9b0680-8f4d-8771-ca37-a8379da29f0b",
-    "ts": "2026-12-30T14:14:01.592Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Les belles annees (1990)"
-  },
-  {
-    "id": "6d95fff9-0e98-c416-3065-33b615b47532",
-    "ts": "2026-12-30T14:13:34.811Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "d85c1936-c44f-3074-f59b-62552e8bcf4b",
-    "ts": "2026-12-30T14:10:37.073Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "Aimer d'amour (1979)"
-  },
-  {
-    "id": "3e4e19d1-0bba-6976-b4f0-8f540ca82c6a",
-    "ts": "2026-12-30T14:10:29.654Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Piscine !"
   }
 ]
