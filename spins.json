@@ -1,5 +1,26 @@
 [
   {
+    "id": "37ac3a7f-f4ea-5e3c-2e86-31f8f7cc4c10",
+    "ts": "2026-12-31T11:03:19.090Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "f38d7921-704e-242c-0a75-5fb14b4eb199",
+    "ts": "2026-12-31T11:02:23.161Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "243f6103-20f4-503f-2878-66d86f3f75bc",
+    "ts": "2026-12-31T11:00:19.276Z",
+    "ch": "attitudefranco",
+    "artists": "Steven & Steeven",
+    "title": "Asteur"
+  },
+  {
     "id": "773e815c-269a-9c9d-a1fe-318281acfb15",
     "ts": "2026-12-31T11:00:08.782Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Après Tout",
     "title": "On fera briller le ciel"
-  },
-  {
-    "id": "8a60bbc9-b1ad-fe69-e01d-e0ea04c1955d",
-    "ts": "2026-12-30T16:13:45.843Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "A bout de ciel (1995)"
-  },
-  {
-    "id": "aa6f908b-200e-df69-596c-afa8508a1155",
-    "ts": "2026-12-30T16:13:45.304Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Et la regarder (1995)"
-  },
-  {
-    "id": "c94f4454-6b65-6f71-2455-d149c01d2935",
-    "ts": "2026-12-30T16:11:14.753Z",
-    "ch": "influencefranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Pourquoi faire aujourd'hui"
   }
 ]
