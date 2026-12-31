@@ -1,5 +1,40 @@
 [
   {
+    "id": "57d408b1-0789-d4a6-a3c2-fb1d01db34c0",
+    "ts": "2026-12-31T08:03:13.662Z",
+    "ch": "attitudefranco",
+    "artists": "Coeur de pirate",
+    "title": "Danse et danse (2012)"
+  },
+  {
+    "id": "c58c01bc-2e26-a90e-8999-d53ad703e353",
+    "ts": "2026-12-31T08:02:46.148Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "9974cefc-7757-d869-7eb4-62ac013014af",
+    "ts": "2026-12-31T08:01:33.122Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Gorille"
+  },
+  {
+    "id": "4cf4e762-537c-a35a-199a-948a28df8381",
+    "ts": "2026-12-31T08:00:50.735Z",
+    "ch": "attitudefranco",
+    "artists": "Clodelle",
+    "title": "Mon cheri"
+  },
+  {
+    "id": "c206ef67-38bd-9b8d-e827-bf4fe3bf506d",
+    "ts": "2026-12-31T07:59:36.312Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
     "id": "72557282-4848-4be7-186c-d9fc792fa41e",
     "ts": "2026-12-31T07:59:08.158Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "P'tit Belliveau",
     "title": "C'est fine"
-  },
-  {
-    "id": "9cc3782b-7556-4413-86a6-6a888e351de4",
-    "ts": "2026-12-30T13:05:40.212Z",
-    "ch": "influencefranco",
-    "artists": "Zach Scott & Jeunes rêveurs",
-    "title": "Bien Ensemble"
-  },
-  {
-    "id": "f30a74bf-9490-b20b-32da-e621f92db5c3",
-    "ts": "2026-12-30T13:05:38.119Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Louvain",
-    "title": "Sylvie"
-  },
-  {
-    "id": "08f23f84-5943-d9bf-645b-d74fba7a8d72",
-    "ts": "2026-12-30T13:04:09.054Z",
-    "ch": "attitudefranco",
-    "artists": "Nathan Vanheuverzwijn",
-    "title": "Marie"
-  },
-  {
-    "id": "cc2aead8-0ef5-38e8-09fc-426fb75fbc84",
-    "ts": "2026-12-30T13:03:27.203Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "a2246f7b-21c0-79a0-1c40-68aa273e1fc7",
-    "ts": "2026-12-30T13:02:46.789Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Lost my baby (1996)"
   }
 ]
