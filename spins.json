@@ -1,5 +1,26 @@
 [
   {
+    "id": "d28948c0-939c-fae5-869c-d7507fae15c8",
+    "ts": "2026-12-31T14:48:44.990Z",
+    "ch": "lestubesfranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Tout le monde en meme... (2012)"
+  },
+  {
+    "id": "0529ac5d-eed2-edc5-e9e9-8b600eccabe2",
+    "ts": "2026-12-31T14:47:32.237Z",
+    "ch": "attitudefranco",
+    "artists": "Nuance",
+    "title": "Vivre dans la nuit (1986)"
+  },
+  {
+    "id": "56d43148-c01d-3d2c-b007-dc9e48e4a11e",
+    "ts": "2026-12-31T14:46:34.818Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
     "id": "ab49f8ef-1fdb-5bcf-c1c0-bfce55828c04",
     "ts": "2026-12-31T14:44:08.193Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Monarque",
     "title": "CABOT"
-  },
-  {
-    "id": "2666c925-aa4b-f4b6-8401-89366e1701a0",
-    "ts": "2026-12-30T19:49:34.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "e4fb5a9f-de55-01c0-8fd4-d98f9abc33eb",
-    "ts": "2026-12-30T19:49:29.807Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Le gros flash mauve (1974)"
-  },
-  {
-    "id": "2637b4a6-46eb-4406-cf8b-f48cf6a3b1bd",
-    "ts": "2026-12-30T19:47:02.954Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
   }
 ]
