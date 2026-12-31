@@ -1,5 +1,19 @@
 [
   {
+    "id": "fdaa44a2-9846-087e-e212-66fdbecd2c68",
+    "ts": "2026-12-31T02:25:43.461Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "f19261f0-ec20-fc95-7156-ff7b6ae778c3",
+    "ts": "2026-12-31T02:24:44.723Z",
+    "ch": "influencefranco",
+    "artists": "Heika",
+    "title": "La derniere"
+  },
+  {
     "id": "abd4dca0-d3e3-0690-5f15-17196afd813b",
     "ts": "2026-12-31T02:23:45.911Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Theodora",
     "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "2a897c09-960e-e5e8-3309-8aa01de7d9d0",
-    "ts": "2026-12-30T07:22:41.419Z",
-    "ch": "lestubesfranco",
-    "artists": "Possession Simple",
-    "title": "Comme un cave (1992)"
-  },
-  {
-    "id": "0e95a695-0471-ab73-b840-2d604c8a1a83",
-    "ts": "2026-12-30T07:21:11.245Z",
-    "ch": "attitudefranco",
-    "artists": "Julie Aubé",
-    "title": "Ce que mon coeur pense"
   }
 ]
