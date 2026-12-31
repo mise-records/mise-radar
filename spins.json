@@ -1,5 +1,26 @@
 [
   {
+    "id": "2c81c293-eda4-71a7-c7aa-482a333ae6ec",
+    "ts": "2026-12-31T21:55:05.528Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "8e95c655-c28b-9d3c-343a-e6af1aed5411",
+    "ts": "2026-12-31T21:54:26.380Z",
+    "ch": "attitudefranco",
+    "artists": "Laviolette",
+    "title": "Duel"
+  },
+  {
+    "id": "9cc1200e-39da-e7ac-8dc5-f5f2153645d1",
+    "ts": "2026-12-31T21:53:33.790Z",
+    "ch": "influencefranco",
+    "artists": "Cherry Lena",
+    "title": "VIE TRISTE"
+  },
+  {
     "id": "b8e42c59-5987-9ff2-e1d2-f40ff1f0b8d0",
     "ts": "2026-12-31T21:53:04.348Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bonne nuit, cherie & Van Carton",
     "title": "Je serai la"
-  },
-  {
-    "id": "dd49c19c-2a63-7575-6603-10affd534a2c",
-    "ts": "2026-12-31T03:02:21.574Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo",
-    "title": "On fouette (avec Shreez x Soft)"
-  },
-  {
-    "id": "94f7b2b3-a2ee-fef6-d18f-ec5ee407edf6",
-    "ts": "2026-12-31T03:00:20.182Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
-  },
-  {
-    "id": "eab5bbe0-7d29-833e-a530-7d4a09fc299b",
-    "ts": "2026-12-31T03:00:19.365Z",
-    "ch": "attitudefranco",
-    "artists": "Jonathan Personne",
-    "title": "Rock and roll sur ton chemin"
   }
 ]
