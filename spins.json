@@ -1,5 +1,26 @@
 [
   {
+    "id": "4c3ab8cb-8ba6-7b4a-f4fc-9fe2aedfb0c4",
+    "ts": "2026-12-31T16:12:37.537Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "86aa8d52-a373-9c28-56d9-b9aae98bf8bf",
+    "ts": "2026-12-31T16:12:03.294Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je l'aime a mourir (1979)"
+  },
+  {
+    "id": "2a16a70a-c8aa-70a2-7582-4d216845ca01",
+    "ts": "2026-12-31T16:12:02.183Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Francois"
+  },
+  {
     "id": "f79205d5-ccc6-c62b-8075-bee21a2ee270",
     "ts": "2026-12-31T16:09:15.264Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Yvnnico",
     "title": "Pourquoi"
-  },
-  {
-    "id": "5f384d68-82b0-fd52-f51d-b793c9f75523",
-    "ts": "2026-12-30T21:16:14.753Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
-  },
-  {
-    "id": "9fa5c631-cba5-84ae-c7d2-396dacf0353a",
-    "ts": "2026-12-30T21:16:14.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "8825dd2f-2fcb-1214-df3e-1fb7caa00563",
-    "ts": "2026-12-30T21:16:06.378Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
   }
 ]
