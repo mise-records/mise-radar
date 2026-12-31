@@ -1,5 +1,19 @@
 [
   {
+    "id": "852b442e-8802-724a-d2f4-6a01c52002fb",
+    "ts": "2026-12-31T11:40:11.258Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Les deux printemps (1996)"
+  },
+  {
+    "id": "027e606f-3169-fd04-eaf6-7aa549e6deb9",
+    "ts": "2026-12-31T11:39:05.167Z",
+    "ch": "influencefranco",
+    "artists": "N NAO",
+    "title": "Fleuron"
+  },
+  {
     "id": "f17dafd0-9dcb-2734-02fd-24fbe4f19de7",
     "ts": "2026-12-31T11:37:50.898Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Alex Dore",
     "title": "Battement de paupieres"
-  },
-  {
-    "id": "ad96c8ce-2947-8538-24de-2db7b3792097",
-    "ts": "2026-12-30T16:48:58.683Z",
-    "ch": "lestubesfranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "0db1bd7f-97eb-e819-3336-96140e8490c5",
-    "ts": "2026-12-30T16:48:18.967Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
