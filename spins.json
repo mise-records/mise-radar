@@ -1,5 +1,12 @@
 [
   {
+    "id": "ba3e397e-30b1-dc94-0d1d-6148dd20bec1",
+    "ts": "2027-01-01T09:04:45.646Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
     "id": "3740cfd4-03c5-7646-7be6-767987abff5f",
     "ts": "2027-01-01T09:03:37.042Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Virginie B",
     "title": "Autoportrait"
-  },
-  {
-    "id": "0e4ad78e-2743-dc78-092b-75f5bb2bdedf",
-    "ts": "2026-12-31T14:20:53.160Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Rock de v'lours (1981)"
   }
 ]
