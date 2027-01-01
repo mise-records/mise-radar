@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d464ebf-d8d5-7f8e-b218-1e34741a0977",
+    "ts": "2027-01-01T04:07:53.396Z",
+    "ch": "attitudefranco",
+    "artists": "David Lagace",
+    "title": "PASSION"
+  },
+  {
+    "id": "52e0854e-6eeb-f872-45e5-092567bfd4fe",
+    "ts": "2027-01-01T04:07:38.723Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "e43d334e-68e8-2343-75e0-d32aa90bc174",
+    "ts": "2027-01-01T04:06:22.300Z",
+    "ch": "lestubesfranco",
+    "artists": "Desireless",
+    "title": "Voyage voyage (1986)"
+  },
+  {
     "id": "2b4de809-3d05-6dbd-9d6b-26abd472f3b5",
     "ts": "2027-01-01T04:04:50.062Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Loud et Charlotte Cardin",
     "title": "Sometimes All The Times"
-  },
-  {
-    "id": "78c6961d-6362-1c3f-58e6-f820327a3a21",
-    "ts": "2026-12-31T09:14:11.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "Révolver"
-  },
-  {
-    "id": "941a459c-33aa-7697-e0e8-a69a14ec26fb",
-    "ts": "2026-12-31T09:13:24.106Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Chamaille"
-  },
-  {
-    "id": "e102f339-1c67-fedf-432f-1a4425258f67",
-    "ts": "2026-12-31T09:13:10.128Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Bertrand",
-    "title": "Un air d'ete (1983)"
   }
 ]
