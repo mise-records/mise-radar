@@ -1,5 +1,47 @@
 [
   {
+    "id": "ba4a40b9-8195-5692-11a9-30b6d8da9832",
+    "ts": "2027-01-01T12:24:21.556Z",
+    "ch": "attitudefranco",
+    "artists": "Les Reynette",
+    "title": "Nellie go to sleep"
+  },
+  {
+    "id": "9fcbffda-78a8-a283-1571-5b92a2f481ff",
+    "ts": "2027-01-01T12:24:06.260Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "80df52ed-ffbb-41dd-cc6c-7cc8dd8eb97c",
+    "ts": "2027-01-01T12:22:28.934Z",
+    "ch": "influencefranco",
+    "artists": "Angele & Justice",
+    "title": "What You Want"
+  },
+  {
+    "id": "397ccbbb-ea18-8e5b-33af-cdddd70fd4f0",
+    "ts": "2027-01-01T12:21:27.900Z",
+    "ch": "attitudefranco",
+    "artists": "Shauit",
+    "title": "Eku nimushum"
+  },
+  {
+    "id": "8aa880dc-b750-f155-ff95-a3a500609aab",
+    "ts": "2027-01-01T12:21:17.944Z",
+    "ch": "lestubesfranco",
+    "artists": "La Patere Rose",
+    "title": "Decapote (2010)"
+  },
+  {
+    "id": "ef3d7a50-47c2-ef2c-9381-90b8e35277eb",
+    "ts": "2027-01-01T12:19:50.218Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66 & Hubert Lenoir",
+    "title": "dis moi où, dis moi quand"
+  },
+  {
     "id": "b9c8b9d9-9cb2-7375-dc54-148627348a85",
     "ts": "2027-01-01T12:16:26.787Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Rosemarie Gauthier, Kourage",
     "title": "Chambre Noire"
-  },
-  {
-    "id": "02afac64-bd66-de82-8205-1d5bf98e245b",
-    "ts": "2026-12-31T17:38:18.364Z",
-    "ch": "influencefranco",
-    "artists": "Mike Clay",
-    "title": "Tutto Passa"
-  },
-  {
-    "id": "3761f79d-9839-f267-74e3-bfa7e6d942b2",
-    "ts": "2026-12-31T17:37:58.820Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Le petit roi (1970)"
-  },
-  {
-    "id": "9fbf9e7e-2044-59e0-63c0-e319251ab992",
-    "ts": "2026-12-31T17:36:03.119Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Bouchard",
-    "title": "Tu m'connais trop bien"
-  },
-  {
-    "id": "ada9b4ef-8621-9393-97ff-c58ed3f490e8",
-    "ts": "2026-12-31T17:35:48.956Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "1431b00f-48c1-7a20-756b-8b4fe00cc40d",
-    "ts": "2026-12-31T17:34:36.607Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Marie tu pleures (2010)"
-  },
-  {
-    "id": "a906ec73-8a1b-33a0-59f5-80b60d51ab06",
-    "ts": "2026-12-31T17:32:52.006Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
   }
 ]
