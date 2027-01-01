@@ -1,5 +1,26 @@
 [
   {
+    "id": "bc10c435-32b4-d9c5-3b40-69eb00809d62",
+    "ts": "2027-01-01T11:07:27.560Z",
+    "ch": "influencefranco",
+    "artists": "Nikki Yanofsky",
+    "title": "Big Mouth (version Française)"
+  },
+  {
+    "id": "0878189f-05a2-5b8b-8ed5-6756980f4b73",
+    "ts": "2027-01-01T11:06:41.080Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Trepanier",
+    "title": "Si le ciel tombe"
+  },
+  {
+    "id": "b9b5c49c-705c-7132-7b82-dc7c77c8cc93",
+    "ts": "2027-01-01T11:05:43.693Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "La rue principale (1993)"
+  },
+  {
     "id": "e5f6497a-4aa3-c2ea-7f90-958a3e039589",
     "ts": "2027-01-01T11:04:42.894Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dany Aube",
     "title": "Ma Casquette (1966)"
-  },
-  {
-    "id": "07f8bbb3-44d6-64ab-dd87-f610070473f4",
-    "ts": "2026-12-31T16:23:45.931Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "531fdce3-c67e-181e-e3c0-72d98938f30b",
-    "ts": "2026-12-31T16:21:04.948Z",
-    "ch": "attitudefranco",
-    "artists": "Corridor",
-    "title": "Mourir Demain"
-  },
-  {
-    "id": "425eabd3-29b8-a7eb-7a63-bdc7f21c8f0e",
-    "ts": "2026-12-31T16:20:49.306Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Deliquance (1992)"
   }
 ]
