@@ -1,5 +1,19 @@
 [
   {
+    "id": "e1a5b4de-01d7-53d4-370b-0fc1da5ad336",
+    "ts": "2027-01-01T17:36:51.301Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "63be65e7-5446-7476-7d34-800ef8640b5c",
+    "ts": "2027-01-01T17:34:56.928Z",
+    "ch": "influencefranco",
+    "artists": "le.Panda",
+    "title": "Avoue"
+  },
+  {
     "id": "8908704d-a2cf-3af1-e7d1-2fb43b36493f",
     "ts": "2027-01-01T17:34:22.193Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Micheline",
     "title": "Ballon de fete"
-  },
-  {
-    "id": "4276a9c5-1ccf-c6de-fde6-7f4da8e70025",
-    "ts": "2026-12-31T22:53:05.466Z",
-    "ch": "lestubesfranco",
-    "artists": "Nino Ferrer",
-    "title": "Le sud (1975)"
-  },
-  {
-    "id": "71bd4b64-5a5d-c21e-07c1-a9bdd15e4bb4",
-    "ts": "2026-12-31T22:51:53.784Z",
-    "ch": "influencefranco",
-    "artists": "ROSEMIKA",
-    "title": "Brisé"
   }
 ]
