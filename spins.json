@@ -1,5 +1,26 @@
 [
   {
+    "id": "1bbc8199-c65d-4494-f3b5-aa17edaee9a1",
+    "ts": "2027-01-01T22:01:43.170Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "b919fcf2-c455-c971-8f2e-c4e64c3d7f73",
+    "ts": "2027-01-01T22:01:36.072Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "11518649-6d45-9d5e-20f4-dc989788461b",
+    "ts": "2027-01-01T22:01:34.618Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Si Fragile (1990)"
+  },
+  {
     "id": "1152f68a-225a-3d55-46c4-d8d031039809",
     "ts": "2027-01-01T21:58:31.276Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Xavier Euphory",
     "title": "Maison"
-  },
-  {
-    "id": "36633e78-3813-255d-3c2c-3bc177259142",
-    "ts": "2027-01-01T03:14:22.240Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "fbd5fc78-d2c8-26e8-2ab7-11fa571a0fcd",
-    "ts": "2027-01-01T03:13:38.264Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
-  },
-  {
-    "id": "9ea5c769-b190-d05f-a84b-b0a690ae2cb8",
-    "ts": "2027-01-01T03:12:00.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Doris (1980)"
   }
 ]
