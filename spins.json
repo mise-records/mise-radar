@@ -1,5 +1,26 @@
 [
   {
+    "id": "77af40ef-bd8e-74da-14cf-f57a977ef813",
+    "ts": "2027-01-01T00:33:39.059Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "768e536e-7c74-4cce-8d1a-ec9808da9e62",
+    "ts": "2027-01-01T00:32:00.743Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "ee445d20-7439-012c-dc4b-cb8dbbe6e516",
+    "ts": "2027-01-01T00:30:29.486Z",
+    "ch": "attitudefranco",
+    "artists": "Valence",
+    "title": "Tu choisis comment tu aimes"
+  },
+  {
     "id": "2ace6166-fe0e-8954-fe48-fbe74e952397",
     "ts": "2027-01-01T00:28:51.253Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Souldia",
     "title": "Diablo (feat.Tronel)"
-  },
-  {
-    "id": "e8051ee1-3bdd-a573-e04b-cba79b103b30",
-    "ts": "2026-12-31T05:39:08.668Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Chats sauvages (1986)"
-  },
-  {
-    "id": "442868fa-e96d-0a6d-595a-5d64c304f74d",
-    "ts": "2026-12-31T05:39:05.951Z",
-    "ch": "attitudefranco",
-    "artists": "The Matchup",
-    "title": "Aimes-tu la vie"
-  },
-  {
-    "id": "b4992488-b6d7-c933-754e-8c7770fa8543",
-    "ts": "2026-12-31T05:36:17.824Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pitou"
   }
 ]
