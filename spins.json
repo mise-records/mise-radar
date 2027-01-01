@@ -1,5 +1,26 @@
 [
   {
+    "id": "a695986f-fd10-3026-934d-820204b683ce",
+    "ts": "2027-01-01T22:12:27.344Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "b2b6402e-59af-84d4-c902-0e82208b0304",
+    "ts": "2027-01-01T22:12:17.885Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "afee0707-a13d-f05c-24b3-8a55e54e4baf",
+    "ts": "2027-01-01T22:11:04.104Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "L'oubli"
+  },
+  {
     "id": "e2cdcdc6-c165-086e-c105-6fef88315ea4",
     "ts": "2027-01-01T22:08:26.844Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Renaud",
     "title": "Laisse-beton (1977)"
-  },
-  {
-    "id": "3d0b4c42-ca89-6c05-09fb-8e4745fbde18",
-    "ts": "2027-01-01T03:22:53.868Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Lefebvre",
-    "title": "La tete ailleurs"
-  },
-  {
-    "id": "8c004490-5d37-448f-e568-97b69b0ac288",
-    "ts": "2027-01-01T03:21:54.517Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
-  },
-  {
-    "id": "8cb6b616-7cb8-7c3b-33f4-c3b14603be04",
-    "ts": "2027-01-01T03:19:36.033Z",
-    "ch": "influencefranco",
-    "artists": "Cunnila",
-    "title": "Il ment"
   }
 ]
