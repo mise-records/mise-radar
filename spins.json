@@ -1,5 +1,47 @@
 [
   {
+    "id": "a5286fa1-b56c-a8a5-1217-d73c37a2bf9c",
+    "ts": "2027-01-01T18:34:42.005Z",
+    "ch": "attitudefranco",
+    "artists": "Cette feroce envie",
+    "title": "La nausee en bandouliere"
+  },
+  {
+    "id": "915aa21d-cde9-bf9b-1587-34857ca65302",
+    "ts": "2027-01-01T18:33:58.691Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Viens qu'on se fatigue"
+  },
+  {
+    "id": "4d2ffb54-e56b-6469-cee4-da1a3ee985a3",
+    "ts": "2027-01-01T18:32:07.000Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "7d20b8a9-2ac0-667d-22d3-8f8a31e47ce9",
+    "ts": "2027-01-01T18:31:03.786Z",
+    "ch": "influencefranco",
+    "artists": "Jamcrew",
+    "title": "Kraken"
+  },
+  {
+    "id": "4c6a5b2b-30ef-edb1-9e1c-e9228d720315",
+    "ts": "2027-01-01T18:30:43.135Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "d27e0e10-e4eb-e8b2-823c-91c6f2dcde8a",
+    "ts": "2027-01-01T18:29:06.425Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "d63131d2-ed8c-e3a1-40d7-3d7402421a99",
     "ts": "2027-01-01T18:28:00.711Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jerome 50",
     "title": "Tokebakicitte"
-  },
-  {
-    "id": "ecb424ef-ea60-74fc-740e-6d54b78179da",
-    "ts": "2026-12-31T23:45:08.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Fugain & le Big Bazar",
-    "title": "Fais comme l'oiseau (1972)"
-  },
-  {
-    "id": "90d59de8-19b0-de24-846e-9142ed43758c",
-    "ts": "2026-12-31T23:44:40.821Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Sonier",
-    "title": "Demi-tour"
-  },
-  {
-    "id": "fefc7ef4-3746-e8e0-cfd7-5268ec337f4b",
-    "ts": "2026-12-31T23:43:03.443Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "89f0b47b-3b03-7695-fc99-4cd9be50fd23",
-    "ts": "2026-12-31T23:41:21.121Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "d7096bb8-9fd3-8663-4d91-84d4536fed82",
-    "ts": "2026-12-31T23:40:44.889Z",
-    "ch": "attitudefranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "a3de1c43-77f3-f28a-ae92-2d668d280b5e",
-    "ts": "2026-12-31T23:39:27.430Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
   }
 ]
