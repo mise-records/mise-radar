@@ -1,5 +1,47 @@
 [
   {
+    "id": "c52fd570-96fd-bf99-5906-5c3bf07fd083",
+    "ts": "2027-01-01T03:03:44.415Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Corridor (1993)"
+  },
+  {
+    "id": "d3ffd639-851c-5d4f-c434-fc6fbf7893d7",
+    "ts": "2027-01-01T03:03:19.439Z",
+    "ch": "influencefranco",
+    "artists": "D-Track et Kalibre",
+    "title": "Pouce sur les frontières"
+  },
+  {
+    "id": "a518da54-439b-0925-ac81-64da16dd0fef",
+    "ts": "2027-01-01T03:03:15.195Z",
+    "ch": "attitudefranco",
+    "artists": "Will Verreault",
+    "title": "Feu de foret"
+  },
+  {
+    "id": "d9fc7a04-a7c9-672a-53df-8636226a9097",
+    "ts": "2027-01-01T03:00:19.750Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Élégante solitude"
+  },
+  {
+    "id": "45ae6dae-34b6-3245-1dcc-20ea67b37c4e",
+    "ts": "2027-01-01T02:59:58.164Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "be3049d7-feef-bdc4-d016-a0ea6683bbc0",
+    "ts": "2027-01-01T02:59:00.891Z",
+    "ch": "influencefranco",
+    "artists": "Cobna",
+    "title": "La vision (feat. Stratege, Sans Pression & C-Drik)"
+  },
+  {
     "id": "cc7a2b7e-4977-76a4-3243-685f2ae1e93a",
     "ts": "2027-01-01T02:57:42.365Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon, Teddy Relaxx",
     "title": "Boîte de Pandore"
-  },
-  {
-    "id": "f7049387-b4de-77db-9f5e-7fdfee1035ca",
-    "ts": "2026-12-31T08:10:08.143Z",
-    "ch": "influencefranco",
-    "artists": "Calamine",
-    "title": "Backlash"
-  },
-  {
-    "id": "83808767-f03a-6e20-85de-8f501db4cdba",
-    "ts": "2026-12-31T08:09:45.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "a0036169-b803-a346-3852-9b4e5c830300",
-    "ts": "2026-12-31T08:09:40.650Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Tele (2011)"
-  },
-  {
-    "id": "adf21fcf-ab7e-095d-5bbc-2bff57bc6c47",
-    "ts": "2026-12-31T08:07:45.561Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sur le dos de ta moto"
-  },
-  {
-    "id": "f11f5e19-541e-05f7-dc08-f29bfd7a67af",
-    "ts": "2026-12-31T08:06:29.298Z",
-    "ch": "lestubesfranco",
-    "artists": "Belgazou",
-    "title": "Quitter ton ile (1982)"
-  },
-  {
-    "id": "2d6635f8-772b-886e-d018-a83b4f6cf131",
-    "ts": "2026-12-31T08:06:24.216Z",
-    "ch": "attitudefranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
   }
 ]
