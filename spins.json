@@ -1,5 +1,40 @@
 [
   {
+    "id": "f4427496-bf6d-195b-01a0-748d4eab55ef",
+    "ts": "2027-01-01T06:23:50.913Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "fcc5913d-5893-2795-bed7-e1d09111c1f5",
+    "ts": "2027-01-01T06:23:44.029Z",
+    "ch": "attitudefranco",
+    "artists": "Elegie",
+    "title": "Affects"
+  },
+  {
+    "id": "613caf50-db90-e02b-de53-faefc447d06d",
+    "ts": "2027-01-01T06:23:13.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "8b8a03c8-df51-3e7c-f907-ca479a352af1",
+    "ts": "2027-01-01T06:20:16.206Z",
+    "ch": "attitudefranco",
+    "artists": "Mononc' Serge & Anonymus",
+    "title": "Redoubler"
+  },
+  {
+    "id": "2eebbe79-bccd-9c82-a766-bf414348c9e0",
+    "ts": "2027-01-01T06:20:08.541Z",
+    "ch": "influencefranco",
+    "artists": "Lost, Georgio",
+    "title": "Flash"
+  },
+  {
     "id": "cc703878-d322-b21c-7a2a-8fc07319a738",
     "ts": "2027-01-01T06:19:09.281Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mélodie-Jade",
     "title": "le monde est une femme"
-  },
-  {
-    "id": "82fdc0b0-b3b7-9dcd-373a-e23a0ad4ed2c",
-    "ts": "2026-12-31T11:36:24.030Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Amour ecran"
-  },
-  {
-    "id": "070da16e-b71f-9c8f-b13b-ccebeaf805d9",
-    "ts": "2026-12-31T11:34:32.505Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "4954aa0b-c7e4-ea10-7ca8-4d1fd9512ec2",
-    "ts": "2026-12-31T11:33:43.584Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "813a3843-d778-3566-2526-f0ca6663413c",
-    "ts": "2026-12-31T11:32:35.925Z",
-    "ch": "attitudefranco",
-    "artists": "Groovy Aardvark",
-    "title": "Boisson d'avril (1996)"
-  },
-  {
-    "id": "0481c34e-4925-c5ac-9302-d3fe07762392",
-    "ts": "2026-12-31T11:31:10.910Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
   }
 ]
