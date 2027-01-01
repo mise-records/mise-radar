@@ -1,5 +1,40 @@
 [
   {
+    "id": "866112ce-56db-6f5c-31c9-29c7969a7850",
+    "ts": "2027-01-01T00:03:51.271Z",
+    "ch": "lestubesfranco",
+    "artists": "Plastic Bertrand",
+    "title": "Tout petit la planete (1978)"
+  },
+  {
+    "id": "4ed894c4-e470-0157-ccd1-16b4d2af2b3b",
+    "ts": "2027-01-01T00:02:36.529Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "NYMPHE"
+  },
+  {
+    "id": "891becea-3760-ad6d-713e-6da967372d1f",
+    "ts": "2027-01-01T00:01:53.595Z",
+    "ch": "attitudefranco",
+    "artists": "VINCENT FORD",
+    "title": "CAFÉ"
+  },
+  {
+    "id": "260fb8ef-25ad-c251-972b-27a8f4887e09",
+    "ts": "2027-01-01T00:00:29.398Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "b0667d24-21fa-53f1-0ed9-c77fcd86e5b9",
+    "ts": "2027-01-01T00:00:08.574Z",
+    "ch": "attitudefranco",
+    "artists": "Fred Fortin",
+    "title": "Led Zeppline"
+  },
+  {
     "id": "093121b2-e9ca-57b6-8673-b7bc163f92d2",
     "ts": "2026-12-31T23:59:47.259Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Cafeine",
     "title": "La fin du monde (2006)"
-  },
-  {
-    "id": "f75bc08f-f253-af46-1fe5-9b9095145c87",
-    "ts": "2026-12-31T05:11:44.477Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "SEPTEMBRE"
-  },
-  {
-    "id": "a6f26793-b4a0-0078-d8e8-810b4e8c6733",
-    "ts": "2026-12-31T05:11:20.248Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "L'imaginaire #6 (la Resignation)"
-  },
-  {
-    "id": "bca0bb46-43e7-0179-9da4-814d9a8d9e71",
-    "ts": "2026-12-31T05:09:41.126Z",
-    "ch": "attitudefranco",
-    "artists": "PasMort",
-    "title": "Homme-rat"
-  },
-  {
-    "id": "365174d6-40c3-91f1-9258-5e82336870cd",
-    "ts": "2026-12-31T05:09:15.634Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
-  },
-  {
-    "id": "6440b92c-8977-0bef-ac71-7924731c4254",
-    "ts": "2026-12-31T05:09:14.899Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
   }
 ]
