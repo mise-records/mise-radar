@@ -1,5 +1,47 @@
 [
   {
+    "id": "32ce8ef0-d8d4-931a-1c12-33f76bbdca15",
+    "ts": "2027-01-01T16:59:58.618Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Audet",
+    "title": "Illegal"
+  },
+  {
+    "id": "d76fb012-35f2-c08b-b513-4c4a31b52870",
+    "ts": "2027-01-01T16:59:57.394Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "4fc74271-e375-5d86-8011-5c04ec474478",
+    "ts": "2027-01-01T16:59:31.983Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le picbois (1974)"
+  },
+  {
+    "id": "feeddc27-8596-f5d7-77b3-5353464e1c84",
+    "ts": "2027-01-01T16:57:17.155Z",
+    "ch": "influencefranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (Arthur Miro Afro House Edit)"
+  },
+  {
+    "id": "6993e05c-387e-36c1-d9c3-11a88d4055d3",
+    "ts": "2027-01-01T16:55:47.072Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Bebe - mstr 01"
+  },
+  {
+    "id": "c4549ece-72ed-5246-86a0-ce06a07f6fee",
+    "ts": "2027-01-01T16:54:56.148Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "b69b9fea-715a-72cb-1079-0c73d9b97365",
     "ts": "2027-01-01T16:52:26.077Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Navet Confit",
     "title": "Encore"
-  },
-  {
-    "id": "304d75d8-c64a-ebb3-613c-1c4e7626adb5",
-    "ts": "2026-12-31T22:14:17.644Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "fe1b1bff-0c55-b56b-71d3-c46f34b630c6",
-    "ts": "2026-12-31T22:13:45.415Z",
-    "ch": "influencefranco",
-    "artists": "Monk.E, Imposs, Neto Yuth",
-    "title": "Kings of di earth"
-  },
-  {
-    "id": "1deaff0b-f503-4922-4182-7f2b1842d715",
-    "ts": "2026-12-31T22:13:27.280Z",
-    "ch": "attitudefranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "40374905-7922-52a8-2b2c-f0cc480aaffc",
-    "ts": "2026-12-31T22:11:26.956Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "08b548cb-7069-6cd2-269f-91d0b755b5f0",
-    "ts": "2026-12-31T22:11:00.314Z",
-    "ch": "attitudefranco",
-    "artists": "Meghan Oak",
-    "title": "Chaos"
-  },
-  {
-    "id": "646a14cd-51bf-5849-d6c4-1483d42ceba4",
-    "ts": "2026-12-31T22:10:53.561Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Soir de scotch (1996)"
   }
 ]
