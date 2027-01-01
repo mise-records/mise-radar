@@ -1,5 +1,40 @@
 [
   {
+    "id": "7c1750f2-80b6-44cc-90cf-04ff99f76316",
+    "ts": "2027-01-01T02:09:20.171Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "Hors du temps"
+  },
+  {
+    "id": "efe2ca1c-5081-5fc6-da35-994c1cdfbe34",
+    "ts": "2027-01-01T02:08:59.223Z",
+    "ch": "lestubesfranco",
+    "artists": "Tex Lecor",
+    "title": "Le frigidaire (1972)"
+  },
+  {
+    "id": "62adf185-ec17-67b5-d2ae-7871cc419b43",
+    "ts": "2027-01-01T02:08:02.476Z",
+    "ch": "influencefranco",
+    "artists": "Thais et Lucill",
+    "title": "Si j'etais toi"
+  },
+  {
+    "id": "d9bdc25b-b42d-5088-651b-408214cbd937",
+    "ts": "2027-01-01T02:05:08.841Z",
+    "ch": "attitudefranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "a3470640-0e66-45ed-9988-9aed2c984e7c",
+    "ts": "2027-01-01T02:04:48.332Z",
+    "ch": "influencefranco",
+    "artists": "6ODEM3",
+    "title": "Hedi Dior"
+  },
+  {
     "id": "60c81c47-b65b-2505-9b37-6e4fe9dfa84f",
     "ts": "2027-01-01T02:03:28.659Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "La fin du show"
-  },
-  {
-    "id": "34f235a0-dbad-bafd-7c6a-061e142a46fd",
-    "ts": "2026-12-31T07:15:12.949Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "cd85e6de-6dd7-fb08-e3b7-885144b21638",
-    "ts": "2026-12-31T07:14:05.684Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dans l’temps"
-  },
-  {
-    "id": "3d792d9d-24ef-a49d-2378-31614f439337",
-    "ts": "2026-12-31T07:12:17.214Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Sans Toi (2003)"
-  },
-  {
-    "id": "6a0b08f3-80dc-3cbf-92e5-57c1701710af",
-    "ts": "2026-12-31T07:12:07.665Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "Pour Toi"
-  },
-  {
-    "id": "16b02584-b4ab-74fe-8286-0a5262d257ae",
-    "ts": "2026-12-31T07:11:15.203Z",
-    "ch": "attitudefranco",
-    "artists": "Orloge Simard",
-    "title": "A chacun son Waterloo"
   }
 ]
