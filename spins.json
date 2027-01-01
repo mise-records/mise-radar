@@ -1,5 +1,47 @@
 [
   {
+    "id": "b6557524-a126-eb66-3865-197c728e52ef",
+    "ts": "2027-01-01T17:20:00.672Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La bienseance (1975)"
+  },
+  {
+    "id": "2df80c05-2b3c-60aa-ce18-a5c91bbb14c5",
+    "ts": "2027-01-01T17:18:58.268Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "6cff1517-0aa0-8100-9651-1d6db84fdc6c",
+    "ts": "2027-01-01T17:18:07.032Z",
+    "ch": "attitudefranco",
+    "artists": "AIME CRASH TOMBE",
+    "title": "Corrina"
+  },
+  {
+    "id": "cf44c5a0-6caf-ddc9-b737-760ef604bd57",
+    "ts": "2027-01-01T17:17:10.961Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Le bon gars (1990)"
+  },
+  {
+    "id": "e875a72a-5cf3-6f56-836c-43384165b9c0",
+    "ts": "2027-01-01T17:15:19.986Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Bliye Sa"
+  },
+  {
+    "id": "6240d07a-c948-ecc3-37b3-e7f5249d5d71",
+    "ts": "2027-01-01T17:14:52.897Z",
+    "ch": "attitudefranco",
+    "artists": "Mimi O'Bonsawin",
+    "title": "Elle danse (Boogát remix)"
+  },
+  {
     "id": "6b4bf6e8-d3b1-e102-5c79-b44436cdf3db",
     "ts": "2027-01-01T17:13:41.094Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Caline de blues (1972)"
-  },
-  {
-    "id": "96d563ef-da38-aa81-0af9-fdf3025882db",
-    "ts": "2026-12-31T22:35:41.458Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Marche seul (1990)"
-  },
-  {
-    "id": "e3acf090-1142-f596-1ac3-e67eeba61eaf",
-    "ts": "2026-12-31T22:33:36.726Z",
-    "ch": "influencefranco",
-    "artists": "Lisa Leblanc",
-    "title": "Gossip"
-  },
-  {
-    "id": "1b0dcee4-16da-90e6-7bbc-d01cdae43948",
-    "ts": "2026-12-31T22:33:14.853Z",
-    "ch": "lestubesfranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "2936c1b9-4a5c-1627-3ac4-a0350a5fd92b",
-    "ts": "2026-12-31T22:32:57.192Z",
-    "ch": "attitudefranco",
-    "artists": "Bixi Boys",
-    "title": "Le ciel"
-  },
-  {
-    "id": "77bc409a-bc1d-29c8-1ef8-a41dc79ec210",
-    "ts": "2026-12-31T22:31:26.341Z",
-    "ch": "influencefranco",
-    "artists": "La Bronze",
-    "title": "L'amour enterre vivant"
-  },
-  {
-    "id": "94a8c229-fb0b-2fee-c5b2-c2ea2fb1795e",
-    "ts": "2026-12-31T22:29:44.157Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence-anne",
-    "title": "Polymorphe"
   }
 ]
