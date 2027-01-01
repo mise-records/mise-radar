@@ -1,5 +1,33 @@
 [
   {
+    "id": "b790852a-839c-75fb-5f9b-d786ccf9c7f0",
+    "ts": "2027-01-01T01:54:15.744Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
+    "id": "b2b8f1e5-ba4f-39e7-18da-4de985ec396b",
+    "ts": "2027-01-01T01:52:40.722Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "Dans ma tête"
+  },
+  {
+    "id": "3eb230a7-84d1-3c15-00f4-282b6a436c72",
+    "ts": "2027-01-01T01:52:38.073Z",
+    "ch": "attitudefranco",
+    "artists": "Mara Tremblay",
+    "title": "Tu m'intimides (2009)"
+  },
+  {
+    "id": "a45763b5-3b43-4696-da92-2f548b31cda6",
+    "ts": "2027-01-01T01:51:00.400Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Femme de reve (1973)"
+  },
+  {
     "id": "a70f8756-2990-ce18-01c0-c98429e5d948",
     "ts": "2027-01-01T01:50:09.056Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vincent Vallieres, Lili-Rose Vallieres",
     "title": "Dessine-moi"
-  },
-  {
-    "id": "1275ad88-ab48-995f-1df0-7e37ff04db3d",
-    "ts": "2026-12-31T07:00:12.412Z",
-    "ch": "lestubesfranco",
-    "artists": "Renee Claude",
-    "title": "Tu trouveras la paix dans ton coeur"
-  },
-  {
-    "id": "318a8031-0900-2c87-6f84-928583bb3a12",
-    "ts": "2026-12-31T06:57:39.205Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
-  },
-  {
-    "id": "ab14cbcf-9ebb-bdb9-b437-1c278d334fb8",
-    "ts": "2026-12-31T06:57:33.413Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "50b46183-4b44-8576-ed51-31e3c7620e3e",
-    "ts": "2026-12-31T06:57:03.408Z",
-    "ch": "attitudefranco",
-    "artists": "La Fievre",
-    "title": "La marge"
   }
 ]
