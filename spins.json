@@ -1,5 +1,33 @@
 [
   {
+    "id": "ee358618-3738-1486-1947-ff1e849c9092",
+    "ts": "2027-01-01T07:28:48.027Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "89ede0e0-0ef3-9d3e-cb49-a4c6c98528c2",
+    "ts": "2027-01-01T07:26:58.151Z",
+    "ch": "attitudefranco",
+    "artists": "Etienne Coppee",
+    "title": "Demain il fera beau"
+  },
+  {
+    "id": "dbd17afa-ee12-82d7-f448-51750c331d5d",
+    "ts": "2027-01-01T07:26:43.261Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Pierre",
+    "title": "Les enfants de l'avenir (1970)"
+  },
+  {
+    "id": "bfcb2287-ed5e-64da-8e84-d0b6b4fd3ed1",
+    "ts": "2027-01-01T07:24:34.259Z",
+    "ch": "influencefranco",
+    "artists": "Yes McCan",
+    "title": "Desiree (feat. Cape Tula & Yen Dough)"
+  },
+  {
     "id": "5afbf0d2-846e-362e-7f24-3f46df017bc9",
     "ts": "2027-01-01T07:23:41.017Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rainmen",
     "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "e4650735-e6c1-cde1-f08d-f1b1755384cc",
-    "ts": "2026-12-31T12:43:49.307Z",
-    "ch": "attitudefranco",
-    "artists": "Ve",
-    "title": "Ouvre-Moi"
-  },
-  {
-    "id": "f20fbbd9-15e7-93f1-84ef-dfec7ca65133",
-    "ts": "2026-12-31T12:42:17.656Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "e78ac748-7abc-851e-0ab2-423d16c651c4",
-    "ts": "2026-12-31T12:40:09.175Z",
-    "ch": "attitudefranco",
-    "artists": "David Bujold",
-    "title": "Donne-moe aux pauvres"
-  },
-  {
-    "id": "56b06fae-46cd-a5e6-2bb6-5e0ece9ab4df",
-    "ts": "2026-12-31T12:39:56.518Z",
-    "ch": "influencefranco",
-    "artists": "King Fali",
-    "title": "T'as Capté ? (feat. Shreez)"
   }
 ]
