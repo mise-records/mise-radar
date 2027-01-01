@@ -1,5 +1,33 @@
 [
   {
+    "id": "b21ceeb5-3ce1-0487-881e-a12a111dfd4c",
+    "ts": "2027-01-01T21:23:04.088Z",
+    "ch": "attitudefranco",
+    "artists": "Chenier",
+    "title": "Dans les cendres"
+  },
+  {
+    "id": "6c0cd4f0-632b-efa1-09f3-aa304adbb9e8",
+    "ts": "2027-01-01T21:22:15.280Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
+    "id": "963f36d6-2602-c8f1-2081-7c7844fcbcec",
+    "ts": "2027-01-01T21:21:36.331Z",
+    "ch": "influencefranco",
+    "artists": "Yvnnico",
+    "title": "Kryptonite"
+  },
+  {
+    "id": "dac84326-3e19-7352-adfa-8165c4239df1",
+    "ts": "2027-01-01T21:20:20.480Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis City (2015)"
+  },
+  {
     "id": "876064b8-2e09-52ae-2f30-113ae1a5848f",
     "ts": "2027-01-01T21:18:27.918Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lisa Leblanc",
     "title": "Dans l'jus"
-  },
-  {
-    "id": "28c6857b-1ed2-3efe-a4ca-65caeee97d00",
-    "ts": "2027-01-01T02:36:38.319Z",
-    "ch": "attitudefranco",
-    "artists": "Encore Malade",
-    "title": "Claudia"
-  },
-  {
-    "id": "da79714f-de21-b119-a1c6-2e54ec6af161",
-    "ts": "2027-01-01T02:34:17.939Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "S'il fallait (1995)"
-  },
-  {
-    "id": "db38e386-5a28-fce2-fe17-c6b3342672db",
-    "ts": "2027-01-01T02:33:59.246Z",
-    "ch": "influencefranco",
-    "artists": "SAM & Allen B",
-    "title": "Idiot"
-  },
-  {
-    "id": "db700006-0d2d-c671-0e87-ffa5ce6c567e",
-    "ts": "2027-01-01T02:33:50.543Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
   }
 ]
