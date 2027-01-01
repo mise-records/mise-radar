@@ -1,5 +1,33 @@
 [
   {
+    "id": "e5f6497a-4aa3-c2ea-7f90-958a3e039589",
+    "ts": "2027-01-01T11:04:42.894Z",
+    "ch": "influencefranco",
+    "artists": "Greezy",
+    "title": "JUSQU'AU LENDEMAIN"
+  },
+  {
+    "id": "02f97e2e-d002-9797-bc37-b945d900168d",
+    "ts": "2027-01-01T11:03:44.265Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "Ziggy (Un garçon...) (1991)"
+  },
+  {
+    "id": "a55855ff-1464-ffa8-57c4-4c3c13b650b5",
+    "ts": "2027-01-01T11:02:10.756Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "e510da8e-e19a-0316-3c75-a9884b93047e",
+    "ts": "2027-01-01T11:01:42.272Z",
+    "ch": "lestubesfranco",
+    "artists": "Luce Dufault",
+    "title": "Des milliards de choses"
+  },
+  {
     "id": "01a95b61-ac78-6da2-e62c-80a508b7fb7b",
     "ts": "2027-01-01T11:00:08.496Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vilain Pingouin",
     "title": "Deliquance (1992)"
-  },
-  {
-    "id": "7c57ca2d-088d-fb3e-6537-01ca4beb395b",
-    "ts": "2026-12-31T16:20:45.018Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "1be07917-673c-aedc-a5f7-9adcf8b83915",
-    "ts": "2026-12-31T16:18:20.616Z",
-    "ch": "influencefranco",
-    "artists": "Mantisse",
-    "title": "Rouge Cardinal"
-  },
-  {
-    "id": "85d2f603-2c05-5427-d96d-6589455e6580",
-    "ts": "2026-12-31T16:18:07.582Z",
-    "ch": "attitudefranco",
-    "artists": "Orlanda",
-    "title": "La meme"
-  },
-  {
-    "id": "8c14c12e-ff5d-de04-c3be-46baee4c464f",
-    "ts": "2026-12-31T16:17:44.821Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
