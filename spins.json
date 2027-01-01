@@ -1,5 +1,33 @@
 [
   {
+    "id": "cd2252f0-8849-b781-a0ff-bfef92f350ff",
+    "ts": "2027-01-01T12:28:52.561Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "35356d14-f849-4301-9362-69a3f5a66c86",
+    "ts": "2027-01-01T12:28:36.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "5eedd974-1191-fd0e-99a8-9e1b145a440b",
+    "ts": "2027-01-01T12:27:52.549Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Tout nu sur la plage (2006)"
+  },
+  {
+    "id": "8f1711e9-5c5a-6694-f1b4-ded66f9a93da",
+    "ts": "2027-01-01T12:25:36.538Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
     "id": "ba4a40b9-8195-5692-11a9-30b6d8da9832",
     "ts": "2027-01-01T12:24:21.556Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Lose It All"
-  },
-  {
-    "id": "b447e338-4401-6002-aad4-919dd57cf8a3",
-    "ts": "2026-12-31T17:42:12.100Z",
-    "ch": "lestubesfranco",
-    "artists": "Carla Bruni",
-    "title": "Quelqu'un m'a dit (2003)"
-  },
-  {
-    "id": "4edbd3af-6b21-6f89-1e9d-3b8ac5522058",
-    "ts": "2026-12-31T17:41:40.481Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "5735355e-a594-01b9-87c0-498c78944eac",
-    "ts": "2026-12-31T17:41:39.352Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Scott",
-    "title": "Woodstock"
-  },
-  {
-    "id": "111eeba7-35a7-1e11-a2ea-0b4b4b6dee5c",
-    "ts": "2026-12-31T17:38:53.716Z",
-    "ch": "attitudefranco",
-    "artists": "Rosemarie Gauthier, Kourage",
-    "title": "Chambre Noire"
   }
 ]
