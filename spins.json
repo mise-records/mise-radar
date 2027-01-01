@@ -1,5 +1,26 @@
 [
   {
+    "id": "6420d18b-13e8-153f-e512-ac15f9fe301b",
+    "ts": "2027-01-01T12:08:34.053Z",
+    "ch": "attitudefranco",
+    "artists": "Roch Voisine",
+    "title": "Darlin' (1990)"
+  },
+  {
+    "id": "7da7c79c-1f67-7c05-d2c6-23798187cf63",
+    "ts": "2027-01-01T12:06:28.325Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Trop d'amour (1995)"
+  },
+  {
+    "id": "6fb812a1-81f2-3e6f-2862-188de35f3c4e",
+    "ts": "2027-01-01T12:06:22.145Z",
+    "ch": "influencefranco",
+    "artists": "Theo Feels & Mayfly",
+    "title": "favorite shade (Version Française)"
+  },
+  {
     "id": "40832972-8717-f31f-8e4b-daa58e2bf2ec",
     "ts": "2027-01-01T12:04:21.406Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marjo",
     "title": "Provocante (1990)"
-  },
-  {
-    "id": "8173bee0-8a5b-68ec-9ac9-b6b38fb552f4",
-    "ts": "2026-12-31T17:24:26.467Z",
-    "ch": "influencefranco",
-    "artists": "Après Tout",
-    "title": "On fera briller le ciel"
-  },
-  {
-    "id": "8067a805-fba8-134c-780f-25ee9dd00527",
-    "ts": "2026-12-31T17:22:11.487Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacqueline Taieb",
-    "title": "7 heures du matin (1967)"
-  },
-  {
-    "id": "a584c532-5f5d-61d4-7e5a-d39429980ccb",
-    "ts": "2026-12-31T17:21:38.731Z",
-    "ch": "attitudefranco",
-    "artists": "Grand Public",
-    "title": "CAPS LOCK"
   }
 ]
