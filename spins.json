@@ -1,5 +1,47 @@
 [
   {
+    "id": "da79714f-de21-b119-a1c6-2e54ec6af161",
+    "ts": "2027-01-01T02:34:17.939Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "S'il fallait (1995)"
+  },
+  {
+    "id": "db38e386-5a28-fce2-fe17-c6b3342672db",
+    "ts": "2027-01-01T02:33:59.246Z",
+    "ch": "influencefranco",
+    "artists": "SAM & Allen B",
+    "title": "Idiot"
+  },
+  {
+    "id": "db700006-0d2d-c671-0e87-ffa5ce6c567e",
+    "ts": "2027-01-01T02:33:50.543Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "5e0582d5-e74e-a00b-de51-8fcef9f114b8",
+    "ts": "2027-01-01T02:31:01.846Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema, Rose Perron",
+    "title": "Tarot"
+  },
+  {
+    "id": "1a6ab356-1f8a-0d87-5eca-653ec1c0cc98",
+    "ts": "2027-01-01T02:30:28.328Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Presque rien (2000)"
+  },
+  {
+    "id": "9031796f-9d11-4c18-f6f4-513835da6d63",
+    "ts": "2027-01-01T02:29:26.488Z",
+    "ch": "influencefranco",
+    "artists": "Hansom Ēli",
+    "title": "Uma '26"
+  },
+  {
     "id": "c98e1d32-4533-7e0f-01b2-29e3bc34b3a4",
     "ts": "2027-01-01T02:27:46.002Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Corneille, Aya Nakamura, Trinix",
     "title": "Avec classe"
-  },
-  {
-    "id": "42aebf16-9b7e-3fc8-81bf-6b9d3e2594ab",
-    "ts": "2026-12-31T07:40:02.339Z",
-    "ch": "influencefranco",
-    "artists": "Connaisseur Ticaso",
-    "title": "Mon Monde"
-  },
-  {
-    "id": "6f12e804-c704-5002-e545-7127b54f4923",
-    "ts": "2026-12-31T07:40:01.407Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "06f863f2-ef53-cb87-a75f-b99c677c8919",
-    "ts": "2026-12-31T07:39:02.273Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "La complainte du phoque en Alaska (1974)"
-  },
-  {
-    "id": "c63a48fd-f601-59e4-6f76-587f8834df2a",
-    "ts": "2026-12-31T07:37:07.310Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
-  },
-  {
-    "id": "496f795b-edb3-c117-0611-8b368e586328",
-    "ts": "2026-12-31T07:36:11.879Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Maintenant ou jamais"
-  },
-  {
-    "id": "55f282bd-adc5-667e-a04a-95fa5ab021bc",
-    "ts": "2026-12-31T07:36:08.287Z",
-    "ch": "lestubesfranco",
-    "artists": "Genevieve Lapointe",
-    "title": "La rue Rachel"
   }
 ]
