@@ -1,5 +1,33 @@
 [
   {
+    "id": "8aac457c-104c-7782-defe-ec008f6e4f92",
+    "ts": "2027-01-01T23:53:57.350Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeïne",
+    "title": "Lettre d'amour (2013"
+  },
+  {
+    "id": "af8f69fd-2cf3-1e92-4da7-40b3c2eec782",
+    "ts": "2027-01-01T23:53:19.009Z",
+    "ch": "attitudefranco",
+    "artists": "Marianne Beaulieu",
+    "title": "L'art de bien parler"
+  },
+  {
+    "id": "1e99df23-2c60-24ac-a802-b1d37730160b",
+    "ts": "2027-01-01T23:51:55.128Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "bb9a2810-41e9-5b55-fd9a-b657d0f99759",
+    "ts": "2027-01-01T23:50:49.374Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Moisi moe'ssi (1996)"
+  },
+  {
     "id": "4e360083-0b1a-7a11-b89f-eb1478c9a06f",
     "ts": "2027-01-01T23:50:03.815Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "DVTR",
     "title": "Les Olympiques"
-  },
-  {
-    "id": "61167ac0-fd44-2e3b-7cbf-0eefd22d959b",
-    "ts": "2027-01-01T05:04:52.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Bien Avec Toi (2010)"
-  },
-  {
-    "id": "0b6cf806-437e-2784-5a4c-3b3abaef1d21",
-    "ts": "2027-01-01T05:02:32.575Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Intouchables",
-    "title": "J'ai mon voyage (1965)"
-  },
-  {
-    "id": "479b6cd7-a80a-3e4a-16ff-e9d36d7e2c3f",
-    "ts": "2027-01-01T05:02:08.190Z",
-    "ch": "influencefranco",
-    "artists": "Khaled",
-    "title": "C'est la vie (2012)"
-  },
-  {
-    "id": "7a8480f1-8a58-2d68-6eb8-aaa1f3492eca",
-    "ts": "2027-01-01T05:00:03.471Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute des Autres",
-    "title": "Debatis"
   }
 ]
