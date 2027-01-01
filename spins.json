@@ -1,5 +1,26 @@
 [
   {
+    "id": "b002d5e3-9d8c-cb5e-a6d4-a675e5889905",
+    "ts": "2027-01-01T21:52:48.510Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "MONSTRE"
+  },
+  {
+    "id": "afd9912c-21d3-962a-b572-0f90ec3541cc",
+    "ts": "2027-01-01T21:52:28.893Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "31210f69-28b3-2f96-3c70-fa64e5f89bcc",
+    "ts": "2027-01-01T21:50:33.542Z",
+    "ch": "attitudefranco",
+    "artists": "La Fonte",
+    "title": "Laissez-moi dormir"
+  },
+  {
     "id": "7dcd8204-19c4-7ed8-a1ac-ca4ac01ed6ed",
     "ts": "2027-01-01T21:49:21.542Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adrien Gallo & billie",
     "title": "sarah sahara"
-  },
-  {
-    "id": "c52fd570-96fd-bf99-5906-5c3bf07fd083",
-    "ts": "2027-01-01T03:03:44.415Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Corridor (1993)"
-  },
-  {
-    "id": "d3ffd639-851c-5d4f-c434-fc6fbf7893d7",
-    "ts": "2027-01-01T03:03:19.439Z",
-    "ch": "influencefranco",
-    "artists": "D-Track et Kalibre",
-    "title": "Pouce sur les frontières"
-  },
-  {
-    "id": "a518da54-439b-0925-ac81-64da16dd0fef",
-    "ts": "2027-01-01T03:03:15.195Z",
-    "ch": "attitudefranco",
-    "artists": "Will Verreault",
-    "title": "Feu de foret"
   }
 ]
