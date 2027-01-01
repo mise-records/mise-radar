@@ -1,5 +1,26 @@
 [
   {
+    "id": "0da23fd0-7624-6ae6-d056-34d75317bbbd",
+    "ts": "2027-01-01T18:48:42.881Z",
+    "ch": "attitudefranco",
+    "artists": "SAUF",
+    "title": "Porte à porte"
+  },
+  {
+    "id": "ce1bc8ed-efbd-7491-e447-e6bb19c6c990",
+    "ts": "2027-01-01T18:46:48.508Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Elle s'appelait Serge (2009)"
+  },
+  {
+    "id": "d4db095b-dcee-cfc6-90a2-79e0af490cfa",
+    "ts": "2027-01-01T18:45:27.072Z",
+    "ch": "attitudefranco",
+    "artists": "Simple Plan",
+    "title": "Jet Lag (avec Marie-Mai) (2011)"
+  },
+  {
     "id": "d610554e-0ee2-0406-9b03-c33db354ffb2",
     "ts": "2027-01-01T18:43:41.104Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "b24de44a-e627-ae98-42de-ea1acd091154",
-    "ts": "2026-12-31T23:57:07.619Z",
-    "ch": "attitudefranco",
-    "artists": "King Melrose & Katrine Sansregret",
-    "title": "Pour que tu m'aimes"
-  },
-  {
-    "id": "007cff3e-f421-ceaf-e990-e3302e49699e",
-    "ts": "2026-12-31T23:56:55.554Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Soiree de fille (2003)"
-  },
-  {
-    "id": "61026332-0db6-9dc8-6234-c0425d260e8f",
-    "ts": "2026-12-31T23:55:52.148Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon",
-    "title": "Led Lights (ft. Greezy)"
   }
 ]
