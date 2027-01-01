@@ -1,5 +1,26 @@
 [
   {
+    "id": "9fd2ed9c-a1d1-4d66-05a9-8b2ac856af5c",
+    "ts": "2027-01-01T13:53:11.731Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "J'ai vu (1990)"
+  },
+  {
+    "id": "57560bee-293d-08ac-e875-f68edffd5caa",
+    "ts": "2027-01-01T13:51:12.529Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe B",
+    "title": "La jeunesse est un autre pays"
+  },
+  {
+    "id": "46202c76-af8f-60a9-4d6c-68d675221dd3",
+    "ts": "2027-01-01T13:50:11.914Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "cb32634a-6616-7caa-1a72-68d14fffd853",
     "ts": "2027-01-01T13:48:44.491Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Connaisseur",
     "title": "A Montreal"
-  },
-  {
-    "id": "9821a901-bece-f097-648c-6175c4befe55",
-    "ts": "2026-12-31T19:07:14.347Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Encore et encore (1985)"
-  },
-  {
-    "id": "786d1dd8-4941-bafe-0ae2-ac80bd42299c",
-    "ts": "2026-12-31T19:06:47.255Z",
-    "ch": "influencefranco",
-    "artists": "Classe Moyenne",
-    "title": "Autour du feu"
-  },
-  {
-    "id": "6e42355c-533c-e2e2-13f5-2e6d4712d876",
-    "ts": "2026-12-31T19:05:50.108Z",
-    "ch": "attitudefranco",
-    "artists": "maudit vincent",
-    "title": "Complique"
   }
 ]
