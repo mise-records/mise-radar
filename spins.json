@@ -1,5 +1,33 @@
 [
   {
+    "id": "0ad7c5b5-8b1a-4b49-8ea5-940d46552534",
+    "ts": "2027-01-01T11:38:32.874Z",
+    "ch": "influencefranco",
+    "artists": "Eli Rose",
+    "title": "Les etoiles"
+  },
+  {
+    "id": "ddaa5245-9d56-54dd-b570-da160a18b843",
+    "ts": "2027-01-01T11:36:56.532Z",
+    "ch": "attitudefranco",
+    "artists": "David Bujold",
+    "title": "Donne-moe aux pauvres"
+  },
+  {
+    "id": "95c56eea-39e3-f58f-3f7c-f233a14dd237",
+    "ts": "2027-01-01T11:36:11.264Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "7916a671-e1de-0100-6205-fb69da7a26c7",
+    "ts": "2027-01-01T11:36:05.845Z",
+    "ch": "influencefranco",
+    "artists": "BB PUMA",
+    "title": "Intoxicated"
+  },
+  {
     "id": "3a27eb8e-76f6-5737-6004-4967aba98a67",
     "ts": "2027-01-01T11:33:40.408Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Queen Drey",
     "title": "Elle brille"
-  },
-  {
-    "id": "b21a03ab-5748-e821-e744-062c34f8accc",
-    "ts": "2026-12-31T16:54:49.623Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "bd9ec21c-024f-a2d3-9632-95d2085a9d2f",
-    "ts": "2026-12-31T16:53:30.750Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres",
-    "title": "Homme de rien"
-  },
-  {
-    "id": "a2eab7fb-807a-176c-3279-b9e53108366c",
-    "ts": "2026-12-31T16:51:42.783Z",
-    "ch": "influencefranco",
-    "artists": "DFresh Banger",
-    "title": "Renaissance"
-  },
-  {
-    "id": "cff59360-189d-6870-5882-32553d5acd7f",
-    "ts": "2026-12-31T16:51:37.066Z",
-    "ch": "lestubesfranco",
-    "artists": "Nada Surf",
-    "title": "La pour ca"
   }
 ]
