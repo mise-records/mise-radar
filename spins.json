@@ -1,5 +1,26 @@
 [
   {
+    "id": "05e62ae7-fa8d-ccf1-6600-6b5c116ce5b1",
+    "ts": "2027-01-01T00:51:45.193Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Rockeuse (1984)"
+  },
+  {
+    "id": "e804c8f6-9160-79d0-fe6e-62e731965fab",
+    "ts": "2027-01-01T00:51:35.735Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
+    "id": "c13d6ed8-555d-eb14-68e5-94f8f26bd213",
+    "ts": "2027-01-01T00:50:59.389Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Marcia Baila (1985)"
+  },
+  {
     "id": "edf41e34-e2bb-bdcd-8617-07be1f16448d",
     "ts": "2027-01-01T00:48:45.063Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Trois Accords",
     "title": "Dans mon corps (2009)"
-  },
-  {
-    "id": "98845973-ecb3-03cd-f2c3-41d9a2423f97",
-    "ts": "2026-12-31T05:57:50.768Z",
-    "ch": "attitudefranco",
-    "artists": "Les Vautours",
-    "title": "Parechoc"
-  },
-  {
-    "id": "bc023d6e-2a9d-08b9-b308-8421d62d86f6",
-    "ts": "2026-12-31T05:55:57.196Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "J'en ai plein mon cass (2016)"
-  },
-  {
-    "id": "b38969f8-4f07-ce2b-4cd5-c9095be838ad",
-    "ts": "2026-12-31T05:55:39.649Z",
-    "ch": "attitudefranco",
-    "artists": "David Pineau",
-    "title": "Drapeau noir"
   }
 ]
