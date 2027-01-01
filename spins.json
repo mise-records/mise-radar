@@ -1,5 +1,40 @@
 [
   {
+    "id": "edf41e34-e2bb-bdcd-8617-07be1f16448d",
+    "ts": "2027-01-01T00:48:45.063Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott",
+    "title": "T'etais ou?"
+  },
+  {
+    "id": "b24f0d24-edd9-88f0-0e42-f4256eff0852",
+    "ts": "2027-01-01T00:47:55.400Z",
+    "ch": "attitudefranco",
+    "artists": "Laure Herno",
+    "title": "De toutes les couleurs"
+  },
+  {
+    "id": "eb888e22-d392-8f57-b721-d2a1896c1f47",
+    "ts": "2027-01-01T00:47:10.978Z",
+    "ch": "lestubesfranco",
+    "artists": "Véronique Sanson",
+    "title": "Amoureuse (1972)"
+  },
+  {
+    "id": "226354a2-6988-923d-f0c9-e4e54348c8e5",
+    "ts": "2027-01-01T00:45:16.381Z",
+    "ch": "influencefranco",
+    "artists": "Naïma Frank",
+    "title": "Peau blanche"
+  },
+  {
+    "id": "36bb22e6-ea17-e7a1-2c9d-c5012455744c",
+    "ts": "2027-01-01T00:44:56.646Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "J'entends tout ce qui joue ( dans ta tete )"
+  },
+  {
     "id": "a312a107-8d25-54c5-ece5-5f68ef5748d3",
     "ts": "2027-01-01T00:43:02.028Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "David Pineau",
     "title": "Drapeau noir"
-  },
-  {
-    "id": "2bfedb38-fb8b-a491-5964-913ab7c55b9b",
-    "ts": "2026-12-31T05:55:15.498Z",
-    "ch": "influencefranco",
-    "artists": "Loco Locass",
-    "title": "Groove grave (2004)"
-  },
-  {
-    "id": "947a3299-84ed-7668-fd84-0d021e7d4a38",
-    "ts": "2026-12-31T05:52:30.304Z",
-    "ch": "attitudefranco",
-    "artists": "RoseGarage",
-    "title": "Tu es ailleurs"
-  },
-  {
-    "id": "c51f7200-5421-5325-30ff-89e605452f4a",
-    "ts": "2026-12-31T05:51:35.767Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrick Norman",
-    "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "e4219266-cfac-faa6-216f-c51946fa2b6e",
-    "ts": "2026-12-31T05:51:09.965Z",
-    "ch": "influencefranco",
-    "artists": "Coeur De Pirate",
-    "title": "Crepuscule"
-  },
-  {
-    "id": "6b8fc437-b385-fa4d-7b94-43f091972e46",
-    "ts": "2026-12-31T05:49:06.195Z",
-    "ch": "influencefranco",
-    "artists": "Mc12",
-    "title": "C'est la vie"
   }
 ]
