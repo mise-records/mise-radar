@@ -1,5 +1,40 @@
 [
   {
+    "id": "11e67dc3-ecde-d669-04c9-c95693802893",
+    "ts": "2027-01-01T21:33:01.013Z",
+    "ch": "influencefranco",
+    "artists": "Noem",
+    "title": "SANS TOi"
+  },
+  {
+    "id": "2618fe57-14e8-4e71-351a-24238a0c9401",
+    "ts": "2027-01-01T21:32:16.522Z",
+    "ch": "attitudefranco",
+    "artists": "BAAB",
+    "title": "Cherche-moi"
+  },
+  {
+    "id": "c5e338a3-2e93-f5ec-87fd-47ea4d99befc",
+    "ts": "2027-01-01T21:30:23.536Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "033cfab7-6e9d-e5ba-9504-1a13aa361d76",
+    "ts": "2027-01-01T21:30:04.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "ab6e0300-33fb-cdd1-e45b-ae1eb6f372b7",
+    "ts": "2027-01-01T21:29:22.146Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Il y rêve encore"
+  },
+  {
     "id": "750a13dd-4334-7e15-ca91-0c17f829d31f",
     "ts": "2027-01-01T21:26:57.165Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Redge Olibrice",
     "title": "Avec Toi (Radio Edit)"
-  },
-  {
-    "id": "2f7d45ab-17d3-bbc9-81fe-d0c1ab1bab1c",
-    "ts": "2027-01-01T02:45:22.094Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Si Señor"
-  },
-  {
-    "id": "3e31a26a-c12d-7990-e083-b6e91fe8095f",
-    "ts": "2027-01-01T02:44:45.558Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "La fuite (2005)"
-  },
-  {
-    "id": "ac69701a-a2ce-1695-0400-bc7fee40a148",
-    "ts": "2027-01-01T02:43:07.060Z",
-    "ch": "influencefranco",
-    "artists": "Chloe Doyon, Mc Grizz",
-    "title": "Pouvoir magique"
-  },
-  {
-    "id": "2292d58b-2cf9-bc3b-de4b-be8950a49153",
-    "ts": "2027-01-01T02:42:07.122Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Feel Good"
-  },
-  {
-    "id": "66e7ba82-7cbc-644d-0bec-d13faa27f0c1",
-    "ts": "2027-01-01T02:41:44.510Z",
-    "ch": "attitudefranco",
-    "artists": "Phéromones",
-    "title": "Moi et moi"
   }
 ]
