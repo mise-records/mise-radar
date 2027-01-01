@@ -1,5 +1,26 @@
 [
   {
+    "id": "0b885c4b-408a-bc23-0bff-f08c8aa2bf26",
+    "ts": "2027-01-01T16:13:33.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "fb02c01f-3a65-83c9-c8fc-a2ffaff9cf74",
+    "ts": "2027-01-01T16:12:47.209Z",
+    "ch": "influencefranco",
+    "artists": "KC L.M.N.O.P.",
+    "title": "Ta yeul vis ta vie et reste en vie"
+  },
+  {
+    "id": "82a289a2-1a86-2949-15f3-70771c8b3973",
+    "ts": "2027-01-01T16:12:46.144Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Lavoie",
+    "title": "Tension attention (1984)"
+  },
+  {
     "id": "b9135574-bf20-940f-a727-472c27369ef8",
     "ts": "2027-01-01T16:09:56.128Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Lisa LeBlanc",
     "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
-  },
-  {
-    "id": "e32c992e-ac64-0145-aa55-dd5fec833149",
-    "ts": "2026-12-31T21:32:56.920Z",
-    "ch": "influencefranco",
-    "artists": "Nibi704",
-    "title": "Pas la peine"
-  },
-  {
-    "id": "8bf51c46-a1f0-a909-0ae2-379af0291f61",
-    "ts": "2026-12-31T21:31:30.328Z",
-    "ch": "attitudefranco",
-    "artists": "Ariane Roy",
-    "title": "Si je rampe"
-  },
-  {
-    "id": "c823c405-2ffc-ecad-c6a4-b74a4c088f08",
-    "ts": "2026-12-31T21:29:47.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "L'amour c'est pas pour les peureux"
   }
 ]
