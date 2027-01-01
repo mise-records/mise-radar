@@ -1,5 +1,40 @@
 [
   {
+    "id": "3a27eb8e-76f6-5737-6004-4967aba98a67",
+    "ts": "2027-01-01T11:33:40.408Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "a66b6726-b196-d009-8627-0c3a80d15ab3",
+    "ts": "2027-01-01T11:32:41.451Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Marrakech"
+  },
+  {
+    "id": "28a1eca8-bdac-4466-a68e-2e611a36a1e3",
+    "ts": "2027-01-01T11:32:35.542Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Chats sauvages (1986)"
+  },
+  {
+    "id": "f4d7a856-42f5-3707-47db-7ce732eb82ed",
+    "ts": "2027-01-01T11:31:25.618Z",
+    "ch": "attitudefranco",
+    "artists": "Chats Sauvages",
+    "title": "Marjo a propos de"
+  },
+  {
+    "id": "6e51bfe6-af14-5e9b-2d7a-f99ee851ca33",
+    "ts": "2027-01-01T11:30:22.004Z",
+    "ch": "influencefranco",
+    "artists": "Gino Deca",
+    "title": "Ranceuse"
+  },
+  {
     "id": "8941d0f2-9b1c-e08e-d20b-fa279d5aa2a9",
     "ts": "2027-01-01T11:28:49.141Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Nada Surf",
     "title": "La pour ca"
-  },
-  {
-    "id": "bc8d79dc-b782-d30a-ae1f-8723183c4f59",
-    "ts": "2026-12-31T16:49:55.216Z",
-    "ch": "attitudefranco",
-    "artists": "Paige Barlow",
-    "title": "Et puis merde"
-  },
-  {
-    "id": "ec34a790-70c4-0b89-91d4-2c38a14dbd8a",
-    "ts": "2026-12-31T16:48:27.388Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "3b0f1c3c-2c9e-4c98-95dc-b3bc36831474",
-    "ts": "2026-12-31T16:47:47.845Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Beliveau",
-    "title": "Cover girl (1985)"
-  },
-  {
-    "id": "abcf4b0f-5744-cbff-a2c0-b1b512998734",
-    "ts": "2026-12-31T16:47:24.308Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Yeux Rouges"
-  },
-  {
-    "id": "5a488148-3cda-d3ae-8d61-19ac9210667f",
-    "ts": "2026-12-31T16:45:51.910Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Yihou"
   }
 ]
