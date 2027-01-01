@@ -1,5 +1,40 @@
 [
   {
+    "id": "933b29c7-b77b-bb4a-9831-8825b110f8bf",
+    "ts": "2027-01-01T00:18:06.108Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Bashung",
+    "title": "Osez Josephine (1991)"
+  },
+  {
+    "id": "2a2a8a35-608f-2d3b-41c0-a438789b16f9",
+    "ts": "2027-01-01T00:17:37.190Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Vrai Charo"
+  },
+  {
+    "id": "f5061184-0e8f-7965-de29-95bd1e6fa6cb",
+    "ts": "2027-01-01T00:17:11.594Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "b34996b8-0c12-fda5-9efb-a9e49f3af190",
+    "ts": "2027-01-01T00:14:53.103Z",
+    "ch": "attitudefranco",
+    "artists": "Malartic",
+    "title": "SHE-BARI"
+  },
+  {
+    "id": "dd827f3c-1aab-8546-b761-28ef24a8badd",
+    "ts": "2027-01-01T00:14:01.683Z",
+    "ch": "influencefranco",
+    "artists": "Samian Feat. Shauit",
+    "title": "Les nomades (2007)"
+  },
+  {
     "id": "089bf2c0-6df4-d45e-ce99-85ecb5a5e78a",
     "ts": "2027-01-01T00:12:28.468Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Victime",
     "title": "Fatigue"
-  },
-  {
-    "id": "86ee079e-9ab1-e6b5-5ce3-831814d91798",
-    "ts": "2026-12-31T05:26:05.365Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
-  },
-  {
-    "id": "b9b74a43-3bbf-366d-c40d-afdb94d0affb",
-    "ts": "2026-12-31T05:25:00.077Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "21455c81-9b5a-faa8-9a92-713be218527d",
-    "ts": "2026-12-31T05:22:46.931Z",
-    "ch": "attitudefranco",
-    "artists": "Max Planck",
-    "title": "Son audible"
-  },
-  {
-    "id": "e9c1c5bc-0c89-0868-760f-4f7a8e0e52e1",
-    "ts": "2026-12-31T05:22:35.153Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
-  },
-  {
-    "id": "5a414417-9622-2cea-f854-01b6576703fa",
-    "ts": "2026-12-31T05:21:06.546Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Des mots qui sonnent (1991)"
   }
 ]
