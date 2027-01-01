@@ -1,5 +1,26 @@
 [
   {
+    "id": "76ba2d39-606d-77b8-da49-48b86de16cf8",
+    "ts": "2027-01-01T22:27:06.294Z",
+    "ch": "influencefranco",
+    "artists": "Shreez",
+    "title": "MINIMUM"
+  },
+  {
+    "id": "13d5c16e-7242-3a87-4c6e-339faa8b40a9",
+    "ts": "2027-01-01T22:26:12.948Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Greenlight"
+  },
+  {
+    "id": "33b5dde5-3319-bf1a-8483-7c2f9231bd56",
+    "ts": "2027-01-01T22:24:59.285Z",
+    "ch": "attitudefranco",
+    "artists": "Lord Huron",
+    "title": "Ton Autre Vie (feat. Sarah Dugas)"
+  },
+  {
     "id": "879b51f6-8f1b-9450-5834-eaf5fadd2afb",
     "ts": "2027-01-01T22:23:42.759Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Keny Arkana",
     "title": "Quelque chose de pur"
-  },
-  {
-    "id": "91e379ea-c12c-c14c-02ad-837da589d526",
-    "ts": "2027-01-01T03:35:59.533Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "f0207ab8-9668-a0a3-2241-44f66f2034a3",
-    "ts": "2027-01-01T03:34:43.529Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Cash City (1990)"
-  },
-  {
-    "id": "1f61c727-23f3-536c-a73d-e05e2a227de9",
-    "ts": "2027-01-01T03:33:48.907Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Pour de l'argent"
   }
 ]
