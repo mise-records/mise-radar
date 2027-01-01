@@ -1,5 +1,33 @@
 [
   {
+    "id": "874044c5-ae2a-3031-c605-5733fb8b5601",
+    "ts": "2027-01-01T20:04:13.425Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
+    "id": "daf4c342-1719-60eb-6b08-6ed799c1da96",
+    "ts": "2027-01-01T20:02:16.560Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "La maudite machine (1975)"
+  },
+  {
+    "id": "f3a96fdb-3e8a-5dbb-5d9a-7449e9890f3d",
+    "ts": "2027-01-01T19:59:47.246Z",
+    "ch": "attitudefranco",
+    "artists": "Julie Masse",
+    "title": "Les Idees Noires (1992)"
+  },
+  {
+    "id": "ae3d7824-4986-2390-949f-6dc8bd54d335",
+    "ts": "2027-01-01T19:59:36.782Z",
+    "ch": "influencefranco",
+    "artists": "Trans-X",
+    "title": "Vivre sur video (1986)"
+  },
+  {
     "id": "dedaf255-cb52-dda1-29ab-c6fe26983b77",
     "ts": "2027-01-01T19:58:56.296Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Casabon",
     "title": "Rose (feat. BLXWD)"
-  },
-  {
-    "id": "29157f3c-9294-0607-eb3b-b4ad1e6553c3",
-    "ts": "2027-01-01T01:13:52.091Z",
-    "ch": "lestubesfranco",
-    "artists": "Fanny Bloom",
-    "title": "Danse (2014)"
-  },
-  {
-    "id": "63af6a07-c32c-909d-1cbd-b4a982ef02df",
-    "ts": "2027-01-01T01:12:53.508Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Premonition"
-  },
-  {
-    "id": "558957f3-a452-5eb0-35ed-d39ff0334ab8",
-    "ts": "2027-01-01T01:10:30.444Z",
-    "ch": "influencefranco",
-    "artists": "Rieau, Ketsmy",
-    "title": "Ansanm"
-  },
-  {
-    "id": "0c1f10b5-d6ed-6ce4-ba92-db7893264652",
-    "ts": "2027-01-01T01:09:58.313Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
   }
 ]
