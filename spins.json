@@ -1,5 +1,33 @@
 [
   {
+    "id": "3fc46caf-1be1-b849-6676-bec9a3fa1804",
+    "ts": "2027-01-01T09:09:05.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "dbf8f23d-075e-7bd4-b5e1-e9ed99469656",
+    "ts": "2027-01-01T09:08:00.431Z",
+    "ch": "attitudefranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "2f1db0df-eeff-8e99-ce4f-ca4cd22be9f7",
+    "ts": "2027-01-01T09:07:11.834Z",
+    "ch": "influencefranco",
+    "artists": "Taktika",
+    "title": "Nouveau chapitre (ft. Mindflip)"
+  },
+  {
+    "id": "7e0eacce-867d-ebc0-fcca-e65a3231f660",
+    "ts": "2027-01-01T09:06:56.662Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Welcome soleil (1977)"
+  },
+  {
     "id": "ba3e397e-30b1-dc94-0d1d-6148dd20bec1",
     "ts": "2027-01-01T09:04:45.646Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bruno Pelletier",
     "title": "En manque de toi (1995)"
-  },
-  {
-    "id": "94f71ebd-24b3-abaf-6059-07c8ecfa5f42",
-    "ts": "2026-12-31T14:24:27.234Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
-  },
-  {
-    "id": "51f53eb2-b6f0-726d-bbf8-1e6ceba87e6d",
-    "ts": "2026-12-31T14:23:45.637Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Y'a des matins (1990)"
-  },
-  {
-    "id": "f5b73b62-897c-111a-60e9-8beaf0cda7f7",
-    "ts": "2026-12-31T14:22:22.611Z",
-    "ch": "attitudefranco",
-    "artists": "Les Reynette",
-    "title": "Nellie go to sleep"
-  },
-  {
-    "id": "59b90f5e-77df-e32f-757e-a365ffe9efd9",
-    "ts": "2026-12-31T14:21:55.761Z",
-    "ch": "influencefranco",
-    "artists": "Virginie B",
-    "title": "Autoportrait"
   }
 ]
