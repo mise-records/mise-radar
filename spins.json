@@ -1,5 +1,47 @@
 [
   {
+    "id": "43b1889b-8f3d-a8f8-80a2-8fe5a7543e86",
+    "ts": "2027-01-01T07:48:58.886Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Extraordinaire"
+  },
+  {
+    "id": "256a91f8-c9f9-dc6a-705f-de5c7f4cfae4",
+    "ts": "2027-01-01T07:48:57.803Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Siffler sur la colline (1969)"
+  },
+  {
+    "id": "662f26e5-c350-267c-7a50-60ce3514ef3c",
+    "ts": "2027-01-01T07:47:05.951Z",
+    "ch": "attitudefranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
+    "id": "c54c09b3-b4cd-cd64-0e7f-feef16fad9e6",
+    "ts": "2027-01-01T07:46:20.629Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Khadija El Warzazia",
+    "title": "Mok ya mok"
+  },
+  {
+    "id": "181209f1-4987-c0af-dcb4-252b2ee5f912",
+    "ts": "2027-01-01T07:44:50.253Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "f7b04187-50e6-fbdb-0e95-9c415babdcc1",
+    "ts": "2027-01-01T07:44:41.564Z",
+    "ch": "attitudefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Pourquoi j'écris"
+  },
+  {
     "id": "4862aaae-310c-6c8f-17e4-615392293ae0",
     "ts": "2027-01-01T07:41:41.273Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "7694dc38-d2fd-8281-2d76-2582080f2cd5",
-    "ts": "2026-12-31T13:04:01.386Z",
-    "ch": "influencefranco",
-    "artists": "La Monarque",
-    "title": "CABOT"
-  },
-  {
-    "id": "8f8192bf-8333-e673-be43-ba665ed3fa7a",
-    "ts": "2026-12-31T13:02:40.490Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "J’arrive à la ville"
-  },
-  {
-    "id": "bb154ca5-db33-fdb7-50d0-8adc34cafb3b",
-    "ts": "2026-12-31T13:01:30.800Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "8ebcd901-a6bb-c595-1321-ff8dc50aa805",
-    "ts": "2026-12-31T12:59:54.193Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Félix",
-    "title": "Quand tu s'ras là"
-  },
-  {
-    "id": "ef60e9a0-b4c8-138e-ae54-64f14463acbe",
-    "ts": "2026-12-31T12:59:28.844Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "2ff73254-b7d3-89d1-a516-9c9edf805e09",
-    "ts": "2026-12-31T12:59:25.368Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Rivard",
-    "title": "Liberer le tresor (1987)"
   }
 ]
