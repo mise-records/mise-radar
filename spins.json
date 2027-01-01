@@ -1,5 +1,26 @@
 [
   {
+    "id": "dd9c0686-7e81-bfcf-6f80-1b59c783c269",
+    "ts": "2027-01-01T08:22:44.318Z",
+    "ch": "influencefranco",
+    "artists": "Barnev",
+    "title": "J'essaie d'oublier"
+  },
+  {
+    "id": "2bec7119-ef90-0032-4dd8-27305db7b63f",
+    "ts": "2027-01-01T08:22:24.588Z",
+    "ch": "attitudefranco",
+    "artists": "Vidjay Rangaya",
+    "title": "Deja demain"
+  },
+  {
+    "id": "7fc48843-9be5-f280-2b53-31e9d18b5aab",
+    "ts": "2027-01-01T08:21:21.125Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
     "id": "965f70b6-72ef-ffe1-f722-3c4cc510ff3f",
     "ts": "2027-01-01T08:19:38.032Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Angine de Poitrine",
     "title": "Fabienk"
-  },
-  {
-    "id": "9ca15103-ad3d-1925-1c23-8d8ddd3aa403",
-    "ts": "2026-12-31T13:38:48.437Z",
-    "ch": "influencefranco",
-    "artists": "Sunny",
-    "title": "Te Quiero"
-  },
-  {
-    "id": "40e6114c-0c79-3836-639c-02bc7016ba68",
-    "ts": "2026-12-31T13:37:24.317Z",
-    "ch": "lestubesfranco",
-    "artists": "Ingrid St-Pierre",
-    "title": "Tokyo Jellybean"
-  },
-  {
-    "id": "dc75bd1e-3b51-2190-20ff-887a08f84700",
-    "ts": "2026-12-31T13:36:29.828Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
   }
 ]
