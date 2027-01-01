@@ -1,5 +1,26 @@
 [
   {
+    "id": "516883ad-591f-f7bc-09f2-ad55667d27e8",
+    "ts": "2027-01-01T17:03:07.105Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Belle Voiture"
+  },
+  {
+    "id": "f265e95f-6cd6-66bb-d407-38049b7990bf",
+    "ts": "2027-01-01T17:02:53.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "J'irai ou tu iras (1995)"
+  },
+  {
+    "id": "f3253927-68fb-9683-d323-92f39afccfa4",
+    "ts": "2027-01-01T17:01:59.362Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
     "id": "32ce8ef0-d8d4-931a-1c12-33f76bbdca15",
     "ts": "2027-01-01T16:59:58.618Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Darren Vaudreuil",
     "title": "Mauvais garçon"
-  },
-  {
-    "id": "a72c1f57-5743-fb5e-932b-c71b89021732",
-    "ts": "2026-12-31T22:18:20.345Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "04d390d1-4c6d-8db2-874b-064ec22d88cd",
-    "ts": "2026-12-31T22:17:51.675Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "ecc7713c-6ef5-8d71-dbed-58a452670e45",
-    "ts": "2026-12-31T22:16:24.943Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
   }
 ]
