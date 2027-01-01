@@ -1,5 +1,33 @@
 [
   {
+    "id": "8941d0f2-9b1c-e08e-d20b-fa279d5aa2a9",
+    "ts": "2027-01-01T11:28:49.141Z",
+    "ch": "attitudefranco",
+    "artists": "Ivytide",
+    "title": "Detours"
+  },
+  {
+    "id": "1a67cb75-39af-e689-9c5f-175217c18dc1",
+    "ts": "2027-01-01T11:28:13.363Z",
+    "ch": "lestubesfranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "65f4d2bc-c34d-f18b-ab2f-eb5fc2bfd2b6",
+    "ts": "2027-01-01T11:27:09.391Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Uber (feat. Tizzo)"
+  },
+  {
+    "id": "c3270fee-e0d1-24d0-d6fb-8eab4c79a265",
+    "ts": "2027-01-01T11:25:38.057Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson & Solann",
+    "title": "Ça va"
+  },
+  {
     "id": "ba7c2b70-7175-4b76-23a7-f77a690c7563",
     "ts": "2027-01-01T11:24:45.130Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "FouKi",
     "title": "Yihou"
-  },
-  {
-    "id": "e58f0533-5260-8e1a-7b14-27b20e13ab5c",
-    "ts": "2026-12-31T16:45:05.358Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "L'amour au temps de la fin des temps"
-  },
-  {
-    "id": "83618815-87cd-69a0-c128-c412fb04b6bc",
-    "ts": "2026-12-31T16:43:34.307Z",
-    "ch": "attitudefranco",
-    "artists": "Emma Lepine",
-    "title": "Dechire mes pages"
-  },
-  {
-    "id": "2beea5c8-b5c1-f057-bf88-48b92038d8a2",
-    "ts": "2026-12-31T16:42:12.627Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Et pourtant (1963)"
-  },
-  {
-    "id": "62112d08-d20c-3139-0001-3eefeff40347",
-    "ts": "2026-12-31T16:41:54.411Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
