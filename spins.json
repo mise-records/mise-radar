@@ -1,5 +1,19 @@
 [
   {
+    "id": "a312a107-8d25-54c5-ece5-5f68ef5748d3",
+    "ts": "2027-01-01T00:43:02.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "32dbdac0-dcba-95f0-513e-46eb99a4692a",
+    "ts": "2027-01-01T00:42:52.103Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
     "id": "8ba76e5c-1f1d-de34-39cc-812eb1e5b8bf",
     "ts": "2027-01-01T00:41:33.753Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mc12",
     "title": "C'est la vie"
-  },
-  {
-    "id": "3cd29590-6bef-8251-7300-2f383d8cf540",
-    "ts": "2026-12-31T05:47:47.308Z",
-    "ch": "attitudefranco",
-    "artists": "Dany Nicolas",
-    "title": "Ravale ta pluie"
-  },
-  {
-    "id": "f6f2687b-2cda-38b4-6d62-ce848b504733",
-    "ts": "2026-12-31T05:47:26.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
   }
 ]
