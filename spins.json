@@ -1,5 +1,40 @@
 [
   {
+    "id": "36633e78-3813-255d-3c2c-3bc177259142",
+    "ts": "2027-01-01T03:14:22.240Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "FRAGILE"
+  },
+  {
+    "id": "fbd5fc78-d2c8-26e8-2ab7-11fa571a0fcd",
+    "ts": "2027-01-01T03:13:38.264Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "9ea5c769-b190-d05f-a84b-b0a690ae2cb8",
+    "ts": "2027-01-01T03:12:00.066Z",
+    "ch": "lestubesfranco",
+    "artists": "Stephen Faulkner",
+    "title": "Doris (1980)"
+  },
+  {
+    "id": "e35ec4c6-996c-6cc3-211e-cfb93fc1ea4a",
+    "ts": "2027-01-01T03:10:49.181Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "cd6c68b1-a328-ff2d-0c56-b44c1a8befa3",
+    "ts": "2027-01-01T03:10:26.319Z",
+    "ch": "attitudefranco",
+    "artists": "Choses Sauvages",
+    "title": "Chambre d'echo"
+  },
+  {
     "id": "877e08e4-55d1-9bb7-c4fb-29261cd49c15",
     "ts": "2027-01-01T03:07:34.201Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alain Bashung",
     "title": "Osez Josephine (1991)"
-  },
-  {
-    "id": "df6715b9-4239-910a-8b0a-2e30481c0b57",
-    "ts": "2026-12-31T08:19:29.812Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "La marche (2005)"
-  },
-  {
-    "id": "fbdacd72-2b05-2af5-77d4-1231c49d77cb",
-    "ts": "2026-12-31T08:19:13.463Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
-  },
-  {
-    "id": "f4db4b81-2a4e-dae5-9b77-1a6595af4820",
-    "ts": "2026-12-31T08:18:10.632Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Vivre avec celui qu'on aime (1987)"
-  },
-  {
-    "id": "ddfe9133-55cb-835d-b5f8-6bdf12c72373",
-    "ts": "2026-12-31T08:16:28.707Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank",
-    "title": "Nonchalante"
-  },
-  {
-    "id": "4492322c-7bcc-fbdc-1f6c-e02382980047",
-    "ts": "2026-12-31T08:16:07.829Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le picbois (1974)"
   }
 ]
