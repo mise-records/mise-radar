@@ -1,5 +1,40 @@
 [
   {
+    "id": "90f3a723-ef01-3976-efc3-e172c5b288a7",
+    "ts": "2027-01-01T09:14:17.338Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Prefere, Zach Chico & Adamo",
+    "title": "Nuage"
+  },
+  {
+    "id": "3b4013dd-0a75-b766-8066-88b9e86ae1cd",
+    "ts": "2027-01-01T09:14:06.121Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Christophe Lessard",
+    "title": "Junkie ft. Soleil Launière"
+  },
+  {
+    "id": "7f82ec99-ab33-6da8-96b5-9797bd9782d8",
+    "ts": "2027-01-01T09:13:00.133Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Hymne à l'amour (Live aux J. O. de Paris 2024)"
+  },
+  {
+    "id": "3a8989ad-c18c-dbd0-9e77-be4539fb227b",
+    "ts": "2027-01-01T09:11:20.695Z",
+    "ch": "attitudefranco",
+    "artists": "Rive Nord",
+    "title": "Le pacte"
+  },
+  {
+    "id": "15f682d3-6a01-4934-4d76-69d887b2e040",
+    "ts": "2027-01-01T09:11:10.084Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
     "id": "3fc46caf-1be1-b849-6676-bec9a3fa1804",
     "ts": "2027-01-01T09:09:05.592Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "3cf97dfe-e0d1-761c-f1db-eab78fd9b660",
-    "ts": "2026-12-31T14:30:14.011Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Ma maison"
-  },
-  {
-    "id": "ff36067b-aa02-2d2b-0cb8-dd377dddd7a4",
-    "ts": "2026-12-31T14:30:03.350Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Bliye Sa"
-  },
-  {
-    "id": "b08fee71-6eae-aecf-bceb-2341266d38bd",
-    "ts": "2026-12-31T14:27:56.021Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "7c1d3903-f33d-7502-d8ba-5111f620c6f3",
-    "ts": "2026-12-31T14:27:28.664Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "a925e0ed-f73d-549c-557d-41f0145b1667",
-    "ts": "2026-12-31T14:26:05.332Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier",
-    "title": "En manque de toi (1995)"
   }
 ]
