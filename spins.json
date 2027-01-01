@@ -1,5 +1,26 @@
 [
   {
+    "id": "d84e7c56-a334-6604-6c6b-c493fe94e137",
+    "ts": "2027-01-01T11:18:14.455Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "Friday Night"
+  },
+  {
+    "id": "404e8479-2202-46bb-8901-fc380c3a5c78",
+    "ts": "2027-01-01T11:17:06.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Roch Voisine",
+    "title": "Helene (1989)"
+  },
+  {
+    "id": "4fc25e8a-ec3c-3ae0-01d9-655fc6b40083",
+    "ts": "2027-01-01T11:16:25.862Z",
+    "ch": "attitudefranco",
+    "artists": "Flora Luna",
+    "title": "Trop peu trop tard"
+  },
+  {
     "id": "27e69024-d631-f9bf-e62e-fc383d0bbd09",
     "ts": "2027-01-01T11:13:53.904Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Beau Dommage",
     "title": "Montreal (1974)"
-  },
-  {
-    "id": "3aff09f2-355f-cf9b-89f8-13522a3feb93",
-    "ts": "2026-12-31T16:32:44.011Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Loulou vs Loulou"
-  },
-  {
-    "id": "599b2aeb-fa12-abc9-9fcb-f20a31a0441a",
-    "ts": "2026-12-31T16:32:05.210Z",
-    "ch": "influencefranco",
-    "artists": "Wahlee Ft Baxter Dexter",
-    "title": "Cheat Code"
-  },
-  {
-    "id": "95a6e859-a91b-1c28-2d4d-7073b7fc0275",
-    "ts": "2026-12-31T16:31:34.714Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Jonquiere (1975)"
   }
 ]
