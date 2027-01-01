@@ -1,5 +1,40 @@
 [
   {
+    "id": "5f0b13c7-57da-bd50-a42d-ac40dcd97b5b",
+    "ts": "2027-01-01T10:54:40.279Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino",
+    "title": "Pas pire"
+  },
+  {
+    "id": "9784f15c-f3f9-69c5-d0d3-107f096cedb6",
+    "ts": "2027-01-01T10:54:10.118Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
+  },
+  {
+    "id": "d9964076-4218-663d-2ebb-28f8a144b24a",
+    "ts": "2027-01-01T10:51:56.682Z",
+    "ch": "attitudefranco",
+    "artists": "Lord Huron",
+    "title": "Ton Autre Vie (feat. Sarah Dugas)"
+  },
+  {
+    "id": "5c25f8a8-e136-a01e-86f1-506f40ae90c7",
+    "ts": "2027-01-01T10:51:39.500Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "5ef657a1-82b2-e292-86d1-fbcb2fe2d2b0",
+    "ts": "2027-01-01T10:50:41.456Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Sauvez Mon Ame (1990)"
+  },
+  {
     "id": "92d2d648-22cc-a5ed-6b9e-0c19e044e7f9",
     "ts": "2027-01-01T10:48:15.086Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je l'aime a mourir (1979)"
-  },
-  {
-    "id": "2a16a70a-c8aa-70a2-7582-4d216845ca01",
-    "ts": "2026-12-31T16:12:02.183Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Francois"
-  },
-  {
-    "id": "f79205d5-ccc6-c62b-8075-bee21a2ee270",
-    "ts": "2026-12-31T16:09:15.264Z",
-    "ch": "influencefranco",
-    "artists": "Marie-mai",
-    "title": "C'est moi (2009)"
-  },
-  {
-    "id": "69791f98-4fab-4dfb-93d8-7ec0b414dc62",
-    "ts": "2026-12-31T16:08:48.519Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Rever mieux (2001)"
-  },
-  {
-    "id": "7860ff61-6480-4ee9-e4d1-575015946a33",
-    "ts": "2026-12-31T16:07:46.683Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "c9f98df4-ddf2-c947-00e1-0596d44a2881",
-    "ts": "2026-12-31T16:05:48.487Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
   }
 ]
