@@ -1,5 +1,40 @@
 [
   {
+    "id": "ff24af91-22a7-253b-aae6-f6ca1cc16429",
+    "ts": "2027-01-01T10:18:34.264Z",
+    "ch": "influencefranco",
+    "artists": "MB",
+    "title": "Fly"
+  },
+  {
+    "id": "1298706c-bbce-7c2e-1dd3-64fdc3618b92",
+    "ts": "2027-01-01T10:18:24.037Z",
+    "ch": "attitudefranco",
+    "artists": "Queen Ka",
+    "title": "Pour toi (Poeme de Gilbert Langevin)"
+  },
+  {
+    "id": "2f4c35cf-2e3c-4ba5-ace9-168f841503de",
+    "ts": "2027-01-01T10:17:45.386Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacques Dutronc",
+    "title": "Il est cinq heures, Paris s'eveille"
+  },
+  {
+    "id": "8297a79b-ec94-23b0-d3c7-1732b2dfbe3a",
+    "ts": "2027-01-01T10:15:27.290Z",
+    "ch": "attitudefranco",
+    "artists": "Nathan Vanheuverzwijn",
+    "title": "Marie"
+  },
+  {
+    "id": "9a207756-a788-9c32-ccf6-09a07b2c438b",
+    "ts": "2027-01-01T10:14:44.225Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "cdbe321d-942b-e9d6-af1a-d401461fc751",
     "ts": "2027-01-01T10:12:18.294Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "K'maro",
     "title": "Femme like u (2004)"
-  },
-  {
-    "id": "58ddb55e-ba91-5ef9-33b9-46d5417d0184",
-    "ts": "2026-12-31T15:34:41.217Z",
-    "ch": "influencefranco",
-    "artists": "Cath Darbouze et Rose Adam",
-    "title": "Soulagée"
-  },
-  {
-    "id": "817f42e4-84f6-ec61-4b9a-90d6a6d7bfca",
-    "ts": "2026-12-31T15:32:16.489Z",
-    "ch": "influencefranco",
-    "artists": "Hurch",
-    "title": "Balloon"
-  },
-  {
-    "id": "b29f5680-81c5-f229-7bf7-0095b6fe6cfa",
-    "ts": "2026-12-31T15:32:03.628Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Rien a faire (2015)"
-  },
-  {
-    "id": "05675249-ad7f-75a2-4ff4-cfa77dd08da2",
-    "ts": "2026-12-31T15:31:49.819Z",
-    "ch": "lestubesfranco",
-    "artists": "Lou-adriane Cassidy",
-    "title": "Dis-moi Dis-moi Dis-moi"
-  },
-  {
-    "id": "10045a28-1238-1903-a283-adf0868980b1",
-    "ts": "2026-12-31T15:28:36.458Z",
-    "ch": "influencefranco",
-    "artists": "Dead Obies",
-    "title": "Doo Wop"
   }
 ]
