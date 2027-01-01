@@ -1,5 +1,40 @@
 [
   {
+    "id": "05d21d4f-17db-5eac-f51b-f09fcec09d71",
+    "ts": "2027-01-01T01:20:16.010Z",
+    "ch": "influencefranco",
+    "artists": "Passion Poire",
+    "title": "Passion Poire"
+  },
+  {
+    "id": "5fd38608-b699-88eb-93c5-169d5b20c144",
+    "ts": "2027-01-01T01:17:26.386Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Rien faire"
+  },
+  {
+    "id": "ff38d2f4-b156-4674-7b5e-fcce211be185",
+    "ts": "2027-01-01T01:17:00.995Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "3e11f73d-b2d1-2a8e-7307-ae2cde1af9d3",
+    "ts": "2027-01-01T01:15:45.269Z",
+    "ch": "influencefranco",
+    "artists": "Lili Fatale",
+    "title": "Mimi (1997)"
+  },
+  {
+    "id": "4da01bbf-19c0-a6bd-3a81-df770e8ae33d",
+    "ts": "2027-01-01T01:15:06.718Z",
+    "ch": "attitudefranco",
+    "artists": "Casabon",
+    "title": "Rose (feat. BLXWD)"
+  },
+  {
     "id": "29157f3c-9294-0607-eb3b-b4ad1e6553c3",
     "ts": "2027-01-01T01:13:52.091Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Caiman Fu",
     "title": "Fou (2012)"
-  },
-  {
-    "id": "29539760-e0a8-f21f-5d48-866373bb9b7b",
-    "ts": "2026-12-31T06:25:54.945Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "e947feb5-8677-1905-73fb-6836e75a890d",
-    "ts": "2026-12-31T06:23:13.593Z",
-    "ch": "attitudefranco",
-    "artists": "Teke Teke",
-    "title": "Barbara"
-  },
-  {
-    "id": "278ec887-1fe4-0c02-bfc9-e96c7e58aec4",
-    "ts": "2026-12-31T06:22:29.193Z",
-    "ch": "influencefranco",
-    "artists": "Joé Dwèt Filé & Burna Boy",
-    "title": "4 Kampé II"
-  },
-  {
-    "id": "6dfdfe05-999f-b4f8-7a0f-87cbae5b78ae",
-    "ts": "2026-12-31T06:21:27.682Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "a51efa87-103f-cce3-1e48-d02c23267d71",
-    "ts": "2026-12-31T06:20:25.877Z",
-    "ch": "attitudefranco",
-    "artists": "Drogue",
-    "title": "Pas vrai"
   }
 ]
