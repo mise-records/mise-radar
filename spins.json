@@ -1,5 +1,33 @@
 [
   {
+    "id": "d357bd84-b0c1-aacb-413e-cf86b5cedf09",
+    "ts": "2027-01-01T08:02:55.194Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "daf5117b-c0ca-81a3-4713-bbd25a1437f1",
+    "ts": "2027-01-01T08:02:34.557Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "9de4b181-0194-5397-d993-a9d900c76d9b",
+    "ts": "2027-01-01T08:01:38.473Z",
+    "ch": "influencefranco",
+    "artists": "Accrophone",
+    "title": "Duo du balcon (Scratchs-Jeat)"
+  },
+  {
+    "id": "10591b8d-2e87-dc1d-2c15-001445939073",
+    "ts": "2027-01-01T08:00:03.468Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Tout recommence"
+  },
+  {
     "id": "eef18a7a-f259-9a26-7206-51bacc81ca9f",
     "ts": "2027-01-01T07:58:43.056Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vanessa Paradis",
     "title": "Tandem (1990)"
-  },
-  {
-    "id": "198c7913-475a-2dce-7af9-0d4a7cdd4d9c",
-    "ts": "2026-12-31T13:19:44.448Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "18"
-  },
-  {
-    "id": "564b2e5a-88bf-56d5-1560-a98f813e0699",
-    "ts": "2026-12-31T13:19:14.218Z",
-    "ch": "attitudefranco",
-    "artists": "Edgar Bori",
-    "title": "Qu'importe (version 30 ans) (feat. Jean-Francois Groulx)"
-  },
-  {
-    "id": "3bb28e74-6dd6-062e-19af-fa4ff3d6469a",
-    "ts": "2026-12-31T13:16:53.043Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Emmène-moi (2012)"
-  },
-  {
-    "id": "5c3b9ae9-58bd-fa6d-57d1-09c9ee9d8e07",
-    "ts": "2026-12-31T13:16:12.373Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Still Got The Spirit (version francophone)"
   }
 ]
