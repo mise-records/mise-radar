@@ -1,5 +1,19 @@
 [
   {
+    "id": "a2809065-9b5c-aac1-4c58-7e584d942cc4",
+    "ts": "2027-01-01T01:55:38.529Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "344fde3d-6965-d60b-4c2f-47d401501189",
+    "ts": "2027-01-01T01:54:41.599Z",
+    "ch": "influencefranco",
+    "artists": "Marilyne Leonard",
+    "title": "Quand tu parles"
+  },
+  {
     "id": "b790852a-839c-75fb-5f9b-d786ccf9c7f0",
     "ts": "2027-01-01T01:54:15.744Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Delpech",
     "title": "Pour un flirt (1971)"
-  },
-  {
-    "id": "b613d3b4-8ba2-5cf2-8a2a-fb09b06e4a0e",
-    "ts": "2026-12-31T07:01:16.499Z",
-    "ch": "influencefranco",
-    "artists": "Karim Ouellet",
-    "title": "L'amour (2012)"
-  },
-  {
-    "id": "a3ce3505-f6ee-7db4-91fb-2557b1797afc",
-    "ts": "2026-12-31T07:01:05.828Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
   }
 ]
