@@ -1,5 +1,40 @@
 [
   {
+    "id": "fed23da3-6357-8db5-9cb2-7a35679069d2",
+    "ts": "2027-01-01T04:58:36.814Z",
+    "ch": "lestubesfranco",
+    "artists": "Julie Masse",
+    "title": "C'est zero (1990)"
+  },
+  {
+    "id": "a42aed7c-96e7-3612-15ef-8e79ab919acd",
+    "ts": "2027-01-01T04:57:51.366Z",
+    "ch": "influencefranco",
+    "artists": "Samian & Loco Locass",
+    "title": "La paix des braves"
+  },
+  {
+    "id": "969c5ff8-21c3-4f58-a270-4d054ad5d077",
+    "ts": "2027-01-01T04:56:34.687Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Jardin",
+    "title": "Dawson City"
+  },
+  {
+    "id": "0dd3c4cf-3828-6f1b-4584-4329380ee9fc",
+    "ts": "2027-01-01T04:55:40.579Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "a1be5890-0854-e6ae-d1db-5941de38dfcc",
+    "ts": "2027-01-01T04:55:17.784Z",
+    "ch": "attitudefranco",
+    "artists": "Frank Custeau",
+    "title": "Normal"
+  },
+  {
     "id": "794402a7-56ea-0432-deaa-1f5ce4de862d",
     "ts": "2027-01-01T04:54:13.873Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Corbeau",
     "title": "Illegal (1982)"
-  },
-  {
-    "id": "c48bdff1-dfc1-5af7-2571-f53a90e87525",
-    "ts": "2026-12-31T10:06:06.312Z",
-    "ch": "influencefranco",
-    "artists": "Marieme, Webster",
-    "title": "Gogo Gadget"
-  },
-  {
-    "id": "4cee607c-5f6c-24ee-679f-665e870cfd2d",
-    "ts": "2026-12-31T10:04:35.671Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Poussiere"
-  },
-  {
-    "id": "7ab524a3-58d8-7fd8-ca18-1a3227b31b25",
-    "ts": "2026-12-31T10:04:34.243Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Bel-Canto",
-    "title": "Decourage (1965)"
-  },
-  {
-    "id": "b398eeff-9c3a-5f3f-bd14-9c4a8637910b",
-    "ts": "2026-12-31T10:03:04.883Z",
-    "ch": "influencefranco",
-    "artists": "Margau",
-    "title": "Tout recommencer"
-  },
-  {
-    "id": "9dd86f6f-ca6c-6440-6cf9-1e9608030fdb",
-    "ts": "2026-12-31T10:01:15.962Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
   }
 ]
