@@ -1,5 +1,33 @@
 [
   {
+    "id": "337647ad-51c9-43fa-9e46-6278203242a3",
+    "ts": "2027-01-01T01:44:27.018Z",
+    "ch": "influencefranco",
+    "artists": "ZorroSlice",
+    "title": "Last Dance"
+  },
+  {
+    "id": "c4b22e23-e867-a236-a7ca-c27df569fb83",
+    "ts": "2027-01-01T01:43:41.146Z",
+    "ch": "lestubesfranco",
+    "artists": "Indila",
+    "title": "Derniere danse (2013)"
+  },
+  {
+    "id": "f85c8761-9d17-173f-797f-fb8521aa4e65",
+    "ts": "2027-01-01T01:42:09.574Z",
+    "ch": "attitudefranco",
+    "artists": "MARIE NEIGES",
+    "title": "Maintenant"
+  },
+  {
+    "id": "a8ebcda8-cdb9-acb3-fdbc-d2a7fcf98bf2",
+    "ts": "2027-01-01T01:41:53.993Z",
+    "ch": "influencefranco",
+    "artists": "ORANGE O'",
+    "title": "Tous nos rêves sont morts"
+  },
+  {
     "id": "c29ac81e-f157-96ac-3ff5-4bdc02c98d5d",
     "ts": "2027-01-01T01:39:53.835Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "2df6dba1-7e48-4887-1733-c7b2056126c2",
-    "ts": "2026-12-31T06:49:40.785Z",
-    "ch": "attitudefranco",
-    "artists": "Duchess Says",
-    "title": "Travaillez"
-  },
-  {
-    "id": "2053d090-d86d-be21-1712-7c3ca7166175",
-    "ts": "2026-12-31T06:47:33.587Z",
-    "ch": "influencefranco",
-    "artists": "Laurie",
-    "title": "Enfant terrible"
-  },
-  {
-    "id": "d2550eec-0815-b2b3-35d1-4cac8a3f7e39",
-    "ts": "2026-12-31T06:47:30.104Z",
-    "ch": "attitudefranco",
-    "artists": "Mauvais Amis",
-    "title": "Emouvant"
-  },
-  {
-    "id": "dcf7720e-5381-a74c-18ea-9faaf75bc6e3",
-    "ts": "2026-12-31T06:47:22.275Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
   }
 ]
