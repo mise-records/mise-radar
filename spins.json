@@ -1,5 +1,26 @@
 [
   {
+    "id": "c4d9ee6a-51de-4da6-d234-74bc3f5a7703",
+    "ts": "2027-01-01T15:32:26.111Z",
+    "ch": "influencefranco",
+    "artists": "Olivier Bergeron",
+    "title": "On partira"
+  },
+  {
+    "id": "34bc5b66-cffd-6d34-6bf2-0835d0d33f6d",
+    "ts": "2027-01-01T15:32:09.542Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Ensorcelee"
+  },
+  {
+    "id": "a37ffcc4-3894-8c9e-ece1-f339b8e6c19c",
+    "ts": "2027-01-01T15:30:24.897Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Call girl (1983)"
+  },
+  {
     "id": "60ae9a3c-e578-5351-a925-ca01b244dc1e",
     "ts": "2027-01-01T15:29:00.428Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mahé",
     "title": "Encore"
-  },
-  {
-    "id": "9b048c49-a58e-7c75-ca21-b4e3418603b8",
-    "ts": "2026-12-31T20:49:09.819Z",
-    "ch": "influencefranco",
-    "artists": "Marc-Antoine Delage",
-    "title": "TABLE DU FOND"
-  },
-  {
-    "id": "25d51e6c-6a1f-99b6-a23a-e5ac497bc2bd",
-    "ts": "2026-12-31T20:47:36.856Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "45e689a1-a45c-7f6c-4fe3-f2df43a5d834",
-    "ts": "2026-12-31T20:46:23.694Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vol a l'etalage"
   }
 ]
