@@ -1,5 +1,26 @@
 [
   {
+    "id": "d82477c0-8e1e-3f5c-7740-3e9be99d1a69",
+    "ts": "2027-01-01T14:22:40.135Z",
+    "ch": "attitudefranco",
+    "artists": "Felix Dyotte, Vanille",
+    "title": "Mon hirondelle"
+  },
+  {
+    "id": "2945b3e4-c7b0-0633-3ba8-6bb1eef10a77",
+    "ts": "2027-01-01T14:21:58.725Z",
+    "ch": "influencefranco",
+    "artists": "GreenWoodz",
+    "title": "18"
+  },
+  {
+    "id": "53a4e78e-52fd-f900-2361-c96f5d74605a",
+    "ts": "2027-01-01T14:20:40.027Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Un homme sentimental"
+  },
+  {
     "id": "db980bee-949e-06b6-ff74-b52f5aa5cda5",
     "ts": "2027-01-01T14:18:32.934Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Philippe Lafontaine",
     "title": "Coeur de loup (1989)"
-  },
-  {
-    "id": "ad35a15e-88e6-dfba-f427-f62dc14d7287",
-    "ts": "2026-12-31T19:38:32.402Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "Valse frustrée"
-  },
-  {
-    "id": "dc2b24e5-4601-d102-4abd-3da2044e9c84",
-    "ts": "2026-12-31T19:38:01.199Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Next"
-  },
-  {
-    "id": "59c569f0-80e6-7ee8-a021-49d07edd4853",
-    "ts": "2026-12-31T19:37:34.149Z",
-    "ch": "lestubesfranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
   }
 ]
