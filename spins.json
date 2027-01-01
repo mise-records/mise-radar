@@ -1,5 +1,26 @@
 [
   {
+    "id": "4862aaae-310c-6c8f-17e4-615392293ae0",
+    "ts": "2027-01-01T07:41:41.273Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "b5953d54-4027-54f8-f783-c40f534c3174",
+    "ts": "2027-01-01T07:41:14.001Z",
+    "ch": "attitudefranco",
+    "artists": "David Bowie",
+    "title": "'Héros' (1977)"
+  },
+  {
+    "id": "c4cec188-124b-68e8-c7c4-905ccefcdb29",
+    "ts": "2027-01-01T07:40:22.574Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
     "id": "cd19e9cb-f8b3-a348-b439-3170da8db4c6",
     "ts": "2027-01-01T07:39:20.834Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Michel Rivard",
     "title": "Liberer le tresor (1987)"
-  },
-  {
-    "id": "ef8e3878-12d5-44b6-e587-a2bb9433e25f",
-    "ts": "2026-12-31T12:56:39.938Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "806dd48e-8b09-02ac-795a-1c021b22bbc4",
-    "ts": "2026-12-31T12:56:19.370Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "6fc39730-8240-f91d-b830-cb0211f9639e",
-    "ts": "2026-12-31T12:55:26.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "Un million d'annees (1992)"
   }
 ]
