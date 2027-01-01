@@ -1,5 +1,26 @@
 [
   {
+    "id": "c98e1d32-4533-7e0f-01b2-29e3bc34b3a4",
+    "ts": "2027-01-01T02:27:46.002Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
+    "id": "3e4b3a7b-f928-712e-e2cb-fe6f092efbcc",
+    "ts": "2027-01-01T02:26:53.162Z",
+    "ch": "influencefranco",
+    "artists": "Oliver Twist X Oliver Orange",
+    "title": "Soleil"
+  },
+  {
+    "id": "759dc81b-58ef-0928-8580-5cb3380ba2d9",
+    "ts": "2027-01-01T02:24:39.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Fiori-Seguin",
+    "title": "Viens danser (1978)"
+  },
+  {
     "id": "9854b698-5be2-886a-76a2-2fafe0599975",
     "ts": "2027-01-01T02:24:29.854Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Genevieve Lapointe",
     "title": "La rue Rachel"
-  },
-  {
-    "id": "64d535c0-d34d-fdfd-3f46-66fc1688456e",
-    "ts": "2026-12-31T07:33:30.150Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Seche tes pleurs (1992)"
-  },
-  {
-    "id": "4ea039b8-635b-13a4-5bc8-c1de4aacaaef",
-    "ts": "2026-12-31T07:32:49.751Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "maison-chalet II"
-  },
-  {
-    "id": "c341da8d-00ef-7e41-312f-6da9104feeb0",
-    "ts": "2026-12-31T07:32:21.202Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
