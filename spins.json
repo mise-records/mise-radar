@@ -1,5 +1,26 @@
 [
   {
+    "id": "47797bac-15a2-7171-72ef-c341afe94233",
+    "ts": "2027-01-01T06:58:38.059Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "f05c0149-b46d-1ea8-c08a-b506256afffc",
+    "ts": "2027-01-01T06:58:23.659Z",
+    "ch": "lestubesfranco",
+    "artists": "Jay Scott",
+    "title": "Broken"
+  },
+  {
+    "id": "ba314931-abdf-6e16-3917-32afaab568cd",
+    "ts": "2027-01-01T06:58:17.641Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
     "id": "d5ce59a0-d340-4dde-05fa-1cb9c876bf3d",
     "ts": "2027-01-01T06:54:53.017Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Freres Petra",
     "title": "Mes Chums De Boys"
-  },
-  {
-    "id": "40bb26de-7f03-d62d-e584-503cf44504b9",
-    "ts": "2026-12-31T12:14:44.830Z",
-    "ch": "lestubesfranco",
-    "artists": "JF Pauze",
-    "title": "Ballon-sonde"
-  },
-  {
-    "id": "fc62f056-69c9-1c94-4029-45b141fdafdb",
-    "ts": "2026-12-31T12:14:24.096Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "0c4d0361-5866-99e9-e8a3-39704fd66512",
-    "ts": "2026-12-31T12:12:22.051Z",
-    "ch": "attitudefranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
   }
 ]
