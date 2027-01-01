@@ -1,5 +1,26 @@
 [
   {
+    "id": "6c6e201d-5669-90ac-0574-42edd2e0fc09",
+    "ts": "2027-01-01T03:37:13.080Z",
+    "ch": "influencefranco",
+    "artists": "Keny Arkana",
+    "title": "Quelque chose de pur"
+  },
+  {
+    "id": "91e379ea-c12c-c14c-02ad-837da589d526",
+    "ts": "2027-01-01T03:35:59.533Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
+    "id": "f0207ab8-9668-a0a3-2241-44f66f2034a3",
+    "ts": "2027-01-01T03:34:43.529Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "Cash City (1990)"
+  },
+  {
     "id": "1f61c727-23f3-536c-a73d-e05e2a227de9",
     "ts": "2027-01-01T03:33:48.907Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Vilain Pingouin",
     "title": "Le train (1990)"
-  },
-  {
-    "id": "3064e6d2-1347-cc33-7ca7-a4aca06312ea",
-    "ts": "2026-12-31T08:43:09.139Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Ella, elle l'a (1987)"
-  },
-  {
-    "id": "c7431a51-b50f-45a8-0012-1b889a581858",
-    "ts": "2026-12-31T08:42:32.828Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Om mani padme hum"
-  },
-  {
-    "id": "eb5a9912-0b50-54e9-cf8e-87fd0661c530",
-    "ts": "2026-12-31T08:42:28.282Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
   }
 ]
