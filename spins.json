@@ -1,5 +1,47 @@
 [
   {
+    "id": "5de9b246-2ded-6371-47d3-6c5ad744798a",
+    "ts": "2027-01-01T10:44:39.268Z",
+    "ch": "attitudefranco",
+    "artists": "Soucy",
+    "title": "Passer a travers"
+  },
+  {
+    "id": "33b56a54-d878-cfa6-cd59-eb00a6b20565",
+    "ts": "2027-01-01T10:44:16.237Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "f413ddbd-1174-dcfb-b922-f253df17c216",
+    "ts": "2027-01-01T10:42:43.183Z",
+    "ch": "influencefranco",
+    "artists": "Ruby",
+    "title": "Balenciaga"
+  },
+  {
+    "id": "34c70fef-1a46-e6c7-3ef6-077f15390fdf",
+    "ts": "2027-01-01T10:41:44.348Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "8c9758fc-be1a-1f8b-f665-3b80cd9dfdf6",
+    "ts": "2027-01-01T10:40:03.102Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Tell",
+    "title": "La legende de Jimmy (1990)"
+  },
+  {
+    "id": "230a5b23-6312-448f-49d1-f8fd6d70762a",
+    "ts": "2027-01-01T10:39:34.781Z",
+    "ch": "influencefranco",
+    "artists": "Kelly Bado",
+    "title": "Jamais oublier (Remix)"
+  },
+  {
     "id": "c358fac3-ee93-0941-70c8-27ffb52b1060",
     "ts": "2027-01-01T10:38:24.575Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Le deni de l'evidence (2008)"
-  },
-  {
-    "id": "d225938a-4c56-e18a-0ef8-9f4928e99cd9",
-    "ts": "2026-12-31T16:00:28.584Z",
-    "ch": "influencefranco",
-    "artists": "Zea Calla",
-    "title": "Mont-PhD"
-  },
-  {
-    "id": "9f0f83c8-9970-a92f-053f-d055b748146a",
-    "ts": "2026-12-31T15:58:08.981Z",
-    "ch": "attitudefranco",
-    "artists": "Chenier",
-    "title": "Dans les cendres"
-  },
-  {
-    "id": "e30e4cc4-8a63-36e8-1938-9db429aaad65",
-    "ts": "2026-12-31T15:58:04.161Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Elle s'appelait Serge (2009)"
-  },
-  {
-    "id": "180ac126-2668-a334-4484-fc2d45d41227",
-    "ts": "2026-12-31T15:57:29.899Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Patio"
-  },
-  {
-    "id": "ef87017d-b239-0cdd-a40b-84427ce59351",
-    "ts": "2026-12-31T15:54:27.724Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "5d8d8231-7581-1ac3-8a73-859d970925f2",
-    "ts": "2026-12-31T15:54:22.394Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
