@@ -1,5 +1,33 @@
 [
   {
+    "id": "ced41c05-9064-ec1e-3271-d7305e3f9807",
+    "ts": "2027-01-01T16:03:57.144Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "edbf019e-0305-f4b6-04ba-f2d4681a93bb",
+    "ts": "2027-01-01T16:01:28.747Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Tous les garcons et les filles"
+  },
+  {
+    "id": "231e917a-5188-9632-35d6-c9fd6d22d060",
+    "ts": "2027-01-01T16:01:17.187Z",
+    "ch": "influencefranco",
+    "artists": "Rymz, Emmanuelle Querry",
+    "title": "Ma chanson préférée"
+  },
+  {
+    "id": "0b54680d-8fb6-d48c-71d8-b939fd6603f7",
+    "ts": "2027-01-01T16:01:06.190Z",
+    "ch": "attitudefranco",
+    "artists": "Piste et Pelouse",
+    "title": "Le goût d'exister"
+  },
+  {
     "id": "de2c4a83-7919-5816-b3d2-10d57325cb33",
     "ts": "2027-01-01T15:59:20.079Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Bleu Jeans Bleu",
     "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "13a3b3b5-006d-29bd-e988-e16a4b264806",
-    "ts": "2026-12-31T21:21:54.944Z",
-    "ch": "influencefranco",
-    "artists": "FouKi feat. Jay Scott",
-    "title": "Copilote"
-  },
-  {
-    "id": "aa25b308-1c47-faa2-1bf8-76a5a9d0430c",
-    "ts": "2026-12-31T21:20:19.733Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "a412a28c-da9e-639f-00ed-4749c6737517",
-    "ts": "2026-12-31T21:19:32.402Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "ba3ecdc1-6869-44cd-1419-df7fb2f14259",
-    "ts": "2026-12-31T21:18:59.584Z",
-    "ch": "influencefranco",
-    "artists": "Beast & Sans Pression",
-    "title": "Saute"
   }
 ]
