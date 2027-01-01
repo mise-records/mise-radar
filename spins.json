@@ -1,5 +1,40 @@
 [
   {
+    "id": "965b7616-eabb-30a6-a7dd-cd1f5e7c23b8",
+    "ts": "2027-01-01T10:24:22.311Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "3659d1af-5e0d-a339-2203-767da2e03f31",
+    "ts": "2027-01-01T10:23:24.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "c0e7b7b7-d8dc-944a-abce-418e4aeff64b",
+    "ts": "2027-01-01T10:21:51.079Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero, Aloe Blacc",
+    "title": "Night in Paris (avec Alexe)"
+  },
+  {
+    "id": "4fa2a493-5c21-0209-3fc7-044b9d6bd7dc",
+    "ts": "2027-01-01T10:21:00.974Z",
+    "ch": "attitudefranco",
+    "artists": "Andrea Prochazka",
+    "title": "Hotel Anonyme"
+  },
+  {
+    "id": "6fb8d9c1-1353-04b4-7175-7092adfcdd72",
+    "ts": "2027-01-01T10:20:36.341Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
     "id": "ff24af91-22a7-253b-aae6-f6ca1cc16429",
     "ts": "2027-01-01T10:18:34.264Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jay Scøtt",
     "title": "Buzzé"
-  },
-  {
-    "id": "420e18fc-9f37-dcff-3451-0e49f57989e2",
-    "ts": "2026-12-31T15:38:39.797Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "5bd5e725-f763-1ff9-e276-3fff42188d3a",
-    "ts": "2026-12-31T15:38:14.829Z",
-    "ch": "attitudefranco",
-    "artists": "Leonard Cohen",
-    "title": "The Partisan (1969)"
-  },
-  {
-    "id": "70407347-1925-2542-e42e-14af892a30f5",
-    "ts": "2026-12-31T15:37:17.334Z",
-    "ch": "influencefranco",
-    "artists": "Laurie Darmon",
-    "title": "Creature"
-  },
-  {
-    "id": "cc195953-a7b5-f635-ba33-5bac123328f4",
-    "ts": "2026-12-31T15:35:34.161Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "m'enfuir d'ici"
-  },
-  {
-    "id": "d72448e4-5ec6-a5b7-753f-1340f28fe39b",
-    "ts": "2026-12-31T15:34:48.624Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
