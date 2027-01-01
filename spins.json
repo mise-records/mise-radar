@@ -1,5 +1,26 @@
 [
   {
+    "id": "6cbb2be8-7cf4-5f83-c3e0-3395ecb8b4ac",
+    "ts": "2027-01-01T03:16:36.279Z",
+    "ch": "attitudefranco",
+    "artists": "Baptiste Sartoria",
+    "title": "L'amour ose"
+  },
+  {
+    "id": "d9622259-f650-0ee2-14f6-ae78663fbbe4",
+    "ts": "2027-01-01T03:16:14.585Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Tellement J'Ai d'Amour Pour Toi"
+  },
+  {
+    "id": "94ef73a8-521f-5c16-2be1-a0ff0b494c3b",
+    "ts": "2027-01-01T03:15:50.532Z",
+    "ch": "influencefranco",
+    "artists": "Xavier Euphory",
+    "title": "Maison"
+  },
+  {
     "id": "36633e78-3813-255d-3c2c-3bc177259142",
     "ts": "2027-01-01T03:14:22.240Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Double vie (1985)"
-  },
-  {
-    "id": "1e2f9403-1262-6156-6328-a4747b1cb8c7",
-    "ts": "2026-12-31T08:23:44.910Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Comme avant"
-  },
-  {
-    "id": "4cd1481b-e9bd-37b3-2266-0b4f926038ee",
-    "ts": "2026-12-31T08:21:59.755Z",
-    "ch": "influencefranco",
-    "artists": "Disiz & theodora",
-    "title": "melodrama"
-  },
-  {
-    "id": "3b925d11-4360-0b78-54ef-fc57bac59ff8",
-    "ts": "2026-12-31T08:21:42.144Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
   }
 ]
