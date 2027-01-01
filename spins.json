@@ -1,5 +1,26 @@
 [
   {
+    "id": "b291e73e-3ec0-3792-4a6f-06eeff544aa8",
+    "ts": "2027-01-01T10:08:24.462Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Verite (2003)"
+  },
+  {
+    "id": "238011f7-f695-73b0-ea1a-fe939a951872",
+    "ts": "2027-01-01T10:08:01.206Z",
+    "ch": "attitudefranco",
+    "artists": "Paruline",
+    "title": "Immobile"
+  },
+  {
+    "id": "487abde7-af6c-e880-eed3-e6bc28ca9856",
+    "ts": "2027-01-01T10:07:33.760Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "Au nom de la Mère et de la Fille"
+  },
+  {
     "id": "fc65353e-2804-5e7c-8990-dd0d3be8fa83",
     "ts": "2027-01-01T10:04:29.696Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Che_nous, D-Track & KNLO",
     "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "003e32da-93e2-40a2-de3e-7ac196154536",
-    "ts": "2026-12-31T15:23:49.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Damien Robitaille",
-    "title": "Homme Autonome (2009)"
-  },
-  {
-    "id": "85105b8d-e1ce-7ed0-5e1e-d496aa459392",
-    "ts": "2026-12-31T15:21:57.227Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "03f920ed-4422-c75f-0d94-0c33e8b41848",
-    "ts": "2026-12-31T15:21:42.479Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "Hymne pour ceux qui ne s'excusent pas"
   }
 ]
