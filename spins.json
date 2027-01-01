@@ -1,5 +1,26 @@
 [
   {
+    "id": "d5ce59a0-d340-4dde-05fa-1cb9c876bf3d",
+    "ts": "2027-01-01T06:54:53.017Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie Spear",
+    "title": "Ana"
+  },
+  {
+    "id": "ff4c9059-88e3-caf4-f339-5bfdafdcce7d",
+    "ts": "2027-01-01T06:54:50.948Z",
+    "ch": "influencefranco",
+    "artists": "Meryem Saci",
+    "title": "Les ailes"
+  },
+  {
+    "id": "b05dbf82-8a14-7b16-9246-4d6ee41f5d87",
+    "ts": "2027-01-01T06:54:22.550Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "cdc8d51c-15fb-1657-03cf-c8572a04d0d2",
     "ts": "2027-01-01T06:52:18.441Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "France D'amour",
     "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "255fcd1d-7bd8-8d8d-15d7-797afa8ac9c8",
-    "ts": "2026-12-31T12:11:43.384Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Texture qui se mange (2010)"
-  },
-  {
-    "id": "cdb01339-d00a-92a9-1c40-263e9f591502",
-    "ts": "2026-12-31T12:11:20.155Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "f807bd89-cbbc-e72b-a117-fbd2e3643efc",
-    "ts": "2026-12-31T12:09:31.423Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Dube",
-    "title": "Prendre mon souffle"
   }
 ]
