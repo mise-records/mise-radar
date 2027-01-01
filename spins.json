@@ -1,5 +1,19 @@
 [
   {
+    "id": "351d3a0e-f8ee-3a43-e309-a50b17e498f7",
+    "ts": "2027-01-01T19:08:07.440Z",
+    "ch": "influencefranco",
+    "artists": "Brigitte Boisjoli",
+    "title": "Sans regret (2014)"
+  },
+  {
+    "id": "41b58f40-57d3-6b36-3975-3a27be075ef7",
+    "ts": "2027-01-01T19:07:49.657Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
     "id": "274ae819-7856-7120-7706-b06f11fecbd4",
     "ts": "2027-01-01T19:06:42.988Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Zarra",
     "title": "Evidemment"
-  },
-  {
-    "id": "39345b7a-aaa9-e7c3-77cf-aa54b5087a59",
-    "ts": "2027-01-01T00:20:08.600Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Le Shack à Hector (2000)"
-  },
-  {
-    "id": "933b29c7-b77b-bb4a-9831-8825b110f8bf",
-    "ts": "2027-01-01T00:18:06.108Z",
-    "ch": "attitudefranco",
-    "artists": "Alain Bashung",
-    "title": "Osez Josephine (1991)"
   }
 ]
