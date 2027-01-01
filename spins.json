@@ -1,5 +1,33 @@
 [
   {
+    "id": "a929875c-6ee8-97a2-799a-d4c08d726239",
+    "ts": "2027-01-01T14:02:41.501Z",
+    "ch": "influencefranco",
+    "artists": "Oria",
+    "title": "Soiree mondaine"
+  },
+  {
+    "id": "84c8a977-a250-bddc-e935-efd75bffe917",
+    "ts": "2027-01-01T14:02:35.289Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
+    "id": "1bc2b36e-6350-f9e3-80b2-780ee86f09b5",
+    "ts": "2027-01-01T14:00:52.732Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Tell",
+    "title": "Gilberto (1979)"
+  },
+  {
+    "id": "f1daa16c-b927-c571-39b1-209904a136c7",
+    "ts": "2027-01-01T13:59:52.112Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
     "id": "08ea808d-7e39-e06a-d81b-b60b9c2a9173",
     "ts": "2027-01-01T13:59:22.199Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Josiane",
     "title": "Love Me Again"
-  },
-  {
-    "id": "b742929d-5410-7253-fb62-75183522e51c",
-    "ts": "2026-12-31T19:19:01.929Z",
-    "ch": "lestubesfranco",
-    "artists": "Trans-X",
-    "title": "Vivre sur video (1986)"
-  },
-  {
-    "id": "8c35044c-9f3c-d5a0-d89a-1895f58ab9e1",
-    "ts": "2026-12-31T19:18:59.513Z",
-    "ch": "attitudefranco",
-    "artists": "LAVANDE",
-    "title": "fantôme"
-  },
-  {
-    "id": "9ca7db6b-2816-9f30-14d3-0c6669ee186c",
-    "ts": "2026-12-31T19:18:13.164Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "c75b209e-3312-6bd2-5bd6-d95629fe19b1",
-    "ts": "2026-12-31T19:16:08.997Z",
-    "ch": "attitudefranco",
-    "artists": "Adame$",
-    "title": "Fou de toi"
   }
 ]
