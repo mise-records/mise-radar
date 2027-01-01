@@ -1,5 +1,40 @@
 [
   {
+    "id": "4487c11a-a654-5d67-ccf7-06a8940cc4fe",
+    "ts": "2027-01-01T02:54:03.062Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Une chance qu'on s'a (1995)"
+  },
+  {
+    "id": "43a70928-b167-d8fd-44a2-8545756b88e7",
+    "ts": "2027-01-01T02:52:08.151Z",
+    "ch": "influencefranco",
+    "artists": "JENNIFER-LEE",
+    "title": "C'est la vie"
+  },
+  {
+    "id": "6a139451-1b1e-5998-96a6-50589172f060",
+    "ts": "2027-01-01T02:51:30.353Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema, Orlanda",
+    "title": "Comme un refrain"
+  },
+  {
+    "id": "d2c68da1-215c-baba-4f08-6c6c412e968d",
+    "ts": "2027-01-01T02:50:33.199Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "836d6564-f84b-17fe-be78-3078c439186f",
+    "ts": "2027-01-01T02:49:02.251Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Houston"
+  },
+  {
     "id": "66abb5b7-276e-f4ab-738f-001495dc71d5",
     "ts": "2027-01-01T02:48:11.281Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Roch Voisine",
     "title": "Helene (1989)"
-  },
-  {
-    "id": "9974cefc-7757-d869-7eb4-62ac013014af",
-    "ts": "2026-12-31T08:01:33.122Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Gorille"
-  },
-  {
-    "id": "4cf4e762-537c-a35a-199a-948a28df8381",
-    "ts": "2026-12-31T08:00:50.735Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "c206ef67-38bd-9b8d-e827-bf4fe3bf506d",
-    "ts": "2026-12-31T07:59:36.312Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "72557282-4848-4be7-186c-d9fc792fa41e",
-    "ts": "2026-12-31T07:59:08.158Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Ou je m'en vais"
-  },
-  {
-    "id": "a7461f9e-9ffa-7e83-27ac-29391eb1177c",
-    "ts": "2026-12-31T07:57:45.248Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Forest",
-    "title": "5 Minutes"
   }
 ]
