@@ -1,5 +1,40 @@
 [
   {
+    "id": "c6a5f7a3-3f38-95c6-deab-680aeb85b743",
+    "ts": "2027-01-01T17:52:05.151Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "fba7fb4e-0022-6c48-4f60-986a23d475e0",
+    "ts": "2027-01-01T17:52:02.535Z",
+    "ch": "attitudefranco",
+    "artists": "Ô Voleur!",
+    "title": "Prudence"
+  },
+  {
+    "id": "c2e06ea3-928a-df78-ab38-6d685b51fecf",
+    "ts": "2027-01-01T17:51:50.947Z",
+    "ch": "lestubesfranco",
+    "artists": "Ingrid St-Pierre",
+    "title": "Tokyo Jellybean"
+  },
+  {
+    "id": "7fa26b66-7442-3611-5298-239908cfc842",
+    "ts": "2027-01-01T17:49:32.194Z",
+    "ch": "influencefranco",
+    "artists": "Cath Darbouze et Rose Adam",
+    "title": "Soulagée"
+  },
+  {
+    "id": "ddcf8e1c-a281-2aaa-83be-5cbba2745d09",
+    "ts": "2027-01-01T17:49:07.899Z",
+    "ch": "attitudefranco",
+    "artists": "Stephanie Boulay",
+    "title": "La mauvaise question"
+  },
+  {
     "id": "93091492-749c-c4a5-9a69-2d225b34d9fe",
     "ts": "2027-01-01T17:46:30.884Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "a656336d-a244-f60a-9336-d616e6481858",
-    "ts": "2026-12-31T23:07:03.519Z",
-    "ch": "attitudefranco",
-    "artists": "Melissa Ouimet",
-    "title": "SOS"
-  },
-  {
-    "id": "2fdba3cd-f1e1-88c8-d47f-f79621f2a5fa",
-    "ts": "2026-12-31T23:04:04.202Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "T'es dans la lune (1989)"
-  },
-  {
-    "id": "0551b785-7bd9-a5e1-66d5-1bba5ee9ebea",
-    "ts": "2026-12-31T23:03:36.920Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Depuis que tu est parti (2001)"
-  },
-  {
-    "id": "1c9fa302-1a16-c8d0-e1c6-41e5c5b9e3e8",
-    "ts": "2026-12-31T23:03:16.062Z",
-    "ch": "attitudefranco",
-    "artists": "Minou",
-    "title": "Emilie"
-  },
-  {
-    "id": "0a4b5a63-f428-71cf-6611-df8af8d6e6f4",
-    "ts": "2026-12-31T23:00:56.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Michele Richard",
-    "title": "Voyage entre nuit et clarte (1970)"
   }
 ]
