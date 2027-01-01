@@ -1,5 +1,40 @@
 [
   {
+    "id": "b484dcb6-fd2a-85d0-b7bb-cdfe9a12ff05",
+    "ts": "2027-01-01T08:59:13.460Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "9eaa9458-09bb-3400-7aa6-86a4fde43462",
+    "ts": "2027-01-01T08:58:45.886Z",
+    "ch": "influencefranco",
+    "artists": "Loco Locass",
+    "title": "Groove grave (2004)"
+  },
+  {
+    "id": "0dbcdead-7ca8-c9fe-2575-1a446aa6e3ef",
+    "ts": "2027-01-01T08:57:49.885Z",
+    "ch": "attitudefranco",
+    "artists": "Premierement : a l'aide",
+    "title": "Cool cool cool"
+  },
+  {
+    "id": "c769c42c-32ae-a91b-ba40-316704f99a5a",
+    "ts": "2027-01-01T08:56:10.255Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "e275f898-6ab6-0cc8-6cf8-35eaaea06d7f",
+    "ts": "2027-01-01T08:55:24.323Z",
+    "ch": "influencefranco",
+    "artists": "GEN1US, Imposs, Haven",
+    "title": "Tout me ramene a nous"
+  },
+  {
     "id": "d7eaf345-cad8-7fd5-3313-a4dcf2353801",
     "ts": "2027-01-01T08:54:01.741Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les BB",
     "title": "Tu ne sauras jamais (1994)"
-  },
-  {
-    "id": "2459ab9d-f287-5949-0677-706756e7b087",
-    "ts": "2026-12-31T14:16:09.971Z",
-    "ch": "influencefranco",
-    "artists": "Ruffneck",
-    "title": "On trouve le moyen de chanter"
-  },
-  {
-    "id": "5eac1645-d56c-6c2f-fbdb-ff80617ede17",
-    "ts": "2026-12-31T14:15:16.585Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "999f11ca-3166-2b5b-f1b5-374a99d77269",
-    "ts": "2026-12-31T14:13:23.353Z",
-    "ch": "influencefranco",
-    "artists": "CLCTF",
-    "title": "Ready For Love"
-  },
-  {
-    "id": "dae5d31f-4aa7-085a-2f83-9ed797430c96",
-    "ts": "2026-12-31T14:12:50.044Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "c3907609-6899-fa6b-1f02-7e1a84067296",
-    "ts": "2026-12-31T14:11:15.824Z",
-    "ch": "attitudefranco",
-    "artists": "Johnny Hallyday",
-    "title": "Le penitencier (1964)"
   }
 ]
