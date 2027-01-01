@@ -1,5 +1,47 @@
 [
   {
+    "id": "eae8a0f0-92cf-940b-6c73-ae29316471e2",
+    "ts": "2027-01-01T08:49:56.835Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "9a5c7742-ed29-eec5-bf93-304307645106",
+    "ts": "2027-01-01T08:48:53.756Z",
+    "ch": "influencefranco",
+    "artists": "CEA",
+    "title": "Les ailes d'un ange (feat. Karim Ouellet & Webster)"
+  },
+  {
+    "id": "5b55873c-c735-14ef-4f7e-4b0b02ae76bd",
+    "ts": "2027-01-01T08:47:41.414Z",
+    "ch": "attitudefranco",
+    "artists": "Chocolat",
+    "title": "Fou fou fou mon minou"
+  },
+  {
+    "id": "fc0bf61c-aa14-4e9d-8856-6167308c6b29",
+    "ts": "2027-01-01T08:46:08.913Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "499ca438-b32c-20c5-2dfb-2e807c8cbba4",
+    "ts": "2027-01-01T08:46:02.800Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Léa"
+  },
+  {
+    "id": "640544f9-9159-2349-d54e-c7ed36e51647",
+    "ts": "2027-01-01T08:44:31.679Z",
+    "ch": "attitudefranco",
+    "artists": "Lumiere",
+    "title": "Fiou"
+  },
+  {
     "id": "8ae516e1-5f65-1b04-20e6-d4f5ef567023",
     "ts": "2027-01-01T08:43:22.714Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roselle",
     "title": "Regardez-moi"
-  },
-  {
-    "id": "5db24ff6-18b0-b832-f300-c8dd8d5d8999",
-    "ts": "2026-12-31T14:06:33.174Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Bashung",
-    "title": "Vertige de l'amour (1980)"
-  },
-  {
-    "id": "c2929b68-f965-ec14-2277-44021f65c764",
-    "ts": "2026-12-31T14:04:51.107Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Isabelle (1990)"
-  },
-  {
-    "id": "a99663bd-ca61-2e7b-887e-745ac9f4d149",
-    "ts": "2026-12-31T14:03:59.083Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "ab8cb4d5-2a66-7ef8-1145-64a11a9cb696",
-    "ts": "2026-12-31T14:03:44.192Z",
-    "ch": "influencefranco",
-    "artists": "Imposs",
-    "title": "KET"
-  },
-  {
-    "id": "eb4cbab4-02e0-b999-4cb3-2ad8401e446f",
-    "ts": "2026-12-31T14:01:20.201Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Hier encore (1964)"
-  },
-  {
-    "id": "3b567ebc-5696-3bc5-d893-a900bb0c3b87",
-    "ts": "2026-12-31T14:00:52.626Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
   }
 ]
