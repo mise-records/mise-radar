@@ -1,5 +1,40 @@
 [
   {
+    "id": "f3d7832c-27b0-6abf-8376-76d64c278856",
+    "ts": "2027-01-01T04:24:29.832Z",
+    "ch": "influencefranco",
+    "artists": "Aswell",
+    "title": "Mon baby"
+  },
+  {
+    "id": "499ebf7a-6f24-4b24-5b6d-03394f8c0cf4",
+    "ts": "2027-01-01T04:24:21.736Z",
+    "ch": "attitudefranco",
+    "artists": "Pierre Lapointe",
+    "title": "Ton corps est deja froid"
+  },
+  {
+    "id": "4392b776-6c26-3863-fcdb-75f2906d98c1",
+    "ts": "2027-01-01T04:21:32.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Entre Matane et Baton Rouge (2007)"
+  },
+  {
+    "id": "d6c53ce2-0656-4a79-3a8e-ec45a1315cad",
+    "ts": "2027-01-01T04:21:31.110Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lépine",
+    "title": "Silence"
+  },
+  {
+    "id": "aca95173-3350-eb05-260b-47d29b299aac",
+    "ts": "2027-01-01T04:21:13.530Z",
+    "ch": "influencefranco",
+    "artists": "Poirier",
+    "title": "Rien n'est impossible feat. Sarahmee & FXLR"
+  },
+  {
     "id": "4839183c-27ec-227c-8cdb-e365c42b760f",
     "ts": "2027-01-01T04:18:55.062Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marc Belleau",
     "title": "Le vent m'emporte"
-  },
-  {
-    "id": "91563791-761b-405d-5ca8-0ef21eeed4ca",
-    "ts": "2026-12-31T09:30:13.869Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "0e1a91ee-c211-bd8d-226a-cdfa35bc1f7e",
-    "ts": "2026-12-31T09:29:22.416Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
-  },
-  {
-    "id": "5e774a63-d6b2-dfa5-1e02-a63b64fa6f35",
-    "ts": "2026-12-31T09:27:14.158Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990)"
-  },
-  {
-    "id": "ad530367-cc10-7148-b34d-97232c1ccd50",
-    "ts": "2026-12-31T09:26:23.539Z",
-    "ch": "lestubesfranco",
-    "artists": "Niagara",
-    "title": "J'ai vu (1990)"
-  },
-  {
-    "id": "db8f7d99-5516-3f84-1e2a-b61d2768656c",
-    "ts": "2026-12-31T09:26:15.431Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
