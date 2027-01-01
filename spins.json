@@ -1,5 +1,33 @@
 [
   {
+    "id": "37083e45-5759-a774-8af1-0edf4723577e",
+    "ts": "2027-01-01T21:02:22.497Z",
+    "ch": "influencefranco",
+    "artists": "Diane Tell",
+    "title": "Souvent, longtemps, enormement (1982)"
+  },
+  {
+    "id": "2bd15ffd-8810-f6e6-7e14-9de7feb14307",
+    "ts": "2027-01-01T21:02:06.649Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "9937cf33-4918-91b0-eb9b-a78efa42b442",
+    "ts": "2027-01-01T21:00:57.916Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
+    "id": "bd143cf9-d9a1-90a2-bcc2-48910196e496",
+    "ts": "2027-01-01T20:59:40.541Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin",
+    "title": "peu importe où"
+  },
+  {
     "id": "0580bae1-0a2b-8270-9935-ee26ded1bbe5",
     "ts": "2027-01-01T20:57:53.540Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrick Norman",
     "title": "Quand on est en amour (1984)"
-  },
-  {
-    "id": "d7e0d0bf-5b20-4de1-bdbc-e96794ca4ec1",
-    "ts": "2027-01-01T02:15:44.405Z",
-    "ch": "attitudefranco",
-    "artists": "Sakay Ottawa",
-    "title": "Mitcetwaw"
-  },
-  {
-    "id": "4a07a71b-1168-a8bb-844e-5c1542d7f0d4",
-    "ts": "2027-01-01T02:15:31.145Z",
-    "ch": "influencefranco",
-    "artists": "Emile Proulx-Cloutier",
-    "title": "Race de monde (2013)"
-  },
-  {
-    "id": "657217c2-f191-0432-8f13-12edf62e563e",
-    "ts": "2027-01-01T02:12:50.258Z",
-    "ch": "lestubesfranco",
-    "artists": "Mitsou",
-    "title": "Bye bye mon cowboy (1988)"
-  },
-  {
-    "id": "e0620a16-bac9-e2ef-4816-fff76b74e425",
-    "ts": "2027-01-01T02:12:32.744Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Poor Baby"
   }
 ]
