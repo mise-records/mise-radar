@@ -1,5 +1,40 @@
 [
   {
+    "id": "ea7db09e-377a-a76f-39c1-59b9bc40a13a",
+    "ts": "2027-01-01T15:08:36.837Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "bf60c684-b9bf-6c4c-7a91-0bd356b71621",
+    "ts": "2027-01-01T15:07:11.605Z",
+    "ch": "attitudefranco",
+    "artists": "Malajube",
+    "title": "Montréal -40 (2006)"
+  },
+  {
+    "id": "0178d878-c2ec-356e-4aa7-9b112c674b37",
+    "ts": "2027-01-01T15:07:04.774Z",
+    "ch": "influencefranco",
+    "artists": "Dobacaracol",
+    "title": "Etrange (2004)"
+  },
+  {
+    "id": "02230be5-00f4-2b43-08cd-544bc3d17cd8",
+    "ts": "2027-01-01T15:05:37.882Z",
+    "ch": "lestubesfranco",
+    "artists": "Chantal Renaud",
+    "title": "Comme un garcon (1968)"
+  },
+  {
+    "id": "105b4311-23cf-e08a-8d02-aba6c3cf5875",
+    "ts": "2027-01-01T15:03:57.361Z",
+    "ch": "attitudefranco",
+    "artists": "DoMarier",
+    "title": "Helicoptere"
+  },
+  {
     "id": "040408ee-319d-2f74-7225-39f8632c4a4e",
     "ts": "2027-01-01T15:03:44.005Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Histoires Sans Paroles"
-  },
-  {
-    "id": "f6db4b19-1614-f7ad-678f-f85e783ccf05",
-    "ts": "2026-12-31T20:24:00.734Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "3 accords"
-  },
-  {
-    "id": "9bb8a989-cff5-989b-ae03-99be735ac1f3",
-    "ts": "2026-12-31T20:22:01.776Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Mot De Passe (2009)"
-  },
-  {
-    "id": "f757cdb7-b38f-7c51-e096-c8a79601f193",
-    "ts": "2026-12-31T20:21:22.624Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Amene pas ta gang (1975)"
-  },
-  {
-    "id": "851826a3-e894-c4d7-5829-331eabb5f66a",
-    "ts": "2026-12-31T20:21:09.362Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "AFROKEB"
-  },
-  {
-    "id": "a5fafa10-e5ab-69a9-905b-0a0fff800234",
-    "ts": "2026-12-31T20:18:29.554Z",
-    "ch": "attitudefranco",
-    "artists": "Mykalle",
-    "title": "Lacrimosa (Mozart's Requiem)"
   }
 ]
