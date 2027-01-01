@@ -1,5 +1,26 @@
 [
   {
+    "id": "98f61779-d33f-b7d9-4329-d60db6467de9",
+    "ts": "2027-01-01T13:27:32.386Z",
+    "ch": "attitudefranco",
+    "artists": "Lauriane Morel",
+    "title": "Entre l'epave et le fond"
+  },
+  {
+    "id": "b7623ea5-6881-4624-fd8b-6ca454d2c1dd",
+    "ts": "2027-01-01T13:27:21.631Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Le blues du businessman (1979)"
+  },
+  {
+    "id": "da2d5fa9-453e-59dd-d874-4726d988a03b",
+    "ts": "2027-01-01T13:27:19.528Z",
+    "ch": "influencefranco",
+    "artists": "Aliocha",
+    "title": "Avant elle"
+  },
+  {
     "id": "19bccaff-1969-497f-0748-de6c8a46b3df",
     "ts": "2027-01-01T13:24:08.436Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "kinji00, lb66",
     "title": "Révolution pas tranquille"
-  },
-  {
-    "id": "cdc6da38-10fa-41cc-164f-daa572cebd25",
-    "ts": "2026-12-31T18:41:05.643Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "ada57131-c48c-b4a6-0d43-f74f0e88fc2f",
-    "ts": "2026-12-31T18:40:16.014Z",
-    "ch": "attitudefranco",
-    "artists": "AIME CRASH TOMBE",
-    "title": "L'Americaine"
-  },
-  {
-    "id": "48779b27-a425-bb8f-cbd2-a2c949437e27",
-    "ts": "2026-12-31T18:37:48.736Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
