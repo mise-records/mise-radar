@@ -1,5 +1,40 @@
 [
   {
+    "id": "2006f73b-5d83-3fa9-5d06-e1e94cdcd552",
+    "ts": "2027-01-01T06:47:39.423Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Pour l'amour du ciel"
+  },
+  {
+    "id": "51c887b8-89ce-523a-695e-89b9d1baf277",
+    "ts": "2027-01-01T06:46:49.337Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "La Boheme (1965)"
+  },
+  {
+    "id": "9fe61b74-0e22-45cf-baf0-11adcb18e26c",
+    "ts": "2027-01-01T06:45:57.892Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "eb4cc7a8-25cd-c6d5-9a53-a0e8c9298784",
+    "ts": "2027-01-01T06:45:47.311Z",
+    "ch": "attitudefranco",
+    "artists": "The Matchup",
+    "title": "Aimes-tu la vie"
+  },
+  {
+    "id": "3f439ec8-b2f0-4050-164e-87a419b24824",
+    "ts": "2027-01-01T06:43:44.671Z",
+    "ch": "attitudefranco",
+    "artists": "Nushu",
+    "title": "Mon Triolet"
+  },
+  {
     "id": "dde82eec-3f08-c99a-f912-f79d76cf9a64",
     "ts": "2027-01-01T06:42:47.106Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mylène Farmer",
     "title": "Desenchantee (1991)"
-  },
-  {
-    "id": "4998e97d-5b6d-3202-a2d6-f2c1d2670b3a",
-    "ts": "2026-12-31T12:01:55.501Z",
-    "ch": "attitudefranco",
-    "artists": "Flot",
-    "title": "Fuir"
-  },
-  {
-    "id": "9e587a8f-11e2-de70-aa6a-f0b56fa2a351",
-    "ts": "2026-12-31T12:01:39.114Z",
-    "ch": "influencefranco",
-    "artists": "Rymz, Emmanuelle Querry",
-    "title": "Ma chanson préférée"
-  },
-  {
-    "id": "fb33f90a-3343-b853-edbe-2c6eed44294e",
-    "ts": "2026-12-31T12:00:30.840Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "c1bd0376-f141-a216-da0c-a2298133392c",
-    "ts": "2026-12-31T11:58:24.330Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "91b44409-5d26-be88-203f-aecd99ee413a",
-    "ts": "2026-12-31T11:57:30.963Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
   }
 ]
