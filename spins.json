@@ -1,5 +1,40 @@
 [
   {
+    "id": "25ef606b-4c43-4f7f-5e48-0ad9f51837f4",
+    "ts": "2027-01-01T09:49:28.755Z",
+    "ch": "lestubesfranco",
+    "artists": "Nanette Workman",
+    "title": "Ce soir on danse a Naziland (1978)"
+  },
+  {
+    "id": "a18b0b36-e94f-7f5b-a4fe-c88821a1a7c1",
+    "ts": "2027-01-01T09:49:26.793Z",
+    "ch": "influencefranco",
+    "artists": "Miro Feat. Ariane Moffatt",
+    "title": "Quitter la ville"
+  },
+  {
+    "id": "c2e4bc1b-a1b9-fba0-c4f2-66d9d8908acd",
+    "ts": "2027-01-01T09:47:20.588Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "633c5e67-9db5-8aaf-2809-20e53f26868c",
+    "ts": "2027-01-01T09:46:27.310Z",
+    "ch": "lestubesfranco",
+    "artists": "Vulgaires Machins",
+    "title": "Texture qui se mange (2010)"
+  },
+  {
+    "id": "a4e8aaf4-cc16-19fd-57ec-15c0f6804096",
+    "ts": "2027-01-01T09:46:02.440Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura & Joé Dwèt Filé",
+    "title": "Baddies"
+  },
+  {
     "id": "11c84ec1-a605-d881-a150-db2a70a1ce6a",
     "ts": "2027-01-01T09:43:57.655Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "SUNNY SHINE",
     "title": "Smoothie - Version Française"
-  },
-  {
-    "id": "6151926d-6049-506f-4fec-61edbaa321d1",
-    "ts": "2026-12-31T15:05:52.411Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Marine marchande (2015)"
-  },
-  {
-    "id": "04eb00a5-1d2e-e9e9-7eb9-f55aa04ca18b",
-    "ts": "2026-12-31T15:04:37.664Z",
-    "ch": "attitudefranco",
-    "artists": "Vert Olive",
-    "title": "Rester la"
-  },
-  {
-    "id": "16af8111-935c-5ca6-fc80-e2e669a02898",
-    "ts": "2026-12-31T15:02:46.707Z",
-    "ch": "influencefranco",
-    "artists": "Webster , Joseph Sarenhes",
-    "title": "Fossiles"
-  },
-  {
-    "id": "a9703718-6c01-bad1-33e6-ccbbebe85dc7",
-    "ts": "2026-12-31T15:01:33.126Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "A toutes les fois (1974)"
-  },
-  {
-    "id": "ce0de872-2257-2b0b-58e9-6d5f0d2ec3d2",
-    "ts": "2026-12-31T15:01:16.809Z",
-    "ch": "attitudefranco",
-    "artists": "Comment Debord",
-    "title": "virer doux"
   }
 ]
