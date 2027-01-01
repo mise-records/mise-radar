@@ -1,5 +1,26 @@
 [
   {
+    "id": "449d94f6-b9a3-ee4f-f88d-e240d701d294",
+    "ts": "2027-01-01T21:43:04.984Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Last In Line (2024)"
+  },
+  {
+    "id": "41b5ba71-f02e-d0f9-ecc1-00892bb3221c",
+    "ts": "2027-01-01T21:40:44.270Z",
+    "ch": "lestubesfranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "a2413fa5-fe30-6b0a-29ed-985af5de2bc7",
+    "ts": "2027-01-01T21:39:50.554Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Opium (1992)"
+  },
+  {
     "id": "cec58f00-b765-95ae-f576-849b25693550",
     "ts": "2027-01-01T21:39:08.213Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Martine St-Clair",
     "title": "Quand je tombe en amour (1986)"
-  },
-  {
-    "id": "4487c11a-a654-5d67-ccf7-06a8940cc4fe",
-    "ts": "2027-01-01T02:54:03.062Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Une chance qu'on s'a (1995)"
-  },
-  {
-    "id": "43a70928-b167-d8fd-44a2-8545756b88e7",
-    "ts": "2027-01-01T02:52:08.151Z",
-    "ch": "influencefranco",
-    "artists": "JENNIFER-LEE",
-    "title": "C'est la vie"
-  },
-  {
-    "id": "6a139451-1b1e-5998-96a6-50589172f060",
-    "ts": "2027-01-01T02:51:30.353Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Orlanda",
-    "title": "Comme un refrain"
   }
 ]
