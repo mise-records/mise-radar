@@ -1,5 +1,47 @@
 [
   {
+    "id": "cf76ad94-0be7-be4c-d1a5-1668c94807cd",
+    "ts": "2027-01-01T16:20:11.406Z",
+    "ch": "attitudefranco",
+    "artists": "Mantisse",
+    "title": "Le nom d'un chien"
+  },
+  {
+    "id": "63d7a050-5302-3625-62e2-304cc3bc9158",
+    "ts": "2027-01-01T16:19:39.827Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "d6555b56-e6fb-bcaa-1054-347a21d728b7",
+    "ts": "2027-01-01T16:19:06.997Z",
+    "ch": "influencefranco",
+    "artists": "Jerome 50",
+    "title": "Tokebakicitte"
+  },
+  {
+    "id": "66b85c36-31b1-7053-586f-8613d2c6cef3",
+    "ts": "2027-01-01T16:16:49.203Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Alinea"
+  },
+  {
+    "id": "bf245a11-e9f1-96ca-5917-c44461a54457",
+    "ts": "2027-01-01T16:16:21.282Z",
+    "ch": "influencefranco",
+    "artists": "MCM",
+    "title": "Monstre"
+  },
+  {
+    "id": "7cc8c30e-a8de-447c-285b-8f935594cade",
+    "ts": "2027-01-01T16:16:01.495Z",
+    "ch": "lestubesfranco",
+    "artists": "M",
+    "title": "Qui de nous deux"
+  },
+  {
     "id": "0b885c4b-408a-bc23-0bff-f08c8aa2bf26",
     "ts": "2027-01-01T16:13:33.028Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Gilles Valiquette",
     "title": "Je suis cool (1973)"
-  },
-  {
-    "id": "cf61ff15-e01a-0d6a-d82f-796d2b1d328a",
-    "ts": "2026-12-31T21:38:56.654Z",
-    "ch": "influencefranco",
-    "artists": "Olivia Stone",
-    "title": "Isabelle"
-  },
-  {
-    "id": "279cc0fc-1762-3c45-b184-01e24e174af2",
-    "ts": "2026-12-31T21:37:29.963Z",
-    "ch": "attitudefranco",
-    "artists": "RIVE NORD",
-    "title": "Idées météores"
-  },
-  {
-    "id": "a4f7a62d-5e17-00da-6a4d-4aa291204dde",
-    "ts": "2026-12-31T21:37:03.347Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Marrakech"
-  },
-  {
-    "id": "7d4e1c67-269d-d0d7-dff0-a70e5384b303",
-    "ts": "2026-12-31T21:35:57.358Z",
-    "ch": "influencefranco",
-    "artists": "Delphine",
-    "title": "TDPM"
-  },
-  {
-    "id": "2ad14028-3fda-5c15-0b9c-9fd153146266",
-    "ts": "2026-12-31T21:34:27.909Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Chinatown (1974)"
-  },
-  {
-    "id": "ff3b3a9c-9004-1ddc-b899-266281024ecf",
-    "ts": "2026-12-31T21:33:32.984Z",
-    "ch": "lestubesfranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
   }
 ]
