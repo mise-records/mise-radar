@@ -1,5 +1,40 @@
 [
   {
+    "id": "d610554e-0ee2-0406-9b03-c33db354ffb2",
+    "ts": "2027-01-01T18:43:41.104Z",
+    "ch": "lestubesfranco",
+    "artists": "Simon Boudreau",
+    "title": "Fleur bleue (2014)"
+  },
+  {
+    "id": "500eb8a9-ffb2-4bf4-0da6-31d6d4bceb7b",
+    "ts": "2027-01-01T18:43:33.233Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "41d7f8c9-d5b5-c36b-075d-7d597118f2c4",
+    "ts": "2027-01-01T18:42:05.619Z",
+    "ch": "attitudefranco",
+    "artists": "Bobby Bazini",
+    "title": "Rouler en août"
+  },
+  {
+    "id": "9e9c6b32-d105-8753-7581-80f666ef4546",
+    "ts": "2027-01-01T18:41:16.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "588ec9cd-1655-5612-e66a-44109af2ebc4",
+    "ts": "2027-01-01T18:39:54.001Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sous le soleil"
+  },
+  {
     "id": "26f3525e-e644-1b1b-2fea-d0584ca8cb6f",
     "ts": "2027-01-01T18:38:25.806Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Raccoon",
     "title": "Led Lights (ft. Greezy)"
-  },
-  {
-    "id": "fea7e25e-b84c-d6b1-1c59-4b5c82a10c40",
-    "ts": "2026-12-31T23:53:36.015Z",
-    "ch": "attitudefranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "46b11f1d-67aa-a1fc-7508-1962d698e01e",
-    "ts": "2026-12-31T23:53:22.736Z",
-    "ch": "influencefranco",
-    "artists": "LYXE",
-    "title": "PAS COMPLIQUE"
-  },
-  {
-    "id": "afa44f0c-c841-2d69-a651-c9abc11a3752",
-    "ts": "2026-12-31T23:52:49.094Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "6f4f1534-adfc-c9f2-9ff6-d6ec5948777e",
-    "ts": "2026-12-31T23:50:42.941Z",
-    "ch": "attitudefranco",
-    "artists": "Coco GB",
-    "title": "Couteau"
-  },
-  {
-    "id": "2bdf6ed3-6ca2-6948-7318-e538f99a5283",
-    "ts": "2026-12-31T23:48:54.339Z",
-    "ch": "influencefranco",
-    "artists": "Frannie Holder",
-    "title": "Maman"
   }
 ]
