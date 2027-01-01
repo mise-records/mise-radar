@@ -1,5 +1,47 @@
 [
   {
+    "id": "abcfe3dd-798d-10a7-e664-2b21d2e7fe25",
+    "ts": "2027-01-01T19:38:47.551Z",
+    "ch": "attitudefranco",
+    "artists": "Les Respectables",
+    "title": "Hola decadence (1999)"
+  },
+  {
+    "id": "148b9301-d6c2-a780-c296-0f30fc2bb6a9",
+    "ts": "2027-01-01T19:38:23.478Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine Marin, Komedza & Ryan Payne",
+    "title": "Elegie"
+  },
+  {
+    "id": "253757a5-46db-52b8-d37f-177baf50e705",
+    "ts": "2027-01-01T19:38:03.608Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "L'acouphene (2010)"
+  },
+  {
+    "id": "78946472-d874-557c-11ca-718a949e7506",
+    "ts": "2027-01-01T19:35:56.404Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Tout recommence"
+  },
+  {
+    "id": "ed9cf696-d0a2-be5c-aaca-b4a40b99b3d7",
+    "ts": "2027-01-01T19:35:29.531Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "aae7078d-5d76-62f2-66b6-1718714ef363",
+    "ts": "2027-01-01T19:35:20.753Z",
+    "ch": "influencefranco",
+    "artists": "Corneille & Vitaa",
+    "title": "Ensemble"
+  },
+  {
     "id": "842bf410-e905-bd90-f6fd-62825a183430",
     "ts": "2027-01-01T19:32:41.477Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Diane Dufresne",
     "title": "Rockeuse (1984)"
-  },
-  {
-    "id": "e804c8f6-9160-79d0-fe6e-62e731965fab",
-    "ts": "2027-01-01T00:51:35.735Z",
-    "ch": "influencefranco",
-    "artists": "Colin Leo",
-    "title": "Serotonine (feat. Greg Beaudin)"
-  },
-  {
-    "id": "c13d6ed8-555d-eb14-68e5-94f8f26bd213",
-    "ts": "2027-01-01T00:50:59.389Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "edf41e34-e2bb-bdcd-8617-07be1f16448d",
-    "ts": "2027-01-01T00:48:45.063Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scott",
-    "title": "T'etais ou?"
-  },
-  {
-    "id": "b24f0d24-edd9-88f0-0e42-f4256eff0852",
-    "ts": "2027-01-01T00:47:55.400Z",
-    "ch": "attitudefranco",
-    "artists": "Laure Herno",
-    "title": "De toutes les couleurs"
-  },
-  {
-    "id": "eb888e22-d392-8f57-b721-d2a1896c1f47",
-    "ts": "2027-01-01T00:47:10.978Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Amoureuse (1972)"
-  },
-  {
-    "id": "226354a2-6988-923d-f0c9-e4e54348c8e5",
-    "ts": "2027-01-01T00:45:16.381Z",
-    "ch": "influencefranco",
-    "artists": "Naïma Frank",
-    "title": "Peau blanche"
   }
 ]
