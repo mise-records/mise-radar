@@ -1,5 +1,40 @@
 [
   {
+    "id": "cc703878-d322-b21c-7a2a-8fc07319a738",
+    "ts": "2027-01-01T06:19:09.281Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Tomber (1990)"
+  },
+  {
+    "id": "12da442f-0d51-ed21-7b43-8390a0cb9737",
+    "ts": "2027-01-01T06:18:14.790Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "MTL - Paris V2"
+  },
+  {
+    "id": "c8bd9286-0156-7aef-1eaa-e760419a356a",
+    "ts": "2027-01-01T06:16:10.322Z",
+    "ch": "attitudefranco",
+    "artists": "Tony Rust and the Mudhorses",
+    "title": "La route est longue"
+  },
+  {
+    "id": "e7f6f267-dccb-c0e0-709c-69fd6d98a2c4",
+    "ts": "2027-01-01T06:15:24.625Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Salgrimo, Le Ice",
+    "title": "Collimateur"
+  },
+  {
+    "id": "0f9d9903-b807-c8ce-6e5e-fab5d0488953",
+    "ts": "2027-01-01T06:13:51.308Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
     "id": "0430cb7f-96d9-ba37-38b7-7f8f29e38d7e",
     "ts": "2027-01-01T06:13:14.721Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "1367fe0b-ccb3-6bf1-f320-e21ff70ee18c",
-    "ts": "2026-12-31T11:30:57.437Z",
-    "ch": "influencefranco",
-    "artists": "Ruby",
-    "title": "Balenciaga"
-  },
-  {
-    "id": "eb23faa6-38ee-671b-93d0-87f31fb58ee0",
-    "ts": "2026-12-31T11:29:10.582Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Le delire"
-  },
-  {
-    "id": "b2143566-9b02-1670-43a1-490aa16a2086",
-    "ts": "2026-12-31T11:27:54.083Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
-  },
-  {
-    "id": "a674ada1-5fcc-0665-d77a-ed4e5fa44937",
-    "ts": "2026-12-31T11:27:41.947Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "93799ed3-a713-ad3c-4b25-ced4d44dbd92",
-    "ts": "2026-12-31T11:26:18.667Z",
-    "ch": "attitudefranco",
-    "artists": "Étienne Coppée",
-    "title": "Le petit pain au chocolat"
   }
 ]
