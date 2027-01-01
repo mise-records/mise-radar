@@ -1,5 +1,40 @@
 [
   {
+    "id": "9adc6461-e409-b3ef-772e-0d2cfd542d1b",
+    "ts": "2027-01-01T04:34:01.205Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "Andy (1986)"
+  },
+  {
+    "id": "deb5168e-fbc1-13c9-a3a4-0d469b910eaf",
+    "ts": "2027-01-01T04:33:17.122Z",
+    "ch": "attitudefranco",
+    "artists": "La Sécurite",
+    "title": "Nah Nah"
+  },
+  {
+    "id": "f3108e0b-48e3-73ba-d31f-ba9be2ec8991",
+    "ts": "2027-01-01T04:32:07.784Z",
+    "ch": "influencefranco",
+    "artists": "Less",
+    "title": "Chaque fois"
+  },
+  {
+    "id": "82d90627-fc50-e18d-9675-96953163b50c",
+    "ts": "2027-01-01T04:29:44.470Z",
+    "ch": "attitudefranco",
+    "artists": "Martin Lapalme",
+    "title": "Combien as-tu hate que nos mains se touchent? (2001)"
+  },
+  {
+    "id": "67131c6b-84e4-07b8-c75a-b580532ccc28",
+    "ts": "2027-01-01T04:29:17.487Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "ebfb3cc1-6436-c52b-30cf-9cc65e207944",
     "ts": "2027-01-01T04:27:11.445Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Aliocha",
     "title": "Avant elle"
-  },
-  {
-    "id": "49e5763c-8a12-8cf6-9ff0-3517e3382b1b",
-    "ts": "2026-12-31T09:38:25.850Z",
-    "ch": "lestubesfranco",
-    "artists": "Malajube",
-    "title": "Pate filo (2006)"
-  },
-  {
-    "id": "6c2d1dbe-899b-052f-fcb3-d93fec71ddba",
-    "ts": "2026-12-31T09:37:01.463Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
-  },
-  {
-    "id": "c2875fed-a96f-f837-e637-bc0d20f88504",
-    "ts": "2026-12-31T09:36:58.140Z",
-    "ch": "attitudefranco",
-    "artists": "Camping Lagon",
-    "title": "Au Pire"
-  },
-  {
-    "id": "fcc28857-07e8-a101-7d0d-fd51eb83a64e",
-    "ts": "2026-12-31T09:36:09.121Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "a550a53a-a510-f667-e4be-3a690082648e",
-    "ts": "2026-12-31T09:34:06.406Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Vraiment beau (2004)"
   }
 ]
