@@ -1,5 +1,26 @@
 [
   {
+    "id": "a3dd780a-9b4b-d488-380c-5b477756e1d7",
+    "ts": "2027-01-01T17:56:27.953Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "P'tite vie p'tite misere (1992)"
+  },
+  {
+    "id": "ea7b5235-02a3-5365-30dd-0727ceb89943",
+    "ts": "2027-01-01T17:55:48.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tassez-vous de d'la (1998)"
+  },
+  {
+    "id": "98e293a0-0460-31b7-4ef6-100a13348389",
+    "ts": "2027-01-01T17:54:47.068Z",
+    "ch": "influencefranco",
+    "artists": "Maten ft. Black Bear",
+    "title": "Nitepuatauat (millimetrik Remix) Extended"
+  },
+  {
     "id": "c6a5f7a3-3f38-95c6-deab-680aeb85b743",
     "ts": "2027-01-01T17:52:05.151Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Webster",
     "title": "Qc History X"
-  },
-  {
-    "id": "e258ff8c-d7ee-3106-a237-d4986118920a",
-    "ts": "2026-12-31T23:09:53.790Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "aa8cd4d2-a6c3-2f2b-74fd-ac01fc79a6bc",
-    "ts": "2026-12-31T23:08:04.422Z",
-    "ch": "lestubesfranco",
-    "artists": "Felix Leclerc",
-    "title": "Le p'tit bonheur (1953)"
-  },
-  {
-    "id": "6b4d4a25-3a2a-3593-d3f4-e9eed69d85b6",
-    "ts": "2026-12-31T23:07:33.626Z",
-    "ch": "influencefranco",
-    "artists": "kinji00, lb66",
-    "title": "Révolution pas tranquille"
   }
 ]
