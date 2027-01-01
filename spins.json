@@ -1,5 +1,47 @@
 [
   {
+    "id": "08ea808d-7e39-e06a-d81b-b60b9c2a9173",
+    "ts": "2027-01-01T13:59:22.199Z",
+    "ch": "influencefranco",
+    "artists": "Coeur De Pirate",
+    "title": "Plan a trois"
+  },
+  {
+    "id": "8885fe9b-a442-3194-fae0-7546db5b4135",
+    "ts": "2027-01-01T13:57:27.567Z",
+    "ch": "attitudefranco",
+    "artists": "gabno",
+    "title": "south durham"
+  },
+  {
+    "id": "eb1e32f4-83ec-8f33-3c93-ed6e2c455493",
+    "ts": "2027-01-01T13:57:02.061Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
+    "id": "4cf1bf09-6b4e-6340-e221-7693fb8c9767",
+    "ts": "2027-01-01T13:56:36.932Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "69c2f47f-b37d-1aa0-62f2-65c9c0aabff8",
+    "ts": "2027-01-01T13:55:10.960Z",
+    "ch": "attitudefranco",
+    "artists": "Francoise Hardy",
+    "title": "Comment te dire adieu? (1969)"
+  },
+  {
+    "id": "6789899d-6edb-c704-1b1d-c23104a0df94",
+    "ts": "2027-01-01T13:53:49.107Z",
+    "ch": "influencefranco",
+    "artists": "Mahéja",
+    "title": "Une seconde."
+  },
+  {
     "id": "9fd2ed9c-a1d1-4d66-05a9-8b2ac856af5c",
     "ts": "2027-01-01T13:53:11.731Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adame$",
     "title": "Fou de toi"
-  },
-  {
-    "id": "0c8e5ad1-b346-f121-9fab-caa99a6cc6e7",
-    "ts": "2026-12-31T19:15:01.178Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Job steady (1994)"
-  },
-  {
-    "id": "e901bb9f-8c6b-8b23-626c-46dba64b85d4",
-    "ts": "2026-12-31T19:13:43.251Z",
-    "ch": "influencefranco",
-    "artists": "Les Bas-Vilains, L'Incroyable Seif, Beeyoudee, Webster, KNLO, Caro Dupont",
-    "title": "Angel Dust"
-  },
-  {
-    "id": "a7647b60-c738-564c-75a8-126623728946",
-    "ts": "2026-12-31T19:12:29.826Z",
-    "ch": "attitudefranco",
-    "artists": "romie",
-    "title": "Comme on faisait autrefois"
-  },
-  {
-    "id": "99210ddd-a0dd-8ec7-af02-75459e59ce61",
-    "ts": "2026-12-31T19:11:41.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tous les garcons et les filles"
-  },
-  {
-    "id": "b82c27fd-b802-2cb1-0a1c-126bd1b3cbfb",
-    "ts": "2026-12-31T19:10:03.737Z",
-    "ch": "attitudefranco",
-    "artists": "2Freres",
-    "title": "Carolane"
-  },
-  {
-    "id": "6e3a0095-d2e8-34b8-b0f6-4d2c23673de1",
-    "ts": "2026-12-31T19:09:26.388Z",
-    "ch": "influencefranco",
-    "artists": "Le Connaisseur",
-    "title": "A Montreal"
   }
 ]
