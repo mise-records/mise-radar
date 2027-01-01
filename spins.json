@@ -1,5 +1,33 @@
 [
   {
+    "id": "8b230979-53dd-ca3a-1ce8-47804871e0e5",
+    "ts": "2027-01-01T07:33:46.148Z",
+    "ch": "attitudefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Une autre vie"
+  },
+  {
+    "id": "a7bb9098-4e99-5b49-8203-33c41fb01ee5",
+    "ts": "2027-01-01T07:31:49.581Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
+  },
+  {
+    "id": "f0eeecdd-f36f-8a67-8e56-84df151505ed",
+    "ts": "2027-01-01T07:30:47.243Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "980f4d24-e233-4cf7-c148-66551670826e",
+    "ts": "2027-01-01T07:30:28.694Z",
+    "ch": "attitudefranco",
+    "artists": "Grenades",
+    "title": "Simulation"
+  },
+  {
     "id": "ee358618-3738-1486-1947-ff1e849c9092",
     "ts": "2027-01-01T07:28:48.027Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Gab Bouchard",
     "title": "Trou d'eau"
-  },
-  {
-    "id": "12e8c46f-7cb9-7b4b-d348-e06304419686",
-    "ts": "2026-12-31T12:47:46.953Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "96b067a4-dbfe-d81a-9472-8f0e34ca60c7",
-    "ts": "2026-12-31T12:47:27.144Z",
-    "ch": "attitudefranco",
-    "artists": "Miro",
-    "title": "Qu'est-ce que je viens faire ici?"
-  },
-  {
-    "id": "cc513f6e-260b-8312-83f2-f5d76476ba9f",
-    "ts": "2026-12-31T12:46:30.916Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La desise (1999)"
-  },
-  {
-    "id": "79c87f54-2f62-9d97-853e-96cf3b12f102",
-    "ts": "2026-12-31T12:43:51.393Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
   }
 ]
