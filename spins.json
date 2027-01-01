@@ -1,5 +1,33 @@
 [
   {
+    "id": "f7e4d4ac-3c2c-eb40-a633-3756cafbb940",
+    "ts": "2027-01-01T05:54:15.637Z",
+    "ch": "attitudefranco",
+    "artists": "Sunny Duval",
+    "title": "Noomeenoo (Miaou Mix)"
+  },
+  {
+    "id": "cd28eb4d-70ae-3db7-5bab-00ddf08cdcde",
+    "ts": "2027-01-01T05:52:28.221Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Ailleurs ou ici (2011)"
+  },
+  {
+    "id": "6300c4a7-5223-5326-f483-135e76b5f363",
+    "ts": "2027-01-01T05:51:49.753Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Ton coeur qui bat"
+  },
+  {
+    "id": "e41092ef-ab2f-8dd8-5de3-6857c7fabef7",
+    "ts": "2027-01-01T05:51:27.611Z",
+    "ch": "attitudefranco",
+    "artists": "Mardi Noir",
+    "title": "Je tire sur la lune"
+  },
+  {
     "id": "f09d0165-5bb2-ba7a-3f04-269c11bdf34f",
     "ts": "2027-01-01T05:49:16.210Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Malaime Soleil",
     "title": "Je t'en veux"
-  },
-  {
-    "id": "5d8cb3b5-d199-d633-1ea6-2d94a38414e2",
-    "ts": "2026-12-31T11:05:34.145Z",
-    "ch": "lestubesfranco",
-    "artists": "Caracol",
-    "title": "Le Mepris (2008)"
-  },
-  {
-    "id": "a6899aca-31b6-8aab-3308-51b1d5b25241",
-    "ts": "2026-12-31T11:05:12.427Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Toxic (to Me) - French Version"
-  },
-  {
-    "id": "37ac3a7f-f4ea-5e3c-2e86-31f8f7cc4c10",
-    "ts": "2026-12-31T11:03:19.090Z",
-    "ch": "attitudefranco",
-    "artists": "Vivresse",
-    "title": "La saison des melodies"
-  },
-  {
-    "id": "f38d7921-704e-242c-0a75-5fb14b4eb199",
-    "ts": "2026-12-31T11:02:23.161Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
