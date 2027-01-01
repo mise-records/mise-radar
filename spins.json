@@ -1,5 +1,47 @@
 [
   {
+    "id": "cb32634a-6616-7caa-1a72-68d14fffd853",
+    "ts": "2027-01-01T13:48:44.491Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Degrandpre",
+    "title": "Si j'avais su"
+  },
+  {
+    "id": "64563593-2e1c-65df-fbb3-a626eae2a23f",
+    "ts": "2027-01-01T13:48:42.026Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Je joue de la guitare (1998)"
+  },
+  {
+    "id": "b21602e5-7cc2-0aa7-a763-9ced8cd38bd7",
+    "ts": "2027-01-01T13:47:09.244Z",
+    "ch": "influencefranco",
+    "artists": "Rau_ze",
+    "title": "L'habitude"
+  },
+  {
+    "id": "a9d2cb88-a161-946f-0d1e-26c58069e68e",
+    "ts": "2027-01-01T13:44:37.641Z",
+    "ch": "attitudefranco",
+    "artists": "Camping Lagon",
+    "title": "Au Pire"
+  },
+  {
+    "id": "e36d2eba-d872-dd0c-bc50-f90f044377e9",
+    "ts": "2027-01-01T13:44:33.167Z",
+    "ch": "lestubesfranco",
+    "artists": "Octobre",
+    "title": "Clandestins (1980)"
+  },
+  {
+    "id": "1ebec35b-83db-6013-964d-28dbc231414f",
+    "ts": "2027-01-01T13:44:03.655Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bloom",
+    "title": "Piege a charme"
+  },
+  {
     "id": "adb4b7d9-ef58-9d87-bd7b-49a64dc71f81",
     "ts": "2027-01-01T13:42:35.443Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "maudit vincent",
     "title": "Complique"
-  },
-  {
-    "id": "606d210b-78fe-b664-e1d4-e69698e114aa",
-    "ts": "2026-12-31T19:03:16.336Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "65c61851-0e06-9754-b96c-54f8c15734d4",
-    "ts": "2026-12-31T19:01:46.032Z",
-    "ch": "influencefranco",
-    "artists": "Yseult",
-    "title": "Corps"
-  },
-  {
-    "id": "e3db523c-4210-e134-2cd0-3d842d35a75d",
-    "ts": "2026-12-31T18:59:25.232Z",
-    "ch": "influencefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "Minuit et moi"
-  },
-  {
-    "id": "59ed88cd-5073-12e7-4f4d-6c05055ba7d7",
-    "ts": "2026-12-31T18:58:41.393Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
-  },
-  {
-    "id": "1c137122-24db-6309-423e-e4b76372260c",
-    "ts": "2026-12-31T18:58:35.108Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Tu m'aimes-tu (1990)"
-  },
-  {
-    "id": "766d1f0f-5da6-1e96-687f-1731371b934e",
-    "ts": "2026-12-31T18:56:46.315Z",
-    "ch": "influencefranco",
-    "artists": "Parazar",
-    "title": "Mama (feat. Mok Saib)"
   }
 ]
