@@ -1,5 +1,47 @@
 [
   {
+    "id": "b9135574-bf20-940f-a727-472c27369ef8",
+    "ts": "2027-01-01T16:09:56.128Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Forest",
+    "title": "5 Minutes"
+  },
+  {
+    "id": "f08fb1a0-d94d-355a-fc68-c1814d6929c1",
+    "ts": "2027-01-01T16:09:21.726Z",
+    "ch": "influencefranco",
+    "artists": "ZOEY",
+    "title": "STP"
+  },
+  {
+    "id": "a7dc9df4-cc60-bc0a-ff19-4eb6950d1fbb",
+    "ts": "2027-01-01T16:08:36.322Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Bocan",
+    "title": "Le baiser (1995)"
+  },
+  {
+    "id": "176604fb-c773-9acf-4efa-1acdfde54945",
+    "ts": "2027-01-01T16:07:17.886Z",
+    "ch": "influencefranco",
+    "artists": "William Cloutier",
+    "title": "Ce soir je danse"
+  },
+  {
+    "id": "54a51874-baed-8db2-ad27-3da74a810d24",
+    "ts": "2027-01-01T16:05:22.307Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Ouvre tes yeux Simon!"
+  },
+  {
+    "id": "cc998920-80c0-9c2c-60d5-d6593905d6c1",
+    "ts": "2027-01-01T16:05:02.482Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence Jalbert",
+    "title": "Les yeux noirs (1990)"
+  },
+  {
     "id": "ced41c05-9064-ec1e-3271-d7305e3f9807",
     "ts": "2027-01-01T16:03:57.144Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Vincent Vallières",
     "title": "L'amour c'est pas pour les peureux"
-  },
-  {
-    "id": "27bce26b-1ed6-2c28-a3b2-071cc351fc28",
-    "ts": "2026-12-31T21:28:41.676Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "Fuego (feat. Souldia)"
-  },
-  {
-    "id": "05e00258-35a6-ed15-f6bd-0a701dc2ffc9",
-    "ts": "2026-12-31T21:28:00.431Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "5eff1aac-b10f-ea98-955a-cbeaf8f9ec5a",
-    "ts": "2026-12-31T21:25:23.892Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "f1b45989-a5c3-d982-cbf1-2ed29c1c1974",
-    "ts": "2026-12-31T21:25:20.764Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "5f52938d-a0ad-ee5d-9174-4bb82eb6ef03",
-    "ts": "2026-12-31T21:24:48.816Z",
-    "ch": "attitudefranco",
-    "artists": "Vanessa Duchel",
-    "title": "Tu l'as bien cherché"
-  },
-  {
-    "id": "b16a24e4-5ce3-c87c-8325-d3dc26df6403",
-    "ts": "2026-12-31T21:22:32.357Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
   }
 ]
