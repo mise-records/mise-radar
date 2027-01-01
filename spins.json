@@ -1,5 +1,26 @@
 [
   {
+    "id": "9ac68f79-e24c-182a-6639-99d5563f6d3c",
+    "ts": "2027-01-01T12:39:03.661Z",
+    "ch": "influencefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "SEPTEMBRE"
+  },
+  {
+    "id": "ccfe17a5-9c7f-338b-7c59-3848d19ca6c2",
+    "ts": "2027-01-01T12:38:45.908Z",
+    "ch": "lestubesfranco",
+    "artists": "Jacqueline Taieb",
+    "title": "La plus belle chanson (1967)"
+  },
+  {
+    "id": "ddd65c15-9075-aad3-ffcc-f35ea23307ff",
+    "ts": "2027-01-01T12:35:48.913Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
     "id": "00c23011-3c67-a885-5cab-64006427c5a1",
     "ts": "2027-01-01T12:35:07.440Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stromae",
     "title": "Papaoutai (2013)"
-  },
-  {
-    "id": "d85cd007-9dea-5314-c1d3-bb866587b985",
-    "ts": "2026-12-31T17:51:01.051Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine Leduc",
-    "title": "Tes sommets sont mes montagnes"
-  },
-  {
-    "id": "89e7ceab-cfab-d483-0cab-9cb57ea765e3",
-    "ts": "2026-12-31T17:50:24.668Z",
-    "ch": "influencefranco",
-    "artists": "MARCH",
-    "title": "New Desires [VF]"
-  },
-  {
-    "id": "4558ff7e-fa56-59e3-f2a4-77901880ae99",
-    "ts": "2026-12-31T17:48:02.651Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie Carmen",
-    "title": "Donne-toi (1991)"
   }
 ]
