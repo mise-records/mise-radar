@@ -1,5 +1,47 @@
 [
   {
+    "id": "ec999516-cc16-28dd-2a80-f8c513c82863",
+    "ts": "2027-01-01T19:04:09.784Z",
+    "ch": "lestubesfranco",
+    "artists": "Francoise Hardy",
+    "title": "Soleil (1970)"
+  },
+  {
+    "id": "fbd94b73-9c07-e098-a479-86ebccbdf9ec",
+    "ts": "2027-01-01T19:03:31.624Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallières",
+    "title": "Je marche comme on tombe"
+  },
+  {
+    "id": "2919c33b-c5ae-867f-a2bb-5c8aab75d9db",
+    "ts": "2027-01-01T19:03:06.275Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "35d4885c-970a-77bb-5d7f-221dfa302cf0",
+    "ts": "2027-01-01T19:01:05.599Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "97b3d35b-9a85-f8b1-3d2d-3fd7d7eedb5d",
+    "ts": "2027-01-01T19:00:58.016Z",
+    "ch": "attitudefranco",
+    "artists": "Clemence Desrochers",
+    "title": "La vie d'factrie (1962)"
+  },
+  {
+    "id": "aa87759f-3ecf-15a1-c584-88acc2a5edd4",
+    "ts": "2027-01-01T19:00:11.671Z",
+    "ch": "influencefranco",
+    "artists": "Rose Bonbon",
+    "title": "Ma soeur a moi"
+  },
+  {
     "id": "4ce3449e-c3ad-192a-6544-06728fcfc85c",
     "ts": "2027-01-01T18:56:54.345Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Karkwa",
     "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "b34996b8-0c12-fda5-9efb-a9e49f3af190",
-    "ts": "2027-01-01T00:14:53.103Z",
-    "ch": "attitudefranco",
-    "artists": "Malartic",
-    "title": "SHE-BARI"
-  },
-  {
-    "id": "dd827f3c-1aab-8546-b761-28ef24a8badd",
-    "ts": "2027-01-01T00:14:01.683Z",
-    "ch": "influencefranco",
-    "artists": "Samian Feat. Shauit",
-    "title": "Les nomades (2007)"
-  },
-  {
-    "id": "089bf2c0-6df4-d45e-ce99-85ecb5a5e78a",
-    "ts": "2027-01-01T00:12:28.468Z",
-    "ch": "lestubesfranco",
-    "artists": "Camille",
-    "title": "Baby Carni Bird"
-  },
-  {
-    "id": "233bc4bb-598b-3fda-299b-591963bc43f5",
-    "ts": "2027-01-01T00:11:52.497Z",
-    "ch": "attitudefranco",
-    "artists": "Daran",
-    "title": "JE N'AI JAMAIS VU PERSONNE"
-  },
-  {
-    "id": "32332d6f-be63-5222-5036-df1aeb1f5224",
-    "ts": "2027-01-01T00:10:22.617Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Différents"
-  },
-  {
-    "id": "095e7f76-58db-64b9-130d-2bf0e8ee4556",
-    "ts": "2027-01-01T00:08:58.170Z",
-    "ch": "attitudefranco",
-    "artists": "Bientot Philippe",
-    "title": "Rien faire longtemps"
   }
 ]
