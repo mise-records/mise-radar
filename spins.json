@@ -1,5 +1,26 @@
 [
   {
+    "id": "26717460-4b97-c135-4729-715d5161ee73",
+    "ts": "2027-01-01T06:32:22.520Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "33156006-bf22-bfae-c736-950c33804776",
+    "ts": "2027-01-01T06:30:37.795Z",
+    "ch": "lestubesfranco",
+    "artists": "Louise Attaque",
+    "title": "J't'emmene au vent (1997)"
+  },
+  {
+    "id": "86cced23-bc62-5fe1-ae19-ad91d0150357",
+    "ts": "2027-01-01T06:30:13.988Z",
+    "ch": "attitudefranco",
+    "artists": "Jérémi Mourand",
+    "title": "Triste époque formidable"
+  },
+  {
     "id": "ef81088a-611c-cd87-a283-04d434d9dc0a",
     "ts": "2027-01-01T06:29:33.475Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Harmonium",
     "title": "Un musicien parmi tant... (1974)"
-  },
-  {
-    "id": "40b641e3-4fe0-b118-d996-3bcf99cb5ed1",
-    "ts": "2026-12-31T11:43:20.503Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "13246f6f-bdba-473e-f527-10a7f2aa2fee",
-    "ts": "2026-12-31T11:42:52.067Z",
-    "ch": "influencefranco",
-    "artists": "Yvon Kreve",
-    "title": "Le vet (2005)"
-  },
-  {
-    "id": "3af1d6ae-a687-465c-fd7b-fe782f66ed57",
-    "ts": "2026-12-31T11:41:07.552Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "La folie en quatre (1992)"
   }
 ]
