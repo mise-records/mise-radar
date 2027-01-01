@@ -1,5 +1,40 @@
 [
   {
+    "id": "7e70f93e-e284-18e0-f811-3cf8f4d923e5",
+    "ts": "2027-01-01T03:54:24.913Z",
+    "ch": "influencefranco",
+    "artists": "Manu Militari",
+    "title": "L'emrpeinte"
+  },
+  {
+    "id": "492413d2-7484-2eb9-5b65-a34b4ab0db89",
+    "ts": "2027-01-01T03:53:22.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Soupir",
+    "title": "Larmes de metal (1983)"
+  },
+  {
+    "id": "b0de7903-2a34-124d-a62a-da87dc612d3b",
+    "ts": "2027-01-01T03:52:23.293Z",
+    "ch": "attitudefranco",
+    "artists": "Aleatoire",
+    "title": "Avec toi"
+  },
+  {
+    "id": "aa32e4b3-f34c-22ab-d51e-55492032fb4a",
+    "ts": "2027-01-01T03:50:05.245Z",
+    "ch": "influencefranco",
+    "artists": "Loud Lary Ajust",
+    "title": "Cendres (av. Fanny Bloom) (2013)"
+  },
+  {
+    "id": "f5eabde8-2a74-55c8-af35-686786141eb8",
+    "ts": "2027-01-01T03:49:05.939Z",
+    "ch": "attitudefranco",
+    "artists": "Claudia Bouvette, Sophia Bel",
+    "title": "First Date (Version francaise)"
+  },
+  {
     "id": "3cb2fbc9-81ff-2934-c4a9-2e3b3e3eb7f8",
     "ts": "2027-01-01T03:48:12.598Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cat Dio",
     "title": "Reves si reels"
-  },
-  {
-    "id": "aae70219-a4ab-8759-80dd-527afaa65b17",
-    "ts": "2026-12-31T09:01:36.485Z",
-    "ch": "influencefranco",
-    "artists": "Gabriel Fredette",
-    "title": "Le bon choix"
-  },
-  {
-    "id": "3005ef00-e6c0-eb99-c008-4fd74ebd4265",
-    "ts": "2026-12-31T09:01:22.831Z",
-    "ch": "lestubesfranco",
-    "artists": "Mika",
-    "title": "Elle me dit (2012)"
-  },
-  {
-    "id": "9ba6d5de-9f22-67e0-fdc0-cea24b758f0c",
-    "ts": "2026-12-31T08:59:52.833Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "8a9a852a-7536-bbce-5f4d-61c57f4da6d2",
-    "ts": "2026-12-31T08:58:12.292Z",
-    "ch": "influencefranco",
-    "artists": "Marc Dupre",
-    "title": "Une raison d'exister"
-  },
-  {
-    "id": "ce31561f-c11b-4ba6-ea7e-19bd1133b890",
-    "ts": "2026-12-31T08:56:56.242Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je t'aimais, je t'aime, je ... (1994)"
   }
 ]
