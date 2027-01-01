@@ -1,5 +1,54 @@
 [
   {
+    "id": "30e0e282-9bd9-b0d7-47d6-1cf0acd57584",
+    "ts": "2027-01-01T00:59:52.144Z",
+    "ch": "influencefranco",
+    "artists": "Phil Rxcket",
+    "title": "Jealous (VF) [feat. William Cloutier]"
+  },
+  {
+    "id": "dc1dae9d-8274-8d7c-190c-c0fdc3969ed7",
+    "ts": "2027-01-01T00:59:41.618Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Les ailes d'un ange (1969)"
+  },
+  {
+    "id": "9d8c4dcd-2659-cfdd-1c5f-34662e335545",
+    "ts": "2027-01-01T00:59:08.046Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Bouchard",
+    "title": "Trou d'eau"
+  },
+  {
+    "id": "5dff18b7-662d-121f-2ca0-9bd85ef15193",
+    "ts": "2027-01-01T00:57:41.368Z",
+    "ch": "influencefranco",
+    "artists": "Telemaque",
+    "title": "Tu n'as pas voulu"
+  },
+  {
+    "id": "8d336942-661d-db6c-0a81-b62221d086b2",
+    "ts": "2027-01-01T00:56:25.824Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "049dc877-0d6a-b53a-13ec-2a85d5c6c86f",
+    "ts": "2027-01-01T00:54:29.110Z",
+    "ch": "influencefranco",
+    "artists": "San James X Miro X L'isle",
+    "title": "Bermudes"
+  },
+  {
+    "id": "64711fb6-8c25-ab34-3a19-6907bdbcbc8c",
+    "ts": "2027-01-01T00:54:27.109Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "La fin du monde"
+  },
+  {
     "id": "05e62ae7-fa8d-ccf1-6600-6b5c116ce5b1",
     "ts": "2027-01-01T00:51:45.193Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Degenerations (2005)"
-  },
-  {
-    "id": "dfdc970d-8221-97d5-87dd-e77d483017a2",
-    "ts": "2026-12-31T06:06:57.690Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
-  },
-  {
-    "id": "c8cc832e-dda6-eff2-f8db-8e6dc079809d",
-    "ts": "2026-12-31T06:05:04.814Z",
-    "ch": "attitudefranco",
-    "artists": "Princesses",
-    "title": "Ras-le-bol"
-  },
-  {
-    "id": "de6bfcdb-7f0d-86e0-e1c7-4e6012ebf7b0",
-    "ts": "2026-12-31T06:03:41.231Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Moffatt",
-    "title": "Ensemble, Sensibles"
-  },
-  {
-    "id": "b47bd27f-ed4c-276f-1e16-626a006dda76",
-    "ts": "2026-12-31T06:02:47.582Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Ce soir on danse a Naziland (1978)"
-  },
-  {
-    "id": "df1dcf1b-4230-e6cf-6176-b436877327b8",
-    "ts": "2026-12-31T06:00:51.104Z",
-    "ch": "attitudefranco",
-    "artists": "Slater et Fils",
-    "title": "Le p'tit monsieur pas d'cou"
-  },
-  {
-    "id": "52617c5d-d47f-ee87-9ac2-8299f938fdc9",
-    "ts": "2026-12-31T06:00:06.415Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bllom",
-    "title": "Sammy Sammy (2014)"
-  },
-  {
-    "id": "7cf408f1-8ab9-d216-1157-cf128a89df06",
-    "ts": "2026-12-31T05:59:28.708Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Dans mon corps (2009)"
   }
 ]
