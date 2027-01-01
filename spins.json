@@ -1,5 +1,26 @@
 [
   {
+    "id": "3740cfd4-03c5-7646-7be6-767987abff5f",
+    "ts": "2027-01-01T09:03:37.042Z",
+    "ch": "influencefranco",
+    "artists": "Fanny Bllom",
+    "title": "Sammy Sammy (2014)"
+  },
+  {
+    "id": "18a9a447-8a66-b36d-b18e-6d33cbd455e9",
+    "ts": "2027-01-01T09:03:17.679Z",
+    "ch": "lestubesfranco",
+    "artists": "Isabelle Boulay",
+    "title": "Parle-Moi (2000)"
+  },
+  {
+    "id": "ee13b2cf-7bf6-c4d2-6c4d-6a5fcb63f2be",
+    "ts": "2027-01-01T09:00:34.637Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
     "id": "b484dcb6-fd2a-85d0-b7bb-cdfe9a12ff05",
     "ts": "2027-01-01T08:59:13.460Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Offenbach",
     "title": "Rock de v'lours (1981)"
-  },
-  {
-    "id": "0c19d4f0-7248-e5dd-07ab-c6ac2f001412",
-    "ts": "2026-12-31T14:18:58.186Z",
-    "ch": "influencefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "d633d12b-3de9-6427-f5e5-6bfaa90b5813",
-    "ts": "2026-12-31T14:18:54.292Z",
-    "ch": "attitudefranco",
-    "artists": "Jenny Salgado",
-    "title": "Artiste"
-  },
-  {
-    "id": "764fa027-b752-b0d5-3eb2-09222bcffc97",
-    "ts": "2026-12-31T14:16:52.014Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Tu ne sauras jamais (1994)"
   }
 ]
