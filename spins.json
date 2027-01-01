@@ -1,5 +1,33 @@
 [
   {
+    "id": "c8d111db-f4bd-a74d-0e3b-76df181d0d5f",
+    "ts": "2027-01-01T12:13:06.850Z",
+    "ch": "influencefranco",
+    "artists": "Érika Zarya",
+    "title": "When I'm Gone"
+  },
+  {
+    "id": "1ee258be-da99-2b88-cb69-b0e047fab5d3",
+    "ts": "2027-01-01T12:12:47.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Hubert Lenoir",
+    "title": "Fille de personne II (2018)"
+  },
+  {
+    "id": "89994405-2779-ae8e-722d-fb19e56aca43",
+    "ts": "2027-01-01T12:12:46.384Z",
+    "ch": "attitudefranco",
+    "artists": "Karelle Beaudoin",
+    "title": "MAYDAY"
+  },
+  {
+    "id": "833e936b-42a8-6e79-3481-31afa3b97d0e",
+    "ts": "2027-01-01T12:09:05.720Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Pour que tu m'aimes encore (1995)"
+  },
+  {
     "id": "6420d18b-13e8-153f-e512-ac15f9fe301b",
     "ts": "2027-01-01T12:08:34.053Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "1990 (1990)"
-  },
-  {
-    "id": "4cc70859-2044-764c-47b2-837204247b4d",
-    "ts": "2026-12-31T17:29:26.081Z",
-    "ch": "attitudefranco",
-    "artists": "Clodelle",
-    "title": "Mon cheri"
-  },
-  {
-    "id": "671255bd-9087-8beb-ecc9-34cea112767d",
-    "ts": "2026-12-31T17:27:09.509Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Next"
-  },
-  {
-    "id": "ed8aa274-7486-7b62-ef0b-1fba5f62f532",
-    "ts": "2026-12-31T17:25:48.710Z",
-    "ch": "attitudefranco",
-    "artists": "Quedam",
-    "title": "Boule de cristal"
-  },
-  {
-    "id": "9f019748-2cea-e8f7-f9de-f307d62f19b5",
-    "ts": "2026-12-31T17:25:09.093Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
   }
 ]
