@@ -1,5 +1,33 @@
 [
   {
+    "id": "67e6d207-c365-f460-da9b-466b90cbf658",
+    "ts": "2027-01-01T05:57:58.904Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Cacher l'hiver"
+  },
+  {
+    "id": "c6285d20-ad17-6ad7-6357-dfd46322624e",
+    "ts": "2027-01-01T05:57:11.752Z",
+    "ch": "attitudefranco",
+    "artists": "Zéro 3, 4",
+    "title": "Sur le rock"
+  },
+  {
+    "id": "ecc124b7-6958-7e0f-e703-9e17826e303f",
+    "ts": "2027-01-01T05:56:06.533Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "6403a11a-7ae2-de0f-58d8-6c6b75af4a15",
+    "ts": "2027-01-01T05:55:48.983Z",
+    "ch": "influencefranco",
+    "artists": "Jean Leloup",
+    "title": "Johnny go (1996)"
+  },
+  {
     "id": "f7e4d4ac-3c2c-eb40-a633-3756cafbb940",
     "ts": "2027-01-01T05:54:15.637Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lea Nova",
     "title": "Smooth (V.F.) (feat. St-Prince)"
-  },
-  {
-    "id": "a6f2ecae-5f27-1bc7-9d97-f79d8314eee5",
-    "ts": "2026-12-31T11:09:34.401Z",
-    "ch": "attitudefranco",
-    "artists": "Chaude Chaleur",
-    "title": "Chambre noire"
-  },
-  {
-    "id": "08b42aff-d014-1a37-bcd0-f52fa8921fb9",
-    "ts": "2026-12-31T11:09:26.886Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Les talons hauts (1983)"
-  },
-  {
-    "id": "2feb67c1-5271-f204-9862-db5f279821cd",
-    "ts": "2026-12-31T11:08:34.460Z",
-    "ch": "influencefranco",
-    "artists": "FouKi",
-    "title": "Zaybae"
-  },
-  {
-    "id": "e49a18a7-3702-049f-c8d4-f431ec3de943",
-    "ts": "2026-12-31T11:07:07.672Z",
-    "ch": "attitudefranco",
-    "artists": "Malaime Soleil",
-    "title": "Je t'en veux"
   }
 ]
