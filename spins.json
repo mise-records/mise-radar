@@ -1,5 +1,33 @@
 [
   {
+    "id": "6f2b2a7f-9be8-7dcd-bd12-9381a674fb69",
+    "ts": "2027-01-01T15:23:52.204Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "f0b8af21-8290-dfcd-13a3-06034d592cb9",
+    "ts": "2027-01-01T15:23:08.415Z",
+    "ch": "lestubesfranco",
+    "artists": "Chinatown",
+    "title": "Apprendre à danser"
+  },
+  {
+    "id": "ecdab30d-056b-8174-5447-bba3552731f6",
+    "ts": "2027-01-01T15:21:53.483Z",
+    "ch": "attitudefranco",
+    "artists": "Manon Lisa",
+    "title": "Seules Ensemble (Mistral Gagnant)"
+  },
+  {
+    "id": "64038c98-164f-d9ba-cd22-fda488cfe694",
+    "ts": "2027-01-01T15:20:25.942Z",
+    "ch": "influencefranco",
+    "artists": "Marie-Mai",
+    "title": "Noir Sur Noir"
+  },
+  {
     "id": "a648a814-8ca1-739e-8de9-5dbf7723b9b3",
     "ts": "2027-01-01T15:18:45.246Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Octobre",
     "title": "Clandestins (1980)"
-  },
-  {
-    "id": "8a853cae-2c58-eb69-6f65-553937b3a5ed",
-    "ts": "2026-12-31T20:39:46.987Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Candy"
-  },
-  {
-    "id": "ded7903f-8149-6e64-dee9-88ee3314cc74",
-    "ts": "2026-12-31T20:38:57.724Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Degaine (ft Damso)"
-  },
-  {
-    "id": "7a4272f9-a315-cba7-fc08-74f14b13cfe0",
-    "ts": "2026-12-31T20:37:15.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Axelle Red",
-    "title": "Rien que d'y penser (1996)"
-  },
-  {
-    "id": "36f7bed5-b38e-5230-a441-c35a474397dd",
-    "ts": "2026-12-31T20:36:15.576Z",
-    "ch": "attitudefranco",
-    "artists": "Jerome 50",
-    "title": "La plus belle fille du moshpit"
   }
 ]
