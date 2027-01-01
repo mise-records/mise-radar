@@ -1,5 +1,40 @@
 [
   {
+    "id": "19bccaff-1969-497f-0748-de6c8a46b3df",
+    "ts": "2027-01-01T13:24:08.436Z",
+    "ch": "influencefranco",
+    "artists": "Shah Frank",
+    "title": "Body"
+  },
+  {
+    "id": "372de563-1661-15ec-29e3-e997bc10b894",
+    "ts": "2027-01-01T13:24:01.743Z",
+    "ch": "attitudefranco",
+    "artists": "Luan Larobina",
+    "title": "Voz de mi vida"
+  },
+  {
+    "id": "dd3c0def-9ed5-222b-acb3-49ffcb2be26d",
+    "ts": "2027-01-01T13:21:06.092Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Le Parc Belmont (1979)"
+  },
+  {
+    "id": "6605c1d5-f289-57cd-80a4-3577beac5c3c",
+    "ts": "2027-01-01T13:20:32.934Z",
+    "ch": "influencefranco",
+    "artists": "Samian Feat. Shauit",
+    "title": "Les nomades (2007)"
+  },
+  {
+    "id": "1f47650a-7183-e388-36a0-e29e0861f20a",
+    "ts": "2027-01-01T13:20:21.861Z",
+    "ch": "attitudefranco",
+    "artists": "Radiant Baby",
+    "title": "Une image en couleur"
+  },
+  {
     "id": "a13cedac-661f-9fda-3e30-7f6108f874b8",
     "ts": "2027-01-01T13:17:50.068Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Muzion",
     "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "3db85749-b1dc-6862-253f-ff31f122f68e",
-    "ts": "2026-12-31T18:36:39.551Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Au nom de la raison (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "4f050ed7-8d94-7eaa-f5ab-43a7ef10ec06",
-    "ts": "2026-12-31T18:35:44.434Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "La vie est belle (2017)"
-  },
-  {
-    "id": "c7b7662b-828e-0313-ce85-4fb65d316d8a",
-    "ts": "2026-12-31T18:34:14.944Z",
-    "ch": "influencefranco",
-    "artists": "Bigflo et Oli",
-    "title": "Karma"
-  },
-  {
-    "id": "2d08681c-69e2-cf69-e5e7-31a9d33109e4",
-    "ts": "2026-12-31T18:33:41.606Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si j'avais un clou"
-  },
-  {
-    "id": "a074b1a1-ea53-d32e-73de-1db1b77189f0",
-    "ts": "2026-12-31T18:32:21.760Z",
-    "ch": "lestubesfranco",
-    "artists": "Gazoline",
-    "title": "New York (2017)"
   }
 ]
