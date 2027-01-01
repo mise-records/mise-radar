@@ -1,5 +1,26 @@
 [
   {
+    "id": "b9c8b9d9-9cb2-7375-dc54-148627348a85",
+    "ts": "2027-01-01T12:16:26.787Z",
+    "ch": "lestubesfranco",
+    "artists": "Les B.B.",
+    "title": "Fais attention (1989)"
+  },
+  {
+    "id": "1ccd3f64-4ffd-d1c6-7157-84e8f6c72493",
+    "ts": "2027-01-01T12:15:51.967Z",
+    "ch": "influencefranco",
+    "artists": "Alaclair Ensemble",
+    "title": "La famille"
+  },
+  {
+    "id": "68911445-992b-1d00-afea-079605377839",
+    "ts": "2027-01-01T12:15:41.430Z",
+    "ch": "attitudefranco",
+    "artists": "Francis Cabrel",
+    "title": "La corrida (1995)"
+  },
+  {
     "id": "c8d111db-f4bd-a74d-0e3b-76df181d0d5f",
     "ts": "2027-01-01T12:13:06.850Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Érika Zarya",
     "title": "When I'm Gone"
-  },
-  {
-    "id": "75f9dfb6-b51a-0925-2a7a-59650614fd80",
-    "ts": "2026-12-31T17:31:48.930Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Sans visage"
-  },
-  {
-    "id": "a6a53573-b578-4683-7a86-19eb6a2d37aa",
-    "ts": "2026-12-31T17:29:58.099Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Douce resistance"
-  },
-  {
-    "id": "9cb6510a-10b7-a5e9-cb3a-49d57dc18168",
-    "ts": "2026-12-31T17:29:30.482Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "1990 (1990)"
   }
 ]
