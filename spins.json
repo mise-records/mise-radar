@@ -1,5 +1,47 @@
 [
   {
+    "id": "fc65353e-2804-5e7c-8990-dd0d3be8fa83",
+    "ts": "2027-01-01T10:04:29.696Z",
+    "ch": "influencefranco",
+    "artists": "Charlene",
+    "title": "Fantomes"
+  },
+  {
+    "id": "3b411568-8dfb-7817-fdf8-16c211674345",
+    "ts": "2027-01-01T10:04:10.419Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Impoesie (1986)"
+  },
+  {
+    "id": "e934c23a-a0b4-4cf3-a515-7b9d20d879ab",
+    "ts": "2027-01-01T10:04:01.784Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Ce jour-la (1996)"
+  },
+  {
+    "id": "a834f9d9-8ece-75a6-1fb0-323d3895e45d",
+    "ts": "2027-01-01T10:02:11.407Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "1e172217-c0e2-98ca-b832-6c4c6d3a7382",
+    "ts": "2027-01-01T10:00:53.079Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
+    "id": "8c0a3989-aaf5-c946-1803-9453df32ff50",
+    "ts": "2027-01-01T10:00:26.763Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
     "id": "db855998-d322-ab83-bbf5-7a16de82cdb6",
     "ts": "2027-01-01T09:57:58.549Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Pierre Lapointe",
     "title": "Hymne pour ceux qui ne s'excusent pas"
-  },
-  {
-    "id": "942f8397-6774-a0e5-be72-10d82f75a571",
-    "ts": "2026-12-31T15:19:43.428Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet et Marjo",
-    "title": "Les yeux du coeur (1988)"
-  },
-  {
-    "id": "41e3e1ed-2242-f735-c9c2-422e6c1a33a2",
-    "ts": "2026-12-31T15:19:10.450Z",
-    "ch": "influencefranco",
-    "artists": "Nova Rose",
-    "title": "Still Thinking of You"
-  },
-  {
-    "id": "acab81ca-a34c-88d3-04d3-48d9840810e9",
-    "ts": "2026-12-31T15:18:50.433Z",
-    "ch": "attitudefranco",
-    "artists": "Charles Antoine",
-    "title": "Mine d'or"
-  },
-  {
-    "id": "828a6ac2-a914-ab39-6a14-93b7181d29eb",
-    "ts": "2026-12-31T15:16:40.414Z",
-    "ch": "attitudefranco",
-    "artists": "Naima Frank",
-    "title": "Joue de mon corps (Version acoustique)"
-  },
-  {
-    "id": "c88e6662-1f8f-5ea3-adc1-f280412a02ab",
-    "ts": "2026-12-31T15:15:47.533Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Heureux d'un printemps (1978)"
-  },
-  {
-    "id": "edb41543-bd6b-3c6e-214c-1591674c3f57",
-    "ts": "2026-12-31T15:15:27.474Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
   }
 ]
