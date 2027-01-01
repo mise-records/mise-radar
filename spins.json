@@ -1,5 +1,12 @@
 [
   {
+    "id": "3cb2fbc9-81ff-2934-c4a9-2e3b3e3eb7f8",
+    "ts": "2027-01-01T03:48:12.598Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
     "id": "596e52d8-498f-c4ec-df89-ca45ec230bf5",
     "ts": "2027-01-01T03:46:16.804Z",
     "ch": "influencefranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "b4726811-48de-5eca-342a-523a1d2366de",
-    "ts": "2026-12-31T08:55:58.792Z",
-    "ch": "attitudefranco",
-    "artists": "Paruline",
-    "title": "Immobile"
   }
 ]
