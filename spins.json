@@ -1,5 +1,47 @@
 [
   {
+    "id": "0c1f10b5-d6ed-6ce4-ba92-db7893264652",
+    "ts": "2027-01-01T01:09:58.313Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "ea0f7df2-e733-998a-e9eb-f7089925eef9",
+    "ts": "2027-01-01T01:09:43.521Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Le baiser (1990)"
+  },
+  {
+    "id": "e57b448d-9025-aec1-f1d0-89d75c794678",
+    "ts": "2027-01-01T01:07:46.048Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Cowgirl (Feat. Mitsou)"
+  },
+  {
+    "id": "8c52803c-0651-b653-5b86-e8fbd454abba",
+    "ts": "2027-01-01T01:06:58.317Z",
+    "ch": "attitudefranco",
+    "artists": "Maddie Bay",
+    "title": "Pas de vague"
+  },
+  {
+    "id": "2b1c735b-fe81-8ee0-26a1-c0187c6620cc",
+    "ts": "2027-01-01T01:06:14.560Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "eed0c0ad-9be7-6fc0-ea89-df449fc97436",
+    "ts": "2027-01-01T01:05:29.125Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Bye Bye"
+  },
+  {
     "id": "aeaf0559-036b-7620-107f-554b03e4c07e",
     "ts": "2027-01-01T01:03:37.489Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Zea Calla",
     "title": "Mont-PhD"
-  },
-  {
-    "id": "c359d846-f324-c8e5-d01a-3e19ea183b6d",
-    "ts": "2026-12-31T06:16:28.806Z",
-    "ch": "attitudefranco",
-    "artists": "La Faute des Autres",
-    "title": "Le Cortège des Fugitives"
-  },
-  {
-    "id": "8e5c6cc3-795b-e3f1-141c-8091d35d16b5",
-    "ts": "2026-12-31T06:14:16.636Z",
-    "ch": "lestubesfranco",
-    "artists": "Caracol",
-    "title": "Le Mepris (2008)"
-  },
-  {
-    "id": "fcb19caa-716b-c400-c25c-2497258996c4",
-    "ts": "2026-12-31T06:13:06.884Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "On ne prête qu'aux riches"
-  },
-  {
-    "id": "a3f06eda-2b42-91c5-d79a-169730dcbd10",
-    "ts": "2026-12-31T06:12:56.470Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Baert",
-    "title": "Laisse-moi tranquille"
-  },
-  {
-    "id": "e32ef6a7-297f-2526-7f14-707cd20b6906",
-    "ts": "2026-12-31T06:10:41.237Z",
-    "ch": "attitudefranco",
-    "artists": "Service Conseil",
-    "title": "Royaume du roupillon"
-  },
-  {
-    "id": "dad913e0-9847-4796-1c89-dfb8a20c2e2d",
-    "ts": "2026-12-31T06:10:26.446Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
