@@ -1,5 +1,40 @@
 [
   {
+    "id": "2e29abeb-867f-b328-a39a-516fdee36468",
+    "ts": "2027-01-01T14:28:06.884Z",
+    "ch": "lestubesfranco",
+    "artists": "Okoume",
+    "title": "Irresponsable (2000)"
+  },
+  {
+    "id": "ff740a72-7b94-87e1-17e6-91ed2e311a2b",
+    "ts": "2027-01-01T14:27:29.237Z",
+    "ch": "influencefranco",
+    "artists": "Yuki B",
+    "title": "Romance"
+  },
+  {
+    "id": "d1aa0a2e-911b-3f31-167e-736d6f5a8db8",
+    "ts": "2027-01-01T14:26:08.067Z",
+    "ch": "attitudefranco",
+    "artists": "Olivier Bergeron & Rick Pagano",
+    "title": "Avant de partir"
+  },
+  {
+    "id": "1cf6cecb-f1ac-d4ff-d880-522d75296b9c",
+    "ts": "2027-01-01T14:25:07.370Z",
+    "ch": "influencefranco",
+    "artists": "Fredz",
+    "title": "Le Stade"
+  },
+  {
+    "id": "5471a469-ab65-e4b3-8ebe-3b527cb3f023",
+    "ts": "2027-01-01T14:24:22.003Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Quand? (2000)"
+  },
+  {
     "id": "d82477c0-8e1e-3f5c-7740-3e9be99d1a69",
     "ts": "2027-01-01T14:22:40.135Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Jalbert",
     "title": "Les yeux noirs (1990) (35e anniversaire remasterise)"
-  },
-  {
-    "id": "625bcfe8-d0ff-9b12-7cbc-513e496e616e",
-    "ts": "2026-12-31T19:44:21.910Z",
-    "ch": "attitudefranco",
-    "artists": "Vaillance",
-    "title": "Envie de me reposer"
-  },
-  {
-    "id": "76e7c479-13d8-f6cc-0247-e46d4dfcfba4",
-    "ts": "2026-12-31T19:43:48.640Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "a6cba3f5-e846-80de-1871-16d648bfefaa",
-    "ts": "2026-12-31T19:41:03.092Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "On Fait C'qu'on Aime (2002)"
-  },
-  {
-    "id": "a98caf8f-5c98-8feb-f818-038f913ecf3f",
-    "ts": "2026-12-31T19:40:49.855Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "bd477f00-fa46-4b92-67c4-cf0862be676d",
-    "ts": "2026-12-31T19:40:43.227Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Lafontaine",
-    "title": "Coeur de loup (1989)"
   }
 ]
