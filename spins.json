@@ -1,5 +1,40 @@
 [
   {
+    "id": "eda8ddfc-97b1-be33-8d1f-d604328ff07a",
+    "ts": "2027-01-01T16:29:01.957Z",
+    "ch": "influencefranco",
+    "artists": "Christophe Martin, Fouki",
+    "title": "Oh oui"
+  },
+  {
+    "id": "f2821e48-c667-179e-1a6c-be7a9de5c768",
+    "ts": "2027-01-01T16:28:12.056Z",
+    "ch": "lestubesfranco",
+    "artists": "Mika",
+    "title": "Elle me dit (2012)"
+  },
+  {
+    "id": "58b25aed-b91e-6ce9-6a3c-62b28abc5f79",
+    "ts": "2027-01-01T16:27:47.330Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "eb8646c3-43a1-b575-0144-424b9ea77086",
+    "ts": "2027-01-01T16:25:13.767Z",
+    "ch": "influencefranco",
+    "artists": "Marieme, Webster",
+    "title": "Gogo Gadget"
+  },
+  {
+    "id": "396deb53-34f3-ab98-cac5-b5d1114c6aeb",
+    "ts": "2027-01-01T16:24:33.853Z",
+    "ch": "lestubesfranco",
+    "artists": "Karim Ouellet",
+    "title": "Marie-Jo (2013)"
+  },
+  {
     "id": "bf517bcc-6539-9cee-728e-d1f05152496b",
     "ts": "2027-01-01T16:24:03.158Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Loin de moi"
-  },
-  {
-    "id": "b17f6374-6019-2013-7b30-6abcc5b3d6a2",
-    "ts": "2026-12-31T21:46:45.668Z",
-    "ch": "attitudefranco",
-    "artists": "Oli Féra",
-    "title": "Pick-up truck"
-  },
-  {
-    "id": "2efac488-2ff9-b958-0d9b-52c3d7e17353",
-    "ts": "2026-12-31T21:46:28.430Z",
-    "ch": "lestubesfranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "340469b6-c3c2-d889-f4bf-f9ba840e2a1e",
-    "ts": "2026-12-31T21:44:12.096Z",
-    "ch": "influencefranco",
-    "artists": "Disskidz",
-    "title": "Vagabond"
-  },
-  {
-    "id": "16ac7341-024b-fb7b-e567-6b4e3dffe9e2",
-    "ts": "2026-12-31T21:43:07.707Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Je reviendrai a Montreal (1976)"
-  },
-  {
-    "id": "e623a6db-d473-985c-497c-2c6e8757ab04",
-    "ts": "2026-12-31T21:41:30.361Z",
-    "ch": "influencefranco",
-    "artists": "Jayleen Mc Carty",
-    "title": "Être adulte c'est l'ghetto"
   }
 ]
