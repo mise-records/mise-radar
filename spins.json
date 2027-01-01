@@ -1,5 +1,47 @@
 [
   {
+    "id": "596d11b3-062f-72a7-b0b5-63dc9a434e4c",
+    "ts": "2027-01-01T08:13:50.752Z",
+    "ch": "influencefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "411b3ade-5939-4dfa-6c44-1423b2d76e17",
+    "ts": "2027-01-01T08:13:41.261Z",
+    "ch": "attitudefranco",
+    "artists": "Marc Déry",
+    "title": "Kekpart (feat. Imposs)"
+  },
+  {
+    "id": "7bdaa5cf-b139-2beb-c219-65c5c6c09580",
+    "ts": "2027-01-01T08:13:35.842Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Tou seul (1998)"
+  },
+  {
+    "id": "3f58cd1b-fafd-6230-c5fd-935945c8ce2c",
+    "ts": "2027-01-01T08:11:22.875Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "cede2861-5da6-5557-e7c0-0efb7a3c1c9e",
+    "ts": "2027-01-01T08:10:18.478Z",
+    "ch": "attitudefranco",
+    "artists": "Stefie Shock",
+    "title": "Avec ou sans toi"
+  },
+  {
+    "id": "4369a082-6114-7d2e-6b21-bd72604060d4",
+    "ts": "2027-01-01T08:10:13.129Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
     "id": "9fadaf34-384a-4107-1f0b-120b78626105",
     "ts": "2027-01-01T08:08:22.009Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "0ecddf51-8e74-8b1f-5531-befc482d5071",
-    "ts": "2026-12-31T13:29:36.051Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai rencontre l'homme de ma vie"
-  },
-  {
-    "id": "ff8f772b-2f10-8472-9a22-8b94ca2827a9",
-    "ts": "2026-12-31T13:29:10.324Z",
-    "ch": "attitudefranco",
-    "artists": "DoMarier",
-    "title": "Helicoptere"
-  },
-  {
-    "id": "66e7a338-8564-a36e-2cad-dd3349b489fb",
-    "ts": "2026-12-31T13:28:53.596Z",
-    "ch": "influencefranco",
-    "artists": "Lost, Georgio",
-    "title": "Flash"
-  },
-  {
-    "id": "dda7ba25-1c3a-5f21-8b30-c1e8ef77c1b8",
-    "ts": "2026-12-31T13:26:06.192Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "966d376d-54a4-c370-bb8d-d66fc2d9b4ef",
-    "ts": "2026-12-31T13:25:45.646Z",
-    "ch": "attitudefranco",
-    "artists": "Avec pas d'casque",
-    "title": "Cardinal"
-  },
-  {
-    "id": "2bca1b01-2e40-df7e-2440-48e58807ec5a",
-    "ts": "2026-12-31T13:25:23.454Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Viens qu'on se fatigue"
   }
 ]
