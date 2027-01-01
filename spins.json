@@ -1,5 +1,33 @@
 [
   {
+    "id": "4839183c-27ec-227c-8cdb-e365c42b760f",
+    "ts": "2027-01-01T04:18:55.062Z",
+    "ch": "attitudefranco",
+    "artists": "Cannelle",
+    "title": "Sunshine"
+  },
+  {
+    "id": "2f6d2b7c-e55a-c907-1060-c820a0e1edfd",
+    "ts": "2027-01-01T04:18:16.839Z",
+    "ch": "influencefranco",
+    "artists": "Colossale",
+    "title": "Seul dans le bois"
+  },
+  {
+    "id": "3782fc5b-b80a-b259-a150-b278adc2a5af",
+    "ts": "2027-01-01T04:16:19.661Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "0b970e5b-9c32-36fb-d04a-e6363164cfe3",
+    "ts": "2027-01-01T04:15:30.730Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Tout ce que tu fais c'est de la musique"
+  },
+  {
     "id": "e7fd31cf-4396-f957-afdb-97e2bbef7acf",
     "ts": "2027-01-01T04:13:37.857Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Granjeu & SeinsSucrer",
     "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "55182e39-2f87-9acb-4a93-e983195128cc",
-    "ts": "2026-12-31T09:24:06.495Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "6c47a71e-9ec9-c891-ee87-5a77cc7eaf9c",
-    "ts": "2026-12-31T09:23:25.888Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Cargnello",
-    "title": "Une rose noire (2007)"
-  },
-  {
-    "id": "464a6a60-5840-02af-a4ce-8ed5cb3c20a0",
-    "ts": "2026-12-31T09:22:57.263Z",
-    "ch": "influencefranco",
-    "artists": "Nawicha",
-    "title": "xoxo"
-  },
-  {
-    "id": "f848c37f-d0f1-6e6e-42a1-6ced940db794",
-    "ts": "2026-12-31T09:21:05.438Z",
-    "ch": "attitudefranco",
-    "artists": "Bel Ours",
-    "title": "En plein vol"
   }
 ]
