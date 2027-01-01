@@ -1,5 +1,26 @@
 [
   {
+    "id": "01a95b61-ac78-6da2-e62c-80a508b7fb7b",
+    "ts": "2027-01-01T11:00:08.496Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "603b0444-42ff-6849-e057-ca27cebdb54e",
+    "ts": "2027-01-01T10:59:58.924Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "2b502360-58d0-456c-1fcc-1230fd5088d5",
+    "ts": "2027-01-01T10:59:09.074Z",
+    "ch": "lestubesfranco",
+    "artists": "Joe Dassin",
+    "title": "Les Champs Elysees (1969)"
+  },
+  {
     "id": "2f517935-692e-f9bd-7faf-d8e4feaf21e6",
     "ts": "2027-01-01T10:57:30.089Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "31b821aa-7bb3-69f2-6cbd-0757f001427f",
-    "ts": "2026-12-31T16:16:00.010Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "722682c9-2af7-db27-6f5a-a19c678539eb",
-    "ts": "2026-12-31T16:15:29.885Z",
-    "ch": "attitudefranco",
-    "artists": "Max D Tremblay",
-    "title": "St-Misanthrope"
-  },
-  {
-    "id": "67d45243-b34f-e5b8-1018-a7e9698ae274",
-    "ts": "2026-12-31T16:14:42.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "Mecaniques generales (2014)"
   }
 ]
