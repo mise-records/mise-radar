@@ -1,5 +1,33 @@
 [
   {
+    "id": "d1f5a83c-6ed2-4a74-ac2a-ed227909422b",
+    "ts": "2027-01-01T12:53:44.972Z",
+    "ch": "attitudefranco",
+    "artists": "Emma Lepine",
+    "title": "Dechire mes pages"
+  },
+  {
+    "id": "50e5ba23-ca4a-9e9f-bb3b-52e1257bd3b0",
+    "ts": "2027-01-01T12:52:06.533Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Tous les palmiers (1974)"
+  },
+  {
+    "id": "355a3300-5099-6808-eaef-138b5b45cbd3",
+    "ts": "2027-01-01T12:51:33.348Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "4c6a080e-f0a7-73cc-16c7-1d03d90a7be4",
+    "ts": "2027-01-01T12:50:12.459Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Plus rien (2004)"
+  },
+  {
     "id": "7249e43f-5b80-841a-57b6-e04a9f178f11",
     "ts": "2027-01-01T12:48:49.091Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Anis",
     "title": "Tour Eiffel"
-  },
-  {
-    "id": "1e037c8f-bea5-947a-f024-29c3b499d226",
-    "ts": "2026-12-31T18:07:49.696Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "45ec2abd-37df-4d6d-ab72-62faf53bc02a",
-    "ts": "2026-12-31T18:05:54.859Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Brunet",
-    "title": "Aime-moi (2010)"
-  },
-  {
-    "id": "32a61c88-4841-f4c9-7728-238c58776803",
-    "ts": "2026-12-31T18:05:09.756Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Thibodeau, Jean-Sebastien Leblanc",
-    "title": "Film d'amour"
-  },
-  {
-    "id": "98ce6c3c-3c8b-7264-120f-3cf480225b11",
-    "ts": "2026-12-31T18:04:28.687Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Tu t’en iras"
   }
 ]
