@@ -1,5 +1,40 @@
 [
   {
+    "id": "162f77c8-3171-eba8-2710-2efdc79eae93",
+    "ts": "2027-01-01T14:39:35.236Z",
+    "ch": "influencefranco",
+    "artists": "goodgoodgood, Zach Chico, benjamiin",
+    "title": "goodgoodgood"
+  },
+  {
+    "id": "e31ccbdc-3bf3-574b-d7b9-2bf7da0caa97",
+    "ts": "2027-01-01T14:37:23.822Z",
+    "ch": "attitudefranco",
+    "artists": "Mélodie-Jade",
+    "title": "le monde est une femme"
+  },
+  {
+    "id": "df56a181-0478-c0e4-8a7e-a523bbcadb4c",
+    "ts": "2027-01-01T14:37:05.740Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Pate filo (2006)"
+  },
+  {
+    "id": "c04b15dd-dd6f-38a6-ffad-d5fe77de56db",
+    "ts": "2027-01-01T14:36:54.720Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & Dumis9ne I",
+    "title": "Imagine"
+  },
+  {
+    "id": "e8061710-a2eb-4421-640a-7808f7010e31",
+    "ts": "2027-01-01T14:35:14.763Z",
+    "ch": "attitudefranco",
+    "artists": "Les Dales Hawerchuk",
+    "title": "Dale Hawerchuk (2005)"
+  },
+  {
     "id": "00b54104-a2af-a434-e8d2-93181a3df10e",
     "ts": "2027-01-01T14:33:01.119Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emmanuelle",
     "title": "Le reel facile"
-  },
-  {
-    "id": "0028f0a6-a2d2-86bd-2342-82d8766a0187",
-    "ts": "2026-12-31T19:54:08.944Z",
-    "ch": "influencefranco",
-    "artists": "Zinera",
-    "title": "Mc Laren"
-  },
-  {
-    "id": "6803a836-6926-6ad4-153b-f4caba712b5e",
-    "ts": "2026-12-31T19:52:05.749Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "b81b7880-12cf-4587-554e-e6aaab6c974d",
-    "ts": "2026-12-31T19:51:42.836Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "MONSTRE"
-  },
-  {
-    "id": "39551d92-650c-db49-dd87-2adfe849ed43",
-    "ts": "2026-12-31T19:51:14.995Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "ab38a8ab-ba50-d921-9987-43b4be88bbd9",
-    "ts": "2026-12-31T19:49:21.722Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Paradis City (2015)"
   }
 ]
