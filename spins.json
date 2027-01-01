@@ -1,5 +1,47 @@
 [
   {
+    "id": "27e69024-d631-f9bf-e62e-fc383d0bbd09",
+    "ts": "2027-01-01T11:13:53.904Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Letourneau",
+    "title": "La vie de ville (1979)"
+  },
+  {
+    "id": "5429618a-bd9c-ec62-503b-508c442ac854",
+    "ts": "2027-01-01T11:13:46.368Z",
+    "ch": "influencefranco",
+    "artists": "Muzion",
+    "title": "La vi ti-neg (1999)"
+  },
+  {
+    "id": "60715370-6bb6-f754-7f43-060307214d1a",
+    "ts": "2027-01-01T11:13:44.976Z",
+    "ch": "attitudefranco",
+    "artists": "Allo Allo",
+    "title": "La Fin du Monde"
+  },
+  {
+    "id": "770e5403-10ab-5692-b609-743c8940c012",
+    "ts": "2027-01-01T11:10:15.475Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay, Marvin & The Shynerz",
+    "title": "Ba ba bakshot"
+  },
+  {
+    "id": "185afc27-b4a8-6ec4-f196-c91a025f0ecc",
+    "ts": "2027-01-01T11:09:56.243Z",
+    "ch": "attitudefranco",
+    "artists": "Patrice Michaud",
+    "title": "La saison des pluies"
+  },
+  {
+    "id": "86be88b6-8a5a-9c93-98d1-edb9f96f38ff",
+    "ts": "2027-01-01T11:09:33.874Z",
+    "ch": "lestubesfranco",
+    "artists": "Toulouse",
+    "title": "Mont Royal (1981)"
+  },
+  {
     "id": "bc10c435-32b4-d9c5-3b40-69eb00809d62",
     "ts": "2027-01-01T11:07:27.560Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "f66400fa-688d-03bc-b779-ba3bc1b6f680",
-    "ts": "2026-12-31T16:29:50.441Z",
-    "ch": "influencefranco",
-    "artists": "Statzz & Rymz",
-    "title": "Disque D'or"
-  },
-  {
-    "id": "8713968b-85a0-ce4c-b191-ad1304a31908",
-    "ts": "2026-12-31T16:29:36.936Z",
-    "ch": "attitudefranco",
-    "artists": "LeRoux",
-    "title": "Toune triste"
-  },
-  {
-    "id": "75b2d5aa-e26d-407b-a89a-0c7f41063f18",
-    "ts": "2026-12-31T16:26:30.027Z",
-    "ch": "influencefranco",
-    "artists": "Loud et Charlotte Cardin",
-    "title": "Sometimes All The Times"
-  },
-  {
-    "id": "decbdb2e-0b25-2a07-dba1-fa51e68c3845",
-    "ts": "2026-12-31T16:26:27.939Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "82fcf2cd-ee20-1456-786d-9ca694227049",
-    "ts": "2026-12-31T16:24:51.370Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "C'est comme ca (1986)"
-  },
-  {
-    "id": "3ba21103-8e47-f926-a134-1bee7bcf349c",
-    "ts": "2026-12-31T16:24:26.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Dany Aube",
-    "title": "Ma Casquette (1966)"
   }
 ]
