@@ -1,5 +1,40 @@
 [
   {
+    "id": "56c32a7b-a7de-2ed8-3ea8-0ed470be2e27",
+    "ts": "2027-01-01T09:38:21.078Z",
+    "ch": "influencefranco",
+    "artists": "Dead Obies",
+    "title": "Runnin'"
+  },
+  {
+    "id": "310e109a-115c-9dd0-cd35-8f59344a22f0",
+    "ts": "2027-01-01T09:37:42.275Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
+    "id": "cd855481-c62c-b10f-1655-b7dc002ee2f5",
+    "ts": "2027-01-01T09:36:07.850Z",
+    "ch": "influencefranco",
+    "artists": "Jay Jay",
+    "title": "SCOTT"
+  },
+  {
+    "id": "febc1cff-f67c-5123-87bd-8acd7bdee2e7",
+    "ts": "2027-01-01T09:35:01.439Z",
+    "ch": "attitudefranco",
+    "artists": "Morse Code",
+    "title": "Demain tout va changer (1975)"
+  },
+  {
+    "id": "fd0e73aa-ea78-0df7-bf49-311158164866",
+    "ts": "2027-01-01T09:34:32.638Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Aux portes du matin (1991)"
+  },
+  {
     "id": "d0c4333c-d9d6-8cd6-28e1-196aed3d0968",
     "ts": "2027-01-01T09:32:41.897Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "EENO T & Waahli",
     "title": "Tard le soir"
-  },
-  {
-    "id": "ef6f058d-071b-cb5f-c79a-8241b5bdb89d",
-    "ts": "2026-12-31T14:55:35.838Z",
-    "ch": "attitudefranco",
-    "artists": "Ginette Reno",
-    "title": "Des croissants de soleil (1973)"
-  },
-  {
-    "id": "40bb402f-b229-3b71-6bd4-89af0f3386a8",
-    "ts": "2026-12-31T14:53:22.714Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "657824f4-7272-dd9e-e49a-a703db31b4da",
-    "ts": "2026-12-31T14:52:54.349Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "1c5aa71b-49f8-eef8-6301-98ac2ac35c57",
-    "ts": "2026-12-31T14:52:11.614Z",
-    "ch": "attitudefranco",
-    "artists": "gabno",
-    "title": "south durham"
-  },
-  {
-    "id": "5ced54af-6e09-2046-b696-1427a0422980",
-    "ts": "2026-12-31T14:49:37.388Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
   }
 ]
