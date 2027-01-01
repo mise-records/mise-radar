@@ -1,5 +1,47 @@
 [
   {
+    "id": "c8f3654e-4aa6-9a3d-185f-e5d03b2ddffb",
+    "ts": "2027-01-01T03:44:04.571Z",
+    "ch": "influencefranco",
+    "artists": "Izzy-S",
+    "title": "Dope Boy Dream"
+  },
+  {
+    "id": "fce46ec2-f3c7-4f87-6194-c39a120ddd88",
+    "ts": "2027-01-01T03:42:49.595Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
+    "id": "51781191-0299-b51a-ba33-48ffa253c245",
+    "ts": "2027-01-01T03:42:49.011Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Thomas",
+    "title": "PARATONNERRE"
+  },
+  {
+    "id": "fdcefe6b-fd6a-dc6b-3453-3a69be442c81",
+    "ts": "2027-01-01T03:40:09.871Z",
+    "ch": "influencefranco",
+    "artists": "Les Bas-Vilains, 12Singes, Beeyoudee, L'Incroyable Seif",
+    "title": "Distortions"
+  },
+  {
+    "id": "8aefae66-9a75-7cdb-a6f4-63e75d482cf5",
+    "ts": "2027-01-01T03:39:31.437Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Les compteurs a zero"
+  },
+  {
+    "id": "ce12f9cf-baa6-eb1c-938c-ca7d3e6c5630",
+    "ts": "2027-01-01T03:39:12.571Z",
+    "ch": "lestubesfranco",
+    "artists": "Daran Et Les Chaises",
+    "title": "Dormir dehors (1994)"
+  },
+  {
     "id": "6c6e201d-5669-90ac-0574-42edd2e0fc09",
     "ts": "2027-01-01T03:37:13.080Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les B.B.",
     "title": "Fais attention (1989)"
-  },
-  {
-    "id": "9d6bf8c8-74c1-00bb-3ed8-fff80f48de93",
-    "ts": "2026-12-31T08:51:08.498Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "Magnifique (feat. Sarina Blue)"
-  },
-  {
-    "id": "e0e508f9-19d1-7c6f-528a-00f730c2a727",
-    "ts": "2026-12-31T08:49:29.104Z",
-    "ch": "attitudefranco",
-    "artists": "Lili Gauthier",
-    "title": "Plus rien à dire"
-  },
-  {
-    "id": "7b96cc59-ec44-f8c6-f130-92169eafef3a",
-    "ts": "2026-12-31T08:48:36.351Z",
-    "ch": "influencefranco",
-    "artists": "Lydia Kepinski",
-    "title": "À l'exterieur"
-  },
-  {
-    "id": "6180ae17-2367-a9d0-390d-472d9f73018e",
-    "ts": "2026-12-31T08:47:22.139Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "1c067af1-496e-dd69-949d-9520a41194b4",
-    "ts": "2026-12-31T08:45:26.932Z",
-    "ch": "influencefranco",
-    "artists": "Valerie Carpentier",
-    "title": "Rosie"
-  },
-  {
-    "id": "83a5f640-c18d-c1e6-8d05-8cd293462ac3",
-    "ts": "2026-12-31T08:45:23.784Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Le train (1990)"
   }
 ]
