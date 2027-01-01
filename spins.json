@@ -1,5 +1,47 @@
 [
   {
+    "id": "e96f863e-06b9-251f-aad7-5ff35da4787b",
+    "ts": "2027-01-01T16:49:12.272Z",
+    "ch": "lestubesfranco",
+    "artists": "Vanessa Paradis",
+    "title": "Tandem (1990)"
+  },
+  {
+    "id": "2cc43f3f-28f3-ef40-c5d1-d50182bdd02b",
+    "ts": "2027-01-01T16:48:32.793Z",
+    "ch": "attitudefranco",
+    "artists": "marguerite",
+    "title": "les avions"
+  },
+  {
+    "id": "cff4844e-b365-61f1-2538-41901bf46037",
+    "ts": "2027-01-01T16:48:24.871Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "4983b414-7e91-31a4-4b83-0db37363dbe3",
+    "ts": "2027-01-01T16:46:18.618Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "La foret des mal aimes (2006)"
+  },
+  {
+    "id": "e0b96732-9e9a-cd65-2eb7-74664662b8ba",
+    "ts": "2027-01-01T16:44:35.830Z",
+    "ch": "influencefranco",
+    "artists": "Sir Pathétik",
+    "title": "Pour mon pays (2006)"
+  },
+  {
+    "id": "52f616e3-f82a-0021-ab98-6144f86cdaca",
+    "ts": "2027-01-01T16:44:22.068Z",
+    "ch": "attitudefranco",
+    "artists": "Marie Philippe",
+    "title": "Je reve encore (1987)"
+  },
+  {
     "id": "5ddcdd13-92ff-365c-a1b5-1199a5a125b9",
     "ts": "2027-01-01T16:44:11.118Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Cafeïne",
     "title": "Lettre d'amour (2013"
-  },
-  {
-    "id": "1a22e9f9-a8ed-a846-7226-c32d9bca5344",
-    "ts": "2026-12-31T22:04:40.955Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "On s'aimera toujours"
-  },
-  {
-    "id": "8f7d0080-ecac-9a15-f259-8fd68d533ec9",
-    "ts": "2026-12-31T22:03:57.564Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Si tu savais (2012)"
-  },
-  {
-    "id": "f3dc1a3c-58aa-20f7-0124-ba12d1f8312a",
-    "ts": "2026-12-31T22:02:14.023Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Amere America (1988)"
-  },
-  {
-    "id": "f30add6b-8326-538c-dec8-bcea713eca1a",
-    "ts": "2026-12-31T22:02:03.307Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & Dumis9ne I",
-    "title": "Imagine"
-  },
-  {
-    "id": "fad0bc5f-bb09-f45d-e4ee-237f351c51b9",
-    "ts": "2026-12-31T22:00:33.081Z",
-    "ch": "attitudefranco",
-    "artists": "Édouard Tremblay-Grenier",
-    "title": "Fan de toi"
-  },
-  {
-    "id": "311cac16-5491-d9a5-6442-d6739645bf6f",
-    "ts": "2026-12-31T21:59:32.731Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
   }
 ]
