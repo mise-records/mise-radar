@@ -1,5 +1,54 @@
 [
   {
+    "id": "50e22304-f542-4310-c8cb-b482945ad107",
+    "ts": "2027-01-01T05:25:03.178Z",
+    "ch": "attitudefranco",
+    "artists": "Miels",
+    "title": "Barracuda"
+  },
+  {
+    "id": "98e22002-8c8f-8b25-7c1b-f8e9249a0ce3",
+    "ts": "2027-01-01T05:24:05.874Z",
+    "ch": "influencefranco",
+    "artists": "Evelyne Brochu",
+    "title": "Les ombres"
+  },
+  {
+    "id": "4b87cf9c-015f-bab6-8211-1a1c7fc51e44",
+    "ts": "2027-01-01T05:23:04.745Z",
+    "ch": "lestubesfranco",
+    "artists": "Prototypes",
+    "title": "Danse sur la merde (2004)"
+  },
+  {
+    "id": "12a6e9bd-a7b6-0728-a707-abe5ecae5cac",
+    "ts": "2027-01-01T05:22:27.971Z",
+    "ch": "attitudefranco",
+    "artists": "Trop Belle",
+    "title": "Va Viens"
+  },
+  {
+    "id": "923780fc-851d-25f4-d401-06809f039d1e",
+    "ts": "2027-01-01T05:22:04.300Z",
+    "ch": "influencefranco",
+    "artists": "Marieme",
+    "title": "Light It Up (ft. Sarahmee & Shah Frank)"
+  },
+  {
+    "id": "57efd176-2873-9ba0-09b7-e39723552f52",
+    "ts": "2027-01-01T05:20:22.578Z",
+    "ch": "lestubesfranco",
+    "artists": "Sally Folk",
+    "title": "On dira aux autres (2013)"
+  },
+  {
+    "id": "c2cb0785-7a2f-c20b-6675-b404ce7f0cfb",
+    "ts": "2027-01-01T05:19:21.758Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Replay"
+  },
+  {
     "id": "10d85e6c-e358-0d45-577e-e4f97744d33e",
     "ts": "2027-01-01T05:17:44.674Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kashtin",
     "title": "E Uassiuian (Mon Enfance) (1989)"
-  },
-  {
-    "id": "d500da0b-840c-6d51-0980-ceec9de63726",
-    "ts": "2026-12-31T10:33:44.520Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Boulay",
-    "title": "Je t'oublierai, je t'oublierai"
-  },
-  {
-    "id": "3af89824-3b34-0468-338e-f23bfec688f0",
-    "ts": "2026-12-31T10:32:41.076Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'te retiens pas"
-  },
-  {
-    "id": "322ab397-c96c-d7a4-3d91-6e6ddad11818",
-    "ts": "2026-12-31T10:32:18.741Z",
-    "ch": "influencefranco",
-    "artists": "Kapois Lamort",
-    "title": "Sansarica"
-  },
-  {
-    "id": "4cd5083b-42bc-df4a-1d3c-cd681b5bb9d3",
-    "ts": "2026-12-31T10:29:49.395Z",
-    "ch": "attitudefranco",
-    "artists": "Albert Asselin",
-    "title": "Sauter dans le vide"
-  },
-  {
-    "id": "3567ed60-9244-23f8-3234-468166522af6",
-    "ts": "2026-12-31T10:29:26.321Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "b638eacc-eab6-6743-2603-095acdeca02d",
-    "ts": "2026-12-31T10:29:12.926Z",
-    "ch": "influencefranco",
-    "artists": "Melvin",
-    "title": "REUSTA"
-  },
-  {
-    "id": "3642e579-d2f4-15aa-6d85-655d7f41f173",
-    "ts": "2026-12-31T10:27:28.416Z",
-    "ch": "attitudefranco",
-    "artists": "Louise Attaque",
-    "title": "Tu dis rien (2000)"
   }
 ]
