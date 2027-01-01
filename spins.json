@@ -1,5 +1,40 @@
 [
   {
+    "id": "f5d98597-3586-b31d-fa36-2896aff295f5",
+    "ts": "2027-01-01T15:13:26.127Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "e168e13a-5a58-a185-6aa2-44a768c60be7",
+    "ts": "2027-01-01T15:13:10.881Z",
+    "ch": "attitudefranco",
+    "artists": "Brigitte Bardot et Serge Gainsbourg",
+    "title": "Je t'aime moi non plus (1969)"
+  },
+  {
+    "id": "032a65b5-d064-fcf4-fa31-01b9e2c95f06",
+    "ts": "2027-01-01T15:12:05.790Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "A bout de ciel (1995)"
+  },
+  {
+    "id": "340a1eac-701c-f84c-5625-b689ec6e1473",
+    "ts": "2027-01-01T15:10:38.540Z",
+    "ch": "influencefranco",
+    "artists": "CLCTF",
+    "title": "Ready For Love"
+  },
+  {
+    "id": "6adfa2d4-dceb-5c59-9a91-46faf891305b",
+    "ts": "2027-01-01T15:10:26.940Z",
+    "ch": "attitudefranco",
+    "artists": "Bye Parula",
+    "title": "Still Got The Spirit (version francophone)"
+  },
+  {
     "id": "ea7db09e-377a-a76f-39c1-59b9bc40a13a",
     "ts": "2027-01-01T15:08:36.837Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Ariane Brunet",
     "title": "J'fais d'mon mieux"
-  },
-  {
-    "id": "ae807f7c-a5ce-9cf8-0d37-7cbc775349bc",
-    "ts": "2026-12-31T20:30:11.407Z",
-    "ch": "attitudefranco",
-    "artists": "Surette",
-    "title": "Fou fou fou"
-  },
-  {
-    "id": "8c017bbc-ed10-024b-8d8f-41e17ef008ef",
-    "ts": "2026-12-31T20:29:43.771Z",
-    "ch": "influencefranco",
-    "artists": "Muhoza & Carson",
-    "title": "Take the time"
-  },
-  {
-    "id": "eb93970c-8249-3df8-49a4-057465f823cc",
-    "ts": "2026-12-31T20:26:34.786Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "J'fonce (Feat. Shreez)"
-  },
-  {
-    "id": "521b060f-365e-ca39-c792-c4b7b6b3fcf9",
-    "ts": "2026-12-31T20:25:14.661Z",
-    "ch": "attitudefranco",
-    "artists": "Victorella",
-    "title": "La femme invisible"
-  },
-  {
-    "id": "f56d73a2-ed5e-99c1-101c-94d1fec276a5",
-    "ts": "2026-12-31T20:24:32.010Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Histoires Sans Paroles"
   }
 ]
