@@ -1,5 +1,33 @@
 [
   {
+    "id": "a648a814-8ca1-739e-8de9-5dbf7723b9b3",
+    "ts": "2027-01-01T15:18:45.246Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "Savoure le rouge (1993)"
+  },
+  {
+    "id": "008c1612-be79-20a2-8d34-3a10d75c815c",
+    "ts": "2027-01-01T15:17:35.374Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "053e61f0-8e64-7ed8-d6d2-1c76035047d7",
+    "ts": "2027-01-01T15:17:17.307Z",
+    "ch": "influencefranco",
+    "artists": "Papi Jay",
+    "title": "Douce resistance"
+  },
+  {
+    "id": "542bdf38-4397-58c0-beeb-1b798e2d113a",
+    "ts": "2027-01-01T15:15:43.471Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
     "id": "f5d98597-3586-b31d-fa36-2896aff295f5",
     "ts": "2027-01-01T15:13:26.127Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jerome 50",
     "title": "La plus belle fille du moshpit"
-  },
-  {
-    "id": "2702f0d1-01df-8d07-c597-a50b793d7d42",
-    "ts": "2026-12-31T20:35:48.489Z",
-    "ch": "influencefranco",
-    "artists": "Rosie Valland",
-    "title": "Attiser le dilemme"
-  },
-  {
-    "id": "2ce455c9-4bae-0912-5b70-93864bd5db7c",
-    "ts": "2026-12-31T20:34:44.390Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Puits sans fond (2006)"
-  },
-  {
-    "id": "d87343a5-6070-c4d3-cb7f-619989c93e16",
-    "ts": "2026-12-31T20:33:30.290Z",
-    "ch": "attitudefranco",
-    "artists": "Laurie",
-    "title": "Going Down (v.f.)"
-  },
-  {
-    "id": "debb9e41-e75d-4b3c-6083-d41361683428",
-    "ts": "2026-12-31T20:33:11.503Z",
-    "ch": "influencefranco",
-    "artists": "Ariane Brunet",
-    "title": "J'fais d'mon mieux"
   }
 ]
