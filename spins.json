@@ -1,5 +1,26 @@
 [
   {
+    "id": "83c4de2d-515f-33b3-3f0c-73a31c283699",
+    "ts": "2027-01-01T07:51:41.573Z",
+    "ch": "influencefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Je cours plus vite que toi"
+  },
+  {
+    "id": "947175aa-c28f-239d-8835-67f819fbe38a",
+    "ts": "2027-01-01T07:51:40.500Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Mes blues passent pu dans porte"
+  },
+  {
+    "id": "ead464e2-b996-de40-7e36-0e5b1b3ce63a",
+    "ts": "2027-01-01T07:50:52.574Z",
+    "ch": "attitudefranco",
+    "artists": "Blanc Dehors",
+    "title": "Parachute"
+  },
+  {
     "id": "43b1889b-8f3d-a8f8-80a2-8fe5a7543e86",
     "ts": "2027-01-01T07:48:58.886Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Le Clan de la Savate",
     "title": "Grandi dans l'ombre (Radio Edit)"
-  },
-  {
-    "id": "6879f14d-6d7f-3292-d645-dbb52bbaa421",
-    "ts": "2026-12-31T13:07:14.865Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "39805ec5-bf6f-c232-9d86-4d70b821bc4b",
-    "ts": "2026-12-31T13:07:10.634Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Tirez Pas Sur L'Ambulance"
-  },
-  {
-    "id": "5654f728-e634-77a9-e828-7444da55136d",
-    "ts": "2026-12-31T13:04:39.796Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Y'a pas grand chose... (1978)"
   }
 ]
