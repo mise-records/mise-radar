@@ -1,5 +1,54 @@
 [
   {
+    "id": "14188efe-c664-3361-7e82-cbab7f1fa56b",
+    "ts": "2027-01-01T03:24:41.382Z",
+    "ch": "influencefranco",
+    "artists": "Maestronautes",
+    "title": "Space Lullaby"
+  },
+  {
+    "id": "6b01c46f-79b4-db21-bbd9-821d44678afd",
+    "ts": "2027-01-01T03:24:01.515Z",
+    "ch": "lestubesfranco",
+    "artists": "Renaud",
+    "title": "Laisse-beton (1977)"
+  },
+  {
+    "id": "3d0b4c42-ca89-6c05-09fb-8e4745fbde18",
+    "ts": "2027-01-01T03:22:53.868Z",
+    "ch": "attitudefranco",
+    "artists": "Laura Lefebvre",
+    "title": "La tete ailleurs"
+  },
+  {
+    "id": "8c004490-5d37-448f-e568-97b69b0ac288",
+    "ts": "2027-01-01T03:21:54.517Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "8cb6b616-7cb8-7c3b-33f4-c3b14603be04",
+    "ts": "2027-01-01T03:19:36.033Z",
+    "ch": "influencefranco",
+    "artists": "Cunnila",
+    "title": "Il ment"
+  },
+  {
+    "id": "14a1e2ee-aaec-7418-275b-5cbff64df0d6",
+    "ts": "2027-01-01T03:19:11.665Z",
+    "ch": "attitudefranco",
+    "artists": "Renzo Rivolta",
+    "title": "Caroline"
+  },
+  {
+    "id": "7c3d8d5c-5332-be2d-051b-4422c716bcc7",
+    "ts": "2027-01-01T03:19:11.609Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "6cbb2be8-7cf4-5f83-c3e0-3395ecb8b4ac",
     "ts": "2027-01-01T03:16:36.279Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Laurence Nerbonne",
     "title": "Greenlight"
-  },
-  {
-    "id": "966e17c1-7cee-6033-7894-fc98f5fa504b",
-    "ts": "2026-12-31T08:31:43.505Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "9a7e99c5-4cb4-32d5-ab1a-78eaa3dc3336",
-    "ts": "2026-12-31T08:30:25.319Z",
-    "ch": "attitudefranco",
-    "artists": "Olivier Bergeron & Rick Pagano",
-    "title": "Avant de partir"
-  },
-  {
-    "id": "b35b7171-1739-4876-dc08-965f4677c1e7",
-    "ts": "2026-12-31T08:29:09.418Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "c6a8bfdc-08c1-e7b0-25d6-f009434b035b",
-    "ts": "2026-12-31T08:28:33.120Z",
-    "ch": "influencefranco",
-    "artists": "King Fali, Miss Anje",
-    "title": "Crazy"
-  },
-  {
-    "id": "717b9c39-2ec9-5091-fbba-cf0530adff41",
-    "ts": "2026-12-31T08:26:42.236Z",
-    "ch": "attitudefranco",
-    "artists": "Martin Deschamps",
-    "title": "Quand? (2000)"
-  },
-  {
-    "id": "8d91ef13-905e-f135-fe0f-ce2cb3f166ad",
-    "ts": "2026-12-31T08:24:54.075Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "d43bdf57-621a-e467-d196-d0eef3a54d7e",
-    "ts": "2026-12-31T08:24:34.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
   }
 ]
