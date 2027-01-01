@@ -1,5 +1,33 @@
 [
   {
+    "id": "842bf410-e905-bd90-f6fd-62825a183430",
+    "ts": "2027-01-01T19:32:41.477Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "AFROKEB"
+  },
+  {
+    "id": "5090c16a-ce1d-22b8-92cf-0427e93421cc",
+    "ts": "2027-01-01T19:32:06.533Z",
+    "ch": "attitudefranco",
+    "artists": "Wali",
+    "title": "L'amour rend fou"
+  },
+  {
+    "id": "1f008c3b-6778-0a4d-6668-e6169bc462e1",
+    "ts": "2027-01-01T19:31:04.393Z",
+    "ch": "lestubesfranco",
+    "artists": "Martin Deschamps",
+    "title": "Pres de toi (2009)"
+  },
+  {
+    "id": "773a8d23-36c9-34cc-0a2c-61c56c00a2cb",
+    "ts": "2027-01-01T19:29:16.394Z",
+    "ch": "influencefranco",
+    "artists": "3 Heures prod, Ya Cetidon, Shreez",
+    "title": "Ronneda"
+  },
+  {
     "id": "b1854cde-8a8f-141c-cb45-851aa8bd6c01",
     "ts": "2027-01-01T19:28:11.921Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Naïma Frank",
     "title": "Peau blanche"
-  },
-  {
-    "id": "36bb22e6-ea17-e7a1-2c9d-c5012455744c",
-    "ts": "2027-01-01T00:44:56.646Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Belanger",
-    "title": "J'entends tout ce qui joue ( dans ta tete )"
-  },
-  {
-    "id": "a312a107-8d25-54c5-ece5-5f68ef5748d3",
-    "ts": "2027-01-01T00:43:02.028Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallieres",
-    "title": "On va s'aimer encore (2011)"
-  },
-  {
-    "id": "32dbdac0-dcba-95f0-513e-46eb99a4692a",
-    "ts": "2027-01-01T00:42:52.103Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "8ba76e5c-1f1d-de34-39cc-812eb1e5b8bf",
-    "ts": "2027-01-01T00:41:33.753Z",
-    "ch": "attitudefranco",
-    "artists": "Élyse Robineault",
-    "title": "Emmène-moi"
   }
 ]
