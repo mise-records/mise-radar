@@ -1,5 +1,40 @@
 [
   {
+    "id": "a65181c6-83aa-b2e3-85fe-8190d875681a",
+    "ts": "2027-01-01T05:08:37.107Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "dbb8b090-4506-8a9d-788a-68306e011d25",
+    "ts": "2027-01-01T05:08:13.707Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
+    "id": "984427d7-6976-0a4b-a4c6-878256c35ee0",
+    "ts": "2027-01-01T05:07:41.933Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Grand champion (2006)"
+  },
+  {
+    "id": "8a6c39eb-1d77-89ff-7d2c-86b101c6d182",
+    "ts": "2027-01-01T05:05:52.221Z",
+    "ch": "influencefranco",
+    "artists": "Laurence Nerbonne",
+    "title": "Rainbow"
+  },
+  {
+    "id": "8604eaab-9ab6-16e2-b7a8-b0cd25d629ea",
+    "ts": "2027-01-01T05:05:23.094Z",
+    "ch": "attitudefranco",
+    "artists": "DVTR",
+    "title": "Les Olympiques"
+  },
+  {
     "id": "61167ac0-fd44-2e3b-7cbf-0eefd22d959b",
     "ts": "2027-01-01T05:04:52.724Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Joël Vogt, romie",
     "title": "Sous le meme Ciel"
-  },
-  {
-    "id": "337780db-8962-3cb1-ae12-f12b6d884607",
-    "ts": "2026-12-31T10:15:59.407Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "d6e5c66f-d53e-8b39-1c9a-e70cf7a07ef5",
-    "ts": "2026-12-31T10:13:48.244Z",
-    "ch": "influencefranco",
-    "artists": "Adamo & Täbï Yösha",
-    "title": "Love Sick"
-  },
-  {
-    "id": "d2309880-70ff-f383-30a3-7908e2f0b45e",
-    "ts": "2026-12-31T10:12:39.681Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
-  },
-  {
-    "id": "358bafcf-ea15-7207-4ae9-08b2eab15fb1",
-    "ts": "2026-12-31T10:12:07.716Z",
-    "ch": "lestubesfranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "c84620de-b154-10ff-8fab-b13f48b81e89",
-    "ts": "2026-12-31T10:10:15.187Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
   }
 ]
