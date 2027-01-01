@@ -1,5 +1,33 @@
 [
   {
+    "id": "982e2326-9a88-7be0-cbaa-cca30e390f97",
+    "ts": "2027-01-01T12:58:30.613Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "60aa4aa8-0684-f332-f0f3-750a58753082",
+    "ts": "2027-01-01T12:57:14.914Z",
+    "ch": "attitudefranco",
+    "artists": "Clodelle",
+    "title": "Mon cheri"
+  },
+  {
+    "id": "c1ef6f62-34fe-2672-d0d6-3fa4980099e6",
+    "ts": "2027-01-01T12:55:24.437Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "4620d31d-8a75-3a06-d37c-66c4a09d5d4c",
+    "ts": "2027-01-01T12:55:18.670Z",
+    "ch": "influencefranco",
+    "artists": "Nawicha",
+    "title": "xoxo"
+  },
+  {
     "id": "d1f5a83c-6ed2-4a74-ac2a-ed227909422b",
     "ts": "2027-01-01T12:53:44.972Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Saints Martyrs",
     "title": "Enfants de choeur (feat. Margaret Tracteur)"
-  },
-  {
-    "id": "76ba0bc9-2414-51aa-f671-5906cdb3a222",
-    "ts": "2026-12-31T18:12:13.574Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "4553624e-beb1-ea37-6a6b-8feca91d1fb7",
-    "ts": "2026-12-31T18:10:24.927Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "31a9142e-f514-7e08-e03e-18638daa4856",
-    "ts": "2026-12-31T18:09:05.808Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Entr' deux joints (1973)"
-  },
-  {
-    "id": "b53cd8b6-810f-a6ae-d6e9-db96612b83cd",
-    "ts": "2026-12-31T18:08:39.939Z",
-    "ch": "attitudefranco",
-    "artists": "Anis",
-    "title": "Tour Eiffel"
   }
 ]
