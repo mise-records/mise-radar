@@ -1,5 +1,26 @@
 [
   {
+    "id": "c358fac3-ee93-0941-70c8-27ffb52b1060",
+    "ts": "2027-01-01T10:38:24.575Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sur mon épaule (2019)"
+  },
+  {
+    "id": "f50378ee-9421-442d-7a36-020a28dd428b",
+    "ts": "2027-01-01T10:37:11.216Z",
+    "ch": "attitudefranco",
+    "artists": "JF Pauze",
+    "title": "Ballon-sonde"
+  },
+  {
+    "id": "3c1d7c5f-1f17-9689-07d7-be034eb88d71",
+    "ts": "2027-01-01T10:36:37.054Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "85ea5dd6-852a-76a4-bdda-53bbeaf47786",
     "ts": "2027-01-01T10:34:30.074Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "d84f4487-11a5-838f-e782-e6ebb4a4e32c",
-    "ts": "2026-12-31T15:54:15.970Z",
-    "ch": "attitudefranco",
-    "artists": "Kris Kinokewin",
-    "title": "Kiapatc"
-  },
-  {
-    "id": "158b5f45-f4f0-248c-0896-6a30847b73c1",
-    "ts": "2026-12-31T15:51:18.773Z",
-    "ch": "influencefranco",
-    "artists": "Cartier Préféré",
-    "title": "Une seule fois"
-  },
-  {
-    "id": "25dac0d7-80ed-de6b-a668-0d1280c257b4",
-    "ts": "2026-12-31T15:50:04.621Z",
-    "ch": "lestubesfranco",
-    "artists": "Safia Nolin",
-    "title": "Igloo (2015)"
   }
 ]
