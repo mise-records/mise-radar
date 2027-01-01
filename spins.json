@@ -1,5 +1,33 @@
 [
   {
+    "id": "10afb276-8ca7-f2ec-ab8a-8b45016624df",
+    "ts": "2027-01-01T20:48:55.215Z",
+    "ch": "influencefranco",
+    "artists": "Waahli",
+    "title": "Sonje (feat. Kelly Krow)"
+  },
+  {
+    "id": "b52f134b-251c-38cc-2f26-d1b4ac584194",
+    "ts": "2027-01-01T20:47:36.981Z",
+    "ch": "attitudefranco",
+    "artists": "Louise Attaque",
+    "title": "Sortir de l’ordinaire"
+  },
+  {
+    "id": "a71339e7-b363-5476-1d5d-3f9af3097bfe",
+    "ts": "2027-01-01T20:46:53.145Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "57366b2f-b927-f2ba-a8ac-2354e4109178",
+    "ts": "2027-01-01T20:46:30.195Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Ballade à Toronto (2002)"
+  },
+  {
     "id": "b7d00697-e44f-d019-affb-ec29ddbd82be",
     "ts": "2027-01-01T20:44:53.195Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Papi Jay",
     "title": "La femme que tu es"
-  },
-  {
-    "id": "84c7fcfd-1ae4-a93f-1dd3-098fd7971f8d",
-    "ts": "2027-01-01T02:01:30.349Z",
-    "ch": "attitudefranco",
-    "artists": "Ivan Boivin-Flamand",
-    "title": "Icinikasowin"
-  },
-  {
-    "id": "8724bdf6-c36c-8af5-5c28-463806187da0",
-    "ts": "2027-01-01T02:00:56.241Z",
-    "ch": "lestubesfranco",
-    "artists": "Tricot Machine",
-    "title": "L'ours (2007)"
-  },
-  {
-    "id": "8b21a7ba-1f22-d165-e85b-3c31f48a0af7",
-    "ts": "2027-01-01T01:58:23.865Z",
-    "ch": "attitudefranco",
-    "artists": "Maelydee",
-    "title": "Sanzaru"
-  },
-  {
-    "id": "96554308-5d33-8cf6-b32b-6793f7074b37",
-    "ts": "2027-01-01T01:57:45.707Z",
-    "ch": "influencefranco",
-    "artists": "Qualite Motel",
-    "title": "C'est personnel (avec J. Hunt)"
   }
 ]
