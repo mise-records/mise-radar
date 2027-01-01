@@ -1,5 +1,40 @@
 [
   {
+    "id": "e83cdfe9-2cd0-c479-5269-49738dd3a156",
+    "ts": "2027-01-01T19:13:56.621Z",
+    "ch": "influencefranco",
+    "artists": "Dubmatique",
+    "title": "La force de comprendre (1997)"
+  },
+  {
+    "id": "d82f11f0-b374-d9b5-97b7-73717a7f2fc1",
+    "ts": "2027-01-01T19:13:00.471Z",
+    "ch": "lestubesfranco",
+    "artists": "Les BB",
+    "title": "Donne-moi ma chance (1991)"
+  },
+  {
+    "id": "736c1851-1212-0f38-a39d-2f8aa8c46b6f",
+    "ts": "2027-01-01T19:12:16.580Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "d2a5198f-f6ff-a488-593d-2551d75392d5",
+    "ts": "2027-01-01T19:11:24.419Z",
+    "ch": "influencefranco",
+    "artists": "Gsee",
+    "title": "Monster"
+  },
+  {
+    "id": "12e5e26b-060e-4f64-74c5-7397e7dfb11e",
+    "ts": "2027-01-01T19:09:28.425Z",
+    "ch": "attitudefranco",
+    "artists": "Marco Ema, Rose Perron",
+    "title": "Tarot"
+  },
+  {
     "id": "351d3a0e-f8ee-3a43-e309-a50b17e498f7",
     "ts": "2027-01-01T19:08:07.440Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "Printemps"
-  },
-  {
-    "id": "823edaed-8055-4f76-ecaa-06e87c0833c8",
-    "ts": "2027-01-01T00:24:47.992Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "J'te cherche (1985)"
-  },
-  {
-    "id": "2fb754ec-ee3d-12a3-4ef7-9923b762e0a0",
-    "ts": "2027-01-01T00:23:54.068Z",
-    "ch": "influencefranco",
-    "artists": "Amel Bent x Benny Adam",
-    "title": "Lossa"
-  },
-  {
-    "id": "be2d3968-bd85-116a-6ac3-5c8291e6861e",
-    "ts": "2027-01-01T00:23:53.534Z",
-    "ch": "attitudefranco",
-    "artists": "Louve",
-    "title": "laplusbelle"
-  },
-  {
-    "id": "f9131085-1062-5672-075f-015694fcf5c3",
-    "ts": "2027-01-01T00:20:57.568Z",
-    "ch": "attitudefranco",
-    "artists": "Éléonore Dessureault",
-    "title": "Elles fanent"
-  },
-  {
-    "id": "1ee22e56-ff7b-706f-eea3-56b31a5e9824",
-    "ts": "2027-01-01T00:20:55.023Z",
-    "ch": "influencefranco",
-    "artists": "La Zarra",
-    "title": "Evidemment"
   }
 ]
