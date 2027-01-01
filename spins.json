@@ -1,5 +1,47 @@
 [
   {
+    "id": "1c439cdc-9218-93e4-354e-1c95605150ea",
+    "ts": "2027-01-01T14:48:38.521Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "8ada02de-ff6e-be27-aaa1-567e50f74821",
+    "ts": "2027-01-01T14:48:26.696Z",
+    "ch": "lestubesfranco",
+    "artists": "Francine Raymond",
+    "title": "Y'a les mots (1993)"
+  },
+  {
+    "id": "009a2e3a-1ed5-8c54-f643-16c3d5cdbd2e",
+    "ts": "2027-01-01T14:48:18.659Z",
+    "ch": "attitudefranco",
+    "artists": "Emilie Proulx",
+    "title": "La nuit, les echos"
+  },
+  {
+    "id": "0e85fa40-8ec6-58b0-110d-49fe8507b9f9",
+    "ts": "2027-01-01T14:45:02.154Z",
+    "ch": "influencefranco",
+    "artists": "Lost",
+    "title": "Iceberg"
+  },
+  {
+    "id": "c3467921-7803-d152-c178-8003d718188b",
+    "ts": "2027-01-01T14:45:00.012Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Petite Marie (1977)"
+  },
+  {
+    "id": "70b6fb37-02c0-64da-5ed9-6a6cce1e0ec6",
+    "ts": "2027-01-01T14:44:35.692Z",
+    "ch": "attitudefranco",
+    "artists": "Rafaelle Roy",
+    "title": "Silence"
+  },
+  {
     "id": "9a25a980-02d1-4cce-d9ab-f0e106c7ffe1",
     "ts": "2027-01-01T14:41:35.916Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Claudia Bouvette",
     "title": "Solo Night (version francaise)"
-  },
-  {
-    "id": "4af419e6-180a-0539-688f-58e02e6e13d1",
-    "ts": "2026-12-31T20:02:34.987Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Boucher",
-    "title": "La patente (2004)"
-  },
-  {
-    "id": "76f7970b-4409-bdb8-09ee-126e521d9757",
-    "ts": "2026-12-31T20:01:56.902Z",
-    "ch": "attitudefranco",
-    "artists": "Andrea Prochazka",
-    "title": "Hotel Anonyme"
-  },
-  {
-    "id": "2ec2470b-cb49-b6e3-b91d-ff6ac6161cd3",
-    "ts": "2026-12-31T20:01:22.048Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Animal imberbe"
-  },
-  {
-    "id": "cbde6322-8734-efe1-eb74-cfcacdedb60a",
-    "ts": "2026-12-31T19:59:45.920Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Un souvenir heureux (1986)"
-  },
-  {
-    "id": "39d6d6a5-e2f6-98db-e798-d8af2541b3db",
-    "ts": "2026-12-31T19:59:20.775Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Si Tu Comprends Pas Maintenant..."
-  },
-  {
-    "id": "7e9e0960-37e4-163c-f743-0cffb2636f1e",
-    "ts": "2026-12-31T19:57:17.548Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
   }
 ]
