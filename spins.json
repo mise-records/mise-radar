@@ -1,5 +1,47 @@
 [
   {
+    "id": "02c041b4-5ffc-e2cc-fd97-faca1adad476",
+    "ts": "2027-01-01T05:14:54.807Z",
+    "ch": "attitudefranco",
+    "artists": "Ska Sound System",
+    "title": "Pure Laine"
+  },
+  {
+    "id": "9d38ca35-2191-e0b8-33ab-529f451add09",
+    "ts": "2027-01-01T05:13:13.264Z",
+    "ch": "influencefranco",
+    "artists": "Souldia, Tizzo",
+    "title": "Une ligne"
+  },
+  {
+    "id": "6b004dad-c678-6732-2497-9477bb1c41a0",
+    "ts": "2027-01-01T05:12:48.915Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "43eb10e9-04d3-bbc1-cdaa-99a5664ab21a",
+    "ts": "2027-01-01T05:12:27.180Z",
+    "ch": "attitudefranco",
+    "artists": "Reine de France",
+    "title": "L.A.M.U.E.R.T.E."
+  },
+  {
+    "id": "2c12a2f6-a0d8-ec58-41fb-e64783014266",
+    "ts": "2027-01-01T05:11:21.064Z",
+    "ch": "influencefranco",
+    "artists": "Nissa Seych",
+    "title": "On danse"
+  },
+  {
+    "id": "42123246-a547-a20c-64dd-c450a1888484",
+    "ts": "2027-01-01T05:10:54.367Z",
+    "ch": "attitudefranco",
+    "artists": "RIPÉ",
+    "title": "J'veux sniffer d'la colle maintenant"
+  },
+  {
     "id": "a65181c6-83aa-b2e3-85fe-8190d875681a",
     "ts": "2027-01-01T05:08:37.107Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Piste et Pelouse",
     "title": "Le goût d'exister"
-  },
-  {
-    "id": "f82c0e59-5dfe-5f19-15ae-c66d117befbb",
-    "ts": "2026-12-31T10:22:55.694Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud & Ariane Moffatt",
-    "title": "Par hasard"
-  },
-  {
-    "id": "ab3b2bb7-8ce7-d796-300e-f7c146ad56ff",
-    "ts": "2026-12-31T10:21:03.947Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "df769bbb-c658-f541-8235-1994f17b48a5",
-    "ts": "2026-12-31T10:20:10.908Z",
-    "ch": "attitudefranco",
-    "artists": "Romie",
-    "title": "Recommencer"
-  },
-  {
-    "id": "8c66a396-92be-9d72-4a86-c504ef7718b0",
-    "ts": "2026-12-31T10:18:59.942Z",
-    "ch": "lestubesfranco",
-    "artists": "Julie Masse",
-    "title": "C'est zero (1990)"
-  },
-  {
-    "id": "47e31feb-6e05-44c7-377a-4b5ded389fcc",
-    "ts": "2026-12-31T10:16:47.904Z",
-    "ch": "influencefranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "341f1c69-c4d5-4c27-4fbf-21f9e0ac5d23",
-    "ts": "2026-12-31T10:16:24.737Z",
-    "ch": "attitudefranco",
-    "artists": "Joël Vogt, romie",
-    "title": "Sous le meme Ciel"
   }
 ]
