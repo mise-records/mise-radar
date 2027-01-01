@@ -1,5 +1,47 @@
 [
   {
+    "id": "40832972-8717-f31f-8e4b-daa58e2bf2ec",
+    "ts": "2027-01-01T12:04:21.406Z",
+    "ch": "attitudefranco",
+    "artists": "Ton Neveu",
+    "title": "Tonnerre"
+  },
+  {
+    "id": "802a8100-08a5-6544-9738-4582a8f28a97",
+    "ts": "2027-01-01T12:02:18.316Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "d88c139f-2fbb-cf8b-d740-ed7ba033d261",
+    "ts": "2027-01-01T12:02:10.768Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
+    "id": "4e7cb1a6-311b-da1a-d284-acb298bcdb40",
+    "ts": "2027-01-01T11:59:54.764Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Durand",
+    "title": "Coeurs Migratoires (2008)"
+  },
+  {
+    "id": "06a89d2b-ab9b-46f9-033d-e8cad735e60d",
+    "ts": "2027-01-01T11:59:50.798Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "b90d28d6-db68-75cb-ff7d-22ae08b3c31c",
+    "ts": "2027-01-01T11:59:38.149Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Faufile (2017)"
+  },
+  {
     "id": "40f6d391-d936-e952-3d73-956b5b6ab7ea",
     "ts": "2027-01-01T11:57:01.121Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grand Public",
     "title": "CAPS LOCK"
-  },
-  {
-    "id": "98654cc8-45e1-0afc-b8db-18ba6a19c493",
-    "ts": "2026-12-31T17:21:37.421Z",
-    "ch": "influencefranco",
-    "artists": "Clara Luciani",
-    "title": "Cette vie"
-  },
-  {
-    "id": "06bcac90-efb2-6cdb-37f6-faca2bf13470",
-    "ts": "2026-12-31T17:19:07.483Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "64a2b72d-b625-1fb9-8d0e-4245fdb2da8f",
-    "ts": "2026-12-31T17:18:04.030Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Te revoir"
-  },
-  {
-    "id": "7a591255-9904-7e69-f39c-2d21281b9316",
-    "ts": "2026-12-31T17:17:44.791Z",
-    "ch": "attitudefranco",
-    "artists": "Jano Bergeron",
-    "title": "Recherche (1986)"
-  },
-  {
-    "id": "8ac32a6d-58f7-7f0c-6f21-69c958eb7abb",
-    "ts": "2026-12-31T17:16:04.877Z",
-    "ch": "lestubesfranco",
-    "artists": "Vincent Vallières",
-    "title": "Le monde tourne fort (2009)"
-  },
-  {
-    "id": "d34c0f6e-f887-b457-b5f6-c601b074a75c",
-    "ts": "2026-12-31T17:15:44.605Z",
-    "ch": "attitudefranco",
-    "artists": "Véloce André",
-    "title": "K.O."
   }
 ]
