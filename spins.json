@@ -1,5 +1,33 @@
 [
   {
+    "id": "cc78827e-b0ad-b3b9-5eb9-523b3e14bcd2",
+    "ts": "2027-01-01T23:43:02.399Z",
+    "ch": "attitudefranco",
+    "artists": "Vilain Pingouin",
+    "title": "Le train (1990)"
+  },
+  {
+    "id": "5adaa750-9dfa-026f-0152-06566485210e",
+    "ts": "2027-01-01T23:41:45.368Z",
+    "ch": "influencefranco",
+    "artists": "King",
+    "title": "Les vrais soldats (2000)"
+  },
+  {
+    "id": "0c5c242f-29f4-b67a-fa4d-98eba9643179",
+    "ts": "2027-01-01T23:41:21.041Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Le sud (1975)"
+  },
+  {
+    "id": "c37ace9e-992a-70eb-44a4-5cccb4a376ef",
+    "ts": "2027-01-01T23:40:53.761Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "J't'ecoeuree"
+  },
+  {
     "id": "2cd5e14a-e5e8-92b0-69f3-d383d312d832",
     "ts": "2027-01-01T23:39:34.150Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Frank Custeau",
     "title": "Normal"
-  },
-  {
-    "id": "794402a7-56ea-0432-deaa-1f5ce4de862d",
-    "ts": "2027-01-01T04:54:13.873Z",
-    "ch": "influencefranco",
-    "artists": "Sensei H",
-    "title": "L'amour du troisieme couplet"
-  },
-  {
-    "id": "39e6a771-bbe8-0ecb-97e2-8271f3148c47",
-    "ts": "2027-01-01T04:53:06.501Z",
-    "ch": "lestubesfranco",
-    "artists": "Pauline Julien",
-    "title": "Un nouveau jour va se lever (1970)"
-  },
-  {
-    "id": "42f09df1-6f0d-2bf1-c325-eba2e8a0d8a0",
-    "ts": "2027-01-01T04:52:20.908Z",
-    "ch": "attitudefranco",
-    "artists": "Tes Amants",
-    "title": "Condo"
-  },
-  {
-    "id": "bf2effe0-43ea-0d69-fac8-49018ca9d7b2",
-    "ts": "2027-01-01T04:51:12.378Z",
-    "ch": "influencefranco",
-    "artists": "Lous and The Yakuza",
-    "title": "Dilemme"
   }
 ]
