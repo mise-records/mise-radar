@@ -1,5 +1,33 @@
 [
   {
+    "id": "0bc845cd-64a1-7902-d2bc-a19fa8625150",
+    "ts": "2027-01-01T09:29:03.295Z",
+    "ch": "influencefranco",
+    "artists": "Marieme & Souldia",
+    "title": "Bruler les ponts"
+  },
+  {
+    "id": "f4df4fc6-e39b-8ee7-00e4-64f7138054fc",
+    "ts": "2027-01-01T09:27:28.280Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "1240988f-c2a9-a052-d270-5c3d31a215cb",
+    "ts": "2027-01-01T09:26:44.975Z",
+    "ch": "influencefranco",
+    "artists": "Connaisseur Ticaso",
+    "title": "Mon Monde"
+  },
+  {
+    "id": "31df1c4b-85f1-9ee0-c82c-c22f50370551",
+    "ts": "2027-01-01T09:25:47.380Z",
+    "ch": "lestubesfranco",
+    "artists": "Air",
+    "title": "Sexy Boy (1998)"
+  },
+  {
     "id": "e623a7e3-4f4c-b55a-a466-fd144caec9ea",
     "ts": "2027-01-01T09:23:49.124Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rau_ze",
     "title": "L'habitude"
-  },
-  {
-    "id": "ab49f8ef-1fdb-5bcf-c1c0-bfce55828c04",
-    "ts": "2026-12-31T14:44:08.193Z",
-    "ch": "attitudefranco",
-    "artists": "Jessica Charlie",
-    "title": "Nuages"
-  },
-  {
-    "id": "6fd6abff-c91e-17f1-0efa-7d4f555d8c9c",
-    "ts": "2026-12-31T14:44:06.901Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
-  },
-  {
-    "id": "6aaba55e-a18e-4f3e-39b0-260e84092df8",
-    "ts": "2026-12-31T14:42:38.069Z",
-    "ch": "lestubesfranco",
-    "artists": "Alain Souchon",
-    "title": "Foule sentimentale (1994)"
-  },
-  {
-    "id": "e8cb7c73-8947-571a-82da-b8aa38de6120",
-    "ts": "2026-12-31T14:41:27.217Z",
-    "ch": "attitudefranco",
-    "artists": "Simon Lachance & Emile Bourgeault",
-    "title": "Astronaute (Deluxe)"
   }
 ]
