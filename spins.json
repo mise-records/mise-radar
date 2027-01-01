@@ -1,5 +1,33 @@
 [
   {
+    "id": "657217c2-f191-0432-8f13-12edf62e563e",
+    "ts": "2027-01-01T02:12:50.258Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "e0620a16-bac9-e2ef-4816-fff76b74e425",
+    "ts": "2027-01-01T02:12:32.744Z",
+    "ch": "influencefranco",
+    "artists": "Clodelle",
+    "title": "Poor Baby"
+  },
+  {
+    "id": "a2d40aee-bb61-5f21-8e26-c5b7dcbbef14",
+    "ts": "2027-01-01T02:11:58.768Z",
+    "ch": "attitudefranco",
+    "artists": "BAAB",
+    "title": "Cherche-moi"
+  },
+  {
+    "id": "39b042fd-b887-764f-cbb0-f3ee86a00f2f",
+    "ts": "2027-01-01T02:10:34.653Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Fais-moi Confiance"
+  },
+  {
     "id": "7c1750f2-80b6-44cc-90cf-04ff99f76316",
     "ts": "2027-01-01T02:09:20.171Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Amel Bent x Benny Adam",
     "title": "Lossa"
-  },
-  {
-    "id": "85a95b88-af72-3b6d-091e-8e71d4b9d253",
-    "ts": "2026-12-31T07:21:24.534Z",
-    "ch": "attitudefranco",
-    "artists": "Basia Bulat",
-    "title": "Baby (Version francaise)"
-  },
-  {
-    "id": "fa3ec7f7-2533-ee63-c85c-8f5143b35a4e",
-    "ts": "2026-12-31T07:18:25.867Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Money Up (feat. Imposs)"
-  },
-  {
-    "id": "27e8d129-0479-c1b4-398c-082a9e063475",
-    "ts": "2026-12-31T07:17:07.808Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Animal (1992)"
-  },
-  {
-    "id": "7d36e394-3d7e-38ee-b2d1-129033eb9189",
-    "ts": "2026-12-31T07:15:50.755Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "La fin du show"
   }
 ]
