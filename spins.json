@@ -1,5 +1,26 @@
 [
   {
+    "id": "596e52d8-498f-c4ec-df89-ca45ec230bf5",
+    "ts": "2027-01-01T03:46:16.804Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "Soleil"
+  },
+  {
+    "id": "882a1c31-b4b8-6e99-6fd5-7c3b574d3188",
+    "ts": "2027-01-01T03:46:06.033Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Eve Roy",
+    "title": "Golden Bay"
+  },
+  {
+    "id": "6a4af049-08e0-6805-87a3-e990f8c71647",
+    "ts": "2027-01-01T03:45:29.431Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur De Pirate",
+    "title": "Comme des enfants (2008)"
+  },
+  {
     "id": "c8f3654e-4aa6-9a3d-185f-e5d03b2ddffb",
     "ts": "2027-01-01T03:44:04.571Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Paruline",
     "title": "Immobile"
-  },
-  {
-    "id": "1402664c-d21b-e872-e2d0-267062a73fc6",
-    "ts": "2026-12-31T08:54:05.863Z",
-    "ch": "influencefranco",
-    "artists": "Jean Leloup",
-    "title": "Johnny go (1996)"
-  },
-  {
-    "id": "223c1ae1-3974-9ca9-a1fc-ef61daf5c167",
-    "ts": "2026-12-31T08:52:46.249Z",
-    "ch": "attitudefranco",
-    "artists": "Navet Confit",
-    "title": "Encore"
-  },
-  {
-    "id": "710369da-8e3e-6294-4f7b-e9a6c8e29aae",
-    "ts": "2026-12-31T08:51:52.428Z",
-    "ch": "lestubesfranco",
-    "artists": "Les B.B.",
-    "title": "Fais attention (1989)"
   }
 ]
