@@ -1,5 +1,26 @@
 [
   {
+    "id": "9a25a980-02d1-4cce-d9ab-f0e106c7ffe1",
+    "ts": "2027-01-01T14:41:35.916Z",
+    "ch": "influencefranco",
+    "artists": "BéLi",
+    "title": "G4ME0VER"
+  },
+  {
+    "id": "016804fc-9796-7cd7-3bbf-cedf21881936",
+    "ts": "2027-01-01T14:40:58.335Z",
+    "ch": "attitudefranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "284a81f3-76a3-8156-cbeb-40d4668cf4ad",
+    "ts": "2027-01-01T14:40:48.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Promenade sur Mars (1979)"
+  },
+  {
     "id": "162f77c8-3171-eba8-2710-2efdc79eae93",
     "ts": "2027-01-01T14:39:35.236Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Koriass",
     "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
-  },
-  {
-    "id": "2b9cb591-2578-b4c0-4de4-70dbc7a59560",
-    "ts": "2026-12-31T19:56:34.049Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Swing dans piscine"
-  },
-  {
-    "id": "c3703e09-ed5c-47ff-b302-1fd89265157a",
-    "ts": "2026-12-31T19:55:33.290Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "03b30c35-e70a-c9ae-e3cf-a47bbfe22527",
-    "ts": "2026-12-31T19:54:18.030Z",
-    "ch": "attitudefranco",
-    "artists": "Emmanuelle",
-    "title": "Le reel facile"
   }
 ]
