@@ -1,5 +1,33 @@
 [
   {
+    "id": "c221e46a-4d0b-94bf-d2d7-1af15e4c8a35",
+    "ts": "2027-01-01T20:07:40.121Z",
+    "ch": "influencefranco",
+    "artists": "Classe Moyenne",
+    "title": "Autour du feu"
+  },
+  {
+    "id": "b2546719-3df0-5dc5-12a2-51f2f6faffbe",
+    "ts": "2027-01-01T20:07:26.530Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Essiambre",
+    "title": "Piscine !"
+  },
+  {
+    "id": "82deb80e-4ee5-b538-5d4f-a4db6b98165a",
+    "ts": "2027-01-01T20:06:27.741Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "332992b3-4863-c7bb-8d8b-1cec66b00761",
+    "ts": "2027-01-01T20:05:41.982Z",
+    "ch": "influencefranco",
+    "artists": "Greezy, Jgamalielz Official",
+    "title": "MOOD"
+  },
+  {
     "id": "874044c5-ae2a-3031-c605-5733fb8b5601",
     "ts": "2027-01-01T20:04:13.425Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Passion Poire",
     "title": "Passion Poire"
-  },
-  {
-    "id": "5fd38608-b699-88eb-93c5-169d5b20c144",
-    "ts": "2027-01-01T01:17:26.386Z",
-    "ch": "attitudefranco",
-    "artists": "Cobra Barbara",
-    "title": "Rien faire"
-  },
-  {
-    "id": "ff38d2f4-b156-4674-7b5e-fcce211be185",
-    "ts": "2027-01-01T01:17:00.995Z",
-    "ch": "lestubesfranco",
-    "artists": "Dumas",
-    "title": "J'erre (2003)"
-  },
-  {
-    "id": "3e11f73d-b2d1-2a8e-7307-ae2cde1af9d3",
-    "ts": "2027-01-01T01:15:45.269Z",
-    "ch": "influencefranco",
-    "artists": "Lili Fatale",
-    "title": "Mimi (1997)"
-  },
-  {
-    "id": "4da01bbf-19c0-a6bd-3a81-df770e8ae33d",
-    "ts": "2027-01-01T01:15:06.718Z",
-    "ch": "attitudefranco",
-    "artists": "Casabon",
-    "title": "Rose (feat. BLXWD)"
   }
 ]
