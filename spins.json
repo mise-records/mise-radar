@@ -1,5 +1,47 @@
 [
   {
+    "id": "bf9370cf-9b11-99c8-7ca7-e00a0f5d415b",
+    "ts": "2027-01-01T08:39:45.562Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de Pirate",
+    "title": "Oublie-moi (Carry On) (2015)"
+  },
+  {
+    "id": "03ecf80d-c9c7-b633-b63b-1818a3577463",
+    "ts": "2027-01-01T08:38:34.231Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "Ok on part (2004)"
+  },
+  {
+    "id": "1205e13d-ca16-02bd-038a-2d4995f35d96",
+    "ts": "2027-01-01T08:37:27.624Z",
+    "ch": "attitudefranco",
+    "artists": "Adib Alkhalidey",
+    "title": "Tourterelle"
+  },
+  {
+    "id": "56858730-6c2b-a70e-6208-05a0ef536f4f",
+    "ts": "2027-01-01T08:36:50.117Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Cinq a sept"
+  },
+  {
+    "id": "7e76ad98-46a5-a86d-d205-71a46c398566",
+    "ts": "2027-01-01T08:36:17.921Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Comme un million de gens (1966)"
+  },
+  {
+    "id": "9c185a24-383e-1b6e-0a36-c7c1167b60fb",
+    "ts": "2027-01-01T08:34:24.450Z",
+    "ch": "attitudefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Juste Amis [feat. Simon Proulx]"
+  },
+  {
     "id": "a48663c9-1766-7aaf-3df1-3a17aca8e783",
     "ts": "2027-01-01T08:34:02.651Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Granjeu & SeinsSucrer",
     "title": "Plein d'amour (Part 5 Sailor Pluto)"
-  },
-  {
-    "id": "a8a8e66d-63a0-d584-1a31-65d661deb2f8",
-    "ts": "2026-12-31T13:56:41.716Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "Sous la pluie (1990)"
-  },
-  {
-    "id": "2f36d7f6-d419-efe9-e0dc-5d29ddfa516e",
-    "ts": "2026-12-31T13:55:34.014Z",
-    "ch": "influencefranco",
-    "artists": "Inouï & Juan Talo Naranjo",
-    "title": "Marianne (feat. Mike Clay & Juan Talo)"
-  },
-  {
-    "id": "e84617a7-85d3-cf3e-857d-ed2f2bd1b5d2",
-    "ts": "2026-12-31T13:54:34.324Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "18783eac-c4de-8058-de05-a4ade31d56e7",
-    "ts": "2026-12-31T13:53:42.851Z",
-    "ch": "attitudefranco",
-    "artists": "Grenades",
-    "title": "Simulation"
-  },
-  {
-    "id": "35e107d9-e691-6942-a72f-9d84a6712dd5",
-    "ts": "2026-12-31T13:52:27.745Z",
-    "ch": "influencefranco",
-    "artists": "Shauit",
-    "title": "C'est la fin de semaine (feat. Face-T)"
-  },
-  {
-    "id": "09636585-72bf-d990-d935-286149a87751",
-    "ts": "2026-12-31T13:51:59.389Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Fortin",
-    "title": "Led Zeppline"
   }
 ]
