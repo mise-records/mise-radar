@@ -1,5 +1,47 @@
 [
   {
+    "id": "d7a5fcae-222c-4721-c388-3eccbd6e6b79",
+    "ts": "2027-01-01T06:38:08.208Z",
+    "ch": "attitudefranco",
+    "artists": "StJean68",
+    "title": "STOIQUE"
+  },
+  {
+    "id": "fbe4c8c7-983e-c628-acb6-4555dd09f6c4",
+    "ts": "2027-01-01T06:36:54.385Z",
+    "ch": "attitudefranco",
+    "artists": "Enfants Sauvages",
+    "title": "Peau"
+  },
+  {
+    "id": "516efd47-4ffc-9ad3-a77e-2c1211fbaef7",
+    "ts": "2027-01-01T06:36:10.329Z",
+    "ch": "lestubesfranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "4196b5ad-759d-09d5-f49b-373fb2d33f0b",
+    "ts": "2027-01-01T06:36:08.960Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "L'amour est dans tes yeux (1986)"
+  },
+  {
+    "id": "d134eef7-bc6d-cbf1-4d40-c458d0365dce",
+    "ts": "2027-01-01T06:33:57.190Z",
+    "ch": "attitudefranco",
+    "artists": "Canular",
+    "title": "Limonade"
+  },
+  {
+    "id": "746f3929-9c87-6c8a-7667-1f9951ba8a9b",
+    "ts": "2027-01-01T06:33:41.981Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
     "id": "26717460-4b97-c135-4729-715d5161ee73",
     "ts": "2027-01-01T06:32:22.520Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "6bc419e7-1c26-b5c8-efeb-c22bf7cff737",
-    "ts": "2026-12-31T11:51:51.543Z",
-    "ch": "lestubesfranco",
-    "artists": "Marc Hamilton",
-    "title": "Comme j'ai toujours envie...(1970)"
-  },
-  {
-    "id": "13e9ab59-34a0-35bb-fd9b-2d52f7939884",
-    "ts": "2026-12-31T11:49:55.538Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "75517c06-2be4-c421-0f64-a8f71af83203",
-    "ts": "2026-12-31T11:49:53.101Z",
-    "ch": "attitudefranco",
-    "artists": "Choses Sauvages",
-    "title": "Cours toujours"
-  },
-  {
-    "id": "3d6f661a-2dcc-d72f-9c71-d8e0b5b6ffdf",
-    "ts": "2026-12-31T11:46:58.857Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "17d45186-0755-db04-6ba1-c71d270b0b68",
-    "ts": "2026-12-31T11:46:26.857Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Faubert",
-    "title": "La nouvelle Amerique (1997)"
-  },
-  {
-    "id": "ce8d6aa6-15e1-d7be-a918-c21f0f8af47d",
-    "ts": "2026-12-31T11:44:54.316Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Un musicien parmi tant... (1974)"
   }
 ]
