@@ -1,5 +1,40 @@
 [
   {
+    "id": "a70f8756-2990-ce18-01c0-c98429e5d948",
+    "ts": "2027-01-01T01:50:09.056Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin et Lysandre Nadeau",
+    "title": "Parenthese"
+  },
+  {
+    "id": "9448c33a-6529-aa46-de37-16b8411ec74a",
+    "ts": "2027-01-01T01:48:21.344Z",
+    "ch": "attitudefranco",
+    "artists": "Charlie Juste",
+    "title": "Lanterne"
+  },
+  {
+    "id": "109fe311-fc38-7ae2-c4c8-2f076dd3a735",
+    "ts": "2027-01-01T01:47:15.381Z",
+    "ch": "influencefranco",
+    "artists": "Nicky D Soundz",
+    "title": "Il faudra danser"
+  },
+  {
+    "id": "f88382e8-35c5-f804-57d2-3c6f9f3bdbf3",
+    "ts": "2027-01-01T01:47:02.610Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "f6988244-cd38-2357-57a6-0330a8323dd5",
+    "ts": "2027-01-01T01:45:47.687Z",
+    "ch": "attitudefranco",
+    "artists": "Patrick Watson",
+    "title": "Je te laisserai des mots"
+  },
+  {
     "id": "337647ad-51c9-43fa-9e46-6278203242a3",
     "ts": "2027-01-01T01:44:27.018Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "La Fievre",
     "title": "La marge"
-  },
-  {
-    "id": "637f91ac-d789-89f9-8e04-ba562f1094c8",
-    "ts": "2026-12-31T06:54:39.438Z",
-    "ch": "lestubesfranco",
-    "artists": "Soupir",
-    "title": "Larmes de metal (1983)"
-  },
-  {
-    "id": "d77ef180-ac39-3757-6a2b-0eb1801a8c6e",
-    "ts": "2026-12-31T06:53:52.013Z",
-    "ch": "attitudefranco",
-    "artists": "Mudie",
-    "title": "Post-Pyong"
-  },
-  {
-    "id": "94d6aaba-176e-bb93-94c7-0378977a32c1",
-    "ts": "2026-12-31T06:53:33.866Z",
-    "ch": "influencefranco",
-    "artists": "Dazmo Feat Sally Folk",
-    "title": "Sortez-moi de moi"
-  },
-  {
-    "id": "2534c42a-ea91-2281-4708-6c607e3fe097",
-    "ts": "2026-12-31T06:50:45.051Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Basse Couture"
-  },
-  {
-    "id": "7badf8ac-3421-6996-22e3-1d4606c6bd06",
-    "ts": "2026-12-31T06:50:11.351Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
   }
 ]
