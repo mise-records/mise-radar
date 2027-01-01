@@ -1,5 +1,40 @@
 [
   {
+    "id": "8a70c544-0adb-ddcb-32d6-6398d13cebea",
+    "ts": "2027-01-01T11:42:45.592Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
+    "id": "7df5b972-9036-02d9-121d-a0e27ce9ec9d",
+    "ts": "2027-01-01T11:42:44.162Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "m'enfuir d'ici"
+  },
+  {
+    "id": "a41f0dfa-824f-fbdd-dfaa-b7a47bd68c74",
+    "ts": "2027-01-01T11:41:13.991Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Pas d'chilling (feat. Skandal) (1998)"
+  },
+  {
+    "id": "4c789fa6-9226-69ec-fa9a-a8c7447654ac",
+    "ts": "2027-01-01T11:39:57.065Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Quand on aime on a toujours... (1970)"
+  },
+  {
+    "id": "3794b713-d2ee-fd3f-c8a0-54bd00baee6a",
+    "ts": "2027-01-01T11:39:11.238Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Ma vie a l'heure (2002)"
+  },
+  {
     "id": "0ad7c5b5-8b1a-4b49-8ea5-940d46552534",
     "ts": "2027-01-01T11:38:32.874Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Claude Dubois",
     "title": "Un chanteur chante (1985)"
-  },
-  {
-    "id": "4a32b16e-7b1a-70fd-66b7-d8ba08f624cb",
-    "ts": "2026-12-31T17:00:02.522Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords, Coeur de Pirate",
-    "title": "Toujours les vacances"
-  },
-  {
-    "id": "6b2f049a-95d1-b497-c52a-31009650d002",
-    "ts": "2026-12-31T16:58:41.482Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "68f08d2e-8c1d-aa75-30ab-3721838e06db",
-    "ts": "2026-12-31T16:57:44.476Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "ddbb1110-fccb-42bf-cfcc-fa0390c5c211",
-    "ts": "2026-12-31T16:57:02.052Z",
-    "ch": "attitudefranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "5eacbb43-0651-07cf-6d33-6c123b4a11fa",
-    "ts": "2026-12-31T16:55:47.860Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
   }
 ]
