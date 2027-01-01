@@ -1,5 +1,26 @@
 [
   {
+    "id": "d63131d2-ed8c-e3a1-40d7-3d7402421a99",
+    "ts": "2027-01-01T18:28:00.711Z",
+    "ch": "influencefranco",
+    "artists": "Lous and The Yakuza",
+    "title": "Dilemme"
+  },
+  {
+    "id": "3efe20d6-3279-06c8-e9b4-543194c9b29a",
+    "ts": "2027-01-01T18:27:52.589Z",
+    "ch": "attitudefranco",
+    "artists": "Futon Zebre",
+    "title": "La Raison"
+  },
+  {
+    "id": "64201e65-883a-4680-fb8f-9f87705bc14d",
+    "ts": "2027-01-01T18:24:57.726Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
     "id": "833278c5-8f3c-e771-7a4a-ed43fb7ab11b",
     "ts": "2027-01-01T18:24:19.391Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lost",
     "title": "Iceberg"
-  },
-  {
-    "id": "46a2de59-6e54-87bc-4fdf-2e04671e3ae7",
-    "ts": "2026-12-31T23:38:38.834Z",
-    "ch": "lestubesfranco",
-    "artists": "Maxime Le Forestier",
-    "title": "San Francisco (1972)"
-  },
-  {
-    "id": "005ddac5-9457-68f5-e7ec-0f7512fbd2ff",
-    "ts": "2026-12-31T23:37:42.605Z",
-    "ch": "attitudefranco",
-    "artists": "Marie-Pierre Arthur",
-    "title": "Soeurs"
-  },
-  {
-    "id": "0a80f26a-534d-a238-897e-3b3455928ee6",
-    "ts": "2026-12-31T23:35:57.318Z",
-    "ch": "influencefranco",
-    "artists": "BéLi",
-    "title": "eyez on it"
   }
 ]
