@@ -1,5 +1,33 @@
 [
   {
+    "id": "ef779685-e479-5185-c11f-37340254fcb0",
+    "ts": "2027-01-01T17:43:18.736Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "f6cbb0eb-2617-0811-5619-12e1ccb08e3b",
+    "ts": "2027-01-01T17:42:36.933Z",
+    "ch": "lestubesfranco",
+    "artists": "Stefie Shock",
+    "title": "Un homme a la mer (2003)"
+  },
+  {
+    "id": "b1a8275c-a460-2c4c-2a4e-2546446dfefe",
+    "ts": "2027-01-01T17:39:25.043Z",
+    "ch": "attitudefranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "8013009b-cc86-9159-12d4-b060b8d486f5",
+    "ts": "2027-01-01T17:39:00.928Z",
+    "ch": "influencefranco",
+    "artists": "Samian & Loco Locass",
+    "title": "La paix des braves"
+  },
+  {
     "id": "e1a5b4de-01d7-53d4-370b-0fc1da5ad336",
     "ts": "2027-01-01T17:36:51.301Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rymz, Emmanuelle Querry",
     "title": "Ma chanson préférée"
-  },
-  {
-    "id": "799d2d46-e860-272d-5ab4-bca283ec9266",
-    "ts": "2026-12-31T22:57:40.618Z",
-    "ch": "lestubesfranco",
-    "artists": "Gildor Roy",
-    "title": "Une autre chambre d'hotel (1994)"
-  },
-  {
-    "id": "313ba882-eb9a-955a-26eb-34a34766490c",
-    "ts": "2026-12-31T22:57:19.172Z",
-    "ch": "attitudefranco",
-    "artists": "Demain Déluge",
-    "title": "Nos terrains vagues"
-  },
-  {
-    "id": "2e556082-2153-eebc-3d79-1553b98369f3",
-    "ts": "2026-12-31T22:54:31.915Z",
-    "ch": "influencefranco",
-    "artists": "Corneille",
-    "title": "Au bord du lac (feat. Nadja) (2013)"
-  },
-  {
-    "id": "a504b4cc-cc9b-163a-6170-0cc1b00f975f",
-    "ts": "2026-12-31T22:53:27.088Z",
-    "ch": "attitudefranco",
-    "artists": "Micheline",
-    "title": "Ballon de fete"
   }
 ]
