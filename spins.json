@@ -1,5 +1,12 @@
 [
   {
+    "id": "3b5f0158-3e02-fa6d-7b86-6c1bfb9b05c4",
+    "ts": "2027-01-01T17:22:43.719Z",
+    "ch": "attitudefranco",
+    "artists": "Marjo",
+    "title": "Provocante (1990)"
+  },
+  {
     "id": "e270d52a-6fac-795b-ff58-fde23d304470",
     "ts": "2027-01-01T17:22:06.473Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tizzo",
     "title": "Shewing Gum"
-  },
-  {
-    "id": "f4d883ff-7c83-2651-12d0-51e0dd1be6b3",
-    "ts": "2026-12-31T22:38:44.687Z",
-    "ch": "attitudefranco",
-    "artists": "Valois Fauteux",
-    "title": "Toujours la roue"
   }
 ]
