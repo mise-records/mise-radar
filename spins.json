@@ -1,5 +1,40 @@
 [
   {
+    "id": "db855998-d322-ab83-bbf5-7a16de82cdb6",
+    "ts": "2027-01-01T09:57:58.549Z",
+    "ch": "influencefranco",
+    "artists": "Bran Van 3000",
+    "title": "Forest (1998)"
+  },
+  {
+    "id": "e2123c16-cab3-e203-315d-f7b44f914ae2",
+    "ts": "2027-01-01T09:57:37.344Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
+    "id": "f863daf0-1f4b-8bfe-2a1e-636e3eb4f5a7",
+    "ts": "2027-01-01T09:57:04.271Z",
+    "ch": "attitudefranco",
+    "artists": "Klo Pelgag",
+    "title": "Remora"
+  },
+  {
+    "id": "05bc506c-7bef-2136-9cf3-1bfc23be1911",
+    "ts": "2027-01-01T09:55:43.810Z",
+    "ch": "influencefranco",
+    "artists": "Soraï",
+    "title": "GRHOE UP"
+  },
+  {
+    "id": "8bf84b2c-4580-a5e4-f101-753a2eb22a40",
+    "ts": "2027-01-01T09:54:35.092Z",
+    "ch": "attitudefranco",
+    "artists": "Elegie",
+    "title": "Promesse"
+  },
+  {
     "id": "27affae9-1362-8114-de7c-5f13b5031155",
     "ts": "2027-01-01T09:53:58.913Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Accrophone",
     "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "53aeaf8e-fd3d-d32e-b75a-2a9b5119a438",
-    "ts": "2026-12-31T15:13:58.417Z",
-    "ch": "attitudefranco",
-    "artists": "Ivytide",
-    "title": "Detours"
-  },
-  {
-    "id": "18040ee1-d2e2-2fa7-be88-ec37ef88ca80",
-    "ts": "2026-12-31T15:13:04.380Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur De Pirate",
-    "title": "Comme des enfants (2008)"
-  },
-  {
-    "id": "04b6993b-fadd-c171-3c9c-2229ea44961f",
-    "ts": "2026-12-31T15:12:20.320Z",
-    "ch": "influencefranco",
-    "artists": "Mahéja",
-    "title": "Une seconde."
-  },
-  {
-    "id": "8a8e5731-b594-2bc0-a18b-38fa588ead25",
-    "ts": "2026-12-31T15:10:14.675Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Desjardins",
-    "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "e7484a3f-b1af-124d-2c24-4bbbb18f212b",
-    "ts": "2026-12-31T15:09:35.232Z",
-    "ch": "influencefranco",
-    "artists": "Roxane Bruneau",
-    "title": "J'pas stresse"
   }
 ]
