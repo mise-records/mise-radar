@@ -1,5 +1,33 @@
 [
   {
+    "id": "62fb40ba-a807-341a-8794-d03e11fafe6e",
+    "ts": "2027-01-01T18:18:19.996Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Brach",
+    "title": "Revolution (la Chanson)"
+  },
+  {
+    "id": "fb8cf981-bffc-83e1-6aef-a0a167f506af",
+    "ts": "2027-01-01T18:17:01.489Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "'tit Verrat (1985)"
+  },
+  {
+    "id": "ecfc430b-35ca-ebe8-4278-855f9ce3de4a",
+    "ts": "2027-01-01T18:16:07.471Z",
+    "ch": "influencefranco",
+    "artists": "Ruffneck & DJ Manifest",
+    "title": "Seulement au mic (2024 Remastered)"
+  },
+  {
+    "id": "dfb1e24e-cca7-87ba-3b16-20c65ac6d185",
+    "ts": "2027-01-01T18:14:55.762Z",
+    "ch": "attitudefranco",
+    "artists": "Gawbe",
+    "title": "Deserteur"
+  },
+  {
     "id": "e75fac34-0bbb-8996-f667-5a83d4e6c38f",
     "ts": "2027-01-01T18:13:11.303Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "JJJu",
     "title": "LA CHUTE (feat. Miro Chino)"
-  },
-  {
-    "id": "fe0de061-d244-92d6-236c-3bac74c564d6",
-    "ts": "2026-12-31T23:27:01.696Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "52d2ac57-fe1f-1159-6368-3507a172a4fb",
-    "ts": "2026-12-31T23:26:07.255Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Ailleurs (1990)"
-  },
-  {
-    "id": "b4729340-ce13-a0bc-3de2-5ffd7abe2383",
-    "ts": "2026-12-31T23:25:26.186Z",
-    "ch": "influencefranco",
-    "artists": "Yvnnico",
-    "title": "Pourquoi"
-  },
-  {
-    "id": "594a1458-16b6-611f-2dba-9ffdcac53d00",
-    "ts": "2026-12-31T23:23:41.772Z",
-    "ch": "attitudefranco",
-    "artists": "Quétiapine",
-    "title": "Parcelles"
   }
 ]
