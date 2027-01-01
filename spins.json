@@ -1,5 +1,26 @@
 [
   {
+    "id": "cc7a2b7e-4977-76a4-3243-685f2ae1e93a",
+    "ts": "2027-01-01T02:57:42.365Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "For me, for me, formidable (1964)"
+  },
+  {
+    "id": "9c755c43-04b3-6e19-5a5b-840cf808f55d",
+    "ts": "2027-01-01T02:55:22.783Z",
+    "ch": "attitudefranco",
+    "artists": "Jean-Francois Pauze",
+    "title": "Emmele dans ses ch'veux"
+  },
+  {
+    "id": "dc6ab8d8-31c6-08b8-f46a-7c532ba3f1e9",
+    "ts": "2027-01-01T02:54:57.207Z",
+    "ch": "influencefranco",
+    "artists": "Martine St-Clair",
+    "title": "Quand je tombe en amour (1986)"
+  },
+  {
     "id": "4487c11a-a654-5d67-ccf7-06a8940cc4fe",
     "ts": "2027-01-01T02:54:03.062Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simple Plan",
     "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "5a2667f3-85c7-b972-fe7c-8f12bef0e652",
-    "ts": "2026-12-31T08:05:00.659Z",
-    "ch": "influencefranco",
-    "artists": "Queen Drey",
-    "title": "Elle brille"
-  },
-  {
-    "id": "57d408b1-0789-d4a6-a3c2-fb1d01db34c0",
-    "ts": "2026-12-31T08:03:13.662Z",
-    "ch": "attitudefranco",
-    "artists": "Coeur de pirate",
-    "title": "Danse et danse (2012)"
-  },
-  {
-    "id": "c58c01bc-2e26-a90e-8999-d53ad703e353",
-    "ts": "2026-12-31T08:02:46.148Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
   }
 ]
