@@ -1,5 +1,26 @@
 [
   {
+    "id": "7423397c-74c8-123d-d86b-2482fb5563af",
+    "ts": "2027-01-01T23:03:11.114Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La fin du show"
+  },
+  {
+    "id": "52c71b7d-e531-2f63-9a77-cc49bb64f381",
+    "ts": "2027-01-01T23:02:32.845Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "SEPT ANS DE MALHEUR (titre permanent) (feat. Daniel Bélanger)"
+  },
+  {
+    "id": "f091f2e4-2336-c841-9f87-c42b2e9606d4",
+    "ts": "2027-01-01T23:02:06.583Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Un souvenir heureux (1986)"
+  },
+  {
     "id": "b0065a04-9e4b-7fb0-6f80-d72b6c28e4a5",
     "ts": "2027-01-01T23:00:02.869Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Essiambre",
     "title": "Tout ce que tu fais c'est de la musique"
-  },
-  {
-    "id": "e7fd31cf-4396-f957-afdb-97e2bbef7acf",
-    "ts": "2027-01-01T04:13:37.857Z",
-    "ch": "influencefranco",
-    "artists": "Irdens Exantus",
-    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
-  },
-  {
-    "id": "93e6fb5e-ecb5-cafc-1170-750029482bc4",
-    "ts": "2027-01-01T04:12:45.919Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "Marie-Louise (1994)"
-  },
-  {
-    "id": "75dbac4d-1d05-faa5-e3e3-00ba467fdc4b",
-    "ts": "2027-01-01T04:11:59.468Z",
-    "ch": "attitudefranco",
-    "artists": "Murmure",
-    "title": "Exagere"
   }
 ]
