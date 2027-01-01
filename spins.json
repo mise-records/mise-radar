@@ -1,5 +1,33 @@
 [
   {
+    "id": "965f70b6-72ef-ffe1-f722-3c4cc510ff3f",
+    "ts": "2027-01-01T08:19:38.032Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "547911c3-7519-436a-de7d-fcf4d31ae5e5",
+    "ts": "2027-01-01T08:18:35.627Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Mai",
+    "title": "Mentir (2007)"
+  },
+  {
+    "id": "25eddef5-95e3-22f3-f3c7-9f03c96ef764",
+    "ts": "2027-01-01T08:17:47.723Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Bonjour bonsoir (1971)"
+  },
+  {
+    "id": "28f970b5-b98d-4937-bd91-713e83be008d",
+    "ts": "2027-01-01T08:17:08.046Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "J'avais pas pense a lui"
+  },
+  {
     "id": "596d11b3-062f-72a7-b0b5-63dc9a434e4c",
     "ts": "2027-01-01T08:13:50.752Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Demero & Lou",
     "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "499f85ed-5ba5-cc83-bb62-82a2d6ca98fa",
-    "ts": "2026-12-31T13:36:02.350Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "05f74341-5e5e-5e4a-439c-2fd99988238e",
-    "ts": "2026-12-31T13:32:36.229Z",
-    "ch": "influencefranco",
-    "artists": "Narcisse",
-    "title": "Icare"
-  },
-  {
-    "id": "85852630-cadd-4a44-8be8-a808d89e17f0",
-    "ts": "2026-12-31T13:32:33.040Z",
-    "ch": "lestubesfranco",
-    "artists": "Étienne Coppée",
-    "title": "Ça va pas changer le monde"
-  },
-  {
-    "id": "5049af86-0bd5-b941-b3de-67f2d6c0892c",
-    "ts": "2026-12-31T13:32:12.450Z",
-    "ch": "attitudefranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
   }
 ]
