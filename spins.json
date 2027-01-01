@@ -1,5 +1,47 @@
 [
   {
+    "id": "25805aad-34fc-49be-fe59-03e8082ddf68",
+    "ts": "2027-01-01T03:30:28.089Z",
+    "ch": "influencefranco",
+    "artists": "Yes*",
+    "title": "Poison (ft. Yuki Dreams Again) (r.e.)"
+  },
+  {
+    "id": "55cc2e9a-b2e8-f506-5307-9ca5a1438e90",
+    "ts": "2027-01-01T03:29:46.284Z",
+    "ch": "attitudefranco",
+    "artists": "Galaxie",
+    "title": "Piste01 (2011)"
+  },
+  {
+    "id": "6813e522-4a45-f7bf-a546-3e3117cc2c63",
+    "ts": "2027-01-01T03:28:55.931Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
+    "id": "36b52ccb-44a9-38d2-38c3-c66a411da515",
+    "ts": "2027-01-01T03:27:05.236Z",
+    "ch": "influencefranco",
+    "artists": "Petit Roi",
+    "title": "Labyrinthe"
+  },
+  {
+    "id": "89767abb-1ee9-a3e5-d1a1-8525471ac48b",
+    "ts": "2027-01-01T03:26:46.389Z",
+    "ch": "attitudefranco",
+    "artists": "Philippe Maurice",
+    "title": "Le Viaduc"
+  },
+  {
+    "id": "2e96fb58-e6c3-4829-3c1e-77e26f233fd5",
+    "ts": "2027-01-01T03:26:27.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Alice Dona",
+    "title": "C'est pas prudent (1964)"
+  },
+  {
     "id": "14188efe-c664-3361-7e82-cbab7f1fa56b",
     "ts": "2027-01-01T03:24:41.382Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Noir Silence",
     "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "c91ea4e6-52be-0b59-e5a0-687d4effc271",
-    "ts": "2026-12-31T08:37:26.228Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "fc4bf462-25d8-acb2-baad-6d8877af0743",
-    "ts": "2026-12-31T08:35:34.126Z",
-    "ch": "influencefranco",
-    "artists": "Peter Peter",
-    "title": "Noir Eden"
-  },
-  {
-    "id": "746e70ab-7144-1ab4-a0ed-79faab85c042",
-    "ts": "2026-12-31T08:34:54.441Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Bebe - mstr 01"
-  },
-  {
-    "id": "ad7f9d15-d18e-69c3-ebc0-e20c4f9c1318",
-    "ts": "2026-12-31T08:34:49.230Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "0014ef43-51b6-5af1-423e-e7c45fb0d406",
-    "ts": "2026-12-31T08:32:46.857Z",
-    "ch": "attitudefranco",
-    "artists": "Lou-Adriane Cassidy",
-    "title": "On n'arrête pas"
-  },
-  {
-    "id": "8203d774-7897-43be-1bea-26efd472aeb3",
-    "ts": "2026-12-31T08:31:44.735Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Greenlight"
   }
 ]
