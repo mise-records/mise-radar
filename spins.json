@@ -1,5 +1,33 @@
 [
   {
+    "id": "ad6a28c0-637b-45d5-1655-9c76d3395632",
+    "ts": "2027-01-01T17:27:59.822Z",
+    "ch": "influencefranco",
+    "artists": "Nova Rose",
+    "title": "Still Thinking of You"
+  },
+  {
+    "id": "3ebc8b6b-e2d8-4071-632d-0a1cbec917b9",
+    "ts": "2027-01-01T17:27:03.538Z",
+    "ch": "attitudefranco",
+    "artists": "Emile Dube",
+    "title": "Prendre mon souffle"
+  },
+  {
+    "id": "481aad7c-ed89-83ba-b51b-00666976f858",
+    "ts": "2027-01-01T17:26:06.153Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
+    "id": "c5bb9d3b-9bd8-ca53-6220-fdfb6fcf80d6",
+    "ts": "2027-01-01T17:25:14.047Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
     "id": "3b5f0158-3e02-fa6d-7b86-6c1bfb9b05c4",
     "ts": "2027-01-01T17:22:43.719Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence Hélie",
     "title": "Tendresse et bienveillance"
-  },
-  {
-    "id": "4894e9f8-a2a7-5271-ff34-50d5960bd11a",
-    "ts": "2026-12-31T22:44:15.826Z",
-    "ch": "influencefranco",
-    "artists": "Disiz & theodora",
-    "title": "melodrama"
-  },
-  {
-    "id": "129eca6a-a1da-51bc-a5bd-092f18de24df",
-    "ts": "2026-12-31T22:43:34.261Z",
-    "ch": "lestubesfranco",
-    "artists": "Philippe B",
-    "title": "Calorifère"
-  },
-  {
-    "id": "3ff732a9-b5b0-51bc-9294-96162368070f",
-    "ts": "2026-12-31T22:42:40.754Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "0cb86867-c032-d350-a48c-3b3ab2159c94",
-    "ts": "2026-12-31T22:41:22.151Z",
-    "ch": "influencefranco",
-    "artists": "Tizzo",
-    "title": "Shewing Gum"
   }
 ]
