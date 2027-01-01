@@ -1,5 +1,26 @@
 [
   {
+    "id": "877e08e4-55d1-9bb7-c4fb-29261cd49c15",
+    "ts": "2027-01-01T03:07:34.201Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "f99281a4-4165-66b6-8976-4b2f3ac2f755",
+    "ts": "2027-01-01T03:07:26.109Z",
+    "ch": "influencefranco",
+    "artists": "Levitation Beats, Shotto Guapo",
+    "title": "Orage"
+  },
+  {
+    "id": "621cba13-4513-b120-0dbc-4539ca3e7fb2",
+    "ts": "2027-01-01T03:07:09.255Z",
+    "ch": "attitudefranco",
+    "artists": "Adrien Gallo & billie",
+    "title": "sarah sahara"
+  },
+  {
     "id": "c52fd570-96fd-bf99-5906-5c3bf07fd083",
     "ts": "2027-01-01T03:03:44.415Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "Le picbois (1974)"
-  },
-  {
-    "id": "d5ff6893-8ec2-71b8-27c6-9e7dfaf9aa13",
-    "ts": "2026-12-31T08:15:03.917Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Desormais (1969)"
-  },
-  {
-    "id": "8dedebc0-198d-9c64-896f-931cc138db32",
-    "ts": "2026-12-31T08:13:43.940Z",
-    "ch": "attitudefranco",
-    "artists": "Félixe",
-    "title": "Pars"
-  },
-  {
-    "id": "2f6d67ff-1b73-0918-2b83-e497166d2532",
-    "ts": "2026-12-31T08:12:51.989Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
   }
 ]
