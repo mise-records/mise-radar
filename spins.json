@@ -1,5 +1,33 @@
 [
   {
+    "id": "61167ac0-fd44-2e3b-7cbf-0eefd22d959b",
+    "ts": "2027-01-01T05:04:52.724Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Bien Avec Toi (2010)"
+  },
+  {
+    "id": "0b6cf806-437e-2784-5a4c-3b3abaef1d21",
+    "ts": "2027-01-01T05:02:32.575Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Intouchables",
+    "title": "J'ai mon voyage (1965)"
+  },
+  {
+    "id": "479b6cd7-a80a-3e4a-16ff-e9d36d7e2c3f",
+    "ts": "2027-01-01T05:02:08.190Z",
+    "ch": "influencefranco",
+    "artists": "Khaled",
+    "title": "C'est la vie (2012)"
+  },
+  {
+    "id": "7a8480f1-8a58-2d68-6eb8-aaa1f3492eca",
+    "ts": "2027-01-01T05:00:03.471Z",
+    "ch": "attitudefranco",
+    "artists": "La Faute des Autres",
+    "title": "Debatis"
+  },
+  {
     "id": "fed23da3-6357-8db5-9cb2-7a35679069d2",
     "ts": "2027-01-01T04:58:36.814Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "ce3836fd-5c89-e772-5c25-95137e5586b1",
-    "ts": "2026-12-31T10:09:51.919Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "8b385041-ae36-f9f5-deec-3784d2b1382a",
-    "ts": "2026-12-31T10:09:43.817Z",
-    "ch": "lestubesfranco",
-    "artists": "Stephen Faulkner",
-    "title": "Si j'avais un char (1978)"
-  },
-  {
-    "id": "6e0232f7-167a-8270-9e83-5daed8b04b1b",
-    "ts": "2026-12-31T10:07:54.219Z",
-    "ch": "attitudefranco",
-    "artists": "Tom Leger",
-    "title": "Toujours mieux"
-  },
-  {
-    "id": "257fd49f-9229-9d1d-16eb-47088ee73c5f",
-    "ts": "2026-12-31T10:06:51.802Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
   }
 ]
