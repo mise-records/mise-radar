@@ -1,5 +1,40 @@
 [
   {
+    "id": "f9482eae-4d7e-4fa5-3a25-986ff619a3af",
+    "ts": "2027-01-01T07:09:09.806Z",
+    "ch": "attitudefranco",
+    "artists": "Annie Villeneuve",
+    "title": "Tomber a l'eau (2005)"
+  },
+  {
+    "id": "6a3a190f-3778-bd54-d8bd-ba4946c77fb5",
+    "ts": "2027-01-01T07:08:50.598Z",
+    "ch": "lestubesfranco",
+    "artists": "Renee Martel",
+    "title": "Cow-girl doree (1975)"
+  },
+  {
+    "id": "d4724add-632f-bb17-cad6-72215bed521d",
+    "ts": "2027-01-01T07:06:41.098Z",
+    "ch": "influencefranco",
+    "artists": "Knlo & DJ Manifest",
+    "title": "TOI"
+  },
+  {
+    "id": "12cb900f-c02a-4932-00b3-4ccc6c85f59e",
+    "ts": "2027-01-01T07:05:12.355Z",
+    "ch": "attitudefranco",
+    "artists": "Okoume",
+    "title": "Le bruit des origines (1997)"
+  },
+  {
+    "id": "0c3a9ccc-239d-fd6a-f9fb-a0dad8ff1bfd",
+    "ts": "2027-01-01T07:04:58.538Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "256981b7-c44b-ea18-2796-3e5d40b8b557",
     "ts": "2027-01-01T07:03:41.614Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Kaëlla",
     "title": "TON OMBRE"
-  },
-  {
-    "id": "e73597fa-2e1c-6a8d-11f2-d984cfd3faaf",
-    "ts": "2026-12-31T12:23:55.538Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "21a64cd6-aa65-35ba-0fb8-f5d18718e7b0",
-    "ts": "2026-12-31T12:21:36.117Z",
-    "ch": "lestubesfranco",
-    "artists": "Zachary Richard",
-    "title": "La ballade de Jean batailleur (1996)"
-  },
-  {
-    "id": "fd2fb712-cf81-bfc4-b99c-88034e33f585",
-    "ts": "2026-12-31T12:21:20.385Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "Entre nous"
-  },
-  {
-    "id": "145c5d6f-67e1-49b2-29dc-9466a7f477c4",
-    "ts": "2026-12-31T12:20:37.785Z",
-    "ch": "attitudefranco",
-    "artists": "Jeanne Côté",
-    "title": "Nos routes pleines de branches"
-  },
-  {
-    "id": "9a96d239-975b-00ed-9289-2823f2443c08",
-    "ts": "2026-12-31T12:18:01.182Z",
-    "ch": "attitudefranco",
-    "artists": "Elo",
-    "title": "Mais n'oublie pas"
   }
 ]
