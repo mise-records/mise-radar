@@ -1,5 +1,33 @@
 [
   {
+    "id": "7b207aa5-d462-4ff2-4021-c9147af3921b",
+    "ts": "2027-01-01T01:33:24.846Z",
+    "ch": "influencefranco",
+    "artists": "MADRiiNA",
+    "title": "TRANKiiLA"
+  },
+  {
+    "id": "86290b2a-9619-19d9-76eb-8d976569fd26",
+    "ts": "2027-01-01T01:33:12.398Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
+    "id": "e5684e5c-c937-f576-d0ec-ba310dd0f573",
+    "ts": "2027-01-01T01:32:04.422Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "994b3285-8159-6593-fa4a-44cfa8f69990",
+    "ts": "2027-01-01T01:30:18.033Z",
+    "ch": "attitudefranco",
+    "artists": "Meteo",
+    "title": "Paradis"
+  },
+  {
     "id": "e3a7f1f7-2729-12f4-4d07-fdbf857f31a5",
     "ts": "2027-01-01T01:28:54.718Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mange La Machine",
     "title": "Te retourne pas (feat. Rudy Caya)"
-  },
-  {
-    "id": "82582c93-3a27-a7d9-acc8-0b971ab5fc5f",
-    "ts": "2026-12-31T06:39:13.679Z",
-    "ch": "influencefranco",
-    "artists": "Fanny Bloom",
-    "title": "Piscine (2014)"
-  },
-  {
-    "id": "27c0158f-d5a9-8136-178d-067b4da11b76",
-    "ts": "2026-12-31T06:38:28.299Z",
-    "ch": "lestubesfranco",
-    "artists": "Veronique Sanson",
-    "title": "Comme je l'imagine (1972)"
-  },
-  {
-    "id": "50d1a40d-5250-c997-4e9d-ad1530ae2152",
-    "ts": "2026-12-31T06:38:20.539Z",
-    "ch": "attitudefranco",
-    "artists": "Charogne",
-    "title": "Usine a bebes"
-  },
-  {
-    "id": "e8e8bbb6-95de-1a25-622c-366b0afd2cfa",
-    "ts": "2026-12-31T06:35:44.276Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "L'oubli"
   }
 ]
