@@ -1,5 +1,40 @@
 [
   {
+    "id": "00c23011-3c67-a885-5cab-64006427c5a1",
+    "ts": "2027-01-01T12:35:07.440Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & KNLO",
+    "title": "Grace (feat. Dumis9ne I & Quest)"
+  },
+  {
+    "id": "9d41537a-fa6d-0087-8969-f70a11eb191b",
+    "ts": "2027-01-01T12:35:05.084Z",
+    "ch": "attitudefranco",
+    "artists": "Jimmy Hunt",
+    "title": "Marie-Marthe"
+  },
+  {
+    "id": "7bcf635d-facc-4ee9-ebcd-a9dfd7e913ca",
+    "ts": "2027-01-01T12:32:13.605Z",
+    "ch": "influencefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "92cb902b-ffef-1094-5661-543e02e5cea9",
+    "ts": "2027-01-01T12:31:28.710Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Sous-sol"
+  },
+  {
+    "id": "4a943f68-a296-7a33-bf2f-f8ec5b0df02d",
+    "ts": "2027-01-01T12:31:24.103Z",
+    "ch": "attitudefranco",
+    "artists": "Melodie-Jade",
+    "title": "vous"
+  },
+  {
     "id": "cd2252f0-8849-b781-a0ff-bfef92f350ff",
     "ts": "2027-01-01T12:28:52.561Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Donne-toi (1991)"
-  },
-  {
-    "id": "90039a09-e054-f0c7-8100-7071424c4bf6",
-    "ts": "2026-12-31T17:47:33.092Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Salgrimo, Le Ice",
-    "title": "Collimateur"
-  },
-  {
-    "id": "34967f3c-747d-460d-2261-e4221fc438f0",
-    "ts": "2026-12-31T17:46:13.539Z",
-    "ch": "attitudefranco",
-    "artists": "Indochine",
-    "title": "Ladyboy"
-  },
-  {
-    "id": "0c0c9009-40b7-b5db-6b41-c772707f5440",
-    "ts": "2026-12-31T17:44:51.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Pour un instant (1974)"
-  },
-  {
-    "id": "0fbb46db-4915-e223-65e5-926489a45d04",
-    "ts": "2026-12-31T17:44:08.969Z",
-    "ch": "attitudefranco",
-    "artists": "Yocto",
-    "title": "Dactylo"
-  },
-  {
-    "id": "b43f0ea3-c02b-67f6-652c-a1f83c6cbf35",
-    "ts": "2026-12-31T17:43:58.190Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Lose It All"
   }
 ]
