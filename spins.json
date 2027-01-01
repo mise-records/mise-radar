@@ -1,5 +1,47 @@
 [
   {
+    "id": "ba7c2b70-7175-4b76-23a7-f77a690c7563",
+    "ts": "2027-01-01T11:24:45.130Z",
+    "ch": "lestubesfranco",
+    "artists": "Indochine",
+    "title": "J'ai demande a la lune (2002)"
+  },
+  {
+    "id": "86cc4b34-7452-1a28-7d0f-a069effcc5c4",
+    "ts": "2027-01-01T11:23:46.398Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "4cdf27a8-3602-d191-4aaa-e1e8908fa323",
+    "ts": "2027-01-01T11:23:11.638Z",
+    "ch": "attitudefranco",
+    "artists": "Sens Uniq",
+    "title": "Où c'qu'on s'en va?"
+  },
+  {
+    "id": "60454657-829c-8247-6495-c6d453276cc9",
+    "ts": "2027-01-01T11:21:01.182Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pigeons"
+  },
+  {
+    "id": "305aa781-a53f-9915-f9b4-a97f746c1096",
+    "ts": "2027-01-01T11:20:49.778Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "bf6f455e-233c-498c-1560-666777e38c6b",
+    "ts": "2027-01-01T11:20:30.621Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier & 3 & Moi",
+    "title": "L'envie de la vie"
+  },
+  {
     "id": "d84e7c56-a334-6604-6c6b-c493fe94e137",
     "ts": "2027-01-01T11:18:14.455Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rainmen",
     "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "b6b2e3ee-8226-fb54-fbac-45cf3c63ef9e",
-    "ts": "2026-12-31T16:39:54.197Z",
-    "ch": "attitudefranco",
-    "artists": "Emile Bilodeau",
-    "title": "Ca va (2016)"
-  },
-  {
-    "id": "bf15d459-16e6-04cb-3a6a-bc231a98ded9",
-    "ts": "2026-12-31T16:39:30.795Z",
-    "ch": "lestubesfranco",
-    "artists": "Véronique Sanson",
-    "title": "Besoine de personne (1972)"
-  },
-  {
-    "id": "335deca5-3a16-9157-8be2-e8f3ea9f622f",
-    "ts": "2026-12-31T16:38:34.248Z",
-    "ch": "influencefranco",
-    "artists": "Xela Edna",
-    "title": "LE BLEU LA COULEUR LA PLUS CHAUDE"
-  },
-  {
-    "id": "4e37c2ba-1ced-c28f-3542-8b3db4f066c4",
-    "ts": "2026-12-31T16:37:53.046Z",
-    "ch": "attitudefranco",
-    "artists": "Catherine van Doesburg",
-    "title": "FRAGILE"
-  },
-  {
-    "id": "b7f2a86a-696a-3fca-2bbf-703fa8a9e63e",
-    "ts": "2026-12-31T16:35:43.962Z",
-    "ch": "influencefranco",
-    "artists": "Orange Lessard",
-    "title": "Un jour sur deux"
-  },
-  {
-    "id": "8fb66eba-8d46-669e-30bc-0e713c482724",
-    "ts": "2026-12-31T16:34:52.128Z",
-    "ch": "lestubesfranco",
-    "artists": "Beau Dommage",
-    "title": "Montreal (1974)"
   }
 ]
