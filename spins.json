@@ -1,5 +1,26 @@
 [
   {
+    "id": "10d85e6c-e358-0d45-577e-e4f97744d33e",
+    "ts": "2027-01-01T05:17:44.674Z",
+    "ch": "attitudefranco",
+    "artists": "Population II",
+    "title": "R.B."
+  },
+  {
+    "id": "52d08d5b-e8ce-6b1b-d08d-9f5eda37cc9f",
+    "ts": "2027-01-01T05:16:03.690Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Angela (1988)"
+  },
+  {
+    "id": "17d3cafe-c249-7c3b-0727-020a46e54657",
+    "ts": "2027-01-01T05:15:44.842Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon, Teddy Relaxx",
+    "title": "Boîte de Pandore"
+  },
+  {
     "id": "02c041b4-5ffc-e2cc-fd97-faca1adad476",
     "ts": "2027-01-01T05:14:54.807Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Louise Attaque",
     "title": "Tu dis rien (2000)"
-  },
-  {
-    "id": "dbdda017-01fa-dafc-7246-12a69b54c801",
-    "ts": "2026-12-31T10:26:03.708Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "La vallee des reputations (2002)"
-  },
-  {
-    "id": "5c5b561e-2d50-0c51-4057-bf4176d89ba5",
-    "ts": "2026-12-31T10:25:07.918Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "8e90d512-02d3-a6cb-a3f6-d640f324dcf6",
-    "ts": "2026-12-31T10:23:46.514Z",
-    "ch": "attitudefranco",
-    "artists": "Piste et Pelouse",
-    "title": "Le goût d'exister"
   }
 ]
