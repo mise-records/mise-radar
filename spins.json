@@ -1,5 +1,19 @@
 [
   {
+    "id": "e270d52a-6fac-795b-ff58-fde23d304470",
+    "ts": "2027-01-01T17:22:06.473Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrice Michaud",
+    "title": "1977"
+  },
+  {
+    "id": "667bc8bc-d26b-2217-89fa-1f6b33bbf26e",
+    "ts": "2027-01-01T17:21:55.782Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
     "id": "b6557524-a126-eb66-3865-197c728e52ef",
     "ts": "2027-01-01T17:20:00.672Z",
     "ch": "lestubesfranco",
@@ -6984,19 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valois Fauteux",
     "title": "Toujours la roue"
-  },
-  {
-    "id": "dc05dfff-6453-271b-6f06-261f595d4fa1",
-    "ts": "2026-12-31T22:36:54.065Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "00c99ef1-938b-3206-7048-65d3b701b9c2",
-    "ts": "2026-12-31T22:36:34.365Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Caline de blues (1972)"
   }
 ]
