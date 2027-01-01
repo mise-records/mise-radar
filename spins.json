@@ -1,5 +1,40 @@
 [
   {
+    "id": "70b1679a-7466-8a52-a6e2-6430ee20fc75",
+    "ts": "2027-01-01T22:18:51.016Z",
+    "ch": "attitudefranco",
+    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
+    "title": "Dessine-moi"
+  },
+  {
+    "id": "6453e018-936d-dbbc-dd5f-93b8f271f652",
+    "ts": "2027-01-01T22:17:43.019Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "A ma maniere"
+  },
+  {
+    "id": "1e15784f-d083-111b-c9bd-26bbb9661593",
+    "ts": "2027-01-01T22:16:29.837Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Je tombe"
+  },
+  {
+    "id": "e4853205-c8c0-63a2-538f-c87959832e73",
+    "ts": "2027-01-01T22:16:15.886Z",
+    "ch": "lestubesfranco",
+    "artists": "Lili Drop",
+    "title": "T'oublier"
+  },
+  {
+    "id": "0cd5eee9-09ac-8682-efdd-d9548b6b1836",
+    "ts": "2027-01-01T22:14:33.626Z",
+    "ch": "influencefranco",
+    "artists": "20some, Imposs",
+    "title": "Papercuts"
+  },
+  {
     "id": "a695986f-fd10-3026-934d-820204b683ce",
     "ts": "2027-01-01T22:12:27.344Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Jean Leloup",
     "title": "Lost my baby (1996)"
-  },
-  {
-    "id": "36b52ccb-44a9-38d2-38c3-c66a411da515",
-    "ts": "2027-01-01T03:27:05.236Z",
-    "ch": "influencefranco",
-    "artists": "Petit Roi",
-    "title": "Labyrinthe"
-  },
-  {
-    "id": "89767abb-1ee9-a3e5-d1a1-8525471ac48b",
-    "ts": "2027-01-01T03:26:46.389Z",
-    "ch": "attitudefranco",
-    "artists": "Philippe Maurice",
-    "title": "Le Viaduc"
-  },
-  {
-    "id": "2e96fb58-e6c3-4829-3c1e-77e26f233fd5",
-    "ts": "2027-01-01T03:26:27.054Z",
-    "ch": "lestubesfranco",
-    "artists": "Alice Dona",
-    "title": "C'est pas prudent (1964)"
-  },
-  {
-    "id": "14188efe-c664-3361-7e82-cbab7f1fa56b",
-    "ts": "2027-01-01T03:24:41.382Z",
-    "ch": "influencefranco",
-    "artists": "Maestronautes",
-    "title": "Space Lullaby"
-  },
-  {
-    "id": "6b01c46f-79b4-db21-bbd9-821d44678afd",
-    "ts": "2027-01-01T03:24:01.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Renaud",
-    "title": "Laisse-beton (1977)"
   }
 ]
