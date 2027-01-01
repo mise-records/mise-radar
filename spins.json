@@ -1,5 +1,40 @@
 [
   {
+    "id": "ffa702da-f452-04c6-0eaa-62a784df3440",
+    "ts": "2027-01-01T13:04:12.905Z",
+    "ch": "influencefranco",
+    "artists": "Webster , Joseph Sarenhes",
+    "title": "Fossiles"
+  },
+  {
+    "id": "b73b5735-f1db-bc0e-24e5-20ef7ed52bfd",
+    "ts": "2027-01-01T13:03:57.395Z",
+    "ch": "lestubesfranco",
+    "artists": "Corbeau",
+    "title": "Illegal (1982)"
+  },
+  {
+    "id": "c2812e5a-0a6a-a937-cd4f-437641bb7e31",
+    "ts": "2027-01-01T13:00:59.306Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "5c105c1f-498b-cd3d-d8b5-b22fadcb157e",
+    "ts": "2027-01-01T12:59:58.381Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Rivard",
+    "title": "La lune d'automne (1992)"
+  },
+  {
+    "id": "f80575fa-876b-ba8c-10a5-8299afd5f2ef",
+    "ts": "2027-01-01T12:59:33.387Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Le deni de l'evidence (2008)"
+  },
+  {
     "id": "982e2326-9a88-7be0-cbaa-cca30e390f97",
     "ts": "2027-01-01T12:58:30.613Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fyore",
     "title": "QUI ÇA?"
-  },
-  {
-    "id": "7621945d-86df-6b73-6ab3-14d18bd9048c",
-    "ts": "2026-12-31T18:17:25.125Z",
-    "ch": "attitudefranco",
-    "artists": "Argile",
-    "title": "Anesthésie"
-  },
-  {
-    "id": "476b3943-7286-4e8a-19f5-14476e7c2c5d",
-    "ts": "2026-12-31T18:16:58.525Z",
-    "ch": "influencefranco",
-    "artists": "Stromae, Pomme",
-    "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "460bbcae-265e-8c78-c7ce-0ad2b769f580",
-    "ts": "2026-12-31T18:15:11.139Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "cc28d78a-b713-ff18-af58-411064d06f5a",
-    "ts": "2026-12-31T18:14:18.159Z",
-    "ch": "influencefranco",
-    "artists": "Blvker",
-    "title": "POUR LA VIE"
-  },
-  {
-    "id": "3b9539e0-9511-74f5-f17e-b2abec7cd20f",
-    "ts": "2026-12-31T18:12:34.399Z",
-    "ch": "attitudefranco",
-    "artists": "Saints Martyrs",
-    "title": "Enfants de choeur (feat. Margaret Tracteur)"
   }
 ]
