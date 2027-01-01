@@ -1,5 +1,26 @@
 [
   {
+    "id": "93aa8ef9-51ba-a6cc-1bc1-d0cee8f013bf",
+    "ts": "2027-01-01T14:13:22.866Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim Corcoran",
+    "title": "J'vais changer le monde (1994)"
+  },
+  {
+    "id": "b578b694-9d42-a534-a3c3-45ce103c1c7f",
+    "ts": "2027-01-01T14:12:47.230Z",
+    "ch": "influencefranco",
+    "artists": "Les Louanges",
+    "title": "Pitou"
+  },
+  {
+    "id": "6f8e16d9-2715-e47d-5611-a6d580914340",
+    "ts": "2027-01-01T14:11:34.659Z",
+    "ch": "attitudefranco",
+    "artists": "Éric Dion",
+    "title": "Le Ruisseau triste"
+  },
+  {
     "id": "5813abc0-2eb9-ebef-8d36-70b2592776ac",
     "ts": "2027-01-01T14:09:19.786Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Dumas",
     "title": "Mes Revolutions (2009)"
-  },
-  {
-    "id": "d406b9f1-9a88-7e3d-399a-d55fbf1ee256",
-    "ts": "2026-12-31T19:30:06.259Z",
-    "ch": "influencefranco",
-    "artists": "Soul of Zoo, Djely Tapa & Ra*faelle",
-    "title": "Crepusculia"
-  },
-  {
-    "id": "61611040-1ec4-2231-4e9c-c1319b029e41",
-    "ts": "2026-12-31T19:28:56.845Z",
-    "ch": "attitudefranco",
-    "artists": "Radiant Baby",
-    "title": "Une image en couleur"
-  },
-  {
-    "id": "e61b06e3-b1c5-954f-4571-e32f0f564ab3",
-    "ts": "2026-12-31T19:27:39.907Z",
-    "ch": "lestubesfranco",
-    "artists": "Amylie",
-    "title": "Les filles (2012)"
   }
 ]
