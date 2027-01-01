@@ -1,5 +1,26 @@
 [
   {
+    "id": "8ae516e1-5f65-1b04-20e6-d4f5ef567023",
+    "ts": "2027-01-01T08:43:22.714Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Toutes les femmes savent danser"
+  },
+  {
+    "id": "29ab2944-e729-fdfb-6260-bfb5a1cbcf29",
+    "ts": "2027-01-01T08:41:14.378Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Rita Mitsouko",
+    "title": "C'est comme ca (1986)"
+  },
+  {
+    "id": "4feab258-3a39-bba6-27af-94f452d56181",
+    "ts": "2027-01-01T08:40:44.877Z",
+    "ch": "attitudefranco",
+    "artists": "Les Freres A Ch'val",
+    "title": "Mon voisin (1997)"
+  },
+  {
     "id": "bf9370cf-9b11-99c8-7ca7-e00a0f5d415b",
     "ts": "2027-01-01T08:39:45.562Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Shreez, Salgrimo, Le Ice",
     "title": "Collimateur"
-  },
-  {
-    "id": "f2dc2ca4-e7f1-6038-5761-afe95d9209a0",
-    "ts": "2026-12-31T14:00:33.107Z",
-    "ch": "attitudefranco",
-    "artists": "Florence Blain Mbaye",
-    "title": "Valse"
-  },
-  {
-    "id": "399d1716-11f2-f6aa-1e04-3004bb1569ca",
-    "ts": "2026-12-31T13:58:38.033Z",
-    "ch": "lestubesfranco",
-    "artists": "Sally Folk",
-    "title": "On dira aux autres (2013)"
-  },
-  {
-    "id": "dbabcc21-ec87-b322-9ab6-f8849ca2a99d",
-    "ts": "2026-12-31T13:57:36.094Z",
-    "ch": "influencefranco",
-    "artists": "Granjeu & SeinsSucrer",
-    "title": "Plein d'amour (Part 5 Sailor Pluto)"
   }
 ]
