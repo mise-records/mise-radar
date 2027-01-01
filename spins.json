@@ -1,5 +1,26 @@
 [
   {
+    "id": "26f3525e-e644-1b1b-2fea-d0584ca8cb6f",
+    "ts": "2027-01-01T18:38:25.806Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "16452ba5-eac5-5cba-ae13-e48f1aba7ae7",
+    "ts": "2027-01-01T18:37:21.924Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "Recommence"
+  },
+  {
+    "id": "d0cec58f-ecf9-12e3-80d6-204a632bfafd",
+    "ts": "2027-01-01T18:36:32.858Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
     "id": "a5286fa1-b56c-a8a5-1217-d73c37a2bf9c",
     "ts": "2027-01-01T18:34:42.005Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Frannie Holder",
     "title": "Maman"
-  },
-  {
-    "id": "0bde2c36-03e6-56bb-b181-00f2a7d17217",
-    "ts": "2026-12-31T23:48:26.035Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Amalgame (1999)"
-  },
-  {
-    "id": "b9f85a5a-b8f6-3daf-bfc1-fcad66fbe225",
-    "ts": "2026-12-31T23:48:08.383Z",
-    "ch": "attitudefranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate"
-  },
-  {
-    "id": "406c0ea7-7b2e-bf26-aa7f-9589b83ac3ef",
-    "ts": "2026-12-31T23:46:08.473Z",
-    "ch": "influencefranco",
-    "artists": "Jerome 50",
-    "title": "Tokebakicitte"
   }
 ]
