@@ -1,5 +1,33 @@
 [
   {
+    "id": "dde82eec-3f08-c99a-f912-f79d76cf9a64",
+    "ts": "2027-01-01T06:42:47.106Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Lavoie",
+    "title": "Ils s'aiment (1984)"
+  },
+  {
+    "id": "a7de8135-6996-d897-2849-49e43d181789",
+    "ts": "2027-01-01T06:42:39.178Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "Hedoniste"
+  },
+  {
+    "id": "303fdf1d-9270-12ed-338a-9d2a3aa83274",
+    "ts": "2027-01-01T06:41:47.401Z",
+    "ch": "attitudefranco",
+    "artists": "Sam & The Terrible News",
+    "title": "Revolver (Version francaise)"
+  },
+  {
+    "id": "c42a2c84-22e2-dd8e-161a-11c6596fa361",
+    "ts": "2027-01-01T06:40:10.508Z",
+    "ch": "lestubesfranco",
+    "artists": "Emmanuelle",
+    "title": "Le monde a l'envers (1973)"
+  },
+  {
     "id": "d7a5fcae-222c-4721-c388-3eccbd6e6b79",
     "ts": "2027-01-01T06:38:08.208Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Francis Cabrel",
     "title": "Je t'aimais, je t'aime, je ... (1994)"
-  },
-  {
-    "id": "480124d0-a03f-0d7c-d597-0d202a5dc0c3",
-    "ts": "2026-12-31T11:55:37.180Z",
-    "ch": "influencefranco",
-    "artists": "Salimo",
-    "title": "Dans mon delire"
-  },
-  {
-    "id": "7646027c-4e91-69e0-44b2-47f51a325c73",
-    "ts": "2026-12-31T11:55:04.417Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "a32a67e4-9d5e-d0ed-cded-30739a6ba16a",
-    "ts": "2026-12-31T11:54:19.858Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
-  },
-  {
-    "id": "bce62c30-c4b1-a98e-5221-faf613ae3a66",
-    "ts": "2026-12-31T11:52:29.669Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
