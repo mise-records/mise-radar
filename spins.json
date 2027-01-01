@@ -1,5 +1,40 @@
 [
   {
+    "id": "2ace6166-fe0e-8954-fe48-fbe74e952397",
+    "ts": "2027-01-01T00:28:51.253Z",
+    "ch": "influencefranco",
+    "artists": "Fouki",
+    "title": "Oui toi"
+  },
+  {
+    "id": "74ce6d83-f3f0-106b-2812-a4ef875f4cc4",
+    "ts": "2027-01-01T00:28:38.379Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Ella, elle l'a (1987)"
+  },
+  {
+    "id": "05d218af-d4ed-550e-0e62-f81f983c990b",
+    "ts": "2027-01-01T00:27:53.160Z",
+    "ch": "attitudefranco",
+    "artists": "120e rue",
+    "title": "Derniere fois!"
+  },
+  {
+    "id": "e200e6b6-9fb4-d7e9-215c-71f4293fe5c9",
+    "ts": "2027-01-01T00:26:39.045Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Printemps"
+  },
+  {
+    "id": "823edaed-8055-4f76-ecaa-06e87c0833c8",
+    "ts": "2027-01-01T00:24:47.992Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "J'te cherche (1985)"
+  },
+  {
     "id": "2fb754ec-ee3d-12a3-4ef7-9923b762e0a0",
     "ts": "2027-01-01T00:23:54.068Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Les Louanges",
     "title": "Pitou"
-  },
-  {
-    "id": "75e67336-9a52-e400-ffb3-430dc95d2fdf",
-    "ts": "2026-12-31T05:35:37.185Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Ne fais pas ca (1999)"
-  },
-  {
-    "id": "ac1de792-5642-37a1-6f70-3134d003a119",
-    "ts": "2026-12-31T05:35:27.618Z",
-    "ch": "attitudefranco",
-    "artists": "Poulin",
-    "title": "Assez"
-  },
-  {
-    "id": "221a25cf-d4ca-c5c6-504a-2b04b6e5cc33",
-    "ts": "2026-12-31T05:33:59.655Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
-  },
-  {
-    "id": "dbf203d9-86dd-48f8-9331-c3700c3cb587",
-    "ts": "2026-12-31T05:33:02.351Z",
-    "ch": "attitudefranco",
-    "artists": "Chocolat",
-    "title": "Golden Age"
-  },
-  {
-    "id": "01d923d2-8c78-7c33-75b8-a77a7fd2f87c",
-    "ts": "2026-12-31T05:32:05.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
