@@ -1,5 +1,47 @@
 [
   {
+    "id": "3ab4d7ba-c50f-2f66-7333-53fbe7848771",
+    "ts": "2027-01-01T15:48:15.023Z",
+    "ch": "attitudefranco",
+    "artists": "Claudelle",
+    "title": "Secrets"
+  },
+  {
+    "id": "7b0d1897-4912-918e-9ad1-183b9b03425d",
+    "ts": "2027-01-01T15:47:14.555Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Juste une p'tite nuite (1993)"
+  },
+  {
+    "id": "fb3017db-4e16-c0f0-129f-43a7e9940e73",
+    "ts": "2027-01-01T15:47:03.088Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "c4ddd6b5-50a6-4cbc-05ab-46cd1fc23d23",
+    "ts": "2027-01-01T15:45:33.767Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Ariane Roy",
+    "title": "Champagne rubis"
+  },
+  {
+    "id": "5e33b3fd-c9ef-8baa-c62f-2d7853262110",
+    "ts": "2027-01-01T15:44:11.803Z",
+    "ch": "influencefranco",
+    "artists": "kinji00, lb66",
+    "title": "Révolution pas tranquille"
+  },
+  {
+    "id": "19924578-eb4e-609b-fb07-1ceef04cbd42",
+    "ts": "2027-01-01T15:44:03.601Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Brunet",
+    "title": "Aime-moi (2010)"
+  },
+  {
     "id": "c7a35041-581d-7cf5-5954-573e1a17ae59",
     "ts": "2027-01-01T15:42:32.541Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Huriel",
     "title": "Si on allait"
-  },
-  {
-    "id": "d97a2923-3d22-dbc2-c5be-e52bce9dc1b4",
-    "ts": "2026-12-31T21:06:18.996Z",
-    "ch": "lestubesfranco",
-    "artists": "Les soeurs Boulay",
-    "title": "Mappemonde"
-  },
-  {
-    "id": "7bd13f34-e8c6-427e-d459-7ad2e8c349bb",
-    "ts": "2026-12-31T21:05:19.327Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "be624222-5ef0-de6f-5b37-5bf7d927c413",
-    "ts": "2026-12-31T21:04:11.047Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallieres, Lili-Rose Vallieres",
-    "title": "Dessine-moi"
-  },
-  {
-    "id": "64c12602-c250-0b36-1672-ec0096b93105",
-    "ts": "2026-12-31T21:02:47.695Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "3697b468-ba44-bf5e-319d-2ed366510f10",
-    "ts": "2026-12-31T21:01:03.722Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Reste (1993)"
-  },
-  {
-    "id": "b4b91f60-06d7-adf9-6fd3-dce3a822cc7a",
-    "ts": "2026-12-31T21:00:44.474Z",
-    "ch": "attitudefranco",
-    "artists": "bombe",
-    "title": "côté jardin, côté cour"
   }
 ]
