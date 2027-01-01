@@ -1,5 +1,33 @@
 [
   {
+    "id": "aa7382c9-b474-a4fc-d786-86f589a760de",
+    "ts": "2027-01-01T10:27:47.891Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "Ayoye (1978)"
+  },
+  {
+    "id": "3afebad1-2ca7-0fc0-1f49-e0d11001e13c",
+    "ts": "2027-01-01T10:27:22.099Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "J't'aime comme un fou (1983)"
+  },
+  {
+    "id": "1c3f3347-ffb2-8b41-787a-d4e5292dbd96",
+    "ts": "2027-01-01T10:27:16.381Z",
+    "ch": "influencefranco",
+    "artists": "Thais",
+    "title": "Arrete de danser"
+  },
+  {
+    "id": "1118c16e-8605-99f1-87d9-3207f3bb0547",
+    "ts": "2027-01-01T10:25:20.803Z",
+    "ch": "attitudefranco",
+    "artists": "Katrine Sansregret",
+    "title": "Minable"
+  },
+  {
     "id": "965b7616-eabb-30a6-a7dd-cd1f5e7c23b8",
     "ts": "2027-01-01T10:24:22.311Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Peter Peter",
     "title": "Tergiverse"
-  },
-  {
-    "id": "fa9a7f25-42fe-4d52-58fc-10b322753203",
-    "ts": "2026-12-31T15:42:15.620Z",
-    "ch": "influencefranco",
-    "artists": "Koriass Fouki",
-    "title": "Benis"
-  },
-  {
-    "id": "bd164829-eb7d-2833-a16e-b060e6421b94",
-    "ts": "2026-12-31T15:41:43.981Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "On a Beau (1982)"
-  },
-  {
-    "id": "c77926db-e09c-6b79-1967-30ec462ce59b",
-    "ts": "2026-12-31T15:41:28.703Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "8233c5d5-e031-48e5-841b-5e4a54b1bab5",
-    "ts": "2026-12-31T15:39:45.101Z",
-    "ch": "influencefranco",
-    "artists": "Jay Scøtt",
-    "title": "Buzzé"
   }
 ]
