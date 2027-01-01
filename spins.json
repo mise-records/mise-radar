@@ -1,5 +1,40 @@
 [
   {
+    "id": "3f0c16b4-e49c-2658-3711-27bccc473dfe",
+    "ts": "2027-01-01T18:02:55.387Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "d0b37290-c364-1be8-0c3c-46da7b9cc2b1",
+    "ts": "2027-01-01T18:02:11.785Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Merci Ben!"
+  },
+  {
+    "id": "d91b960e-c991-cf28-69e1-20a6da10ac13",
+    "ts": "2027-01-01T18:01:32.280Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Juste pour voir le monde (1998)"
+  },
+  {
+    "id": "1236e96e-903e-abe0-0747-db140bf68854",
+    "ts": "2027-01-01T17:59:42.023Z",
+    "ch": "influencefranco",
+    "artists": "TeddyBear",
+    "title": "Chaussures Roses"
+  },
+  {
+    "id": "b1e550ef-7830-a2c8-084c-0958e3ffadde",
+    "ts": "2027-01-01T17:59:29.718Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Les lignes de ta main (ft. La Force)"
+  },
+  {
     "id": "a3dd780a-9b4b-d488-380c-5b477756e1d7",
     "ts": "2027-01-01T17:56:27.953Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stéphanie Boulay",
     "title": "Si je pleure c'est à cause de lui"
-  },
-  {
-    "id": "12045553-5531-8f8e-f715-7920ec1a48a4",
-    "ts": "2026-12-31T23:14:16.462Z",
-    "ch": "lestubesfranco",
-    "artists": "Corbeau",
-    "title": "Illegal (1982)"
-  },
-  {
-    "id": "cb0e9370-e230-4c5e-c2f8-ea96a533b2f2",
-    "ts": "2026-12-31T23:13:49.672Z",
-    "ch": "attitudefranco",
-    "artists": "Bibi Club",
-    "title": "Amaro"
-  },
-  {
-    "id": "f628fd96-5ba4-f39d-b9e1-a2c4b1182346",
-    "ts": "2026-12-31T23:12:58.173Z",
-    "ch": "influencefranco",
-    "artists": "CTR",
-    "title": "Santorini"
-  },
-  {
-    "id": "39ac67a5-33d1-b83d-2385-951bc8b1dbd5",
-    "ts": "2026-12-31T23:11:03.268Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Repartir a zero (1988)"
-  },
-  {
-    "id": "645a1407-ae74-7e8a-b1b5-514d228aea56",
-    "ts": "2026-12-31T23:10:23.026Z",
-    "ch": "influencefranco",
-    "artists": "Webster",
-    "title": "Qc History X"
   }
 ]
