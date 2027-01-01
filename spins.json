@@ -1,5 +1,40 @@
 [
   {
+    "id": "85ea5dd6-852a-76a4-bdda-53bbeaf47786",
+    "ts": "2027-01-01T10:34:30.074Z",
+    "ch": "lestubesfranco",
+    "artists": "Niagara",
+    "title": "Un million d'annees (1992)"
+  },
+  {
+    "id": "9197c7e9-3cac-ea78-543e-e8416e822a57",
+    "ts": "2027-01-01T10:33:55.560Z",
+    "ch": "attitudefranco",
+    "artists": "Gabriel Desjardins & Lou-Adriane Cassidy",
+    "title": "Vendredi"
+  },
+  {
+    "id": "e5a4bef2-29ba-0140-8073-d2c9b657881a",
+    "ts": "2027-01-01T10:33:07.601Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "F*ck You"
+  },
+  {
+    "id": "9b26e6b4-f706-c13d-e9d6-7f9f1280af24",
+    "ts": "2027-01-01T10:31:12.680Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "74ddac3e-2c36-44be-6f72-75c6738023e7",
+    "ts": "2027-01-01T10:30:14.966Z",
+    "ch": "influencefranco",
+    "artists": "Lamar",
+    "title": "Bag&Sell"
+  },
+  {
     "id": "aa7382c9-b474-a4fc-d786-86f589a760de",
     "ts": "2027-01-01T10:27:47.891Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Safia Nolin",
     "title": "Igloo (2015)"
-  },
-  {
-    "id": "b9dca1bd-d821-fe5f-407c-e66c86d57da8",
-    "ts": "2026-12-31T15:49:38.753Z",
-    "ch": "attitudefranco",
-    "artists": "SEB & JESS",
-    "title": "Attends pas le temps"
-  },
-  {
-    "id": "ff4d9644-2bbc-9f98-9828-0cb677de1aa3",
-    "ts": "2026-12-31T15:48:29.498Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Love Me Again"
-  },
-  {
-    "id": "f9832169-8b3f-d473-7b06-06413553860c",
-    "ts": "2026-12-31T15:46:10.300Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "cf53b68b-4f91-74e1-1872-99b0c7083a59",
-    "ts": "2026-12-31T15:45:49.642Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Zagata",
-    "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "fedb85d4-58b7-edc5-438c-8319e890dd1e",
-    "ts": "2026-12-31T15:45:24.144Z",
-    "ch": "attitudefranco",
-    "artists": "Peter Peter",
-    "title": "Tergiverse"
   }
 ]
