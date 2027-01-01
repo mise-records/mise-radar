@@ -1,5 +1,26 @@
 [
   {
+    "id": "1f61c727-23f3-536c-a73d-e05e2a227de9",
+    "ts": "2027-01-01T03:33:48.907Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Pour de l'argent"
+  },
+  {
+    "id": "a49c5eed-fd96-a2a3-7507-649c76c6391f",
+    "ts": "2027-01-01T03:33:07.688Z",
+    "ch": "attitudefranco",
+    "artists": "Wizaard",
+    "title": "Alfa Romeo"
+  },
+  {
+    "id": "620fda1d-014a-2f22-6cb6-1e73144dad97",
+    "ts": "2027-01-01T03:31:54.028Z",
+    "ch": "lestubesfranco",
+    "artists": "Lou-adriane Cassidy",
+    "title": "Dis-moi Dis-moi Dis-moi"
+  },
+  {
     "id": "25805aad-34fc-49be-fe59-03e8082ddf68",
     "ts": "2027-01-01T03:30:28.089Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "La Zarra",
     "title": "Evidemment"
-  },
-  {
-    "id": "723feb61-d2d8-dc66-2fe2-9fc3e7b89462",
-    "ts": "2026-12-31T08:40:28.853Z",
-    "ch": "lestubesfranco",
-    "artists": "Loud",
-    "title": "Toutes les femmes savent danser"
-  },
-  {
-    "id": "f8a7cc17-0e24-340c-87a0-baf7204f832e",
-    "ts": "2026-12-31T08:39:29.917Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "Prada"
-  },
-  {
-    "id": "943bf44b-4d94-939c-0359-3304372de3ed",
-    "ts": "2026-12-31T08:39:26.173Z",
-    "ch": "attitudefranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
   }
 ]
