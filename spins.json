@@ -1,5 +1,40 @@
 [
   {
+    "id": "e2cdcdc6-c165-086e-c105-6fef88315ea4",
+    "ts": "2027-01-01T22:08:26.844Z",
+    "ch": "lestubesfranco",
+    "artists": "FouKi feat. Jay Scott",
+    "title": "Copilote"
+  },
+  {
+    "id": "d0c92407-63be-8e9f-623e-8e8ccb8442e6",
+    "ts": "2027-01-01T22:08:03.298Z",
+    "ch": "influencefranco",
+    "artists": "Kishana",
+    "title": "Double jeu"
+  },
+  {
+    "id": "191c232e-0e3d-12d5-d497-9856a8bbeb93",
+    "ts": "2027-01-01T22:05:50.348Z",
+    "ch": "attitudefranco",
+    "artists": "Angine de Poitrine",
+    "title": "Fabienk"
+  },
+  {
+    "id": "418affcc-e13a-9c99-21f7-c84c41bf47fb",
+    "ts": "2027-01-01T22:05:11.061Z",
+    "ch": "lestubesfranco",
+    "artists": "Anik Jean",
+    "title": "Je suis partie (2005)"
+  },
+  {
+    "id": "5e9d4ce7-003b-94e5-2a71-3816b24a3deb",
+    "ts": "2027-01-01T22:04:34.921Z",
+    "ch": "influencefranco",
+    "artists": "Gabrielle DesTroismaisons",
+    "title": "Et Cetera (2000)"
+  },
+  {
     "id": "1bbc8199-c65d-4494-f3b5-aa17edaee9a1",
     "ts": "2027-01-01T22:01:43.170Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cunnila",
     "title": "Il ment"
-  },
-  {
-    "id": "14a1e2ee-aaec-7418-275b-5cbff64df0d6",
-    "ts": "2027-01-01T03:19:11.665Z",
-    "ch": "attitudefranco",
-    "artists": "Renzo Rivolta",
-    "title": "Caroline"
-  },
-  {
-    "id": "7c3d8d5c-5332-be2d-051b-4422c716bcc7",
-    "ts": "2027-01-01T03:19:11.609Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "6cbb2be8-7cf4-5f83-c3e0-3395ecb8b4ac",
-    "ts": "2027-01-01T03:16:36.279Z",
-    "ch": "attitudefranco",
-    "artists": "Baptiste Sartoria",
-    "title": "L'amour ose"
-  },
-  {
-    "id": "d9622259-f650-0ee2-14f6-ae78663fbbe4",
-    "ts": "2027-01-01T03:16:14.585Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Tellement J'Ai d'Amour Pour Toi"
-  },
-  {
-    "id": "94ef73a8-521f-5c16-2be1-a0ff0b494c3b",
-    "ts": "2027-01-01T03:15:50.532Z",
-    "ch": "influencefranco",
-    "artists": "Xavier Euphory",
-    "title": "Maison"
   }
 ]
