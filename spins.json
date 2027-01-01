@@ -1,5 +1,26 @@
 [
   {
+    "id": "572c6a67-20fc-00cb-0caf-4f6711ae4cef",
+    "ts": "2027-01-01T18:06:12.945Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "eb9a9d01-9f3f-9351-6c82-1d8477141451",
+    "ts": "2027-01-01T18:05:51.389Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "e4c83df7-24c4-0b36-9d4c-0b5820e12d64",
+    "ts": "2027-01-01T18:05:44.372Z",
+    "ch": "influencefranco",
+    "artists": "HarpeDiem",
+    "title": "Comme ça"
+  },
+  {
     "id": "3f0c16b4-e49c-2658-3711-27bccc473dfe",
     "ts": "2027-01-01T18:02:55.387Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Waahli",
     "title": "Sonje (feat. Kelly Krow)"
-  },
-  {
-    "id": "677d7bf3-032a-dac1-fc4d-d6aa8b31944c",
-    "ts": "2026-12-31T23:17:08.489Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "cb156982-33ba-81a7-f387-d7037397a49d",
-    "ts": "2026-12-31T23:16:30.638Z",
-    "ch": "attitudefranco",
-    "artists": "Bye Parula",
-    "title": "Quand vient le soir"
-  },
-  {
-    "id": "4748d6fb-dde4-e3ca-05dd-e8bfc0c85bc8",
-    "ts": "2026-12-31T23:16:06.107Z",
-    "ch": "influencefranco",
-    "artists": "Stéphanie Boulay",
-    "title": "Si je pleure c'est à cause de lui"
   }
 ]
