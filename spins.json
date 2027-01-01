@@ -1,5 +1,12 @@
 [
   {
+    "id": "8ba76e5c-1f1d-de34-39cc-812eb1e5b8bf",
+    "ts": "2027-01-01T00:41:33.753Z",
+    "ch": "attitudefranco",
+    "artists": "Élyse Robineault",
+    "title": "Emmène-moi"
+  },
+  {
     "id": "1544bac7-c9b0-a729-b0b9-fe4925ee1114",
     "ts": "2027-01-01T00:38:01.057Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francine Raymond",
     "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "1b8b706b-71e8-d9a7-8156-ae945fead61d",
-    "ts": "2026-12-31T05:45:48.476Z",
-    "ch": "influencefranco",
-    "artists": "Marieme",
-    "title": "Nouveau niveau (feat. Lost)"
   }
 ]
