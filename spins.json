@@ -1,5 +1,40 @@
 [
   {
+    "id": "60ae9a3c-e578-5351-a925-ca01b244dc1e",
+    "ts": "2027-01-01T15:29:00.428Z",
+    "ch": "influencefranco",
+    "artists": "Jodo Kast, L'Gros, DJ.Horg",
+    "title": "Hard"
+  },
+  {
+    "id": "6ccaaee6-5b2e-8b35-bf94-619dc34540ca",
+    "ts": "2027-01-01T15:28:03.633Z",
+    "ch": "attitudefranco",
+    "artists": "Thomas Fersen",
+    "title": "Au café de la paix (1995)"
+  },
+  {
+    "id": "e307c80c-5702-93f4-874b-75d967609757",
+    "ts": "2027-01-01T15:26:26.447Z",
+    "ch": "influencefranco",
+    "artists": "Gros Big",
+    "title": "Quebec Blues"
+  },
+  {
+    "id": "e713fe70-df49-8f23-4243-ac4dafa74798",
+    "ts": "2027-01-01T15:26:21.198Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Calvaire (1998)"
+  },
+  {
+    "id": "e1763425-fdf3-8828-99ef-a9a1f8b576a3",
+    "ts": "2027-01-01T15:24:30.910Z",
+    "ch": "attitudefranco",
+    "artists": "Maheja",
+    "title": "Je fais confiance au temps"
+  },
+  {
     "id": "6f2b2a7f-9be8-7dcd-bd12-9381a674fb69",
     "ts": "2027-01-01T15:23:52.204Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Vol a l'etalage"
-  },
-  {
-    "id": "eb3feb26-b1a8-4091-0d58-7bf9cae291a7",
-    "ts": "2026-12-31T20:45:30.942Z",
-    "ch": "influencefranco",
-    "artists": "Marieme & Souldia",
-    "title": "Bruler les ponts"
-  },
-  {
-    "id": "2669f81f-294b-3bba-98f9-19310188d58d",
-    "ts": "2026-12-31T20:44:22.952Z",
-    "ch": "lestubesfranco",
-    "artists": "Noir Silence",
-    "title": "On jase de toi (1995)"
-  },
-  {
-    "id": "66a83658-2f71-9e7d-3258-bda6953c30e1",
-    "ts": "2026-12-31T20:42:57.357Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, chérie",
-    "title": "Les avions"
-  },
-  {
-    "id": "b24fa96a-52df-cdcc-6db6-81f4fee1d10c",
-    "ts": "2026-12-31T20:42:23.593Z",
-    "ch": "influencefranco",
-    "artists": "Josiane",
-    "title": "Last In Line (2024)"
-  },
-  {
-    "id": "8a203de2-3483-2202-7a35-a5042aae628d",
-    "ts": "2026-12-31T20:40:14.108Z",
-    "ch": "lestubesfranco",
-    "artists": "Octobre",
-    "title": "Clandestins (1980)"
   }
 ]
