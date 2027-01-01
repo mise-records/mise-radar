@@ -1,5 +1,26 @@
 [
   {
+    "id": "58ac98f7-e8aa-a148-2700-9825b68872b2",
+    "ts": "2027-01-01T14:52:36.035Z",
+    "ch": "lestubesfranco",
+    "artists": "Luc De Larochelliere",
+    "title": "La Route Est Longue (1988)"
+  },
+  {
+    "id": "fb4470f3-d7af-5fa0-85e3-b0aa7fa22e39",
+    "ts": "2027-01-01T14:52:07.769Z",
+    "ch": "attitudefranco",
+    "artists": "Jonny Arsenault",
+    "title": "Combien combien combien de temps"
+  },
+  {
+    "id": "b9fd96ee-2eb9-1471-9dc7-536643d19b72",
+    "ts": "2027-01-01T14:51:57.284Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "Hiver"
+  },
+  {
     "id": "1c439cdc-9218-93e4-354e-1c95605150ea",
     "ts": "2027-01-01T14:48:38.521Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "benjamiin",
     "title": "peu importe où"
-  },
-  {
-    "id": "2ee29c66-7c88-9342-96ab-f4a659e369fa",
-    "ts": "2026-12-31T20:07:00.255Z",
-    "ch": "lestubesfranco",
-    "artists": "Emile Bilodeau",
-    "title": "Mauvais Temps"
-  },
-  {
-    "id": "837d4339-67b2-a664-6c23-39d07b782a3e",
-    "ts": "2026-12-31T20:06:14.961Z",
-    "ch": "attitudefranco",
-    "artists": "Adieu Narcisse",
-    "title": "Le monstre"
-  },
-  {
-    "id": "9492f91e-cfac-8e0f-ea3d-f5c4cc18c8cd",
-    "ts": "2026-12-31T20:04:27.766Z",
-    "ch": "influencefranco",
-    "artists": "Claudia Bouvette",
-    "title": "Solo Night (version francaise)"
   }
 ]
