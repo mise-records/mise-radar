@@ -1,5 +1,47 @@
 [
   {
+    "id": "3db4b5ae-88c6-ca41-7d87-e7c32201d4af",
+    "ts": "2027-01-01T15:38:24.571Z",
+    "ch": "attitudefranco",
+    "artists": "Florence Blain Mbaye",
+    "title": "Valse"
+  },
+  {
+    "id": "24dcca1b-afda-58ef-d631-8f5d9bc2e58f",
+    "ts": "2027-01-01T15:38:08.080Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "e25425cf-5755-97d8-e3df-4fde4ff94d05",
+    "ts": "2027-01-01T15:37:34.276Z",
+    "ch": "influencefranco",
+    "artists": "Georgette",
+    "title": "Hysteria"
+  },
+  {
+    "id": "2edc8ee7-91b9-5e20-179e-832070235785",
+    "ts": "2027-01-01T15:35:00.588Z",
+    "ch": "influencefranco",
+    "artists": "Thx4Crying, Yoa & Safia Nolin",
+    "title": "Bizarre"
+  },
+  {
+    "id": "c145c94c-b5e1-1a95-2e8e-e58211d202e0",
+    "ts": "2027-01-01T15:35:00.340Z",
+    "ch": "attitudefranco",
+    "artists": "Réal Giguère",
+    "title": "Gros jambon (1961)"
+  },
+  {
+    "id": "08ca866c-6b6c-e48b-c7c2-0b94e34e04fb",
+    "ts": "2027-01-01T15:34:15.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Kain",
+    "title": "Embarque ma belle (2005)"
+  },
+  {
     "id": "c4d9ee6a-51de-4da6-d234-74bc3f5a7703",
     "ts": "2027-01-01T15:32:26.111Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Mes Aieux",
     "title": "Degenerations (2005)"
-  },
-  {
-    "id": "2730eacf-9efe-8de2-4a29-2dae0f97415a",
-    "ts": "2026-12-31T20:55:57.599Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "38734d17-a070-64f7-48de-b089e17bf49c",
-    "ts": "2026-12-31T20:55:07.172Z",
-    "ch": "lestubesfranco",
-    "artists": "France D'amour",
-    "title": "Le bonheur te fait de l'oeil (2007)"
-  },
-  {
-    "id": "fbe10916-4e7a-3052-dfb2-392de6fd10ca",
-    "ts": "2026-12-31T20:53:09.416Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Aujourd'hui je dis bonjour a la vie (1974)"
-  },
-  {
-    "id": "23c2ef5e-d997-7b59-7e20-ad83d405246a",
-    "ts": "2026-12-31T20:51:47.999Z",
-    "ch": "influencefranco",
-    "artists": "IRDENS EXANTUS",
-    "title": "Fete"
-  },
-  {
-    "id": "c926ba38-f01f-b614-8209-2023058e433e",
-    "ts": "2026-12-31T20:51:20.008Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Mauvais caractere (1993)"
-  },
-  {
-    "id": "6d96d0a6-7052-f8ee-eb78-0437241d3bfe",
-    "ts": "2026-12-31T20:49:41.458Z",
-    "ch": "attitudefranco",
-    "artists": "Mahé",
-    "title": "Encore"
   }
 ]
