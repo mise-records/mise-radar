@@ -1,5 +1,40 @@
 [
   {
+    "id": "2fb754ec-ee3d-12a3-4ef7-9923b762e0a0",
+    "ts": "2027-01-01T00:23:54.068Z",
+    "ch": "influencefranco",
+    "artists": "Amel Bent x Benny Adam",
+    "title": "Lossa"
+  },
+  {
+    "id": "be2d3968-bd85-116a-6ac3-5c8291e6861e",
+    "ts": "2027-01-01T00:23:53.534Z",
+    "ch": "attitudefranco",
+    "artists": "Louve",
+    "title": "laplusbelle"
+  },
+  {
+    "id": "f9131085-1062-5672-075f-015694fcf5c3",
+    "ts": "2027-01-01T00:20:57.568Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "1ee22e56-ff7b-706f-eea3-56b31a5e9824",
+    "ts": "2027-01-01T00:20:55.023Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "39345b7a-aaa9-e7c3-77cf-aa54b5087a59",
+    "ts": "2027-01-01T00:20:08.600Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Le Shack à Hector (2000)"
+  },
+  {
     "id": "933b29c7-b77b-bb4a-9831-8825b110f8bf",
     "ts": "2027-01-01T00:18:06.108Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Sara Dufour",
     "title": "Chu mêlée"
-  },
-  {
-    "id": "aabc4fa5-16b6-21cc-78a7-624f364bd681",
-    "ts": "2026-12-31T05:31:27.098Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "010ac9eb-60ff-e113-1798-06e345ed3db7",
-    "ts": "2026-12-31T05:29:19.189Z",
-    "ch": "attitudefranco",
-    "artists": "Jérémi Mourand",
-    "title": "Triste époque formidable"
-  },
-  {
-    "id": "c1f1194f-b083-bc3f-5a38-a591213d1fb9",
-    "ts": "2026-12-31T05:28:52.571Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "ad3a73b3-0a88-f87c-03aa-72b181998431",
-    "ts": "2026-12-31T05:28:23.352Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "40fcfad4-2f35-9927-29b0-435985ac577b",
-    "ts": "2026-12-31T05:26:10.634Z",
-    "ch": "attitudefranco",
-    "artists": "Victime",
-    "title": "Fatigue"
   }
 ]
