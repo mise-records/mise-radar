@@ -1,5 +1,19 @@
 [
   {
+    "id": "c45101b8-3d95-46a8-967b-d561abb03056",
+    "ts": "2027-01-01T08:05:57.590Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Les etoiles filantes (2004)"
+  },
+  {
+    "id": "be3c9777-d5d6-3ce8-2745-0816b36aea51",
+    "ts": "2027-01-01T08:05:21.763Z",
+    "ch": "influencefranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Pourquoi faire aujourd'hui"
+  },
+  {
     "id": "d357bd84-b0c1-aacb-413e-cf86b5cedf09",
     "ts": "2027-01-01T08:02:55.194Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "Feel Good"
-  },
-  {
-    "id": "dfac58e4-7ab5-a7f4-67f9-2ec011f76108",
-    "ts": "2026-12-31T13:22:22.148Z",
-    "ch": "attitudefranco",
-    "artists": "DVTR",
-    "title": "Couleur peau (Your Next Token Asian Friend)"
-  },
-  {
-    "id": "4419e6ee-2dbc-36f8-1aff-c4a4d4d38fd8",
-    "ts": "2026-12-31T13:19:44.553Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
   }
 ]
