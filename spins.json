@@ -1,5 +1,26 @@
 [
   {
+    "id": "40f6d391-d936-e952-3d73-956b5b6ab7ea",
+    "ts": "2027-01-01T11:57:01.121Z",
+    "ch": "influencefranco",
+    "artists": "Caracol",
+    "title": "Vodka (ft. Eli Rose)"
+  },
+  {
+    "id": "53b441e4-b234-f570-b28d-44eb97bb255e",
+    "ts": "2027-01-01T11:56:41.843Z",
+    "ch": "attitudefranco",
+    "artists": "roman.",
+    "title": "dérange"
+  },
+  {
+    "id": "e6079a92-736a-5b54-268e-d8b76eec7723",
+    "ts": "2027-01-01T11:56:16.586Z",
+    "ch": "lestubesfranco",
+    "artists": "Fred Fortin",
+    "title": "Chaouin (2000)"
+  },
+  {
     "id": "4fd0107a-b3f0-be12-bee6-359e4433fdcb",
     "ts": "2027-01-01T11:53:53.726Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Véloce André",
     "title": "K.O."
-  },
-  {
-    "id": "95902efb-6454-faf9-2dd4-df66c78b7552",
-    "ts": "2026-12-31T17:15:38.401Z",
-    "ch": "influencefranco",
-    "artists": "Aya Nakamura",
-    "title": "Jolie Nana"
-  },
-  {
-    "id": "e23473fe-f626-53af-c5e1-330664f2f002",
-    "ts": "2026-12-31T17:13:24.012Z",
-    "ch": "attitudefranco",
-    "artists": "Lendemain de veille",
-    "title": "La game (Buddés)"
-  },
-  {
-    "id": "dc6e3bc0-1302-66ab-cd01-de38331c3ed7",
-    "ts": "2026-12-31T17:12:38.658Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
   }
 ]
