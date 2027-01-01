@@ -1,5 +1,26 @@
 [
   {
+    "id": "aeaf0559-036b-7620-107f-554b03e4c07e",
+    "ts": "2027-01-01T01:03:37.489Z",
+    "ch": "lestubesfranco",
+    "artists": "Coeur de Pirate",
+    "title": "Adieu (2011)"
+  },
+  {
+    "id": "521f790f-60ee-d147-74fa-508de2163240",
+    "ts": "2027-01-01T01:02:22.650Z",
+    "ch": "attitudefranco",
+    "artists": "Alexandrine Larson",
+    "title": "L'equinoxe"
+  },
+  {
+    "id": "a4b19f62-7ad9-70f4-1fa8-359273049cbc",
+    "ts": "2027-01-01T01:01:48.874Z",
+    "ch": "influencefranco",
+    "artists": "possibles",
+    "title": "accalmie"
+  },
+  {
     "id": "30e0e282-9bd9-b0d7-47d6-1cf0acd57584",
     "ts": "2027-01-01T00:59:52.144Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Colocs",
     "title": "La rue principale (1993)"
-  },
-  {
-    "id": "5da253d6-3cbb-3c43-d4eb-1e3506b486a3",
-    "ts": "2026-12-31T06:10:04.785Z",
-    "ch": "influencefranco",
-    "artists": "Täbi Yosha",
-    "title": "Red Flag [Version francaise]"
-  },
-  {
-    "id": "a2b134e0-aadc-2e9b-6806-f3d741cbc5fe",
-    "ts": "2026-12-31T06:08:17.102Z",
-    "ch": "attitudefranco",
-    "artists": "We Are Wolves",
-    "title": "Magique (2007)"
-  },
-  {
-    "id": "e089eb12-b0df-1e64-e19f-1242d5d268c0",
-    "ts": "2026-12-31T06:07:17.741Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Degenerations (2005)"
   }
 ]
