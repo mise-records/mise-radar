@@ -1,5 +1,33 @@
 [
   {
+    "id": "e623a7e3-4f4c-b55a-a466-fd144caec9ea",
+    "ts": "2027-01-01T09:23:49.124Z",
+    "ch": "attitudefranco",
+    "artists": "Vert Olive",
+    "title": "Rester la"
+  },
+  {
+    "id": "8ace6cf8-4166-83e8-b8f1-7ec085abd8be",
+    "ts": "2027-01-01T09:23:10.255Z",
+    "ch": "influencefranco",
+    "artists": "Ludovick Bourgeois",
+    "title": "Promets toujours"
+  },
+  {
+    "id": "5c67dcac-96de-96a8-7266-e744421a54af",
+    "ts": "2027-01-01T09:21:03.123Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "fa5813f2-0e92-905d-b449-6d425ab492a1",
+    "ts": "2027-01-01T09:21:00.857Z",
+    "ch": "attitudefranco",
+    "artists": "Reney Ray",
+    "title": "Go Crazy"
+  },
+  {
     "id": "2b900e0d-d314-2ee6-6a31-b07370bfc54c",
     "ts": "2027-01-01T09:19:25.213Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Simon Lachance & Emile Bourgeault",
     "title": "Astronaute (Deluxe)"
-  },
-  {
-    "id": "3f096bba-75ce-2515-14b8-a1535acecbcb",
-    "ts": "2026-12-31T14:40:29.019Z",
-    "ch": "influencefranco",
-    "artists": "Élage Diouf",
-    "title": "Tolouway"
-  },
-  {
-    "id": "0d8b018d-c42a-1ac6-d937-de55698ea23b",
-    "ts": "2026-12-31T14:39:11.046Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-Mai",
-    "title": "Comme avant (2009)"
-  },
-  {
-    "id": "d36ac913-75c4-ed2b-ee0a-6725913464d6",
-    "ts": "2026-12-31T14:38:08.281Z",
-    "ch": "attitudefranco",
-    "artists": "Sophie Grenier",
-    "title": "Fermer les yeux"
-  },
-  {
-    "id": "5bf75505-19ea-24fc-3bc0-325044505688",
-    "ts": "2026-12-31T14:36:56.636Z",
-    "ch": "influencefranco",
-    "artists": "Corneille & Vitaa",
-    "title": "Ensemble"
   }
 ]
