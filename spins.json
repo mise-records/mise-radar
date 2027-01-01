@@ -1,5 +1,26 @@
 [
   {
+    "id": "b0b21180-ab85-2cf4-9354-2d106a038a93",
+    "ts": "2027-01-01T01:22:45.129Z",
+    "ch": "influencefranco",
+    "artists": "Silo Black",
+    "title": "911"
+  },
+  {
+    "id": "3aeab794-2b75-3796-7bf9-b89c9f792e16",
+    "ts": "2027-01-01T01:21:14.895Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Chu un rocker (1977)"
+  },
+  {
+    "id": "d84079c2-be2e-3874-df97-bbd0dd0a5b31",
+    "ts": "2027-01-01T01:20:45.519Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuelle",
+    "title": "Et c'est pas fini (1973)"
+  },
+  {
     "id": "05d21d4f-17db-5eac-f51b-f09fcec09d71",
     "ts": "2027-01-01T01:20:16.010Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Le Belladone",
     "title": "Au nom de la Mère et de la Fille"
-  },
-  {
-    "id": "563405a3-d59d-c8fa-5ab0-b6cf148b044f",
-    "ts": "2026-12-31T06:28:50.115Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "Introspection"
-  },
-  {
-    "id": "b242c088-4c6a-56ee-33b7-2410d0b2e1cb",
-    "ts": "2026-12-31T06:26:49.557Z",
-    "ch": "attitudefranco",
-    "artists": "Rose Fargo",
-    "title": "Willy Wonka"
-  },
-  {
-    "id": "7a5010d9-b9d8-b0e3-2aff-dd7de0b63c08",
-    "ts": "2026-12-31T06:26:08.909Z",
-    "ch": "lestubesfranco",
-    "artists": "Caiman Fu",
-    "title": "Fou (2012)"
   }
 ]
