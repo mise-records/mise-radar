@@ -1,5 +1,47 @@
 [
   {
+    "id": "b5c37c7d-ab4d-69e3-2662-43be4fe4d161",
+    "ts": "2027-01-01T17:09:51.711Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Dubois",
+    "title": "Besoin pour vivre (1972)"
+  },
+  {
+    "id": "15a252d7-49e0-e8cc-864c-a6ee35d52508",
+    "ts": "2027-01-01T17:08:01.422Z",
+    "ch": "attitudefranco",
+    "artists": "Maelydee",
+    "title": "Sanzaru"
+  },
+  {
+    "id": "4da1e930-24ba-2592-d7a4-c2637f72a795",
+    "ts": "2027-01-01T17:07:31.806Z",
+    "ch": "influencefranco",
+    "artists": "Misteur Valaire feat. Karim Ouellet",
+    "title": "L'amour est un monstre (2014)"
+  },
+  {
+    "id": "f11699e8-38b5-164c-4013-db5161df5543",
+    "ts": "2027-01-01T17:06:09.360Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Te quitter (2001)"
+  },
+  {
+    "id": "e31b1181-94d7-36ea-102f-ccd5eae8b026",
+    "ts": "2027-01-01T17:05:54.343Z",
+    "ch": "attitudefranco",
+    "artists": "Cintho",
+    "title": "Aie Aie Aie"
+  },
+  {
+    "id": "1bf6cbb6-098d-5b32-21e5-280ce4ae0347",
+    "ts": "2027-01-01T17:04:28.450Z",
+    "ch": "influencefranco",
+    "artists": "Cartier Préféré",
+    "title": "Une seule fois"
+  },
+  {
     "id": "516883ad-591f-f7bc-09f2-ad55667d27e8",
     "ts": "2027-01-01T17:03:07.105Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Lary Kidd",
     "title": "Lucidite"
-  },
-  {
-    "id": "a73e4343-cb24-60b0-bda3-2b38fb2c3dac",
-    "ts": "2026-12-31T22:25:36.050Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Lady Marmalade (1975)"
-  },
-  {
-    "id": "f3f53906-3356-7037-ac8a-8b0e3eb42d21",
-    "ts": "2026-12-31T22:23:28.111Z",
-    "ch": "influencefranco",
-    "artists": "Theodora",
-    "title": "FASHION DESIGNA"
-  },
-  {
-    "id": "77c02cb6-b62b-d397-c806-be35dcfdcefd",
-    "ts": "2026-12-31T22:23:04.115Z",
-    "ch": "attitudefranco",
-    "artists": "Brigitte Jardin",
-    "title": "Dawson City"
-  },
-  {
-    "id": "6f00e172-2272-84d3-6921-8721c7d2955a",
-    "ts": "2026-12-31T22:22:10.677Z",
-    "ch": "lestubesfranco",
-    "artists": "Simple Plan",
-    "title": "Jet Lag (avec Marie-Mai) (2011)"
-  },
-  {
-    "id": "2ee15611-70fc-5e26-8926-5641fe9ded9e",
-    "ts": "2026-12-31T22:19:59.579Z",
-    "ch": "attitudefranco",
-    "artists": "Kinkead",
-    "title": "Atomic Suzie"
-  },
-  {
-    "id": "8b6bff73-1bc3-4f39-34ee-f4fb52adf0fd",
-    "ts": "2026-12-31T22:19:56.075Z",
-    "ch": "influencefranco",
-    "artists": "Darren Vaudreuil",
-    "title": "Mauvais garçon"
   }
 ]
