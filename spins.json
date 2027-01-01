@@ -1,5 +1,26 @@
 [
   {
+    "id": "a48663c9-1766-7aaf-3df1-3a17aca8e783",
+    "ts": "2027-01-01T08:34:02.651Z",
+    "ch": "influencefranco",
+    "artists": "Shreez, Tizzo & Le Ice",
+    "title": "Discontinué (feat. Peeda)"
+  },
+  {
+    "id": "b4007850-b1bc-a56a-2a5f-a97daa2cb7b7",
+    "ts": "2027-01-01T08:31:36.694Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "6cd627e1-d94e-27bc-9eed-c890355599c8",
+    "ts": "2027-01-01T08:30:47.537Z",
+    "ch": "influencefranco",
+    "artists": "La Monarque",
+    "title": "CABOT"
+  },
+  {
     "id": "40c4f45e-2eed-068a-f7db-27b326dd1f7f",
     "ts": "2027-01-01T08:28:48.747Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Fred Fortin",
     "title": "Led Zeppline"
-  },
-  {
-    "id": "91031f61-e080-3e79-c4a6-92331bc6d907",
-    "ts": "2026-12-31T13:49:26.564Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "e7e15959-8a9f-b562-9510-3f973592d1d4",
-    "ts": "2026-12-31T13:49:13.569Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
-  },
-  {
-    "id": "8e784ce4-030a-e492-1683-482807dc7822",
-    "ts": "2026-12-31T13:49:13.253Z",
-    "ch": "attitudefranco",
-    "artists": "Baie",
-    "title": "Awaille"
   }
 ]
