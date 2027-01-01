@@ -1,5 +1,40 @@
 [
   {
+    "id": "ac69701a-a2ce-1695-0400-bc7fee40a148",
+    "ts": "2027-01-01T02:43:07.060Z",
+    "ch": "influencefranco",
+    "artists": "Chloe Doyon, Mc Grizz",
+    "title": "Pouvoir magique"
+  },
+  {
+    "id": "2292d58b-2cf9-bc3b-de4b-be8950a49153",
+    "ts": "2027-01-01T02:42:07.122Z",
+    "ch": "lestubesfranco",
+    "artists": "Charlotte Cardin",
+    "title": "Feel Good"
+  },
+  {
+    "id": "66e7ba82-7cbc-644d-0bec-d13faa27f0c1",
+    "ts": "2027-01-01T02:41:44.510Z",
+    "ch": "attitudefranco",
+    "artists": "Phéromones",
+    "title": "Moi et moi"
+  },
+  {
+    "id": "f93fe5f2-5363-6c4f-69f5-4157b9313d73",
+    "ts": "2027-01-01T02:40:10.670Z",
+    "ch": "influencefranco",
+    "artists": "Christa Maria",
+    "title": "Le Cri"
+  },
+  {
+    "id": "d2f71854-fc93-6c38-f8c3-f4693feae7c6",
+    "ts": "2027-01-01T02:39:12.987Z",
+    "ch": "attitudefranco",
+    "artists": "Vulgaires Machins",
+    "title": "Puits sans fond (2006)"
+  },
+  {
     "id": "aa40f50a-dea9-4fc6-6264-90bc8d5557ee",
     "ts": "2027-01-01T02:37:14.165Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eadse",
     "title": "Le corbeau"
-  },
-  {
-    "id": "607d697c-eb88-c0c4-c633-0fbc5d32bda3",
-    "ts": "2026-12-31T07:51:35.889Z",
-    "ch": "attitudefranco",
-    "artists": "Suzie Mc Lelove",
-    "title": "Mon Big Bang"
-  },
-  {
-    "id": "cecee783-5a4a-aa63-f970-30678afc5485",
-    "ts": "2026-12-31T07:48:14.942Z",
-    "ch": "influencefranco",
-    "artists": "Gustafson",
-    "title": "Full Sentimental"
-  },
-  {
-    "id": "4a571aae-a239-4831-f388-5e621e9f445e",
-    "ts": "2026-12-31T07:48:06.060Z",
-    "ch": "lestubesfranco",
-    "artists": "Okoume",
-    "title": "Irresponsable (2000)"
-  },
-  {
-    "id": "a1123d51-fb93-ca52-ec79-2f27e28b4e31",
-    "ts": "2026-12-31T07:46:11.216Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "God is an American (1970)"
-  },
-  {
-    "id": "c7138a9d-7f00-ddc2-cb1e-731f42287aac",
-    "ts": "2026-12-31T07:45:23.486Z",
-    "ch": "influencefranco",
-    "artists": "France D'Amour",
-    "title": "Bla bla bla"
   }
 ]
