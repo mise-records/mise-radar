@@ -1,5 +1,26 @@
 [
   {
+    "id": "aa40f50a-dea9-4fc6-6264-90bc8d5557ee",
+    "ts": "2027-01-01T02:37:14.165Z",
+    "ch": "lestubesfranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "8102bd30-4ef3-f3e1-d63d-a5225a0cb37b",
+    "ts": "2027-01-01T02:37:03.831Z",
+    "ch": "influencefranco",
+    "artists": "Lisa Leblanc",
+    "title": "Dans l'jus"
+  },
+  {
+    "id": "28c6857b-1ed2-3efe-a4ca-65caeee97d00",
+    "ts": "2027-01-01T02:36:38.319Z",
+    "ch": "attitudefranco",
+    "artists": "Encore Malade",
+    "title": "Claudia"
+  },
+  {
     "id": "da79714f-de21-b119-a1c6-2e54ec6af161",
     "ts": "2027-01-01T02:34:17.939Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "France D'Amour",
     "title": "Bla bla bla"
-  },
-  {
-    "id": "9e77adf3-469c-bea0-0a67-55e5d57a609d",
-    "ts": "2026-12-31T07:44:23.767Z",
-    "ch": "lestubesfranco",
-    "artists": "Marie-chantal Toupin",
-    "title": "Comment j'pourrais te l'dire (2000)"
-  },
-  {
-    "id": "65389118-8e78-b9e6-fa51-fc03aac3e3b3",
-    "ts": "2026-12-31T07:43:17.821Z",
-    "ch": "attitudefranco",
-    "artists": "Zaz",
-    "title": "Mon sourire"
-  },
-  {
-    "id": "6a5f7cfb-478d-c5cd-6596-c24e43e0f8bf",
-    "ts": "2026-12-31T07:42:19.902Z",
-    "ch": "influencefranco",
-    "artists": "Corneille, Aya Nakamura, Trinix",
-    "title": "Avec classe"
   }
 ]
