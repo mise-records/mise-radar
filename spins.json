@@ -1,5 +1,40 @@
 [
   {
+    "id": "cdc8d51c-15fb-1657-03cf-c8572a04d0d2",
+    "ts": "2027-01-01T06:52:18.441Z",
+    "ch": "influencefranco",
+    "artists": "France D'Amour",
+    "title": "No Pain, No Game (feat. Souldia)"
+  },
+  {
+    "id": "61c912db-b8a9-1330-f6bf-9186889b599e",
+    "ts": "2027-01-01T06:52:03.970Z",
+    "ch": "attitudefranco",
+    "artists": "Anguilles",
+    "title": "Selfy pour l'algorithme"
+  },
+  {
+    "id": "c670597b-62f2-1746-dd32-17408e09d62e",
+    "ts": "2027-01-01T06:50:47.347Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Formidable (2013)"
+  },
+  {
+    "id": "16773387-1d9a-1579-1686-2b796456faa5",
+    "ts": "2027-01-01T06:49:48.061Z",
+    "ch": "attitudefranco",
+    "artists": "Kamakazi",
+    "title": "Pars mon engin (2008)"
+  },
+  {
+    "id": "e66090dc-b59d-462b-5fa7-55ba61205c43",
+    "ts": "2027-01-01T06:49:40.644Z",
+    "ch": "influencefranco",
+    "artists": "Claudelle",
+    "title": "Perle"
+  },
+  {
     "id": "2006f73b-5d83-3fa9-5d06-e1e94cdcd552",
     "ts": "2027-01-01T06:47:39.423Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "754f7ebf-25e0-dcab-591c-748c5c484aa1",
-    "ts": "2026-12-31T12:08:05.678Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
-  },
-  {
-    "id": "35576a24-6cfc-3378-ebc6-a8be63f6c8f6",
-    "ts": "2026-12-31T12:07:37.993Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "17b418ae-6540-9ce5-7469-53187a1e2433",
-    "ts": "2026-12-31T12:06:02.781Z",
-    "ch": "attitudefranco",
-    "artists": "TALK, Claudia Bouvette",
-    "title": "Boomerang (version francaise)"
-  },
-  {
-    "id": "8675bbec-b474-de53-32e3-dfc243ca8e26",
-    "ts": "2026-12-31T12:04:19.060Z",
-    "ch": "influencefranco",
-    "artists": "Jules & Naomi",
-    "title": "Karma"
-  },
-  {
-    "id": "75a0dce6-a796-1489-ed9d-ad1d504c202a",
-    "ts": "2026-12-31T12:03:11.647Z",
-    "ch": "lestubesfranco",
-    "artists": "Mylène Farmer",
-    "title": "Desenchantee (1991)"
   }
 ]
