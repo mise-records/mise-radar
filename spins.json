@@ -1,5 +1,26 @@
 [
   {
+    "id": "b0b15984-ca61-4751-5b03-4ae247929b47",
+    "ts": "2027-01-01T16:32:18.791Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "6cbfa113-7377-10e0-f99d-26fb8418a615",
+    "ts": "2027-01-01T16:31:45.158Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "On va s'aimer (1984)"
+  },
+  {
+    "id": "c8f967e1-64c4-f51b-0187-7b5523da0fcb",
+    "ts": "2027-01-01T16:31:17.622Z",
+    "ch": "attitudefranco",
+    "artists": "Harmonium",
+    "title": "Dixie (1975)"
+  },
+  {
     "id": "eda8ddfc-97b1-be33-8d1f-d604328ff07a",
     "ts": "2027-01-01T16:29:01.957Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Françoise Hardy",
     "title": "Je suis d'accord - Stereo Mix (1962)"
-  },
-  {
-    "id": "f4518923-6698-9706-b336-5ff816d40793",
-    "ts": "2026-12-31T21:50:43.495Z",
-    "ch": "influencefranco",
-    "artists": "Chade Losane",
-    "title": "Respirer"
-  },
-  {
-    "id": "65ac9aa0-e82a-b61c-9947-818ee3494e7f",
-    "ts": "2026-12-31T21:48:46.279Z",
-    "ch": "lestubesfranco",
-    "artists": "Fabienne Thibeault",
-    "title": "Les uns contre les autres (1978)"
-  },
-  {
-    "id": "240c4432-f3ec-b8ce-d2af-6a37dd919205",
-    "ts": "2026-12-31T21:47:58.839Z",
-    "ch": "influencefranco",
-    "artists": "Clodelle",
-    "title": "Loin de moi"
   }
 ]
