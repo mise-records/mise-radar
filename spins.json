@@ -1,5 +1,33 @@
 [
   {
+    "id": "5afbf0d2-846e-362e-7f24-3f46df017bc9",
+    "ts": "2027-01-01T07:23:41.017Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Paris - Montreal (2004)"
+  },
+  {
+    "id": "a5c9ef83-eb12-4797-3d15-77bf948ba608",
+    "ts": "2027-01-01T07:23:32.257Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "3960235f-14c8-75a9-b2af-342e273ad310",
+    "ts": "2027-01-01T07:21:34.164Z",
+    "ch": "influencefranco",
+    "artists": "Emmanuelle Querry",
+    "title": "Quatre coins"
+  },
+  {
+    "id": "01177fb6-a278-200e-a887-784092401e27",
+    "ts": "2027-01-01T07:20:08.234Z",
+    "ch": "attitudefranco",
+    "artists": "LeGlobe",
+    "title": "L'age du Bronze"
+  },
+  {
     "id": "25532e99-bada-76c1-fb39-7c9cc37b83dd",
     "ts": "2027-01-01T07:19:34.127Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali",
     "title": "T'as Capté ? (feat. Shreez)"
-  },
-  {
-    "id": "bf146414-290b-e36d-903e-b4486335b339",
-    "ts": "2026-12-31T12:38:15.416Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "3256a69a-6f22-5745-30a4-8d1d5e8f72f8",
-    "ts": "2026-12-31T12:36:47.664Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Saison"
-  },
-  {
-    "id": "aba52990-6f9b-817f-362f-93f055e1e96f",
-    "ts": "2026-12-31T12:35:49.726Z",
-    "ch": "attitudefranco",
-    "artists": "Les Trois Accords",
-    "title": "Saskatchewan (2004)"
-  },
-  {
-    "id": "1c27c98b-6c1f-4a43-3282-531e981062e4",
-    "ts": "2026-12-31T12:35:11.220Z",
-    "ch": "lestubesfranco",
-    "artists": "Salebarbes",
-    "title": "Good Lord"
   }
 ]
