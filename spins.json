@@ -1,5 +1,26 @@
 [
   {
+    "id": "0580bae1-0a2b-8270-9935-ee26ded1bbe5",
+    "ts": "2027-01-01T20:57:53.540Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "Le blues d'la metropole (ed. remixee) [1975]"
+  },
+  {
+    "id": "e08c9a95-b3a4-c0d5-fcb7-3ef3a1cdd18b",
+    "ts": "2027-01-01T20:56:50.377Z",
+    "ch": "attitudefranco",
+    "artists": "Willie Nab",
+    "title": "Ma Minat"
+  },
+  {
+    "id": "650aa501-90f9-50f8-6ada-5cba1e0db08f",
+    "ts": "2027-01-01T20:56:46.536Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
     "id": "f87c44ee-4ebb-cf75-0041-a515634e3bbe",
     "ts": "2027-01-01T20:54:21.189Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Clodelle",
     "title": "Poor Baby"
-  },
-  {
-    "id": "a2d40aee-bb61-5f21-8e26-c5b7dcbbef14",
-    "ts": "2027-01-01T02:11:58.768Z",
-    "ch": "attitudefranco",
-    "artists": "BAAB",
-    "title": "Cherche-moi"
-  },
-  {
-    "id": "39b042fd-b887-764f-cbb0-f3ee86a00f2f",
-    "ts": "2027-01-01T02:10:34.653Z",
-    "ch": "influencefranco",
-    "artists": "Towo",
-    "title": "Fais-moi Confiance"
-  },
-  {
-    "id": "7c1750f2-80b6-44cc-90cf-04ff99f76316",
-    "ts": "2027-01-01T02:09:20.171Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "Hors du temps"
   }
 ]
