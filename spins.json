@@ -1,5 +1,33 @@
 [
   {
+    "id": "bbf5ec08-3621-b0a1-063b-25892fa64111",
+    "ts": "2027-01-01T16:37:05.495Z",
+    "ch": "attitudefranco",
+    "artists": "Damien Robitaille",
+    "title": "Limousine"
+  },
+  {
+    "id": "0d399a90-21b0-7da3-1a1a-77d2b5bef204",
+    "ts": "2027-01-01T16:35:57.004Z",
+    "ch": "influencefranco",
+    "artists": "Claude Begin, Lysandre Nadeau",
+    "title": "Qu'est-ce qu'on attend"
+  },
+  {
+    "id": "73c82346-6b46-ae7a-b6a8-f6096d5ee439",
+    "ts": "2027-01-01T16:35:03.002Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
+    "id": "1a18b1c8-53c7-e79e-a290-d4b9fe21480f",
+    "ts": "2027-01-01T16:34:41.196Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
     "id": "b0b15984-ca61-4751-5b03-4ae247929b47",
     "ts": "2027-01-01T16:32:18.791Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laviolette",
     "title": "Duel"
-  },
-  {
-    "id": "9cc1200e-39da-e7ac-8dc5-f5f2153645d1",
-    "ts": "2026-12-31T21:53:33.790Z",
-    "ch": "influencefranco",
-    "artists": "Cherry Lena",
-    "title": "VIE TRISTE"
-  },
-  {
-    "id": "b8e42c59-5987-9ff2-e1d2-f40ff1f0b8d0",
-    "ts": "2026-12-31T21:53:04.348Z",
-    "ch": "attitudefranco",
-    "artists": "avec Laviolette",
-    "title": "@siriusxmfranco"
-  },
-  {
-    "id": "99e25512-6e04-ef0d-5fb7-fb8deb492bb9",
-    "ts": "2026-12-31T21:51:55.684Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "e5da374c-df82-8fac-59ea-3f8e2fca351a",
-    "ts": "2026-12-31T21:51:04.987Z",
-    "ch": "attitudefranco",
-    "artists": "Françoise Hardy",
-    "title": "Je suis d'accord - Stereo Mix (1962)"
   }
 ]
