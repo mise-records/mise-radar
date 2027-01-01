@@ -1,5 +1,33 @@
 [
   {
+    "id": "6b4bf6e8-d3b1-e102-5c79-b44436cdf3db",
+    "ts": "2027-01-01T17:13:41.094Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "f8cbe2e6-662c-07bd-c821-7c6789b7006f",
+    "ts": "2027-01-01T17:12:50.368Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Lendemain"
+  },
+  {
+    "id": "f368c189-4e6d-3bed-8748-a6f611171c76",
+    "ts": "2027-01-01T17:11:07.316Z",
+    "ch": "attitudefranco",
+    "artists": "Ivan Boivin-Flamand",
+    "title": "Icinikasowin"
+  },
+  {
+    "id": "89ccd827-2ab0-8620-6ec1-9eb0e01f53b6",
+    "ts": "2027-01-01T17:10:20.091Z",
+    "ch": "influencefranco",
+    "artists": "Roselle",
+    "title": "Regardez-moi"
+  },
+  {
     "id": "b5c37c7d-ab4d-69e3-2662-43be4fe4d161",
     "ts": "2027-01-01T17:09:51.711Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Laurence-anne",
     "title": "Polymorphe"
-  },
-  {
-    "id": "792a51b3-7d57-2792-b67c-deb8ebdb559d",
-    "ts": "2026-12-31T22:29:08.238Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "A moitie vide"
-  },
-  {
-    "id": "2edea436-836d-81a0-6831-fa478708f6bf",
-    "ts": "2026-12-31T22:28:44.564Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
-  },
-  {
-    "id": "84006e99-3362-05b4-7da4-76d5acbd08d1",
-    "ts": "2026-12-31T22:26:44.712Z",
-    "ch": "attitudefranco",
-    "artists": "Les Louanges",
-    "title": "Bonne chance"
-  },
-  {
-    "id": "f35582f0-220f-12b7-e7b7-5364e6ba664f",
-    "ts": "2026-12-31T22:26:28.311Z",
-    "ch": "influencefranco",
-    "artists": "Lary Kidd",
-    "title": "Lucidite"
   }
 ]
