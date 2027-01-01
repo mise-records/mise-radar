@@ -1,5 +1,26 @@
 [
   {
+    "id": "60741c4c-a324-2301-5624-445408d9455e",
+    "ts": "2027-01-01T23:07:38.627Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Je reviendrai a Montreal (1976)"
+  },
+  {
+    "id": "196f682a-ed81-0fbb-e66a-17b7f8396df1",
+    "ts": "2027-01-01T23:06:59.444Z",
+    "ch": "influencefranco",
+    "artists": "Georgio & Coeur de Pirate",
+    "title": "Concept flou"
+  },
+  {
+    "id": "f7aa60a2-131b-4c25-372b-4844ac0076aa",
+    "ts": "2027-01-01T23:04:55.179Z",
+    "ch": "lestubesfranco",
+    "artists": "Emile Bilodeau",
+    "title": "Mauvais Temps"
+  },
+  {
     "id": "7423397c-74c8-123d-d86b-2482fb5563af",
     "ts": "2027-01-01T23:03:11.114Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Cannelle",
     "title": "Sunshine"
-  },
-  {
-    "id": "2f6d2b7c-e55a-c907-1060-c820a0e1edfd",
-    "ts": "2027-01-01T04:18:16.839Z",
-    "ch": "influencefranco",
-    "artists": "Colossale",
-    "title": "Seul dans le bois"
-  },
-  {
-    "id": "3782fc5b-b80a-b259-a150-b278adc2a5af",
-    "ts": "2027-01-01T04:16:19.661Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "0b970e5b-9c32-36fb-d04a-e6363164cfe3",
-    "ts": "2027-01-01T04:15:30.730Z",
-    "ch": "attitudefranco",
-    "artists": "Jay Essiambre",
-    "title": "Tout ce que tu fais c'est de la musique"
   }
 ]
