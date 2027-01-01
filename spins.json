@@ -1,5 +1,33 @@
 [
   {
+    "id": "ab70fe3d-8374-512a-8ae1-d6c0e5c24e4e",
+    "ts": "2027-01-01T07:13:15.387Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Cantalou"
+  },
+  {
+    "id": "41805c80-6a1d-42ce-96d5-3945d5bb6d30",
+    "ts": "2027-01-01T07:12:24.940Z",
+    "ch": "influencefranco",
+    "artists": "Gabriella Olivo",
+    "title": "Cruise Control"
+  },
+  {
+    "id": "6e14b5ec-caae-c985-ab58-2cdafa389795",
+    "ts": "2027-01-01T07:12:01.833Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Deux par deux rassemblés (2006)"
+  },
+  {
+    "id": "d52b1f77-226a-1ece-1e94-93eebae8493e",
+    "ts": "2027-01-01T07:10:03.362Z",
+    "ch": "influencefranco",
+    "artists": "Sarahmee",
+    "title": "RATATA"
+  },
+  {
     "id": "f9482eae-4d7e-4fa5-3a25-986ff619a3af",
     "ts": "2027-01-01T07:09:09.806Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Charlotte Cardin",
     "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "8eb301a9-9192-f094-1990-d397d9812b84",
-    "ts": "2026-12-31T12:27:03.359Z",
-    "ch": "attitudefranco",
-    "artists": "Les Rita Mitsouko",
-    "title": "Marcia Baila (1985)"
-  },
-  {
-    "id": "1e9edcd7-f715-3c1f-5512-8de8c82c0a69",
-    "ts": "2026-12-31T12:26:54.816Z",
-    "ch": "influencefranco",
-    "artists": "Fouki",
-    "title": "80s"
-  },
-  {
-    "id": "b4c2ccef-d75b-27bd-24af-7ce4c2787ae1",
-    "ts": "2026-12-31T12:26:13.949Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim & Bertrand",
-    "title": "J'ai la tete en gigue (1977)"
-  },
-  {
-    "id": "d90008be-0dc5-05c1-ee96-4d71d11a48df",
-    "ts": "2026-12-31T12:24:10.289Z",
-    "ch": "attitudefranco",
-    "artists": "Kaëlla",
-    "title": "TON OMBRE"
   }
 ]
