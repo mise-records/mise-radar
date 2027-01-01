@@ -1,5 +1,47 @@
 [
   {
+    "id": "b7d00697-e44f-d019-affb-ec29ddbd82be",
+    "ts": "2027-01-01T20:44:53.195Z",
+    "ch": "attitudefranco",
+    "artists": "Limonade",
+    "title": "Polyrythmo"
+  },
+  {
+    "id": "90ed4873-54ad-0990-6dc7-4389239ebc19",
+    "ts": "2027-01-01T20:44:14.188Z",
+    "ch": "influencefranco",
+    "artists": "Mike Demero & Zagata",
+    "title": "Take Me Away (My Love) (v.f.)"
+  },
+  {
+    "id": "2121be25-94f5-a5c4-19f4-5d531964685a",
+    "ts": "2027-01-01T20:42:35.504Z",
+    "ch": "lestubesfranco",
+    "artists": "Stromae",
+    "title": "Papaoutai (2013)"
+  },
+  {
+    "id": "cd8b2dad-94de-18ab-deb6-3aa2cf132ae7",
+    "ts": "2027-01-01T20:41:49.981Z",
+    "ch": "influencefranco",
+    "artists": "Aya Nakamura",
+    "title": "Jolie Nana"
+  },
+  {
+    "id": "16960790-362c-3080-e865-a1e02550b59b",
+    "ts": "2027-01-01T20:40:37.277Z",
+    "ch": "attitudefranco",
+    "artists": "France D'Amour",
+    "title": "Animal (1992)"
+  },
+  {
+    "id": "56f18ed9-7280-f6e5-dc6e-6c74265345c7",
+    "ts": "2027-01-01T20:40:23.044Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Hold Me Close"
+  },
+  {
     "id": "9dc9d94b-7bc8-a2e1-f5f2-002a435653d8",
     "ts": "2027-01-01T20:39:04.424Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Qualite Motel",
     "title": "C'est personnel (avec J. Hunt)"
-  },
-  {
-    "id": "ea7a5b70-250b-efd4-f817-a94b9b63e84f",
-    "ts": "2027-01-01T01:57:39.007Z",
-    "ch": "lestubesfranco",
-    "artists": "Mara Tremblay",
-    "title": "Le bateau (1999)"
-  },
-  {
-    "id": "a2809065-9b5c-aac1-4c58-7e584d942cc4",
-    "ts": "2027-01-01T01:55:38.529Z",
-    "ch": "attitudefranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "344fde3d-6965-d60b-4c2f-47d401501189",
-    "ts": "2027-01-01T01:54:41.599Z",
-    "ch": "influencefranco",
-    "artists": "Marilyne Leonard",
-    "title": "Quand tu parles"
-  },
-  {
-    "id": "b790852a-839c-75fb-5f9b-d786ccf9c7f0",
-    "ts": "2027-01-01T01:54:15.744Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
-  },
-  {
-    "id": "b2b8f1e5-ba4f-39e7-18da-4de985ec396b",
-    "ts": "2027-01-01T01:52:40.722Z",
-    "ch": "influencefranco",
-    "artists": "Sam Bay",
-    "title": "Dans ma tête"
-  },
-  {
-    "id": "3eb230a7-84d1-3c15-00f4-282b6a436c72",
-    "ts": "2027-01-01T01:52:38.073Z",
-    "ch": "attitudefranco",
-    "artists": "Mara Tremblay",
-    "title": "Tu m'intimides (2009)"
   }
 ]
