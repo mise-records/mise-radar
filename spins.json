@@ -1,5 +1,40 @@
 [
   {
+    "id": "827fbc0f-9517-b2ad-a675-af4379dd289e",
+    "ts": "2027-01-01T06:09:04.658Z",
+    "ch": "influencefranco",
+    "artists": "Miro Chino, Enomis",
+    "title": "La pluie et le beau temps"
+  },
+  {
+    "id": "d59a7656-f95c-8591-a544-e1b7e0b28343",
+    "ts": "2027-01-01T06:09:01.133Z",
+    "ch": "attitudefranco",
+    "artists": "Thrash La Reine",
+    "title": "Derrière Le Masque"
+  },
+  {
+    "id": "f11301e7-c1f6-0aa8-4530-30e62fe372b0",
+    "ts": "2027-01-01T06:08:36.622Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Ordinaire (1970)"
+  },
+  {
+    "id": "2a4a5971-53fc-640e-065f-c278e346c97e",
+    "ts": "2027-01-01T06:06:31.939Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
+    "id": "4a3a95e4-a55b-d1c8-c976-3a5aefd36c1d",
+    "ts": "2027-01-01T06:05:37.890Z",
+    "ch": "attitudefranco",
+    "artists": "Corbeau",
+    "title": "'tit Verrat (1985)"
+  },
+  {
     "id": "13709e2c-751a-a676-7090-291f0ed97e5a",
     "ts": "2027-01-01T06:04:30.923Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Kain",
     "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "0e14e14c-60d4-4028-5f75-72d9c3d0e49b",
-    "ts": "2026-12-31T11:22:52.850Z",
-    "ch": "attitudefranco",
-    "artists": "La Fonte",
-    "title": "Laissez-moi dormir"
-  },
-  {
-    "id": "c828e8b8-c699-f682-2b62-57cd6497a311",
-    "ts": "2026-12-31T11:21:25.088Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Juster",
-    "title": "Vive les roses (1974)"
-  },
-  {
-    "id": "c5e0c183-42ca-5384-5ddf-b2a39d7207d5",
-    "ts": "2026-12-31T11:20:42.438Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
-  },
-  {
-    "id": "4ae80843-1346-1f1b-9da4-1b3e26d4e9c0",
-    "ts": "2026-12-31T11:20:05.828Z",
-    "ch": "attitudefranco",
-    "artists": "Melanie Venditti",
-    "title": "On se demande"
-  },
-  {
-    "id": "85681995-5494-f09f-274e-175aff76616c",
-    "ts": "2026-12-31T11:17:43.274Z",
-    "ch": "influencefranco",
-    "artists": "Miro Chino",
-    "title": "Pas pire"
   }
 ]
