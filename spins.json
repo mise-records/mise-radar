@@ -1,5 +1,26 @@
 [
   {
+    "id": "ebfb3cc1-6436-c52b-30cf-9cc65e207944",
+    "ts": "2027-01-01T04:27:11.445Z",
+    "ch": "influencefranco",
+    "artists": "Koriass",
+    "title": "Love Supreme"
+  },
+  {
+    "id": "181d8fc4-8bb2-305b-e1b4-14e10e465138",
+    "ts": "2027-01-01T04:25:56.639Z",
+    "ch": "attitudefranco",
+    "artists": "I.R.A.",
+    "title": "Vanite (feat. Maky Lavender)"
+  },
+  {
+    "id": "f55899ab-be82-c17e-a312-a12af44685af",
+    "ts": "2027-01-01T04:25:55.849Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
     "id": "f3d7832c-27b0-6abf-8376-76d64c278856",
     "ts": "2027-01-01T04:24:29.832Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Les Trois Accords",
     "title": "Vraiment beau (2004)"
-  },
-  {
-    "id": "de58a53c-6ac6-61d2-c3e2-8f458682d8e7",
-    "ts": "2026-12-31T09:33:29.895Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Rideau (1974)"
-  },
-  {
-    "id": "60ac299d-e1cc-067a-7f11-77493b1f7251",
-    "ts": "2026-12-31T09:32:57.439Z",
-    "ch": "influencefranco",
-    "artists": "Daniel Belanger",
-    "title": "Fous n'importe ou (2001)"
-  },
-  {
-    "id": "b64858d9-ae1c-34b3-366f-bebceac2269c",
-    "ts": "2026-12-31T09:31:19.008Z",
-    "ch": "attitudefranco",
-    "artists": "Marc Belleau",
-    "title": "Le vent m'emporte"
   }
 ]
