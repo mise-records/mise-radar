@@ -1,5 +1,19 @@
 [
   {
+    "id": "2f517935-692e-f9bd-7faf-d8e4feaf21e6",
+    "ts": "2027-01-01T10:57:30.089Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "Yihou"
+  },
+  {
+    "id": "15727d79-7a64-50ad-21b0-41f90d6e967c",
+    "ts": "2027-01-01T10:56:29.065Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "Pate chinois"
+  },
+  {
     "id": "5f0b13c7-57da-bd50-a42d-ac40dcd97b5b",
     "ts": "2027-01-01T10:54:40.279Z",
     "ch": "influencefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Patrice Michaud",
     "title": "Mecaniques generales (2014)"
-  },
-  {
-    "id": "4c3ab8cb-8ba6-7b4a-f4fc-9fe2aedfb0c4",
-    "ts": "2026-12-31T16:12:37.537Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "86aa8d52-a373-9c28-56d9-b9aae98bf8bf",
-    "ts": "2026-12-31T16:12:03.294Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Je l'aime a mourir (1979)"
   }
 ]
