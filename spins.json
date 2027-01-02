@@ -1,5 +1,40 @@
 [
   {
+    "id": "3bd799d6-75a8-31ae-3a89-f9a17e7baa59",
+    "ts": "2027-01-02T02:36:41.281Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Laisse tomber"
+  },
+  {
+    "id": "20b6fa7b-5b9b-6a02-c4a8-79c72dccf3cd",
+    "ts": "2027-01-02T02:36:09.259Z",
+    "ch": "attitudefranco",
+    "artists": "Régis Niquay",
+    "title": "Nin Ka Totoman"
+  },
+  {
+    "id": "44edd072-9f83-64d9-a9ec-e4a15fd21db1",
+    "ts": "2027-01-02T02:34:34.524Z",
+    "ch": "lestubesfranco",
+    "artists": "Gaston Mandeville",
+    "title": "Le vieux du bas-du-fleuve (1980)"
+  },
+  {
+    "id": "64757cd7-b964-c5d5-c067-f277be17464f",
+    "ts": "2027-01-02T02:34:24.974Z",
+    "ch": "influencefranco",
+    "artists": "Monastere",
+    "title": "Hey you !"
+  },
+  {
+    "id": "7f742173-aa06-25f7-fca5-1e153aae0e02",
+    "ts": "2027-01-02T02:33:43.510Z",
+    "ch": "attitudefranco",
+    "artists": "2Freres",
+    "title": "Carolane"
+  },
+  {
     "id": "2cfd38e7-c85e-8ebe-27d7-8f830e502b3d",
     "ts": "2027-01-02T02:32:05.307Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rowjay",
     "title": "Kung Fu Margiela 2"
-  },
-  {
-    "id": "6aa90bb3-410d-4598-03fc-56af6a9e5a52",
-    "ts": "2027-01-01T07:37:02.431Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "e410963e-4ebe-af32-ba41-b7274b7cee5f",
-    "ts": "2027-01-01T07:36:37.249Z",
-    "ch": "influencefranco",
-    "artists": "Shah Frank & Zarion Uti",
-    "title": "Avant Tout (Remix)"
-  },
-  {
-    "id": "6f425995-5278-f265-6e65-b96a8a0076be",
-    "ts": "2027-01-01T07:36:26.785Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "Bobepine (1975)"
-  },
-  {
-    "id": "e66dbae9-6deb-0622-36c3-ae47cb0c43ae",
-    "ts": "2027-01-01T07:34:10.285Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "8b230979-53dd-ca3a-1ce8-47804871e0e5",
-    "ts": "2027-01-01T07:33:46.148Z",
-    "ch": "attitudefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Une autre vie"
   }
 ]
