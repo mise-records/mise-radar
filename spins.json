@@ -1,5 +1,26 @@
 [
   {
+    "id": "e298aa57-276b-9220-a52a-d3ebf69a2f34",
+    "ts": "2027-01-02T03:52:17.135Z",
+    "ch": "lestubesfranco",
+    "artists": "Étienne Coppée",
+    "title": "Ça va pas changer le monde"
+  },
+  {
+    "id": "71a755f4-06a2-7f15-e1b1-dd72ba0eaa66",
+    "ts": "2027-01-02T03:52:08.865Z",
+    "ch": "attitudefranco",
+    "artists": "Renard Blanc",
+    "title": "Lune de miel"
+  },
+  {
+    "id": "0b734dc7-87f5-76bc-56c8-64f4a386b7e9",
+    "ts": "2027-01-02T03:51:45.315Z",
+    "ch": "influencefranco",
+    "artists": "Loud",
+    "title": "Hold Up"
+  },
+  {
     "id": "0a2ef244-de39-c3eb-7a98-7296e5ddc54e",
     "ts": "2027-01-02T03:49:43.495Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "L'escalier (1980)"
-  },
-  {
-    "id": "0982fca1-1d2c-cf13-5ce5-096902bfb9f0",
-    "ts": "2027-01-01T08:51:10.089Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Loue",
-    "title": "Chrysalide"
-  },
-  {
-    "id": "eae8a0f0-92cf-940b-6c73-ae29316471e2",
-    "ts": "2027-01-01T08:49:56.835Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Comment te dire adieu? (1969)"
-  },
-  {
-    "id": "9a5c7742-ed29-eec5-bf93-304307645106",
-    "ts": "2027-01-01T08:48:53.756Z",
-    "ch": "influencefranco",
-    "artists": "CEA",
-    "title": "Les ailes d'un ange (feat. Karim Ouellet & Webster)"
   }
 ]
