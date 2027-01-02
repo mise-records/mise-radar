@@ -1,5 +1,47 @@
 [
   {
+    "id": "6491b5b6-2f06-e7c3-7074-5dd47cc9c059",
+    "ts": "2027-01-02T07:33:56.691Z",
+    "ch": "influencefranco",
+    "artists": "Samian Feat. Shauit",
+    "title": "Les nomades (2007)"
+  },
+  {
+    "id": "b24d3c48-df13-c9a8-1239-0fb634236a98",
+    "ts": "2027-01-02T07:33:49.005Z",
+    "ch": "attitudefranco",
+    "artists": "Jay Scott",
+    "title": "Woodstock"
+  },
+  {
+    "id": "16a17fdb-0429-fcbd-5b8e-c22eb60e5fa9",
+    "ts": "2027-01-02T07:33:01.868Z",
+    "ch": "lestubesfranco",
+    "artists": "Ariane Moffatt",
+    "title": "Montreal (2005)"
+  },
+  {
+    "id": "2388dd72-4c59-cb5f-859a-c27eddcfc7c8",
+    "ts": "2027-01-02T07:31:15.965Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Simard",
+    "title": "Someday (VF)"
+  },
+  {
+    "id": "2b1ce6a0-81ca-6541-6c9a-b46bc41fcbe3",
+    "ts": "2027-01-02T07:30:18.602Z",
+    "ch": "attitudefranco",
+    "artists": "Maude Sonier",
+    "title": "Demi-tour"
+  },
+  {
+    "id": "3e217d17-699d-d21c-5a59-53d4ec212b23",
+    "ts": "2027-01-02T07:30:05.872Z",
+    "ch": "lestubesfranco",
+    "artists": "Sylvain Lelievre",
+    "title": "Old Orchard (1975)"
+  },
+  {
     "id": "16da1c83-a90d-0634-e60a-64bb42ec2b12",
     "ts": "2027-01-02T07:28:09.460Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Catherine van Doesburg",
     "title": "SEPTEMBRE"
-  },
-  {
-    "id": "ccfe17a5-9c7f-338b-7c59-3848d19ca6c2",
-    "ts": "2027-01-01T12:38:45.908Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacqueline Taieb",
-    "title": "La plus belle chanson (1967)"
-  },
-  {
-    "id": "ddd65c15-9075-aad3-ffcc-f35ea23307ff",
-    "ts": "2027-01-01T12:35:48.913Z",
-    "ch": "lestubesfranco",
-    "artists": "Karkwa",
-    "title": "Oublie pas (2008)"
-  },
-  {
-    "id": "00c23011-3c67-a885-5cab-64006427c5a1",
-    "ts": "2027-01-01T12:35:07.440Z",
-    "ch": "influencefranco",
-    "artists": "Che_nous, D-Track & KNLO",
-    "title": "Grace (feat. Dumis9ne I & Quest)"
-  },
-  {
-    "id": "9d41537a-fa6d-0087-8969-f70a11eb191b",
-    "ts": "2027-01-01T12:35:05.084Z",
-    "ch": "attitudefranco",
-    "artists": "Jimmy Hunt",
-    "title": "Marie-Marthe"
-  },
-  {
-    "id": "7bcf635d-facc-4ee9-ebcd-a9dfd7e913ca",
-    "ts": "2027-01-01T12:32:13.605Z",
-    "ch": "influencefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Moi je taime"
-  },
-  {
-    "id": "92cb902b-ffef-1094-5661-543e02e5cea9",
-    "ts": "2027-01-01T12:31:28.710Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Sous-sol"
   }
 ]
