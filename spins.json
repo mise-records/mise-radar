@@ -1,5 +1,26 @@
 [
   {
+    "id": "336886a9-09a3-0476-8d5a-0feb56f9b41e",
+    "ts": "2027-01-02T06:36:01.086Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Ensorcelee (1992)"
+  },
+  {
+    "id": "10713ba7-7e70-8fc2-1c05-ecc8eb0cbfe4",
+    "ts": "2027-01-02T06:35:44.334Z",
+    "ch": "influencefranco",
+    "artists": "K'maro",
+    "title": "Femme like u (2004)"
+  },
+  {
+    "id": "9673a1e8-ef29-2110-1030-948b5629f27d",
+    "ts": "2027-01-02T06:35:28.813Z",
+    "ch": "attitudefranco",
+    "artists": "Poulin",
+    "title": "Assez"
+  },
+  {
     "id": "f0463718-a5e6-1b84-c9e8-9edb0e31cb25",
     "ts": "2027-01-02T06:33:30.944Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Eli Rose",
     "title": "Les etoiles"
-  },
-  {
-    "id": "ddaa5245-9d56-54dd-b570-da160a18b843",
-    "ts": "2027-01-01T11:36:56.532Z",
-    "ch": "attitudefranco",
-    "artists": "David Bujold",
-    "title": "Donne-moe aux pauvres"
-  },
-  {
-    "id": "95c56eea-39e3-f58f-3f7c-f233a14dd237",
-    "ts": "2027-01-01T11:36:11.264Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Je veux tout (2008)"
-  },
-  {
-    "id": "7916a671-e1de-0100-6205-fb69da7a26c7",
-    "ts": "2027-01-01T11:36:05.845Z",
-    "ch": "influencefranco",
-    "artists": "BB PUMA",
-    "title": "Intoxicated"
   }
 ]
