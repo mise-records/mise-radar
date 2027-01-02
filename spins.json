@@ -1,5 +1,26 @@
 [
   {
+    "id": "8911433d-a7c2-a964-a9a7-a7ddea35e267",
+    "ts": "2027-01-02T02:27:01.881Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Pi si o moins (1998)"
+  },
+  {
+    "id": "b0b2ddfd-6471-9853-628d-7257c49c97a0",
+    "ts": "2027-01-02T02:27:01.290Z",
+    "ch": "influencefranco",
+    "artists": "Xela Edna & Eius Echo",
+    "title": "Indigeste"
+  },
+  {
+    "id": "b7c17a55-9610-9ba1-f357-70897e99e70e",
+    "ts": "2027-01-02T02:26:08.977Z",
+    "ch": "attitudefranco",
+    "artists": "Diane Dufresne",
+    "title": "Oxygene (1982)"
+  },
+  {
     "id": "ff9a46ac-b836-38e1-fd9c-b536b6966b25",
     "ts": "2027-01-02T02:24:09.867Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Grenades",
     "title": "Simulation"
-  },
-  {
-    "id": "ee358618-3738-1486-1947-ff1e849c9092",
-    "ts": "2027-01-01T07:28:48.027Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "89ede0e0-0ef3-9d3e-cb49-a4c6c98528c2",
-    "ts": "2027-01-01T07:26:58.151Z",
-    "ch": "attitudefranco",
-    "artists": "Etienne Coppee",
-    "title": "Demain il fera beau"
-  },
-  {
-    "id": "dbd17afa-ee12-82d7-f448-51750c331d5d",
-    "ts": "2027-01-01T07:26:43.261Z",
-    "ch": "lestubesfranco",
-    "artists": "Isabelle Pierre",
-    "title": "Les enfants de l'avenir (1970)"
   }
 ]
