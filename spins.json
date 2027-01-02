@@ -1,5 +1,33 @@
 [
   {
+    "id": "b20fc140-c77d-8ec3-9a78-18d3260c3019",
+    "ts": "2027-01-02T11:43:00.582Z",
+    "ch": "influencefranco",
+    "artists": "Billie du Page",
+    "title": "Fake Friends (VF)"
+  },
+  {
+    "id": "cbf45de1-3deb-f808-7c84-4c8f7e05044e",
+    "ts": "2027-01-02T11:42:13.343Z",
+    "ch": "lestubesfranco",
+    "artists": "Dubmatique",
+    "title": "Soul pleureur (1997)"
+  },
+  {
+    "id": "d3ce374b-fc5c-d5f6-99d9-81f20dac1baa",
+    "ts": "2027-01-02T11:41:40.034Z",
+    "ch": "attitudefranco",
+    "artists": "Kaëlla",
+    "title": "TON OMBRE"
+  },
+  {
+    "id": "68fb7b1a-8880-3bca-47d3-c2cb3cd17745",
+    "ts": "2027-01-02T11:40:08.836Z",
+    "ch": "influencefranco",
+    "artists": "Claude Bégin",
+    "title": "Garde-Malade"
+  },
+  {
     "id": "f9433312-96aa-61e5-68e1-47c0fd8416b5",
     "ts": "2027-01-02T11:39:53.314Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marie Philippe",
     "title": "Je reve encore (1987)"
-  },
-  {
-    "id": "5ddcdd13-92ff-365c-a1b5-1199a5a125b9",
-    "ts": "2027-01-01T16:44:11.118Z",
-    "ch": "lestubesfranco",
-    "artists": "Gabriel Fredette & Mahéja",
-    "title": "À quoi ça sert"
-  },
-  {
-    "id": "a7eaa3f6-d3f4-b941-a8f3-4c049d2d43f2",
-    "ts": "2027-01-01T16:40:05.508Z",
-    "ch": "attitudefranco",
-    "artists": "Jean Leloup",
-    "title": "Edgar (1996)"
-  },
-  {
-    "id": "2c7e4f4e-b708-f501-793a-933914336f43",
-    "ts": "2027-01-01T16:39:52.918Z",
-    "ch": "lestubesfranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Bull's Eye (2012)"
-  },
-  {
-    "id": "a8f20c56-0bef-48a1-543e-feef944b2770",
-    "ts": "2027-01-01T16:38:57.429Z",
-    "ch": "influencefranco",
-    "artists": "Charlotte Cardin",
-    "title": "Faufile (CRi Remix) (2016)"
   }
 ]
