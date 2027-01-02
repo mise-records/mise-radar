@@ -1,5 +1,26 @@
 [
   {
+    "id": "8cbf511b-a633-17af-05b6-15eb0ae22a50",
+    "ts": "2027-01-02T09:18:15.641Z",
+    "ch": "attitudefranco",
+    "artists": "Bruno Pelletier",
+    "title": "J'oublie ma folie (1997)"
+  },
+  {
+    "id": "c695b09e-d35c-7f04-0b24-5c1c9ee4fd71",
+    "ts": "2027-01-02T09:18:05.108Z",
+    "ch": "influencefranco",
+    "artists": "Luis Clavis",
+    "title": "Courtside"
+  },
+  {
+    "id": "85128c0c-2eed-568e-76f6-d0f50cdec3e5",
+    "ts": "2027-01-02T09:17:46.867Z",
+    "ch": "lestubesfranco",
+    "artists": "Nino Ferrer",
+    "title": "Mirza (1965)"
+  },
+  {
     "id": "2d7fc044-6882-7a6b-d381-b97206440f7b",
     "ts": "2027-01-02T09:14:58.585Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Martine St-Clair",
     "title": "Un homme sentimental"
-  },
-  {
-    "id": "db980bee-949e-06b6-ff74-b52f5aa5cda5",
-    "ts": "2027-01-01T14:18:32.934Z",
-    "ch": "attitudefranco",
-    "artists": "Laura Schembri",
-    "title": "Elle danse"
-  },
-  {
-    "id": "173a5328-7d4a-96e9-e108-44849b7e3da5",
-    "ts": "2027-01-01T14:18:07.054Z",
-    "ch": "influencefranco",
-    "artists": "Sans Pression",
-    "title": "Charge a bloc"
-  },
-  {
-    "id": "8d18d007-7ec2-c083-f48b-39b85a063770",
-    "ts": "2027-01-01T14:17:24.761Z",
-    "ch": "lestubesfranco",
-    "artists": "Garou",
-    "title": "Reviens (où te caches-tu) (2004)"
   }
 ]
