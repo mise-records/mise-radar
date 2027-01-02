@@ -1,5 +1,33 @@
 [
   {
+    "id": "541f417d-b888-36e0-e67f-85196d9b200c",
+    "ts": "2027-01-02T06:17:54.842Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "f47aee61-a845-d789-cb4f-11751c0fbd6d",
+    "ts": "2027-01-02T06:17:26.579Z",
+    "ch": "attitudefranco",
+    "artists": "Cobra Barbara",
+    "title": "Les doigts dans les yeux"
+  },
+  {
+    "id": "461b08b7-1808-2b34-01be-7992b91e3d74",
+    "ts": "2027-01-02T06:15:55.534Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Toujours vivant (1988)"
+  },
+  {
+    "id": "0d567829-2527-34fd-2426-2a8b4790e76e",
+    "ts": "2027-01-02T06:14:52.177Z",
+    "ch": "influencefranco",
+    "artists": "Zagata",
+    "title": "Wake Up Call"
+  },
+  {
     "id": "4287e367-6ca4-e493-122c-6589219faae8",
     "ts": "2027-01-02T06:13:55.836Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "France D'Amour",
     "title": "Vivante (1994)"
-  },
-  {
-    "id": "bf6f455e-233c-498c-1560-666777e38c6b",
-    "ts": "2027-01-01T11:20:30.621Z",
-    "ch": "attitudefranco",
-    "artists": "Bruno Pelletier & 3 & Moi",
-    "title": "L'envie de la vie"
-  },
-  {
-    "id": "d84e7c56-a334-6604-6c6b-c493fe94e137",
-    "ts": "2027-01-01T11:18:14.455Z",
-    "ch": "influencefranco",
-    "artists": "GreenWoodz",
-    "title": "Friday Night"
-  },
-  {
-    "id": "404e8479-2202-46bb-8901-fc380c3a5c78",
-    "ts": "2027-01-01T11:17:06.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Roch Voisine",
-    "title": "Helene (1989)"
-  },
-  {
-    "id": "4fc25e8a-ec3c-3ae0-01d9-655fc6b40083",
-    "ts": "2027-01-01T11:16:25.862Z",
-    "ch": "attitudefranco",
-    "artists": "Flora Luna",
-    "title": "Trop peu trop tard"
   }
 ]
