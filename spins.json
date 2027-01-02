@@ -1,5 +1,26 @@
 [
   {
+    "id": "ec4bcd79-a1f2-6c7d-1f03-fd81f41dd175",
+    "ts": "2027-01-02T03:57:05.532Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "Jonquiere (1975)"
+  },
+  {
+    "id": "6e7d2089-a6f8-3146-6665-559f6b315471",
+    "ts": "2027-01-02T03:56:46.164Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
+    "id": "d6b80c2c-55bc-edd5-7989-aa83e8014173",
+    "ts": "2027-01-02T03:55:15.248Z",
+    "ch": "influencefranco",
+    "artists": "Samian",
+    "title": "Enfant de la terre (Feat. H'Sao)"
+  },
+  {
     "id": "e298aa57-276b-9220-a52a-d3ebf69a2f34",
     "ts": "2027-01-02T03:52:17.135Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "GEN1US, Imposs, Haven",
     "title": "Tout me ramene a nous"
-  },
-  {
-    "id": "d7eaf345-cad8-7fd5-3313-a4dcf2353801",
-    "ts": "2027-01-01T08:54:01.741Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "01744ee6-7f30-77a3-b2bf-fd116f909105",
-    "ts": "2027-01-01T08:53:10.904Z",
-    "ch": "influencefranco",
-    "artists": "Vendou & Meghan Oak",
-    "title": "Rien ne sert de mourir"
-  },
-  {
-    "id": "600a4ac2-08cf-196e-0aab-3aaf5ee1b675",
-    "ts": "2027-01-01T08:52:14.913Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "L'escalier (1980)"
   }
 ]
