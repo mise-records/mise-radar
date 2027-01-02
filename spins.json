@@ -1,5 +1,40 @@
 [
   {
+    "id": "4334dfa3-92b0-2188-2566-8fa41387ee0a",
+    "ts": "2027-01-02T09:48:20.177Z",
+    "ch": "influencefranco",
+    "artists": "Arkells, Coeur De Pirate, Aly & AJ",
+    "title": "Danser avec toi"
+  },
+  {
+    "id": "42ccdb93-d817-7579-0bd7-a0108eb2eaee",
+    "ts": "2027-01-02T09:47:29.654Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Des mots qui sonnent (1991)"
+  },
+  {
+    "id": "6b541136-50fb-0f56-bcb9-2ff0172a60f9",
+    "ts": "2027-01-02T09:46:38.303Z",
+    "ch": "attitudefranco",
+    "artists": "Mantisse",
+    "title": "Le nom d'un chien"
+  },
+  {
+    "id": "92a1a290-73b6-c702-288d-b3418c570103",
+    "ts": "2027-01-02T09:45:11.682Z",
+    "ch": "influencefranco",
+    "artists": "Vietotale",
+    "title": "Toile boréale"
+  },
+  {
+    "id": "939972e2-85e5-2eb4-280d-e17622feb555",
+    "ts": "2027-01-02T09:44:15.415Z",
+    "ch": "attitudefranco",
+    "artists": "Aurélie",
+    "title": "Toi"
+  },
+  {
     "id": "7c5040cb-577e-b419-f1c3-9869e4ec0c20",
     "ts": "2027-01-02T09:42:12.639Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Sarahmee",
     "title": "Hiver"
-  },
-  {
-    "id": "1c439cdc-9218-93e4-354e-1c95605150ea",
-    "ts": "2027-01-01T14:48:38.521Z",
-    "ch": "influencefranco",
-    "artists": "Billie du Page",
-    "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "8ada02de-ff6e-be27-aaa1-567e50f74821",
-    "ts": "2027-01-01T14:48:26.696Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Y'a les mots (1993)"
-  },
-  {
-    "id": "009a2e3a-1ed5-8c54-f643-16c3d5cdbd2e",
-    "ts": "2027-01-01T14:48:18.659Z",
-    "ch": "attitudefranco",
-    "artists": "Emilie Proulx",
-    "title": "La nuit, les echos"
-  },
-  {
-    "id": "0e85fa40-8ec6-58b0-110d-49fe8507b9f9",
-    "ts": "2027-01-01T14:45:02.154Z",
-    "ch": "influencefranco",
-    "artists": "Lost",
-    "title": "Iceberg"
-  },
-  {
-    "id": "c3467921-7803-d152-c178-8003d718188b",
-    "ts": "2027-01-01T14:45:00.012Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Petite Marie (1977)"
   }
 ]
