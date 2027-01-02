@@ -1,5 +1,26 @@
 [
   {
+    "id": "c3d66baf-c2b0-8af8-5160-123baa4b02ee",
+    "ts": "2027-01-02T03:28:53.670Z",
+    "ch": "lestubesfranco",
+    "artists": "Charles Aznavour",
+    "title": "Emmenez-moi (1967)"
+  },
+  {
+    "id": "57cd2921-0025-95fa-4cb9-091c47cd1275",
+    "ts": "2027-01-02T03:28:29.252Z",
+    "ch": "attitudefranco",
+    "artists": "BLEU REINE",
+    "title": "Cavalier Seul"
+  },
+  {
+    "id": "01f86712-abf5-dead-8669-b6aced44793b",
+    "ts": "2027-01-02T03:26:10.053Z",
+    "ch": "influencefranco",
+    "artists": "Jay Scott X Smitty Bacalley",
+    "title": "Winnebago"
+  },
+  {
     "id": "2cdecf54-ab0f-b6b1-2a28-394b14fafb4f",
     "ts": "2027-01-02T03:24:48.139Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Stromae, Pomme",
     "title": "Ma meilleure ennemie"
-  },
-  {
-    "id": "1684d211-2caf-79d4-46e8-06539ef60830",
-    "ts": "2027-01-01T08:27:57.932Z",
-    "ch": "lestubesfranco",
-    "artists": "Sara Dufour",
-    "title": "Chu mêlée"
-  },
-  {
-    "id": "be5b49b7-db37-a5f1-ec90-34c2641dc5ca",
-    "ts": "2027-01-01T08:26:03.860Z",
-    "ch": "attitudefranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Sous le soleil exactement (1967)"
-  },
-  {
-    "id": "9d24bc4e-e84d-856a-7e95-f3cb4b84e632",
-    "ts": "2027-01-01T08:25:40.562Z",
-    "ch": "influencefranco",
-    "artists": "Caracol X High Klassified",
-    "title": "Tout Est Different (remix)"
   }
 ]
