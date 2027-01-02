@@ -1,5 +1,40 @@
 [
   {
+    "id": "4287e367-6ca4-e493-122c-6589219faae8",
+    "ts": "2027-01-02T06:13:55.836Z",
+    "ch": "attitudefranco",
+    "artists": "Erika Hagen",
+    "title": "Pouvoirs magiques"
+  },
+  {
+    "id": "10007686-11ea-dee7-aff7-663aa7592b73",
+    "ts": "2027-01-02T06:12:07.680Z",
+    "ch": "influencefranco",
+    "artists": "Laura Schembri",
+    "title": "Sur le dos de ta moto"
+  },
+  {
+    "id": "ccfb28fd-6469-1eb4-e391-2f3074322018",
+    "ts": "2027-01-02T06:09:36.335Z",
+    "ch": "lestubesfranco",
+    "artists": "Marjo",
+    "title": "Trop d'amour (1995)"
+  },
+  {
+    "id": "e08db275-ff29-95ec-1362-dc66979aef26",
+    "ts": "2027-01-02T06:09:22.415Z",
+    "ch": "influencefranco",
+    "artists": "Queen Drey",
+    "title": "Elle brille"
+  },
+  {
+    "id": "88795601-fbb7-3b37-8b37-1aaba66cbd21",
+    "ts": "2027-01-02T06:09:13.540Z",
+    "ch": "attitudefranco",
+    "artists": "Dany Nicolas",
+    "title": "Ravale ta pluie"
+  },
+  {
     "id": "eab4d0b9-bc98-7343-5a7c-e508df3cdb2a",
     "ts": "2027-01-02T06:06:23.994Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Flora Luna",
     "title": "Trop peu trop tard"
-  },
-  {
-    "id": "27e69024-d631-f9bf-e62e-fc383d0bbd09",
-    "ts": "2027-01-01T11:13:53.904Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Letourneau",
-    "title": "La vie de ville (1979)"
-  },
-  {
-    "id": "5429618a-bd9c-ec62-503b-508c442ac854",
-    "ts": "2027-01-01T11:13:46.368Z",
-    "ch": "influencefranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "60715370-6bb6-f754-7f43-060307214d1a",
-    "ts": "2027-01-01T11:13:44.976Z",
-    "ch": "attitudefranco",
-    "artists": "Allo Allo",
-    "title": "La Fin du Monde"
-  },
-  {
-    "id": "770e5403-10ab-5692-b609-743c8940c012",
-    "ts": "2027-01-01T11:10:15.475Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay, Marvin & The Shynerz",
-    "title": "Ba ba bakshot"
-  },
-  {
-    "id": "185afc27-b4a8-6ec4-f196-c91a025f0ecc",
-    "ts": "2027-01-01T11:09:56.243Z",
-    "ch": "attitudefranco",
-    "artists": "Patrice Michaud",
-    "title": "La saison des pluies"
   }
 ]
