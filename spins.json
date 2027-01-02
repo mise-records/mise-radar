@@ -1,5 +1,40 @@
 [
   {
+    "id": "edf4d0c7-9596-820a-b5bd-f7c4d5ba08e7",
+    "ts": "2027-01-02T01:28:42.183Z",
+    "ch": "influencefranco",
+    "artists": "Marc-Antoine Delage",
+    "title": "TABLE DU FOND"
+  },
+  {
+    "id": "8caa729a-5e53-b396-3eb2-7680fbec009f",
+    "ts": "2027-01-02T01:28:01.963Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, chérie",
+    "title": "Les avions"
+  },
+  {
+    "id": "f59b9676-f696-dc82-1d56-746ea36fc091",
+    "ts": "2027-01-02T01:26:35.367Z",
+    "ch": "lestubesfranco",
+    "artists": "Lisa LeBlanc",
+    "title": "Aujourd'hui, ma vie c'est d'la... (2012)"
+  },
+  {
+    "id": "b3c0f191-df8f-2977-e5d1-24bcc077a2ef",
+    "ts": "2027-01-02T01:25:42.867Z",
+    "ch": "influencefranco",
+    "artists": "Nik Segoya",
+    "title": "Rester avec toi"
+  },
+  {
+    "id": "016cace7-13b6-e60f-01e9-912d4ea08800",
+    "ts": "2027-01-02T01:25:00.298Z",
+    "ch": "attitudefranco",
+    "artists": "Kain",
+    "title": "Adam et Ève (2005)"
+  },
+  {
     "id": "0ebdf9cd-5be8-90e1-de21-09b489c3c9ce",
     "ts": "2027-01-02T01:23:58.850Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Louise Attaque",
     "title": "J't'emmene au vent (1997)"
-  },
-  {
-    "id": "86cced23-bc62-5fe1-ae19-ad91d0150357",
-    "ts": "2027-01-01T06:30:13.988Z",
-    "ch": "attitudefranco",
-    "artists": "Jérémi Mourand",
-    "title": "Triste époque formidable"
-  },
-  {
-    "id": "ef81088a-611c-cd87-a283-04d434d9dc0a",
-    "ts": "2027-01-01T06:29:33.475Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "85db0ed4-6fe9-62c3-f763-c9c5358a1a1e",
-    "ts": "2027-01-01T06:27:33.790Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "J'ai besoin d'un chum (1975)"
-  },
-  {
-    "id": "b5e50a9e-3190-48c0-5408-fea399e6ca20",
-    "ts": "2027-01-01T06:27:02.724Z",
-    "ch": "attitudefranco",
-    "artists": "Ultramarine",
-    "title": "Abyssal"
-  },
-  {
-    "id": "8c029dfe-d906-c1d5-9550-7c1bf967fcc7",
-    "ts": "2027-01-01T06:26:47.369Z",
-    "ch": "influencefranco",
-    "artists": "kinji00 & lb66",
-    "title": "Le love c'est ce que je chase"
   }
 ]
