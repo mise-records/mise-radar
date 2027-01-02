@@ -1,5 +1,54 @@
 [
   {
+    "id": "2d7fc044-6882-7a6b-d381-b97206440f7b",
+    "ts": "2027-01-02T09:14:58.585Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "9d61e6f5-de0e-f215-acdb-b59985a47681",
+    "ts": "2027-01-02T09:14:44.749Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine van Doesburg",
+    "title": "Alinea"
+  },
+  {
+    "id": "fc105e0a-7d23-cef2-8c76-11a41c849e46",
+    "ts": "2027-01-02T09:13:25.449Z",
+    "ch": "lestubesfranco",
+    "artists": "Patrick Norman",
+    "title": "Quand on est en amour (1984)"
+  },
+  {
+    "id": "ee1585d0-f0e8-3bb3-ef62-e628dde46951",
+    "ts": "2027-01-02T09:12:43.166Z",
+    "ch": "influencefranco",
+    "artists": "Zach Chico King Melrose",
+    "title": "Hometown"
+  },
+  {
+    "id": "374ba05a-d788-0ba4-d690-121acd725d13",
+    "ts": "2027-01-02T09:11:12.558Z",
+    "ch": "attitudefranco",
+    "artists": "Daniel Belanger",
+    "title": "Tout viendra s'effacer"
+  },
+  {
+    "id": "ecef3386-7c79-59c2-d690-d44457e2eb69",
+    "ts": "2027-01-02T09:10:21.444Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai besoin d'un chum (1975)"
+  },
+  {
+    "id": "13b96172-e267-dcd1-6504-547eaeba51b2",
+    "ts": "2027-01-02T09:09:37.041Z",
+    "ch": "influencefranco",
+    "artists": "Colin Leo",
+    "title": "Serotonine (feat. Greg Beaudin)"
+  },
+  {
     "id": "81df1c39-c546-e8ba-ab97-3c4142af2849",
     "ts": "2027-01-02T09:07:08.336Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Garou",
     "title": "Reviens (où te caches-tu) (2004)"
-  },
-  {
-    "id": "ea626058-35d5-9b20-ef36-44de69a164b0",
-    "ts": "2027-01-01T14:15:52.205Z",
-    "ch": "influencefranco",
-    "artists": "Mike Demero & Lou",
-    "title": "Calling (with Sam Feldt & Dynoro) [VF]"
-  },
-  {
-    "id": "fa5d86e3-715b-8777-f596-a44db845dd60",
-    "ts": "2027-01-01T14:14:45.193Z",
-    "ch": "attitudefranco",
-    "artists": "Céline Dion",
-    "title": "S'il suffisait d'aimer (1998)"
-  },
-  {
-    "id": "40a9208c-0cdf-0ace-b8c6-5480f29228bd",
-    "ts": "2027-01-01T14:14:37.330Z",
-    "ch": "lestubesfranco",
-    "artists": "Jacques Dutronc",
-    "title": "Et moi, et moi, et moi (1966)"
-  },
-  {
-    "id": "93aa8ef9-51ba-a6cc-1bc1-d0cee8f013bf",
-    "ts": "2027-01-01T14:13:22.866Z",
-    "ch": "lestubesfranco",
-    "artists": "Jim Corcoran",
-    "title": "J'vais changer le monde (1994)"
-  },
-  {
-    "id": "b578b694-9d42-a534-a3c3-45ce103c1c7f",
-    "ts": "2027-01-01T14:12:47.230Z",
-    "ch": "influencefranco",
-    "artists": "Les Louanges",
-    "title": "Pitou"
-  },
-  {
-    "id": "6f8e16d9-2715-e47d-5611-a6d580914340",
-    "ts": "2027-01-01T14:11:34.659Z",
-    "ch": "attitudefranco",
-    "artists": "Éric Dion",
-    "title": "Le Ruisseau triste"
-  },
-  {
-    "id": "5813abc0-2eb9-ebef-8d36-70b2592776ac",
-    "ts": "2027-01-01T14:09:19.786Z",
-    "ch": "lestubesfranco",
-    "artists": "Laurence Jalbert",
-    "title": "Tomber (1990) (35e anniversaire remasterise)"
   }
 ]
