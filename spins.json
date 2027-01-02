@@ -1,5 +1,33 @@
 [
   {
+    "id": "37b4c42b-3edd-9fdc-4abd-5074acac7298",
+    "ts": "2027-01-02T12:59:32.037Z",
+    "ch": "influencefranco",
+    "artists": "Zea Calla",
+    "title": "Mont-PhD"
+  },
+  {
+    "id": "8a643a04-c106-28af-f61b-3f9e871b9bcc",
+    "ts": "2027-01-02T12:57:52.972Z",
+    "ch": "lestubesfranco",
+    "artists": "Claude Leveillee",
+    "title": "Frederic (1961)"
+  },
+  {
+    "id": "6fe4031d-a7ab-37f2-c1b5-98f1a3e3bd99",
+    "ts": "2027-01-02T12:56:19.713Z",
+    "ch": "attitudefranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
+    "id": "3782dccc-4734-da06-1ad7-35e5d96bf4e3",
+    "ts": "2027-01-02T12:56:16.864Z",
+    "ch": "influencefranco",
+    "artists": "Elne Reel",
+    "title": "Comme Si"
+  },
+  {
     "id": "27f96846-6a28-63c7-07db-868c5e9e99d9",
     "ts": "2027-01-02T12:53:14.713Z",
     "ch": "attitudefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "TeddyBear",
     "title": "Chaussures Roses"
-  },
-  {
-    "id": "b1e550ef-7830-a2c8-084c-0958e3ffadde",
-    "ts": "2027-01-01T17:59:29.718Z",
-    "ch": "attitudefranco",
-    "artists": "Louis-Jean Cormier",
-    "title": "Les lignes de ta main (ft. La Force)"
-  },
-  {
-    "id": "a3dd780a-9b4b-d488-380c-5b477756e1d7",
-    "ts": "2027-01-01T17:56:27.953Z",
-    "ch": "attitudefranco",
-    "artists": "Vilain Pingouin",
-    "title": "P'tite vie p'tite misere (1992)"
-  },
-  {
-    "id": "ea7b5235-02a3-5365-30dd-0727ceb89943",
-    "ts": "2027-01-01T17:55:48.638Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "Tassez-vous de d'la (1998)"
-  },
-  {
-    "id": "98e293a0-0460-31b7-4ef6-100a13348389",
-    "ts": "2027-01-01T17:54:47.068Z",
-    "ch": "influencefranco",
-    "artists": "Maten ft. Black Bear",
-    "title": "Nitepuatauat (millimetrik Remix) Extended"
   }
 ]
