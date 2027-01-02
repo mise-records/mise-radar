@@ -1,5 +1,47 @@
 [
   {
+    "id": "13f3573d-c94b-e2e6-b150-a5b7fd06bdf5",
+    "ts": "2027-01-02T02:15:10.029Z",
+    "ch": "influencefranco",
+    "artists": "K.Maro",
+    "title": "Rêver mieux"
+  },
+  {
+    "id": "b2c6e3df-b1df-6be7-012c-a4a9c7aa3f6a",
+    "ts": "2027-01-02T02:15:05.710Z",
+    "ch": "lestubesfranco",
+    "artists": "Jim & Bertrand",
+    "title": "Comme Chartrand (1973)"
+  },
+  {
+    "id": "c81b80de-8eff-e3fd-dea3-e4f40e632e04",
+    "ts": "2027-01-02T02:12:21.933Z",
+    "ch": "influencefranco",
+    "artists": "Alexe",
+    "title": "L'insouciance des derniers jours d'ete"
+  },
+  {
+    "id": "f24e553c-77a0-1b81-7687-b2fd7ffb5301",
+    "ts": "2027-01-02T02:12:15.645Z",
+    "ch": "attitudefranco",
+    "artists": "Louis-Jean Cormier",
+    "title": "Les doigts en coeur"
+  },
+  {
+    "id": "cc682f35-4450-2bdf-338e-268d91a1ecdd",
+    "ts": "2027-01-02T02:10:57.021Z",
+    "ch": "lestubesfranco",
+    "artists": "Dumas",
+    "title": "J'erre (2003)"
+  },
+  {
+    "id": "640f93fa-8b66-e984-15fd-67bd53f3db5c",
+    "ts": "2027-01-02T02:09:53.914Z",
+    "ch": "influencefranco",
+    "artists": "Signee florence",
+    "title": "High"
+  },
+  {
     "id": "28ab362f-47cd-930d-9257-a9c9ebf7fc46",
     "ts": "2027-01-02T02:08:19.085Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Beau Dommage",
     "title": "Le blues d'la metropole (ed. remixee) [1975]"
-  },
-  {
-    "id": "3be37cfb-c6d0-9a30-fff6-378c07e812c8",
-    "ts": "2027-01-01T07:15:48.855Z",
-    "ch": "lestubesfranco",
-    "artists": "Francine Raymond",
-    "title": "Souvenirs Retrouves (1989)"
-  },
-  {
-    "id": "b371f5de-6066-6df3-dff0-c0005ff5fc0c",
-    "ts": "2027-01-01T07:15:27.230Z",
-    "ch": "influencefranco",
-    "artists": "Lova",
-    "title": "X (jamais late)"
-  },
-  {
-    "id": "ab70fe3d-8374-512a-8ae1-d6c0e5c24e4e",
-    "ts": "2027-01-01T07:13:15.387Z",
-    "ch": "attitudefranco",
-    "artists": "Thierry Larose",
-    "title": "Cantalou"
-  },
-  {
-    "id": "41805c80-6a1d-42ce-96d5-3945d5bb6d30",
-    "ts": "2027-01-01T07:12:24.940Z",
-    "ch": "influencefranco",
-    "artists": "Gabriella Olivo",
-    "title": "Cruise Control"
-  },
-  {
-    "id": "6e14b5ec-caae-c985-ab58-2cdafa389795",
-    "ts": "2027-01-01T07:12:01.833Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "Deux par deux rassemblés (2006)"
-  },
-  {
-    "id": "d52b1f77-226a-1ece-1e94-93eebae8493e",
-    "ts": "2027-01-01T07:10:03.362Z",
-    "ch": "influencefranco",
-    "artists": "Sarahmee",
-    "title": "RATATA"
   }
 ]
