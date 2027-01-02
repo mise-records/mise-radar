@@ -1,5 +1,26 @@
 [
   {
+    "id": "e3503d18-b23a-6930-01b0-0afa39bd4f10",
+    "ts": "2027-01-02T02:52:35.780Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-pierre Arthur",
+    "title": "Miroir (feat. Mantisse)"
+  },
+  {
+    "id": "4d62f0a7-ce57-75b5-7b2f-87b79400d0b0",
+    "ts": "2027-01-02T02:50:44.137Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "0de8f1bb-d46b-a1ec-b0e9-acd5994c30ee",
+    "ts": "2027-01-02T02:50:32.402Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Mtl me deteste"
+  },
+  {
     "id": "5bf709b7-44b8-c59c-941f-9cff78bd603a",
     "ts": "2027-01-02T02:49:03.155Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Karkwa",
     "title": "Parfaite a l'ecran"
-  },
-  {
-    "id": "83c4de2d-515f-33b3-3f0c-73a31c283699",
-    "ts": "2027-01-01T07:51:41.573Z",
-    "ch": "influencefranco",
-    "artists": "Sandrine St-Laurent",
-    "title": "Je cours plus vite que toi"
-  },
-  {
-    "id": "947175aa-c28f-239d-8835-67f819fbe38a",
-    "ts": "2027-01-01T07:51:40.500Z",
-    "ch": "lestubesfranco",
-    "artists": "Offenbach",
-    "title": "Mes blues passent pu dans porte"
-  },
-  {
-    "id": "ead464e2-b996-de40-7e36-0e5b1b3ce63a",
-    "ts": "2027-01-01T07:50:52.574Z",
-    "ch": "attitudefranco",
-    "artists": "Blanc Dehors",
-    "title": "Parachute"
   }
 ]
