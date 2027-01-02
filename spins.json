@@ -1,5 +1,26 @@
 [
   {
+    "id": "aa9d9862-4745-3ec0-f922-1a823d742a0f",
+    "ts": "2027-01-02T06:27:59.868Z",
+    "ch": "attitudefranco",
+    "artists": "Enfants Sauvages",
+    "title": "Teleroman Banlieue"
+  },
+  {
+    "id": "d9aac41f-3db1-ff23-40a8-99e07b780e3b",
+    "ts": "2027-01-02T06:26:59.517Z",
+    "ch": "influencefranco",
+    "artists": "Stromae, Pomme",
+    "title": "Ma meilleure ennemie"
+  },
+  {
+    "id": "e3068b70-2a17-fbc2-6e2e-2eefc010fa4d",
+    "ts": "2027-01-02T06:26:07.633Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Lost my baby (1996)"
+  },
+  {
     "id": "55fbce8f-435f-9556-337b-4886ec9c3f28",
     "ts": "2027-01-02T06:24:22.658Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Gino Deca",
     "title": "Ranceuse"
-  },
-  {
-    "id": "8941d0f2-9b1c-e08e-d20b-fa279d5aa2a9",
-    "ts": "2027-01-01T11:28:49.141Z",
-    "ch": "attitudefranco",
-    "artists": "Ivytide",
-    "title": "Detours"
-  },
-  {
-    "id": "1a67cb75-39af-e689-9c5f-175217c18dc1",
-    "ts": "2027-01-01T11:28:13.363Z",
-    "ch": "lestubesfranco",
-    "artists": "Muzion",
-    "title": "La vi ti-neg (1999)"
-  },
-  {
-    "id": "65f4d2bc-c34d-f18b-ab2f-eb5fc2bfd2b6",
-    "ts": "2027-01-01T11:27:09.391Z",
-    "ch": "influencefranco",
-    "artists": "Laurence Nerbonne",
-    "title": "Uber (feat. Tizzo)"
   }
 ]
