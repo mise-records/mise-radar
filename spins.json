@@ -1,5 +1,47 @@
 [
   {
+    "id": "bfa3f1c6-8cbd-d25f-cb81-46551a2cdc3a",
+    "ts": "2027-01-02T12:29:39.157Z",
+    "ch": "lestubesfranco",
+    "artists": "Veronique Sanson",
+    "title": "Comme je l'imagine (1972)"
+  },
+  {
+    "id": "f2f10185-6c03-90de-5a03-f8e675578fa6",
+    "ts": "2027-01-02T12:28:48.736Z",
+    "ch": "influencefranco",
+    "artists": "Damso, Blynk",
+    "title": "MTL"
+  },
+  {
+    "id": "ef3863d6-b1a4-b1d8-0b55-5bdf85265ee7",
+    "ts": "2027-01-02T12:28:39.845Z",
+    "ch": "attitudefranco",
+    "artists": "Eli Rose",
+    "title": "Personne ne sait que je t'aime"
+  },
+  {
+    "id": "9dbfe4e3-f373-fe4e-a36c-e448ea6020bc",
+    "ts": "2027-01-02T12:25:51.557Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Love Me Again"
+  },
+  {
+    "id": "3d3b2ce5-c375-6908-3552-9292fda254c0",
+    "ts": "2027-01-02T12:24:57.935Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Desjardins",
+    "title": "Tu m'aimes-tu (1990)"
+  },
+  {
+    "id": "89557a6f-8bde-1464-2c78-9a16cf3f02f2",
+    "ts": "2027-01-02T12:24:08.236Z",
+    "ch": "attitudefranco",
+    "artists": "Chiens Dog",
+    "title": "Barbara (feat. Charlie Juste)"
+  },
+  {
     "id": "6d815fcf-367a-83fc-bac7-423c5c5170c2",
     "ts": "2027-01-02T12:23:46.878Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Emile Dube",
     "title": "Prendre mon souffle"
-  },
-  {
-    "id": "481aad7c-ed89-83ba-b51b-00666976f858",
-    "ts": "2027-01-01T17:26:06.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Et c'est pas fini (1973)"
-  },
-  {
-    "id": "c5bb9d3b-9bd8-ca53-6220-fdfb6fcf80d6",
-    "ts": "2027-01-01T17:25:14.047Z",
-    "ch": "influencefranco",
-    "artists": "KNLO",
-    "title": "C'est beau"
-  },
-  {
-    "id": "3b5f0158-3e02-fa6d-7b86-6c1bfb9b05c4",
-    "ts": "2027-01-01T17:22:43.719Z",
-    "ch": "attitudefranco",
-    "artists": "Marjo",
-    "title": "Provocante (1990)"
-  },
-  {
-    "id": "e270d52a-6fac-795b-ff58-fde23d304470",
-    "ts": "2027-01-01T17:22:06.473Z",
-    "ch": "lestubesfranco",
-    "artists": "Patrice Michaud",
-    "title": "1977"
-  },
-  {
-    "id": "667bc8bc-d26b-2217-89fa-1f6b33bbf26e",
-    "ts": "2027-01-01T17:21:55.782Z",
-    "ch": "influencefranco",
-    "artists": "Kat Pereira",
-    "title": "l'écumeur de mer (maison philosophie)"
-  },
-  {
-    "id": "b6557524-a126-eb66-3865-197c728e52ef",
-    "ts": "2027-01-01T17:20:00.672Z",
-    "ch": "lestubesfranco",
-    "artists": "Plume Latraverse",
-    "title": "La bienseance (1975)"
   }
 ]
