@@ -1,5 +1,33 @@
 [
   {
+    "id": "0a98c108-216d-1411-4087-13404dddae72",
+    "ts": "2027-01-02T10:18:56.064Z",
+    "ch": "attitudefranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "3dae9f64-943b-53b9-8aa2-1330defefee7",
+    "ts": "2027-01-02T10:16:34.895Z",
+    "ch": "influencefranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "beec69d2-d262-192b-5049-baa99b8e33aa",
+    "ts": "2027-01-02T10:16:06.637Z",
+    "ch": "attitudefranco",
+    "artists": "Gab Forest",
+    "title": "5 Minutes"
+  },
+  {
+    "id": "6662c0d2-a058-1519-dfca-973e9b541de9",
+    "ts": "2027-01-02T10:15:09.429Z",
+    "ch": "lestubesfranco",
+    "artists": "Zachary Richard",
+    "title": "La ballade de Jean batailleur (1996)"
+  },
+  {
     "id": "86ce0d26-1e4b-7fb6-adf9-608e272dc07d",
     "ts": "2027-01-02T10:13:12.792Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Indochine",
     "title": "Savoure le rouge (1993)"
-  },
-  {
-    "id": "008c1612-be79-20a2-8d34-3a10d75c815c",
-    "ts": "2027-01-01T15:17:35.374Z",
-    "ch": "attitudefranco",
-    "artists": "Chiens Dog",
-    "title": "Barbara (feat. Charlie Juste)"
-  },
-  {
-    "id": "053e61f0-8e64-7ed8-d6d2-1c76035047d7",
-    "ts": "2027-01-01T15:17:17.307Z",
-    "ch": "influencefranco",
-    "artists": "Papi Jay",
-    "title": "Douce resistance"
-  },
-  {
-    "id": "542bdf38-4397-58c0-beeb-1b798e2d113a",
-    "ts": "2027-01-01T15:15:43.471Z",
-    "ch": "lestubesfranco",
-    "artists": "Charlotte Cardin",
-    "title": "Confetti (Version Francaise)"
-  },
-  {
-    "id": "f5d98597-3586-b31d-fa36-2896aff295f5",
-    "ts": "2027-01-01T15:13:26.127Z",
-    "ch": "influencefranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
   }
 ]
