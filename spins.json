@@ -1,5 +1,26 @@
 [
   {
+    "id": "c600a030-ed7e-06cf-c4e8-75efd9356578",
+    "ts": "2027-01-02T13:37:33.715Z",
+    "ch": "lestubesfranco",
+    "artists": "Alfa Rococo",
+    "title": "Lumiere (2014)"
+  },
+  {
+    "id": "14b22cc8-9d2d-4d0a-ae5a-7ed301242505",
+    "ts": "2027-01-02T13:36:19.365Z",
+    "ch": "attitudefranco",
+    "artists": "Sel et sable blanc",
+    "title": "Je Boirais Du Romantisme"
+  },
+  {
+    "id": "71e43113-49a3-8ac4-6d87-0df2d4ab50b7",
+    "ts": "2027-01-02T13:35:27.389Z",
+    "ch": "influencefranco",
+    "artists": "Valérie Carpentier",
+    "title": "Fidji (remix) (ft. Izzy Scal)"
+  },
+  {
     "id": "c68b17c4-71b9-fc3a-954a-a65e98246d33",
     "ts": "2027-01-02T13:33:47.648Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Coeur de Pirate",
     "title": "Adieu (2011)"
-  },
-  {
-    "id": "588ec9cd-1655-5612-e66a-44109af2ebc4",
-    "ts": "2027-01-01T18:39:54.001Z",
-    "ch": "influencefranco",
-    "artists": "Laura Schembri",
-    "title": "Sous le soleil"
-  },
-  {
-    "id": "26f3525e-e644-1b1b-2fea-d0584ca8cb6f",
-    "ts": "2027-01-01T18:38:25.806Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dolbeau-Mistassini"
-  },
-  {
-    "id": "16452ba5-eac5-5cba-ae13-e48f1aba7ae7",
-    "ts": "2027-01-01T18:37:21.924Z",
-    "ch": "influencefranco",
-    "artists": "Robert Robert",
-    "title": "Recommence"
   }
 ]
