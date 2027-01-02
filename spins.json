@@ -1,5 +1,40 @@
 [
   {
+    "id": "0a789085-5e70-19ef-b13c-ea43d5271dca",
+    "ts": "2027-01-02T14:09:57.735Z",
+    "ch": "influencefranco",
+    "artists": "Stella Dupre",
+    "title": "Novembre"
+  },
+  {
+    "id": "f5d0fb17-6ff1-f441-4e34-7fd6e4a843c5",
+    "ts": "2027-01-02T14:08:42.913Z",
+    "ch": "lestubesfranco",
+    "artists": "Laurence Jalbert",
+    "title": "Encore et encore (1993)"
+  },
+  {
+    "id": "3f993a37-9167-609d-e3b4-03c629615fa5",
+    "ts": "2027-01-02T14:08:05.257Z",
+    "ch": "attitudefranco",
+    "artists": "Huriel",
+    "title": "Fermer mes yeux"
+  },
+  {
+    "id": "2fda7d9f-28e1-e5b5-f6eb-f846e1201b87",
+    "ts": "2027-01-02T14:06:58.009Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Je veux tout (2008)"
+  },
+  {
+    "id": "ebe573db-58f4-a53d-4df3-fe1b39ed11f2",
+    "ts": "2027-01-02T14:04:28.494Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Mon Joe (1978)"
+  },
+  {
     "id": "e51d4cd4-65a1-43d5-29a0-680a794d3fa2",
     "ts": "2027-01-02T14:04:00.348Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Valence",
     "title": "Depuis Marseille"
-  },
-  {
-    "id": "e83cdfe9-2cd0-c479-5269-49738dd3a156",
-    "ts": "2027-01-01T19:13:56.621Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "La force de comprendre (1997)"
-  },
-  {
-    "id": "d82f11f0-b374-d9b5-97b7-73717a7f2fc1",
-    "ts": "2027-01-01T19:13:00.471Z",
-    "ch": "lestubesfranco",
-    "artists": "Les BB",
-    "title": "Donne-moi ma chance (1991)"
-  },
-  {
-    "id": "736c1851-1212-0f38-a39d-2f8aa8c46b6f",
-    "ts": "2027-01-01T19:12:16.580Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aimé",
-    "title": "Echappée Belle"
-  },
-  {
-    "id": "d2a5198f-f6ff-a488-593d-2551d75392d5",
-    "ts": "2027-01-01T19:11:24.419Z",
-    "ch": "influencefranco",
-    "artists": "Gsee",
-    "title": "Monster"
-  },
-  {
-    "id": "12e5e26b-060e-4f64-74c5-7397e7dfb11e",
-    "ts": "2027-01-01T19:09:28.425Z",
-    "ch": "attitudefranco",
-    "artists": "Marco Ema, Rose Perron",
-    "title": "Tarot"
   }
 ]
