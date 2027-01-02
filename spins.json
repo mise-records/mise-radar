@@ -1,5 +1,47 @@
 [
   {
+    "id": "fffd9032-d093-f617-502e-f3b55a26cab8",
+    "ts": "2027-01-02T03:04:58.236Z",
+    "ch": "attitudefranco",
+    "artists": "Bonne nuit, cherie & Van Carton",
+    "title": "Je serai la"
+  },
+  {
+    "id": "190b531b-9835-1824-b36b-f4a31cf75af5",
+    "ts": "2027-01-02T03:03:17.105Z",
+    "ch": "lestubesfranco",
+    "artists": "Karkwa",
+    "title": "Oublie pas (2008)"
+  },
+  {
+    "id": "b3724f24-3a90-9f5e-79d8-536df46a48a7",
+    "ts": "2027-01-02T03:02:52.300Z",
+    "ch": "influencefranco",
+    "artists": "Cobna, D-Track, Jim Zeller",
+    "title": "Pouces bleus"
+  },
+  {
+    "id": "cb018b99-98fa-afcc-109e-78b0b88a769d",
+    "ts": "2027-01-02T03:00:45.258Z",
+    "ch": "lestubesfranco",
+    "artists": "Gilles Valiquette",
+    "title": "Je suis cool (1973)"
+  },
+  {
+    "id": "505c1cd1-7202-47ae-a0cb-f59ffa2ed57d",
+    "ts": "2027-01-02T03:00:19.479Z",
+    "ch": "attitudefranco",
+    "artists": "Meggie Lennon",
+    "title": "Actress (v.f)"
+  },
+  {
+    "id": "7c110d20-9c0e-3af3-ee99-65dc912e154b",
+    "ts": "2027-01-02T02:59:56.104Z",
+    "ch": "influencefranco",
+    "artists": "Towo",
+    "title": "Solo"
+  },
+  {
     "id": "5cd9a4b6-0fc5-4b3e-2d20-926a9344c92b",
     "ts": "2027-01-02T02:57:20.404Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les Cowboys Fringants",
     "title": "Les etoiles filantes (2004)"
-  },
-  {
-    "id": "be3c9777-d5d6-3ce8-2745-0816b36aea51",
-    "ts": "2027-01-01T08:05:21.763Z",
-    "ch": "influencefranco",
-    "artists": "Lisa LeBlanc",
-    "title": "Pourquoi faire aujourd'hui"
-  },
-  {
-    "id": "d357bd84-b0c1-aacb-413e-cf86b5cedf09",
-    "ts": "2027-01-01T08:02:55.194Z",
-    "ch": "attitudefranco",
-    "artists": "France D'Amour",
-    "title": "Vivante (1994)"
-  },
-  {
-    "id": "daf5117b-c0ca-81a3-4713-bbd25a1437f1",
-    "ts": "2027-01-01T08:02:34.557Z",
-    "ch": "lestubesfranco",
-    "artists": "Zebulon",
-    "title": "R'viens pas trop tard (1996)"
-  },
-  {
-    "id": "9de4b181-0194-5397-d993-a9d900c76d9b",
-    "ts": "2027-01-01T08:01:38.473Z",
-    "ch": "influencefranco",
-    "artists": "Accrophone",
-    "title": "Duo du balcon (Scratchs-Jeat)"
-  },
-  {
-    "id": "10591b8d-2e87-dc1d-2c15-001445939073",
-    "ts": "2027-01-01T08:00:03.468Z",
-    "ch": "attitudefranco",
-    "artists": "Vulgaires Machins",
-    "title": "Tout recommence"
-  },
-  {
-    "id": "eef18a7a-f259-9a26-7206-51bacc81ca9f",
-    "ts": "2027-01-01T07:58:43.056Z",
-    "ch": "lestubesfranco",
-    "artists": "Francis Cabrel",
-    "title": "Te ressembler (Edit Single)"
   }
 ]
