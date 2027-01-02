@@ -1,5 +1,26 @@
 [
   {
+    "id": "d577d119-78cc-5936-cc60-5eb5f7dfa12c",
+    "ts": "2027-01-02T07:07:41.114Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Job steady (1994)"
+  },
+  {
+    "id": "5978438b-4753-d7cc-5203-4d815083d1df",
+    "ts": "2027-01-02T07:06:00.279Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Lindbergh (1968)"
+  },
+  {
+    "id": "c33fad7d-920d-ccd3-9c25-33898021f5fc",
+    "ts": "2027-01-02T07:05:47.692Z",
+    "ch": "influencefranco",
+    "artists": "Léonie Gray",
+    "title": "Superwoman (Deluxe)"
+  },
+  {
     "id": "de348f98-b87e-3399-7780-f16c6fd0a207",
     "ts": "2027-01-02T07:04:35.899Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Roch Voisine",
     "title": "Darlin' (1990)"
-  },
-  {
-    "id": "7da7c79c-1f67-7c05-d2c6-23798187cf63",
-    "ts": "2027-01-01T12:06:28.325Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Trop d'amour (1995)"
-  },
-  {
-    "id": "6fb812a1-81f2-3e6f-2862-188de35f3c4e",
-    "ts": "2027-01-01T12:06:22.145Z",
-    "ch": "influencefranco",
-    "artists": "Theo Feels & Mayfly",
-    "title": "favorite shade (Version Française)"
-  },
-  {
-    "id": "40832972-8717-f31f-8e4b-daa58e2bf2ec",
-    "ts": "2027-01-01T12:04:21.406Z",
-    "ch": "attitudefranco",
-    "artists": "Ton Neveu",
-    "title": "Tonnerre"
   }
 ]
