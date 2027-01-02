@@ -1,5 +1,26 @@
 [
   {
+    "id": "e71479b0-a23b-5213-c765-55d93f9d04fc",
+    "ts": "2027-01-02T03:08:40.788Z",
+    "ch": "attitudefranco",
+    "artists": "Nick Neo",
+    "title": "La reponse"
+  },
+  {
+    "id": "0bfb989e-b058-502c-40d0-1845e5399e74",
+    "ts": "2027-01-02T03:06:26.049Z",
+    "ch": "lestubesfranco",
+    "artists": "Malajube",
+    "title": "Étienne d'aout (2006)"
+  },
+  {
+    "id": "592850b4-cfb0-e9e6-492c-e3fb850be6b3",
+    "ts": "2027-01-02T03:06:14.404Z",
+    "ch": "influencefranco",
+    "artists": "Irdens Exantus",
+    "title": "Vices & Porcelaine (feat. SHAH FRANK)"
+  },
+  {
     "id": "fffd9032-d093-f617-502e-f3b55a26cab8",
     "ts": "2027-01-02T03:04:58.236Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Salome Leclerc",
     "title": "Tourne encore (2011)"
-  },
-  {
-    "id": "9fadaf34-384a-4107-1f0b-120b78626105",
-    "ts": "2027-01-01T08:08:22.009Z",
-    "ch": "influencefranco",
-    "artists": "Corneille & Soolking",
-    "title": "Seul au monde (feat. Soolking)"
-  },
-  {
-    "id": "43246f69-3ee4-0137-5b38-a743bd449693",
-    "ts": "2027-01-01T08:06:50.784Z",
-    "ch": "attitudefranco",
-    "artists": "Gerry Boulet",
-    "title": "Toujours vivant (1988)"
-  },
-  {
-    "id": "c45101b8-3d95-46a8-967b-d561abb03056",
-    "ts": "2027-01-01T08:05:57.590Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Les etoiles filantes (2004)"
   }
 ]
