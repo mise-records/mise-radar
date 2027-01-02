@@ -1,5 +1,26 @@
 [
   {
+    "id": "3e472ca0-6d13-4481-b725-4521e0ce4784",
+    "ts": "2027-01-02T01:37:09.108Z",
+    "ch": "attitudefranco",
+    "artists": "Melissa Ouimet",
+    "title": "SOS"
+  },
+  {
+    "id": "72140402-7073-92df-5dc8-1ec02ed85a2f",
+    "ts": "2027-01-02T01:37:02.571Z",
+    "ch": "influencefranco",
+    "artists": "Marjolaine Morasse",
+    "title": "Salut, ça va, je t'aime"
+  },
+  {
+    "id": "20432471-0f28-509b-b543-015fbffa4b64",
+    "ts": "2027-01-02T01:36:31.019Z",
+    "ch": "lestubesfranco",
+    "artists": "Martine St-Clair",
+    "title": "Lavez, lavez (1990)"
+  },
+  {
     "id": "980793a7-2967-74d9-6c6d-2e270f3cb6f9",
     "ts": "2027-01-02T01:34:42.112Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Sam & The Terrible News",
     "title": "Revolver (Version francaise)"
-  },
-  {
-    "id": "c42a2c84-22e2-dd8e-161a-11c6596fa361",
-    "ts": "2027-01-01T06:40:10.508Z",
-    "ch": "lestubesfranco",
-    "artists": "Emmanuelle",
-    "title": "Le monde a l'envers (1973)"
-  },
-  {
-    "id": "d7a5fcae-222c-4721-c388-3eccbd6e6b79",
-    "ts": "2027-01-01T06:38:08.208Z",
-    "ch": "attitudefranco",
-    "artists": "StJean68",
-    "title": "STOIQUE"
-  },
-  {
-    "id": "fbe4c8c7-983e-c628-acb6-4555dd09f6c4",
-    "ts": "2027-01-01T06:36:54.385Z",
-    "ch": "attitudefranco",
-    "artists": "Enfants Sauvages",
-    "title": "Peau"
   }
 ]
