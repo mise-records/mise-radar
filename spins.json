@@ -1,5 +1,40 @@
 [
   {
+    "id": "5bf709b7-44b8-c59c-941f-9cff78bd603a",
+    "ts": "2027-01-02T02:49:03.155Z",
+    "ch": "attitudefranco",
+    "artists": "Zebulon",
+    "title": "Marie-Louise (1994)"
+  },
+  {
+    "id": "ff5a64da-916d-6e5d-235c-2af043efc280",
+    "ts": "2027-01-02T02:47:57.379Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Partout"
+  },
+  {
+    "id": "01dfc8c4-ccf4-3fb7-1416-e3697b9ce493",
+    "ts": "2027-01-02T02:47:54.656Z",
+    "ch": "influencefranco",
+    "artists": "MJE Cassettes",
+    "title": "Un mirage"
+  },
+  {
+    "id": "a99868d6-db29-5ecd-bb44-d0bca8fa7648",
+    "ts": "2027-01-02T02:45:45.397Z",
+    "ch": "influencefranco",
+    "artists": "Loryann",
+    "title": "Gimme Some Love (VF)"
+  },
+  {
+    "id": "87dfd132-e5d4-1ac1-dfdc-ff8c263ceb40",
+    "ts": "2027-01-02T02:44:36.456Z",
+    "ch": "attitudefranco",
+    "artists": "Oli Féra",
+    "title": "Pick-up truck"
+  },
+  {
     "id": "f20bd9f8-eedd-fb84-69ab-1a12231b29d0",
     "ts": "2027-01-02T02:42:12.993Z",
     "ch": "influencefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Blanc Dehors",
     "title": "Parachute"
-  },
-  {
-    "id": "43b1889b-8f3d-a8f8-80a2-8fe5a7543e86",
-    "ts": "2027-01-01T07:48:58.886Z",
-    "ch": "influencefranco",
-    "artists": "Fredz",
-    "title": "Extraordinaire"
-  },
-  {
-    "id": "256a91f8-c9f9-dc6a-705f-de5c7f4cfae4",
-    "ts": "2027-01-01T07:48:57.803Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Siffler sur la colline (1969)"
-  },
-  {
-    "id": "662f26e5-c350-267c-7a50-60ce3514ef3c",
-    "ts": "2027-01-01T07:47:05.951Z",
-    "ch": "attitudefranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Sauvez Mon Ame (1990)"
-  },
-  {
-    "id": "c54c09b3-b4cd-cd64-0e7f-feef16fad9e6",
-    "ts": "2027-01-01T07:46:20.629Z",
-    "ch": "influencefranco",
-    "artists": "Benny Adam, Khadija El Warzazia",
-    "title": "Mok ya mok"
-  },
-  {
-    "id": "181209f1-4987-c0af-dcb4-252b2ee5f912",
-    "ts": "2027-01-01T07:44:50.253Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Tell",
-    "title": "Souvent, longtemps, enormement (1982)"
   }
 ]
