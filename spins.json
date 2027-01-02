@@ -1,5 +1,33 @@
 [
   {
+    "id": "a9a6e09c-cbc2-dc3c-364e-080faba907a5",
+    "ts": "2027-01-02T12:18:48.393Z",
+    "ch": "attitudefranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis Perdu (2002)"
+  },
+  {
+    "id": "9760dab8-8bcb-dd4f-6c14-17992f4670b1",
+    "ts": "2027-01-02T12:17:18.197Z",
+    "ch": "lestubesfranco",
+    "artists": "Cafeine",
+    "title": "La fin du monde (2006)"
+  },
+  {
+    "id": "5d9bbb2d-1f62-e227-b8fa-b11d424135f2",
+    "ts": "2027-01-02T12:15:23.910Z",
+    "ch": "influencefranco",
+    "artists": "Sans Pression",
+    "title": "Territoire hostile (1999)"
+  },
+  {
+    "id": "c28a6678-d689-c30a-f924-87d45bfba76e",
+    "ts": "2027-01-02T12:15:16.341Z",
+    "ch": "attitudefranco",
+    "artists": "Emmanuel Dubelman & Catherine Laurin",
+    "title": "J'pense Sahel"
+  },
+  {
     "id": "f9d304d8-2920-514c-d12a-10f7f21a97a0",
     "ts": "2027-01-02T12:13:24.370Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Desjardins",
     "title": "Le bon gars (1990)"
-  },
-  {
-    "id": "e875a72a-5cf3-6f56-836c-43384165b9c0",
-    "ts": "2027-01-01T17:15:19.986Z",
-    "ch": "influencefranco",
-    "artists": "Waahli",
-    "title": "Bliye Sa"
-  },
-  {
-    "id": "6240d07a-c948-ecc3-37b3-e7f5249d5d71",
-    "ts": "2027-01-01T17:14:52.897Z",
-    "ch": "attitudefranco",
-    "artists": "Mimi O'Bonsawin",
-    "title": "Elle danse (Boogát remix)"
-  },
-  {
-    "id": "6b4bf6e8-d3b1-e102-5c79-b44436cdf3db",
-    "ts": "2027-01-01T17:13:41.094Z",
-    "ch": "lestubesfranco",
-    "artists": "Ariane Moffatt",
-    "title": "Montreal (2005)"
-  },
-  {
-    "id": "f8cbe2e6-662c-07bd-c821-7c6789b7006f",
-    "ts": "2027-01-01T17:12:50.368Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Lendemain"
   }
 ]
