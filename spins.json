@@ -1,5 +1,26 @@
 [
   {
+    "id": "25e9ee8a-6dcb-34b3-c524-f32e8774a593",
+    "ts": "2027-01-02T13:02:38.323Z",
+    "ch": "influencefranco",
+    "artists": "Swing",
+    "title": "ILY"
+  },
+  {
+    "id": "a679002e-07cf-73a5-f22e-bc6abc2bb56d",
+    "ts": "2027-01-02T13:01:40.004Z",
+    "ch": "attitudefranco",
+    "artists": "Jonquille",
+    "title": "Tu prendras des detours"
+  },
+  {
+    "id": "06eb14ae-4631-2fa5-080d-95fef4d26cb5",
+    "ts": "2027-01-02T13:01:10.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Mes Aieux",
+    "title": "Degenerations (2005)"
+  },
+  {
     "id": "37b4c42b-3edd-9fdc-4abd-5074acac7298",
     "ts": "2027-01-02T12:59:32.037Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Dramatik",
     "title": "Le disque court d'un roi"
-  },
-  {
-    "id": "d0b37290-c364-1be8-0c3c-46da7b9cc2b1",
-    "ts": "2027-01-01T18:02:11.785Z",
-    "ch": "attitudefranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "Merci Ben!"
-  },
-  {
-    "id": "d91b960e-c991-cf28-69e1-20a6da10ac13",
-    "ts": "2027-01-01T18:01:32.280Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Juste pour voir le monde (1998)"
-  },
-  {
-    "id": "1236e96e-903e-abe0-0747-db140bf68854",
-    "ts": "2027-01-01T17:59:42.023Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
   }
 ]
