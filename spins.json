@@ -1,5 +1,54 @@
 [
   {
+    "id": "e51d4cd4-65a1-43d5-29a0-680a794d3fa2",
+    "ts": "2027-01-02T14:04:00.348Z",
+    "ch": "attitudefranco",
+    "artists": "Celine Dion",
+    "title": "Je danse dans ma tete (1991)"
+  },
+  {
+    "id": "92859219-d9af-1d40-2531-eec1dca7a88f",
+    "ts": "2027-01-02T14:03:54.986Z",
+    "ch": "influencefranco",
+    "artists": "Zach Scott & Jeunes rêveurs",
+    "title": "Bien Ensemble"
+  },
+  {
+    "id": "f23d542a-0e25-b0c9-91fb-85cc1f15dc90",
+    "ts": "2027-01-02T14:01:26.100Z",
+    "ch": "attitudefranco",
+    "artists": "Mario McFly",
+    "title": "Temps mort"
+  },
+  {
+    "id": "5427c965-71b2-6ae6-c72b-a76baadf887f",
+    "ts": "2027-01-02T14:01:16.278Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
+    "id": "87523c6c-3c54-f817-5652-43b5f4c53854",
+    "ts": "2027-01-02T14:00:41.502Z",
+    "ch": "lestubesfranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
+    "id": "ef120b33-1425-0298-bfdc-e229e07c5adb",
+    "ts": "2027-01-02T13:59:17.353Z",
+    "ch": "influencefranco",
+    "artists": "Manon Lisa",
+    "title": "Le Petit Pecheur"
+  },
+  {
+    "id": "acf9da87-1a07-f739-8132-fa26c5fda930",
+    "ts": "2027-01-02T13:58:54.122Z",
+    "ch": "attitudefranco",
+    "artists": "Virginie B",
+    "title": "Hana"
+  },
+  {
     "id": "75ae19c3-45c7-231b-e068-4beb2798dd1c",
     "ts": "2027-01-02T13:57:28.118Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Marco Ema, Rose Perron",
     "title": "Tarot"
-  },
-  {
-    "id": "351d3a0e-f8ee-3a43-e309-a50b17e498f7",
-    "ts": "2027-01-01T19:08:07.440Z",
-    "ch": "influencefranco",
-    "artists": "Brigitte Boisjoli",
-    "title": "Sans regret (2014)"
-  },
-  {
-    "id": "41b58f40-57d3-6b36-3975-3a27be075ef7",
-    "ts": "2027-01-01T19:07:49.657Z",
-    "ch": "lestubesfranco",
-    "artists": "Paul Piche",
-    "title": "Je legue a la mer (1988)"
-  },
-  {
-    "id": "274ae819-7856-7120-7706-b06f11fecbd4",
-    "ts": "2027-01-01T19:06:42.988Z",
-    "ch": "attitudefranco",
-    "artists": "Les Madriers",
-    "title": "Le vieux chagrin"
-  },
-  {
-    "id": "410a8f0c-328b-6f65-4bb5-b57264a558ac",
-    "ts": "2027-01-01T19:05:19.454Z",
-    "ch": "influencefranco",
-    "artists": "M!ND",
-    "title": "À Moi (feat. Lostboy Carlos)"
-  },
-  {
-    "id": "ec999516-cc16-28dd-2a80-f8c513c82863",
-    "ts": "2027-01-01T19:04:09.784Z",
-    "ch": "lestubesfranco",
-    "artists": "Francoise Hardy",
-    "title": "Soleil (1970)"
-  },
-  {
-    "id": "fbd94b73-9c07-e098-a479-86ebccbdf9ec",
-    "ts": "2027-01-01T19:03:31.624Z",
-    "ch": "attitudefranco",
-    "artists": "Vincent Vallières",
-    "title": "Je marche comme on tombe"
-  },
-  {
-    "id": "2919c33b-c5ae-867f-a2bb-5c8aab75d9db",
-    "ts": "2027-01-01T19:03:06.275Z",
-    "ch": "influencefranco",
-    "artists": "Jay Jay",
-    "title": "SCOTT"
   }
 ]
