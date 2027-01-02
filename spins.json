@@ -1,5 +1,26 @@
 [
   {
+    "id": "161f0454-ead1-dd1c-7e6f-4fd4bad578d0",
+    "ts": "2027-01-02T00:44:20.509Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "Melancolie"
+  },
+  {
+    "id": "c949765a-c38a-9e17-61c8-76e607c4a7a7",
+    "ts": "2027-01-02T00:42:52.831Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "La Manic (1966)"
+  },
+  {
+    "id": "d7f9d6d0-8ef5-7ad3-104f-c6609fac0e81",
+    "ts": "2027-01-02T00:42:43.096Z",
+    "ch": "attitudefranco",
+    "artists": "Groovy Aardvark",
+    "title": "Boisson d'avril (1996)"
+  },
+  {
     "id": "89278a07-95b6-7f5d-9fa6-da1b42149f09",
     "ts": "2027-01-02T00:40:45.312Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Fanny Bloom",
     "title": "Ton coeur qui bat"
-  },
-  {
-    "id": "e41092ef-ab2f-8dd8-5de3-6857c7fabef7",
-    "ts": "2027-01-01T05:51:27.611Z",
-    "ch": "attitudefranco",
-    "artists": "Mardi Noir",
-    "title": "Je tire sur la lune"
-  },
-  {
-    "id": "f09d0165-5bb2-ba7a-3f04-269c11bdf34f",
-    "ts": "2027-01-01T05:49:16.210Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin",
-    "title": "Dans la foule"
-  },
-  {
-    "id": "1754af6d-1da9-0eb3-d917-69c47c232db0",
-    "ts": "2027-01-01T05:47:55.153Z",
-    "ch": "lestubesfranco",
-    "artists": "Catherine Lara",
-    "title": "Nuit magique (1986)"
   }
 ]
