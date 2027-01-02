@@ -1,5 +1,47 @@
 [
   {
+    "id": "aea68ecd-b826-4ada-f2c8-8964def11537",
+    "ts": "2027-01-02T10:28:08.939Z",
+    "ch": "attitudefranco",
+    "artists": "Chaude Chaleur",
+    "title": "Chambre noire"
+  },
+  {
+    "id": "c918d338-64e2-4a1a-8c38-41582e38c513",
+    "ts": "2027-01-02T10:27:44.733Z",
+    "ch": "lestubesfranco",
+    "artists": "Pauline Julien",
+    "title": "Un nouveau jour va se lever (1970)"
+  },
+  {
+    "id": "98d2ccf2-7516-5341-6976-122d0c176ac6",
+    "ts": "2027-01-02T10:27:42.590Z",
+    "ch": "influencefranco",
+    "artists": "Raccoon",
+    "title": "Fayolle"
+  },
+  {
+    "id": "987a217a-c922-6f78-8a75-56438037b965",
+    "ts": "2027-01-02T10:25:13.463Z",
+    "ch": "attitudefranco",
+    "artists": "Mathieu petitBIG Leduc",
+    "title": "La petite chanson"
+  },
+  {
+    "id": "0830eff9-d09c-f4de-73cd-3d096a167685",
+    "ts": "2027-01-02T10:25:07.330Z",
+    "ch": "lestubesfranco",
+    "artists": "France Gall",
+    "title": "Poupee de cire poupee de son (1965)"
+  },
+  {
+    "id": "b41b1de0-7804-c127-d309-5defc8ce92dd",
+    "ts": "2027-01-02T10:24:03.567Z",
+    "ch": "influencefranco",
+    "artists": "Emile Proulx-Cloutier",
+    "title": "Race de monde (2013)"
+  },
+  {
     "id": "b69bf895-d71b-694c-3c6d-365581b8db36",
     "ts": "2027-01-02T10:21:52.749Z",
     "ch": "attitudefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Jodo Kast, L'Gros, DJ.Horg",
     "title": "Hard"
-  },
-  {
-    "id": "6ccaaee6-5b2e-8b35-bf94-619dc34540ca",
-    "ts": "2027-01-01T15:28:03.633Z",
-    "ch": "attitudefranco",
-    "artists": "Thomas Fersen",
-    "title": "Au café de la paix (1995)"
-  },
-  {
-    "id": "e307c80c-5702-93f4-874b-75d967609757",
-    "ts": "2027-01-01T15:26:26.447Z",
-    "ch": "influencefranco",
-    "artists": "Gros Big",
-    "title": "Quebec Blues"
-  },
-  {
-    "id": "e713fe70-df49-8f23-4243-ac4dafa74798",
-    "ts": "2027-01-01T15:26:21.198Z",
-    "ch": "lestubesfranco",
-    "artists": "La Chicane",
-    "title": "Calvaire (1998)"
-  },
-  {
-    "id": "e1763425-fdf3-8828-99ef-a9a1f8b576a3",
-    "ts": "2027-01-01T15:24:30.910Z",
-    "ch": "attitudefranco",
-    "artists": "Maheja",
-    "title": "Je fais confiance au temps"
-  },
-  {
-    "id": "6f2b2a7f-9be8-7dcd-bd12-9381a674fb69",
-    "ts": "2027-01-01T15:23:52.204Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "f0b8af21-8290-dfcd-13a3-06034d592cb9",
-    "ts": "2027-01-01T15:23:08.415Z",
-    "ch": "lestubesfranco",
-    "artists": "Chinatown",
-    "title": "Apprendre à danser"
   }
 ]
