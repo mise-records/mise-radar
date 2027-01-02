@@ -1,5 +1,26 @@
 [
   {
+    "id": "e86cf82f-c557-ea65-b84c-b41ef17dcca9",
+    "ts": "2027-01-02T00:26:16.575Z",
+    "ch": "influencefranco",
+    "artists": "Webster",
+    "title": "Palestina"
+  },
+  {
+    "id": "a696577c-9b94-f467-2f13-d46f644bb493",
+    "ts": "2027-01-02T00:25:41.301Z",
+    "ch": "attitudefranco",
+    "artists": "Paige Barlow",
+    "title": "Et puis merde"
+  },
+  {
+    "id": "f93b732b-857d-2cd6-7c63-1aa6c9ad07fc",
+    "ts": "2027-01-02T00:25:02.198Z",
+    "ch": "lestubesfranco",
+    "artists": "Francis Cabrel",
+    "title": "Je t'aimais, je t'aime, je ... (1994)"
+  },
+  {
     "id": "4f84a433-a847-aa45-cfb4-06dc69884569",
     "ts": "2027-01-02T00:23:23.881Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Yannick",
     "title": "Ces soirees la (2000)"
-  },
-  {
-    "id": "b7992526-0160-1e4f-c998-2ffac3736d4c",
-    "ts": "2027-01-01T05:34:58.679Z",
-    "ch": "attitudefranco",
-    "artists": "Fred Booster",
-    "title": "Le sergent recruteur/La 153/St-Tite Express"
-  },
-  {
-    "id": "a61ae001-f8cf-e52d-26b7-2722887b6e4b",
-    "ts": "2027-01-01T05:34:30.242Z",
-    "ch": "influencefranco",
-    "artists": "King",
-    "title": "Les vrais soldats (2000)"
-  },
-  {
-    "id": "bfc1f527-fa46-d7f7-3155-89832e3bd4c7",
-    "ts": "2027-01-01T05:33:04.559Z",
-    "ch": "attitudefranco",
-    "artists": "Les Breastfeeders",
-    "title": "Mini jupe et watusi"
   }
 ]
