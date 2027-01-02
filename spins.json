@@ -1,5 +1,40 @@
 [
   {
+    "id": "bed6701a-4a0d-1b59-fa78-7683f25019e6",
+    "ts": "2027-01-02T06:02:47.547Z",
+    "ch": "influencefranco",
+    "artists": "Coeur de pirate",
+    "title": "On s'aimera toujours"
+  },
+  {
+    "id": "aabf9560-1e9b-4a5f-ea84-4bb09cd56933",
+    "ts": "2027-01-02T06:02:14.350Z",
+    "ch": "lestubesfranco",
+    "artists": "Boule Noire",
+    "title": "Aimes-tu la vie comme moi (1976)"
+  },
+  {
+    "id": "a098e5c1-08c1-c0c2-3241-3bbd22c42ad4",
+    "ts": "2027-01-02T06:02:08.115Z",
+    "ch": "attitudefranco",
+    "artists": "Messe",
+    "title": "Gaz"
+  },
+  {
+    "id": "902ad288-7a28-7dd4-107e-0710bf94956f",
+    "ts": "2027-01-02T06:00:31.774Z",
+    "ch": "attitudefranco",
+    "artists": "PasMort",
+    "title": "Homme-rat"
+  },
+  {
+    "id": "bb0ea86b-0070-b99f-b6bc-65e480ee21e4",
+    "ts": "2027-01-02T05:58:46.578Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Revolte vers (feat. Dan Fiyah Beats)"
+  },
+  {
     "id": "92e9dabf-22dc-3d80-f7d1-07600b674580",
     "ts": "2027-01-02T05:58:24.210Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jay Trepanier",
     "title": "Si le ciel tombe"
-  },
-  {
-    "id": "b9b5c49c-705c-7132-7b82-dc7c77c8cc93",
-    "ts": "2027-01-01T11:05:43.693Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Colocs",
-    "title": "La rue principale (1993)"
-  },
-  {
-    "id": "e5f6497a-4aa3-c2ea-7f90-958a3e039589",
-    "ts": "2027-01-01T11:04:42.894Z",
-    "ch": "influencefranco",
-    "artists": "Greezy",
-    "title": "JUSQU'AU LENDEMAIN"
-  },
-  {
-    "id": "02f97e2e-d002-9797-bc37-b945d900168d",
-    "ts": "2027-01-01T11:03:44.265Z",
-    "ch": "attitudefranco",
-    "artists": "Celine Dion",
-    "title": "Ziggy (Un garçon...) (1991)"
-  },
-  {
-    "id": "a55855ff-1464-ffa8-57c4-4c3c13b650b5",
-    "ts": "2027-01-01T11:02:10.756Z",
-    "ch": "influencefranco",
-    "artists": "Aswell",
-    "title": "Mon baby"
-  },
-  {
-    "id": "e510da8e-e19a-0316-3c75-a9884b93047e",
-    "ts": "2027-01-01T11:01:42.272Z",
-    "ch": "lestubesfranco",
-    "artists": "Luce Dufault",
-    "title": "Des milliards de choses"
   }
 ]
