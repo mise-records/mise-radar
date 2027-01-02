@@ -1,5 +1,47 @@
 [
   {
+    "id": "1665d90c-e9c0-5777-3de6-0dc4e0e57f54",
+    "ts": "2027-01-02T11:49:50.207Z",
+    "ch": "influencefranco",
+    "artists": "Jeunes rêveurs",
+    "title": "D'la misère"
+  },
+  {
+    "id": "9bd8350a-55a5-40c1-30af-8e302ac714cc",
+    "ts": "2027-01-02T11:49:43.716Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'amour",
+    "title": "Le bonheur te fait de l'oeil (2007)"
+  },
+  {
+    "id": "078255d1-881d-82bf-0f21-8b321f9b29f2",
+    "ts": "2027-01-02T11:48:31.450Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aime",
+    "title": "Moi je taime"
+  },
+  {
+    "id": "cd5d5e6d-bb9e-8f22-6313-5080745330ff",
+    "ts": "2027-01-02T11:46:05.196Z",
+    "ch": "influencefranco",
+    "artists": "Souldia & Cupidon",
+    "title": "Jusqu'a la fin"
+  },
+  {
+    "id": "4457baa3-2077-a4ae-4908-1b0da942a900",
+    "ts": "2027-01-02T11:46:01.289Z",
+    "ch": "lestubesfranco",
+    "artists": "Gerry Boulet",
+    "title": "Un beau grand bateau"
+  },
+  {
+    "id": "4c5c104e-0996-4f98-9365-564a3b06d8b5",
+    "ts": "2027-01-02T11:44:45.224Z",
+    "ch": "attitudefranco",
+    "artists": "Richard Seguin",
+    "title": "Journee d'Amerique (1988)"
+  },
+  {
     "id": "b20fc140-c77d-8ec3-9a78-18d3260c3019",
     "ts": "2027-01-02T11:43:00.582Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jean-Francois Pauze",
     "title": "Emmele dans ses ch'veux"
-  },
-  {
-    "id": "e96f863e-06b9-251f-aad7-5ff35da4787b",
-    "ts": "2027-01-01T16:49:12.272Z",
-    "ch": "lestubesfranco",
-    "artists": "Vanessa Paradis",
-    "title": "Tandem (1990)"
-  },
-  {
-    "id": "2cc43f3f-28f3-ef40-c5d1-d50182bdd02b",
-    "ts": "2027-01-01T16:48:32.793Z",
-    "ch": "attitudefranco",
-    "artists": "marguerite",
-    "title": "les avions"
-  },
-  {
-    "id": "cff4844e-b365-61f1-2538-41901bf46037",
-    "ts": "2027-01-01T16:48:24.871Z",
-    "ch": "influencefranco",
-    "artists": "Souldia & Cupidon",
-    "title": "Jusqu'a la fin"
-  },
-  {
-    "id": "4983b414-7e91-31a4-4b83-0db37363dbe3",
-    "ts": "2027-01-01T16:46:18.618Z",
-    "ch": "lestubesfranco",
-    "artists": "Pierre Lapointe",
-    "title": "La foret des mal aimes (2006)"
-  },
-  {
-    "id": "e0b96732-9e9a-cd65-2eb7-74664662b8ba",
-    "ts": "2027-01-01T16:44:35.830Z",
-    "ch": "influencefranco",
-    "artists": "Sir Pathétik",
-    "title": "Pour mon pays (2006)"
-  },
-  {
-    "id": "52f616e3-f82a-0021-ab98-6144f86cdaca",
-    "ts": "2027-01-01T16:44:22.068Z",
-    "ch": "attitudefranco",
-    "artists": "Marie Philippe",
-    "title": "Je reve encore (1987)"
   }
 ]
