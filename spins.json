@@ -1,5 +1,33 @@
 [
   {
+    "id": "813e5d4d-43fa-3029-c3e5-2c0098f11d13",
+    "ts": "2027-01-02T03:39:07.409Z",
+    "ch": "attitudefranco",
+    "artists": "Laurence-Anne",
+    "title": "C'est un virus"
+  },
+  {
+    "id": "a746ed4a-7785-44b0-4ec1-575004a79ee8",
+    "ts": "2027-01-02T03:37:06.678Z",
+    "ch": "influencefranco",
+    "artists": "Rainmen",
+    "title": "Le plus connu des inconnus"
+  },
+  {
+    "id": "3df3539c-0672-f2db-c0a0-182b0214e0f0",
+    "ts": "2027-01-02T03:36:48.901Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Ici-bas"
+  },
+  {
+    "id": "0de6803a-4d6e-871d-1ffb-338dac546889",
+    "ts": "2027-01-02T03:34:59.349Z",
+    "ch": "attitudefranco",
+    "artists": "Balcon sans princesse",
+    "title": "Nouvelles couleurs"
+  },
+  {
     "id": "46f0cc95-337a-860e-79e6-9488e1bd0c8a",
     "ts": "2027-01-02T03:32:56.689Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Adib Alkhalidey",
     "title": "Tourterelle"
-  },
-  {
-    "id": "56858730-6c2b-a70e-6208-05a0ef536f4f",
-    "ts": "2027-01-01T08:36:50.117Z",
-    "ch": "influencefranco",
-    "artists": "Koriass",
-    "title": "Cinq a sept"
-  },
-  {
-    "id": "7e76ad98-46a5-a86d-d205-71a46c398566",
-    "ts": "2027-01-01T08:36:17.921Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Dubois",
-    "title": "Comme un million de gens (1966)"
-  },
-  {
-    "id": "9c185a24-383e-1b6e-0a36-c7c1167b60fb",
-    "ts": "2027-01-01T08:34:24.450Z",
-    "ch": "attitudefranco",
-    "artists": "Lydia Kepinski",
-    "title": "Juste Amis [feat. Simon Proulx]"
-  },
-  {
-    "id": "a48663c9-1766-7aaf-3df1-3a17aca8e783",
-    "ts": "2027-01-01T08:34:02.651Z",
-    "ch": "influencefranco",
-    "artists": "Shreez, Tizzo & Le Ice",
-    "title": "Discontinué (feat. Peeda)"
   }
 ]
