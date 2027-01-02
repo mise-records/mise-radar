@@ -1,5 +1,47 @@
 [
   {
+    "id": "980793a7-2967-74d9-6c6d-2e270f3cb6f9",
+    "ts": "2027-01-02T01:34:42.112Z",
+    "ch": "influencefranco",
+    "artists": "Mikalya, Izzy-S",
+    "title": "Wonder Woman"
+  },
+  {
+    "id": "48c4a06e-319b-6bc7-6a32-c4f5e65ecfc4",
+    "ts": "2027-01-02T01:33:32.886Z",
+    "ch": "attitudefranco",
+    "artists": "Surette",
+    "title": "Fou fou fou"
+  },
+  {
+    "id": "b864e2ae-6d62-40c5-b6e1-f3a8837af9cc",
+    "ts": "2027-01-02T01:33:25.244Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Trois Accords",
+    "title": "Dans mon corps (2009)"
+  },
+  {
+    "id": "d3bf9773-a29a-39f3-0585-9c561caff29d",
+    "ts": "2027-01-02T01:31:49.026Z",
+    "ch": "influencefranco",
+    "artists": "Laurence St-martin, Adamo",
+    "title": "Premier Rodeo"
+  },
+  {
+    "id": "0fe80b7d-5e31-fd68-aef5-6811d69ba495",
+    "ts": "2027-01-02T01:31:25.366Z",
+    "ch": "attitudefranco",
+    "artists": "Yocto",
+    "title": "Dactylo"
+  },
+  {
+    "id": "e49a5a59-506b-9550-f24f-9fa53a1e07c1",
+    "ts": "2027-01-02T01:30:05.730Z",
+    "ch": "lestubesfranco",
+    "artists": "Fouki",
+    "title": "80s"
+  },
+  {
     "id": "edf4d0c7-9596-820a-b5bd-f7c4d5ba08e7",
     "ts": "2027-01-02T01:28:42.183Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Enfants Sauvages",
     "title": "Peau"
-  },
-  {
-    "id": "516efd47-4ffc-9ad3-a77e-2c1211fbaef7",
-    "ts": "2027-01-01T06:36:10.329Z",
-    "ch": "lestubesfranco",
-    "artists": "K'maro",
-    "title": "Femme like u (2004)"
-  },
-  {
-    "id": "4196b5ad-759d-09d5-f49b-373fb2d33f0b",
-    "ts": "2027-01-01T06:36:08.960Z",
-    "ch": "influencefranco",
-    "artists": "Martine St-Clair",
-    "title": "L'amour est dans tes yeux (1986)"
-  },
-  {
-    "id": "d134eef7-bc6d-cbf1-4d40-c458d0365dce",
-    "ts": "2027-01-01T06:33:57.190Z",
-    "ch": "attitudefranco",
-    "artists": "Canular",
-    "title": "Limonade"
-  },
-  {
-    "id": "746f3929-9c87-6c8a-7667-1f9951ba8a9b",
-    "ts": "2027-01-01T06:33:41.981Z",
-    "ch": "lestubesfranco",
-    "artists": "France Gall",
-    "title": "Poupee de cire poupee de son (1965)"
-  },
-  {
-    "id": "26717460-4b97-c135-4729-715d5161ee73",
-    "ts": "2027-01-01T06:32:22.520Z",
-    "ch": "influencefranco",
-    "artists": "Dubmatique",
-    "title": "Soul pleureur (1997)"
-  },
-  {
-    "id": "33156006-bf22-bfae-c736-950c33804776",
-    "ts": "2027-01-01T06:30:37.795Z",
-    "ch": "lestubesfranco",
-    "artists": "Louise Attaque",
-    "title": "J't'emmene au vent (1997)"
   }
 ]
