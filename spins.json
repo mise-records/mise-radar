@@ -1,5 +1,33 @@
 [
   {
+    "id": "99e89ee6-610b-f966-e579-5044842b84c1",
+    "ts": "2027-01-02T02:19:17.970Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "6ac2bdf8-5ab7-6fcf-91f5-9b7849eae9cf",
+    "ts": "2027-01-02T02:18:25.864Z",
+    "ch": "influencefranco",
+    "artists": "Sarah",
+    "title": "Tu me manques"
+  },
+  {
+    "id": "fb43fb9d-a7ee-2a4e-6eb9-b85805ff249f",
+    "ts": "2027-01-02T02:18:23.567Z",
+    "ch": "attitudefranco",
+    "artists": "VINCENT KHOUNI",
+    "title": "Accident"
+  },
+  {
+    "id": "96478e34-91e0-673e-77ed-e379dbd3d432",
+    "ts": "2027-01-02T02:15:40.314Z",
+    "ch": "attitudefranco",
+    "artists": "Carla Chanelle",
+    "title": "Lilas"
+  },
+  {
     "id": "13f3573d-c94b-e2e6-b150-a5b7fd06bdf5",
     "ts": "2027-01-02T02:15:10.029Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Emmanuelle Querry",
     "title": "Quatre coins"
-  },
-  {
-    "id": "01177fb6-a278-200e-a887-784092401e27",
-    "ts": "2027-01-01T07:20:08.234Z",
-    "ch": "attitudefranco",
-    "artists": "LeGlobe",
-    "title": "L'age du Bronze"
-  },
-  {
-    "id": "25532e99-bada-76c1-fb39-7c9cc37b83dd",
-    "ts": "2027-01-01T07:19:34.127Z",
-    "ch": "lestubesfranco",
-    "artists": "Luc De Larochelliere",
-    "title": "Si Fragile (1990)"
-  },
-  {
-    "id": "64b82480-b1ec-baaa-bdf4-050c95dffb81",
-    "ts": "2027-01-01T07:19:06.826Z",
-    "ch": "influencefranco",
-    "artists": "Fyore",
-    "title": "QUI ÇA?"
-  },
-  {
-    "id": "726a6d16-7be1-bab3-68c8-0cb77fbd78ed",
-    "ts": "2027-01-01T07:16:02.982Z",
-    "ch": "attitudefranco",
-    "artists": "Beau Dommage",
-    "title": "Le blues d'la metropole (ed. remixee) [1975]"
   }
 ]
