@@ -1,5 +1,40 @@
 [
   {
+    "id": "ec2097bb-f069-c04f-f590-e244c4f3ec97",
+    "ts": "2027-01-02T05:28:09.622Z",
+    "ch": "influencefranco",
+    "artists": "Disiz & theodora",
+    "title": "melodrama"
+  },
+  {
+    "id": "ede8cee0-49f6-0774-d212-c5c4c9dfa825",
+    "ts": "2027-01-02T05:28:01.498Z",
+    "ch": "lestubesfranco",
+    "artists": "Roxane Bruneau",
+    "title": "Si jamais on me cherche"
+  },
+  {
+    "id": "0cc32119-c8df-5e00-b948-59250bd3cd37",
+    "ts": "2027-01-02T05:26:53.828Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "La reine (2004)"
+  },
+  {
+    "id": "42214b9f-7083-40cf-2181-5a67b209389b",
+    "ts": "2027-01-02T05:25:24.935Z",
+    "ch": "influencefranco",
+    "artists": "Caracol X High Klassified",
+    "title": "Tout Est Different (remix)"
+  },
+  {
+    "id": "21f83956-ef32-9508-bbcb-6eb33758d09d",
+    "ts": "2027-01-02T05:24:54.932Z",
+    "ch": "lestubesfranco",
+    "artists": "Noir Silence",
+    "title": "On jase de toi (1995)"
+  },
+  {
     "id": "1a6ac567-7e1b-1c16-1e2e-a10b8d961e89",
     "ts": "2027-01-02T05:23:41.275Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Plume Latraverse",
     "title": "Jonquiere (1975)"
-  },
-  {
-    "id": "74ddac3e-2c36-44be-6f72-75c6738023e7",
-    "ts": "2027-01-01T10:30:14.966Z",
-    "ch": "influencefranco",
-    "artists": "Lamar",
-    "title": "Bag&Sell"
-  },
-  {
-    "id": "aa7382c9-b474-a4fc-d786-86f589a760de",
-    "ts": "2027-01-01T10:27:47.891Z",
-    "ch": "attitudefranco",
-    "artists": "Offenbach",
-    "title": "Ayoye (1978)"
-  },
-  {
-    "id": "3afebad1-2ca7-0fc0-1f49-e0d11001e13c",
-    "ts": "2027-01-01T10:27:22.099Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "J't'aime comme un fou (1983)"
-  },
-  {
-    "id": "1c3f3347-ffb2-8b41-787a-d4e5292dbd96",
-    "ts": "2027-01-01T10:27:16.381Z",
-    "ch": "influencefranco",
-    "artists": "Thais",
-    "title": "Arrete de danser"
-  },
-  {
-    "id": "1118c16e-8605-99f1-87d9-3207f3bb0547",
-    "ts": "2027-01-01T10:25:20.803Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "Minable"
   }
 ]
