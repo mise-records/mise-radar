@@ -1,5 +1,40 @@
 [
   {
+    "id": "02220986-359e-9b32-bf14-d2c87a1232e0",
+    "ts": "2027-01-02T05:42:41.876Z",
+    "ch": "attitudefranco",
+    "artists": "The Damn Truth",
+    "title": "C'est mieux comme ça"
+  },
+  {
+    "id": "97a8fa20-00e0-fe58-8f9f-f9f2c31a53e7",
+    "ts": "2027-01-02T05:41:50.020Z",
+    "ch": "lestubesfranco",
+    "artists": "Tex Lecor",
+    "title": "Le frigidaire (1972)"
+  },
+  {
+    "id": "a3cc7bb2-dc03-7371-c434-5f1e503d2243",
+    "ts": "2027-01-02T05:41:16.465Z",
+    "ch": "influencefranco",
+    "artists": "Marie-mai",
+    "title": "C'est moi (2009)"
+  },
+  {
+    "id": "e67c797a-3dfd-b2b2-37d3-d440c22d0eb9",
+    "ts": "2027-01-02T05:40:07.813Z",
+    "ch": "attitudefranco",
+    "artists": "Palais",
+    "title": "Las Vegas (ou rien)"
+  },
+  {
+    "id": "d785b168-314a-81bf-3902-9350967162f7",
+    "ts": "2027-01-02T05:38:43.376Z",
+    "ch": "lestubesfranco",
+    "artists": "Garou",
+    "title": "Reviens (où te caches-tu) (2004)"
+  },
+  {
     "id": "ef15a2d4-d6ad-cebe-7b2e-07e20ee68c26",
     "ts": "2027-01-02T05:36:51.040Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Tizzo & Shreez",
     "title": "Chill?"
-  },
-  {
-    "id": "5de9b246-2ded-6371-47d3-6c5ad744798a",
-    "ts": "2027-01-01T10:44:39.268Z",
-    "ch": "attitudefranco",
-    "artists": "Soucy",
-    "title": "Passer a travers"
-  },
-  {
-    "id": "33b56a54-d878-cfa6-cd59-eb00a6b20565",
-    "ts": "2027-01-01T10:44:16.237Z",
-    "ch": "lestubesfranco",
-    "artists": "Claude Leveillee",
-    "title": "Frederic (1961)"
-  },
-  {
-    "id": "f413ddbd-1174-dcfb-b922-f253df17c216",
-    "ts": "2027-01-01T10:42:43.183Z",
-    "ch": "influencefranco",
-    "artists": "Ruby",
-    "title": "Balenciaga"
-  },
-  {
-    "id": "34c70fef-1a46-e6c7-3ef6-077f15390fdf",
-    "ts": "2027-01-01T10:41:44.348Z",
-    "ch": "lestubesfranco",
-    "artists": "Coeur de Pirate",
-    "title": "Adieu (2011)"
-  },
-  {
-    "id": "8c9758fc-be1a-1f8b-f665-3b80cd9dfdf6",
-    "ts": "2027-01-01T10:40:03.102Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "La legende de Jimmy (1990)"
   }
 ]
