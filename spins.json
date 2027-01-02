@@ -1,5 +1,12 @@
 [
   {
+    "id": "4b7702b7-5f22-5cf1-f32b-880d4ee35264",
+    "ts": "2027-01-02T05:02:19.245Z",
+    "ch": "attitudefranco",
+    "artists": "Alantar",
+    "title": "Velours vulgaire"
+  },
+  {
     "id": "929594cf-e5c6-7f58-e132-d852903d7302",
     "ts": "2027-01-02T05:00:21.713Z",
     "ch": "lestubesfranco",
@@ -6991,12 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Marie Carmen",
     "title": "Ce jour-la (1996)"
-  },
-  {
-    "id": "a834f9d9-8ece-75a6-1fb0-323d3895e45d",
-    "ts": "2027-01-01T10:02:11.407Z",
-    "ch": "influencefranco",
-    "artists": "Atach Tatuq Feat. Dee",
-    "title": "Australie"
   }
 ]
