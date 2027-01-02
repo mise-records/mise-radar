@@ -1,5 +1,47 @@
 [
   {
+    "id": "b3ede085-70fa-5f30-cb9f-f116f10319d1",
+    "ts": "2027-01-02T07:44:30.299Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau",
+    "title": "Une bouteille a la mer"
+  },
+  {
+    "id": "5575b91a-973a-33dc-1eda-463fbd166459",
+    "ts": "2027-01-02T07:43:51.347Z",
+    "ch": "attitudefranco",
+    "artists": "Les Lunatiques",
+    "title": "F*ck that shit"
+  },
+  {
+    "id": "5391fd2f-6e7a-fe3f-b6af-fed72f5b8bec",
+    "ts": "2027-01-02T07:42:21.836Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Piaf chanterait du rock (1989)"
+  },
+  {
+    "id": "6b035e6e-94b3-39b2-b976-8696ab23b0fd",
+    "ts": "2027-01-02T07:41:43.942Z",
+    "ch": "influencefranco",
+    "artists": "KNLO",
+    "title": "C'est beau"
+  },
+  {
+    "id": "dcbe0fb6-bee7-5879-387a-c720edcbee11",
+    "ts": "2027-01-02T07:40:08.774Z",
+    "ch": "attitudefranco",
+    "artists": "Thierry Larose",
+    "title": "Les Amants De Pompei"
+  },
+  {
+    "id": "fa551303-b5fb-aa2f-4257-04389ac88124",
+    "ts": "2027-01-02T07:39:50.988Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Y'a pas grand chose... (1978)"
+  },
+  {
     "id": "b431330c-0fb8-5408-f76b-54abe0de3292",
     "ts": "2027-01-02T07:37:32.184Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Mike Demero & Zagata",
     "title": "Take Me Away (My Love) (v.f.)"
-  },
-  {
-    "id": "87aca9d4-ccea-618e-9046-87001e226448",
-    "ts": "2027-01-01T12:48:02.030Z",
-    "ch": "attitudefranco",
-    "artists": "Jade Lessard",
-    "title": "J'veux pas être ici"
-  },
-  {
-    "id": "7f659a32-ebbb-972c-0a8a-4c0a453239b2",
-    "ts": "2027-01-01T12:47:36.624Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Double vie (1985)"
-  },
-  {
-    "id": "09701d0d-0f1a-2cf0-4ede-244f5cafe947",
-    "ts": "2027-01-01T12:45:50.306Z",
-    "ch": "influencefranco",
-    "artists": "Loud",
-    "title": "56K"
-  },
-  {
-    "id": "5a41968b-6ef4-0705-3abb-99e653b0e5b8",
-    "ts": "2027-01-01T12:44:29.866Z",
-    "ch": "lestubesfranco",
-    "artists": "Rau_Ze",
-    "title": "La dérive"
-  },
-  {
-    "id": "ad884fe9-097a-d149-bb7b-eee66e986610",
-    "ts": "2027-01-01T12:43:44.072Z",
-    "ch": "attitudefranco",
-    "artists": "Matiu",
-    "title": "Jack Monoloy"
-  },
-  {
-    "id": "93fe5b3a-d37e-900b-0b14-f8d86602a939",
-    "ts": "2027-01-01T12:42:24.835Z",
-    "ch": "influencefranco",
-    "artists": "Lartiste, Benny Adam, Nej, khadija taayalt",
-    "title": "HADAK ZINE"
   }
 ]
