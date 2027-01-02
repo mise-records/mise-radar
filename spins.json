@@ -1,5 +1,33 @@
 [
   {
+    "id": "7741ad15-c94b-3247-6a80-8dd292cada61",
+    "ts": "2027-01-02T11:09:38.987Z",
+    "ch": "attitudefranco",
+    "artists": "Djou",
+    "title": "Immobile"
+  },
+  {
+    "id": "4469a382-3bad-fcfb-5f92-ee3e754a6166",
+    "ts": "2027-01-02T11:05:39.310Z",
+    "ch": "influencefranco",
+    "artists": "Le Belladone",
+    "title": "B*TCH (feat. Zea Calla, Sloan Lucas & Fyore)"
+  },
+  {
+    "id": "410db4f9-c073-c54e-c9b9-ca9acc65c539",
+    "ts": "2027-01-02T11:05:36.167Z",
+    "ch": "lestubesfranco",
+    "artists": "Le Show",
+    "title": "L'homme de la rue (1984)"
+  },
+  {
+    "id": "68c6f88b-7984-6aff-5817-8aa1fe3e1b3a",
+    "ts": "2027-01-02T11:04:29.591Z",
+    "ch": "attitudefranco",
+    "artists": "Paul Piche",
+    "title": "Je legue a la mer (1988)"
+  },
+  {
     "id": "d0d9279a-97e2-1f8c-8c7d-80366029bfbe",
     "ts": "2027-01-02T11:03:06.022Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Joe Bocan",
     "title": "Le baiser (1995)"
-  },
-  {
-    "id": "176604fb-c773-9acf-4efa-1acdfde54945",
-    "ts": "2027-01-01T16:07:17.886Z",
-    "ch": "influencefranco",
-    "artists": "William Cloutier",
-    "title": "Ce soir je danse"
-  },
-  {
-    "id": "54a51874-baed-8db2-ad27-3da74a810d24",
-    "ts": "2027-01-01T16:05:22.307Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Trois Accords",
-    "title": "Ouvre tes yeux Simon!"
-  },
-  {
-    "id": "cc998920-80c0-9c2c-60d5-d6593905d6c1",
-    "ts": "2027-01-01T16:05:02.482Z",
-    "ch": "attitudefranco",
-    "artists": "Laurence Jalbert",
-    "title": "Les yeux noirs (1990)"
-  },
-  {
-    "id": "ced41c05-9064-ec1e-3271-d7305e3f9807",
-    "ts": "2027-01-01T16:03:57.144Z",
-    "ch": "influencefranco",
-    "artists": "Jeunes rêveurs",
-    "title": "D'la misère"
   }
 ]
