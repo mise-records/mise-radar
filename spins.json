@@ -1,5 +1,40 @@
 [
   {
+    "id": "26739357-157c-f36f-e5d9-9c2cd659ad12",
+    "ts": "2027-01-02T09:04:35.407Z",
+    "ch": "influencefranco",
+    "artists": "Gabriel Fredette & Camille Schlybeurt",
+    "title": "Fuir la fin"
+  },
+  {
+    "id": "9229c41c-7306-3d3a-cd0e-cbb527f12240",
+    "ts": "2027-01-02T09:03:44.007Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Belanger",
+    "title": "Rever mieux (2001)"
+  },
+  {
+    "id": "5f332c66-ac68-fcb3-ded2-604fc751c7c1",
+    "ts": "2027-01-02T09:02:39.129Z",
+    "ch": "attitudefranco",
+    "artists": "Claude Dubois",
+    "title": "Si dieu existe (1986)"
+  },
+  {
+    "id": "2ab1e10c-1c88-c60d-73ad-6c5370ba23f0",
+    "ts": "2027-01-02T08:59:41.380Z",
+    "ch": "influencefranco",
+    "artists": "Mylène Farmer",
+    "title": "Desenchantee (1991)"
+  },
+  {
+    "id": "119ce7da-109f-27a7-a7a5-637f6be01ba5",
+    "ts": "2027-01-02T08:59:41.246Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "L'espion (1988)"
+  },
+  {
     "id": "b79c331b-84dc-1c88-d0e4-7d61a4198352",
     "ts": "2027-01-02T08:59:04.087Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "King Fali, Miss Anje",
     "title": "Crazy"
-  },
-  {
-    "id": "37e33ba5-e5eb-8fcd-ecad-a5cd494f219c",
-    "ts": "2027-01-01T14:05:36.309Z",
-    "ch": "attitudefranco",
-    "artists": "Violette & Jordan",
-    "title": "On partira"
-  },
-  {
-    "id": "b3e7f8a6-f43b-b887-9999-ea6254a8122c",
-    "ts": "2027-01-01T14:05:22.655Z",
-    "ch": "lestubesfranco",
-    "artists": "Vulgaires Machins",
-    "title": "Compter les corps (2006)"
-  },
-  {
-    "id": "a929875c-6ee8-97a2-799a-d4c08d726239",
-    "ts": "2027-01-01T14:02:41.501Z",
-    "ch": "influencefranco",
-    "artists": "Oria",
-    "title": "Soiree mondaine"
-  },
-  {
-    "id": "84c8a977-a250-bddc-e935-efd75bffe917",
-    "ts": "2027-01-01T14:02:35.289Z",
-    "ch": "lestubesfranco",
-    "artists": "Sylvain Lelievre",
-    "title": "Old Orchard (1975)"
-  },
-  {
-    "id": "1bc2b36e-6350-f9e3-80b2-780ee86f09b5",
-    "ts": "2027-01-01T14:00:52.732Z",
-    "ch": "attitudefranco",
-    "artists": "Diane Tell",
-    "title": "Gilberto (1979)"
   }
 ]
