@@ -1,5 +1,33 @@
 [
   {
+    "id": "2c3d803d-4a24-4848-d231-be3323a93270",
+    "ts": "2027-01-02T07:58:45.287Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Moffatt",
+    "title": "Pour toi"
+  },
+  {
+    "id": "706fc1cb-018d-2aea-1a33-778f87e9868a",
+    "ts": "2027-01-02T07:56:52.396Z",
+    "ch": "lestubesfranco",
+    "artists": "Bashung",
+    "title": "Gaby, oh Gaby (1980)"
+  },
+  {
+    "id": "d471b67f-015d-0eaf-b065-cb51668cd258",
+    "ts": "2027-01-02T07:56:26.829Z",
+    "ch": "influencefranco",
+    "artists": "Atach Tatuq Feat. Dee",
+    "title": "Australie"
+  },
+  {
+    "id": "6db04e86-9124-e9df-249c-ac2b32cc3892",
+    "ts": "2027-01-02T07:55:59.907Z",
+    "ch": "attitudefranco",
+    "artists": "Dumas",
+    "title": "Une journee parfaite (2014)"
+  },
+  {
     "id": "d55e7245-930f-a68d-d394-e719f6fb47ec",
     "ts": "2027-01-02T07:53:18.658Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Corbeau",
     "title": "Illegal (1982)"
-  },
-  {
-    "id": "c2812e5a-0a6a-a937-cd4f-437641bb7e31",
-    "ts": "2027-01-01T13:00:59.306Z",
-    "ch": "influencefranco",
-    "artists": "TeddyBear",
-    "title": "Chaussures Roses"
-  },
-  {
-    "id": "5c105c1f-498b-cd3d-d8b5-b22fadcb157e",
-    "ts": "2027-01-01T12:59:58.381Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Rivard",
-    "title": "La lune d'automne (1992)"
-  },
-  {
-    "id": "f80575fa-876b-ba8c-10a5-8299afd5f2ef",
-    "ts": "2027-01-01T12:59:33.387Z",
-    "ch": "lestubesfranco",
-    "artists": "Mes Aieux",
-    "title": "Le deni de l'evidence (2008)"
-  },
-  {
-    "id": "982e2326-9a88-7be0-cbaa-cca30e390f97",
-    "ts": "2027-01-01T12:58:30.613Z",
-    "ch": "influencefranco",
-    "artists": "EENO T & Waahli",
-    "title": "Tard le soir"
   }
 ]
