@@ -1,5 +1,26 @@
 [
   {
+    "id": "b69bf895-d71b-694c-3c6d-365581b8db36",
+    "ts": "2027-01-02T10:21:52.749Z",
+    "ch": "attitudefranco",
+    "artists": "Sophie Grenier",
+    "title": "Fermer les yeux"
+  },
+  {
+    "id": "8167652f-ff17-66ac-fe27-77d6739eb13a",
+    "ts": "2027-01-02T10:21:14.303Z",
+    "ch": "influencefranco",
+    "artists": "Dramatik",
+    "title": "Le disque court d'un roi"
+  },
+  {
+    "id": "bdd12faf-5e09-ae61-fddd-11370e90309a",
+    "ts": "2027-01-02T10:19:47.265Z",
+    "ch": "lestubesfranco",
+    "artists": "Alain Souchon",
+    "title": "Foule sentimentale (1994)"
+  },
+  {
     "id": "0a98c108-216d-1411-4087-13404dddae72",
     "ts": "2027-01-02T10:18:56.064Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chinatown",
     "title": "Apprendre à danser"
-  },
-  {
-    "id": "ecdab30d-056b-8174-5447-bba3552731f6",
-    "ts": "2027-01-01T15:21:53.483Z",
-    "ch": "attitudefranco",
-    "artists": "Manon Lisa",
-    "title": "Seules Ensemble (Mistral Gagnant)"
-  },
-  {
-    "id": "64038c98-164f-d9ba-cd22-fda488cfe694",
-    "ts": "2027-01-01T15:20:25.942Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Noir Sur Noir"
-  },
-  {
-    "id": "a648a814-8ca1-739e-8de9-5dbf7723b9b3",
-    "ts": "2027-01-01T15:18:45.246Z",
-    "ch": "lestubesfranco",
-    "artists": "Indochine",
-    "title": "Savoure le rouge (1993)"
   }
 ]
