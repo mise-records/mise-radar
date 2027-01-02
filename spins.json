@@ -1,5 +1,40 @@
 [
   {
+    "id": "320eb835-b788-009a-1838-e300c529833f",
+    "ts": "2027-01-02T08:08:52.343Z",
+    "ch": "attitudefranco",
+    "artists": "Feu! Chatterton",
+    "title": "Un Monde Nouveau"
+  },
+  {
+    "id": "20b3e482-3219-178e-3d35-6d24cc420a51",
+    "ts": "2027-01-02T08:07:53.751Z",
+    "ch": "influencefranco",
+    "artists": "Laurie Darmon",
+    "title": "Creature"
+  },
+  {
+    "id": "3e7d2175-9bf1-9a70-72d8-98006246ce23",
+    "ts": "2027-01-02T08:06:33.495Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "L'Amerique pleure (2019)"
+  },
+  {
+    "id": "0d297bf9-b8ef-da86-bab7-80c747448962",
+    "ts": "2027-01-02T08:05:32.742Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
+    "id": "9f536516-beea-23ab-3449-72b513a0f32a",
+    "ts": "2027-01-02T08:05:21.950Z",
+    "ch": "attitudefranco",
+    "artists": "Mara Tremblay",
+    "title": "Tout nue avec toi (1999)"
+  },
+  {
     "id": "2b848d51-3381-0b88-444f-9992433c60bb",
     "ts": "2027-01-02T08:03:22.870Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Chocolat",
     "title": "Ah ouin (2016)"
-  },
-  {
-    "id": "c6be11b9-3488-8ef1-4fec-18ddc77ab69c",
-    "ts": "2027-01-01T13:13:14.096Z",
-    "ch": "attitudefranco",
-    "artists": "Cat Dio",
-    "title": "Reves si reels"
-  },
-  {
-    "id": "76dc81b8-1a12-40e4-632e-e9a8a49dea79",
-    "ts": "2027-01-01T13:12:28.163Z",
-    "ch": "lestubesfranco",
-    "artists": "Boule Noire",
-    "title": "J'ai besoin d'amour (1979)"
-  },
-  {
-    "id": "c569f60b-b953-0c5c-c574-ae9181bb1f6a",
-    "ts": "2027-01-01T13:12:15.344Z",
-    "ch": "influencefranco",
-    "artists": "Marie-Mai",
-    "title": "Mentir (2007)"
-  },
-  {
-    "id": "0fcb4041-3917-1daf-d234-8c8b0dd8f9b9",
-    "ts": "2027-01-01T13:10:15.805Z",
-    "ch": "lestubesfranco",
-    "artists": "Roxane Bruneau",
-    "title": "A ma maniere"
-  },
-  {
-    "id": "935ae8cf-1311-d046-c3f5-f56eff84e712",
-    "ts": "2027-01-01T13:09:07.197Z",
-    "ch": "attitudefranco",
-    "artists": "Michel Pagliaro",
-    "title": "Les bombes (1988)"
   }
 ]
