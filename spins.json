@@ -1,5 +1,33 @@
 [
   {
+    "id": "2cdecf54-ab0f-b6b1-2a28-394b14fafb4f",
+    "ts": "2027-01-02T03:24:48.139Z",
+    "ch": "attitudefranco",
+    "artists": "Hubert Lenoir",
+    "title": "Secret"
+  },
+  {
+    "id": "99f2c101-55da-9e73-b276-bb3215a0b8f1",
+    "ts": "2027-01-02T03:24:44.719Z",
+    "ch": "lestubesfranco",
+    "artists": "Vincent Vallieres",
+    "title": "On va s'aimer encore (2011)"
+  },
+  {
+    "id": "10a4bccf-5a6e-7401-4005-a670fa614e3c",
+    "ts": "2027-01-02T03:22:48.410Z",
+    "ch": "influencefranco",
+    "artists": "King Fali, Miss Anje",
+    "title": "Crazy"
+  },
+  {
+    "id": "533e4b20-fa92-64b2-9b33-687210aa4c90",
+    "ts": "2027-01-02T03:21:49.383Z",
+    "ch": "attitudefranco",
+    "artists": "LeRoux",
+    "title": "Toune triste"
+  },
+  {
     "id": "87ef8d9a-7ac7-adb6-fa93-459718cdd066",
     "ts": "2027-01-02T03:19:27.355Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Caracol X High Klassified",
     "title": "Tout Est Different (remix)"
-  },
-  {
-    "id": "124e6bf0-5a6a-dcb1-e740-14a0212b6863",
-    "ts": "2027-01-01T08:24:44.969Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "Lavez, lavez (1990)"
-  },
-  {
-    "id": "dd9c0686-7e81-bfcf-6f80-1b59c783c269",
-    "ts": "2027-01-01T08:22:44.318Z",
-    "ch": "influencefranco",
-    "artists": "Barnev",
-    "title": "J'essaie d'oublier"
-  },
-  {
-    "id": "2bec7119-ef90-0032-4dd8-27305db7b63f",
-    "ts": "2027-01-01T08:22:24.588Z",
-    "ch": "attitudefranco",
-    "artists": "Vidjay Rangaya",
-    "title": "Deja demain"
-  },
-  {
-    "id": "7fc48843-9be5-f280-2b53-31e9d18b5aab",
-    "ts": "2027-01-01T08:21:21.125Z",
-    "ch": "lestubesfranco",
-    "artists": "Michel Pagliaro",
-    "title": "J'entends frapper (1972)"
   }
 ]
