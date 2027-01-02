@@ -1,5 +1,33 @@
 [
   {
+    "id": "4c242e7d-d842-bd7f-26ad-877992084a43",
+    "ts": "2027-01-02T12:04:02.065Z",
+    "ch": "attitudefranco",
+    "artists": "Offenbach",
+    "title": "La voix que j'ai (1979)"
+  },
+  {
+    "id": "25f88abf-5ce3-a345-ce6d-116c4813beed",
+    "ts": "2027-01-02T12:02:17.755Z",
+    "ch": "influencefranco",
+    "artists": "TJ DTS",
+    "title": "BORA BORA"
+  },
+  {
+    "id": "45062ae4-6f6d-f9f3-2661-991133d59b18",
+    "ts": "2027-01-02T12:01:31.054Z",
+    "ch": "lestubesfranco",
+    "artists": "Beau Dommage",
+    "title": "La complainte du phoque en Alaska (1974)"
+  },
+  {
+    "id": "91987af2-a807-52d8-bad4-90ba52b4cd0c",
+    "ts": "2027-01-02T12:01:24.158Z",
+    "ch": "attitudefranco",
+    "artists": "Limonade",
+    "title": "Polyrythmo"
+  },
+  {
     "id": "54bfb646-9cb8-32ef-da56-a26ddf0f4230",
     "ts": "2027-01-02T11:59:26.700Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Cartier Préféré",
     "title": "Une seule fois"
-  },
-  {
-    "id": "516883ad-591f-f7bc-09f2-ad55667d27e8",
-    "ts": "2027-01-01T17:03:07.105Z",
-    "ch": "attitudefranco",
-    "artists": "Les Dales Hawerchuk",
-    "title": "Belle Voiture"
-  },
-  {
-    "id": "f265e95f-6cd6-66bb-d407-38049b7990bf",
-    "ts": "2027-01-01T17:02:53.836Z",
-    "ch": "lestubesfranco",
-    "artists": "Celine Dion",
-    "title": "J'irai ou tu iras (1995)"
-  },
-  {
-    "id": "f3253927-68fb-9683-d323-92f39afccfa4",
-    "ts": "2027-01-01T17:01:59.362Z",
-    "ch": "influencefranco",
-    "artists": "TJ DTS",
-    "title": "BORA BORA"
-  },
-  {
-    "id": "32ce8ef0-d8d4-931a-1c12-33f76bbdca15",
-    "ts": "2027-01-01T16:59:58.618Z",
-    "ch": "attitudefranco",
-    "artists": "Maude Audet",
-    "title": "Illegal"
   }
 ]
