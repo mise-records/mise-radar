@@ -1,5 +1,26 @@
 [
   {
+    "id": "78770c5a-04e6-7f45-65e9-e972b748daac",
+    "ts": "2027-01-02T04:33:51.492Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "f69613c0-e354-ac33-857c-60d2b7a9011a",
+    "ts": "2027-01-02T04:33:46.561Z",
+    "ch": "attitudefranco",
+    "artists": "Andy Jon",
+    "title": "La plage"
+  },
+  {
+    "id": "9f7314ee-b687-c09f-e451-7446da0d3699",
+    "ts": "2027-01-02T04:32:14.943Z",
+    "ch": "influencefranco",
+    "artists": "Nibi704",
+    "title": "Pas la peine"
+  },
+  {
     "id": "36d7fd58-b6de-30a4-e0b0-66a88f26a5ef",
     "ts": "2027-01-02T04:29:57.170Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Richard Seguin",
     "title": "Aux portes du matin (1991)"
-  },
-  {
-    "id": "d0c4333c-d9d6-8cd6-28e1-196aed3d0968",
-    "ts": "2027-01-01T09:32:41.897Z",
-    "ch": "influencefranco",
-    "artists": "EL",
-    "title": "Fais semblant"
-  },
-  {
-    "id": "12eb5286-d7ca-7279-6adb-529f284003bb",
-    "ts": "2027-01-01T09:30:53.714Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Un beau grand bateau"
-  },
-  {
-    "id": "6931659e-27a9-7274-bd88-742237dc3f80",
-    "ts": "2027-01-01T09:30:51.469Z",
-    "ch": "attitudefranco",
-    "artists": "Myriam Arseneau",
-    "title": "Guerir les murs"
   }
 ]
