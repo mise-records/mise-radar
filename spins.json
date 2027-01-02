@@ -1,5 +1,47 @@
 [
   {
+    "id": "0eeaf4c7-28b3-d389-edc9-0c45b9474fab",
+    "ts": "2027-01-02T02:05:01.391Z",
+    "ch": "attitudefranco",
+    "artists": "Dominique Fils-Aimé",
+    "title": "Echappée Belle"
+  },
+  {
+    "id": "3bd176e5-f3aa-befa-bf79-a372f47aea70",
+    "ts": "2027-01-02T02:04:14.604Z",
+    "ch": "lestubesfranco",
+    "artists": "Serge Gainsbourg",
+    "title": "Ford Mustang (1968)"
+  },
+  {
+    "id": "ec2b77ee-9132-0ca0-a7fc-6e252a68c4fe",
+    "ts": "2027-01-02T02:03:07.141Z",
+    "ch": "influencefranco",
+    "artists": "L'Isle",
+    "title": "Tous les corps"
+  },
+  {
+    "id": "080fe3be-f8b3-84fb-8b5f-5d18569ad496",
+    "ts": "2027-01-02T02:01:32.698Z",
+    "ch": "attitudefranco",
+    "artists": "TALK, Claudia Bouvette",
+    "title": "Boomerang (version francaise)"
+  },
+  {
+    "id": "af38034f-6635-00ba-c085-11f1af86b226",
+    "ts": "2027-01-02T02:01:21.258Z",
+    "ch": "lestubesfranco",
+    "artists": "Diane Dufresne",
+    "title": "J'ai rencontre l'homme de ma vie"
+  },
+  {
+    "id": "0fba2579-f179-1e15-69a9-d03f721a40d2",
+    "ts": "2027-01-02T02:00:26.368Z",
+    "ch": "influencefranco",
+    "artists": "Wu-sen",
+    "title": "Fait Chaud (avec Seamour)"
+  },
+  {
     "id": "ded8880b-049a-efcd-8914-a0354b88db64",
     "ts": "2027-01-02T01:58:45.450Z",
     "ch": "lestubesfranco",
@@ -6956,47 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Knlo & DJ Manifest",
     "title": "TOI"
-  },
-  {
-    "id": "12cb900f-c02a-4932-00b3-4ccc6c85f59e",
-    "ts": "2027-01-01T07:05:12.355Z",
-    "ch": "attitudefranco",
-    "artists": "Okoume",
-    "title": "Le bruit des origines (1997)"
-  },
-  {
-    "id": "0c3a9ccc-239d-fd6a-f9fb-a0dad8ff1bfd",
-    "ts": "2027-01-01T07:04:58.538Z",
-    "ch": "lestubesfranco",
-    "artists": "Richard Seguin",
-    "title": "Journee d'Amerique (1988)"
-  },
-  {
-    "id": "256981b7-c44b-ea18-2796-3e5d40b8b557",
-    "ts": "2027-01-01T07:03:41.614Z",
-    "ch": "influencefranco",
-    "artists": "Manu Chao & Francis Mercier",
-    "title": "Bongo Bong - Je ne t'aime plus (Francis Mercier Remix)"
-  },
-  {
-    "id": "fc563eed-34ab-d366-0aed-47153ad5a8d3",
-    "ts": "2027-01-01T07:02:18.630Z",
-    "ch": "attitudefranco",
-    "artists": "Klo Pelgag",
-    "title": "Les ferrofluides fleurs"
-  },
-  {
-    "id": "eec5baa7-0bfa-13c5-ba82-1f739470c56b",
-    "ts": "2027-01-01T07:01:03.667Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Paradoxale (1988)"
-  },
-  {
-    "id": "47797bac-15a2-7171-72ef-c341afe94233",
-    "ts": "2027-01-01T06:58:38.059Z",
-    "ch": "attitudefranco",
-    "artists": "Sara Dufour",
-    "title": "Dolbeau-Mistassini"
   }
 ]
