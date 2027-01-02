@@ -1,5 +1,33 @@
 [
   {
+    "id": "c6b61538-bbfe-54b6-fafd-ea5c6c660ce8",
+    "ts": "2027-01-02T05:13:52.353Z",
+    "ch": "influencefranco",
+    "artists": "LYXE",
+    "title": "PAS COMPLIQUE"
+  },
+  {
+    "id": "6f4c333d-80ab-6090-03dd-2c3796e38e7d",
+    "ts": "2027-01-02T05:12:10.025Z",
+    "ch": "lestubesfranco",
+    "artists": "Zebulon",
+    "title": "R'viens pas trop tard (1996)"
+  },
+  {
+    "id": "48f8b91d-765b-c60a-e9e0-5370408987fc",
+    "ts": "2027-01-02T05:11:46.924Z",
+    "ch": "attitudefranco",
+    "artists": "Remi Chasse",
+    "title": "Phenomene Pheromonal"
+  },
+  {
+    "id": "a1857fda-7968-ebcc-8412-99d2ddbb5990",
+    "ts": "2027-01-02T05:11:13.436Z",
+    "ch": "influencefranco",
+    "artists": "Parazar",
+    "title": "Mama (feat. Mok Saib)"
+  },
+  {
     "id": "9cb2633f-2d84-dd86-3eb0-6b6a1a982de4",
     "ts": "2027-01-02T05:09:31.589Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nathan Vanheuverzwijn",
     "title": "Marie"
-  },
-  {
-    "id": "9a207756-a788-9c32-ccf6-09a07b2c438b",
-    "ts": "2027-01-01T10:14:44.225Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "cdbe321d-942b-e9d6-af1a-d401461fc751",
-    "ts": "2027-01-01T10:12:18.294Z",
-    "ch": "lestubesfranco",
-    "artists": "Harmonium",
-    "title": "Vieilles courroies (1974)"
-  },
-  {
-    "id": "f86965fb-692a-014e-6cf2-5ccf5f94ce20",
-    "ts": "2027-01-01T10:11:48.688Z",
-    "ch": "attitudefranco",
-    "artists": "Stefie Shock",
-    "title": "L'amour dans le désert (2003)"
-  },
-  {
-    "id": "6a46d504-2b10-bf5b-fa87-2a2dc519c8d7",
-    "ts": "2027-01-01T10:11:15.721Z",
-    "ch": "influencefranco",
-    "artists": "Damso, Blynk",
-    "title": "MTL"
   }
 ]
