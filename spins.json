@@ -1,5 +1,54 @@
 [
   {
+    "id": "f9433312-96aa-61e5-68e1-47c0fd8416b5",
+    "ts": "2027-01-02T11:39:53.314Z",
+    "ch": "lestubesfranco",
+    "artists": "Gabriel Fredette & Mahéja",
+    "title": "À quoi ça sert"
+  },
+  {
+    "id": "36c4ab9e-199a-82af-6b79-e9755f23429d",
+    "ts": "2027-01-02T11:38:03.387Z",
+    "ch": "attitudefranco",
+    "artists": "Zaz",
+    "title": "Sains et saufs"
+  },
+  {
+    "id": "81a59d73-e099-6e2e-61c2-640d6f3f4a9b",
+    "ts": "2027-01-02T11:37:28.896Z",
+    "ch": "lestubesfranco",
+    "artists": "Tricot Machine",
+    "title": "L'ours (2007)"
+  },
+  {
+    "id": "e9168689-240e-41e0-3d62-a204bd04cfe2",
+    "ts": "2027-01-02T11:37:15.291Z",
+    "ch": "influencefranco",
+    "artists": "Pomme",
+    "title": "seule dans la foule"
+  },
+  {
+    "id": "526c98e3-1046-a5f1-c513-4f455d99ea5d",
+    "ts": "2027-01-02T11:35:04.127Z",
+    "ch": "lestubesfranco",
+    "artists": "Pierre Lapointe",
+    "title": "Le columbarium (2004)"
+  },
+  {
+    "id": "da81b281-d810-401d-83a8-dbbd5b8eabe5",
+    "ts": "2027-01-02T11:34:06.562Z",
+    "ch": "attitudefranco",
+    "artists": "La Grosse Équipe",
+    "title": "Ma Yaris"
+  },
+  {
+    "id": "03d82b5b-8d96-04fd-1afb-10cae8eb078e",
+    "ts": "2027-01-02T11:33:56.977Z",
+    "ch": "influencefranco",
+    "artists": "Kat Pereira",
+    "title": "l'écumeur de mer (maison philosophie)"
+  },
+  {
     "id": "219c2843-75ec-cc39-7b25-b0c944435e62",
     "ts": "2027-01-02T11:31:12.946Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Charlotte Cardin",
     "title": "Faufile (CRi Remix) (2016)"
-  },
-  {
-    "id": "bbf5ec08-3621-b0a1-063b-25892fa64111",
-    "ts": "2027-01-01T16:37:05.495Z",
-    "ch": "attitudefranco",
-    "artists": "Damien Robitaille",
-    "title": "Limousine"
-  },
-  {
-    "id": "0d399a90-21b0-7da3-1a1a-77d2b5bef204",
-    "ts": "2027-01-01T16:35:57.004Z",
-    "ch": "influencefranco",
-    "artists": "Claude Begin, Lysandre Nadeau",
-    "title": "Qu'est-ce qu'on attend"
-  },
-  {
-    "id": "73c82346-6b46-ae7a-b6a8-f6096d5ee439",
-    "ts": "2027-01-01T16:35:03.002Z",
-    "ch": "lestubesfranco",
-    "artists": "Diane Dufresne",
-    "title": "Oxygene (1982)"
-  },
-  {
-    "id": "1a18b1c8-53c7-e79e-a290-d4b9fe21480f",
-    "ts": "2027-01-01T16:34:41.196Z",
-    "ch": "attitudefranco",
-    "artists": "Aurélie",
-    "title": "Toi"
-  },
-  {
-    "id": "b0b15984-ca61-4751-5b03-4ae247929b47",
-    "ts": "2027-01-01T16:32:18.791Z",
-    "ch": "influencefranco",
-    "artists": "Stella Dupre",
-    "title": "Novembre"
-  },
-  {
-    "id": "6cbfa113-7377-10e0-f99d-26fb8418a615",
-    "ts": "2027-01-01T16:31:45.158Z",
-    "ch": "lestubesfranco",
-    "artists": "Martine St-Clair",
-    "title": "On va s'aimer (1984)"
-  },
-  {
-    "id": "c8f967e1-64c4-f51b-0187-7b5523da0fcb",
-    "ts": "2027-01-01T16:31:17.622Z",
-    "ch": "attitudefranco",
-    "artists": "Harmonium",
-    "title": "Dixie (1975)"
   }
 ]
