@@ -1,5 +1,40 @@
 [
   {
+    "id": "168a475a-f89e-26ae-2517-275fdcded82e",
+    "ts": "2027-01-02T10:33:32.458Z",
+    "ch": "lestubesfranco",
+    "artists": "Robert Charlebois",
+    "title": "Entr' deux joints (1973)"
+  },
+  {
+    "id": "c4db3ccb-b5cd-68a3-51a8-127e2ffe7a8f",
+    "ts": "2027-01-02T10:32:52.794Z",
+    "ch": "influencefranco",
+    "artists": "Fyore",
+    "title": "QUI ÇA?"
+  },
+  {
+    "id": "caeeb069-cc6c-8108-8612-de56a25ed506",
+    "ts": "2027-01-02T10:32:10.009Z",
+    "ch": "attitudefranco",
+    "artists": "Mahéja",
+    "title": "Eau saline"
+  },
+  {
+    "id": "d5ba8f90-a2b8-14ab-56de-beb5121f289a",
+    "ts": "2027-01-02T10:30:18.810Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Colocs",
+    "title": "Bon yeu (1995)"
+  },
+  {
+    "id": "4d291c7c-9299-0947-86d8-3a3fc5e506b9",
+    "ts": "2027-01-02T10:29:49.859Z",
+    "ch": "influencefranco",
+    "artists": "Lydia Kepinski",
+    "title": "Vivant·e"
+  },
+  {
     "id": "aea68ecd-b826-4ada-f2c8-8964def11537",
     "ts": "2027-01-02T10:28:08.939Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Réal Giguère",
     "title": "Gros jambon (1961)"
-  },
-  {
-    "id": "08ca866c-6b6c-e48b-c7c2-0b94e34e04fb",
-    "ts": "2027-01-01T15:34:15.379Z",
-    "ch": "lestubesfranco",
-    "artists": "Kain",
-    "title": "Embarque ma belle (2005)"
-  },
-  {
-    "id": "c4d9ee6a-51de-4da6-d234-74bc3f5a7703",
-    "ts": "2027-01-01T15:32:26.111Z",
-    "ch": "influencefranco",
-    "artists": "Olivier Bergeron",
-    "title": "On partira"
-  },
-  {
-    "id": "34bc5b66-cffd-6d34-6bf2-0835d0d33f6d",
-    "ts": "2027-01-01T15:32:09.542Z",
-    "ch": "attitudefranco",
-    "artists": "Dominique Fils-Aime",
-    "title": "Ensorcelee"
-  },
-  {
-    "id": "a37ffcc4-3894-8c9e-ece1-f339b8e6c19c",
-    "ts": "2027-01-01T15:30:24.897Z",
-    "ch": "lestubesfranco",
-    "artists": "Nanette Workman",
-    "title": "Call girl (1983)"
-  },
-  {
-    "id": "60ae9a3c-e578-5351-a925-ca01b244dc1e",
-    "ts": "2027-01-01T15:29:00.428Z",
-    "ch": "influencefranco",
-    "artists": "Jodo Kast, L'Gros, DJ.Horg",
-    "title": "Hard"
   }
 ]
