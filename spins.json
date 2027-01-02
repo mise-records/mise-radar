@@ -1,5 +1,26 @@
 [
   {
+    "id": "92e9dabf-22dc-3d80-f7d1-07600b674580",
+    "ts": "2027-01-02T05:58:24.210Z",
+    "ch": "lestubesfranco",
+    "artists": "France D'Amour",
+    "title": "Vivante (1994)"
+  },
+  {
+    "id": "c72b311b-b94c-c8c5-440c-5c5881d8d061",
+    "ts": "2027-01-02T05:57:24.554Z",
+    "ch": "attitudefranco",
+    "artists": "Helene Barbier",
+    "title": "La peur"
+  },
+  {
+    "id": "0ee5dbaa-4c24-318b-ad74-2637ba94993c",
+    "ts": "2027-01-02T05:56:23.321Z",
+    "ch": "influencefranco",
+    "artists": "benjamiin & Zach Chico",
+    "title": "Good Time"
+  },
+  {
     "id": "0e4649d4-93bd-7e8c-2715-9296731fe2f3",
     "ts": "2027-01-02T05:54:23.049Z",
     "ch": "lestubesfranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Luce Dufault",
     "title": "Des milliards de choses"
-  },
-  {
-    "id": "01a95b61-ac78-6da2-e62c-80a508b7fb7b",
-    "ts": "2027-01-01T11:00:08.496Z",
-    "ch": "influencefranco",
-    "artists": "Manon Lisa",
-    "title": "Le Petit Pecheur"
-  },
-  {
-    "id": "603b0444-42ff-6849-e057-ca27cebdb54e",
-    "ts": "2027-01-01T10:59:58.924Z",
-    "ch": "attitudefranco",
-    "artists": "Bonne nuit, cherie & Van Carton",
-    "title": "Je serai la"
-  },
-  {
-    "id": "2b502360-58d0-456c-1fcc-1230fd5088d5",
-    "ts": "2027-01-01T10:59:09.074Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Dassin",
-    "title": "Les Champs Elysees (1969)"
   }
 ]
