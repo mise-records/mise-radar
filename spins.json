@@ -1,5 +1,40 @@
 [
   {
+    "id": "0a219812-f0bd-9399-5461-a0cd605f96ec",
+    "ts": "2027-01-02T01:48:54.121Z",
+    "ch": "influencefranco",
+    "artists": "Jean L'Ocean",
+    "title": "Ensemble (ft Janie Lapierre Wazy Vargas)"
+  },
+  {
+    "id": "be62eb03-5346-4b13-abf2-16c3c1ca074d",
+    "ts": "2027-01-02T01:48:45.931Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Loulou vs Loulou"
+  },
+  {
+    "id": "7245f001-9a15-8fef-a213-b344f7845e74",
+    "ts": "2027-01-02T01:47:07.612Z",
+    "ch": "lestubesfranco",
+    "artists": "Celine Dion",
+    "title": "Incognito (1987)"
+  },
+  {
+    "id": "59dd8158-6a2b-be1f-b50e-d1dcc93a1508",
+    "ts": "2027-01-02T01:45:45.746Z",
+    "ch": "attitudefranco",
+    "artists": "Éléonore Dessureault",
+    "title": "Elles fanent"
+  },
+  {
+    "id": "f9bcc91d-41d8-6a38-b07e-d677749a44d7",
+    "ts": "2027-01-02T01:45:22.309Z",
+    "ch": "influencefranco",
+    "artists": "Roxane Bruneau & Michael Buble",
+    "title": "Home (V.F.)"
+  },
+  {
     "id": "b463d190-a9ac-08d6-b29c-26ab7e3d9163",
     "ts": "2027-01-02T01:43:02.988Z",
     "ch": "lestubesfranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Stromae",
     "title": "Formidable (2013)"
-  },
-  {
-    "id": "16773387-1d9a-1579-1686-2b796456faa5",
-    "ts": "2027-01-01T06:49:48.061Z",
-    "ch": "attitudefranco",
-    "artists": "Kamakazi",
-    "title": "Pars mon engin (2008)"
-  },
-  {
-    "id": "e66090dc-b59d-462b-5fa7-55ba61205c43",
-    "ts": "2027-01-01T06:49:40.644Z",
-    "ch": "influencefranco",
-    "artists": "Claudelle",
-    "title": "Perle"
-  },
-  {
-    "id": "2006f73b-5d83-3fa9-5d06-e1e94cdcd552",
-    "ts": "2027-01-01T06:47:39.423Z",
-    "ch": "attitudefranco",
-    "artists": "Miels",
-    "title": "Pour l'amour du ciel"
-  },
-  {
-    "id": "51c887b8-89ce-523a-695e-89b9d1baf277",
-    "ts": "2027-01-01T06:46:49.337Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "La Boheme (1965)"
-  },
-  {
-    "id": "9fe61b74-0e22-45cf-baf0-11adcb18e26c",
-    "ts": "2027-01-01T06:45:57.892Z",
-    "ch": "influencefranco",
-    "artists": "Coeur de pirate",
-    "title": "Melancolie"
   }
 ]
