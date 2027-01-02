@@ -1,5 +1,33 @@
 [
   {
+    "id": "cbf8edf6-899f-fac3-b69a-5426a663845e",
+    "ts": "2027-01-02T12:43:41.297Z",
+    "ch": "influencefranco",
+    "artists": "FouKi",
+    "title": "All Zay (feat. Koriass)"
+  },
+  {
+    "id": "bbf61460-3a58-af6d-7a04-c4abea45e03c",
+    "ts": "2027-01-02T12:43:11.784Z",
+    "ch": "lestubesfranco",
+    "artists": "Loud & Ariane Moffatt",
+    "title": "Par hasard"
+  },
+  {
+    "id": "e2a6462a-8848-f351-41f0-261ee0a28caa",
+    "ts": "2027-01-02T12:40:35.643Z",
+    "ch": "influencefranco",
+    "artists": "Queen Ka",
+    "title": "Ca commence (Poeme de Catherine Cote)"
+  },
+  {
+    "id": "390f364c-24fe-582e-9af8-12a426022c05",
+    "ts": "2027-01-02T12:40:32.685Z",
+    "ch": "attitudefranco",
+    "artists": "Les Cowboys Fringants",
+    "title": "Le Shack a Hector (2000)"
+  },
+  {
     "id": "3cc57e2d-3f97-0921-9e26-daf29c01407f",
     "ts": "2027-01-02T12:39:13.430Z",
     "ch": "lestubesfranco",
@@ -6970,33 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Billie du Page",
     "title": "Fake Friends (VF)"
-  },
-  {
-    "id": "f6cbb0eb-2617-0811-5619-12e1ccb08e3b",
-    "ts": "2027-01-01T17:42:36.933Z",
-    "ch": "lestubesfranco",
-    "artists": "Stefie Shock",
-    "title": "Un homme a la mer (2003)"
-  },
-  {
-    "id": "b1a8275c-a460-2c4c-2a4e-2546446dfefe",
-    "ts": "2027-01-01T17:39:25.043Z",
-    "ch": "attitudefranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
-  },
-  {
-    "id": "8013009b-cc86-9159-12d4-b060b8d486f5",
-    "ts": "2027-01-01T17:39:00.928Z",
-    "ch": "influencefranco",
-    "artists": "Samian & Loco Locass",
-    "title": "La paix des braves"
-  },
-  {
-    "id": "e1a5b4de-01d7-53d4-370b-0fc1da5ad336",
-    "ts": "2027-01-01T17:36:51.301Z",
-    "ch": "lestubesfranco",
-    "artists": "Robert Charlebois",
-    "title": "Lindbergh (1968)"
   }
 ]
