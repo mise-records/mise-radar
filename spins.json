@@ -1,5 +1,47 @@
 [
   {
+    "id": "82fc0f96-e29a-ed8f-33b7-c85ad49e4653",
+    "ts": "2027-01-02T13:08:34.931Z",
+    "ch": "lestubesfranco",
+    "artists": "La Chicane",
+    "title": "Tu m'manques (2000)"
+  },
+  {
+    "id": "9dc4b5b2-a421-0713-c64c-d4c3d0d46d06",
+    "ts": "2027-01-02T13:08:32.570Z",
+    "ch": "attitudefranco",
+    "artists": "Les Trois Accords",
+    "title": "J'aime ta grand-mère (2012)"
+  },
+  {
+    "id": "36e7dded-3fd4-ced0-b798-fe1a90f3afea",
+    "ts": "2027-01-02T13:08:10.315Z",
+    "ch": "influencefranco",
+    "artists": "Clay & Friends",
+    "title": "Bouge ton thang"
+  },
+  {
+    "id": "6573d3df-090c-f2a1-5fb4-e92aabda923f",
+    "ts": "2027-01-02T13:05:32.387Z",
+    "ch": "influencefranco",
+    "artists": "Che_nous, D-Track & Dumis9ne I",
+    "title": "Imagine"
+  },
+  {
+    "id": "76d34a56-ad30-70b6-8205-4b6d3d7950ba",
+    "ts": "2027-01-02T13:04:48.319Z",
+    "ch": "attitudefranco",
+    "artists": "Sara Dufour",
+    "title": "Dolbeau-Mistassini"
+  },
+  {
+    "id": "e7546d2e-258b-391e-2c88-3afcee6e0b96",
+    "ts": "2027-01-02T13:04:19.163Z",
+    "ch": "lestubesfranco",
+    "artists": "Marie Carmen",
+    "title": "Donne-toi (1991)"
+  },
+  {
     "id": "25e9ee8a-6dcb-34b3-c524-f32e8774a593",
     "ts": "2027-01-02T13:02:38.323Z",
     "ch": "influencefranco",
@@ -6956,47 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Jonathan Personne",
     "title": "Je pense a toi"
-  },
-  {
-    "id": "6bcf6112-cebf-966f-edd1-0b9199d1ee51",
-    "ts": "2027-01-01T18:09:15.056Z",
-    "ch": "influencefranco",
-    "artists": "Tyler Rich & Marie-Mai",
-    "title": "Thinkin' We're In Love (VF)"
-  },
-  {
-    "id": "a99a651d-a274-a945-1800-43326eabc2a7",
-    "ts": "2027-01-01T18:08:28.396Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Deshaime",
-    "title": "Un peu d'innocence (1988)"
-  },
-  {
-    "id": "572c6a67-20fc-00cb-0caf-4f6711ae4cef",
-    "ts": "2027-01-01T18:06:12.945Z",
-    "ch": "attitudefranco",
-    "artists": "Jonquille",
-    "title": "Tu prendras des detours"
-  },
-  {
-    "id": "eb9a9d01-9f3f-9351-6c82-1d8477141451",
-    "ts": "2027-01-01T18:05:51.389Z",
-    "ch": "lestubesfranco",
-    "artists": "Serge Gainsbourg",
-    "title": "Ford Mustang (1968)"
-  },
-  {
-    "id": "e4c83df7-24c4-0b36-9d4c-0b5820e12d64",
-    "ts": "2027-01-01T18:05:44.372Z",
-    "ch": "influencefranco",
-    "artists": "HarpeDiem",
-    "title": "Comme ça"
-  },
-  {
-    "id": "3f0c16b4-e49c-2658-3711-27bccc473dfe",
-    "ts": "2027-01-01T18:02:55.387Z",
-    "ch": "influencefranco",
-    "artists": "Dramatik",
-    "title": "Le disque court d'un roi"
   }
 ]
