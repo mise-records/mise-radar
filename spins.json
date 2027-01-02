@@ -1,5 +1,54 @@
 [
   {
+    "id": "58ddb721-880b-0c12-7097-89a3342e19d4",
+    "ts": "2027-01-02T07:14:43.589Z",
+    "ch": "attitudefranco",
+    "artists": "Rick Pagano",
+    "title": "Revenir"
+  },
+  {
+    "id": "83363a23-04f8-95d2-7fb6-860da7d016dd",
+    "ts": "2027-01-02T07:14:11.740Z",
+    "ch": "lestubesfranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
+    "id": "1a65020c-12c3-b08d-beaf-4feec9fdd025",
+    "ts": "2027-01-02T07:14:04.090Z",
+    "ch": "influencefranco",
+    "artists": "Benny Adam, Nayra",
+    "title": "Tit'souite"
+  },
+  {
+    "id": "ca6695ac-2d9e-b573-c652-c3a6f634c4ff",
+    "ts": "2027-01-02T07:11:41.415Z",
+    "ch": "attitudefranco",
+    "artists": "Sandrine St-Laurent",
+    "title": "Lumiere"
+  },
+  {
+    "id": "c7150973-b30b-5a35-8a33-2480030886fd",
+    "ts": "2027-01-02T07:11:18.806Z",
+    "ch": "influencefranco",
+    "artists": "Ariane Brunet",
+    "title": "J'fais d'mon mieux"
+  },
+  {
+    "id": "f0d958f0-18a0-b0cc-17de-f3e75fe65495",
+    "ts": "2027-01-02T07:11:13.453Z",
+    "ch": "lestubesfranco",
+    "artists": "Axelle Red",
+    "title": "Rien que d'y penser (1996)"
+  },
+  {
+    "id": "483b6d89-b0d0-6606-4269-c9da4b1cdeee",
+    "ts": "2027-01-02T07:08:45.327Z",
+    "ch": "influencefranco",
+    "artists": "Ya Cetidon",
+    "title": "Kob"
+  },
+  {
     "id": "d577d119-78cc-5936-cc60-5eb5f7dfa12c",
     "ts": "2027-01-02T07:07:41.114Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Les B.B.",
     "title": "Fais attention (1989)"
-  },
-  {
-    "id": "1ccd3f64-4ffd-d1c6-7157-84e8f6c72493",
-    "ts": "2027-01-01T12:15:51.967Z",
-    "ch": "influencefranco",
-    "artists": "Alaclair Ensemble",
-    "title": "La famille"
-  },
-  {
-    "id": "68911445-992b-1d00-afea-079605377839",
-    "ts": "2027-01-01T12:15:41.430Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Cabrel",
-    "title": "La corrida (1995)"
-  },
-  {
-    "id": "c8d111db-f4bd-a74d-0e3b-76df181d0d5f",
-    "ts": "2027-01-01T12:13:06.850Z",
-    "ch": "influencefranco",
-    "artists": "Érika Zarya",
-    "title": "When I'm Gone"
-  },
-  {
-    "id": "1ee258be-da99-2b88-cb69-b0e047fab5d3",
-    "ts": "2027-01-01T12:12:47.515Z",
-    "ch": "lestubesfranco",
-    "artists": "Hubert Lenoir",
-    "title": "Fille de personne II (2018)"
-  },
-  {
-    "id": "89994405-2779-ae8e-722d-fb19e56aca43",
-    "ts": "2027-01-01T12:12:46.384Z",
-    "ch": "attitudefranco",
-    "artists": "Karelle Beaudoin",
-    "title": "MAYDAY"
-  },
-  {
-    "id": "833e936b-42a8-6e79-3481-31afa3b97d0e",
-    "ts": "2027-01-01T12:09:05.720Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Pour que tu m'aimes encore (1995)"
-  },
-  {
-    "id": "6420d18b-13e8-153f-e512-ac15f9fe301b",
-    "ts": "2027-01-01T12:08:34.053Z",
-    "ch": "attitudefranco",
-    "artists": "Roch Voisine",
-    "title": "Darlin' (1990)"
   }
 ]
