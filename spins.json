@@ -1,5 +1,26 @@
 [
   {
+    "id": "7d404ca1-970a-30df-e69b-62796f198d58",
+    "ts": "2027-01-02T01:39:58.424Z",
+    "ch": "attitudefranco",
+    "artists": "Marie-Pierre Arthur",
+    "title": "Soeurs"
+  },
+  {
+    "id": "c6c3e0df-10c1-7ec7-f0d2-8a197997fc6d",
+    "ts": "2027-01-02T01:39:51.993Z",
+    "ch": "lestubesfranco",
+    "artists": "Harmonium",
+    "title": "Pour un instant (1974)"
+  },
+  {
+    "id": "950dc5b3-a94b-31bc-0c79-c781d706d538",
+    "ts": "2027-01-02T01:39:49.966Z",
+    "ch": "influencefranco",
+    "artists": "Phono",
+    "title": "Point De Mire (feat. Joly)"
+  },
+  {
     "id": "3e472ca0-6d13-4481-b725-4521e0ce4784",
     "ts": "2027-01-02T01:37:09.108Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Nushu",
     "title": "Mon Triolet"
-  },
-  {
-    "id": "dde82eec-3f08-c99a-f912-f79d76cf9a64",
-    "ts": "2027-01-01T06:42:47.106Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "a7de8135-6996-d897-2849-49e43d181789",
-    "ts": "2027-01-01T06:42:39.178Z",
-    "ch": "influencefranco",
-    "artists": "Rymz",
-    "title": "Hedoniste"
-  },
-  {
-    "id": "303fdf1d-9270-12ed-338a-9d2a3aa83274",
-    "ts": "2027-01-01T06:41:47.401Z",
-    "ch": "attitudefranco",
-    "artists": "Sam & The Terrible News",
-    "title": "Revolver (Version francaise)"
   }
 ]
