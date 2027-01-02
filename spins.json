@@ -1,5 +1,26 @@
 [
   {
+    "id": "6d16ac86-a8bf-0fd0-7c6f-396dc2aeda76",
+    "ts": "2027-01-02T13:51:17.105Z",
+    "ch": "attitudefranco",
+    "artists": "Sylvain Cossette",
+    "title": "Reste si tu veux (1996)"
+  },
+  {
+    "id": "496b8164-97ad-1d6d-d85f-26f3fcfc9377",
+    "ts": "2027-01-02T13:50:00.854Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coco de cuir"
+  },
+  {
+    "id": "14a8d110-3283-4d04-5d2b-d74d61a7de85",
+    "ts": "2027-01-02T13:49:27.857Z",
+    "ch": "influencefranco",
+    "artists": "Josiane",
+    "title": "Toxic (to Me) - French Version"
+  },
+  {
     "id": "86f353f3-fe8f-a2a3-8ece-4db72ae71da4",
     "ts": "2027-01-02T13:48:24.015Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Elne Reel",
     "title": "Comme Si"
-  },
-  {
-    "id": "3b842191-08c7-56ce-4681-9069576cfbef",
-    "ts": "2027-01-01T18:56:50.830Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Lavoie",
-    "title": "Ils s'aiment (1984)"
-  },
-  {
-    "id": "cd445bec-7407-3863-d2f6-e90c43f0f057",
-    "ts": "2027-01-01T18:53:49.251Z",
-    "ch": "influencefranco",
-    "artists": "Yuki B",
-    "title": "Peine perdue"
-  },
-  {
-    "id": "d09d8911-e5f0-e775-aba5-8253d4edbc1d",
-    "ts": "2027-01-01T18:52:40.451Z",
-    "ch": "lestubesfranco",
-    "artists": "Marjo",
-    "title": "Y'a des matins (1990)"
   }
 ]
