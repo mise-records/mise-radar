@@ -1,5 +1,26 @@
 [
   {
+    "id": "7c5040cb-577e-b419-f1c3-9869e4ec0c20",
+    "ts": "2027-01-02T09:42:12.639Z",
+    "ch": "influencefranco",
+    "artists": "La Zarra",
+    "title": "Evidemment"
+  },
+  {
+    "id": "c6c015ed-7630-9d07-687f-4ae76ad5ac45",
+    "ts": "2027-01-02T09:40:40.181Z",
+    "ch": "attitudefranco",
+    "artists": "Yannick St-Arnaud",
+    "title": "Ta femme (1997)"
+  },
+  {
+    "id": "bf85cc49-2dbc-9069-f40d-df4a47a41893",
+    "ts": "2027-01-02T09:40:26.818Z",
+    "ch": "lestubesfranco",
+    "artists": "Offenbach",
+    "title": "Caline de blues (1972)"
+  },
+  {
     "id": "a8525b37-1c85-8f2c-0590-21925dec77d8",
     "ts": "2027-01-02T09:38:50.684Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Francis Cabrel",
     "title": "Petite Marie (1977)"
-  },
-  {
-    "id": "70b6fb37-02c0-64da-5ed9-6a6cce1e0ec6",
-    "ts": "2027-01-01T14:44:35.692Z",
-    "ch": "attitudefranco",
-    "artists": "Rafaelle Roy",
-    "title": "Silence"
-  },
-  {
-    "id": "9a25a980-02d1-4cce-d9ab-f0e106c7ffe1",
-    "ts": "2027-01-01T14:41:35.916Z",
-    "ch": "influencefranco",
-    "artists": "BéLi",
-    "title": "G4ME0VER"
-  },
-  {
-    "id": "016804fc-9796-7cd7-3bbf-cedf21881936",
-    "ts": "2027-01-01T14:40:58.335Z",
-    "ch": "attitudefranco",
-    "artists": "Les Colocs",
-    "title": "Juste une p'tite nuite (1993)"
   }
 ]
