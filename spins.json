@@ -1,5 +1,26 @@
 [
   {
+    "id": "26583694-4fb4-5b6c-4ad4-3ea31c1ea6d4",
+    "ts": "2027-01-02T02:39:12.962Z",
+    "ch": "attitudefranco",
+    "artists": "Francine Raymond",
+    "title": "Souvenirs Retrouves (1989)"
+  },
+  {
+    "id": "aff3ce2f-e606-2c4c-c309-7dec26e7e4cb",
+    "ts": "2027-01-02T02:38:36.326Z",
+    "ch": "lestubesfranco",
+    "artists": "Gildor Roy",
+    "title": "Une autre chambre d'hotel (1994)"
+  },
+  {
+    "id": "f9cfd2a0-5c41-f137-c33a-cb3d878a0683",
+    "ts": "2027-01-02T02:38:30.593Z",
+    "ch": "influencefranco",
+    "artists": "Annie-Claude Deschenes",
+    "title": "Les manieres de table"
+  },
+  {
     "id": "3bd799d6-75a8-31ae-3a89-f9a17e7baa59",
     "ts": "2027-01-02T02:36:41.281Z",
     "ch": "influencefranco",
@@ -6977,26 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Celine Dion",
     "title": "Incognito (1987)"
-  },
-  {
-    "id": "b5953d54-4027-54f8-f783-c40f534c3174",
-    "ts": "2027-01-01T07:41:14.001Z",
-    "ch": "attitudefranco",
-    "artists": "David Bowie",
-    "title": "'Héros' (1977)"
-  },
-  {
-    "id": "c4cec188-124b-68e8-c7c4-905ccefcdb29",
-    "ts": "2027-01-01T07:40:22.574Z",
-    "ch": "lestubesfranco",
-    "artists": "Daniel Belanger",
-    "title": "Opium (1992)"
-  },
-  {
-    "id": "cd19e9cb-f8b3-a348-b439-3170da8db4c6",
-    "ts": "2027-01-01T07:39:20.834Z",
-    "ch": "influencefranco",
-    "artists": "Rowjay",
-    "title": "Kung Fu Margiela 2"
   }
 ]
