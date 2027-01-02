@@ -1,5 +1,40 @@
 [
   {
+    "id": "cbf9d019-8d77-3c0f-f52c-42518bd67da5",
+    "ts": "2027-01-02T11:13:29.689Z",
+    "ch": "lestubesfranco",
+    "artists": "Paul Piche",
+    "title": "Sur ma peau (1988)"
+  },
+  {
+    "id": "e4aafca4-25f8-6eb1-2252-e4062762db94",
+    "ts": "2027-01-02T11:13:13.504Z",
+    "ch": "attitudefranco",
+    "artists": "Maelydee",
+    "title": "Sanzaru"
+  },
+  {
+    "id": "ebac2bb3-5905-35ae-06bc-0c8284d875ce",
+    "ts": "2027-01-02T11:12:30.426Z",
+    "ch": "influencefranco",
+    "artists": "romie",
+    "title": "TROP"
+  },
+  {
+    "id": "60067f1f-51c9-5cca-6ac8-e14c780f64c5",
+    "ts": "2027-01-02T11:10:06.986Z",
+    "ch": "lestubesfranco",
+    "artists": "Salome Leclerc",
+    "title": "Tourne encore (2011)"
+  },
+  {
+    "id": "f03c1792-d47a-7bc3-9920-8b0a6eb52c0f",
+    "ts": "2027-01-02T11:09:57.919Z",
+    "ch": "influencefranco",
+    "artists": "Naomi",
+    "title": "Pas le temps de jouer"
+  },
+  {
     "id": "7741ad15-c94b-3247-6a80-8dd292cada61",
     "ts": "2027-01-02T11:09:38.987Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Paul Piche",
     "title": "Y'a pas grand chose... (1978)"
-  },
-  {
-    "id": "fb02c01f-3a65-83c9-c8fc-a2ffaff9cf74",
-    "ts": "2027-01-01T16:12:47.209Z",
-    "ch": "influencefranco",
-    "artists": "KC L.M.N.O.P.",
-    "title": "Ta yeul vis ta vie et reste en vie"
-  },
-  {
-    "id": "82a289a2-1a86-2949-15f3-70771c8b3973",
-    "ts": "2027-01-01T16:12:46.144Z",
-    "ch": "attitudefranco",
-    "artists": "Daniel Lavoie",
-    "title": "Tension attention (1984)"
-  },
-  {
-    "id": "b9135574-bf20-940f-a727-472c27369ef8",
-    "ts": "2027-01-01T16:09:56.128Z",
-    "ch": "attitudefranco",
-    "artists": "Gab Forest",
-    "title": "5 Minutes"
-  },
-  {
-    "id": "f08fb1a0-d94d-355a-fc68-c1814d6929c1",
-    "ts": "2027-01-01T16:09:21.726Z",
-    "ch": "influencefranco",
-    "artists": "ZOEY",
-    "title": "STP"
-  },
-  {
-    "id": "a7dc9df4-cc60-bc0a-ff19-4eb6950d1fbb",
-    "ts": "2027-01-01T16:08:36.322Z",
-    "ch": "lestubesfranco",
-    "artists": "Joe Bocan",
-    "title": "Le baiser (1995)"
   }
 ]
