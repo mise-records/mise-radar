@@ -1,5 +1,19 @@
 [
   {
+    "id": "166fb17f-932f-68b1-f95c-9fab04b8d1dc",
+    "ts": "2027-01-02T13:53:23.902Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean-Pierre Ferland",
+    "title": "Le petit roi (1970)"
+  },
+  {
+    "id": "718ca3ad-c65b-1436-8d7d-a318cb237aed",
+    "ts": "2027-01-02T13:52:41.391Z",
+    "ch": "influencefranco",
+    "artists": "EENO T & Waahli",
+    "title": "Tard le soir"
+  },
+  {
     "id": "6d16ac86-a8bf-0fd0-7c6f-396dc2aeda76",
     "ts": "2027-01-02T13:51:17.105Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Rose Bonbon",
     "title": "Ma soeur a moi"
-  },
-  {
-    "id": "4ce3449e-c3ad-192a-6544-06728fcfc85c",
-    "ts": "2027-01-01T18:56:54.345Z",
-    "ch": "attitudefranco",
-    "artists": "La Grosse Équipe",
-    "title": "Ma Yaris"
-  },
-  {
-    "id": "4309edfa-b102-9dd9-8d3a-797f23edaa70",
-    "ts": "2027-01-01T18:56:53.646Z",
-    "ch": "influencefranco",
-    "artists": "Elne Reel",
-    "title": "Comme Si"
   }
 ]
