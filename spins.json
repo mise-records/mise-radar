@@ -1,5 +1,40 @@
 [
   {
+    "id": "f09de352-770c-04b3-6ba3-3c89ab5c1698",
+    "ts": "2027-01-02T00:10:10.846Z",
+    "ch": "attitudefranco",
+    "artists": "Malaime Soleil",
+    "title": "Je t'en veux"
+  },
+  {
+    "id": "23041c46-8d8b-c11f-7ed8-b3835832fd68",
+    "ts": "2027-01-02T00:08:01.027Z",
+    "ch": "influencefranco",
+    "artists": "Sam Bay",
+    "title": "A moitie vide"
+  },
+  {
+    "id": "c55a95b3-dcb7-7cd5-82ec-869699a3c114",
+    "ts": "2027-01-02T00:07:59.481Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Soeurs Boulay",
+    "title": "Fais-moi un show de... (2015)"
+  },
+  {
+    "id": "1e8f783e-c252-8ff5-8826-a1933f9c234f",
+    "ts": "2027-01-02T00:06:52.412Z",
+    "ch": "attitudefranco",
+    "artists": "Caelin Rivers",
+    "title": "si j'avais les mots"
+  },
+  {
+    "id": "642f8225-3dea-02f1-61ce-b4682b3090aa",
+    "ts": "2027-01-02T00:04:27.388Z",
+    "ch": "lestubesfranco",
+    "artists": "Michel Pagliaro",
+    "title": "Pour toi, pour toi (1970)"
+  },
+  {
     "id": "8f88d764-17d7-11a8-a821-604a85b88307",
     "ts": "2027-01-02T00:03:31.698Z",
     "ch": "attitudefranco",
@@ -6963,40 +6998,5 @@
     "ch": "influencefranco",
     "artists": "Roxane Bruneau",
     "title": "Replay"
-  },
-  {
-    "id": "10d85e6c-e358-0d45-577e-e4f97744d33e",
-    "ts": "2027-01-01T05:17:44.674Z",
-    "ch": "attitudefranco",
-    "artists": "Population II",
-    "title": "R.B."
-  },
-  {
-    "id": "52d08d5b-e8ce-6b1b-d08d-9f5eda37cc9f",
-    "ts": "2027-01-01T05:16:03.690Z",
-    "ch": "lestubesfranco",
-    "artists": "Gerry Boulet",
-    "title": "Angela (1988)"
-  },
-  {
-    "id": "17d3cafe-c249-7c3b-0727-020a46e54657",
-    "ts": "2027-01-01T05:15:44.842Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "02c041b4-5ffc-e2cc-fd97-faca1adad476",
-    "ts": "2027-01-01T05:14:54.807Z",
-    "ch": "attitudefranco",
-    "artists": "Ska Sound System",
-    "title": "Pure Laine"
-  },
-  {
-    "id": "9d38ca35-2191-e0b8-33ab-529f451add09",
-    "ts": "2027-01-01T05:13:13.264Z",
-    "ch": "influencefranco",
-    "artists": "Souldia, Tizzo",
-    "title": "Une ligne"
   }
 ]
