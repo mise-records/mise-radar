@@ -1,5 +1,19 @@
 [
   {
+    "id": "f20bd9f8-eedd-fb84-69ab-1a12231b29d0",
+    "ts": "2027-01-02T02:42:12.993Z",
+    "ch": "influencefranco",
+    "artists": "Peter Peter",
+    "title": "20k heures de solitude"
+  },
+  {
+    "id": "59d51355-812c-6de8-28ac-3d6f352502e5",
+    "ts": "2027-01-02T02:41:52.350Z",
+    "ch": "lestubesfranco",
+    "artists": "Trans-X",
+    "title": "Vivre sur video (1986)"
+  },
+  {
     "id": "26583694-4fb4-5b6c-4ad4-3ea31c1ea6d4",
     "ts": "2027-01-02T02:39:12.962Z",
     "ch": "attitudefranco",
@@ -6984,19 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Diane Tell",
     "title": "Souvent, longtemps, enormement (1982)"
-  },
-  {
-    "id": "f7b04187-50e6-fbdb-0e95-9c415babdcc1",
-    "ts": "2027-01-01T07:44:41.564Z",
-    "ch": "attitudefranco",
-    "artists": "Roxane Bruneau",
-    "title": "Pourquoi j'écris"
-  },
-  {
-    "id": "4862aaae-310c-6c8f-17e4-615392293ae0",
-    "ts": "2027-01-01T07:41:41.273Z",
-    "ch": "influencefranco",
-    "artists": "Celine Dion",
-    "title": "Incognito (1987)"
   }
 ]
