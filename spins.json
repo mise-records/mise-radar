@@ -1,5 +1,33 @@
 [
   {
+    "id": "2b0a55b5-5c5b-962b-f59e-141e624b6614",
+    "ts": "2027-01-02T10:07:44.188Z",
+    "ch": "attitudefranco",
+    "artists": "Vivresse",
+    "title": "La saison des melodies"
+  },
+  {
+    "id": "49df9138-e99e-9e87-3684-8f918c2870ea",
+    "ts": "2027-01-02T10:06:09.887Z",
+    "ch": "influencefranco",
+    "artists": "Imposs - Loud - Rymz",
+    "title": "Legendaire (avec White-B & Tizzo)"
+  },
+  {
+    "id": "46096ee4-745d-b072-b963-536f48c72d66",
+    "ts": "2027-01-02T10:06:02.793Z",
+    "ch": "lestubesfranco",
+    "artists": "Daniel Boucher",
+    "title": "La desise (1999)"
+  },
+  {
+    "id": "f9b0b613-9e66-c004-e0ef-1f8bd9c6e0c7",
+    "ts": "2027-01-02T10:04:53.583Z",
+    "ch": "attitudefranco",
+    "artists": "Plume Latraverse",
+    "title": "La ballade des caisses de 24 (1981)"
+  },
+  {
     "id": "e1d53e65-e83e-7c90-5fe2-e7f8ce89a8fb",
     "ts": "2027-01-02T10:03:19.222Z",
     "ch": "influencefranco",
@@ -6970,33 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Bye Parula",
     "title": "Still Got The Spirit (version francophone)"
-  },
-  {
-    "id": "ea7db09e-377a-a76f-39c1-59b9bc40a13a",
-    "ts": "2027-01-01T15:08:36.837Z",
-    "ch": "lestubesfranco",
-    "artists": "Charles Aznavour",
-    "title": "Emmenez-moi (1967)"
-  },
-  {
-    "id": "bf60c684-b9bf-6c4c-7a91-0bd356b71621",
-    "ts": "2027-01-01T15:07:11.605Z",
-    "ch": "attitudefranco",
-    "artists": "Malajube",
-    "title": "Montréal -40 (2006)"
-  },
-  {
-    "id": "0178d878-c2ec-356e-4aa7-9b112c674b37",
-    "ts": "2027-01-01T15:07:04.774Z",
-    "ch": "influencefranco",
-    "artists": "Dobacaracol",
-    "title": "Etrange (2004)"
-  },
-  {
-    "id": "02230be5-00f4-2b43-08cd-544bc3d17cd8",
-    "ts": "2027-01-01T15:05:37.882Z",
-    "ch": "lestubesfranco",
-    "artists": "Chantal Renaud",
-    "title": "Comme un garcon (1968)"
   }
 ]
