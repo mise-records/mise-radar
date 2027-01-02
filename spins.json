@@ -1,5 +1,54 @@
 [
   {
+    "id": "a5ee7f8b-7735-2db0-2136-9a0726c6c2e1",
+    "ts": "2027-01-02T00:20:00.098Z",
+    "ch": "influencefranco",
+    "artists": "classe moyenne",
+    "title": "J't'en vacances (j'fais c'que j'veux) [feat. Orange Lessard]"
+  },
+  {
+    "id": "ff066620-b70a-1315-5e69-27d4f16bd8ad",
+    "ts": "2027-01-02T00:19:20.620Z",
+    "ch": "attitudefranco",
+    "artists": "Weedon",
+    "title": "Magog"
+  },
+  {
+    "id": "8fdb60c4-02b0-9543-ebe2-3098d89197b5",
+    "ts": "2027-01-02T00:18:27.920Z",
+    "ch": "lestubesfranco",
+    "artists": "Bleu Jeans Bleu",
+    "title": "Coton ouate (2019)"
+  },
+  {
+    "id": "a14b08cb-28cf-2386-6be9-0e47662e7a0e",
+    "ts": "2027-01-02T00:16:59.951Z",
+    "ch": "influencefranco",
+    "artists": "Charlotte Cardin",
+    "title": "Confetti (Version Francaise)"
+  },
+  {
+    "id": "911e3845-aceb-6d43-259e-19cdae9686c1",
+    "ts": "2027-01-02T00:16:21.155Z",
+    "ch": "attitudefranco",
+    "artists": "Catherine Dagenais",
+    "title": "Avant que le fleuve nous avale"
+  },
+  {
+    "id": "05b88a76-454b-13b4-6a52-14c59d5fac57",
+    "ts": "2027-01-02T00:14:42.648Z",
+    "ch": "lestubesfranco",
+    "artists": "Les Respectables",
+    "title": "Cette fille (2015)"
+  },
+  {
+    "id": "91f9b035-4cc5-6880-3175-617c4df07665",
+    "ts": "2027-01-02T00:14:31.924Z",
+    "ch": "influencefranco",
+    "artists": "Rymz",
+    "title": "High On Life"
+  },
+  {
     "id": "aca01ac7-fa0a-da20-91ca-ffc2695d9f63",
     "ts": "2027-01-02T00:12:37.575Z",
     "ch": "attitudefranco",
@@ -6949,54 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Mudie",
     "title": "Dolly Parton"
-  },
-  {
-    "id": "c86b5031-a6b4-20d2-5607-c3373602534b",
-    "ts": "2027-01-01T05:27:55.846Z",
-    "ch": "influencefranco",
-    "artists": "romie",
-    "title": "TROP"
-  },
-  {
-    "id": "d860c769-555f-838c-8cf1-e4edaa9cf122",
-    "ts": "2027-01-01T05:27:13.668Z",
-    "ch": "attitudefranco",
-    "artists": "King Khan & The Shrines",
-    "title": "Le Fils de Jacques Dutronc (2007)"
-  },
-  {
-    "id": "82d14baa-dfee-77b3-9ff0-ec4af732999c",
-    "ts": "2027-01-01T05:26:36.838Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Cowboys Fringants",
-    "title": "En berne (2002)"
-  },
-  {
-    "id": "50e22304-f542-4310-c8cb-b482945ad107",
-    "ts": "2027-01-01T05:25:03.178Z",
-    "ch": "attitudefranco",
-    "artists": "Miels",
-    "title": "Barracuda"
-  },
-  {
-    "id": "98e22002-8c8f-8b25-7c1b-f8e9249a0ce3",
-    "ts": "2027-01-01T05:24:05.874Z",
-    "ch": "influencefranco",
-    "artists": "Evelyne Brochu",
-    "title": "Les ombres"
-  },
-  {
-    "id": "4b87cf9c-015f-bab6-8211-1a1c7fc51e44",
-    "ts": "2027-01-01T05:23:04.745Z",
-    "ch": "lestubesfranco",
-    "artists": "Prototypes",
-    "title": "Danse sur la merde (2004)"
-  },
-  {
-    "id": "12a6e9bd-a7b6-0728-a707-abe5ecae5cac",
-    "ts": "2027-01-01T05:22:27.971Z",
-    "ch": "attitudefranco",
-    "artists": "Trop Belle",
-    "title": "Va Viens"
   }
 ]
