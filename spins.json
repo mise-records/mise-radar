@@ -1,5 +1,54 @@
 [
   {
+    "id": "2bad49ee-4681-e649-fef9-844f21dcaaf3",
+    "ts": "2027-01-02T06:44:36.977Z",
+    "ch": "attitudefranco",
+    "artists": "Victime",
+    "title": "Fatigue"
+  },
+  {
+    "id": "ddccfdd0-da7b-3693-839a-9eff956777dc",
+    "ts": "2027-01-02T06:43:38.403Z",
+    "ch": "influencefranco",
+    "artists": "Loud et Charlotte Cardin",
+    "title": "Sometimes All The Times"
+  },
+  {
+    "id": "d1c01699-0b9c-c578-7948-cb55d6d38fe2",
+    "ts": "2027-01-02T06:43:17.340Z",
+    "ch": "lestubesfranco",
+    "artists": "Mitsou",
+    "title": "Bye bye mon cowboy (1988)"
+  },
+  {
+    "id": "5ffd97bf-566c-b488-4b24-bc9e047d2c65",
+    "ts": "2027-01-02T06:41:51.232Z",
+    "ch": "attitudefranco",
+    "artists": "Obey The Brave",
+    "title": "Calme le jeu"
+  },
+  {
+    "id": "f0611a7b-1de5-3139-e6d2-d7972fbaa294",
+    "ts": "2027-01-02T06:39:58.877Z",
+    "ch": "lestubesfranco",
+    "artists": "Corneille",
+    "title": "Nouveau Monde"
+  },
+  {
+    "id": "d73a306a-6d47-234f-b20b-a325bf0659f4",
+    "ts": "2027-01-02T06:39:35.514Z",
+    "ch": "influencefranco",
+    "artists": "Corneille",
+    "title": "Parce qu'on vient de loin (2002)"
+  },
+  {
+    "id": "2cc6b6ee-1be9-c949-eac5-b60b1ea4891a",
+    "ts": "2027-01-02T06:39:06.475Z",
+    "ch": "attitudefranco",
+    "artists": "pataugeoire",
+    "title": "CQTND"
+  },
+  {
     "id": "336886a9-09a3-0476-8d5a-0feb56f9b41e",
     "ts": "2027-01-02T06:36:01.086Z",
     "ch": "lestubesfranco",
@@ -6949,54 +6998,5 @@
     "ch": "lestubesfranco",
     "artists": "Alfa Rococo",
     "title": "Les jours de pluie (2007)"
-  },
-  {
-    "id": "7c5b3b99-de6c-173f-4972-67e506b51314",
-    "ts": "2027-01-01T11:45:09.561Z",
-    "ch": "influencefranco",
-    "artists": "Rau_ze",
-    "title": "L'habitude"
-  },
-  {
-    "id": "8a70c544-0adb-ddcb-32d6-6398d13cebea",
-    "ts": "2027-01-01T11:42:45.592Z",
-    "ch": "lestubesfranco",
-    "artists": "Bleu Jeans Bleu",
-    "title": "Coton ouate (2019)"
-  },
-  {
-    "id": "7df5b972-9036-02d9-121d-a0e27ce9ec9d",
-    "ts": "2027-01-01T11:42:44.162Z",
-    "ch": "attitudefranco",
-    "artists": "Katrine Sansregret",
-    "title": "m'enfuir d'ici"
-  },
-  {
-    "id": "a41f0dfa-824f-fbdd-dfaa-b7a47bd68c74",
-    "ts": "2027-01-01T11:41:13.991Z",
-    "ch": "influencefranco",
-    "artists": "Rainmen",
-    "title": "Pas d'chilling (feat. Skandal) (1998)"
-  },
-  {
-    "id": "4c789fa6-9226-69ec-fa9a-a8c7447654ac",
-    "ts": "2027-01-01T11:39:57.065Z",
-    "ch": "attitudefranco",
-    "artists": "Jean-Pierre Ferland",
-    "title": "Quand on aime on a toujours... (1970)"
-  },
-  {
-    "id": "3794b713-d2ee-fd3f-c8a0-54bd00baee6a",
-    "ts": "2027-01-01T11:39:11.238Z",
-    "ch": "lestubesfranco",
-    "artists": "Les Respectables",
-    "title": "Ma vie a l'heure (2002)"
-  },
-  {
-    "id": "0ad7c5b5-8b1a-4b49-8ea5-940d46552534",
-    "ts": "2027-01-01T11:38:32.874Z",
-    "ch": "influencefranco",
-    "artists": "Eli Rose",
-    "title": "Les etoiles"
   }
 ]
