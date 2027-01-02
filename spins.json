@@ -1,5 +1,26 @@
 [
   {
+    "id": "06f40a61-b4ab-88b1-d6c3-ed345bf7c79f",
+    "ts": "2027-01-02T08:48:17.480Z",
+    "ch": "attitudefranco",
+    "artists": "Michel Pagliaro",
+    "title": "J'entends frapper (1972)"
+  },
+  {
+    "id": "efe50775-ce9d-b959-99be-0a52a0f6d082",
+    "ts": "2027-01-02T08:46:22.158Z",
+    "ch": "influencefranco",
+    "artists": "Robert Robert",
+    "title": "KIA RIO"
+  },
+  {
+    "id": "79768700-1cc2-69b1-c96f-31272ebe9cab",
+    "ts": "2027-01-02T08:45:24.531Z",
+    "ch": "lestubesfranco",
+    "artists": "Jean Leloup",
+    "title": "Paradis Perdu (2002)"
+  },
+  {
     "id": "a4042e3f-a5e8-7064-8c97-defa7c6e477e",
     "ts": "2027-01-02T08:44:09.450Z",
     "ch": "attitudefranco",
@@ -6977,26 +6998,5 @@
     "ch": "attitudefranco",
     "artists": "Philippe B",
     "title": "La jeunesse est un autre pays"
-  },
-  {
-    "id": "46202c76-af8f-60a9-4d6c-68d675221dd3",
-    "ts": "2027-01-01T13:50:11.914Z",
-    "ch": "influencefranco",
-    "artists": "Raccoon, Teddy Relaxx",
-    "title": "Boîte de Pandore"
-  },
-  {
-    "id": "cb32634a-6616-7caa-1a72-68d14fffd853",
-    "ts": "2027-01-01T13:48:44.491Z",
-    "ch": "attitudefranco",
-    "artists": "Francis Degrandpre",
-    "title": "Si j'avais su"
-  },
-  {
-    "id": "64563593-2e1c-65df-fbb3-a626eae2a23f",
-    "ts": "2027-01-01T13:48:42.026Z",
-    "ch": "lestubesfranco",
-    "artists": "Jean Leloup",
-    "title": "Je joue de la guitare (1998)"
   }
 ]
